@@ -12,6 +12,7 @@ __pycache__/
 # Partial translation progress & TTS audio cache
 data/bilingual/*.partial.json
 data/tts_cache/
+*.tmp.mp3
 
 # OS / Editor files
 .DS_Store
