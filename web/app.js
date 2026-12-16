@@ -55,6 +55,8 @@
     saveTimer: null,
     tts: {
       available: false,
+      apiAvailable: false,
+      staticManifest: {},   // { vi: { voice, chapters: Set }, en: { voice, chapters: Set } }
       settings: { ...DEFAULT_TTS_SETTINGS },
       voices: { en: [], vi: [] },
       audio: new Audio(),
@@ -796,25 +798,70 @@
 
   async function initEdgeTts() {
     loadTtsSettings();
-    const health = await fetchJsonSafe("/api/tts/health");
-    if (!health || health.status !== "ok") {
-      state.tts.available = false;
+
+    const [manifest, health] = await Promise.all([
+      fetchJsonSafe("../data/audio/manifest.json"),
+      fetchJsonSafe("/api/tts/health"),
+    ]);
+
+    state.tts.staticManifest = {};
+    let hasStaticAudio = false;
+    if (manifest && typeof manifest === "object") {
+      for (const lang of ["vi", "en"]) {
+        if (manifest[lang] && Array.isArray(manifest[lang].chapters) && manifest[lang].chapters.length > 0) {
+          state.tts.staticManifest[lang] = {
+            voice: manifest[lang].voice || "",
+            chapters: new Set(manifest[lang].chapters),
+          };
+          hasStaticAudio = true;
+        }
+      }
+    }
+
+    state.tts.apiAvailable = Boolean(health && health.status === "ok");
+    state.tts.available = hasStaticAudio || state.tts.apiAvailable;
+
+    if (!state.tts.available) {
       el.ttsPlayer.classList.add("hidden");
       document.body.classList.remove("tts-ready");
       return;
     }
 
-    state.tts.available = true;
     el.ttsPlayer.classList.remove("hidden");
     document.body.classList.add("tts-ready");
 
-    const voices = await fetchJsonSafe("/api/tts/voices");
-    if (voices) {
-      state.tts.voices = voices;
-      populateVoiceSelect(el.voiceSelectEn, voices.en || [], "voiceEn");
-      populateVoiceSelect(el.voiceSelectVi, voices.vi || [], "voiceVi");
+    if (state.tts.apiAvailable) {
+      const voices = await fetchJsonSafe("/api/tts/voices");
+      if (voices) {
+        state.tts.voices = voices;
+        populateVoiceSelect(el.voiceSelectEn, voices.en || [], "voiceEn");
+        populateVoiceSelect(el.voiceSelectVi, voices.vi || [], "voiceVi");
+      }
+    } else {
+      // Static-only mode (e.g. GitHub Pages): hide local preload button and populate available static voices
+      if (el.btnPreloadChapter) el.btnPreloadChapter.classList.add("hidden");
+      const staticVi = state.tts.staticManifest.vi
+        ? [{ id: state.tts.staticManifest.vi.voice, label: "Nam Minh — MP3 có sẵn (Offline/GitHub)" }]
+        : [];
+      const staticEn = state.tts.staticManifest.en
+        ? [{ id: state.tts.staticManifest.en.voice, label: "English — MP3 có sẵn (Offline/GitHub)" }]
+        : [];
+      populateVoiceSelect(el.voiceSelectVi, staticVi, "voiceVi");
+      populateVoiceSelect(el.voiceSelectEn, staticEn, "voiceEn");
+      if (staticVi.length > 0 && staticEn.length === 0) {
+        state.tts.settings.mode = "vi";
+        applyTtsSettingsUI();
+      }
     }
+
     updateTtsIdleStatus();
+  }
+
+  function hasStaticAudioFor(chapterId, lang, voice) {
+    const info = state.tts.staticManifest[lang];
+    if (!info || !info.chapters.has(chapterId)) return false;
+    if (!state.tts.apiAvailable) return true;
+    return !info.voice || info.voice === voice;
   }
 
   function getVoiceId(lang) {
@@ -911,18 +958,39 @@
     }
   }
 
-  async function fetchAudioBlobUrl(text, voice, signal) {
+  async function fetchAudioBlobUrl(text, voice, signal, meta = null) {
     const cacheKey = `${voice}|${text}`;
     if (state.tts.blobCache.has(cacheKey)) {
       return state.tts.blobCache.get(cacheKey);
     }
 
-    const res = await fetch("/api/tts", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ text, voice }),
-      signal,
-    });
+    let res = null;
+    // Priority 1: Static pre-built MP3 file in data/audio/{lang}/{chapterId}/{paraId}.mp3
+    if (meta && meta.chapterId && meta.paraId && meta.lang && hasStaticAudioFor(meta.chapterId, meta.lang, voice)) {
+      const staticUrl = `../data/audio/${meta.lang}/${meta.chapterId}/${meta.paraId}.mp3`;
+      try {
+        const staticRes = await fetch(staticUrl, { signal });
+        if (staticRes.ok) {
+          res = staticRes;
+        }
+      } catch (err) {
+        if (err && err.name === "AbortError") throw err;
+      }
+    }
+
+    // Priority 2: Local Python Edge TTS API fallback
+    if (!res) {
+      if (!state.tts.apiAvailable) {
+        throw new Error("STATIC_AUDIO_NOT_FOUND");
+      }
+      res = await fetch("/api/tts", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text, voice }),
+        signal,
+      });
+    }
+
     if (!res.ok) throw new Error(`TTS HTTP ${res.status}`);
 
     const blob = await res.blob();
@@ -947,15 +1015,16 @@
     state.tts.prefetchAbort = controller;
 
     const paragraphs = state.currentChapterData?.paragraphs || [];
-    // Build next 5 upcoming steps and fetch 3 in parallel so playback never stalls
+    const chId = state.currentChapterId;
+    // Build next 4 upcoming steps and fetch 2 in parallel (gentle on Edge TTS rate limit)
     const queue = [];
     let cursor = step;
-    for (let i = 0; i < 5 && cursor; i++) {
+    for (let i = 0; i < 4 && cursor; i++) {
       queue.push(cursor);
       cursor = getNextStep(cursor.index, cursor.lang);
     }
 
-    const workers = Array.from({ length: Math.min(3, queue.length) }, async () => {
+    const workers = Array.from({ length: Math.min(2, queue.length) }, async () => {
       while (queue.length > 0 && !controller.signal.aborted) {
         const s = queue.shift();
         if (!s) break;
@@ -966,7 +1035,11 @@
         const voice = getVoiceId(s.lang);
         if (state.tts.blobCache.has(`${voice}|${text}`)) continue;
         try {
-          await fetchAudioBlobUrl(text, voice, controller.signal);
+          await fetchAudioBlobUrl(text, voice, controller.signal, {
+            chapterId: chId,
+            paraId: para.id,
+            lang: s.lang,
+          });
         } catch {
           return;
         }
@@ -1209,7 +1282,11 @@
     state.tts.activeAbort = controller;
 
     try {
-      const blobUrl = await fetchAudioBlobUrl(text, voiceId, controller.signal);
+      const blobUrl = await fetchAudioBlobUrl(text, voiceId, controller.signal, {
+        chapterId: state.currentChapterId,
+        paraId: para.id,
+        lang,
+      });
       if (loadingIndicatorTimer) clearTimeout(loadingIndicatorTimer);
       if (state.tts.token !== myToken || !state.tts.isPlaying) return;
 
@@ -1248,7 +1325,11 @@
       if (err && err.name === "AbortError") return;
       if (state.tts.token !== myToken) return;
       console.error("[Edge TTS Error]", err);
-      showToast("Không thể tạo giọng đọc (kiểm tra kết nối mạng).");
+      if (err && err.message === "STATIC_AUDIO_NOT_FOUND") {
+        showToast("Chương/giọng này chưa có file MP3 sẵn.");
+      } else {
+        showToast("Không thể tạo giọng đọc (kiểm tra kết nối mạng).");
+      }
       stopTts();
     }
   }

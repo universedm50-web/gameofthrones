@@ -59,8 +59,18 @@ def clean_text_for_tts(text: str) -> str:
 
 
 async def _synthesize_edge_tts(text: str, voice: str, out_path: Path) -> None:
-    communicate = edge_tts.Communicate(text=text, voice=voice)
-    await communicate.save(str(out_path))
+    last_err: Exception | None = None
+    for attempt in range(1, 3):
+        try:
+            communicate = edge_tts.Communicate(text=text, voice=voice)
+            await asyncio.wait_for(communicate.save(str(out_path)), timeout=15.0)
+            if out_path.exists() and out_path.stat().st_size > 0:
+                return
+        except Exception as exc:
+            last_err = exc
+            if attempt < 2:
+                await asyncio.sleep(0.6)
+    raise RuntimeError(f"Edge TTS failed after retry: {last_err}")
 
 
 def get_or_generate_mp3(text: str, voice: str) -> Path:
