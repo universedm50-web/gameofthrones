@@ -9,8 +9,9 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Partial translation progress files
+# Partial translation progress & TTS audio cache
 data/bilingual/*.partial.json
+data/tts_cache/
 
 # OS / Editor files
 .DS_Store

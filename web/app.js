@@ -4,6 +4,7 @@
   const STORAGE_KEYS = {
     SETTINGS: "got_reader_settings_v1",
     PROGRESS: "got_reader_progress_v1",
+    TTS: "got_reader_edge_tts_v1",
   };
 
   const DEFAULT_SETTINGS = {
@@ -12,6 +13,13 @@
     font: "Lora",        // Lora | Merriweather | Georgia
     fontSize: 18,
     lineHeight: 1.75,
+  };
+
+  const DEFAULT_TTS_SETTINGS = {
+    mode: "vi",                      // en | vi | bilingual
+    rate: 1,                         // 0.75 | 1 | 1.25 | 1.5
+    voiceEn: "en-GB-RyanNeural",
+    voiceVi: "vi-VN-NamMinhNeural",
   };
 
   const GALLERY_MAIN = [
@@ -45,6 +53,22 @@
     searchIndex: -1,
     paragraphObserver: null,
     saveTimer: null,
+    tts: {
+      available: false,
+      settings: { ...DEFAULT_TTS_SETTINGS },
+      voices: { en: [], vi: [] },
+      audio: new Audio(),
+      isPlaying: false,
+      isPaused: false,
+      currentIndex: -1,
+      currentLang: "en",
+      token: 0,
+      blobCache: new Map(), // key -> objectURL
+      activeAbort: null,
+      prefetchAbort: null,
+      preloadAbort: null,
+      isPreloading: false,
+    },
   };
 
   // DOM References
@@ -101,6 +125,27 @@
     lightboxImg: document.getElementById("lightboxImg"),
     lightboxCaption: document.getElementById("lightboxCaption"),
     btnCloseLightbox: document.getElementById("btnCloseLightbox"),
+
+    ttsPlayer: document.getElementById("ttsPlayer"),
+    ttsSeekBar: document.getElementById("ttsSeekBar"),
+    ttsTimeCurrent: document.getElementById("ttsTimeCurrent"),
+    ttsTimeTotal: document.getElementById("ttsTimeTotal"),
+    btnTtsPrev: document.getElementById("btnTtsPrev"),
+    btnTtsRewind: document.getElementById("btnTtsRewind"),
+    btnTtsPlayPause: document.getElementById("btnTtsPlayPause"),
+    btnTtsForward: document.getElementById("btnTtsForward"),
+    ttsPlayIcon: document.getElementById("ttsPlayIcon"),
+    btnTtsStop: document.getElementById("btnTtsStop"),
+    btnTtsNext: document.getElementById("btnTtsNext"),
+    ttsStatusText: document.getElementById("ttsStatusText"),
+    ttsModeBtns: document.querySelectorAll(".tts-mode-btn"),
+    ttsSpeedBtns: document.querySelectorAll(".tts-speed-btn"),
+    btnPreloadChapter: document.getElementById("btnPreloadChapter"),
+    btnToggleVoices: document.getElementById("btnToggleVoices"),
+    ttsVoicesDrawer: document.getElementById("ttsVoicesDrawer"),
+    voiceSelectEn: document.getElementById("voiceSelectEn"),
+    voiceSelectVi: document.getElementById("voiceSelectVi"),
+
     toast: document.getElementById("toast"),
   };
 
@@ -342,6 +387,8 @@
      Chapter Rendering & Scroll Tracking
      ======================================================================== */
   async function openChapter(chapterId, scrollToParaId = null) {
+    cancelChapterPreload();
+    stopTts();
     state.currentChapterId = chapterId;
     clearSearch();
 
@@ -400,15 +447,54 @@
       empty.textContent = "Mục này chỉ là trang tiêu đề phân cách (không có đoạn văn).";
       frag.appendChild(empty);
     } else {
-      for (const p of paragraphs) {
+      paragraphs.forEach((p, idx) => {
         const pair = document.createElement("div");
         pair.className = "para-pair";
         pair.id = p.id;
         pair.dataset.paraId = p.id;
+        pair.dataset.paraIndex = String(idx);
+
+        // Quick-read Edge TTS buttons
+        const actions = document.createElement("div");
+        actions.className = "para-tts-actions";
+
+        const btnEn = document.createElement("button");
+        btnEn.type = "button";
+        btnEn.className = "para-tts-btn";
+        btnEn.dataset.lang = "en";
+        btnEn.title = "Đọc tiếng Anh (Edge Neural TTS) từ đoạn này";
+        btnEn.textContent = "🔊 EN";
+        btnEn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          startTtsFromParagraph(idx, "en");
+        });
+        actions.appendChild(btnEn);
+
+        if (isTranslated && p.vi) {
+          const btnVi = document.createElement("button");
+          btnVi.type = "button";
+          btnVi.className = "para-tts-btn";
+          btnVi.dataset.lang = "vi";
+          btnVi.title = "Đọc tiếng Việt (Edge Neural TTS) từ đoạn này";
+          btnVi.textContent = "🔊 VI";
+          btnVi.addEventListener("click", (e) => {
+            e.stopPropagation();
+            startTtsFromParagraph(idx, "vi");
+          });
+          actions.appendChild(btnVi);
+        }
+
+        pair.appendChild(actions);
 
         const pEn = document.createElement("p");
         pEn.className = "para-en";
         pEn.innerHTML = renderMarkdownItalics(p.en);
+        pEn.addEventListener("click", (e) => {
+          if (!state.tts.available) return;
+          if (window.getSelection && window.getSelection().toString().trim()) return;
+          e.stopPropagation();
+          startTtsFromParagraph(idx, "en");
+        });
         pair.appendChild(pEn);
 
         if (isTranslated && p.vi) {
@@ -416,21 +502,30 @@
           const pVi = document.createElement("p");
           pVi.className = "para-vi";
           pVi.innerHTML = renderMarkdownItalics(p.vi);
-          pair.appendChild(pVi);
-
-          pair.addEventListener("click", () => {
+          pVi.addEventListener("click", (e) => {
+            if (window.getSelection && window.getSelection().toString().trim()) return;
             if (state.settings.mode === "tap-to-reveal") {
               pair.classList.toggle("revealed");
+              return;
             }
+            if (!state.tts.available) return;
+            e.stopPropagation();
+            startTtsFromParagraph(idx, "vi");
           });
+          pair.appendChild(pVi);
         }
 
         frag.appendChild(pair);
-      }
+      });
     }
 
     el.chapterContent.innerHTML = "";
     el.chapterContent.appendChild(frag);
+    updateTtsIdleStatus();
+    if (state.tts.available && paragraphs.length > 0) {
+      const warmLang = state.tts.settings.mode === "en" ? "en" : (state.tts.settings.mode === "vi" ? "vi" : "en");
+      prefetchUpcoming({ index: 0, lang: warmLang });
+    }
 
     updateChapterNavButtons(entry ? state.allChapters.indexOf(entry) : -1);
     renderTocList();
@@ -651,6 +746,566 @@
   }
 
   /* ========================================================================
+     Edge Neural TTS Audio Engine (via Local Python API /api/tts)
+     ======================================================================== */
+  function loadTtsSettings() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEYS.TTS) || "{}");
+      state.tts.settings = { ...DEFAULT_TTS_SETTINGS, ...saved };
+    } catch {
+      state.tts.settings = { ...DEFAULT_TTS_SETTINGS };
+    }
+    applyTtsSettingsUI();
+  }
+
+  function saveTtsSettings() {
+    localStorage.setItem(STORAGE_KEYS.TTS, JSON.stringify(state.tts.settings));
+  }
+
+  function applyTtsSettingsUI() {
+    const { mode, rate } = state.tts.settings;
+    el.ttsModeBtns.forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.ttsMode === mode);
+    });
+    el.ttsSpeedBtns.forEach((btn) => {
+      btn.classList.toggle("active", Number(btn.dataset.rate) === Number(rate));
+    });
+    state.tts.audio.playbackRate = Number(rate) || 1;
+  }
+
+  function populateVoiceSelect(selectEl, voices, settingKey) {
+    selectEl.innerHTML = "";
+    const savedId = state.tts.settings[settingKey];
+    let matched = false;
+    for (const v of voices) {
+      const opt = document.createElement("option");
+      opt.value = v.id;
+      opt.textContent = v.label;
+      if (v.id === savedId) {
+        opt.selected = true;
+        matched = true;
+      }
+      selectEl.appendChild(opt);
+    }
+    if (!matched && voices.length > 0) {
+      selectEl.selectedIndex = 0;
+      state.tts.settings[settingKey] = voices[0].id;
+      saveTtsSettings();
+    }
+  }
+
+  async function initEdgeTts() {
+    loadTtsSettings();
+    const health = await fetchJsonSafe("/api/tts/health");
+    if (!health || health.status !== "ok") {
+      state.tts.available = false;
+      el.ttsPlayer.classList.add("hidden");
+      document.body.classList.remove("tts-ready");
+      return;
+    }
+
+    state.tts.available = true;
+    el.ttsPlayer.classList.remove("hidden");
+    document.body.classList.add("tts-ready");
+
+    const voices = await fetchJsonSafe("/api/tts/voices");
+    if (voices) {
+      state.tts.voices = voices;
+      populateVoiceSelect(el.voiceSelectEn, voices.en || [], "voiceEn");
+      populateVoiceSelect(el.voiceSelectVi, voices.vi || [], "voiceVi");
+    }
+    updateTtsIdleStatus();
+  }
+
+  function getVoiceId(lang) {
+    return lang === "vi" ? state.tts.settings.voiceVi : state.tts.settings.voiceEn;
+  }
+
+  function getNextStep(index, finishedLang) {
+    const paragraphs = state.currentChapterData?.paragraphs || [];
+    const mode = state.tts.settings.mode;
+    if (mode === "bilingual") {
+      if (finishedLang === "en" && paragraphs[index]?.vi) {
+        return { index, lang: "vi" };
+      }
+      if (index + 1 < paragraphs.length) {
+        return { index: index + 1, lang: "en" };
+      }
+      return null;
+    }
+    if (index + 1 < paragraphs.length) {
+      return { index: index + 1, lang: mode === "vi" ? "vi" : "en" };
+    }
+    return null;
+  }
+
+  function abortPendingFetches() {
+    if (state.tts.activeAbort) {
+      state.tts.activeAbort.abort();
+      state.tts.activeAbort = null;
+    }
+    if (state.tts.prefetchAbort) {
+      state.tts.prefetchAbort.abort();
+      state.tts.prefetchAbort = null;
+    }
+  }
+
+  function formatTime(sec) {
+    if (!Number.isFinite(sec) || sec < 0) return "0:00";
+    const s = Math.floor(sec);
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return `${m}:${r < 10 ? "0" : ""}${r}`;
+  }
+
+  function updateSeekUI() {
+    const audio = state.tts.audio;
+    const dur = Number.isFinite(audio.duration) ? audio.duration : 0;
+    const cur = Number.isFinite(audio.currentTime) ? audio.currentTime : 0;
+    el.ttsTimeCurrent.textContent = formatTime(cur);
+    el.ttsTimeTotal.textContent = formatTime(dur);
+    el.ttsSeekBar.max = dur > 0 ? String(dur) : "100";
+    el.ttsSeekBar.value = dur > 0 ? String(Math.min(cur, dur)) : "0";
+  }
+
+  function seekTtsBy(deltaSeconds) {
+    if (!state.tts.isPlaying) return;
+    const audio = state.tts.audio;
+    const dur = Number.isFinite(audio.duration) ? audio.duration : 0;
+    if (dur <= 0) return;
+
+    const target = audio.currentTime + deltaSeconds;
+    if (target < 0) {
+      if (audio.currentTime <= 1.2 && state.tts.currentIndex > 0) {
+        stepTtsParagraph(-1);
+      } else {
+        audio.currentTime = 0;
+        updateSeekUI();
+      }
+      return;
+    }
+
+    if (target >= dur) {
+      const next = getNextStep(state.tts.currentIndex, state.tts.currentLang);
+      if (next) playTtsStep(next.index, next.lang);
+      else advanceToNextChapterAndPlay();
+      return;
+    }
+
+    audio.currentTime = target;
+    updateSeekUI();
+  }
+
+  function resetAudioElement() {
+    const audio = state.tts.audio;
+    audio.onended = null;
+    audio.onerror = null;
+    audio.ontimeupdate = null;
+    audio.onloadedmetadata = null;
+    audio.pause();
+    audio.currentTime = 0;
+    if (el.ttsSeekBar) {
+      el.ttsSeekBar.value = "0";
+      el.ttsTimeCurrent.textContent = "0:00";
+      el.ttsTimeTotal.textContent = "0:00";
+    }
+  }
+
+  async function fetchAudioBlobUrl(text, voice, signal) {
+    const cacheKey = `${voice}|${text}`;
+    if (state.tts.blobCache.has(cacheKey)) {
+      return state.tts.blobCache.get(cacheKey);
+    }
+
+    const res = await fetch("/api/tts", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text, voice }),
+      signal,
+    });
+    if (!res.ok) throw new Error(`TTS HTTP ${res.status}`);
+
+    const blob = await res.blob();
+    const url = URL.createObjectURL(blob);
+
+    // Keep in-memory blob cache up to 300 items (fits an entire chapter in RAM)
+    if (state.tts.blobCache.size >= 300) {
+      const oldestKey = state.tts.blobCache.keys().next().value;
+      URL.revokeObjectURL(state.tts.blobCache.get(oldestKey));
+      state.tts.blobCache.delete(oldestKey);
+    }
+    state.tts.blobCache.set(cacheKey, url);
+    return url;
+  }
+
+  function prefetchUpcoming(step) {
+    if (!step) return;
+    if (state.tts.prefetchAbort) {
+      state.tts.prefetchAbort.abort();
+    }
+    const controller = new AbortController();
+    state.tts.prefetchAbort = controller;
+
+    const paragraphs = state.currentChapterData?.paragraphs || [];
+    // Build next 5 upcoming steps and fetch 3 in parallel so playback never stalls
+    const queue = [];
+    let cursor = step;
+    for (let i = 0; i < 5 && cursor; i++) {
+      queue.push(cursor);
+      cursor = getNextStep(cursor.index, cursor.lang);
+    }
+
+    const workers = Array.from({ length: Math.min(3, queue.length) }, async () => {
+      while (queue.length > 0 && !controller.signal.aborted) {
+        const s = queue.shift();
+        if (!s) break;
+        const para = paragraphs[s.index];
+        if (!para) continue;
+        const text = s.lang === "vi" ? para.vi : para.en;
+        if (!text) continue;
+        const voice = getVoiceId(s.lang);
+        if (state.tts.blobCache.has(`${voice}|${text}`)) continue;
+        try {
+          await fetchAudioBlobUrl(text, voice, controller.signal);
+        } catch {
+          return;
+        }
+      }
+    });
+    Promise.all(workers).catch(() => {});
+  }
+
+  function cancelChapterPreload() {
+    if (state.tts.preloadAbort) {
+      state.tts.preloadAbort.abort();
+      state.tts.preloadAbort = null;
+    }
+    state.tts.isPreloading = false;
+    if (el.btnPreloadChapter) {
+      el.btnPreloadChapter.classList.remove("loading", "done");
+      el.btnPreloadChapter.textContent = "⬇ Tải cả chương";
+    }
+  }
+
+  async function togglePreloadChapter() {
+    if (!state.tts.available) return;
+    if (state.tts.isPreloading) {
+      cancelChapterPreload();
+      showToast("Đã dừng tải trước giọng đọc.");
+      return;
+    }
+
+    const paragraphs = state.currentChapterData?.paragraphs || [];
+    if (paragraphs.length === 0) return;
+
+    const mode = state.tts.settings.mode;
+    const tasks = [];
+    for (const p of paragraphs) {
+      if ((mode === "en" || mode === "bilingual") && p.en) {
+        tasks.push({ text: p.en, voice: getVoiceId("en") });
+      }
+      if ((mode === "vi" || mode === "bilingual") && p.vi) {
+        tasks.push({ text: p.vi, voice: getVoiceId("vi") });
+      }
+    }
+    if (tasks.length === 0) return;
+
+    const controller = new AbortController();
+    state.tts.preloadAbort = controller;
+    state.tts.isPreloading = true;
+    el.btnPreloadChapter.classList.remove("done");
+    el.btnPreloadChapter.classList.add("loading");
+
+    let completed = 0;
+    const total = tasks.length;
+    el.btnPreloadChapter.textContent = `⏳ 0/${total}`;
+
+    let idx = 0;
+    const concurrency = 4;
+    const workers = Array.from({ length: Math.min(concurrency, total) }, async () => {
+      while (!controller.signal.aborted) {
+        const myIdx = idx++;
+        if (myIdx >= total) break;
+        const item = tasks[myIdx];
+        try {
+          await fetchAudioBlobUrl(item.text, item.voice, controller.signal);
+        } catch (err) {
+          if (err && err.name === "AbortError") return;
+        }
+        completed++;
+        if (!controller.signal.aborted) {
+          el.btnPreloadChapter.textContent = `⏳ ${completed}/${total}`;
+        }
+      }
+    });
+
+    await Promise.all(workers);
+
+    if (!controller.signal.aborted) {
+      state.tts.isPreloading = false;
+      state.tts.preloadAbort = null;
+      el.btnPreloadChapter.classList.remove("loading");
+      el.btnPreloadChapter.classList.add("done");
+      el.btnPreloadChapter.textContent = `✓ Đã tải (${total})`;
+      showToast("Đã tải xong toàn bộ giọng đọc của chương này!");
+    }
+  }
+
+  function clearTtsHighlights() {
+    el.chapterContent
+      .querySelectorAll(".para-pair.tts-active")
+      .forEach((node) => {
+        node.classList.remove("tts-active", "tts-speaking-en", "tts-speaking-vi");
+      });
+    el.chapterContent
+      .querySelectorAll(".para-tts-btn.speaking")
+      .forEach((btn) => btn.classList.remove("speaking"));
+  }
+
+  function highlightTtsParagraph(index, lang) {
+    clearTtsHighlights();
+    const pair = el.chapterContent.querySelector(`.para-pair[data-para-index="${index}"]`);
+    if (!pair) return;
+
+    pair.classList.add("tts-active", lang === "vi" ? "tts-speaking-vi" : "tts-speaking-en");
+    if (lang === "vi" && state.settings.mode === "tap-to-reveal") {
+      pair.classList.add("revealed");
+    }
+
+    const activeBtn = pair.querySelector(`.para-tts-btn[data-lang="${lang}"]`);
+    if (activeBtn) activeBtn.classList.add("speaking");
+
+    pair.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  function updateTtsIdleStatus() {
+    if (state.tts.isPlaying) return;
+    const total = state.currentChapterData?.paragraphs?.length || 0;
+    el.ttsStatusText.textContent = total > 0
+      ? `Edge Neural TTS · ${total} đoạn`
+      : "Không có đoạn văn";
+    el.ttsPlayIcon.textContent = "▶";
+  }
+
+  function stopTts() {
+    state.tts.token++;
+    abortPendingFetches();
+    state.tts.isPlaying = false;
+    state.tts.isPaused = false;
+    state.tts.currentIndex = -1;
+    resetAudioElement();
+    clearTtsHighlights();
+    updateTtsIdleStatus();
+  }
+
+  function startTtsFromParagraph(index, explicitLang = null) {
+    if (!state.tts.available) {
+      showToast("Hãy mở web bằng start_web.bat để dùng giọng đọc Edge Neural TTS.");
+      return;
+    }
+    const paragraphs = state.currentChapterData?.paragraphs || [];
+    if (index < 0 || index >= paragraphs.length) {
+      stopTts();
+      return;
+    }
+
+    if (explicitLang === "en" && state.tts.settings.mode === "vi") {
+      state.tts.settings.mode = "en";
+      applyTtsSettingsUI();
+      saveTtsSettings();
+    } else if (explicitLang === "vi" && state.tts.settings.mode === "en") {
+      state.tts.settings.mode = "vi";
+      applyTtsSettingsUI();
+      saveTtsSettings();
+    }
+
+    const lang = explicitLang || (state.tts.settings.mode === "vi" ? "vi" : "en");
+    playTtsStep(index, lang);
+  }
+
+  async function advanceToNextChapterAndPlay() {
+    const currentIdx = state.allChapters.findIndex((c) => c.chapter_id === state.currentChapterId);
+    if (currentIdx < 0) {
+      stopTts();
+      return;
+    }
+
+    const needVi = state.tts.settings.mode === "vi";
+    let nextChapter = null;
+    for (let i = currentIdx + 1; i < state.allChapters.length; i++) {
+      const candidate = state.allChapters[i];
+      if ((candidate.paragraph_count || 0) <= 0) continue;
+      if (needVi && !candidate.translated) continue;
+      nextChapter = candidate;
+      break;
+    }
+
+    if (!nextChapter) {
+      stopTts();
+      showToast("Đã đọc hết toàn bộ cuốn sách!");
+      return;
+    }
+
+    const nextLang = state.tts.settings.mode === "vi" ? "vi" : "en";
+    showToast(`Chuyển sang: ${nextChapter.title_vi || nextChapter.title_en}`);
+    await openChapter(nextChapter.chapter_id, null);
+    playTtsStep(0, nextLang);
+  }
+
+  async function playTtsStep(index, lang) {
+    const paragraphs = state.currentChapterData?.paragraphs || [];
+    if (index < 0) {
+      stopTts();
+      return;
+    }
+    if (index >= paragraphs.length) {
+      advanceToNextChapterAndPlay();
+      return;
+    }
+
+    const para = paragraphs[index];
+    const text = lang === "vi" ? para.vi : para.en;
+    if (!text) {
+      const next = getNextStep(index, lang);
+      if (next) playTtsStep(next.index, next.lang);
+      else stopTts();
+      return;
+    }
+
+    // Cancel any previous playback or in-flight fetch IMMEDIATELY
+    const myToken = ++state.tts.token;
+    abortPendingFetches();
+    resetAudioElement();
+
+    state.tts.isPlaying = true;
+    state.tts.isPaused = false;
+    state.tts.currentIndex = index;
+    state.tts.currentLang = lang;
+
+    highlightTtsParagraph(index, lang);
+    const voiceId = getVoiceId(lang);
+    const isCached = state.tts.blobCache.has(`${voiceId}|${text}`);
+    el.ttsPlayIcon.textContent = "⏸";
+    el.ttsStatusText.textContent =
+      `Đang đọc: đoạn ${index + 1}/${paragraphs.length} (${lang.toUpperCase()})`;
+
+    // Only show loading indicator if fetch takes >180ms (avoids flicker on local SSD cache!)
+    let loadingIndicatorTimer = null;
+    if (!isCached) {
+      loadingIndicatorTimer = setTimeout(() => {
+        if (state.tts.token === myToken && state.tts.isPlaying) {
+          el.ttsPlayIcon.textContent = "⏳";
+          el.ttsStatusText.textContent =
+            `Đang tải giọng: đoạn ${index + 1}/${paragraphs.length} (${lang.toUpperCase()})...`;
+        }
+      }, 180);
+    }
+
+    if (state.currentChapterId && para.id) {
+      saveProgress(state.currentChapterId, para.id);
+    }
+
+    const controller = new AbortController();
+    state.tts.activeAbort = controller;
+
+    try {
+      const blobUrl = await fetchAudioBlobUrl(text, voiceId, controller.signal);
+      if (loadingIndicatorTimer) clearTimeout(loadingIndicatorTimer);
+      if (state.tts.token !== myToken || !state.tts.isPlaying) return;
+
+      const audio = state.tts.audio;
+      audio.src = blobUrl;
+      audio.playbackRate = Number(state.tts.settings.rate) || 1;
+      audio.onloadedmetadata = updateSeekUI;
+      audio.ontimeupdate = updateSeekUI;
+
+      audio.onended = () => {
+        if (state.tts.token !== myToken || !state.tts.isPlaying) return;
+        const next = getNextStep(index, lang);
+        if (next) playTtsStep(next.index, next.lang);
+        else advanceToNextChapterAndPlay();
+      };
+
+      audio.onerror = () => {
+        if (state.tts.token !== myToken || !state.tts.isPlaying) return;
+        showToast("Lỗi phát âm thanh, chuyển sang đoạn tiếp theo.");
+        const next = getNextStep(index, lang);
+        if (next) playTtsStep(next.index, next.lang);
+        else advanceToNextChapterAndPlay();
+      };
+
+      await audio.play();
+      if (state.tts.token !== myToken) return;
+
+      el.ttsPlayIcon.textContent = "⏸";
+      el.ttsStatusText.textContent =
+        `Đang đọc: đoạn ${index + 1}/${paragraphs.length} (${lang.toUpperCase()})`;
+
+      // Prefetch next 2 steps in background for instant transitions
+      prefetchUpcoming(getNextStep(index, lang));
+    } catch (err) {
+      if (loadingIndicatorTimer) clearTimeout(loadingIndicatorTimer);
+      if (err && err.name === "AbortError") return;
+      if (state.tts.token !== myToken) return;
+      console.error("[Edge TTS Error]", err);
+      showToast("Không thể tạo giọng đọc (kiểm tra kết nối mạng).");
+      stopTts();
+    }
+  }
+
+  function toggleTtsPlayPause() {
+    if (!state.tts.available) return;
+
+    if (state.tts.isPlaying && !state.tts.isPaused) {
+      state.tts.audio.pause();
+      state.tts.isPaused = true;
+      el.ttsPlayIcon.textContent = "▶";
+      const total = state.currentChapterData?.paragraphs?.length || 0;
+      el.ttsStatusText.textContent =
+        `Tạm dừng: đoạn ${state.tts.currentIndex + 1}/${total} (${state.tts.currentLang.toUpperCase()})`;
+      return;
+    }
+
+    if (state.tts.isPlaying && state.tts.isPaused) {
+      state.tts.audio.play().catch(() => {});
+      state.tts.isPaused = false;
+      el.ttsPlayIcon.textContent = "⏸";
+      const total = state.currentChapterData?.paragraphs?.length || 0;
+      el.ttsStatusText.textContent =
+        `Đang đọc: đoạn ${state.tts.currentIndex + 1}/${total} (${state.tts.currentLang.toUpperCase()})`;
+      return;
+    }
+
+    const paragraphs = state.currentChapterData?.paragraphs || [];
+    if (paragraphs.length === 0) return;
+
+    let startIdx = 0;
+    const saved = loadProgress();
+    const savedParaId = saved.paragraphs && state.currentChapterId
+      ? saved.paragraphs[state.currentChapterId]
+      : null;
+    if (savedParaId) {
+      const found = paragraphs.findIndex((p) => p.id === savedParaId);
+      if (found >= 0) startIdx = found;
+    }
+
+    // If reading in Vietnamese-only mode, default playback to VI cleanly
+    const defaultLang = state.settings.mode === "vi-only"
+      ? "vi"
+      : (state.tts.settings.mode === "vi" ? "vi" : "en");
+    startTtsFromParagraph(startIdx, state.settings.mode === "vi-only" ? "vi" : null);
+  }
+
+  function stepTtsParagraph(delta) {
+    const paragraphs = state.currentChapterData?.paragraphs || [];
+    if (paragraphs.length === 0) return;
+    const baseIdx = state.tts.currentIndex >= 0 ? state.tts.currentIndex : 0;
+    const nextIdx = Math.min(paragraphs.length - 1, Math.max(0, baseIdx + delta));
+    const lang = state.tts.settings.mode === "vi" ? "vi" : "en";
+    playTtsStep(nextIdx, lang);
+  }
+
+  /* ========================================================================
      Event Wiring
      ======================================================================== */
   function bindEvents() {
@@ -770,6 +1425,70 @@
       if (e.target === el.lightbox) closeLightbox();
     });
 
+    // Edge TTS Player Controls
+    el.btnTtsPlayPause.addEventListener("click", toggleTtsPlayPause);
+    el.btnTtsStop.addEventListener("click", stopTts);
+    el.btnTtsPrev.addEventListener("click", () => stepTtsParagraph(-1));
+    el.btnTtsNext.addEventListener("click", () => stepTtsParagraph(1));
+    el.btnTtsRewind.addEventListener("click", () => seekTtsBy(-5));
+    el.btnTtsForward.addEventListener("click", () => seekTtsBy(5));
+    el.ttsSeekBar.addEventListener("input", (e) => {
+      const audio = state.tts.audio;
+      if (state.tts.isPlaying && Number.isFinite(audio.duration) && audio.duration > 0) {
+        audio.currentTime = Number(e.target.value);
+        updateSeekUI();
+      }
+    });
+
+    el.ttsModeBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.tts.settings.mode = btn.dataset.ttsMode;
+        applyTtsSettingsUI();
+        saveTtsSettings();
+        // Immediately switch playback language at current paragraph (or start if idle? only if active/paused)
+        if (state.tts.isPlaying && state.tts.currentIndex >= 0) {
+          const lang = state.tts.settings.mode === "vi" ? "vi" : "en";
+          playTtsStep(state.tts.currentIndex, lang);
+        }
+      });
+    });
+
+    el.ttsSpeedBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.tts.settings.rate = Number(btn.dataset.rate);
+        applyTtsSettingsUI();
+        saveTtsSettings();
+      });
+    });
+
+    el.btnPreloadChapter.addEventListener("click", togglePreloadChapter);
+
+    el.btnToggleVoices.addEventListener("click", () => {
+      const hidden = el.ttsVoicesDrawer.classList.toggle("hidden");
+      el.btnToggleVoices.classList.toggle("active", !hidden);
+    });
+
+    el.voiceSelectEn.addEventListener("change", (e) => {
+      state.tts.settings.voiceEn = e.target.value;
+      saveTtsSettings();
+      // Immediately replay current paragraph in EN with the newly chosen voice
+      if (state.tts.isPlaying && state.tts.currentIndex >= 0) {
+        playTtsStep(state.tts.currentIndex, "en");
+      }
+    });
+
+    el.voiceSelectVi.addEventListener("change", (e) => {
+      state.tts.settings.voiceVi = e.target.value;
+      saveTtsSettings();
+      // Immediately replay current paragraph in VI with the newly chosen voice
+      if (state.tts.isPlaying && state.tts.currentIndex >= 0) {
+        playTtsStep(state.tts.currentIndex, "vi");
+      }
+    });
+
+    window.addEventListener("beforeunload", stopTts);
+    window.addEventListener("pagehide", stopTts);
+
     // Scroll & Keyboard Shortcuts
     el.btnScrollTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
     window.addEventListener("scroll", updateReadingProgressBar, { passive: true });
@@ -794,6 +1513,7 @@
 
   // Boot
   loadSettings();
+  initEdgeTts();
   initGallery();
   bindEvents();
   initData();
