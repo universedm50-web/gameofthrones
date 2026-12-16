@@ -115,6 +115,8 @@ class BilingualReaderHandler(SimpleHTTPRequestHandler):
         parsed_path = urlparse(self.path).path
         if parsed_path.endswith((".html", ".js", ".css", "/")):
             self.send_header("Cache-Control", "no-cache, must-revalidate")
+        elif parsed_path.endswith((".mp3", ".jpg", ".jpeg", ".png", ".webp")):
+            self.send_header("Cache-Control", "public, max-age=31536000, immutable")
         super().end_headers()
 
     def _send_json(self, status: int, payload: dict) -> None:

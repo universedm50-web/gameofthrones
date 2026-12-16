@@ -3,29 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>A Game of Thrones — Đọc Truyện Song Ngữ Anh - Việt</title>
+  <title>A Game of Thrones — Đọc Truyện Song Ngữ</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="../data/bilingual/toc.json" as="fetch" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=edge8" />
+  <link rel="stylesheet" href="styles.css?v=10" />
+  <script src="app.js?v=10" defer></script>
 </head>
 <body>
-  <!-- Top Reading Progress Bar -->
   <div class="progress-bar-track" aria-hidden="true">
     <div id="readingProgressBar" class="progress-bar-fill"></div>
   </div>
 
-  <!-- Top Sticky Toolbar -->
   <header class="toolbar">
     <div class="toolbar-left">
-      <button id="btnOpenDrawer" class="icon-btn" title="Mở mục lục (M)" aria-label="Mở mục lục">
+      <button id="btnOpenDrawer" class="icon-btn" title="Mục lục (M)" aria-label="Mở mục lục">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
+          <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
         </svg>
         <span class="btn-label">Mục lục</span>
       </button>
@@ -37,75 +35,51 @@
 
     <div class="toolbar-center">
       <div class="mode-switcher" role="tablist" aria-label="Chế độ đọc">
-        <button class="mode-btn active" data-mode="interleaved" role="tab" aria-selected="true" title="Tiếng Anh trên, tiếng Việt dưới">
-          Đan xen
-        </button>
-        <button class="mode-btn" data-mode="side-by-side" role="tab" aria-selected="false" title="Song song 2 cột ngang hàng">
-          Song song
-        </button>
-        <button class="mode-btn" data-mode="tap-to-reveal" role="tab" aria-selected="false" title="Làm mờ tiếng Việt, chạm để xem dịch">
-          Luyện đọc
-        </button>
-        <button class="mode-btn" data-mode="vi-only" role="tab" aria-selected="false" title="Chỉ hiển thị bản dịch Tiếng Việt">
-          Tiếng Việt
-        </button>
+        <button class="mode-btn active" data-mode="interleaved" role="tab" aria-selected="true">Đan xen</button>
+        <button class="mode-btn" data-mode="side-by-side" role="tab" aria-selected="false">Song song</button>
+        <button class="mode-btn" data-mode="tap-to-reveal" role="tab" aria-selected="false">Luyện đọc</button>
+        <button class="mode-btn" data-mode="vi-only" role="tab" aria-selected="false">Tiếng Việt</button>
       </div>
     </div>
 
     <div class="toolbar-right">
-      <button id="btnToggleSearch" class="icon-btn" title="Tìm kiếm trong chương (/)" aria-label="Tìm kiếm trong chương">
+      <button id="btnToggleSearch" class="icon-btn" title="Tìm kiếm (/)" aria-label="Tìm kiếm">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-          <circle cx="11" cy="11" r="7"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          <circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" />
         </svg>
       </button>
-      <button id="btnOpenGallery" class="icon-btn" title="Xem Bìa sách & Bản đồ" aria-label="Xem Bìa sách và Bản đồ">
+      <button id="btnOpenGallery" class="icon-btn" title="Bìa sách & Bản đồ" aria-label="Bản đồ">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-          <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
-          <line x1="8" y1="2" x2="8" y2="18"></line>
-          <line x1="16" y1="6" x2="16" y2="22"></line>
+          <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6" />
+          <line x1="8" y1="2" x2="8" y2="18" /><line x1="16" y1="6" x2="16" y2="22" />
         </svg>
         <span class="btn-label">Bản đồ</span>
       </button>
-      <button id="btnToggleSettings" class="icon-btn" title="Giao diện & Cỡ chữ" aria-label="Giao diện và Cỡ chữ">
+      <button id="btnToggleSettings" class="icon-btn" title="Giao diện & Cỡ chữ" aria-label="Cài đặt">
         <span class="aa-icon">Aa</span>
       </button>
     </div>
   </header>
 
-  <!-- In-Chapter Quick Search Bar -->
   <div id="searchBar" class="search-bar hidden">
     <div class="search-bar-inner">
-      <input
-        id="chapterSearchInput"
-        type="text"
-        placeholder="Tìm từ khóa Anh hoặc Việt trong chương hiện tại..."
-        autocomplete="off"
-      />
+      <input id="chapterSearchInput" type="text" placeholder="Tìm từ khóa Anh hoặc Việt trong chương..." autocomplete="off" />
       <span id="searchMatchInfo" class="search-match-info">0 kết quả</span>
-      <button id="btnSearchPrev" class="small-btn" title="Kết quả trước">▲</button>
-      <button id="btnSearchNext" class="small-btn" title="Kết quả tiếp theo">▼</button>
-      <button id="btnSearchClose" class="small-btn" title="Đóng tìm kiếm">✕</button>
+      <button id="btnSearchPrev" class="small-btn" title="Trước">▲</button>
+      <button id="btnSearchNext" class="small-btn" title="Sau">▼</button>
+      <button id="btnSearchClose" class="small-btn" title="Đóng">✕</button>
     </div>
   </div>
 
-  <!-- Appearance & Typography Popover -->
   <aside id="settingsPanel" class="settings-panel hidden" aria-label="Tùy chỉnh hiển thị">
     <div class="settings-section">
       <div class="settings-label">Giao diện màu</div>
       <div class="theme-options">
-        <button class="theme-btn" data-theme="light">
-          <span class="theme-swatch swatch-light"></span> Sáng
-        </button>
-        <button class="theme-btn active" data-theme="sepia">
-          <span class="theme-swatch swatch-sepia"></span> Giấy cũ
-        </button>
-        <button class="theme-btn" data-theme="dark">
-          <span class="theme-swatch swatch-dark"></span> Tối
-        </button>
+        <button class="theme-btn" data-theme="light"><span class="theme-swatch swatch-light"></span> Sáng</button>
+        <button class="theme-btn active" data-theme="sepia"><span class="theme-swatch swatch-sepia"></span> Giấy cũ</button>
+        <button class="theme-btn" data-theme="dark"><span class="theme-swatch swatch-dark"></span> Tối</button>
       </div>
     </div>
-
     <div class="settings-section">
       <div class="settings-label">Phông chữ</div>
       <div class="font-options">
@@ -114,185 +88,127 @@
         <button class="font-btn" data-font="Georgia">Georgia</button>
       </div>
     </div>
-
     <div class="settings-section">
-      <div class="settings-row">
-        <label for="fontSizeSlider" class="settings-label">Cỡ chữ</label>
-        <span id="fontSizeValue" class="settings-value">18px</span>
-      </div>
+      <div class="settings-row"><label for="fontSizeSlider" class="settings-label">Cỡ chữ</label><span id="fontSizeValue" class="settings-value">18px</span></div>
       <input id="fontSizeSlider" type="range" min="14" max="24" step="1" value="18" />
     </div>
-
     <div class="settings-section">
-      <div class="settings-row">
-        <label for="lineHeightSlider" class="settings-label">Khoảng cách dòng</label>
-        <span id="lineHeightValue" class="settings-value">1.75</span>
-      </div>
+      <div class="settings-row"><label for="lineHeightSlider" class="settings-label">Giãn dòng</label><span id="lineHeightValue" class="settings-value">1.75</span></div>
       <input id="lineHeightSlider" type="range" min="1.45" max="2.2" step="0.05" value="1.75" />
     </div>
   </aside>
 
-  <!-- Slide-out Left TOC Drawer -->
   <div id="drawerBackdrop" class="backdrop hidden"></div>
-  <nav id="tocDrawer" class="toc-drawer" aria-label="Mục lục truyện">
+  <nav id="tocDrawer" class="toc-drawer" aria-label="Mục lục">
     <div class="drawer-header">
       <div class="drawer-book-info">
-        <img src="assets/images/cover.jpeg" alt="A Game of Thrones Cover" class="drawer-cover" />
+        <img src="assets/images/cover.jpeg" alt="Cover" class="drawer-cover" loading="lazy" decoding="async" />
         <div>
           <h2 class="drawer-title">A Game of Thrones</h2>
           <p class="drawer-author">George R. R. Martin</p>
-          <p id="tocProgressText" class="drawer-progress">Đang tải mục lục...</p>
+          <p id="tocProgressText" class="drawer-progress">Đang tải...</p>
         </div>
       </div>
-      <button id="btnCloseDrawer" class="icon-btn" aria-label="Đóng mục lục">✕</button>
+      <button id="btnCloseDrawer" class="icon-btn" aria-label="Đóng">✕</button>
     </div>
-
     <div class="drawer-controls">
-      <input
-        id="tocFilterInput"
-        type="text"
-        class="toc-filter-input"
-        placeholder="Lọc tên chương (VD: Bran, Jon, Prologue)..."
-      />
+      <input id="tocFilterInput" type="text" class="toc-filter-input" placeholder="Lọc chương (Bran, Jon, Prologue)..." />
       <div class="toc-filter-tabs">
         <button class="filter-tab active" data-filter="all">Tất cả</button>
         <button class="filter-tab" data-filter="translated">Đã dịch</button>
       </div>
     </div>
-
     <div id="tocList" class="toc-list"></div>
-
     <div class="drawer-footer">
-      <button id="btnDrawerGallery" class="drawer-gallery-btn">
-        🗺️ Xem Bìa sách, Bản đồ &amp; Gia huy
-      </button>
+      <button id="btnDrawerGallery" class="drawer-gallery-btn">🗺️ Xem Bìa sách, Bản đồ &amp; Gia huy</button>
     </div>
   </nav>
 
-  <!-- Main Reader Content -->
-  <main id="readerMain" class="reader-main">
+  <main class="reader-main">
     <article class="reader-container">
       <header class="chapter-header">
         <div id="chapterMetaBadge" class="chapter-meta-badge"></div>
         <h1 id="chapterTitleEn" class="chapter-title-en">A Game of Thrones</h1>
         <h2 id="chapterTitleVi" class="chapter-title-vi"></h2>
         <div id="tapRevealActions" class="tap-reveal-actions hidden">
-          <span class="tap-hint">Chế độ Luyện đọc: Nhấn vào đoạn văn mờ để xem bản dịch tiếng Việt.</span>
+          <span class="tap-hint">Luyện đọc: Chạm vào đoạn mờ để xem bản dịch tiếng Việt.</span>
           <div class="tap-btn-group">
             <button id="btnRevealAll" class="small-btn">Hiện tất cả</button>
             <button id="btnHideAll" class="small-btn">Ẩn tất cả</button>
           </div>
         </div>
       </header>
-
       <div id="chapterContent" class="chapter-content">
         <div class="loading-state">Đang tải nội dung chương...</div>
       </div>
-
       <footer class="chapter-footer">
         <button id="btnPrevChapter" class="nav-chapter-btn" disabled>← Chương trước</button>
-        <button id="btnScrollTop" class="small-btn">↑ Lên đầu chương</button>
+        <button id="btnScrollTop" class="small-btn">↑ Đầu chương</button>
         <button id="btnNextChapter" class="nav-chapter-btn" disabled>Chương tiếp theo →</button>
       </footer>
     </article>
   </main>
 
-  <!-- Cover & Maps Gallery Modal -->
   <div id="galleryModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="galleryTitle">
     <div class="modal-backdrop" id="galleryBackdrop"></div>
     <div class="modal-content">
       <div class="modal-header">
         <h2 id="galleryTitle">Bìa sách, Bản đồ Westeros &amp; Gia huy</h2>
-        <button id="btnCloseGallery" class="icon-btn" aria-label="Đóng thư viện ảnh">✕</button>
+        <button id="btnCloseGallery" class="icon-btn" aria-label="Đóng">✕</button>
       </div>
       <div class="modal-body">
         <h3 class="gallery-section-title">Bìa sách &amp; Bản đồ</h3>
         <div id="galleryMainGrid" class="gallery-grid"></div>
-
-        <h3 class="gallery-section-title">Gia huy các Đại Gia Tộc (Appendix)</h3>
+        <h3 class="gallery-section-title">Gia huy các Đại Gia Tộc</h3>
         <div id="galleryCrestGrid" class="gallery-crest-grid"></div>
       </div>
     </div>
   </div>
 
-  <!-- Lightbox for Zooming Maps -->
   <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
-    <button id="btnCloseLightbox" class="lightbox-close" aria-label="Đóng ảnh phóng to">✕</button>
+    <button id="btnCloseLightbox" class="lightbox-close" aria-label="Đóng">✕</button>
     <img id="lightboxImg" src="" alt="" />
     <div id="lightboxCaption" class="lightbox-caption"></div>
   </div>
 
-  <!-- Sticky Bottom Edge Neural TTS Player -->
-  <section id="ttsPlayer" class="tts-player hidden" aria-label="Trình đọc truyện Edge Neural TTS">
+  <section id="ttsPlayer" class="tts-player hidden" aria-label="Trình đọc truyện">
     <div class="tts-seek-row">
       <span id="ttsTimeCurrent" class="tts-time">0:00</span>
-      <input
-        id="ttsSeekBar"
-        class="tts-seek-bar"
-        type="range"
-        min="0"
-        max="100"
-        step="0.1"
-        value="0"
-        aria-label="Thanh tua thời gian"
-      />
+      <input id="ttsSeekBar" class="tts-seek-bar" type="range" min="0" max="100" step="0.1" value="0" aria-label="Thanh tua" />
       <span id="ttsTimeTotal" class="tts-time">0:00</span>
     </div>
-
     <div class="tts-player-inner">
       <div class="tts-transport">
-        <button id="btnTtsPrev" class="tts-icon-btn" title="Lùi 1 đoạn" aria-label="Lùi 1 đoạn">⏮</button>
-        <button id="btnTtsRewind" class="tts-seek-btn" title="Tua lùi 5 giây" aria-label="Tua lùi 5 giây">-5s</button>
-        <button id="btnTtsPlayPause" class="tts-play-btn" title="Phát / Tạm dừng" aria-label="Phát hoặc Tạm dừng">
-          <span id="ttsPlayIcon">▶</span>
-        </button>
-        <button id="btnTtsForward" class="tts-seek-btn" title="Tua tiến 5 giây" aria-label="Tua tiến 5 giây">+5s</button>
-        <button id="btnTtsStop" class="tts-icon-btn" title="Dừng hẳn" aria-label="Dừng hẳn">⏹</button>
-        <button id="btnTtsNext" class="tts-icon-btn" title="Tiến 1 đoạn" aria-label="Tiến 1 đoạn">⏭</button>
-        <div class="tts-status-wrap">
-          <span id="ttsStatusText" class="tts-status-text">Edge Neural TTS · Sẵn sàng</span>
-        </div>
+        <button id="btnTtsPrev" class="tts-icon-btn" title="Lùi 1 đoạn">⏮</button>
+        <button id="btnTtsRewind" class="tts-seek-btn" title="Tua lùi 5 giây">-5s</button>
+        <button id="btnTtsPlayPause" class="tts-play-btn" title="Phát / Tạm dừng"><span id="ttsPlayIcon">▶</span></button>
+        <button id="btnTtsForward" class="tts-seek-btn" title="Tua tiến 5 giây">+5s</button>
+        <button id="btnTtsStop" class="tts-icon-btn" title="Dừng hẳn">⏹</button>
+        <button id="btnTtsNext" class="tts-icon-btn" title="Tiến 1 đoạn">⏭</button>
+        <div class="tts-status-wrap"><span id="ttsStatusText" class="tts-status-text">Sẵn sàng</span></div>
       </div>
-
       <div class="tts-controls">
-        <div class="tts-mode-group" role="group" aria-label="Chế độ đọc tự động">
-          <button class="tts-mode-btn" data-tts-mode="en" title="Chỉ đọc Tiếng Anh">EN</button>
-          <button class="tts-mode-btn" data-tts-mode="vi" title="Chỉ đọc Tiếng Việt">VI</button>
-          <button class="tts-mode-btn active" data-tts-mode="bilingual" title="Đọc EN rồi VI của từng đoạn">Song ngữ</button>
+        <div class="tts-mode-group" role="group" aria-label="Chế độ đọc">
+          <button class="tts-mode-btn" data-tts-mode="en">EN</button>
+          <button class="tts-mode-btn active" data-tts-mode="vi">VI</button>
+          <button class="tts-mode-btn" data-tts-mode="bilingual">Song ngữ</button>
         </div>
-
-        <div class="tts-speed-group" role="group" aria-label="Tốc độ đọc">
+        <div class="tts-speed-group" role="group" aria-label="Tốc độ">
           <button class="tts-speed-btn" data-rate="0.75">0.75x</button>
           <button class="tts-speed-btn active" data-rate="1">1.0x</button>
           <button class="tts-speed-btn" data-rate="1.25">1.25x</button>
           <button class="tts-speed-btn" data-rate="1.5">1.5x</button>
         </div>
-
-        <button id="btnPreloadChapter" class="small-btn tts-preload-btn" title="Tải sẵn toàn bộ giọng đọc của chương này để nghe liên tục không bị khựng">
-          ⬇ Tải cả chương
-        </button>
-
-        <button id="btnToggleVoices" class="small-btn tts-voices-toggle" title="Chọn giọng đọc Neural EN / VI">
-          🎙️ Giọng đọc
-        </button>
+        <button id="btnPreloadChapter" class="small-btn tts-preload-btn" title="Tải sẵn cả chương">⬇ Tải cả chương</button>
+        <button id="btnToggleVoices" class="small-btn tts-voices-toggle" title="Chọn giọng đọc">🎙️ Giọng đọc</button>
       </div>
     </div>
-
     <div id="ttsVoicesDrawer" class="tts-voices-drawer hidden">
-      <div class="tts-voice-field">
-        <label for="voiceSelectEn">Giọng Anh (EN):</label>
-        <select id="voiceSelectEn"></select>
-      </div>
-      <div class="tts-voice-field">
-        <label for="voiceSelectVi">Giọng Việt (VI):</label>
-        <select id="voiceSelectVi"></select>
-      </div>
+      <div class="tts-voice-field"><label for="voiceSelectEn">Giọng Anh:</label><select id="voiceSelectEn"></select></div>
+      <div class="tts-voice-field"><label for="voiceSelectVi">Giọng Việt:</label><select id="voiceSelectVi"></select></div>
     </div>
   </section>
 
-  <!-- Toast Notification -->
   <div id="toast" class="toast hidden"></div>
-
-  <script src="app.js?v=edge9"></script>
 </body>
 </html>
