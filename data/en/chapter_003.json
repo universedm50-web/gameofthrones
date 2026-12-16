@@ -1,0 +1,76 @@
+{
+  "chapter_id": "chapter_003",
+  "source_file": "Text/dummy_split_007.html",
+  "title_en": "CONTENTS",
+  "section_type": "front_matter",
+  "paragraphs": [
+    {
+      "id": "c003_p0001",
+      "en": "*COVER*"
+    },
+    {
+      "id": "c003_p0002",
+      "en": "*TITLE PAGE*"
+    },
+    {
+      "id": "c003_p0003",
+      "en": "*COPYRIGHT*"
+    },
+    {
+      "id": "c003_p0004",
+      "en": "*DEDICATION*"
+    },
+    {
+      "id": "c003_p0005",
+      "en": "*MAPS*"
+    },
+    {
+      "id": "c003_p0006",
+      "en": "*PROLOGUE*"
+    },
+    {
+      "id": "c003_p0007",
+      "en": "APPENDIX"
+    },
+    {
+      "id": "c003_p0008",
+      "en": "HOUSE BARATHEON"
+    },
+    {
+      "id": "c003_p0009",
+      "en": "HOUSE STARK"
+    },
+    {
+      "id": "c003_p0010",
+      "en": "HOUSE LANNISTER"
+    },
+    {
+      "id": "c003_p0011",
+      "en": "HOUSE ARRYN"
+    },
+    {
+      "id": "c003_p0012",
+      "en": "HOUSE TULLY"
+    },
+    {
+      "id": "c003_p0013",
+      "en": "HOUSE TYRELL"
+    },
+    {
+      "id": "c003_p0014",
+      "en": "HOUSE GREYJOY"
+    },
+    {
+      "id": "c003_p0015",
+      "en": "HOUSE MARTELL"
+    },
+    {
+      "id": "c003_p0016",
+      "en": "THE OLD DYNASTY HOUSE TARGARYEN"
+    },
+    {
+      "id": "c003_p0017",
+      "en": "*ACKNOWLEDGMENTS*"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "chapter_id": "chapter_003",
+  "source_file": "Text/dummy_split_007.html",
+  "title_en": "CONTENTS",
+  "title_vi": "MỤC LỤC",
+  "section_type": "front_matter",
+  "paragraphs": [
+    {
+      "id": "c003_p0001",
+      "en": "*COVER*",
+      "vi": "*BÌA SÁCH*"
+    },
+    {
+      "id": "c003_p0002",
+      "en": "*TITLE PAGE*",
+      "vi": "*TRANG TỰA*"
+    },
+    {
+      "id": "c003_p0003",
+      "en": "*COPYRIGHT*",
+      "vi": "*BẢN QUYỀN*"
+    },
+    {
+      "id": "c003_p0004",
+      "en": "*DEDICATION*",
+      "vi": "*LỜI ĐỀ TẶNG*"
+    },
+    {
+      "id": "c003_p0005",
+      "en": "*MAPS*",
+      "vi": "*BẢN ĐỒ*"
+    },
+    {
+      "id": "c003_p0006",
+      "en": "*PROLOGUE*",
+      "vi": "*MỞ ĐẦU*"
+    },
+    {
+      "id": "c003_p0007",
+      "en": "APPENDIX",
+      "vi": "PHỤ LỤC"
+    },
+    {
+      "id": "c003_p0008",
+      "en": "HOUSE BARATHEON",
+      "vi": "NHÀ BARATHEON"
+    },
+    {
+      "id": "c003_p0009",
+      "en": "HOUSE STARK",
+      "vi": "NHÀ STARK"
+    },
+    {
+      "id": "c003_p0010",
+      "en": "HOUSE LANNISTER",
+      "vi": "NHÀ LANNISTER"
+    },
+    {
+      "id": "c003_p0011",
+      "en": "HOUSE ARRYN",
+      "vi": "NHÀ ARRYN"
+    },
+    {
+      "id": "c003_p0012",
+      "en": "HOUSE TULLY",
+      "vi": "NHÀ TULLY"
+    },
+    {
+      "id": "c003_p0013",
+      "en": "HOUSE TYRELL",
+      "vi": "NHÀ TYRELL"
+    },
+    {
+      "id": "c003_p0014",
+      "en": "HOUSE GREYJOY",
+      "vi": "NHÀ GREYJOY"
+    },
+    {
+      "id": "c003_p0015",
+      "en": "HOUSE MARTELL",
+      "vi": "NHÀ MARTELL"
+    },
+    {
+      "id": "c003_p0016",
+      "en": "THE OLD DYNASTY HOUSE TARGARYEN",
+      "vi": "TRIỀU ĐẠI CỔ XƯA NHÀ TARGARYEN"
+    },
+    {
+      "id": "c003_p0017",
+      "en": "*ACKNOWLEDGMENTS*",
+      "vi": "*LỜI CẢM ƠN*"
+    }
+  ]
+}

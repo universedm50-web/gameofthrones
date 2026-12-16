@@ -1,0 +1,39 @@
+{
+  "style_rules": [
+    "Dịch theo văn phong tiểu thuyết kỳ ảo cổ trang phương Tây (trang trọng, giàu hình ảnh, tự nhiên như sách xuất bản, không dịch word-by-word).",
+    "Giữ nguyên tên nhân vật (Eddard Stark, Jon Snow, Tyrion Lannister, Daenerys Targaryen...) và tên các thành trì/vùng đất biểu tượng trừ những địa danh có tên tiếng Việt quen thuộc trong bảng dưới.",
+    "Xưng hô linh hoạt theo vai vế cổ trang: quý tộc ngang hàng (ta - ngươi / ngài), bề tôi với vua/lãnh chúa (thần/hạ thần - bệ hạ/lãnh chúa), người thân gia đình (cha/mẹ - con, anh/em), lính tráng/bình dân (ta/tôi - ngươi/anh).",
+    "Tuyệt đối không gộp đoạn, không tách đoạn, không tóm tắt, phải trả về đủ 100% số lượng id đã nhận."
+  ],
+  "terms": {
+    "Seven Kingdoms": "Bảy Vương Quốc",
+    "Iron Throne": "Ngai Sắt",
+    "King's Landing": "Vương Đô (King's Landing)",
+    "The Wall": "Bức Tường",
+    "Night's Watch": "Đội Tuần Đêm",
+    "Lord Commander": "Tổng Chỉ Huy",
+    "Hand of the King": "Cánh Tay Phải của Nhà Vua",
+    "Kingsguard": "Ngự Lâm Quân",
+    "Small Council": "Tiểu Hội Đồng",
+    "Warden of the North": "Hộ Vệ Phương Bắc",
+    "Lord of Winterfell": "Lãnh chúa thành Winterfell",
+    "Direwolf": "Sói Tuyết",
+    "Others / White Walkers": "Bóng Trắng",
+    "Wildlings": "Man Tộc",
+    "Maester": "Học sĩ (Maester)",
+    "Septa": "Nữ tu (Septa)",
+    "Septon": "Tu sĩ (Septon)",
+    "Sellsword": "Lính đánh thuê",
+    "Bannermen": "Chư hầu",
+    "Bastard": "Con hoang",
+    "Winter is Coming": "Mùa Đông Đang Đến",
+    "Hear Me Roar": "Hãy Nghe Ta Gầm Vang",
+    "Fire and Blood": "Lửa và Máu",
+    "Dothraki": "tộc Dothraki",
+    "Khal": "Khal (Thủ lĩnh)",
+    "Khaleesi": "Khaleesi",
+    "Red Keep": "Hồng Thành",
+    "Eyrie": "Tổ Ưng (Eyrie)",
+    "Dragonstone": "Long Thạch Đảo (Dragonstone)"
+  }
+}

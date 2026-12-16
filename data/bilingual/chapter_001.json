@@ -1,0 +1,54 @@
+{
+  "chapter_id": "chapter_001",
+  "source_file": "Text/dummy_split_005.html",
+  "title_en": "COPYRIGHT & PUBLISHING INFO",
+  "title_vi": "THÔNG TIN BẢN QUYỀN & XUẤT BẢN",
+  "section_type": "front_matter",
+  "paragraphs": [
+    {
+      "id": "c001_p0001",
+      "en": "A Game of Thrones\nA Bantam Spectra Book",
+      "vi": "Trò Chơi Vương Quyền\nMột ấn bản của Bantam Spectra"
+    },
+    {
+      "id": "c001_p0002",
+      "en": "SPECTRA and the portrayal of a boxed “s” are trademarks of Bantam Books, a division of Random House, Inc.",
+      "vi": "SPECTRA và biểu tượng chữ “s” đóng khung là thương hiệu của Bantam Books, một bộ phận của Random House, Inc."
+    },
+    {
+      "id": "c001_p0003",
+      "en": "PUBLISHING HISTORY\nBantam hardcover edition published September 1996\nBantam paperback edition / September 1997",
+      "vi": "LỊCH SỬ XUẤT BẢN\nẤn bản bìa cứng Bantam phát hành tháng 9 năm 1996\nẤn bản bìa mềm Bantam / Tháng 9 năm 1997"
+    },
+    {
+      "id": "c001_p0004",
+      "en": "Maps by James Sinclair.\nHeraldic crests by Virginia Norey.",
+      "vi": "Bản đồ thực hiện bởi James Sinclair.\nHuy hiệu gia tộc thực hiện bởi Virginia Norey."
+    },
+    {
+      "id": "c001_p0005",
+      "en": "All rights reserved.\nCopyright © 1996 by George R. R. Martin\nLibrary of Congress Catalog Card Number: 95-43936.\nNo part of this book may be reproduced or transmitted in any form\nor by any means, electronic or mechanical, including photocopying,\nrecording, or by any information storage and retrieval system,\nwithout permission in writing from the publisher.\nFor information address: Bantam Books.",
+      "vi": "Bảo lưu mọi quyền.\nBản quyền © 1996 thuộc về George R. R. Martin\nSố thẻ danh mục Thư viện Quốc hội: 95-43936.\nKhông phần nào của cuốn sách này được phép sao chép hoặc truyền bá dưới bất kỳ hình thức nào\nhoặc bằng bất kỳ phương tiện nào, điện tử hay cơ học, bao gồm cả photocopy,\nghi âm, hoặc bất kỳ hệ thống lưu trữ và truy xuất thông tin nào,\nma không có sự cho phép bằng văn bản từ nhà xuất bản.\nĐể biết thêm thông tin, xin liên hệ: Bantam Books."
+    },
+    {
+      "id": "c001_p0006",
+      "en": "Visit our website at www.bantamdell.com",
+      "vi": "Ghé thăm trang web của chúng tôi tại www.bantamdell.com"
+    },
+    {
+      "id": "c001_p0007",
+      "en": "eISBN: 978-0-553-89784-5",
+      "vi": "eISBN: 978-0-553-89784-5"
+    },
+    {
+      "id": "c001_p0008",
+      "en": "Bantam Books are published by Bantam Books, a division of Random House, Inc. Its trademark, consisting of the words “Bantam Books” and the portrayal of a rooster, is Registered in U.S. Patent and Trademark Office and in other countries. Marca Registrada. Bantam Books, 1540 Broadway, New York, New York 10036.",
+      "vi": "Sách của Bantam Books được xuất bản bởi Bantam Books, một nhánh của Random House, Inc. Nhãn hiệu của hãng, bao gồm các từ “Bantam Books” và hình ảnh con gà trống, đã được Đăng ký tại Văn phòng Bằng sáng chế và Nhãn hiệu Hoa Kỳ cùng các quốc gia khác. Marca Registrada. Bantam Books, 1540 Broadway, New York, New York 10036."
+    },
+    {
+      "id": "c001_p0009",
+      "en": "v3.1_r2",
+      "vi": "v3.1_r2"
+    }
+  ]
+}

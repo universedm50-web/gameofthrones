@@ -1,0 +1,714 @@
+{
+  "chapter_id": "chapter_066",
+  "source_file": "Text/dummy_split_133.html",
+  "title_en": "TYRION",
+  "title_vi": "Tyrion",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c066_p0001",
+      "en": "On a hill overlooking the kingsroad, a long trestle table of rough-hewn pine had been erected beneath an elm tree and covered with a golden cloth. There, beside his pavilion, Lord Tywin took his evening meal with his chief knights and lords bannermen, his great crimson-and-gold standard waving overhead from a lofty pike.",
+      "vi": "Trên một ngọn đồi nhìn xuống con đường cái quan, một chiếc bàn dài ghép từ những tấm gỗ thông thô ráp đã được dựng lên dưới bóng cây du và trải một tấm khăn vàng rực. Tại đó, ngay bên cạnh lều chỉ huy, Lãnh chúa Tywin dùng bữa tối cùng các hiệp sĩ chủ chốt và các chư hầu, bên trên là lá đại kỳ thêu sắc đỏ và vàng rực rỡ đang phần phật bay trong gió từ một ngọn giáo cao."
+    },
+    {
+      "id": "c066_p0002",
+      "en": "Tyrion arrived late, saddlesore, and sour, all too vividly aware of how amusing he must look as he waddled up the slope to his father. The day’s march had been long and tiring. He thought he might get quite drunk tonight. It was twilight, and the air was alive with drifting fireflies.",
+      "vi": "Tyrion đến muộn, ê ẩm cả mông và bực bội, vô cùng thấm thía cái vẻ trông buồn cười nhường nào của mình khi anh lững thững bước lên dốc để gặp cha. Chặng hành quân ngày hôm nay thật dài và mệt mỏi. Anh thầm nghĩ tối nay mình có lẽ sẽ uống thật say. Lúc này trời đã chập tối, không khí ngập tràn những đom đóm bay lượn."
+    },
+    {
+      "id": "c066_p0003",
+      "en": "The cooks were serving the meat course: five suckling pigs, skin seared and crackling, a different fruit in every mouth. The smell made his mouth water. “My pardons,” he began, taking his place on the bench beside his uncle.",
+      "vi": "Đầu bếp đang dọn món thịt chính: năm con lợn sữa quay, lớp da cháy xém giòn rụm, mỗi con ngậm một loại quả khác nhau trong miệng. Mùi thơm ngào ngạt khiến anh chảy cả nước miếng. \"Xin lỗi mọi người,\" anh cất tiếng, rồi ngồi vào chiếc ghế dài bên cạnh người chú."
+    },
+    {
+      "id": "c066_p0004",
+      "en": "“Perhaps I’d best charge you with burying our dead, Tyrion,” Lord Tywin said. “If you are as late to battle as you are to table, the fighting will all be done by the time you arrive.”",
+      "vi": "\"Có lẽ ta nên giao việc chôn cất người chết của chúng ta cho con thì hơn, Tyrion,\" Lãnh chúa Tywin nói. \"Nếu con ra trận muộn cũng như khi con đến bàn ăn, thì mọi cuộc chiến đã kết thúc từ đời nào khi con vừa lết tới nơi.\""
+    },
+    {
+      "id": "c066_p0005",
+      "en": "“Oh, surely you can save me a peasant or two, Father,” Tyrion replied. “Not too many, I wouldn’t want to be greedy.” He filled his wine cup and watched a serving man carve into the pig. The crisp skin crackled under his knife, and hot juice ran from the meat. It was the loveliest sight Tyrion had seen in ages.",
+      "vi": "\"Ồ, chắc chắn cha có thể bớt lại cho con một hai gã nông dân chứ, thưa cha,\" Tyrion đáp. \"Không cần nhiều quá đâu, con không muốn tham lam thế đâu.\" Anh rót đầy cốc rượu và nhìn một tên gia nhân lóc thịt lợn. Lớp da giòn rôm rốp dưới lưỡi dao, và dòng nước thịt nóng hổi rỉ ra. Đó là cảnh tượng tuyệt vời nhất mà Tyrion được chứng kiến từ lâu lắm rồi."
+    },
+    {
+      "id": "c066_p0006",
+      "en": "“Ser Addam’s outriders say the Stark host has moved south from the Twins,” his father reported as his trencher was filled with slices of pork. “Lord Frey’s levies have joined them. They are likely no more than a day’s march north of us.”",
+      "vi": "\"Đội trinh sát của Lãnh chúa Addam báo tin đại quân nhà Stark đã di chuyển về phía nam từ Song Thành (The Twins),\" cha anh thông báo trong lúc đĩa của ông được chất đầy những lát thịt lợn. \"Các đạo quân của Lãnh chúa Frey đã hội quân với họ. Có lẽ họ cách chúng ta về phía bắc không quá một ngày đường.\""
+    },
+    {
+      "id": "c066_p0007",
+      "en": "“Please, Father,” Tyrion said. “I’m about to eat.”",
+      "vi": "\"Xin cha, con đang định ăn mà,\" Tyrion nói."
+    },
+    {
+      "id": "c066_p0008",
+      "en": "“Does the thought of facing the Stark boy unman you, Tyrion? Your brother Jaime would be eager to come to grips with him.”",
+      "vi": "\"Ý nghĩ phải đối mặt với thằng nhãi nhà Stark làm con nhụt chí sao, Tyrion? Anh trai Jaime của con chắc chắn sẽ rất hăng hái được giáp lá cà với nó đấy.\""
+    },
+    {
+      "id": "c066_p0009",
+      "en": "“I’d sooner come to grips with that pig. Robb Stark is not half so tender, and he never smelled as good.”",
+      "vi": "\"Con thà giáp lá cà với con lợn này còn hơn. Robb Stark không mềm thịt bằng một nửa đâu, và chưa bao giờ thơm ngon được thế này.\""
+    },
+    {
+      "id": "c066_p0010",
+      "en": "Lord Lefford, the sour bird who had charge of their stores and supplies, leaned forward. “I hope your savages do not share your reluctance, else we’ve wasted our good steel on them.”",
+      "vi": "Lãnh chúa Lefford, kẻ chua ngoa chịu trách nhiệm về kho lương thực và quân nhu của họ, chồm người về phía trước. \"Ta hy vọng đám mọi rợ của ngươi không chung nỗi sợ hãi như ngươi, bằng không chúng ta đã uổng phí số thép tốt cho chúng rồi.\""
+    },
+    {
+      "id": "c066_p0011",
+      "en": "“My savages will put your steel to excellent use, my lord,” Tyrion replied. When he had told Lefford he needed arms and armor to equip the three hundred men Ulf had fetched down out of the foothills, you would have thought he’d asked the man to turn his virgin daughters over to their pleasure.",
+      "vi": "\"Đám mọi rợ của ta sẽ tận dụng số thép của ngài một cách tuyệt vời, thưa lãnh chúa,\" Tyrion đáp. Khi anh nói với Lefford rằng anh cần vũ khí và giáp trụ để trang bị cho ba trăm người mà Ulf đã kéo xuống từ các chân đồi, ngài cứ như thể anh đang xin ngài dâng những đứa con gái đồng trinh cho chúng thỏa sức vui đùa vậy."
+    },
+    {
+      "id": "c066_p0012",
+      "en": "Lord Lefford frowned. “I saw that great hairy one today, the one who insisted that he must have *two* battle-axes, the heavy black steel ones with twin crescent blades.”",
+      "vi": "Lãnh chúa Lefford cau mày. \"Ta đã thấy gã to con rậm rạp đó hôm nay, kẻ khăng khăng đòi phải có *hai* chiếc rìu chiến, loại rìu bằng thép đen nặng với hai lưỡi hình trăng lưỡi liềm.\""
+    },
+    {
+      "id": "c066_p0013",
+      "en": "“Shagga likes to kill with either hand,” Tyrion said as a trencher of steaming pork was laid in front of him.",
+      "vi": "\"Shagga thích dùng tay nào để giết người cũng được,\" Tyrion nói khi một đĩa thịt lợn bốc nghi ngút khói được đặt trước mặt anh."
+    },
+    {
+      "id": "c066_p0014",
+      "en": "“He still had that wood-axe of his strapped to his back.”",
+      "vi": "\"Hắn vẫn giắt chiếc rìu đốn củi của mình ở sau lưng kìa.\""
+    },
+    {
+      "id": "c066_p0015",
+      "en": "“Shagga is of the opinion that three axes are even better than two.” Tyrion reached a thumb and forefinger into the salt dish, and sprinkled a healthy pinch over his meat.",
+      "vi": "\"Shagga cho rằng ba chiếc rìu thậm chí còn tốt hơn hai chiếc.\" Tyrion nhúng ngón cái và ngón trỏ vào đĩa muối, rồi rắc một nhúm hào phóng lên miếng thịt của mình."
+    },
+    {
+      "id": "c066_p0016",
+      "en": "Ser Kevan leaned forward. “We had a thought to put you and your wildlings in the vanguard when we come to battle.”",
+      "vi": "Thưa ngài Kevan chồm người lên. \"Chúng ta có ý định đưa ngươi và đám man tộc của ngươi vào tuyến đầu khi xung trận.\""
+    },
+    {
+      "id": "c066_p0017",
+      "en": "Ser Kevan seldom “had a thought” that Lord Tywin had not had first. Tyrion had skewered a chunk of meat on the point of his dagger and brought it to his mouth. Now he lowered it. “The vanguard?” he repeated dubiously. Either his lord father had a new respect for Tyrion’s abilities, or he’d decided to rid himself of his embarrassing get for good. Tyrion had the gloomy feeling he knew which.",
+      "vi": "Thưa ngài Kevan hiếm khi nào \"có ý định\" mà Lãnh chúa Tywin chưa từng nghĩ tới trước. Tyrion vừa xiên một miếng thịt bằng mũi dao găm và đưa lên miệng. Giờ thì anh hạ nó xuống. \"Tuyến đầu ư?\" anh lặp lại với vẻ đầy hoài nghi. Hoặc là cha anh đã có một sự kính trọng mới dành cho năng lực của Tyrion, hoặc ngài đã quyết định tống khứ đứa con gớm ghiếc gây xấu hổ này một lần và mãi mãi. Tyrion mang một cảm giác ảm đạm rằng mình biết là vế nào."
+    },
+    {
+      "id": "c066_p0018",
+      "en": "“They seem ferocious enough,” Ser Kevan said.",
+      "vi": "\"Trông chúng có vẻ đủ hung hãn đấy chứ,\" thưa ngài Kevan nói."
+    },
+    {
+      "id": "c066_p0019",
+      "en": "“Ferocious?” Tyrion realized he was echoing his uncle like a trained bird. His father watched, judging him, weighing every word. “Let me tell you how ferocious they are. Last night, a Moon Brother stabbed a Stone Crow over a sausage. So today as we made camp three Stone Crows seized the man and opened his throat for him. Perhaps they were hoping to get the sausage back, I couldn’t say. Bronn managed to keep Shagga from chopping off the dead man’s cock, which was fortunate, but even so Ulf is demanding blood money, which Conn and Shagga refuse to pay.”",
+      "vi": "\"Hung hãn ư?\" Tyrion nhận ra mình đang lặp lại lời ông chú hệt như một con vẹt được huấn luyện. Cha anh đang quan sát, đánh giá anh, cân nhắc từng từ ngữ. \"Để con nói cho ngài nghe chúng hung hãn đến mức nào nhé. Đêm qua, một kẻ thuộc tộc Quạ Mặt Trăng đã đâm một người tộc Quạ Đá vì một khúc xúc xích. Thế là hôm nay khi chúng ta dựng trại, ba tên Quạ Đá đã túm lấy gã kia và rạch cổ họng hắn. Có lẽ chúng hy vọng đòi lại được khúc xúc xích, con cũng chẳng rõ nữa. Bronn đã xoay sở ngăn được Shagga không chặt đứt cái thứ của gã chết tiệt đó, thật là may mắn, nhưng dẫu vậy Ulf vẫn đang đòi tiền bồi thường mạng người, thứ mà Conn và Shagga nhất quyết không chịu trả.\""
+    },
+    {
+      "id": "c066_p0020",
+      "en": "“When soldiers lack discipline, the fault lies with their lord commander,” his father said.",
+      "vi": "\"Khi binh lính thiếu kỷ luật, lỗi thuộc về tổng chỉ huy của chúng,\" cha anh nói."
+    },
+    {
+      "id": "c066_p0021",
+      "en": "His brother Jaime had always been able to make men follow him eagerly, and die for him if need be. Tyrion lacked that gift. He bought loyalty with gold, and compelled obedience with his name. “A *bigger* man would be able to put the fear in them, is that what you’re saying, my lord?”",
+      "vi": "Người anh Jaime của anh từ trước đến nay vẫn luôn có tài khiến người khác hăng hái đi theo mình, và sẵn sàng chết vì anh ta nếu cần. Tyrion lại thiếu đi món quà đó. Anh mua chuộc lòng trung thành bằng vàng, và ép buộc sự phục tùng bằng danh tính của mình. \"Một kẻ *to con* hơn sẽ có thể khiến chúng thấy sợ hãi, ý ngài là vậy sao, thưa phụ thân?\""
+    },
+    {
+      "id": "c066_p0022",
+      "en": "Lord Tywin Lannister turned to his brother. “If my son’s men will not obey his commands, perhaps the vanguard is not the place for him. No doubt he would be more comfortable in the rear, guarding our baggage train.”",
+      "vi": "Lãnh chúa Tywin Lannister quay sang nhìn người em trai. \"Nếu người của con trai ta không chịu tuân lệnh nó, có lẽ đội tiên phong không phải là nơi dành cho nó. Không nghi ngờ gì nữa, nó sẽ cảm thấy thoải mái hơn ở hậu quân, làm nhiệm vụ canh giữ đoàn xe hộ truy của chúng ta.\""
+    },
+    {
+      "id": "c066_p0023",
+      "en": "“Do me no kindnesses, Father,” he said angrily. “If you have no other command to offer me, I’ll lead your van.”",
+      "vi": "\"Xin ngài đừng tốt bụng quá, thưa Cha,\" anh tức giận nói. \"Nếu ngài không có mệnh lệnh nào khác dành cho con, con sẽ chỉ huy đội tiên phong của ngài.\""
+    },
+    {
+      "id": "c066_p0024",
+      "en": "Lord Tywin studied his dwarf son. “I said nothing about command. You will serve under Ser Gregor.”",
+      "vi": "Lãnh chúa Tywin đăm đăm nhìn người con trai lùn của mình. \"Ta không nói gì đến quyền chỉ huy cả. Ngươi sẽ phục vụ dưới quyền ngài Gregor.\""
+    },
+    {
+      "id": "c066_p0025",
+      "en": "Tyrion took one bite of pork, chewed a moment, and spit it out angrily. “I find I am not hungry after all,” he said, climbing awkwardly off the bench. “Pray excuse me, my lords.”",
+      "vi": "Tyrion cắn một miếng thịt lợn, nhai một lát rồi tức giận nhổ ra. \"Con thấy mình vốn dĩ chẳng đói chút nào,\" anh nói, awkwardly trèo khỏi chiếc băng ghế. \"Xin cáo lui, các vị lãnh chúa.\""
+    },
+    {
+      "id": "c066_p0026",
+      "en": "Lord Tywin inclined his head, dismissing him. Tyrion turned and walked away. He was conscious of their eyes on his back as he waddled down the hill. A great gust of laughter went up from behind him, but he did not look back. He hoped they all choked on their suckling pigs.",
+      "vi": "Lãnh chúa Tywin hơi cúi đầu, ra ý cho phép anh rời đi. Tyrion quay người bước đi. Anh cảm nhận rõ ánh mắt của họ đang dán vào sống lưng mình khi anh lững thững bước xuống đồi. Một tràng cười lớn vang lên từ phía sau, nhưng anh không ngoảnh lại. Anh mong bọn họ đều nghẹn thở vì đống lợn sữa đó."
+    },
+    {
+      "id": "c066_p0027",
+      "en": "Dusk had settled, turning all the banners black. The Lannister camp sprawled for miles between the river and the kingsroad. In amongst the men and the horses and the trees, it was easy to get lost, and Tyrion did. He passed a dozen great pavilions and a hundred cookfires. Fireflies drifted amongst the tents like wandering stars. He caught the scent of garlic sausage, spiced and savory, so tempting it made his empty stomach growl. Away in the distance, he heard voices raised in some bawdy song. A giggling woman raced past him, naked beneath a dark cloak, her drunken pursuer stumbling over tree roots. Farther on, two spearmen faced each other across a little trickle of a stream, practicing their thrust-and-parry in the fading light, their chests bare and slick with sweat.",
+      "vi": "Hoàng hôn buông xuống, nhuộm tất cả các cờ hiệu thành màu đen. Doanh trại nhà Lannister trải dài hàng dặm giữa dòng sông và con đường vương đạo. Giữa đám đông binh lính, ngựa chiến và những rặng cây, rất dễ bị lạc, và Tyrion đã lạc thật. Anh đi qua hàng tá chiếc lều lớn và hàng trăm đống lửa nấu ăn. Đom đóm bay lượn giữa những chiếc lều như những vì sao lang thang. Anh bắt gặp mùi thơm của xúc xích tỏi, thơm lừng và đậm đà, hấp dẫn đến mức khiến cái bụng rỗng của anh kêu rột roạt. Ở đằng xa, anh nghe thấy những tiếng nói vang lên theo một giai điệu thô tục nào đó. Một ả đàn bà đang khúc khích cười vụt qua anh, mình trần như nhộng dưới lớp áo choàng tối màu, kẻ say xỉn đuổi theo ả ta thì vấp ngã dúi dụi vào rễ cây. Xa hơn chút nữa, hai lính giáo đang đối đầu nhau qua một con lạch nhỏ, luyện tập các thế đâm và đỡ trong ánh chiều tà đang tắt dần, ngực họ trần trụi và đẫm mồ hôi."
+    },
+    {
+      "id": "c066_p0028",
+      "en": "No one looked at him. No one spoke to him. No one paid him any mind. He was surrounded by men sworn to House Lannister, a vast host twenty thousand strong, and yet he was alone.",
+      "vi": "Không ai nhìn anh. Không ai nói chuyện với anh. Không ai thèm bận tâm đến anh. Anh được bao quanh bởi những kẻ đã thề trung thành với gia tộc Lannister, một đại quân hùng mạnh với hai vạn quân, thế mà anh vẫn đơn độc."
+    },
+    {
+      "id": "c066_p0029",
+      "en": "When he heard the deep rumble of Shagga’s laughter booming through the dark, he followed it to the Stone Crows in their small corner of the night. Conn son of Coratt waved a tankard of ale. “Tyrion Half man! Come, sit by our fire, share meat with the Stone Crows. We have an ox.”",
+      "vi": "Khi nghe thấy tiếng cười trầm đục của Shagga vang vọng trong bóng tối, anh liền đi theo hướng đó để tìm đám người thuộc tộc Quạ Đá ở góc nhỏ của họ trong đêm. Conn, con trai của Coratt, vẫy vẫy chiếc vại đựng bia. \"Tyrion Nửa Người! Lại đây, ngồi bên đống lửa của chúng ta, chia sẻ thịt cùng tộc Quạ Đá đi. Bọn ta có một con bò đấy.\""
+    },
+    {
+      "id": "c066_p0030",
+      "en": "“I can see that, Conn son of Coratt.” The huge red carcass was suspended over a roaring fire, skewered on a spit the size of a small tree. No doubt it *was* a small tree. Blood and grease dripped down into the flames as two Stone Crows turned the meat. “I thank you. Send for me when the ox is cooked.” From the look of it, that might even be before the battle. He walked on.",
+      "vi": "\"Ta thấy rồi, Conn con trai của Coratt.\" Cái xác bò đỏ au khổng lồ đang được treo lơ lửng trên một đống lửa bập bùng, xiên trên một cái cây nhỏ. Không chừng nó đúng *là* một cái cây nhỏ. Máu và mỡ nhỏ tí tách xuống ngọn lửa khi hai tên Quạ Đá đang quay thịt. \"Ta cảm ơn các ngươi. Hãy gọi ta khi thịt bò chín nhé.\" Nhìn tình hình này, có lẽ việc đó phải diễn ra trước cả trận chiến mất. Anh tiếp tục bước đi."
+    },
+    {
+      "id": "c066_p0031",
+      "en": "Each clan had its own cookfire; Black Ears did not eat with Stone Crows, Stone Crows did not eat with Moon Brothers, and no one ate with Burned Men. The modest tent he had coaxed out of Lord Lefford’s stores had been erected in the center of the four fires. Tyrion found Bronn sharing a skin of wine with the new servants. Lord Tywin had sent him a groom and a body servant to see to his needs, and even insisted he take a squire. They were seated around the embers of a small cookfire. A girl was with them; slim, dark-haired, no more than eighteen by the look of her. Tyrion studied her face for a moment, before he spied fishbones in the ashes. “What did you eat?”",
+      "vi": "Mỗi thị tộc có một đống lửa riêng; tộc Tai Đen không ăn chung với tộc Quạ Đá, tộc Quạ Đá không ăn chung với tộc Quạ Mặt Trăng, và không ai ăn chung với tộc Người Thiêu Rụi cả. Chiếc lều khiêm tốn mà anh đã xin được từ kho trạm của Lãnh chúa Lefford đã được dựng lên ở trung tâm của bốn đống lửa. Tyrion thấy Bronn đang chia một bầu da đựng rượu với những người hầu mới. Lãnh chúa Tywin đã phái đến cho anh một gã chăn ngựa và một tên hầu cận để lo liệu các nhu cầu của anh, thậm chí còn khăng khăng bắt anh nhận một tên cận vệ. Bọn họ đang ngồi quây quần bên tàn lửa của một đống lửa nhỏ. Có một cô gái ngồi cùng họ; mảnh khảnh, tóc đen, nhìn qua thì không quá mười tám tuổi. Tyrion ngắm khuôn mặt cô ta một lát, trước khi phát hiện ra những chiếc xương cá trong đống tro tàn. \"Các người đã ăn gì thế?\""
+    },
+    {
+      "id": "c066_p0032",
+      "en": "“Trout, m’lord,” said his groom. “Bronn caught them.”",
+      "vi": "\"Cá hồi, thưa lãnh chúa,\" gã chăn ngựa đáp. \"Bronn bắt được đấy ạ.\""
+    },
+    {
+      "id": "c066_p0033",
+      "en": "*Trout*, he thought. *Suckling pig. Damn my father*. He stared mournfully at the bones, his belly rumbling.",
+      "vi": "*Cá hồi*, anh nghĩ. *Lợn sữa. Quái quỷ thật, cha tôi*.. Anh u sầu nhìn chằm chằm vào đống xương, cái bụng lại réo lên ầm ĩ."
+    },
+    {
+      "id": "c066_p0034",
+      "en": "His squire, a boy with the unfortunate name of Podrick Payne, swallowed whatever he had been about to say. The lad was a distant cousin to Ser Ilyn Payne, the king’s headsman … and almost as quiet, although not for want of a tongue. Tyrion had made him stick it out once, just to be certain. “Definitely a tongue,” he had said. “Someday you must learn to use it.”",
+      "vi": "Cận vệ của anh, một thiếu niên mang cái tên bất hạnh Podrick Payne, nuốt khan những gì cậu ta định nói. Cậu thiếu niên này là họ hàng xa của ngài Ilyn Payne, đao phủ của nhà vua... và cũng kiệm lời gần bằng thế, mặc dù không phải vì thiếu lưỡi. Tyrion từng bắt cậu ta lè lưỡi ra một lần, chỉ để cho chắc chắn. \"Quả thực là có lưỡi,\" anh đã nói thế. \"Có ngày ngươi phải học cách dùng nó đấy.\""
+    },
+    {
+      "id": "c066_p0035",
+      "en": "At the moment, he did not have the patience to try and coax a thought out of the lad, whom he suspected had been inflicted on him as a cruel jape. Tyrion turned his attention back to the girl. “Is this her?” he asked Bronn.",
+      "vi": "Vào lúc này, anh không đủ kiên nhẫn để cố gắng nặn ra một ý nghĩ nào từ cậu thiếu niên này, người mà anh nghi ngờ đã bị gán cho anh như một trò đùa tàn nhẫn. Tyrion chuyển sự chú ý trở lại cô gái. \"Đây là ả sao?\" anh hỏi Bronn."
+    },
+    {
+      "id": "c066_p0036",
+      "en": "She rose gracefully and looked down at him from the lofty height of five feet or more. “It is, m’lord, and she can speak for herself, if it please you.”",
+      "vi": "Cô đứng dậy một cách uyển chuyển và nhìn xuống anh từ chiều cao ngất ngưởng khoảng năm thước hoặc hơn. \"Đúng vậy, thưa lãnh chúa, và cô ấy có thể tự nói chuyện, nếu ngài muốn.\""
+    },
+    {
+      "id": "c066_p0037",
+      "en": "He cocked his head to one side. “I am Tyrion, of House Lannister. Men call me the Imp.”",
+      "vi": "Anh nghiêng đầu sang một bên. \"Ta là Tyrion, thuộc gia tộc Lannister. Mọi người gọi ta là Quỷ Lùn.\""
+    },
+    {
+      "id": "c066_p0038",
+      "en": "“My mother named me Shae. Men call me … often.”",
+      "vi": "\"Mẹ tôi đặt tên tôi là Shae. Mọi người gọi tôi là... thường xuyên ấy ạ.\""
+    },
+    {
+      "id": "c066_p0039",
+      "en": "Bronn laughed, and Tyrion had to smile. “Into the tent, Shae, if you would be so kind.” He lifted the flap and held it for her. Inside, he knelt to light a candle.",
+      "vi": "Bronn cười vang, và Tyrion cũng phải mỉm cười. \"Vào lều đi, Shae, nếu cô không phiền.\" Anh vén tấm vải lều và giữ nó cho cô. Bên trong, anh quỳ xuống để châm nến."
+    },
+    {
+      "id": "c066_p0040",
+      "en": "The life of a soldier was not without certain compensations. Wherever you have a camp, you are certain to have camp followers. At the end of the day’s march, Tyrion had sent Bronn back to find him a likely whore. “I would prefer one who is reasonably young, with as pretty a face as you can find,” he had said. “If she has washed sometime this year, I shall be glad. If she hasn’t, wash her. Be certain that you tell her who I am, and warn her of *what* I am.” Jyck had not always troubled to do that. There was a look the girls got in their eyes sometimes when they first beheld the lordling they’d been hired to pleasure … a look that Tyrion Lannister did not ever care to see again.",
+      "vi": "Cuộc đời của một người lính không phải là không có những sự bù đắp nhất định. Bất cứ nơi nào có doanh trại, chắc chắn sẽ có những ả đi theo quân đội. Vào cuối cuộc hành quân trong ngày, Tyrion đã phái Bronn quay lại để tìm cho anh một cô đào tươm tất. \"Ta muốn một người tương đối trẻ, có khuôn mặt xinh xắn nhất có thể tìm thấy,\" anh đã nói thế. \"Nếu ả có tắm rửa vào lúc nào đó trong năm nay thì ta sẽ rất mừng. Nếu chưa, hãy tắm rửa cho ả ta. Hãy chắc chắn rằng ngươi nói cho ả biết ta là ai, và cảnh báo ả về *bản chất* của ta.\" Jyck trước đây không phải lúc nào cũng bận tâm làm việc đó. Có một ánh nhìn mà các cô gái thường ánh lên trong mắt khi lần đầu tiên trông thấy vị tiểu vương mà họ được thuê để phục vụ... một ánh nhìn mà Tyrion Lannister không bao giờ muốn phải nhìn thấy thêm lần nào nữa."
+    },
+    {
+      "id": "c066_p0041",
+      "en": "He lifted the candle and looked her over. Bronn had done well enough; she was doe-eyed and slim, with small firm breasts and a smile that was by turns shy, insolent, and wicked. He liked that. “Shall I take my gown off, m’lord?” she asked.",
+      "vi": "Anh nâng ngọn nến lên và ngắm nhìn cô kỹ hơn. Bronn đã làm rất tốt; nàng có đôi mắt nai và vóc dáng mảnh mai, với bộ ngực nhỏ nhắn, săn chắc cùng nụ cười lúc thì e thẹn, khi lại xấc xược và ranh mãnh. Anh thích thế. \"Ta có nên cởi váy ra không, thưa lãnh chúa?\" nàng hỏi."
+    },
+    {
+      "id": "c066_p0042",
+      "en": "“In good time. Are you a maiden, Shae?”",
+      "vi": "\"Từ từ đã. Em có còn trong trắng không, Shae?\""
+    },
+    {
+      "id": "c066_p0043",
+      "en": "“If it please you, m’lord,” she said demurely.",
+      "vi": "\"Nếu ngài muốn vậy, thưa lãnh chúa,\" nàng đáp với vẻ đoan trang."
+    },
+    {
+      "id": "c066_p0044",
+      "en": "“What would please me would be the truth of you, girl.”",
+      "vi": "\"Điều ta muốn là sự thật từ em cơ, cô gái ạ.\""
+    },
+    {
+      "id": "c066_p0045",
+      "en": "“Aye, but that will cost you double.”",
+      "vi": "\"Vâng, nhưng điều đó sẽ tốn gấp đôi đấy ạ.\""
+    },
+    {
+      "id": "c066_p0046",
+      "en": "Tyrion decided they would get along splendidly. “I am a Lannister. Gold I have in plenty, and you’ll find me generous … but I’ll want more from you than what you’ve got between your legs, though I’ll want that too. You’ll share my tent, pour my wine, laugh at my jests, rub the ache from my legs after each day’s ride … and whether I keep you a day or a year, for so long as we are together you will take no other men into your bed.”",
+      "vi": "Tyrion quyết định rằng họ sẽ hòa hợp với nhau một cách tuyệt vời. \"Ta là một Lannister. Vàng thì ta có thừa, và em sẽ thấy ta vô cùng hào phóng... nhưng ta muốn ở em nhiều hơn là những gì em có giữa hai chân, mặc dù ta cũng muốn cả điều đó nữa. Em sẽ chia sẻ lều với ta, rót rượu cho ta, cười trước những câu trò đùa của ta, xoa bóp những cơn đau nhức ở chân ta sau mỗi ngày hành quân... và dù ta giữ em lại một ngày hay một năm, chừng nào chúng ta còn bên nhau, em sẽ không được đưa bất kỳ người đàn ông nào khác lên giường của mình.\""
+    },
+    {
+      "id": "c066_p0047",
+      "en": "“Fair enough.” She reached down to the hem of her thin roughspun gown and pulled it up over her head in one smooth motion, tossing it aside. There was nothing underneath but Shae. “If he don’t put down that candle, m’lord will burn his fingers.”",
+      "vi": "\"Cũng công bằng thôi.\" Nàng với tay túm lấy vạt chiếc váy thô mỏng manh của mình rồi kéo ngược nó qua đầu chỉ trong một động tác mượt mà, vứt xó sang một bên. Bên dưới chẳng có gì ngoài Shae. \"Nếu ngài ấy không đặt ngọn nến đó xuống, thưa lãnh chúa, ngài sẽ bị bỏng ngón tay đấy.\""
+    },
+    {
+      "id": "c066_p0048",
+      "en": "Tyrion put down the candle, took her hand in his, and pulled her gently to him. She bent to kiss him. Her mouth tasted of honey and cloves, and her fingers were deft and practiced as they found the fastenings of his clothes.",
+      "vi": "Tyrion đặt ngọn nến xuống, nắm lấy tay nàng và nhẹ nhàng kéo nàng lại gần. Nàng cúi xuống hôn anh. Miệng nàng có vị mật ong và đinh hương, còn đôi tay thì vô cùng khéo léo, thành thạo khi tìm đến những nút cài trên y phục của anh."
+    },
+    {
+      "id": "c066_p0049",
+      "en": "When he entered her, she welcomed him with whispered endearments and small, shuddering gasps of pleasure. Tyrion suspected her delight was feigned, but she did it so well that it did not matter. *That* much truth he did not crave.",
+      "vi": "Khi anh đi vào người nàng, nàng chào đón anh bằng những lời thì thầm âu yếm và những tiếng thở gấp gáp, run rẩy đầy khoái cảm. Tyrion nghi ngờ sự vui sướng của nàng chỉ là giả tạo, nhưng nàng làm điều đó khéo đến mức chẳng còn quan trọng nữa. Sự thật ở *mức độ đó* thì anh không màng tới."
+    },
+    {
+      "id": "c066_p0050",
+      "en": "He had needed her, Tyrion realized afterward, as she lay quietly in his arms. Her or someone like her. It had been nigh on a year since he’d lain with a woman, since before he had set out for Winterfell in company with his brother and King Robert. He could well die on the morrow or the day after, and if he did, he would sooner go to his grave thinking of Shae than of his lord father, Lysa Arryn, or the Lady Catelyn Stark.",
+      "vi": "Tyrion nhận ra sau đó, khi nàng nằm yên bình trong vòng tay anh, rằng anh đã cần đến nàng. Cần nàng hoặc một người nào đó giống như nàng. Đã gần một năm kể từ lần cuối anh nằm cạnh một người phụ nữ, kể từ trước khi anh lên đường tới thành Winterfell cùng với anh trai mình và Vua Robert. Anh hoàn toàn có thể chết vào ngày mai hoặc ngày kia, và nếu điều đó xảy ra, anh thà ngậm ngùi xuống mồ mà nghĩ về Shae còn hơn là nghĩ về người cha lãnh chúa của mình, Lysa Arryn, hay Phu nhân Catelyn Stark."
+    },
+    {
+      "id": "c066_p0051",
+      "en": "He could feel the softness of her breasts pressed against his arm as she lay beside him. That was a good feeling. A song filled his head. Softly, quietly, he began to whistle.",
+      "vi": "Anh có thể cảm nhận được sự mềm mại từ bộ ngực nàng áp vào cánh tay mình khi nàng nằm cạnh anh. Đó là một cảm giác thật tuyệt. Một khúc ca vang lên trong đầu anh. Nhẹ nhàng, khe khẽ, anh bắt đầu huýt sáo."
+    },
+    {
+      "id": "c066_p0052",
+      "en": "“What’s that, m’lord?” Shae murmured against him.",
+      "vi": "\"Đó là gì vậy, thưa lãnh chúa?\" Shae thì thầm bên ngực anh."
+    },
+    {
+      "id": "c066_p0053",
+      "en": "“Nothing,” he told her. “A song I learned as a boy, that’s all. Go to sleep, sweetling.”",
+      "vi": "\"Không có gì,\" anh bảo nàng. \"Một bài hát ta học được khi còn là một cậu bé, thế thôi. Ngủ đi, cục cưng.\""
+    },
+    {
+      "id": "c066_p0054",
+      "en": "When her eyes were closed and her breathing deep and steady, Tyrion slid out from beneath her, gently, so as not to disturb her sleep. Naked, he crawled outside, stepped over his squire, and walked around behind his tent to make water.",
+      "vi": "Khi đôi mắt nàng đã khép lại và nhịp thở trở nên sâu đều, Tyrion luồn người trườn ra khỏi vòng tay nàng, thật nhẹ nhàng để không làm phiền giấc ngủ của nàng. Trong trạng thái trần trụi, anh bò ra ngoài, bước qua người tên hầu cận, rồi vòng ra phía sau lều để giải quyết nỗi buồn."
+    },
+    {
+      "id": "c066_p0055",
+      "en": "Bronn was seated cross-legged under a chestnut tree, near where they’d tied the horses. He was honing the edge of his sword, wide awake; the sellsword did not seem to sleep like other men. “Where did you find her?” Tyrion asked him as he pissed.",
+      "vi": "Bronn đang ngồi khoanh chân dưới một gốc cây dẻ, gần chỗ họ buộc ngựa. Hắn đang mài lưỡi kiếm, hoàn toàn tỉnh táo; tên lính đánh thuê dường như không ngủ giống những người bình thường. \"Ngươi tìm thấy ả ở đâu thế?\" Tyrion hỏi trong lúc đang đi tiểu."
+    },
+    {
+      "id": "c066_p0056",
+      "en": "“I took her from a knight. The man was loath to give her up, but your name changed his thinking somewhat … that, and my dirk at his throat.”",
+      "vi": "\"Tôi cướp ả từ tay một hiệp sĩ. Gã ta chẳng đời nào muốn buông tay, nhưng danh tính của ngài đã phần nào làm gã thay đổi suy nghĩ... với lại thêm cả con dao găm của tôi kề ngay cổ gã nữa.\""
+    },
+    {
+      "id": "c066_p0057",
+      "en": "“Splendid,” Tyrion said dryly, shaking off the last drops. “I seem to recall saying *find me a whore*, not *make me an enemy.”*",
+      "vi": "\"Tuyệt vời,\" Tyrion đáp một cách khô khan, rũ bỏ những giọt nước cuối cùng. \"Ta nhớ là mình đã bảo *tìm cho ta một ả điếm*, chứ có bảo *gây thù chuốc oán cho ta* đâu.\""
+    },
+    {
+      "id": "c066_p0058",
+      "en": "“The pretty ones were all claimed,” Bronn said. “I’ll be pleased to take her back if you’d prefer a toothless drab.”",
+      "vi": "\"Mấy đứa xinh xắn đều có chủ hết rồi,\" Bronn nói. \"Tôi rất sẵn lòng đưa ả về nếu ngài thích một mụ đầu bù tóc rối móm mém.\""
+    },
+    {
+      "id": "c066_p0059",
+      "en": "Tyrion limped closer to where he sat. “My lord father would call that insolence, and send you to the mines for impertinence.”",
+      "vi": "Tyrion khập khiễng bước lại gần chỗ hắn ngồi. \"Lãnh chúa cha ta mà nghe thấy thế sẽ gọi đó là xấc xược, và đày ngươi xuống mỏ vì tội vô lễ.\""
+    },
+    {
+      "id": "c066_p0060",
+      "en": "“Good for me you’re not your father,” Bronn replied. “I saw one with boils all over her nose. Would you like her?”",
+      "vi": "\"May cho tôi là ngài không phải cha ngài,\" Bronn đáp lại. \"Tôi thấy có một ả mụn nhọt đầy mũi đấy. Ngài có muốn ả ta không?\""
+    },
+    {
+      "id": "c066_p0061",
+      "en": "“What, and break your heart?” Tyrion shot back. “I shall keep Shae. Did you perchance note the *name* of this knight you took her from? I’d rather not have him beside me in the battle.”",
+      "vi": "\"Gì chứ, rồi làm tan nát trái tim ngươi à?\" Tyrion đáp trả. \"Ta sẽ giữ lại Shae. Thế nhỡ ngươi có nhớ *tên* vị hiệp sĩ đã cướp ả về không? Ta thà không có hắn kề bên trong trận chiến.\""
+    },
+    {
+      "id": "c066_p0062",
+      "en": "Bronn rose, cat-quick and cat-graceful, turning his sword in his hand. “You’ll have me beside you in the battle, dwarf.”",
+      "vi": "Bronn đứng dậy, nhanh nhẹn và uyển chuyển như loài mèo, xoay tròn thanh kiếm trong tay. \"Ngài sẽ có tôi kề bên trong trận chiến, gã lùn.\""
+    },
+    {
+      "id": "c066_p0063",
+      "en": "Tyrion nodded. The night air was warm on his bare skin. “See that I survive this battle, and you can name your reward.”",
+      "vi": "Tyrion gật đầu. Gió đêm ấm áp mơn man làn da trần của hắn. \"Hãy đảm bảo rằng ta sống sót qua trận chiến này, và ngươi có thể tự chọn phần thưởng.\""
+    },
+    {
+      "id": "c066_p0064",
+      "en": "Bronn tossed the longsword from his right hand to his left, and tried a cut. “Who’d want to kill the likes of you?”",
+      "vi": "Bronn tung thanh trường kiếm từ tay phải sang tay trái, thử vung một đường. \"Ai lại muốn giết cái dạng như ngài chứ?\""
+    },
+    {
+      "id": "c066_p0065",
+      "en": "“My lord father, for one. He’s put me in the van.”",
+      "vi": "\"Lãnh chúa cha ta là một ví dụ. Ông ấy đã đày ta vào tiên phong.\""
+    },
+    {
+      "id": "c066_p0066",
+      "en": "“I’d do the same. A small man with a big shield. You’ll give the archers fits.”",
+      "vi": "\"Tôi cũng sẽ làm thế. Một gã đàn ông nhỏ con với tấm khiên lớn. Ngài sẽ khiến đám cung thủ phát bực đấy.\""
+    },
+    {
+      "id": "c066_p0067",
+      "en": "“I find you oddly cheering,” Tyrion said. “I must be mad.”",
+      "vi": "\"Ta thấy ngươi thật kỳ lạ khi mang lại chút phấn chấn,\" Tyrion nói. \"Chắc ta điên mất rồi.\""
+    },
+    {
+      "id": "c066_p0068",
+      "en": "Bronn sheathed his sword. “Beyond a doubt.”",
+      "vi": "Bronn đút kiếm vào vỏ. \"Chắc chắn là vậy.\""
+    },
+    {
+      "id": "c066_p0069",
+      "en": "When Tyrion returned to his tent, Shae rolled onto her elbow and murmured sleepily, “I woke and m’lord was gone.”",
+      "vi": "Khi Tyrion trở lại lều, Shae trở người chống cùi chỏ và lẩm bẩm ngái ngủ, \"Em tỉnh dậy mà không thấy quí ngài đâu.\""
+    },
+    {
+      "id": "c066_p0070",
+      "en": "“M’lord is back now.” He slid in beside her.",
+      "vi": "\"Quí ngài đã về đây rồi.\" Hắn luồn vào nằm cạnh nàng."
+    },
+    {
+      "id": "c066_p0071",
+      "en": "Her hand went between his stunted legs, and found him hard. “Yes he is,” she whispered, stroking him.",
+      "vi": "Tay nàng luồn xuống giữa hai chân cọc cạch của hắn, chạm vào nơi đang cương cứng. \"Vâng, ngài đã về,\" nàng thì thầm, mơn trớn hắn."
+    },
+    {
+      "id": "c066_p0072",
+      "en": "He asked her about the man Bronn had taken her from, and she named the minor retainer of an insignificant lordling. “You need not fear his like, m’lord,” the girl said, her fingers busy at his cock. “He is a small man.”",
+      "vi": "Hắn hỏi nàng về gã đàn ông mà Bronn đã bắt nàng đi, và nàng kể tên một kẻ hầu cận nhỏ nhoi của một lãnh chúa tầm thường. \"Ngài không cần phải sợ những kẻ như hắn đâu, quí ngài,\" cô gái nói, những ngón tay bận rộn vuốt ve hạ bộ hắn. \"Hắn chỉ là một gã tiểu tốt.\""
+    },
+    {
+      "id": "c066_p0073",
+      "en": "“And what am I, pray?” Tyrion asked her. “A giant?”",
+      "vi": "\"Thế xin hỏi ta là gì?\" Tyrion hỏi nàng. \"Một người khổng lồ chắc?\""
+    },
+    {
+      "id": "c066_p0074",
+      "en": "“Oh, yes,” she purred, “my giant of Lannister.” She mounted him then, and for a time, she almost made him believe it. Tyrion went to sleep smiling …",
+      "vi": "\"Ồ, vâng,\" nàng rên rỉ, \"người khổng lồ nhà Lannister của em.\" Đoạn nàng trèo lên người hắn, và trong chốc lát, nàng gần như khiến hắn tin là thật. Tyrion chìm vào giấc ngủ với nụ cười trên môi..."
+    },
+    {
+      "id": "c066_p0075",
+      "en": "… and woke in darkness to the blare of trumpets. Shae was shaking him by the shoulder. “M’lord,” she whispered. “Wake up, m’lord. I’m frightened.”",
+      "vi": "...và bừng tỉnh trong bóng tối giữa tiếng kèn lệnh vang dội. Shae đang lay vai hắn. \"Quí ngài,\" nàng thì thầm. \"Dậy đi, quí ngài. Em sợ lắm.\""
+    },
+    {
+      "id": "c066_p0076",
+      "en": "Groggy, he sat up and threw back the blanket. The horns called through the night, wild and urgent, a cry that said *hurry hurry hurry*. He heard shouts, the clatter of spears, the whicker of horses, though nothing yet that spoke to him of fighting. “My lord father’s trumpets,” he said. “Battle assembly. I thought Stark was yet a day’s march away.”",
+      "vi": "Vẫn còn ngái ngủ, hắn ngồi dậy và hất tấm chăn ra. Tiếng tù và vang vọng trong đêm, hoang dại và gấp gáp, một tiếng thét giục giã *nhanh lên nhanh lên nhanh lên*. Hắn nghe thấy những tiếng thét, tiếng khua của giáo mác, tiếng hý của ngựa, dẫu chưa có âm thanh nào báo hiệu giao tranh. \"Tiếng kèn của lãnh chúa cha ta,\" hắn nói. \"Tập hợp chiến đấu. Ta cứ tưởng nhà Stark còn cách một ngày đường cơ chứ.\""
+    },
+    {
+      "id": "c066_p0077",
+      "en": "Shae shook her head, lost. Her eyes were wide and white.",
+      "vi": "Shae lắc đầu, ngơ ngác. Đôi mắt nàng mở lớn, trắng dã."
+    },
+    {
+      "id": "c066_p0078",
+      "en": "Groaning, Tyrion lurched to his feet and pushed his way outside, shouting for his squire. Wisps of pale fog drifted through the night, long white fingers off the river. Men and horses blundered through the predawn chill; saddles were being cinched, wagons loaded, fires extinguished. The trumpets blew again: *hurry hurry hurry*. Knights vaulted onto snorting coursers while men-at-arms buckled their sword belts as they ran. When he found Pod, the boy was snoring softly. Tyrion gave him a sharp poke in the ribs with his toe. “My armor,” he said, “and be quick about it.” Bronn came trotting out of the mists, already armored and ahorse, wearing his battered halfhelm. “Do you know what’s happened?” Tyrion asked him.",
+      "vi": "Rên rỉ, Tyrion lảo đảo đứng dậy và lách mình ra ngoài, lớn tiếng gọi tiểu đồng của mình. Những làn sương mù nhạt nhòa trôi dạt trong đêm, những ngón tay trắng dài buốt giá từ dòng sông. Người và ngựa di chuyển lộn xộn trong cái lạnh trước bình minh; yên ngựa đang được siết chặt, xe thồ được chất đầy, lửa trại bị dập tắt. Tiếng kèn lại thổi: *nhanh lên nhanh lên nhanh lên*. Các hiệp sĩ phóng lên lưng những con chiến mã đang khịt mũi trong lúc binh lính vừa chạy vừa thắt dây lưng kiếm. Khi tìm thấy Pod, cậu nhóc đang ngáy khò khè. Tyrion dùng mũi giày khều nhẹ vào mạn sườn cậu ta. \"Bộ giáp của ta,\" hắn nói, \"và làm cho nhanh vào.\" Bronn phi ngựa từ trong làn sương mù ra, đã mặc giáp đầy đủ và cưỡi ngựa, đội chiếc mũ trụ nửa đầu móp méo. \"Ngươi có biết chuyện gì xảy ra không?\" Tyrion hỏi hắn."
+    },
+    {
+      "id": "c066_p0079",
+      "en": "“The Stark boy stole a march on us,” Bronn said. “He crept down the kingsroad in the night, and now his host is less than a mile north of here, forming up in battle array.”",
+      "vi": "\"Thằng nhãi nhà Stark đã đi trước chúng ta một bước,\" Bronn nói. \"Nó lén lút tiến xuống con đường vua trong đêm, và giờ đạo quân của nó đang cách đây chưa đầy một dặm về phía bắc, dàn trận chuẩn bị chiến đấu.\""
+    },
+    {
+      "id": "c066_p0080",
+      "en": "*Hurry*, the trumpets called, *hurry hurry hurry*.",
+      "vi": "*Nhanh lên*, tiếng kèn giục giã, *nhanh lên nhanh lên nhanh lên*."
+    },
+    {
+      "id": "c066_p0081",
+      "en": "“See that the clansmen are ready to ride.” Tyrion ducked back inside his tent. “Where are my clothes?” he barked at Shae. “There. No, the leather, damn it. Yes. Bring me my boots.”",
+      "vi": "\"Xem lũ người tộc đã sẵn sàng xuất phát chưa.\" Tyrion thụp đầu chui lại vào trong lều. \"Quần áo của ta đâu?\" hắn quát lên với Shae. \"Đấy. Không, đồ da cơ, chết tiệt. Đúng rồi. Mang bốt cho ta.\""
+    },
+    {
+      "id": "c066_p0082",
+      "en": "By the time he was dressed, his squire had laid out his armor, such that it was. Tyrion owned a fine suit of heavy plate, expertly crafted to fit his misshapen body. Alas, it was safe at Casterly Rock, and he was not. He had to make do with oddments assembled from Lord Lefford’s wagons: mail hauberk and coif, a dead knight’s gorget, lobstered greaves and gauntlets and pointed steel boots. Some of it was ornate, some plain; not a bit of it matched, or fit as it should. His breastplate was meant for a bigger man; for his oversize head, they found a huge bucket-shaped greathelm topped with a foot-long triangular spike.",
+      "vi": "Đến lúc mặc xong quần áo, tiểu đồng của hắn đã bày sẵn bộ giáp, dẫu nó chỉ có thế. Tyrion sở hữu một bộ giáp tấm dày dặn, tinh xảo được chế tác riêng để vừa vặn với cơ thể dị dạng của hắn. Khổ nỗi, nó nằm an toàn ở Casterly Rock, còn hắn thì không. Hắn đành phải dùng tạm những món đồ chắp vá gom từ các cỗ xe của Lãnh chúa Lefford: áo xích và mũ trùm bằng xích, tấm đệm cổ của một hiệp sĩ đã bỏ mạng, giáp ống chân có khớp nối, găng tay sắt và bốt sắt mũi nhọn. Có món chạm trổ lộng lẫy, có món đơn giản; chẳng món nào hợp với món nào, cũng chẳng vừa vặn như lẽ ra phải thế. Tấm giáp ngực của hắn vốn dành cho một người to lớn hơn; còn cho cái đầu quá khổ của hắn, họ tìm thấy một chiếc mũ trụ lớn hình thùng có chóp nhọn hình tam giác dài cả thước."
+    },
+    {
+      "id": "c066_p0083",
+      "en": "Shae helped Pod with the buckles and clasps. “If I die, weep for me,” Tyrion told the whore.",
+      "vi": "Shae giúp Pod cài những chiếc khóa và khuy áo. \"Nếu ta chết, hãy khóc thương cho ta,\" Tyrion nói với ả điếm."
+    },
+    {
+      "id": "c066_p0084",
+      "en": "“How will you know? You’ll be dead.”",
+      "vi": "\"Làm sao ngài biết được? Ngài đã chết cơ mà.\""
+    },
+    {
+      "id": "c066_p0085",
+      "en": "“I’ll know.”",
+      "vi": "\"Rồi ta sẽ biết.\""
+    },
+    {
+      "id": "c066_p0086",
+      "en": "“I believe you would.” Shae lowered the greathelm down over his head, and Pod fastened it to his gorget. Tyrion buckled on his belt, heavy with the weight of shortsword and dirk. By then his groom had brought up his mount, a formidable brown courser armored as heavily as he was. He needed help to mount; he felt as though he weighed a thousand stone. Pod handed him up his shield, a massive slab of heavy ironwood banded with steel. Lastly they gave him his battle-axe. Shae stepped back and looked him over. “M’lord looks fearsome.”",
+      "vi": "\"Ta tin là ngài sẽ biết.\" Shae đội chiếc mũ trụ lớn lên đầu hắn, và Pod siết chặt nó vào tấm đệm cổ. Tyrion thắt dây lưng, nặng trĩu sức nặng của đoản kiếm và dao găm. Lúc đó người chăn ngựa đã dắt tới con chiến mã của hắn, một con chiến mã nâu dữ dội được mặc giáp nặng ngang ngửa hắn. Hắn cần người đỡ mới lên được yên; hắn cảm thấy mình nặng đến ngàn cân. Pod đưa cho hắn chiếc khiên, một phiến gỗ thiết mộc dày cộm nẹp thép. Cuối cùng họ đưa cho hắn chiếc rìu chiến. Shae lùi lại và ngắm nghía hắn từ trên xuống dưới. \"Đại nhân trông thật đáng sợ.\""
+    },
+    {
+      "id": "c066_p0087",
+      "en": "“M’lord looks a dwarf in mismatched armor,” Tyrion answered sourly, “but I thank you for the kindness. Podrick, should the battle go against us, see the lady safely home.” He saluted her with his axe, wheeled his horse about, and trotted off. His stomach was a hard knot, so tight it pained him. Behind, his servants hurriedly began to strike his tent. Pale crimson fingers fanned out to the east as the first rays of the sun broke over the horizon. The western sky was a deep purple, speckled with stars. Tyrion wondered whether this was the last sunrise he would ever see … and whether wondering was a mark of cowardice. Did his brother Jaime ever contemplate death before a battle?",
+      "vi": "\"Đại nhân trông như một tên lùn mặc giáp chắp vá,\" Tyrion chua chát đáp, \"nhưng ta cảm ơn lòng tốt của nàng. Podrick, nếu trận chiến bất lợi, hãy đưa phu nhân về nhà an toàn.\" Hắn giơ rìu chào ả, quay đầu ngựa và phi đi. Dạ dày hắn thắt lại thành một cục cứng ngắc, căng đến mức đau nhói. Phía sau, đám gia nhân vội vã bắt đầu hạ lều. Những ngón tay đỏ nhạt tẻ ra phía đông khi những tia nắng đầu tiên phá vỡ đường chân trời. Bầu trời phương tây mang một màu tím thẫm, lấm chấm những vì sao. Tyrion tự hỏi liệu đây có phải là buổi bình minh cuối cùng mà hắn được ngắm nhìn... và việc tự hỏi đó có phải là dấu hiệu của sự hèn nhát hay không. Huynh trưởng Jaime của hắn có bao giờ suy ngẫm về cái chết trước một trận chiến không?"
+    },
+    {
+      "id": "c066_p0088",
+      "en": "A warhorn sounded in the far distance, a deep mournful note that chilled the soul. The clansmen climbed onto their scrawny mountain horses, shouting curses and rude jokes. Several appeared to be drunk. The rising sun was burning off the drifting tendrils of fog as Tyrion led them off. What grass the horses had left was heavy with dew, as if some passing god had scattered a bag of diamonds over the earth. The mountain men fell in behind him, each clan arrayed behind its own leaders.",
+      "vi": "Một tiếng tù và vang lên từ đằng xa, một âm thanh trầm buồn làm lạnh buốt tâm can. Lũ người tộc leo lên những con ngựa núi gầy guộc, miệng gầm rú những lời nguyền rủa và câu đùa cợt thô tục. Vài tên có vẻ đã say. Mặt trời đang lên đang xua tan những dải sương mù lảng vảng khi Tyrion dẫn họ đi. Đám cỏ còn lại trên mặt đất đẫm sương đêm, tựa như có vị thần nào đó vừa rải một túi kim cương xuống mặt đất. Những người dân núi lũ lượt đi theo sau hắn, mỗi bộ tộc xếp hàng sau các thủ lĩnh của mình."
+    },
+    {
+      "id": "c066_p0089",
+      "en": "In the dawn light, the army of Lord Tywin Lannister unfolded like an iron rose, thorns gleaming.",
+      "vi": "Trong ánh sáng ban mai, đạo quân của Lãnh chúa Tywin Lannister bung nở như một đóa hồng thép, với những chiếc gai sáng loáng."
+    },
+    {
+      "id": "c066_p0090",
+      "en": "His uncle would lead the center. Ser Kevan had raised his standards above the kingsroad. Quivers hanging from their belts, the foot archers arrayed themselves into three long lines, to east and west of the road, and stood calmly stringing their bows. Between them, pikemen formed squares; behind were rank on rank of men-at-arms with spear and sword and axe. Three hundred heavy horse surrounded Ser Kevan and the lords bannermen Lefford, Lydden, and Serrett with all their sworn retainers.",
+      "vi": "Bá phụ của hắn sẽ chỉ huy trung quân. Ser Kevan đã giương cao hiệu kỳ của mình phía trên con đường vua. Những ống tên đeo lủng lẳng bên thắt lưng, đám cung thủ bộ binh xếp thành ba hàng dài, ở phía đông và tây con đường, và điềm tĩnh giương cung. Xen kẽ giữa họ là các đội lính giáo lập thành đội hình vuông; phía sau là hàng hàng lớp lớp binh lính với giáo, kiếm và rìu. Ba trăm kỵ binh hạng nặng vây quanh Ser Kevan cùng các chư hầu Lefford, Lydden và Serrett cùng toàn bộ tùy tùng trung thành."
+    },
+    {
+      "id": "c066_p0091",
+      "en": "The right wing was all cavalry, some four thousand men, heavy with the weight of their armor. More than three quarters of the knights were there, massed together like a great steel fist. Ser Addam Marbrand had the command. Tyrion saw his banner unfurl as his standard-bearer shook it out; a burning tree, orange and smoke. Behind him flew Ser Flement’s purple unicorn, the brindled boar of Crakehall, the bantam rooster of Swyft, and more.",
+      "vi": "Cánh phải toàn là kỵ binh, khoảng bốn ngàn người, nặng nề trong lớp giáp sắt. Hơn ba phần tư số hiệp sĩ đều tập trung ở đó, tụ lại như một nắm đấm thép khổng lồ. Ser Addam Marbrand nắm quyền chỉ huy. Tyrion nhìn thấy chiến kỳ của ông ta tung bay khi người cầm cờ giũ mạnh nó ra; hình một cái cây đang cháy, màu cam và khói. Phía sau ông ta bay phấp phới hình con kỳ lân tím của Ser Flement, con lợn rừng vằn của Crakehall, chú gà trống chọi của Swyft, và nhiều hiệu kỳ khác nữa."
+    },
+    {
+      "id": "c066_p0092",
+      "en": "His lord father took his place on the hill where he had slept. Around him, the reserve assembled; a huge force, half mounted and half foot, five thousand strong. Lord Tywin almost always chose to command the reserve; he would take the high ground and watch the battle unfold below him, committing his forces when and where they were needed most.",
+      "vi": "Cha hắn chọn vị trí trên ngọn đồi nơi ông đã ngủ qua đêm. Xung quanh ông, lực lượng dự bị tập hợp; một lực lượng khổng lồ, một nửa kỵ binh một nửa bộ binh, đông tới năm ngàn người. Lãnh chúa Tywin hầu như luôn chọn chỉ huy lực lượng dự bị; ông sẽ chiếm vị trí cao và quan sát trận chiến diễn ra bên dưới, tung lực lượng của mình vào thời điểm và địa điểm cần thiết nhất."
+    },
+    {
+      "id": "c066_p0093",
+      "en": "Even from afar, his lord father was resplendent. Tywin Lannister’s battle armor put his son Jaime’s gilded suit to shame. His greatcloak was sewn from countless layers of cloth-of-gold, so heavy that it barely stirred even when he charged, so large that its drape covered most of his stallion’s hindquarters when he took the saddle. No ordinary clasp would suffice for such a weight, so the greatcloak was held in place by a matched pair of miniature lionesses crouching on his shoulders, as if poised to spring. Their mate, a male with a magnificent mane, reclined atop Lord Tywin’s greathelm, one paw raking the air as he roared. All three lions were wrought in gold, with ruby eyes. His armor was heavy steel plate, enameled in a dark crimson, greaves and gauntlets inlaid with ornate gold scrollwork. His rondels were golden sunbursts, all his fastenings were gilded, and the red steel was burnished to such a high sheen that it shone like fire in the light of the rising sun.",
+      "vi": "Ngay cả từ đằng xa, cha hắn vẫn vô cùng lộng lẫy. Giáp chiến của Tywin Lannister làm cho bộ giáp mạ vàng của Jaime con trai ông trở nên lu mờ hổ thẹn. Áo choàng lớn của ông được may từ vô số lớp vải dệt kim tuyến vàng, nặng đến mức hầu như không lay động ngay cả khi ông xung trận, lớn đến mức tà áo che kín phần lớn bàn chân sau của con tuấn mã khi ông ngồi trên yên. Không một chiếc khuy bình thường nào đủ sức chịu đựng sức nặng ấy, thế nên chiếc áo choàng lớn được giữ cố định bằng một cặp sư tử cái thu nhỏ cúi rạp trên đôi vai ông, tựa như chực chờmmồi. Bạn đời của chúng, một con đực với chiếc bờm lộng lẫy, nằm dài trên đỉnh mũ trụ lớn của Lãnh chúa Tywin, một chân cào cào vào hư không như thể đang gầm lên. Cả ba con sư tử đều được đúc bằng vàng, với đôi mắt bằng hồng ngọc. Giáp của ông là những tấm thép nặng, tráng men đỏ sẫm, ống chân và găng tay chạm khắc hoa văn vàng tinh xảo. Các tấm khiên che khớp khuỷu tay và đầu gối của ông là những vầng thái dương bằng vàng, mọi mối nối đều được mạ vàng, và lớp thép đỏ được đánh bóng sáng loáng đến mức tỏa sáng rực rỡ như ngọn lửa dưới ánh bình minh."
+    },
+    {
+      "id": "c066_p0094",
+      "en": "Tyrion could hear the rumble of the foemen’s drums now. He remembered Robb Stark as he had last seen him, in his father’s high seat in the Great Hall of Winterfell, a sword naked and shining in his hands. He remembered how the direwolves had come at him out of the shadows, and suddenly he could see them again, snarling and snapping, teeth bared in his face. Would the boy bring his wolves to war with him? The thought made him uneasy.",
+      "vi": "Tyrion lúc này đã có thể nghe thấy tiếng trống trận của quân địch rền vang. Hắn nhớ lại Robb Stark lần cuối cùng hắn nhìn thấy cậu ta, trên ngai cao của cha trong Đại sảnh Winterfell, một thanh kiếm trần sáng loáng trong tay. Hắn nhớ những con sói tuyết đã xông tới chỗ hắn từ trong bóng tối như thế nào, và bất chợt hắn lại nhìn thấy chúng, gầm gừ và ngoạm mồi, nhe nanh ngay trước mặt hắn. Liệu thằng nhãi đó có mang theo lũ sói ra trận cùng không? Ý nghĩ đó khiến hắn thấy bất an."
+    },
+    {
+      "id": "c066_p0095",
+      "en": "The northerners would be exhausted after their long sleepless march. Tyrion wondered what the boy had been thinking. Did he think to take them unawares while they slept? Small chance of that; whatever else might be said of him, Tywin Lannister was no man’s fool.",
+      "vi": "Lũ người phương Bắc chắc hẳn đã kiệt sức sau cuộc hành quân dài không được chợp mắt. Tyrion tự hỏi thằng nhãi đang nghĩ gì. Nó có nghĩ sẽ đánh úp họ trong lúc đang ngủ không? Khả năng đó thật nhỏ nhoi; dù người ta có nói gì về ông đi nữa, Tywin Lannister không bao giờ là kẻ ngốc."
+    },
+    {
+      "id": "c066_p0096",
+      "en": "The van was massing on the left. He saw the standard first, three black dogs on a yellow field. Ser Gregor sat beneath it, mounted on the biggest horse Tyrion had ever seen. Bronn took one look at him and grinned. “Always follow a big man into battle.”",
+      "vi": "Tiên phong đang tập hợp bên cánh trái. Hắn nhìn thấy chiến kỳ trước tiên, ba con chó đen trên nền vàng. Ser Gregor ngồi bên dưới đó, cưỡi trên con ngựa to lớn nhất mà Tyrion từng thấy. Bronn liếc nhìn một cái rồi nhếch mép cười. \"Hãy luôn đi theo một kẻ to con ra trận.\""
+    },
+    {
+      "id": "c066_p0097",
+      "en": "Tyrion threw him a hard look. “And why is that?”",
+      "vi": "Tyrion ném cho hắn một cái nhìn sắc bén. \"Và tại sao lại thế?\""
+    },
+    {
+      "id": "c066_p0098",
+      "en": "“They make such splendid targets. That one, he’ll draw the eyes of every bowman on the field.”",
+      "vi": "\"Họ tạo ra những tấm bia tuyệt vời làm sao. Tên kia kìa, hắn sẽ thu hút ánh mắt của mọi tên cung thủ trên chiến trường.\""
+    },
+    {
+      "id": "c066_p0099",
+      "en": "Laughing, Tyrion regarded the Mountain with fresh eyes. “I confess, I had not considered it in that light.”",
+      "vi": "Cười lớn, Tyrion nhìn nhận Núi Lớn bằng một con mắt mới. \"Ta thú nhận, ta đã không nghĩ đến điều đó theo hướng này.\""
+    },
+    {
+      "id": "c066_p0100",
+      "en": "Clegane had no splendor about him; his armor was steel plate, dull grey, scarred by hard use and showing neither sigil nor ornament. He was pointing men into position with his blade, a two-handed greatsword that Ser Gregor waved about with one hand as a lesser man might wave a dagger. “Any man runs, I’ll cut him down myself,” he was roaring when he caught sight of Tyrion. “Imp! Take the left. Hold the river. If you can.”",
+      "vi": "Clegane chẳng có chút vẻ lộng lẫy nào; giáp của hắn là thép tấm, xám xịt, chi chít vết sẹo do chiến trận và chẳng mang huy hiệu hay vật trang trí nào. Hắn đang dùng gươm chỉ chỏ binh lính vào vị trí, một thanh đại kiếm hai tay mà Ser Gregor vung vẩy bằng một tay hệt như một kẻ bình thường vung đoản kiếm. \"Bất kỳ tên nào đào ngũ, chính tay ta sẽ chém chết,\" hắn đang gầm lên khi bắt gặp Tyrion. \"Thằng lùn! Lấy cánh trái. Giữ lấy dòng sông. Nếu ngươi làm được.\""
+    },
+    {
+      "id": "c066_p0101",
+      "en": "The left of the left. To turn their flank, the Starks would need horses that could run on water. Tyrion led his men toward the riverbank. “Look,” he shouted, pointing with his axe. “The river.” A blanket of pale mist still clung to the surface of the water, the murky green current swirling past underneath. The shallows were muddy and choked with reeds. “That river is ours. Whatever happens, keep close to the water. Never lose sight of it. Let no enemy come between us and our river. If they dirty our waters, hack off their cocks and feed them to the fishes.”",
+      "vi": "Cánh của cánh trái. Để đánh úp sườn họ, nhà Stark sẽ cần những con ngựa biết chạy trên mặt nước. Tyrion dẫn dắt thuộc hạ tiến về phía bờ sông. \"Nhìn kìa,\" hắn hét lớn, dùng rìu chỉ về phía trước. \"Sông kìa.\" Một lớp sương mù nhạt màu vẫn bám lấy mặt nước, dòng nước xanh đục ngầu cuồn cuộn trôi qua bên dưới. Vùng nước nông lầy lội và nghẹt thở vì sậy. \"Dòng sông đó là của chúng ta. Dù có chuyện gì xảy ra, hãy bám sát mép nước. Đừng bao giờ để mất dấu nó. Đừng để bất kỳ kẻ thù nào lọt vào giữa chúng ta và dòng sông. Nếu chúng làm vấy bẩn dòng nước của ta, hãy chặt đứt cuống họng chúng và đem cho cá ăn.\""
+    },
+    {
+      "id": "c066_p0102",
+      "en": "Shagga had an axe in either hand. He smashed them together and made them ring. *“Halfman!”* he shouted. Other Stone Crows picked up the cry, and the Black Ears and Moon Brothers as well. The Burned Men did not shout, but they rattled their swords and spears. *“Halfman! Halfman! Halfman!”*",
+      "vi": "Shagga cầm hai cây rìu trên tay. Hắn đập chúng vào nhau kêu leng keng. *“Thằng lùn!”* hắn gầm lên. Những người thuộc bộ tộc Quạ Đá (Stone Crows) liền hò theo, rồi cả tộc Tai Đen (Black Ears) và Trăng Khuyết (Moon Brothers) cũng hưởng ứng. Tộc Đốt Xác (Burned Men) không hô hào, nhưng họ khua gươm giáo lách cách. *“Thằng lùn! Thằng lùn! Thằng lùn!”*"
+    },
+    {
+      "id": "c066_p0103",
+      "en": "Tyrion turned his courser in a circle to look over the field. The ground was rolling and uneven here; soft and muddy near the river, rising in a gentle slope toward the kingsroad, stony and broken beyond it, to the east. A few trees spotted the hillsides, but most of the land had been cleared and planted. His heart pounded in his chest in time to the drums, and under his layers of leather and steel his brow was cold with sweat. He watched Ser Gregor as the Mountain rode up and down the line, shouting and gesticulating. This wing too was all cavalry, but where the right was a mailed fist of knights and heavy lancers, the vanguard was made up of the sweepings of the west: mounted archers in leather jerkins, a swarming mass of undisciplined freeriders and sellswords, fieldhands on plow horses armed with scythes and their fathers’ rusted swords, half-trained boys from the stews of Lannisport … and Tyrion and his mountain clansmen.",
+      "vi": "Tyrion thúc con chiến mã quay một vòng để quan sát chiến trường. Mặt đất ở đây lồi lõm và không bằng phẳng; mềm nhão và lầy lội gần sông, thoai thoải dốc lên phía con đường hoàng gia, rồi đá sỏi lởm chởm ở phía bên kia, về hướng đông. Vài khóm cây chấm phá trên sườn đồi, nhưng phần lớn đất đai đã được phát quang và cày xới. Trái tim hắn đập thình thịch trong lồng ngực theo nhịp trống, và bên dưới các lớp giáp da lẫn thép, trán hắn lạnh toát mồ hôi. Hắn dõi theo Ser Gregor khi vị Núi Lớn cưỡi ngựa đi dọc chiến tuyến, vừa la hét vừa ra ra hiệu. Cánh quân này cũng toàn kỵ binh, nhưng nếu bên cánh phải là một bọc thép gồm các hiệp sĩ và kỵ sĩ thương nặng, thì đội tiên phong lại toàn là những thành phần cặn bã của phương tây: cung thủ cưỡi ngựa mặc áo da, một đám đông hỗn tạp gồm những kẻ tự do và lính đánh thuê vô kỷ luật, tá điền cưỡi ngựa cày mang theo liềm và gươm rỉ sét của cha họ, những thiếu niên chưa ráo máu đầu từ các khu ổ chuột của Lannisport… cùng với Tyrion và đám tộc nhân miền núi của hắn."
+    },
+    {
+      "id": "c066_p0104",
+      "en": "“Crow food,” Bronn muttered beside him, giving voice to what Tyrion had left unsaid. He could only nod. Had his lord father taken leave of his senses? No pikes, too few bowmen, a bare handful of knights, the ill-armed and unarmored, commanded by an unthinking brute who led with his rage … how could his father expect this travesty of a battle to hold his left?",
+      "vi": "\"Thức ăn cho quạ,\" Bronn lầm bầm bên cạnh hắn, thay lời cho những gì Tyrion chưa nói ra. Hắn chỉ có thể gật đầu. Lãnh phụ kính yêu của hắn có mất trí không thế? Không giáo dài, quá ít cung thủ, chỉ có vỏn vẹn vài hiệp sĩ, binh lính kém trang bị và không giáp trụ, lại do một tên vũ phu vô mưu dẫn dắt bằng cơn thịnh nộ… làm sao cha hắn có thể kỳ vọng cái trò hề trận mạc này giữ vững được cánh trái?"
+    },
+    {
+      "id": "c066_p0105",
+      "en": "He had no time to think about it. The drums were so near that the beat crept under his skin and set his hands to twitching. Bronn drew his longsword, and suddenly the enemy was there before them, boiling over the tops of the hills, advancing with measured tread behind a wall of shields and pikes.",
+      "vi": "Hắn không có thời gian để suy nghĩ về điều đó. Tiếng trống gần đến mức nhịp đập luồn lách dưới da hắn và khiến tay hắn co giật. Bronn rút thanh trường kiếm, và đột nhiên kẻ thù đã xuất hiện trước mặt, tràn qua những đỉnh đồi, tiến lên với những bước đều đặn đằng sau một bức tường khiên và giáo dài."
+    },
+    {
+      "id": "c066_p0106",
+      "en": "*Gods be damned, look at them all*, Tyrion thought, though he knew his father had more men on the field. Their captains led them on armored warhorses, standard-bearers riding alongside with their banners. He glimpsed the bull moose of the Hornwoods, the Karstark sunburst, Lord Cerwyn’s battle-axe, and the mailed fist of the Glovers … *and* the twin towers of Frey, blue on grey. So much for his father’s certainty that Lord Walder would not bestir himself. The white of House Stark was seen everywhere, the grey direwolves seeming to run and leap as the banners swirled and streamed from the high staffs. *Where is the boy?* Tyrion wondered.",
+      "vi": "*Nguyền rủa các vị thần, hãy nhìn tất cả bọn chúng kìa*, Tyrion nghĩ, dù hắn biết cha mình có nhiều quân trên chiến trường hơn. Các chỉ huy của họ dẫn đầu trên những chiến mã bọc giáp, người mang cờ cưỡi song song với những lá kỳ hiệu bay phấp phới. Hắn thoáng thấy con nai sừng tấm của nhà Hornwoods, mặt trời bùng nổ của nhà Karstark, chiến rìu của Lãnh chúa Cerwyn, và nắm đấm bọc giáp của nhà Glovers… *cùng với* hai tòa tháp đôi của nhà Frey, màu xanh trên nền xám. Thế là đủ cho sự chắc chắn của cha hắn rằng Lãnh chúa Walder sẽ không nhúng tay vào. Sắc trắng của gia tộc Stark xuất hiện ở khắp mọi nơi, những con sói tuyết xám như đang chạy và nhảy nhót khi các lá cờ uốn lượn và tung bay từ những cột cờ cao. *Thằng nhóc ấy đâu rồi?* Tyrion tự hỏi."
+    },
+    {
+      "id": "c066_p0107",
+      "en": "A warhorn blew. *Haroooooooooooooooooooooooo*, it cried, its voice as long and low and chilling as a cold wind from the north. The Lannister trumpets answered, *da-DA da-DA da-DAAAAAAAAA*, brazen and defiant, yet it seemed to Tyrion that they sounded somehow smaller, more anxious. He could feel a fluttering in his bowels, a queasy liquid feeling; he hoped he was not going to die sick.",
+      "vi": "Một tù và chiến trận cất lên. *Haroooooooooooooooooooooooo*, nó gầm vang, âm thanh dài, trầm và lạnh lẽo thấu xương như một cơn gió lạnh từ phương bắc. Kèn lệnh của nhà Lannister đáp lại, *da-DA da-DA da-DAAAAAAAAA*, đanh thép và thách thức, thế nhưng Tyrion cảm thấy chúng có vẻ nhỏ bé hơn, lo âu hơn. Hắn có thể cảm thấy một sự cồn cào trong ruột gan, một cảm giác lỏng lẻo buồn nôn; hắn hy vọng mình sẽ không chết trong sự ghê tởm."
+    },
+    {
+      "id": "c066_p0108",
+      "en": "As the horns died away, a hissing filled the air; a vast flight of arrows arched up from his right, where the archers stood flanking the road. The northerners broke into a run, shouting as they came, but the Lannister arrows fell on them like hail, hundreds of arrows, thousands, and shouts turned to screams as men stumbled and went down. By then a second flight was in the air, and the archers were fitting a third arrow to their bowstrings.",
+      "vi": "Khi tiếng tù và vừa dứt, một tiếng rít xé gió bao trùm không gian; một làn mưa tên dày đặc vẽ nên những cung đường cong vút bay lên từ phía bên phải hắn, nơi các cung thủ đứng dàn trận hai bên đường. Đội quân miền bắc bật chạy, vừa hò hét vừa lao tới, nhưng những mũi tên của nhà Lannister giáng xuống họ như mưa đá, hàng trăm mũi tên, hàng ngàn mũi tên, và tiếng hò hét biến thành những tiếng thét thảm thiết khi binh lính vấp ngã và ngã gục. Đúng lúc ấy, loạt tên thứ hai đã bay lên trời, và các cung thủ đang lắp mũi tên thứ ba vào dây cung của họ."
+    },
+    {
+      "id": "c066_p0109",
+      "en": "The trumpets blared again, *da-DAAA da-DAAA da-DA da-DA da-DAAAAAAA*. Ser Gregor waved his huge sword and bellowed a command, and a thousand other voices screamed back at him. Tyrion put his spurs to his horse and added one more voice to the cacophony, and the van surged forward. “The river!” he shouted at his clansmen as they rode. “Remember, hew to the river.” He was still leading when they broke a canter, until Chella gave a bloodcurdling shriek and galloped past him, and Shagga howled and followed. The clansmen charged after them, leaving Tyrion in their dust.",
+      "vi": "Kèn lệnh lại vang lên, *da-DAAA da-DAAA da-DA da-DA da-DAAAAAAA*. Ser Gregor vung thanh gươm khổng lồ và gầm lên một mệnh lệnh, và hàng ngàn tiếng hét khác gầm đáp lại hắn. Tyrion thúc cựa vào con ngựa và bồi thêm một tiếng hét vào mớ hỗn độn ấy, và đội tiên phong lao vụt về phía trước. \"Dòng sông!\" hắn hét vào mặt đám tộc nhân khi họ phi mã. \"Hãy nhớ, bám chặt lấy dòng sông.\" Hắn vẫn đang dẫn đầu khi họ bắt đầu tung vó chuyển sang nước kiệu, cho đến khi Chella thét lên một tiếng rợn tóc gáy và phi ngựa vượt qua hắn, còn Shagga hú lên rồi bám theo sau. Bọn tộc nhân ào ạt xông theo họ, bỏ mặc Tyrion trong lớp bụi mù mịt."
+    },
+    {
+      "id": "c066_p0110",
+      "en": "A crescent of enemy spearmen had formed ahead, a double hedgehog bristling with steel, waiting behind tall oaken shields marked with the sunburst of Karstark. Gregor Clegane was the first to reach them, leading a wedge of armored veterans. Half the horses shied at the last second, breaking their charge before the row of spears. The others died, sharp steel points ripping through their chests. Tyrion saw a dozen men go down. The Mountain’s stallion reared, lashing out with iron-shod hooves as a barbed spearhead raked across his neck. Maddened, the beast lunged into the ranks. Spears thrust at him from every side, but the shield wall broke beneath his weight. The northerners stumbled away from the animal’s death throes. As his horse fell, snorting blood and biting with his last red breath, the Mountain rose untouched, laying about him with his two-handed greatsword.",
+      "vi": "Một hàng giáo binh địch hình lưỡi liềm đã được dựng lên phía trước, một khối nhím kép tua tủa thép sắc, đang chờ đợi sau những chiếc khiên gỗ sồi cao in hình mặt trời bùng nổ của nhà Karstark. Gregor Clegane là kẻ đầu tiên tiếp cận họ, dẫn đầu một mũi nhọn gồm các cựu binh bọc giáp. Nửa số ngựa chùng chân vào phút cuối, phá vỡ đà xung phong trước hàng giáo nhọn. Những con khác ngã gục, mũi giáo sắc lợn xé toạc lồng ngực chúng. Tyrion chứng kiến hàng chục binh sĩ ngã xuống. Con chiến mã của Núi Lớn chồm lên, tung những cú đá mang móng sắt khi một mũi giáo ngạnh cào rách cổ nó. Phát điên, con mãnh thú lao thẳng vào hàng ngũ. Giáo đâm vào nó từ mọi phía, nhưng bức tường khiên đã vỡ vụn dưới sức nặng của nó. Quân miền bắc lảo đảo tránh xa cơn giãy chết của con vật. Khi con ngựa của hắn ngã xuống, khò khè khạc máu và cắn xé bằng hơi thở cuối cùng đẫm máu, Núi Lớn đứng dậy không một vết xước, vung vẩy thanh đại kiếm hai tay chém giết tứ phía."
+    },
+    {
+      "id": "c066_p0111",
+      "en": "Shagga went bursting through the gap before the shields could close, other Stone Crows hard behind him. Tyrion shouted, “Burned Men! Moon Brothers! After me!” but most of them were *ahead* of him. He glimpsed Timett son of Timett vault free as his mount died under him in full stride, saw a Moon Brother impaled on a Karstark spear, watched Conn’s horse shatter a man’s ribs with a kick. A flight of arrows descended on them; where they came from he could not say, but they fell on Stark and Lannister alike, rattling off armor or finding flesh. Tyrion lifted his shield and hid beneath it.",
+      "vi": "Shagga phá tan khoảng trống trước khi các tấm khiên kịp khép lại, theo sát phía sau là những người tộc Quạ Đá. Tyrion hét lớn, \"Tộc Đốt Xác! Tộc Trăng Khuyết! Theo ta!\" nhưng hầu hết bọn họ đều đang chạy *trước* hắn. Hắn thoáng thấy Timett con của Timett phóng người nhảy thoát khi con chiến mã dưới thân chết gục ở tốc độ phi nước đại, thấy một kẻ thuộc tộc Trăng Khuyết bị ngọn giáo Karstark đâm thủng người, chứng kiến con ngựa của Conn đạp gãy xương sườn một kẻ địch bằng một cú đá. Một làn mưa tên dội xuống họ; chúng từ đâu tới thì hắn không rõ, nhưng chúng rơi xuống cả quân Stark lẫn Lannister, đập lanh lảnh vào giáp trụ hoặc cắm vào da thịt. Tyrion nâng khiên lên và nép mình bên dưới."
+    },
+    {
+      "id": "c066_p0112",
+      "en": "The hedgehog was crumbling, the northerners reeling back under the impact of the mounted assault. Tyrion saw Shagga catch a spearman full in the chest as the fool came on at a run, saw his axe shear through mail and leather and muscle and lungs. The man was dead on his feet, the axehead lodged in his breast, yet Shagga rode on, cleaving a shield in two with his left-hand battle-axe while the corpse was bouncing and stumbling bonelessly along on his right. Finally the dead man slid off. Shagga smashed the two axes together and roared.",
+      "vi": "Đội hình nhím đang tan rã, quân miền bắc lảo đảo lùi lại dưới sức tấn công của kỵ binh. Tyrion thấy Shagga tóm gọn một tên lính giáo ngay giữa ngực khi tên ngốc đó lao tới, chứng kiến rìu của hắn chém xuyên qua áo giáp, áo da, cơ bắp và phổi. Gã đó đã chết đứng, lưỡi rìu ngập sâu trong lồng ngực, thế nhưng Shagga vẫn phi ngựa lao đi, chẻ đôi một chiếc khiên bằng chiếc rìu chiến tay trái trong khi cái xác vẫn đang nảy lên và lảo đảo không xương bên tay phải hắn. Cuối cùng cái xác cũng trượt rơi xuống. Shagga đập hai cây rìu vào nhau và gầm lên."
+    },
+    {
+      "id": "c066_p0113",
+      "en": "By then the enemy was on him, and Tyrion’s battle shrunk to the few feet of ground around his horse. A man-at-arms thrust at his chest and his axe lashed out, knocking the spear aside. The man danced back for another try, but Tyrion spurred his horse and rode right over him. Bronn was surrounded by three foes, but he lopped the head off the first spear that came at him, and raked his blade across a second man’s face on his backslash.",
+      "vi": "Đến lúc đó kẻ thù đã áp sát hắn, và trận chiến của Tyrion thu hẹp lại trong vài thước đất quanh con ngựa của mình. Một tên lính bộ đâm thẳng vào ngực hắn và chiếc rìu của hắn quật ra, hất văng ngọn giáo sang một bên. Gã đó lùi nhảy lại để thử lần nữa, nhưng Tyrion thúc ngựa chồm lên và chà đạp thẳng qua người hắn. Bronn đang bị ba kẻ thù vây quanh, nhưng hắn đã chém đứt đầu ngọn giáo đầu tiên lao vào mình, và quật lưỡi kiếm rạch thẳng qua mặt tên thứ hai trong một đường kiếm đánh ngược."
+    },
+    {
+      "id": "c066_p0114",
+      "en": "A thrown spear came hurtling at Tyrion from the left and lodged in his shield with a woody *chunk*. He wheeled and raced after the thrower, but the man raised his own shield over his head. Tyrion circled around him, raining axe blows down on the wood. Chips of oak went flying, until the northerner lost his feet and slipped, falling flat on his back with his shield on top of him. He was below the reach of Tyrion’s axe and it was too much bother to dismount, so he left him there and rode after another man, taking him from behind with a sweeping downcut that sent a jolt of impact up his arm. That won him a moment’s respite. Reining up, he looked for the river. There it was, off to the right. Somehow he had gotten turned around.",
+      "vi": "Một cây giáo phóng tới lao vun vút về phía Tyrion từ bên trái và cắm phập vào khiên hắn với một tiếng *cộp* khô khốc. Hắn quay đầu ngựa đuổi theo kẻ ném giáo, nhưng gã đó đã giơ chiếc khiên của chính mình lên đầu. Tyrion lượn vòng quanh hắn, trút mưa rìu xuống tấm khiên gỗ. Những mảnh gỗ sồi văng tung tóe, cho đến khi tên người miền bắc mất thảng thốt và trượt chân, ngã ngửa ra sau với chiếc khiên đè lên người. Gã nằm ngoài tầm với của chiếc rìu và việc xuống ngựa quá phiền toái, thế nên hắn mặc kệ gã ở đó và phi ngựa đuổi theo một kẻ khác, đánh úp từ phía sau bằng một đường chém quét từ trên xuống khiến cánh tay hắn chấn động mạnh. Điều đó mang lại cho hắn chút thời gian nghỉ ngơi ngắn ngủi. Dừng ngựa lại, hắn tìm kiếm dòng sông. Nó ở đằng kia, lệch về bên phải. Bằng cách nào đó hắn đã bị xoay hướng."
+    },
+    {
+      "id": "c066_p0115",
+      "en": "A Burned Man rode past, slumped against his horse. A spear had entered his belly and come out through his back. He was past any help, but when Tyrion saw one of the northerners run up and make a grab for his reins, he charged.",
+      "vi": "Một thành viên tộc Đốt Xác cưỡi ngựa lướt qua, cơ thể gục xuống thành ngựa. Một ngọn giáo đã đâm thủng bụng và trổ ra sau lưng hắn ta. Anh ta đã quá muộn để cứu chữa, nhưng khi Tyrion thấy một tên lính miền bắc chạy tới tóm lấy dây cương của người đó, hắn liền lao lên xung phong."
+    },
+    {
+      "id": "c066_p0116",
+      "en": "His quarry met him sword in hand. He was tall and spare, wearing a long chainmail hauberk and gauntlets of lobstered steel, but he’d lost his helm and blood ran down into his eyes from a gash across his forehead. Tyrion aimed a swipe at his face, but the tall man slammed it aside. “Dwarf,” he screamed. “Die.” He turned in a circle as Tyrion rode around him, hacking at his head and shoulders. Steel rang on steel, and Tyrion soon realized that the tall man was quicker and stronger than he was. Where in the seven hells was Bronn? “Die,” the man grunted, chopping at him savagely. Tyrion barely got his shield up in time, and the wood seemed to explode inward under the force of the blow. The shattered pieces fell away from his arm. *“Die!”* the swordsman bellowed, shoving in close and whanging Tyrion across the temple so hard his head rang. The blade made a hideous scraping sound as he drew it back over the steel. The tall man grinned … until Tyrion’s destrier bit, quick as a snake, laying his cheek bare to the bone. Then he screamed. Tyrion buried his axe in his head. *“You* die,” he told him, and he did.",
+      "vi": "Kẻ địch đối đầu với hắn tay lăm lăm gươm. Gã cao gầy, mặc chiếc áo xích giáp dài và găng tay bằng những mảnh thép khớp nối, nhưng gã đã mất mũ giáp và máu từ vết rách trên trán đang chảy ròng ròng vào mắt. Tyrion nhắm một nhát vào mặt gã, nhưng gã cao kều đã hất văng đi. \"Thằng lùn,\" gã thét lên. \"Chết đi.\" Gã quay tròn vòng tròn khi Tyrion cưỡi ngựa bao quanh, vung gươm chém vào đầu và vai hắn. Thép va vào thép leng keng, và Tyrion sớm nhận ra gã cao kều này nhanh nhẹn và mạnh mẽ hơn hắn. Bảy địa ngục, Bronn đang ở xó xỉnh nào chứ? \"Chết đi,\" gã càu nhàu, chém xuống tàn độc. Tyrion vừa kịp giơ khiên lên che đỡ, và tấm khiên gỗ như nổ tung vào trong dưới sức mạnh của cú đánh. Những mảnh vỡ bắn tung ra khỏi cánh tay hắn. *“Chết đi!”* tên kiếm sĩ gầm lên, áp sát và đánh mạnh vào thái dương Tyrion khiến đầu hắn ù đi. Lưỡi kiếm tạo ra một âm thanh cạo rít kinh hoàng khi gã rút nó về qua lớp thép. Gã cao kều nhe răng cười… cho đến khi con chiến mã của Tyrion cắn một cú nhanh như chớp, lột toét má gã đến tận xương. Lúc này gã mới thét lên. Tyrion cắm ngập rìu vào đầu gã. *“Chính ngươi* phải chết,” hắn bảo gã, và gã đã chết thật."
+    },
+    {
+      "id": "c066_p0117",
+      "en": "As he wrenched the blade free, he heard a shout. *“Eddard!”* a voice rang out. *“For Eddard and Winterfell!”* The knight came thundering down on him, swinging the spiked ball of a morningstar around his head. Their warhorses slammed together before Tyrion could so much as open his mouth to shout for Bronn. His right elbow exploded with pain as the spikes punched through the thin metal around the joint. His axe was gone, as fast as that. He clawed for his sword, but the morningstar was circling again, coming at his face. A sickening *crunch*, and he was falling. He did not recall hitting the ground, but when he looked up there was only sky above him. He rolled onto his side and tried to find his feet, but pain shuddered through him and the world throbbed. The knight who had felled him drew up above him. “Tyrion the Imp,” he boomed down. “You are mine. Do you yield, Lannister?”",
+      "vi": "Khi hắn dùng sức giật lưỡi rìu ra, hắn nghe thấy một tiếng thét. *“Eddard!”* một giọng nói vang lên. *“Vì Eddard và Winterfell!”* Tên hiệp sĩ phóng ngựa lao sầm tới chỗ hắn, vung quả cầu gai của cây chùy chiến quanh đầu. Con chiến mã của họ đâm sầm vào nhau trước khi Tyrion kịp há miệng gọi Bronn. Khuỷu tay phải của hắn đau điếng khi những chiếc gai đâm xuyên qua lớp kim loại mỏng quanh khớp xương. Chiếc rìu đã biến mất, nhanh đến mức khó tin. hắn với lấy kiếm, nhưng cây chùy chiến lại đang vòng tới, nhắm thẳng vào mặt hắn. Một tiếng *rắc* ghê rợn vang lên, và hắn ngã xuống. hắn không nhớ mình đã chạm đất ra sao, nhưng khi ngước nhìn lên, trước mắt hắn chỉ còn bầu trời. hắn lật người sang một bên và cố đứng dậy, nhưng cơn đau chạy dọc qua người hắn và thế giới như đang chao đảo. Tên hiệp sĩ vừa đánh gục hắn dừng ngựa đứng sững phía trên. \"Tyrion Thằng lùn,\" hắn cất giọng vang vọng từ trên cao xuống. \"Ngươi là chiến lợi phẩm của ta. Ngươi có đầu hàng không, nhà Lannister?\""
+    },
+    {
+      "id": "c066_p0118",
+      "en": "*Yes*, Tyrion thought, but the word caught in his throat. He made a croaking sound and fought his way to his knees, fumbling for a weapon. His sword, his dirk, anything …",
+      "vi": "*Có*, Tyrion nghĩ, nhưng từ đó nghẹn lại trong cổ họng. hắn phát ra tiếng khò khè và cố lê gối đứng dậy, quờ quạng tìm vũ khí. Kiếm của hắn, dao găm của hắn, bất cứ thứ gì cũng được..."
+    },
+    {
+      "id": "c066_p0119",
+      "en": "“Do you yield?” The knight loomed overhead on his armored warhorse. Man and horse both seemed immense. The spiked ball swung in a lazy circle. Tyrion’s hands were numb, his vision blurred, his scabbard empty. “Yield or die,” the knight declared, his flail whirling faster and faster.",
+      "vi": "\"Ngươi có đầu hàng không?\" Tên hiệp sĩ lừng lững trên lưng con chiến mã bọc giáp. Cả người lẫn ngựa trông đều khổng lồ. Quả cầu gai xoay tròn lững lờ. Tay Tyrion tê dại, tầm nhìn mờ mịt, vỏ kiếm trống không. \"Đầu hàng hoặc là chết,\" tên hiệp sĩ tuyên bố, chiếc chùy xích của hắn xoay tít ngày một nhanh hơn."
+    },
+    {
+      "id": "c066_p0120",
+      "en": "Tyrion lurched to his feet, driving his head into the horse’s belly. The animal gave a hideous scream and reared. It tried to twist away from the agony, a shower of blood and viscera poured down over Tyrion’s face, and the horse fell like an avalanche. The next he knew, his visor was packed with mud and something was crushing his foot. He wriggled free, his throat so tight he could scarce talk. “… yield …” he managed to croak faintly.",
+      "vi": "Tyrion loạng choạng đứng vùng dậy, đâm thẳng đầu mình vào bụng ngựa. Con vật rú lên thảm thiết rồi chồm đứng lên. Nó cố xoắn người tránh cơn đau đớn tột cùng, một dòng máu và nội tạng phun xối xả lên mặt Tyrion, và con ngựa đổ sập xuống như lở núi. Ngay khoảnh khắc tiếp theo, khe nhìn trên mũ giáp của hắn đầy bùn đất và thứ gì đó đang nghiền nát bàn chân hắn. hắn oằn mình vùng thoát, cổ họng nghẹn đắng đến mức khó lòng cất nên lời. “… đầu hàng…” hắn cố gắng thốt lên yếu ớt."
+    },
+    {
+      "id": "c066_p0121",
+      "en": "“Yes,” a voice moaned, thick with pain.",
+      "vi": "\"Phải,\" một giọng nói rên rỉ, đặc quánh vì đau đớn."
+    },
+    {
+      "id": "c066_p0122",
+      "en": "Tyrion scraped the mud off his helm so he could see again. The horse had fallen away from him, onto its rider. The knight’s leg was trapped, the arm he’d used to break his fall twisted at a grotesque angle. “Yield,” he repeated. Fumbling at his belt with his good hand, he drew a sword and flung it at Tyrion’s feet. “I yield, my lord.”",
+      "vi": "Tyrion gạt bùn khỏi mũ giáp để có thể nhìn lại. Con ngựa đã ngã khỏi người hắn, đè lên kỵ sĩ. Chân tên hiệp sĩ bị mắc kẹt, cánh tay hắn dùng để đỡ khi ngã bị vặn theo một góc kỳ dị. \"Đầu hàng,\" hắn lặp lại. Với bàn tay còn cử động được, hắn quờ quạng thắt lưng, rút kiếm ra và ném xuống chân Tyrion. \"Ta đầu hàng, thưa lãnh chúa.\""
+    },
+    {
+      "id": "c066_p0123",
+      "en": "Dazed, the dwarf knelt and lifted the blade. Pain hammered through his elbow when he moved his arm. The battle seemed to have moved beyond him. No one remained on his part of the field save a large number of corpses. Ravens were already circling and landing to feed. He saw that Ser Kevan had brought up his center in support of the van; his huge mass of pikemen had pushed the northerners back against the hills. They were struggling on the slopes, pikes thrusting against another wall of shields, these oval and reinforced with iron studs. As he watched, the air filled with arrows again, and the men behind the oak wall crumbled beneath the murderous fire. “I believe you are losing, ser,” he told the knight under the horse. The man made no reply.",
+      "vi": "Trong cơn choáng váng, gã lùn quỳ xuống nhặt thanh kiếm. Cơn đau búa bổ chạy dọc khuỷu tay khi hắn cử động cánh tay. Trận chiến dường như đã chuyển sang khu vực khác. Không còn ai trên phần chiến trường này ngoài vô số xác chết. Quạ đã bắt đầu bay lượn và sà xuống rỉa xác. Hắn thấy Ser Kevan đã đưa quân trung tâm lên hỗ trợ cánh tiên phong; đội lính giáo khổng lồ của ông đã đẩy quân phương Bắc lùi về phía những ngọn đồi. Họ đang vật lộn trên các sườn dốc, những ngọn giáo đâm vào một bức tường khiên khác, loại khiên hình bầu dục được gia cố bằng đinh sắt. Khi hắn quan sát, không trung lại tràn ngập mũi tên, và những người lính sau bức tường gỗ đổ rạp dưới làn mưa tên chết chóc. \"Ta tin là ngài đang thua đấy, thưa hiệp sĩ,\" hắn nói với tên hiệp sĩ đang nằm dưới bụng ngựa. Gã kia không đáp lời."
+    },
+    {
+      "id": "c066_p0124",
+      "en": "The sound of hooves coming up behind him made him whirl, though he could scarcely lift the sword he held for the agony in his elbow. Bronn reined up and looked down on him.",
+      "vi": "Tiếng vó ngựa vang lên phía sau khiến hắn quay phắt lại, dù hắn khó lòng nhấc nổi thanh kiếm đang cầm vì cơn đau ở khuỷu tay. Bronn ghìm cương ngựa và nhìn xuống hắn."
+    },
+    {
+      "id": "c066_p0125",
+      "en": "“Small use you turned out to be,” Tyrion told him.",
+      "vi": "\"Ngươi chẳng giúp ích được gì cả,\" Tyrion nói với hắn."
+    },
+    {
+      "id": "c066_p0126",
+      "en": "“It would seem you did well enough on your own,” Bronn answered. “You’ve lost the spike off your helm, though.”",
+      "vi": "\"Có vẻ như tự ngài đã làm rất tốt rồi,\" Bronn đáp. \"Nhưng ngài đã làm mất cái chóp trên mũ giáp rồi đấy.\""
+    },
+    {
+      "id": "c066_p0127",
+      "en": "Tyrion groped at the top of the greathelm. The spike had snapped off clean. “I haven’t lost it. I know just where it is. Do you see my horse?”",
+      "vi": "Tyrion quờ quạng trên đỉnh chiếc mũ giáp lớn. Cái chóp đã gãy lìa. \"Ta không làm mất. Ta biết chính xác nó ở đâu. Ngươi có thấy con ngựa của ta không?\""
+    },
+    {
+      "id": "c066_p0128",
+      "en": "By the time they found it, the trumpets had sounded again and Lord Tywin’s reserve came sweeping up along the river. Tyrion watched his father fly past, the crimson-and-gold banner of Lannister rippling over his head as he thundered across the field. Five hundred knights surrounded him, sunlight flashing off the points of their lances. The remnants of the Stark lines shattered like glass beneath the hammer of their charge.",
+      "vi": "Đến khi họ tìm thấy nó, tiếng kèn lại vang lên và đội quân dự bị của Lãnh chúa Tywin tràn lên dọc theo bờ sông. Tyrion nhìn cha mình lao qua, lá cờ đỏ vàng của nhà Lannister bay phấp phới trên đầu ông khi ông phi như sấm trên chiến trường. Năm trăm hiệp sĩ vây quanh ông, ánh mặt trời lóe lên trên những mũi thương. Tàn quân của đội hình nhà Stark vỡ tan như thủy tinh dưới nhát búa của đợt xung phong đó."
+    },
+    {
+      "id": "c066_p0129",
+      "en": "With his elbow swollen and throbbing inside his armor, Tyrion made no attempt to join the slaughter. He and Bronn went looking for his men. Many he found among the dead. Ulf son of Umar lay in a pool of congealing blood, his arm gone at the elbow, a dozen of his Moon Brothers sprawled around him. Shagga was slumped beneath a tree, riddled with arrows, Conn’s head in his lap. Tyrion thought they were both dead, but as he dismounted, Shagga opened his eyes and said, “They have killed Conn son of Coratt.” Handsome Conn had no mark but for the red stain over his breast, where the spear thrust had killed him. When Bronn pulled Shagga to his feet, the big man seemed to notice the arrows for the first time. He plucked them out one by one, cursing the holes they had made in his layers of mail and leather, and yowling like a babe at the few that had buried themselves in his flesh. Chella daughter of Cheyk rode up as they were yanking arrows out of Shagga, and showed them four ears she had taken. Timett they discovered looting the bodies of the slain with his Burned Men. Of the three hundred clansmen who had ridden to battle behind Tyrion Lannister, perhaps half had survived.",
+      "vi": "Với khuỷu tay sưng tấy và nhức nhối bên trong bộ giáp, Tyrion không cố tham gia vào cuộc tàn sát. Hắn và Bronn đi tìm quân của mình. Hắn tìm thấy nhiều người trong số họ đã chết. Ulf con trai Umar nằm trong vũng máu đang đông đặc, cánh tay bị đứt lìa tận khuỷu, một tá anh em tộc Moon nằm rải rác quanh hắn. Shagga gục dưới một gốc cây, mình đầy mũi tên, đầu của Conn nằm trên đùi hắn. Tyrion tưởng cả hai đều đã chết, nhưng khi hắn xuống ngựa, Shagga mở mắt và nói, \"Chúng đã giết Conn con trai Coratt.\" Conn đẹp trai không có vết thương nào ngoài vệt đỏ trên ngực, nơi mũi giáo đã kết liễu hắn. Khi Bronn kéo Shagga đứng dậy, gã khổng lồ dường như mới nhận ra những mũi tên lần đầu tiên. Hắn rút chúng ra từng cái một, chửi rủa những lỗ thủng chúng tạo ra trên lớp áo giáp lưới và da, rồi gào thét như một đứa trẻ trước vài mũi tên đã cắm sâu vào da thịt. Chella con gái Cheyk cưỡi ngựa tới khi họ đang rút tên cho Shagga, và cho họ xem bốn cái tai mà ả đã cắt được. Họ tìm thấy Timett đang lục soát xác chết cùng với những người thuộc tộc Burned Men của hắn. Trong số ba trăm chiến binh bộ tộc đã theo Tyrion Lannister ra trận, có lẽ chỉ một nửa còn sống sót."
+    },
+    {
+      "id": "c066_p0130",
+      "en": "He left the living to look after the dead, sent Bronn to take charge of his captive knight, and went alone in search of his father. Lord Tywin was seated by the river, sipping wine from a jeweled cup as his squire undid the fastenings on his breastplate. “A fine victory,” Ser Kevan said when he saw Tyrion. “Your wild men fought well.”",
+      "vi": "Hắn để những người sống sót lo liệu cho người chết, sai Bronn đi quản lý tên hiệp sĩ bị bắt, rồi một mình đi tìm cha. Lãnh chúa Tywin đang ngồi bên bờ sông, nhấp rượu từ một chiếc cốc nạm ngọc trong khi người hầu cận tháo các chốt trên tấm giáp ngực của ông. \"Một chiến thắng tuyệt vời,\" Ser Kevan nói khi thấy Tyrion. \"Những người hoang dã của cháu đã chiến đấu rất tốt.\""
+    },
+    {
+      "id": "c066_p0131",
+      "en": "His father’s eyes were on him, pale green flecked with gold, so cool they gave Tyrion a chill. “Did that surprise you, Father?” he asked. “Did it upset your plans? We were supposed to be butchered, were we not?”",
+      "vi": "Đôi mắt cha hắn nhìn hắn, màu xanh nhạt điểm xuyết những đốm vàng, lạnh lẽo đến mức khiến Tyrion thấy rùng mình. \"Điều đó làm cha ngạc nhiên sao?\" hắn hỏi. \"Nó có làm đảo lộn kế hoạch của cha không? Đáng lẽ chúng con phải bị tàn sát, phải không?\""
+    },
+    {
+      "id": "c066_p0132",
+      "en": "Lord Tywin drained his cup, his face expressionless. “I put the least disciplined men on the left, yes. I anticipated that they would break. Robb Stark is a green boy, more like to be brave than wise. I’d hoped that if he saw our left collapse, he might plunge into the gap, eager for a rout. Once he was fully committed, Ser Kevan’s pikes would wheel and take him in the flank, driving him into the river while I brought up the reserve.”",
+      "vi": "Lãnh chúa Tywin cạn chén, khuôn mặt không chút biểu cảm. \"Ta đã đặt những người ít kỷ luật nhất ở cánh trái, đúng vậy. Ta đã dự đoán rằng chúng sẽ vỡ trận. Robb Stark là một thằng nhóc non nớt, thiên về sự dũng cảm hơn là khôn ngoan. Ta đã hy vọng rằng nếu nó thấy cánh trái của chúng ta sụp đổ, nó có thể lao vào khoảng trống đó, háo hức cho một cuộc truy kích. Một khi nó đã dấn sâu vào, đội lính giáo của Ser Kevan sẽ xoay chuyển và đánh vào sườn nó, dồn nó xuống sông trong khi ta đưa quân dự bị lên.\""
+    },
+    {
+      "id": "c066_p0133",
+      "en": "“And you thought it best to place me in the midst of this carnage, yet keep me ignorant of your plans.”",
+      "vi": "\"Và cha nghĩ tốt nhất là đặt con vào giữa cuộc tàn sát này, trong khi vẫn giấu con về kế hoạch của cha.\""
+    },
+    {
+      "id": "c066_p0134",
+      "en": "“A feigned rout is less convincing,” his father said, “and I am not inclined to trust my plans to a man who consorts with sellswords and savages.”",
+      "vi": "\"Một cuộc vỡ trận giả tạo sẽ ít thuyết phục hơn,\" cha hắn nói, \"và ta không có ý định tin tưởng kế hoạch của mình cho một kẻ giao du với lính đánh thuê và những kẻ man di.\""
+    },
+    {
+      "id": "c066_p0135",
+      "en": "“A pity my savages ruined your dance.” Tyrion pulled off his steel gauntlet and let it fall to the ground, wincing at the pain that stabbed up his arm.",
+      "vi": "\"Thật đáng tiếc khi những kẻ man di của con đã làm hỏng điệu nhảy của cha.\" Tyrion tháo chiếc găng tay sắt và để nó rơi xuống đất, nhăn mặt vì cơn đau nhói lên cánh tay."
+    },
+    {
+      "id": "c066_p0136",
+      "en": "“The Stark boy proved more cautious than I expected for one of his years,” Lord Tywin admitted, “but a victory is a victory. You appear to be wounded.”",
+      "vi": "\"Thằng nhóc nhà Stark tỏ ra thận trọng hơn ta tưởng so với tuổi của nó,\" Lãnh chúa Tywin thừa nhận, \"nhưng chiến thắng vẫn là chiến thắng. Có vẻ như con bị thương rồi.\""
+    },
+    {
+      "id": "c066_p0137",
+      "en": "Tyrion’s right arm was soaked with blood. “Good of you to notice, Father,” he said through clenched teeth. “Might I trouble you to send for your maesters? Unless you relish the notion of having a *one-armed* dwarf for a son …”",
+      "vi": "Cánh tay phải của Tyrion đẫm máu. \"Thật tốt khi cha nhận ra điều đó,\" hắn nói qua kẽ răng. \"Con có thể làm phiền cha sai người gọi các học sĩ đến không? Trừ khi cha thích ý tưởng có một đứa con trai gã lùn *cụt một tay*...\""
+    },
+    {
+      "id": "c066_p0138",
+      "en": "An urgent shout of *“Lord Tywin!”* turned his father’s head before he could reply. Tywin Lannister rose to his feet as Ser Addam Marbrand leapt down off his courser. The horse was lathered and bleeding from the mouth. Ser Addam dropped to one knee, a rangy man with dark copper hair that fell to his shoulders, armored in burnished bronzed steel with the fiery tree of his House etched black on his breastplate. “My liege, we have taken some of their commanders. Lord Cerwyn, Ser Wylis Manderly, Harrion Karstark, four Freys. Lord Hornwood is dead, and I fear Roose Bolton has escaped us.”",
+      "vi": "Một tiếng hét khẩn cấp *\"Lãnh chúa Tywin!\"* khiến cha hắn quay đầu lại trước khi kịp trả lời. Tywin Lannister đứng dậy khi Ser Addam Marbrand nhảy xuống khỏi con chiến mã. Con ngựa đã sùi bọt mép và chảy máu từ miệng. Ser Addam quỳ xuống, một người đàn ông cao lớn với mái tóc màu đồng sẫm xõa xuống vai, khoác trên mình bộ giáp thép đồng bóng loáng với hình cái cây rực lửa của gia tộc được khắc đen trên tấm giáp ngực. \"Thưa lãnh chúa, chúng ta đã bắt được một số chỉ huy của chúng. Lãnh chúa Cerwyn, Ser Wylis Manderly, Harrion Karstark, bốn người nhà Frey. Lãnh chúa Hornwood đã chết, và thần e rằng Roose Bolton đã trốn thoát.\""
+    },
+    {
+      "id": "c066_p0139",
+      "en": "“And the boy?” Lord Tywin asked.",
+      "vi": "\"Còn thằng nhóc thì sao?\" Lãnh chúa Tywin hỏi."
+    },
+    {
+      "id": "c066_p0140",
+      "en": "Ser Addam hesitated. “The Stark boy was not with them, my lord. They say he crossed at the Twins with the great part of his horse, riding hard for Riverrun.”",
+      "vi": "Ser Addam ngập ngừng. \"Thằng nhóc nhà Stark không ở cùng bọn họ, thưa lãnh chúa. Họ nói nó đã vượt sông tại The Twins cùng phần lớn kỵ binh, đang phi nước đại về phía Riverrun.\""
+    },
+    {
+      "id": "c066_p0141",
+      "en": "*A green boy*, Tyrion remembered, *more like to be brave than wise*. He would have laughed, if he hadn’t hurt so much.",
+      "vi": "*Một thằng nhóc non dạ*, Tyrion thầm nghĩ, *dũng cảm hơn là khôn ngoan*. Hắn đã bật cười, nếu như cơ thể không đau đớn đến thế."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Secrets & Environment
+.env
+.env.*
+
+# Python Virtual Environment & Cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Partial translation progress files
+data/bilingual/*.partial.json
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
