@@ -12,12 +12,13 @@ BILINGUAL_DIR = PROJECT_ROOT / "data" / "bilingual"
 OUT_DIR = PROJECT_ROOT / "web" / "vi"
 
 SHARED_CSS = """
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap');
 :root { color-scheme: light dark; --bg: #f6f0e2; --fg: #261f17; --muted: #766653; --accent: #8b4513; --border: #dfd2b5; --card: #fbf7ec; }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #15171a; --fg: #e7e2d8; --muted: #9aa0aa; --accent: #d4a359; --border: #2c313a; --card: #1d2026; }
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--fg); font: 19px/1.8 Georgia, "Times New Roman", serif; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 19px/1.8 "Lora", "Noto Serif", "Times New Roman", serif; -webkit-font-smoothing: antialiased; }
 nav { max-width: 720px; margin: 0 auto; padding: 14px 16px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; font-family: system-ui, -apple-system, sans-serif; font-size: 14px; border-bottom: 1px solid var(--border); }
 nav.bottom { border-bottom: none; border-top: 1px solid var(--border); margin-top: 32px; padding-bottom: 36px; }
 nav a { color: var(--accent); text-decoration: none; font-weight: 600; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--card); }
@@ -75,7 +76,7 @@ def build_chapter_html(
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{html.escape(title_vi)} — A Game of Thrones (Tiếng Việt)</title>
-  <link rel="stylesheet" href="reader.css" />
+  <link rel="stylesheet" href="reader.css?v=2" />
 </head>
 <body>
   <nav aria-label="Điều hướng đầu trang">
@@ -119,7 +120,7 @@ def build_index_html(chapters: list[dict]) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>A Game of Thrones — Bản Tiếng Việt (Tối ưu Đọc to trên Điện thoại)</title>
-  <link rel="stylesheet" href="reader.css" />
+  <link rel="stylesheet" href="reader.css?v=2" />
 </head>
 <body>
   <nav aria-label="Điều hướng">

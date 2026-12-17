@@ -148,7 +148,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer;
 [data-mode="vi-only"] .para-pair.has-vi .para-en { display: none; }
 [data-mode="vi-only"] .para-pair.has-vi .para-vi { color: var(--text-en); font-size: 1em; text-indent: 1.5em; }
 [data-mode="vi-only"] .chapter-title-en { font-size: .92rem; color: var(--text-muted); font-weight: 500; }
-[data-mode="vi-only"] .chapter-title-vi { font-family: "Cinzel", var(--reader-font); font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 700; font-style: normal; color: var(--text-en); }
+[data-mode="vi-only"] .chapter-title-vi { font-family: var(--reader-font); font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 700; font-style: normal; color: var(--text-en); }
 
 mark.search-hl { background: var(--hl); color: inherit; border-radius: 3px; padding: 0 2px; }
 mark.search-hl.active { background: var(--hl-active); outline: 2px solid var(--accent); }
