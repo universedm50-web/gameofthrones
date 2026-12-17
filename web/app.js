@@ -271,7 +271,7 @@
     state.audioChapters.add(chId);
     el.content.classList.add("audio-ready");
     el.btnToggleAudio.classList.add("audio-available");
-    el.audio.src = `audio/vi/${chId}.mp3`;
+    el.audio.src = `audio/vi/${chId}.mp3?v=${meta.duration}`;
     el.audio.playbackRate = state.set.audioRate || 1.0;
     el.audioTimeLabel.textContent = `00:00 / ${fmtTime(meta.duration)}`;
     el.audioParaLabel.textContent = `Nhấn vào đoạn bất kỳ để nghe`;
@@ -332,7 +332,7 @@
     const clamped = Math.max(0, Math.min(meta.segments.length - 1, idx));
     const seg = meta.segments[clamped];
     setAudioBarVisible(true);
-    const startAt = Math.max(0, seg.start + 0.01);
+    const startAt = Math.max(0, seg.start);
     const startPlayback = () => {
       el.audio.currentTime = startAt;
       el.audio.playbackRate = state.set.audioRate || 1.0;

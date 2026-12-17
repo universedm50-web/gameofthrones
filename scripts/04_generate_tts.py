@@ -32,7 +32,7 @@ OUT_DIR = PROJECT_ROOT / "web" / "audio" / "vi"
 
 DEFAULT_VOICE = "vi-VN-NamMinhNeural"
 DEFAULT_CONCURRENCY = 4
-DEFAULT_PAUSE_MS = 350
+DEFAULT_PAUSE_MS = 0
 REQUEST_TIMEOUT_SEC = 35
 
 # MPEG Layer III lookup tables for exact frame parsing
@@ -104,18 +104,59 @@ def parse_mp3_frames(data: bytes) -> tuple[bytes, float]:
     return bytes(frames), total_duration
 
 
+def get_ffmpeg_exe() -> str | None:
+    try:
+        import imageio_ffmpeg
+
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        return shutil.which("ffmpeg")
+
+
+def trim_edge_silence_mp3(mp3_bytes: bytes, ffmpeg: str | None) -> bytes:
+    """Trim leading and trailing dead silence from a single MP3 segment while preserving internal pauses."""
+    if not ffmpeg or not mp3_bytes:
+        return mp3_bytes
+    af = (
+        "silenceremove=start_periods=1:start_silence=0.02:start_threshold=-40dB,"
+        "areverse,"
+        "silenceremove=start_periods=1:start_silence=0.02:start_threshold=-40dB,"
+        "areverse"
+    )
+    cmd = [
+        ffmpeg,
+        "-v",
+        "error",
+        "-f",
+        "mp3",
+        "-i",
+        "pipe:0",
+        "-af",
+        af,
+        "-c:a",
+        "libmp3lame",
+        "-b:a",
+        "48k",
+        "-ar",
+        "24000",
+        "-ac",
+        "1",
+        "-f",
+        "mp3",
+        "pipe:1",
+    ]
+    res = subprocess.run(cmd, input=mp3_bytes, capture_output=True, check=False)
+    if res.returncode == 0 and len(res.stdout) > 200:
+        return res.stdout
+    return mp3_bytes
+
+
 def build_silence_mp3(duration_ms: int) -> tuple[bytes, float]:
     """Generate a silent 24kHz mono 48kbps MP3 matching edge-tts format."""
     if duration_ms <= 0:
         return b"", 0.0
 
-    try:
-        import imageio_ffmpeg
-
-        ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
-    except Exception:
-        ffmpeg = shutil.which("ffmpeg")
-
+    ffmpeg = get_ffmpeg_exe()
     if not ffmpeg:
         return b"", 0.0
 
@@ -317,7 +358,8 @@ async def generate_chapter(
         *(_worker(i, pid, txt) for i, (pid, txt) in enumerate(items))
     )
 
-    # Concatenate clean MP3 frames + silence pauses and record exact timestamps
+    # Concatenate clean MP3 frames (with leading/trailing dead silence trimmed) + exact timestamps
+    ffmpeg = get_ffmpeg_exe()
     merged = bytearray()
     segments: list[dict] = []
     cursor = 0.0
@@ -327,7 +369,8 @@ async def generate_chapter(
         if not ok or not p_file.exists():
             failed += 1
             continue
-        frames, dur = parse_mp3_frames(p_file.read_bytes())
+        raw_mp3 = trim_edge_silence_mp3(p_file.read_bytes(), ffmpeg)
+        frames, dur = parse_mp3_frames(raw_mp3)
         if not frames or dur <= 0:
             failed += 1
             continue
@@ -386,7 +429,108 @@ def load_ordered_chapter_ids() -> list[str]:
     return [c["chapter_id"] for c in chapters]
 
 
+def repack_chapter_no_pause(ch_id: str) -> bool:
+    """Slice an existing chapter MP3 by its JSON timestamps, trim edge silences, and re-merge seamlessly."""
+    mp3_path = OUT_DIR / f"{ch_id}.mp3"
+    json_path = OUT_DIR / f"{ch_id}.json"
+    if not mp3_path.exists() or not json_path.exists():
+        print(f"  [SKIP] {ch_id} chua co file de repack.", flush=True)
+        return False
+
+    ffmpeg = get_ffmpeg_exe()
+    if not ffmpeg:
+        print("  [ERR] Khong tim thay ffmpeg.", flush=True)
+        return False
+
+    t0 = time.time()
+    meta = json.loads(json_path.read_text(encoding="utf-8"))
+    old_segs = meta.get("segments") or []
+    old_dur = meta.get("duration", 0.0)
+
+    af = (
+        "silenceremove=start_periods=1:start_silence=0.02:start_threshold=-40dB,"
+        "areverse,"
+        "silenceremove=start_periods=1:start_silence=0.02:start_threshold=-40dB,"
+        "areverse"
+    )
+
+    merged = bytearray()
+    new_segs: list[dict] = []
+    cursor = 0.0
+
+    for seg in old_segs:
+        s_start = float(seg["start"])
+        s_end = float(seg["end"])
+        seg_dur = max(0.05, s_end - s_start)
+        cmd = [
+            ffmpeg,
+            "-v",
+            "error",
+            "-ss",
+            f"{s_start:.3f}",
+            "-t",
+            f"{seg_dur:.3f}",
+            "-i",
+            str(mp3_path),
+            "-af",
+            af,
+            "-c:a",
+            "libmp3lame",
+            "-b:a",
+            "48k",
+            "-ar",
+            "24000",
+            "-ac",
+            "1",
+            "-f",
+            "mp3",
+            "pipe:1",
+        ]
+        res = subprocess.run(cmd, capture_output=True, check=False)
+        if res.returncode != 0 or len(res.stdout) < 100:
+            continue
+        frames, dur = parse_mp3_frames(res.stdout)
+        if not frames or dur <= 0:
+            continue
+        start = round(cursor, 3)
+        merged.extend(frames)
+        cursor += dur
+        end = round(cursor, 3)
+        new_segs.append({"id": seg["id"], "start": start, "end": end})
+
+    if not new_segs:
+        print(f"  [ERR] {ch_id} repack that bai.", flush=True)
+        return False
+
+    mp3_tmp = OUT_DIR / f"{ch_id}.mp3.tmp"
+    json_tmp = OUT_DIR / f"{ch_id}.json.tmp"
+    mp3_tmp.write_bytes(bytes(merged))
+    meta["duration"] = round(cursor, 3)
+    meta["segments"] = new_segs
+    json_tmp.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+    os.replace(mp3_tmp, mp3_path)
+    os.replace(json_tmp, json_path)
+
+    saved_sec = old_dur - cursor
+    print(
+        f"  [REPACKED] {ch_id}: {len(new_segs)} doan | {old_dur/60:.1f}p -> {cursor/60:.1f}p (da cat {saved_sec:.1f}s khoang lang, mat {time.time()-t0:.1f}s)",
+        flush=True,
+    )
+    return True
+
+
 async def main_async(args: argparse.Namespace) -> int:
+    if args.repack:
+        ids = args.chapters or [p.stem for p in sorted(OUT_DIR.glob("chapter_*.json"))]
+        print(f"Dang cat khoang nghi cho {len(ids)} chuong...", flush=True)
+        ok_all = True
+        for ch_id in ids:
+            if not repack_chapter_no_pause(ch_id):
+                ok_all = False
+        write_audio_index()
+        print("Hoan tat repack!", flush=True)
+        return 0 if ok_all else 2
+
     if args.chapters:
         target_ids = args.chapters
     elif args.all:
@@ -432,6 +576,7 @@ def main() -> int:
     parser.add_argument("--concurrency", type=int, default=DEFAULT_CONCURRENCY, help="Parallel TTS requests")
     parser.add_argument("--pause-ms", type=int, default=DEFAULT_PAUSE_MS, help="Silence pause between paragraphs (ms)")
     parser.add_argument("--force", action="store_true", help="Overwrite existing audio files")
+    parser.add_argument("--repack", action="store_true", help="Repack existing chapter MP3s to strip inter-paragraph pauses")
     args = parser.parse_args()
     return asyncio.run(main_async(args))
 
