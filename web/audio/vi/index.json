@@ -1,5 +1,8 @@
 {
   "chapters": [
+    "chapter_001",
+    "chapter_002",
+    "chapter_003",
     "chapter_004",
     "chapter_005",
     "chapter_006",
@@ -77,7 +80,9 @@
     "chapter_082",
     "chapter_083",
     "chapter_084",
-    "chapter_085"
+    "chapter_085",
+    "chapter_086",
+    "chapter_087"
   ],
-  "count": 78
+  "count": 83
 }
