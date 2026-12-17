@@ -110,24 +110,17 @@ def update_manifest(lang: str, voice: str) -> None:
     MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-async def synthesize_chapter(
-    ch_id: str,
-    paragraphs: list[tuple[str, str]],
+async def synthesize_chunk(
+    text: str,
     voice: str,
-    mp3_path: Path,
-    ts_path: Path,
-    retries: int = 4,
-) -> tuple[bool, float]:
-    """Synthesize an entire chapter in 1 Edge TTS call. Returns (ok, duration_sec)."""
-    full_text = "\n\n".join(text for _, text in paragraphs)
-    mp3_path.parent.mkdir(parents=True, exist_ok=True)
-
+    retries: int = 5,
+) -> tuple[bytes, list[tuple[float, float, str]], float]:
+    """Synthesize a ~2,000-char chunk with per-chunk retry. Returns (mp3_bytes, sentences, duration)."""
     for attempt in range(1, retries + 1):
-        tmp_mp3 = mp3_path.with_suffix(f".{attempt}.tmp.mp3")
+        audio_chunks = bytearray()
         sentences: list[tuple[float, float, str]] = []
         try:
-            comm = edge_tts.Communicate(text=full_text, voice=voice, boundary="SentenceBoundary")
-            audio_chunks = bytearray()
+            comm = edge_tts.Communicate(text=text, voice=voice, boundary="SentenceBoundary")
 
             async def _collect() -> None:
                 async for chunk in comm.stream():
@@ -139,38 +132,87 @@ async def synthesize_chapter(
                         dur_s = chunk["duration"] / 1e7
                         sentences.append((offset_s, offset_s + dur_s, chunk.get("text", "")))
 
-            await asyncio.wait_for(_collect(), timeout=180.0)
-
-            if len(audio_chunks) > 0 and len(sentences) > 0:
-                tmp_mp3.write_bytes(audio_chunks)
-                tmp_mp3.replace(mp3_path)
-
-                aligned = align_sentences_to_paragraphs(paragraphs, sentences)
-                total_dur = aligned[-1]["end"] if aligned else 0.0
-                ts_payload = {
-                    "chapter_id": ch_id,
-                    "voice": voice,
-                    "duration": total_dur,
-                    "paragraphs": aligned,
-                }
-                ts_path.write_text(json.dumps(ts_payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-                return True, total_dur
-
-            raise RuntimeError(f"Empty stream (bytes={len(audio_chunks)}, sents={len(sentences)})")
+            await asyncio.wait_for(_collect(), timeout=90.0)
+            if audio_chunks and sentences:
+                # Edge TTS MP3 is 24kHz 48kbps CBR (6000 bytes/sec); use max(last_sent_end, byte_dur)
+                byte_dur = len(audio_chunks) / 6000.0
+                chunk_dur = max(sentences[-1][1], byte_dur)
+                return bytes(audio_chunks), sentences, chunk_dur
+            raise RuntimeError("Empty audio chunk")
         except Exception as exc:
-            if tmp_mp3.exists():
-                try:
-                    tmp_mp3.unlink()
-                except OSError:
-                    pass
             if attempt < retries:
-                wait = 4.0 * attempt
-                print(f"  [Retry {attempt}/{retries}] {ch_id} lỗi ({type(exc).__name__}), chờ {wait:.0f}s...")
-                await asyncio.sleep(wait)
+                await asyncio.sleep(min(12.0, 2.0 * attempt))
             else:
-                print(f"  [FAIL] {ch_id} sau {retries} lần thử: {type(exc).__name__}: {str(exc)[:120]}")
-                return False, 0.0
-    return False, 0.0
+                raise RuntimeError(f"Chunk failed after {retries} tries: {type(exc).__name__}: {str(exc)[:100]}") from exc
+    raise RuntimeError("Chunk failed")
+
+
+def group_paragraphs_into_chunks(
+    paragraphs: list[tuple[str, str]],
+    max_chars: int = 2000,
+) -> list[list[tuple[str, str]]]:
+    """Group paragraphs into safe ~2,000-char chunks so each Edge TTS call completes in ~2-4s."""
+    chunks: list[list[tuple[str, str]]] = []
+    cur: list[tuple[str, str]] = []
+    cur_len = 0
+    for pid, txt in paragraphs:
+        if cur and cur_len + len(txt) + 2 > max_chars:
+            chunks.append(cur)
+            cur = []
+            cur_len = 0
+        cur.append((pid, txt))
+        cur_len += len(txt) + 2
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+async def synthesize_chapter(
+    ch_id: str,
+    paragraphs: list[tuple[str, str]],
+    voice: str,
+    mp3_path: Path,
+    ts_path: Path,
+) -> tuple[bool, float]:
+    """Synthesize an entire chapter via safe ~2,000-char chunks and concatenate into 1 MP3 + exact timestamps."""
+    mp3_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_mp3 = mp3_path.with_suffix(".tmp.mp3")
+
+    chunks = group_paragraphs_into_chunks(paragraphs, max_chars=900)
+    full_audio = bytearray()
+    all_aligned: list[dict] = []
+    time_offset = 0.0
+
+    try:
+        for c_idx, chunk_paras in enumerate(chunks, start=1):
+            chunk_text = "\n\n".join(txt for _, txt in chunk_paras)
+            mp3_bytes, sents, chunk_dur = await synthesize_chunk(chunk_text, voice)
+            full_audio.extend(mp3_bytes)
+
+            shifted_sents = [(s + time_offset, e + time_offset, t) for s, e, t in sents]
+            aligned_chunk = align_sentences_to_paragraphs(chunk_paras, shifted_sents)
+            all_aligned.extend(aligned_chunk)
+            time_offset += chunk_dur
+            await asyncio.sleep(0.4)
+
+        tmp_mp3.write_bytes(full_audio)
+        tmp_mp3.replace(mp3_path)
+        ts_payload = {
+            "chapter_id": ch_id,
+            "voice": voice,
+            "duration": round(time_offset, 2),
+            "paragraphs": all_aligned,
+        }
+        ts_path.write_text(json.dumps(ts_payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        return True, time_offset
+    except Exception as exc:
+        if tmp_mp3.exists():
+            try:
+                tmp_mp3.unlink()
+            except OSError:
+                pass
+        print(f"  [FAIL] {ch_id}: {exc}")
+        return False, 0.0
 
 
 def git_commit_and_push(message: str) -> None:
