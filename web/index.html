@@ -11,8 +11,8 @@
     href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=16" />
-  <script src="app.js?v=15" defer></script>
+  <link rel="stylesheet" href="styles.css?v=17" />
+  <script src="app.js?v=16" defer></script>
 </head>
 <body>
   <div class="progress-bar-track" aria-hidden="true">
@@ -43,6 +43,10 @@
     </div>
 
     <div class="toolbar-right">
+      <button id="btnToggleAudio" class="icon-btn" title="Nghe giọng đọc (Space để phát/dừng)" aria-label="Nghe giọng đọc">
+        <span>🎧</span>
+        <span class="btn-label">Nghe</span>
+      </button>
       <a id="btnStaticViLink" href="vi/chapter_004.html" class="icon-btn" style="text-decoration:none" title="Mở trang tĩnh Tiếng Việt cho trình duyệt điện thoại đọc to (Reading Mode / Speak)">
         <span>📱</span>
         <span class="btn-label">Đọc to</span>
@@ -169,6 +173,28 @@
     <button id="btnCloseLightbox" class="lightbox-close" aria-label="Đóng">✕</button>
     <img id="lightboxImg" src="" alt="" />
     <div id="lightboxCaption" class="lightbox-caption"></div>
+  </div>
+
+  <div id="audioBar" class="audio-bar hidden" role="region" aria-label="Trình phát giọng đọc">
+    <audio id="chapterAudio" preload="auto"></audio>
+    <input id="audioSeek" class="audio-seek" type="range" min="0" max="1000" value="0" aria-label="Thanh tua âm thanh" />
+    <div class="audio-bar-inner">
+      <div class="audio-controls-left">
+        <button id="btnAudioPrev" class="audio-btn" title="Đoạn trước" aria-label="Đoạn trước">⏮</button>
+        <button id="btnAudioPlay" class="audio-btn audio-btn-play" title="Phát / Tạm dừng (Space)" aria-label="Phát hoặc tạm dừng">▶</button>
+        <button id="btnAudioNext" class="audio-btn" title="Đoạn tiếp theo" aria-label="Đoạn tiếp theo">⏭</button>
+        <div class="audio-meta">
+          <span id="audioParaLabel" class="audio-para-label">Sẵn sàng nghe</span>
+          <span id="audioTimeLabel" class="audio-time-label">00:00 / 00:00</span>
+        </div>
+      </div>
+      <div class="audio-controls-right">
+        <button id="btnAudioSpeed" class="audio-pill-btn" title="Tốc độ đọc">1.0x</button>
+        <button id="btnAudioFollow" class="audio-pill-btn active" title="Tự cuộn theo đoạn đang đọc">Cuộn</button>
+        <button id="btnAudioAutoNext" class="audio-pill-btn active" title="Tự chuyển sang chương tiếp theo">Qua chương</button>
+        <button id="btnAudioClose" class="audio-btn" title="Đóng thanh nghe" aria-label="Đóng thanh nghe">✕</button>
+      </div>
+    </div>
   </div>
 
   <div id="toast" class="toast hidden"></div>

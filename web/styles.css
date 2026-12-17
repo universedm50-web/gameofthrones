@@ -181,10 +181,69 @@ mark.search-hl.active { background: var(--hl-active); outline: 2px solid var(--a
 .lightbox-close { position: fixed; top: 16px; right: 20px; width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,.25); background: rgba(0,0,0,.5); color: #fff; font-size: 1.1rem; cursor: pointer; }
 
 .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: var(--text-en); color: var(--bg-surface); padding: 9px 16px; border-radius: 999px; font-size: .84rem; box-shadow: var(--shadow); z-index: 210; }
+body.has-audio-bar .toast { bottom: 92px; }
+body.has-audio-bar .reader-main { padding-bottom: 132px; }
+
+.icon-btn.audio-available { color: var(--accent); border-color: var(--accent-soft); background: var(--accent-soft); }
+.toc-badge.has-audio { background: var(--accent-soft); color: var(--accent); }
+
+.audio-ready .para-pair { position: relative; cursor: pointer; transition: background .15s ease, box-shadow .15s ease; }
+.para-pair.speaking {
+  background: var(--accent-soft);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+.para-play-btn {
+  position: absolute; top: 6px; right: 6px; width: 26px; height: 26px;
+  display: none; align-items: center; justify-content: center;
+  border: 1px solid var(--border); border-radius: 999px;
+  background: var(--bg-surface); color: var(--accent);
+  font-size: .7rem; cursor: pointer; opacity: 0; transition: opacity .15s ease, transform .15s ease;
+}
+.audio-ready .para-play-btn { display: inline-flex; }
+.audio-ready .para-pair:hover .para-play-btn,
+.para-pair.speaking .para-play-btn { opacity: 1; }
+.para-pair.speaking .para-play-btn { background: var(--accent); color: var(--bg-surface); border-color: var(--accent); }
+.para-play-btn:hover { transform: scale(1.08); }
+
+.audio-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 115;
+  background: var(--bg-surface); border-top: 1px solid var(--border);
+  box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.14);
+}
+.audio-seek {
+  display: block; width: 100%; height: 4px; margin: 0; padding: 0;
+  accent-color: var(--accent); cursor: pointer; border-radius: 0;
+}
+.audio-bar-inner {
+  max-width: 960px; margin: 0 auto; padding: 8px 14px 10px;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+}
+.audio-controls-left, .audio-controls-right { display: flex; align-items: center; gap: 6px; }
+.audio-btn {
+  width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--bg-elevated); color: var(--text-en); font-size: .9rem;
+  display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+}
+.audio-btn:hover { background: var(--bg-hover); border-color: var(--accent); color: var(--accent); }
+.audio-btn-play { width: 40px; height: 40px; background: var(--accent); color: var(--bg-surface); border-color: var(--accent); font-size: 1rem; }
+.audio-btn-play:hover { opacity: .9; color: var(--bg-surface); background: var(--accent); }
+.audio-meta { display: flex; flex-direction: column; margin-left: 6px; min-width: 110px; }
+.audio-para-label { font-size: .82rem; font-weight: 600; color: var(--text-en); line-height: 1.25; }
+.audio-time-label { font-size: .74rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.audio-pill-btn {
+  padding: 5px 10px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--bg-elevated); color: var(--text-muted); font-size: .76rem; font-weight: 600;
+  cursor: pointer; white-space: nowrap;
+}
+.audio-pill-btn:hover { color: var(--text-en); border-color: var(--accent); }
+.audio-pill-btn.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
 
 @media (max-width: 820px) {
   .btn-label, .toolbar-brand { display: none; }
   .toolbar-left, .toolbar-right { flex: 0 0 auto; }
   .mode-btn { padding: 5px 7px; font-size: .76rem; }
   [data-mode="side-by-side"] .para-pair { grid-template-columns: 1fr; gap: 8px; }
+  .audio-bar-inner { padding: 6px 10px 8px; gap: 6px; }
+  .audio-pill-btn { padding: 4px 8px; font-size: .72rem; }
+  .audio-meta { min-width: 86px; }
 }

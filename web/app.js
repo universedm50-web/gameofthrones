@@ -2,7 +2,8 @@
   "use strict";
 
   const KEYS = { SET: "got_reader_settings_v1", PROG: "got_reader_progress_v1" };
-  const DEF_SET = { mode: "interleaved", theme: "sepia", font: "Lora", fontSize: 18, lineHeight: 1.75 };
+  const DEF_SET = { mode: "interleaved", theme: "sepia", font: "Lora", fontSize: 18, lineHeight: 1.75, audioRate: 1.0, audioFollow: true, audioAutoNext: true };
+  const AUDIO_SPEEDS = [0.85, 1.0, 1.15, 1.25, 1.5, 1.75, 2.0];
   const FONTS = { Lora: '"Lora",Georgia,serif', Merriweather: '"Merriweather",Georgia,serif', Georgia: 'Georgia,"Times New Roman",serif' };
   const GALLERY_MAIN = [
     ["assets/images/cover.jpeg", "Bìa sách — A Game of Thrones"],
@@ -33,6 +34,12 @@
     btnPrevCh: $("btnPrevChapter"), btnNextCh: $("btnNextChapter"),
     galleryModal: $("galleryModal"), galleryMain: $("galleryMainGrid"), galleryCrests: $("galleryCrestGrid"),
     lightbox: $("lightbox"), lightboxImg: $("lightboxImg"), lightboxCap: $("lightboxCaption"),
+    btnToggleAudio: $("btnToggleAudio"), audioBar: $("audioBar"), audio: $("chapterAudio"),
+    audioSeek: $("audioSeek"), btnAudioPlay: $("btnAudioPlay"), btnAudioPrev: $("btnAudioPrev"),
+    btnAudioNext: $("btnAudioNext"), audioParaLabel: $("audioParaLabel"), audioTimeLabel: $("audioTimeLabel"),
+    btnAudioSpeed: $("btnAudioSpeed"), btnAudioFollow: $("btnAudioFollow"),
+    btnAudioAutoNext: $("btnAudioAutoNext"), btnAudioClose: $("btnAudioClose"),
+    toast: $("toast"),
   };
 
   const state = {
@@ -46,6 +53,13 @@
     observer: null,
     saveTimer: 0,
     scrollRaf: 0,
+    audioChapters: new Set(),
+    audioMeta: null,
+    segById: new Map(),
+    activeSegIdx: -1,
+    autoPlayNext: false,
+    toastTimer: 0,
+    seeking: false,
   };
 
   const esc = (s) => String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -53,6 +67,19 @@
   const readStore = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || "{}") }; } catch { return { ...d }; } };
   const writeStore = (k, v) => localStorage.setItem(k, JSON.stringify(v));
   const fetchJson = async (url) => { try { const r = await fetch(url); return r.ok ? await r.json() : null; } catch { return null; } };
+  const fmtTime = (sec) => {
+    const s = Math.max(0, Math.floor(sec || 0));
+    const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;
+    const pad = (n) => String(n).padStart(2, "0");
+    return h > 0 ? `${h}:${pad(m)}:${pad(r)}` : `${pad(m)}:${pad(r)}`;
+  };
+  function showToast(msg) {
+    if (!el.toast) return;
+    el.toast.textContent = msg;
+    el.toast.classList.remove("hidden");
+    clearTimeout(state.toastTimer);
+    state.toastTimer = setTimeout(() => el.toast.classList.add("hidden"), 2800);
+  }
 
   function applySettings() {
     const { mode, theme, font, fontSize, lineHeight } = state.set;
@@ -66,6 +93,10 @@
     el.fontSizeSlider.value = String(fontSize); el.fontSizeVal.textContent = `${fontSize}px`;
     el.lhSlider.value = String(lineHeight); el.lhVal.textContent = Number(lineHeight).toFixed(2);
     el.tapActions.classList.toggle("hidden", mode !== "tap-to-reveal");
+    if (el.btnAudioSpeed) el.btnAudioSpeed.textContent = `${state.set.audioRate}x`;
+    if (el.btnAudioFollow) el.btnAudioFollow.classList.toggle("active", !!state.set.audioFollow);
+    if (el.btnAudioAutoNext) el.btnAudioAutoNext.classList.toggle("active", !!state.set.audioAutoNext);
+    if (el.audio) el.audio.playbackRate = state.set.audioRate || 1.0;
   }
 
   function saveProgress(chId, pid) {
@@ -85,7 +116,11 @@
   }
 
   async function initData() {
-    const toc = await fetchJson("../data/bilingual/toc.json");
+    const [toc, audioIdx] = await Promise.all([
+      fetchJson("../data/bilingual/toc.json"),
+      fetchJson("audio/vi/index.json"),
+    ]);
+    state.audioChapters = new Set(audioIdx?.chapters || []);
     state.chapters = toc?.chapters || [];
     el.tocProgress.textContent = `Trọn bộ ${state.chapters.length} mục song ngữ`;
     renderToc();
@@ -115,11 +150,12 @@
       html.push(`<div class="toc-group-label">${label}</div>`);
       for (const c of items) {
         const num = c.chapter_id.slice(8);
+        const hasAudio = state.audioChapters.has(c.chapter_id);
         html.push(
           `<button class="toc-item${c.chapter_id === state.chId ? " active" : ""}" data-ch="${c.chapter_id}">` +
           `<div class="toc-item-main"><span class="toc-item-title">${esc(`${num}. ${c.title_vi || c.title_en}`)}</span>` +
           `<span class="toc-item-sub">${esc(`${c.title_en} · ${c.paragraph_count} đoạn`)}</span></div>` +
-          `<span class="toc-badge">Song ngữ</span></button>`
+          `<span class="toc-badge${hasAudio ? " has-audio" : ""}">${hasAudio ? "🔊 Audio" : "Song ngữ"}</span></button>`
         );
       }
     }
@@ -145,9 +181,11 @@
     document.title = `${data.title_vi || data.title_en} — A Game of Thrones`;
 
     const paras = data.paragraphs || [];
+    el.content.classList.remove("audio-ready");
     el.content.innerHTML = paras.length
       ? paras.map((p) =>
           `<div class="para-pair${p.vi ? " has-vi" : ""}" id="${p.id}" data-pid="${p.id}">` +
+          `${p.vi ? `<button class="para-play-btn" type="button" title="Nghe đoạn này" aria-label="Nghe đoạn này">▶</button>` : ""}` +
           `<p class="para-en">${md(p.en)}</p>${p.vi ? `<p class="para-vi">${md(p.vi)}</p>` : ""}</div>`
         ).join("")
       : '<div class="loading-state">Trang phân cách (không có đoạn văn).</div>';
@@ -173,6 +211,186 @@
       window.scrollTo(0, 0);
     }
     scheduleProgressBar();
+    loadChapterAudio(chId);
+  }
+
+  function setAudioBarVisible(show) {
+    el.audioBar.classList.toggle("hidden", !show);
+    document.body.classList.toggle("has-audio-bar", show);
+  }
+
+  function clearSpeakingHighlight() {
+    el.content.querySelectorAll(".para-pair.speaking").forEach((n) => {
+      n.classList.remove("speaking");
+      const btn = n.querySelector(".para-play-btn");
+      if (btn) btn.textContent = "▶";
+    });
+  }
+
+  function updatePlayButtonUI() {
+    const playing = !el.audio.paused && !el.audio.ended;
+    el.btnAudioPlay.textContent = playing ? "⏸" : "▶";
+    if (state.audioMeta && state.activeSegIdx >= 0) {
+      const seg = state.audioMeta.segments[state.activeSegIdx];
+      const pair = seg && seg.id !== "title" ? $(seg.id) : null;
+      const btn = pair?.querySelector(".para-play-btn");
+      if (btn) btn.textContent = playing ? "❚❚" : "▶";
+    }
+  }
+
+  function resetAudio() {
+    el.audio.pause();
+    el.audio.removeAttribute("src");
+    el.audio.load();
+    state.audioMeta = null;
+    state.segById.clear();
+    state.activeSegIdx = -1;
+    clearSpeakingHighlight();
+    el.content.classList.remove("audio-ready");
+    el.btnToggleAudio.classList.remove("audio-available");
+    el.audioSeek.value = "0";
+    el.audioParaLabel.textContent = "Sẵn sàng nghe";
+    el.audioTimeLabel.textContent = "00:00 / 00:00";
+    updatePlayButtonUI();
+  }
+
+  async function loadChapterAudio(chId) {
+    const shouldAutoPlay = state.autoPlayNext;
+    state.autoPlayNext = false;
+    resetAudio();
+
+    const meta = await fetchJson(`audio/vi/${chId}.json`);
+    if (state.chId !== chId) return;
+    if (!meta || !meta.segments?.length) {
+      setAudioBarVisible(false);
+      return;
+    }
+
+    state.audioMeta = meta;
+    meta.segments.forEach((s, i) => state.segById.set(s.id, i));
+    state.audioChapters.add(chId);
+    el.content.classList.add("audio-ready");
+    el.btnToggleAudio.classList.add("audio-available");
+    el.audio.src = `audio/vi/${chId}.mp3`;
+    el.audio.playbackRate = state.set.audioRate || 1.0;
+    el.audioTimeLabel.textContent = `00:00 / ${fmtTime(meta.duration)}`;
+    el.audioParaLabel.textContent = `Nhấn vào đoạn bất kỳ để nghe`;
+
+    if (shouldAutoPlay) {
+      playSegment(0);
+    }
+  }
+
+  function findSegmentAtTime(t) {
+    const segs = state.audioMeta?.segments;
+    if (!segs || !segs.length) return -1;
+    let lo = 0, hi = segs.length - 1, ans = 0;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1;
+      if (segs[mid].start <= t + 0.05) { ans = mid; lo = mid + 1; }
+      else hi = mid - 1;
+    }
+    return ans;
+  }
+
+  function syncActiveSegment(t, allowScroll) {
+    const meta = state.audioMeta;
+    if (!meta) return;
+    const dur = el.audio.duration || meta.duration || 1;
+    if (!state.seeking) {
+      el.audioSeek.value = String(Math.min(1000, Math.max(0, Math.round((t / dur) * 1000))));
+    }
+    el.audioTimeLabel.textContent = `${fmtTime(t)} / ${fmtTime(dur)}`;
+
+    const idx = findSegmentAtTime(t);
+    if (idx < 0 || idx === state.activeSegIdx) return;
+
+    clearSpeakingHighlight();
+    state.activeSegIdx = idx;
+    const seg = meta.segments[idx];
+    const totalParas = meta.segments.filter((s) => s.id !== "title").length;
+    if (seg.id === "title") {
+      el.audioParaLabel.textContent = `Tiêu đề chương`;
+    } else {
+      const pNum = meta.segments[0]?.id === "title" ? idx : idx + 1;
+      el.audioParaLabel.textContent = `Đoạn ${pNum} / ${totalParas}`;
+      const pair = $(seg.id);
+      if (pair) {
+        pair.classList.add("speaking");
+        const btn = pair.querySelector(".para-play-btn");
+        if (btn) btn.textContent = !el.audio.paused ? "❚❚" : "▶";
+        if (allowScroll && state.set.audioFollow) {
+          pair.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      }
+    }
+  }
+
+  function playSegment(idx) {
+    const meta = state.audioMeta;
+    if (!meta || !meta.segments.length) return;
+    const clamped = Math.max(0, Math.min(meta.segments.length - 1, idx));
+    const seg = meta.segments[clamped];
+    setAudioBarVisible(true);
+    const startAt = Math.max(0, seg.start + 0.01);
+    const startPlayback = () => {
+      el.audio.currentTime = startAt;
+      el.audio.playbackRate = state.set.audioRate || 1.0;
+      el.audio.play().catch(() => {});
+      syncActiveSegment(startAt, true);
+    };
+    if (el.audio.readyState >= 1) {
+      startPlayback();
+    } else {
+      el.audio.addEventListener("loadedmetadata", startPlayback, { once: true });
+      el.audio.load();
+    }
+  }
+
+  function playParagraph(pid) {
+    if (!state.audioMeta) {
+      showToast("Chương này chưa có file giọng đọc. Chạy run_tts.bat để tạo.");
+      return;
+    }
+    const idx = state.segById.get(pid);
+    if (idx === undefined) return;
+    if (idx === state.activeSegIdx && !el.audio.paused) {
+      el.audio.pause();
+      return;
+    }
+    playSegment(idx);
+  }
+
+  function findFirstVisibleSegment() {
+    if (!state.audioMeta) return 0;
+    if (window.scrollY < 120) return 0;
+    const pairs = el.content.querySelectorAll(".para-pair[data-pid]");
+    for (const p of pairs) {
+      const r = p.getBoundingClientRect();
+      if (r.bottom > 80) {
+        const idx = state.segById.get(p.dataset.pid);
+        if (idx !== undefined) return idx;
+      }
+    }
+    return 0;
+  }
+
+  function toggleAudioPlayPause() {
+    if (!state.audioMeta) {
+      showToast("Chương này chưa có file giọng đọc. Chạy run_tts.bat để tạo.");
+      return;
+    }
+    setAudioBarVisible(true);
+    if (el.audio.paused) {
+      if (state.activeSegIdx < 0 && el.audio.currentTime < 0.05) {
+        playSegment(findFirstVisibleSegment());
+      } else {
+        el.audio.playbackRate = state.set.audioRate || 1.0;
+        el.audio.play().catch(() => {});
+      }
+    } else {
+      el.audio.pause();
+    }
   }
 
   function setupObserver() {
@@ -270,10 +488,79 @@
     el.tocFilter.oninput = (e) => { state.tocText = e.target.value; renderToc(); };
 
     el.content.onclick = (e) => {
-      if (state.set.mode !== "tap-to-reveal") return;
+      const playBtn = e.target.closest(".para-play-btn");
       const pair = e.target.closest(".para-pair");
-      if (pair) pair.classList.toggle("revealed");
+      if (!pair) return;
+      if (playBtn) {
+        e.stopPropagation();
+        playParagraph(pair.dataset.pid);
+        return;
+      }
+      if (state.set.mode === "tap-to-reveal") {
+        pair.classList.toggle("revealed");
+        return;
+      }
+      if (state.audioMeta && !window.getSelection()?.toString().trim()) {
+        playParagraph(pair.dataset.pid);
+      }
     };
+
+    el.btnToggleAudio.onclick = () => {
+      if (!state.audioMeta) {
+        showToast("Chương này chưa có file giọng đọc. Chạy run_tts.bat để tạo thêm.");
+        return;
+      }
+      if (el.audioBar.classList.contains("hidden")) {
+        playSegment(findFirstVisibleSegment());
+      } else {
+        toggleAudioPlayPause();
+      }
+    };
+    el.btnAudioPlay.onclick = toggleAudioPlayPause;
+    el.btnAudioPrev.onclick = () => playSegment((state.activeSegIdx > 0 ? state.activeSegIdx : 1) - 1);
+    el.btnAudioNext.onclick = () => playSegment(state.activeSegIdx + 1);
+    el.btnAudioClose.onclick = () => { el.audio.pause(); setAudioBarVisible(false); };
+    el.btnAudioSpeed.onclick = () => {
+      const i = AUDIO_SPEEDS.indexOf(state.set.audioRate);
+      state.set.audioRate = AUDIO_SPEEDS[(i + 1) % AUDIO_SPEEDS.length];
+      applySettings(); writeStore(KEYS.SET, state.set);
+      showToast(`Tốc độ đọc: ${state.set.audioRate}x`);
+    };
+    el.btnAudioFollow.onclick = () => {
+      state.set.audioFollow = !state.set.audioFollow;
+      applySettings(); writeStore(KEYS.SET, state.set);
+    };
+    el.btnAudioAutoNext.onclick = () => {
+      state.set.audioAutoNext = !state.set.audioAutoNext;
+      applySettings(); writeStore(KEYS.SET, state.set);
+    };
+    el.audioSeek.oninput = () => {
+      state.seeking = true;
+      const dur = el.audio.duration || state.audioMeta?.duration || 0;
+      const t = (Number(el.audioSeek.value) / 1000) * dur;
+      el.audioTimeLabel.textContent = `${fmtTime(t)} / ${fmtTime(dur)}`;
+    };
+    el.audioSeek.onchange = () => {
+      const dur = el.audio.duration || state.audioMeta?.duration || 0;
+      const t = (Number(el.audioSeek.value) / 1000) * dur;
+      el.audio.currentTime = t;
+      state.seeking = false;
+      syncActiveSegment(t, true);
+    };
+    el.audio.addEventListener("timeupdate", () => syncActiveSegment(el.audio.currentTime, true));
+    el.audio.addEventListener("play", updatePlayButtonUI);
+    el.audio.addEventListener("pause", updatePlayButtonUI);
+    el.audio.addEventListener("ended", () => {
+      updatePlayButtonUI();
+      if (state.set.audioAutoNext && state.chId) {
+        const idx = state.chapters.findIndex((c) => c.chapter_id === state.chId);
+        const next = idx >= 0 && idx + 1 < state.chapters.length ? state.chapters[idx + 1] : null;
+        if (next) {
+          state.autoPlayNext = true;
+          openChapter(next.chapter_id);
+        }
+      }
+    });
 
     $$(".mode-btn").forEach((b) => (b.onclick = () => { state.set.mode = b.dataset.mode; applySettings(); writeStore(KEYS.SET, state.set); }));
     $$(".theme-btn").forEach((b) => (b.onclick = () => { state.set.theme = b.dataset.theme; applySettings(); writeStore(KEYS.SET, state.set); }));
@@ -296,7 +583,8 @@
     window.addEventListener("scroll", scheduleProgressBar, { passive: true });
     document.addEventListener("keydown", (e) => {
       if (e.target.tagName === "INPUT") return;
-      if (e.key === "/") { e.preventDefault(); el.searchBar.classList.remove("hidden"); el.searchInput.focus(); }
+      if (e.key === " " && !el.audioBar.classList.contains("hidden")) { e.preventDefault(); toggleAudioPlayPause(); }
+      else if (e.key === "/") { e.preventDefault(); el.searchBar.classList.remove("hidden"); el.searchInput.focus(); }
       else if (e.key === "Escape") { closeLightbox(); toggleGallery(false); toggleDrawer(false); el.settingsPanel.classList.add("hidden"); }
       else if (e.key.toLowerCase() === "m") toggleDrawer(!el.tocDrawer.classList.contains("open"));
     });
