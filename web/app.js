@@ -3,7 +3,7 @@
 
   const KEYS = { SET: "got_reader_settings_v1", PROG: "got_reader_progress_v1", TTS: "got_reader_edge_tts_v1" };
   const DEF_SET = { mode: "interleaved", theme: "sepia", font: "Lora", fontSize: 18, lineHeight: 1.75 };
-  const DEF_TTS = { mode: "vi", rate: 1, voiceEn: "en-GB-RyanNeural", voiceVi: "vi-VN-NamMinhNeural" };
+  const DEF_TTS = { mode: "vi", rate: 1, voiceEn: "en-GB-RyanNeural", voiceVi: "vi_VN-vais1000-medium" };
   const FONTS = { Lora: '"Lora",Georgia,serif', Merriweather: '"Merriweather",Georgia,serif', Georgia: 'Georgia,"Times New Roman",serif' };
   const GALLERY_MAIN = [
     ["assets/images/cover.jpeg", "Bìa sách — A Game of Thrones"],
@@ -371,7 +371,7 @@
       el.btnPreload.classList.add("hidden");
       const viInfo = state.tts.bookManifest.vi || state.tts.manifest.vi;
       const enInfo = state.tts.bookManifest.en || state.tts.manifest.en;
-      fillSelect(el.voiceVi, viInfo ? [{ id: viInfo.voice, label: "Nam Minh — Audiobook MP3" }] : [], "voiceVi");
+      fillSelect(el.voiceVi, viInfo ? [{ id: viInfo.voice, label: "Piper Offline — Audiobook MP3" }] : [], "voiceVi");
       fillSelect(el.voiceEn, enInfo ? [{ id: enInfo.voice, label: "English — Audiobook MP3" }] : [], "voiceEn");
       if (viInfo && !enInfo) { state.tts.set.mode = "vi"; applyTtsUI(); }
     }

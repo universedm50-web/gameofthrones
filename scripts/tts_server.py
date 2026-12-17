@@ -25,8 +25,9 @@ CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
 CURATED_VOICES = {
     "vi": [
-        {"id": "vi-VN-HoaiMyNeural", "label": "Hoài My — Nữ (Ấm áp, tự nhiên)"},
-        {"id": "vi-VN-NamMinhNeural", "label": "Nam Minh — Nam (Trầm ấm, kể chuyện)"},
+        {"id": "vi_VN-vais1000-medium", "label": "Piper Offline — Audiobook MP3 sẵn (0ms, không lỗi)"},
+        {"id": "vi-VN-NamMinhNeural", "label": "Nam Minh — Edge Online (Nam)"},
+        {"id": "vi-VN-HoaiMyNeural", "label": "Hoài My — Edge Online (Nữ)"},
     ],
     "en": [
         {"id": "en-GB-RyanNeural", "label": "Ryan — Anh-Anh Nam (Hợp phong cách GoT)"},

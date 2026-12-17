@@ -1,8 +1,9 @@
 {
   "vi": {
-    "voice": "vi-VN-NamMinhNeural",
+    "voice": "vi_VN-vais1000-medium",
     "chapters": [
-      "chapter_002"
+      "chapter_002",
+      "chapter_004"
     ]
   }
 }
