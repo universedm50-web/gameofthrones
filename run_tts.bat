@@ -11,9 +11,9 @@ echo Nhan Ctrl+C de tam dung.
 echo.
 
 if exist ".venv\Scripts\python.exe" (
-    ".venv\Scripts\python.exe" "scripts\04_generate_tts.py" --all --voice vi-VN-NamMinhNeural --concurrency 4
+    ".venv\Scripts\python.exe" "scripts\04_generate_tts.py" --all --voice vi-VN-NamMinhNeural --concurrency 6 --push-every 5
 ) else (
-    python "scripts\04_generate_tts.py" --all --voice vi-VN-NamMinhNeural --concurrency 4
+    python "scripts\04_generate_tts.py" --all --voice vi-VN-NamMinhNeural --concurrency 6 --push-every 5
 )
 
 echo.

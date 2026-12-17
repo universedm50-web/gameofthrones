@@ -1,13 +1,16 @@
 """Generate pre-rendered Vietnamese TTS audio per chapter with exact paragraph timestamps.
 
+Uses fast short-chunk Edge TTS (<=160 chars per request, split at sentence/clause boundaries)
+with SentenceBoundary frame-level trimming for:
+  - 100% reliability (avoids Edge TTS hangs on >200-char Vietnamese inputs)
+  - Continuous, zero-pause speech between paragraphs
+  - Lossless MP3 frame slicing (no re-encoding) and exact per-paragraph timestamps
+  - Per-paragraph disk cache (crash-safe resume) and optional auto git push every N chapters
+
 Outputs:
   - web/audio/vi/<chapter_id>.mp3   (single seamless MP3 for the whole chapter)
   - web/audio/vi/<chapter_id>.json  (exact start/end timestamps per paragraph ID)
   - web/audio/vi/index.json         (list of chapters that have audio ready)
-
-Usage:
-  python scripts/04_generate_tts.py --chapters chapter_004 chapter_005 chapter_006
-  python scripts/04_generate_tts.py --all
 """
 
 from __future__ import annotations
@@ -31,9 +34,9 @@ CACHE_DIR = PROJECT_ROOT / "data" / "audio_cache" / "vi"
 OUT_DIR = PROJECT_ROOT / "web" / "audio" / "vi"
 
 DEFAULT_VOICE = "vi-VN-NamMinhNeural"
-DEFAULT_CONCURRENCY = 4
-DEFAULT_PAUSE_MS = 0
-REQUEST_TIMEOUT_SEC = 35
+DEFAULT_CONCURRENCY = 6
+MAX_CHUNK_CHARS = 160
+REQUEST_TIMEOUT_SEC = 18
 
 # MPEG Layer III lookup tables for exact frame parsing
 _BITRATES_V1_L3 = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 0]
@@ -45,12 +48,11 @@ _SAMPLERATES = {
 }
 
 
-def parse_mp3_frames(data: bytes) -> tuple[bytes, float]:
-    """Extract raw MPEG Layer III frames and compute exact playback duration in seconds."""
+def parse_mp3_frames_list(data: bytes) -> list[tuple[bytes, float]]:
+    """Return list of (frame_bytes, frame_duration_sec) for all valid MPEG Layer III frames."""
     n = len(data)
     pos = 0
 
-    # Skip ID3v2 header if present
     if n >= 10 and data[:3] == b"ID3":
         size = (
             ((data[6] & 0x7F) << 21)
@@ -60,11 +62,8 @@ def parse_mp3_frames(data: bytes) -> tuple[bytes, float]:
         )
         pos = 10 + size
 
-    frames = bytearray()
-    total_duration = 0.0
-
+    out: list[tuple[bytes, float]] = []
     while pos + 4 <= n:
-        # Check for ID3v1 tag at end
         if data[pos : pos + 3] == b"TAG":
             break
 
@@ -73,8 +72,8 @@ def parse_mp3_frames(data: bytes) -> tuple[bytes, float]:
             pos += 1
             continue
 
-        version = (b1 >> 3) & 0x03  # 0=2.5, 1=reserved, 2=2, 3=1
-        layer = (b1 >> 1) & 0x03    # 1=Layer III
+        version = (b1 >> 3) & 0x03
+        layer = (b1 >> 1) & 0x03
         br_idx = (b2 >> 4) & 0x0F
         sr_idx = (b2 >> 2) & 0x03
         padding = (b2 >> 1) & 0x01
@@ -92,192 +91,185 @@ def parse_mp3_frames(data: bytes) -> tuple[bytes, float]:
             break
 
         frame = data[pos : pos + frame_len]
-        # Skip Xing / Info VBR metadata frame if present
         if b"Xing" in frame[:64] or b"Info" in frame[:64]:
             pos += frame_len
             continue
 
-        frames.extend(frame)
-        total_duration += samples / samplerate
+        out.append((frame, samples / samplerate))
         pos += frame_len
 
-    return bytes(frames), total_duration
+    return out
 
 
-def get_ffmpeg_exe() -> str | None:
-    try:
-        import imageio_ffmpeg
-
-        return imageio_ffmpeg.get_ffmpeg_exe()
-    except Exception:
-        return shutil.which("ffmpeg")
-
-
-def trim_edge_silence_mp3(mp3_bytes: bytes, ffmpeg: str | None) -> bytes:
-    """Trim leading and trailing dead silence from a single MP3 segment while preserving internal pauses."""
-    if not ffmpeg or not mp3_bytes:
-        return mp3_bytes
-    af = (
-        "silenceremove=start_periods=1:start_silence=0.02:start_threshold=-40dB,"
-        "areverse,"
-        "silenceremove=start_periods=1:start_silence=0.02:start_threshold=-40dB,"
-        "areverse"
-    )
-    cmd = [
-        ffmpeg,
-        "-v",
-        "error",
-        "-f",
-        "mp3",
-        "-i",
-        "pipe:0",
-        "-af",
-        af,
-        "-c:a",
-        "libmp3lame",
-        "-b:a",
-        "48k",
-        "-ar",
-        "24000",
-        "-ac",
-        "1",
-        "-f",
-        "mp3",
-        "pipe:1",
-    ]
-    res = subprocess.run(cmd, input=mp3_bytes, capture_output=True, check=False)
-    if res.returncode == 0 and len(res.stdout) > 200:
-        return res.stdout
-    return mp3_bytes
-
-
-def build_silence_mp3(duration_ms: int) -> tuple[bytes, float]:
-    """Generate a silent 24kHz mono 48kbps MP3 matching edge-tts format."""
-    if duration_ms <= 0:
+def slice_mp3_frames(data: bytes, start_sec: float, end_sec: float) -> tuple[bytes, float]:
+    """Losslessly slice MP3 frames to [start_sec, end_sec]. Returns (bytes, actual_dur)."""
+    frames = parse_mp3_frames_list(data)
+    if not frames:
         return b"", 0.0
 
-    ffmpeg = get_ffmpeg_exe()
-    if not ffmpeg:
-        return b"", 0.0
+    t = 0.0
+    buf = bytearray()
+    actual_dur = 0.0
 
-    sec = f"{duration_ms / 1000.0:.3f}"
-    cmd = [
-        ffmpeg,
-        "-v",
-        "error",
-        "-f",
-        "lavfi",
-        "-i",
-        "anullsrc=r=24000:cl=mono",
-        "-t",
-        sec,
-        "-c:a",
-        "libmp3lame",
-        "-b:a",
-        "48k",
-        "-ar",
-        "24000",
-        "-ac",
-        "1",
-        "-f",
-        "mp3",
-        "pipe:1",
-    ]
-    res = subprocess.run(cmd, capture_output=True, check=False)
-    if res.returncode != 0 or not res.stdout:
-        return b"", 0.0
-    return parse_mp3_frames(res.stdout)
+    for fbytes, fdur in frames:
+        f_end = t + fdur
+        if f_end > start_sec and t < end_sec:
+            buf.extend(fbytes)
+            actual_dur += fdur
+        t = f_end
+
+    if not buf:
+        for fbytes, fdur in frames:
+            buf.extend(fbytes)
+            actual_dur += fdur
+    return bytes(buf), actual_dur
 
 
 def clean_tts_text(text: str) -> str:
     """Clean markdown emphasis and normalize whitespace for natural TTS reading."""
     s = (text or "").replace("*", "")
     s = re.sub(r"\s+", " ", s).strip()
-    # Skip dividers or strings without any alphanumeric characters
     if not re.search(r"[0-9A-Za-zÀ-ỹ]", s):
         return ""
     return s
 
 
-def split_long_text(text: str, max_chars: int = 380) -> list[str]:
-    """Split long Vietnamese paragraphs at sentence boundaries for reliable Edge TTS."""
+def split_short_chunks(text: str, max_chars: int = MAX_CHUNK_CHARS) -> list[str]:
+    """Split text into <=max_chars chunks at sentence, clause, or word boundaries."""
     if len(text) <= max_chars:
         return [text]
-    sentences = re.split(r"(?<=[.!?…\"”])\s+", text)
+
+    # Step 1: split at sentence endings
+    raw_parts = re.split(r"(?<=[.!?…\"”])\s+", text)
     chunks: list[str] = []
+
+    def _split_clause(part: str) -> list[str]:
+        if len(part) <= max_chars:
+            return [part]
+        sub = re.split(r"(?<=[,;:\u2014–-])\s+", part)
+        res: list[str] = []
+        cur = ""
+        for sp in sub:
+            if not sp:
+                continue
+            if cur and len(cur) + 1 + len(sp) > max_chars:
+                res.append(cur)
+                cur = sp
+            elif len(sp) > max_chars:
+                if cur:
+                    res.append(cur)
+                    cur = ""
+                # Word wrap as last resort
+                words = sp.split()
+                wcur = ""
+                for w in words:
+                    if wcur and len(wcur) + 1 + len(w) > max_chars:
+                        res.append(wcur)
+                        wcur = w
+                    else:
+                        wcur = f"{wcur} {w}".strip() if wcur else w
+                if wcur:
+                    cur = wcur
+            else:
+                cur = f"{cur} {sp}".strip() if cur else sp
+        if cur:
+            res.append(cur)
+        return res
+
     cur = ""
-    for sent in sentences:
-        if not sent:
+    for p in raw_parts:
+        p = p.strip()
+        if not p:
             continue
-        if cur and len(cur) + 1 + len(sent) > max_chars:
+        if len(p) > max_chars:
+            if cur:
+                chunks.append(cur)
+                cur = ""
+            chunks.extend(_split_clause(p))
+        elif cur and len(cur) + 1 + len(p) > max_chars:
             chunks.append(cur)
-            cur = sent
+            cur = p
         else:
-            cur = f"{cur} {sent}".strip() if cur else sent
+            cur = f"{cur} {p}".strip() if cur else p
     if cur:
         chunks.append(cur)
-    return chunks or [text]
+
+    return [c for c in chunks if re.search(r"[0-9A-Za-zÀ-ỹ]", c)] or [text]
 
 
-async def synth_chunk(
+async def synth_chunk_trimmed(
     text: str,
     voice: str,
     sem: asyncio.Semaphore,
     retries: int = 5,
 ) -> bytes | None:
-    """Synthesize one text chunk and return raw MP3 bytes."""
+    """Synthesize a short chunk (<=160 chars) and losslessly trim leading/trailing silence."""
     for attempt in range(1, retries + 1):
         try:
             async with sem:
-                comm = edge_tts.Communicate(text=text, voice=voice)
-                buf = bytearray()
+                comm = edge_tts.Communicate(
+                    text=text,
+                    voice=voice,
+                    boundary="SentenceBoundary",
+                )
+                audio_buf = bytearray()
+                first_off: float | None = None
+                last_end: float = 0.0
 
                 async def _collect() -> None:
-                    async for chunk in comm.stream():
-                        if chunk["type"] == "audio":
-                            buf.extend(chunk["data"])
+                    nonlocal first_off, last_end
+                    async for msg in comm.stream():
+                        mtype = msg.get("type")
+                        if mtype == "audio":
+                            audio_buf.extend(msg["data"])
+                        elif mtype in ("SentenceBoundary", "WordBoundary"):
+                            off = msg["offset"] / 10_000_000.0
+                            dur = msg["duration"] / 10_000_000.0
+                            if first_off is None:
+                                first_off = off
+                            last_end = max(last_end, off + dur)
 
                 await asyncio.wait_for(_collect(), timeout=REQUEST_TIMEOUT_SEC)
-                await asyncio.sleep(0.12)
-            if len(buf) > 200:
-                return bytes(buf)
+
+            if len(audio_buf) > 200:
+                raw = bytes(audio_buf)
+                if first_off is not None and last_end > first_off:
+                    sliced, _ = slice_mp3_frames(raw, max(0.0, first_off - 0.01), last_end + 0.015)
+                    if len(sliced) > 200:
+                        return sliced
+                frames = parse_mp3_frames_list(raw)
+                return b"".join(f for f, _ in frames)
         except Exception as exc:
             if attempt == retries:
-                print(f"    [WARN] Loi tao audio chunk ({len(text)} chars): {exc}", flush=True)
-        await asyncio.sleep(min(2.0 * attempt, 10.0))
+                print(f"    [WARN] Loi chunk ({len(text)}c): {type(exc).__name__}", flush=True)
+        await asyncio.sleep(min(1.5 * attempt, 8.0))
     return None
 
 
-async def synth_one(
+async def synth_paragraph(
     text: str,
     out_path: Path,
     voice: str,
     sem: asyncio.Semaphore,
-    retries: int = 5,
 ) -> bool:
-    """Synthesize a single paragraph (auto-splitting long paragraphs) to out_path."""
+    """Synthesize one paragraph into out_path with zero trailing/leading silence."""
     if out_path.exists() and out_path.stat().st_size > 200:
         return True
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
+    chunks = split_short_chunks(text, MAX_CHUNK_CHARS)
+    results = await asyncio.gather(*(synth_chunk_trimmed(c, voice, sem) for c in chunks))
+    if any(r is None for r in results):
+        return False
+
+    merged = b"".join(r for r in results if r)
+    if len(merged) < 200:
+        return False
+
     tmp_path = out_path.with_suffix(".mp3.tmp")
-
-    chunks = split_long_text(text)
-    merged = bytearray()
-    for ch_text in chunks:
-        data = await synth_chunk(ch_text, voice, sem, retries=retries)
-        if not data:
-            return False
-        frames, _ = parse_mp3_frames(data)
-        if not frames:
-            return False
-        merged.extend(frames)
-
-    if len(merged) > 200:
-        tmp_path.write_bytes(bytes(merged))
-        os.replace(tmp_path, out_path)
-        return True
-    return False
+    tmp_path.write_bytes(merged)
+    os.replace(tmp_path, out_path)
+    return True
 
 
 def write_audio_index() -> None:
@@ -289,7 +281,7 @@ def write_audio_index() -> None:
         if (OUT_DIR / f"{ch_id}.mp3").exists():
             ready.append(ch_id)
     idx_path = OUT_DIR / "index.json"
-    tmp_path = idx_path.with_suffix(".tmp")
+    tmp_path = OUT_DIR / "index.json.tmp"
     tmp_path.write_text(
         json.dumps({"chapters": ready, "count": len(ready)}, ensure_ascii=False, indent=2),
         encoding="utf-8",
@@ -301,8 +293,6 @@ async def generate_chapter(
     ch_id: str,
     voice: str,
     concurrency: int,
-    silence_bytes: bytes,
-    silence_dur: float,
     force: bool = False,
 ) -> bool:
     """Generate chapter_XXX.mp3 and chapter_XXX.json for one chapter."""
@@ -348,7 +338,7 @@ async def generate_chapter(
     async def _worker(idx: int, pid: str, text: str) -> tuple[str, Path, bool]:
         nonlocal done_count
         p_file = ch_cache / f"{idx:04d}_{pid}.mp3"
-        ok = await synth_one(text, p_file, voice, sem)
+        ok = await synth_paragraph(text, p_file, voice, sem)
         done_count += 1
         if done_count % 20 == 0 or done_count == len(items):
             print(f"    {ch_id}: {done_count}/{len(items)} doan", flush=True)
@@ -358,35 +348,29 @@ async def generate_chapter(
         *(_worker(i, pid, txt) for i, (pid, txt) in enumerate(items))
     )
 
-    # Concatenate clean MP3 frames (with leading/trailing dead silence trimmed) + exact timestamps
-    ffmpeg = get_ffmpeg_exe()
     merged = bytearray()
     segments: list[dict] = []
     cursor = 0.0
     failed = 0
 
-    for idx, (pid, p_file, ok) in enumerate(results):
+    for pid, p_file, ok in results:
         if not ok or not p_file.exists():
             failed += 1
             continue
-        raw_mp3 = trim_edge_silence_mp3(p_file.read_bytes(), ffmpeg)
-        frames, dur = parse_mp3_frames(raw_mp3)
-        if not frames or dur <= 0:
+        frames = parse_mp3_frames_list(p_file.read_bytes())
+        if not frames:
             failed += 1
             continue
-
+        dur = sum(d for _, d in frames)
         start = round(cursor, 3)
-        merged.extend(frames)
+        for fb, _ in frames:
+            merged.extend(fb)
         cursor += dur
         end = round(cursor, 3)
         segments.append({"id": pid, "start": start, "end": end})
 
-        if idx + 1 < len(results) and silence_bytes:
-            merged.extend(silence_bytes)
-            cursor += silence_dur
-
-    if not segments:
-        print(f"  [ERR] {ch_id} khong tao duoc doan am thanh nao.", flush=True)
+    if failed > 0 or not segments:
+        print(f"  [ERR] {ch_id} bi loi {failed}/{len(items)} doan. Se tu dong thu lai.", flush=True)
         return False
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -406,18 +390,16 @@ async def generate_chapter(
     os.replace(json_tmp, json_out)
     write_audio_index()
 
-    # Clean up per-paragraph cache only if zero failures
-    if failed == 0:
-        shutil.rmtree(ch_cache, ignore_errors=True)
+    shutil.rmtree(ch_cache, ignore_errors=True)
+    shutil.rmtree(CACHE_DIR / f"{ch_id}_batches", ignore_errors=True)
 
     elapsed = time.time() - t0
     size_mb = mp3_out.stat().st_size / (1024 * 1024)
-    mins = cursor / 60.0
     print(
-        f"  [DONE] {ch_id}: {len(segments)} doan, {mins:.1f} phut, {size_mb:.2f} MB (mat {elapsed:.1f}s, loi {failed})",
+        f"  [DONE] {ch_id}: {len(segments)} doan, {cursor/60:.1f} phut, {size_mb:.2f} MB (mat {elapsed:.1f}s)",
         flush=True,
     )
-    return failed == 0
+    return True
 
 
 def load_ordered_chapter_ids() -> list[str]:
@@ -429,108 +411,37 @@ def load_ordered_chapter_ids() -> list[str]:
     return [c["chapter_id"] for c in chapters]
 
 
-def repack_chapter_no_pause(ch_id: str) -> bool:
-    """Slice an existing chapter MP3 by its JSON timestamps, trim edge silences, and re-merge seamlessly."""
-    mp3_path = OUT_DIR / f"{ch_id}.mp3"
-    json_path = OUT_DIR / f"{ch_id}.json"
-    if not mp3_path.exists() or not json_path.exists():
-        print(f"  [SKIP] {ch_id} chua co file de repack.", flush=True)
-        return False
-
-    ffmpeg = get_ffmpeg_exe()
-    if not ffmpeg:
-        print("  [ERR] Khong tim thay ffmpeg.", flush=True)
-        return False
-
-    t0 = time.time()
-    meta = json.loads(json_path.read_text(encoding="utf-8"))
-    old_segs = meta.get("segments") or []
-    old_dur = meta.get("duration", 0.0)
-
-    af = (
-        "silenceremove=start_periods=1:start_silence=0.02:start_threshold=-40dB,"
-        "areverse,"
-        "silenceremove=start_periods=1:start_silence=0.02:start_threshold=-40dB,"
-        "areverse"
-    )
-
-    merged = bytearray()
-    new_segs: list[dict] = []
-    cursor = 0.0
-
-    for seg in old_segs:
-        s_start = float(seg["start"])
-        s_end = float(seg["end"])
-        seg_dur = max(0.05, s_end - s_start)
-        cmd = [
-            ffmpeg,
-            "-v",
-            "error",
-            "-ss",
-            f"{s_start:.3f}",
-            "-t",
-            f"{seg_dur:.3f}",
-            "-i",
-            str(mp3_path),
-            "-af",
-            af,
-            "-c:a",
-            "libmp3lame",
-            "-b:a",
-            "48k",
-            "-ar",
-            "24000",
-            "-ac",
-            "1",
-            "-f",
-            "mp3",
-            "pipe:1",
-        ]
-        res = subprocess.run(cmd, capture_output=True, check=False)
-        if res.returncode != 0 or len(res.stdout) < 100:
-            continue
-        frames, dur = parse_mp3_frames(res.stdout)
-        if not frames or dur <= 0:
-            continue
-        start = round(cursor, 3)
-        merged.extend(frames)
-        cursor += dur
-        end = round(cursor, 3)
-        new_segs.append({"id": seg["id"], "start": start, "end": end})
-
-    if not new_segs:
-        print(f"  [ERR] {ch_id} repack that bai.", flush=True)
-        return False
-
-    mp3_tmp = OUT_DIR / f"{ch_id}.mp3.tmp"
-    json_tmp = OUT_DIR / f"{ch_id}.json.tmp"
-    mp3_tmp.write_bytes(bytes(merged))
-    meta["duration"] = round(cursor, 3)
-    meta["segments"] = new_segs
-    json_tmp.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
-    os.replace(mp3_tmp, mp3_path)
-    os.replace(json_tmp, json_path)
-
-    saved_sec = old_dur - cursor
-    print(
-        f"  [REPACKED] {ch_id}: {len(new_segs)} doan | {old_dur/60:.1f}p -> {cursor/60:.1f}p (da cat {saved_sec:.1f}s khoang lang, mat {time.time()-t0:.1f}s)",
-        flush=True,
-    )
-    return True
+def git_push_batch(total_ready: int, total_all: int) -> None:
+    """Commit and push newly generated web/audio/ files to GitHub."""
+    try:
+        subprocess.run(
+            ["git", "-C", str(PROJECT_ROOT), "add", "web/audio/", "scripts/04_generate_tts.py", "run_tts.bat"],
+            check=True,
+            capture_output=True,
+        )
+        msg = f"Add Vietnamese TTS audio ({total_ready}/{total_all} chapters ready)"
+        c = subprocess.run(
+            ["git", "-C", str(PROJECT_ROOT), "commit", "-m", msg],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        if c.returncode == 0:
+            p = subprocess.run(
+                ["git", "-C", str(PROJECT_ROOT), "push", "origin", "main"],
+                check=False,
+                capture_output=True,
+                text=True,
+            )
+            if p.returncode == 0:
+                print(f"  [GIT] Da day len GitHub ({total_ready}/{total_all} chuong)!", flush=True)
+            else:
+                print(f"  [GIT WARN] Push loi: {p.stderr.strip()[:200]}", flush=True)
+    except Exception as exc:
+        print(f"  [GIT WARN] Khong the push: {exc}", flush=True)
 
 
 async def main_async(args: argparse.Namespace) -> int:
-    if args.repack:
-        ids = args.chapters or [p.stem for p in sorted(OUT_DIR.glob("chapter_*.json"))]
-        print(f"Dang cat khoang nghi cho {len(ids)} chuong...", flush=True)
-        ok_all = True
-        for ch_id in ids:
-            if not repack_chapter_no_pause(ch_id):
-                ok_all = False
-        write_audio_index()
-        print("Hoan tat repack!", flush=True)
-        return 0 if ok_all else 2
-
     if args.chapters:
         target_ids = args.chapters
     elif args.all:
@@ -539,29 +450,63 @@ async def main_async(args: argparse.Namespace) -> int:
         print("Vui long truyen --chapters <id...> hoac --all")
         return 1
 
-    silence_bytes, silence_dur = build_silence_mp3(args.pause_ms)
     print(
-        f"Voice: {args.voice} | Concurrency: {args.concurrency} | Pause: {silence_dur*1000:.0f}ms | Tong: {len(target_ids)} chuong",
+        f"Voice: {args.voice} | Mode: Short-Chunk (<=160c) | Concurrency: {args.concurrency} | Tong: {len(target_ids)} chuong",
         flush=True,
     )
 
-    all_ok = True
+    newly_done = 0
+    failed_ids: list[str] = []
+
     for i, ch_id in enumerate(target_ids, 1):
+        already = (OUT_DIR / f"{ch_id}.mp3").exists() and (OUT_DIR / f"{ch_id}.json").exists()
         print(f"[{i}/{len(target_ids)}] Dang xu ly {ch_id}...", flush=True)
         ok = await generate_chapter(
             ch_id=ch_id,
             voice=args.voice,
             concurrency=args.concurrency,
-            silence_bytes=silence_bytes,
-            silence_dur=silence_dur,
             force=args.force,
         )
         if not ok:
-            all_ok = False
+            failed_ids.append(ch_id)
+            print("  [COOLDOWN] Tam nghi 15s...", flush=True)
+            await asyncio.sleep(15)
+        elif not already:
+            newly_done += 1
+            if args.push_every > 0 and newly_done % args.push_every == 0:
+                ready_cnt = len(list(OUT_DIR.glob("chapter_*.json")))
+                git_push_batch(ready_cnt, len(target_ids))
+
+    for retry_pass in range(1, 4):
+        if not failed_ids:
+            break
+        print(f"\n[RETRY PASS {retry_pass}] Thu lai {len(failed_ids)} chuong loi sau 20s...", flush=True)
+        await asyncio.sleep(20)
+        still_failed: list[str] = []
+        for ch_id in failed_ids:
+            ok = await generate_chapter(
+                ch_id=ch_id,
+                voice=args.voice,
+                concurrency=args.concurrency,
+                force=False,
+            )
+            if ok:
+                newly_done += 1
+                if args.push_every > 0 and newly_done % args.push_every == 0:
+                    ready_cnt = len(list(OUT_DIR.glob("chapter_*.json")))
+                    git_push_batch(ready_cnt, len(target_ids))
+            else:
+                still_failed.append(ch_id)
+                await asyncio.sleep(15)
+        failed_ids = still_failed
 
     write_audio_index()
-    print("Hoan tat!", flush=True)
-    return 0 if all_ok else 2
+    if args.push_every > 0 and newly_done > 0:
+        ready_cnt = len(list(OUT_DIR.glob("chapter_*.json")))
+        git_push_batch(ready_cnt, len(target_ids))
+
+    print(f"Hoan tat! Con loi: {len(failed_ids)} chuong.", flush=True)
+    return 0 if not failed_ids else 2
 
 
 def main() -> int:
@@ -570,13 +515,12 @@ def main() -> int:
         sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
     parser = argparse.ArgumentParser(description="Generate Vietnamese TTS audio for A Game of Thrones reader.")
-    parser.add_argument("--chapters", nargs="+", help="List of chapter IDs (e.g. chapter_004 chapter_005)")
+    parser.add_argument("--chapters", nargs="+", help="List of chapter IDs (e.g. chapter_007 chapter_008)")
     parser.add_argument("--all", action="store_true", help="Generate audio for all chapters in toc.json")
     parser.add_argument("--voice", default=DEFAULT_VOICE, help=f"Edge TTS voice (default: {DEFAULT_VOICE})")
-    parser.add_argument("--concurrency", type=int, default=DEFAULT_CONCURRENCY, help="Parallel TTS requests")
-    parser.add_argument("--pause-ms", type=int, default=DEFAULT_PAUSE_MS, help="Silence pause between paragraphs (ms)")
+    parser.add_argument("--concurrency", type=int, default=DEFAULT_CONCURRENCY, help="Parallel chunk requests")
+    parser.add_argument("--push-every", type=int, default=0, help="Auto git commit & push every N newly generated chapters")
     parser.add_argument("--force", action="store_true", help="Overwrite existing audio files")
-    parser.add_argument("--repack", action="store_true", help="Repack existing chapter MP3s to strip inter-paragraph pauses")
     args = parser.parse_args()
     return asyncio.run(main_async(args))
 
