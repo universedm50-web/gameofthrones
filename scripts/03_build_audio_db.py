@@ -1,14 +1,13 @@
-"""Build structured static MP3 audio database in data/audio/{lang}/{chapter_id}/{para_id}.mp3
-so the web reader plays with 0ms synthesis delay both locally and on GitHub Pages."""
+"""Build 1-MP3-per-chapter audiobook database + paragraph timestamps in data/audiobook/{lang}/
+using 1 single Edge Neural TTS stream per chapter (~78x fewer requests, 0ms gap playback)."""
 
 from __future__ import annotations
 
 import argparse
 import asyncio
-import hashlib
 import json
 import re
-import shutil
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -20,28 +19,75 @@ if hasattr(sys.stdout, "reconfigure"):
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 BILINGUAL_DIR = PROJECT_ROOT / "data" / "bilingual"
-CACHE_DIR = PROJECT_ROOT / "data" / "tts_cache"
-AUDIO_ROOT = PROJECT_ROOT / "data" / "audio"
-MANIFEST_PATH = AUDIO_ROOT / "manifest.json"
+AUDIOBOOK_ROOT = PROJECT_ROOT / "data" / "audiobook"
+MANIFEST_PATH = AUDIOBOOK_ROOT / "manifest.json"
 
 
 def clean_text_for_tts(text: str) -> str:
-    """Exact same text normalization as scripts/tts_server.py."""
     cleaned = re.sub(r"\*+", "", text or "")
     cleaned = re.sub(r"[_#`~]", "", cleaned)
     cleaned = re.sub(r"\s+", " ", cleaned).strip()
     return cleaned
 
 
-def get_legacy_cache_path(text: str, voice: str) -> Path:
-    clean_text = clean_text_for_tts(text)
-    digest = hashlib.sha256(f"{voice}|{clean_text}".encode("utf-8")).hexdigest()[:24]
-    return CACHE_DIR / f"{digest}.mp3"
+def norm_chars(text: str) -> str:
+    return re.sub(r"\W+", "", (text or "").lower())
+
+
+def align_sentences_to_paragraphs(
+    paragraphs: list[tuple[str, str]],
+    sentences: list[tuple[float, float, str]],
+) -> list[dict]:
+    """Align ordered SentenceBoundary events to ordered (para_id, clean_text) paragraphs."""
+    aligned: list[dict] = []
+    sent_idx = 0
+    total_sents = len(sentences)
+    last_end = 0.0
+
+    for p_idx, (pid, text) in enumerate(paragraphs):
+        target_norm = norm_chars(text)
+        target_len = len(target_norm)
+
+        if sent_idx >= total_sents or target_len == 0:
+            aligned.append({"id": pid, "start": round(last_end, 2), "end": round(last_end, 2)})
+            continue
+
+        start_time = sentences[sent_idx][0]
+        end_time = sentences[sent_idx][1]
+        consumed = len(norm_chars(sentences[sent_idx][2]))
+        sent_idx += 1
+
+        # Consume remaining sentences belonging to this paragraph
+        remaining_paras = len(paragraphs) - p_idx - 1
+        while sent_idx < total_sents and consumed < target_len * 0.88:
+            # Leave at least 1 sentence if possible for future non-empty paragraphs only if overshoot is huge
+            next_s_start, next_s_end, next_s_txt = sentences[sent_idx]
+            next_norm = norm_chars(next_s_txt)
+            # Stop if this next sentence clearly matches the START of the next paragraph
+            if remaining_paras > 0 and consumed >= target_len * 0.65:
+                next_p_norm = norm_chars(paragraphs[p_idx + 1][1])
+                if next_norm and next_p_norm.startswith(next_norm[: min(16, len(next_norm))]):
+                    break
+            end_time = next_s_end
+            consumed += len(next_norm)
+            sent_idx += 1
+
+        if start_time < last_end:
+            start_time = last_end
+        if end_time < start_time:
+            end_time = start_time
+        last_end = end_time
+        aligned.append({"id": pid, "start": round(start_time, 2), "end": round(end_time, 2)})
+
+    # If any trailing sentences remained, extend last paragraph end
+    if aligned and sent_idx < total_sents:
+        aligned[-1]["end"] = round(max(aligned[-1]["end"], sentences[-1][1]), 2)
+
+    return aligned
 
 
 def update_manifest(lang: str, voice: str) -> None:
-    """Scan data/audio/{lang}/ and write data/audio/manifest.json."""
-    AUDIO_ROOT.mkdir(parents=True, exist_ok=True)
+    AUDIOBOOK_ROOT.mkdir(parents=True, exist_ok=True)
     manifest: dict = {}
     if MANIFEST_PATH.exists():
         try:
@@ -49,150 +95,185 @@ def update_manifest(lang: str, voice: str) -> None:
         except Exception:
             manifest = {}
 
-    lang_dir = AUDIO_ROOT / lang
+    lang_dir = AUDIOBOOK_ROOT / lang
     chapters_ready: list[str] = []
     if lang_dir.exists():
-        for ch_dir in sorted(lang_dir.iterdir()):
-            if ch_dir.is_dir() and any(ch_dir.glob("*.mp3")):
-                chapters_ready.append(ch_dir.name)
+        for mp3 in sorted(lang_dir.glob("chapter_*.mp3")):
+            ts_file = mp3.with_suffix(".json")
+            if mp3.stat().st_size > 0 and ts_file.exists():
+                chapters_ready.append(mp3.stem)
 
     manifest[lang] = {
         "voice": voice,
         "chapters": chapters_ready,
     }
-    MANIFEST_PATH.write_text(
-        json.dumps(manifest, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
+    MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-async def synthesize_paragraph(
-    sem: asyncio.Semaphore,
-    text: str,
+async def synthesize_chapter(
+    ch_id: str,
+    paragraphs: list[tuple[str, str]],
     voice: str,
-    dest_file: Path,
-    retries: int = 3,
-) -> tuple[bool, bool]:
-    """Ensure dest_file exists (reusing data/tts_cache/ if available). Returns (ok, was_reused)."""
-    clean_text = clean_text_for_tts(text)
-    if not clean_text:
-        return True, True
+    mp3_path: Path,
+    ts_path: Path,
+    retries: int = 4,
+) -> tuple[bool, float]:
+    """Synthesize an entire chapter in 1 Edge TTS call. Returns (ok, duration_sec)."""
+    full_text = "\n\n".join(text for _, text in paragraphs)
+    mp3_path.parent.mkdir(parents=True, exist_ok=True)
 
-    if dest_file.exists() and dest_file.stat().st_size > 0:
-        return True, True
+    for attempt in range(1, retries + 1):
+        tmp_mp3 = mp3_path.with_suffix(f".{attempt}.tmp.mp3")
+        sentences: list[tuple[float, float, str]] = []
+        try:
+            comm = edge_tts.Communicate(text=full_text, voice=voice, boundary="SentenceBoundary")
+            audio_chunks = bytearray()
 
-    # Reuse already-generated MP3 from data/tts_cache/ if present (0ms!)
-    legacy_file = get_legacy_cache_path(clean_text, voice)
-    if legacy_file.exists() and legacy_file.stat().st_size > 0:
-        dest_file.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(legacy_file, dest_file)
-        return True, True
+            async def _collect() -> None:
+                async for chunk in comm.stream():
+                    ctype = chunk.get("type")
+                    if ctype == "audio":
+                        audio_chunks.extend(chunk["data"])
+                    elif ctype == "SentenceBoundary":
+                        offset_s = chunk["offset"] / 1e7
+                        dur_s = chunk["duration"] / 1e7
+                        sentences.append((offset_s, offset_s + dur_s, chunk.get("text", "")))
 
-    async with sem:
-        if dest_file.exists() and dest_file.stat().st_size > 0:
-            return True, True
+            await asyncio.wait_for(_collect(), timeout=180.0)
 
-        dest_file.parent.mkdir(parents=True, exist_ok=True)
-        for attempt in range(1, retries + 1):
-            tmp_file = dest_file.with_suffix(f".{attempt}.tmp.mp3")
-            try:
-                comm = edge_tts.Communicate(text=clean_text, voice=voice)
-                await asyncio.wait_for(comm.save(str(tmp_file)), timeout=20.0)
-                if tmp_file.exists() and tmp_file.stat().st_size > 0:
-                    tmp_file.replace(dest_file)
-                    return True, False
-            except Exception as exc:
-                if tmp_file.exists():
-                    try:
-                        tmp_file.unlink()
-                    except OSError:
-                        pass
-                if attempt < retries:
-                    await asyncio.sleep(1.5 * attempt)
-                else:
-                    print(f"  [Warn] Failed {dest_file.name} after {retries} tries: {str(exc)[:100]}")
-                    return False, False
-    return False, False
+            if len(audio_chunks) > 0 and len(sentences) > 0:
+                tmp_mp3.write_bytes(audio_chunks)
+                tmp_mp3.replace(mp3_path)
+
+                aligned = align_sentences_to_paragraphs(paragraphs, sentences)
+                total_dur = aligned[-1]["end"] if aligned else 0.0
+                ts_payload = {
+                    "chapter_id": ch_id,
+                    "voice": voice,
+                    "duration": total_dur,
+                    "paragraphs": aligned,
+                }
+                ts_path.write_text(json.dumps(ts_payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+                return True, total_dur
+
+            raise RuntimeError(f"Empty stream (bytes={len(audio_chunks)}, sents={len(sentences)})")
+        except Exception as exc:
+            if tmp_mp3.exists():
+                try:
+                    tmp_mp3.unlink()
+                except OSError:
+                    pass
+            if attempt < retries:
+                wait = 4.0 * attempt
+                print(f"  [Retry {attempt}/{retries}] {ch_id} lỗi ({type(exc).__name__}), chờ {wait:.0f}s...")
+                await asyncio.sleep(wait)
+            else:
+                print(f"  [FAIL] {ch_id} sau {retries} lần thử: {type(exc).__name__}: {str(exc)[:120]}")
+                return False, 0.0
+    return False, 0.0
 
 
-async def build_database(lang: str, voice: str, concurrency: int, start_chapter: int) -> None:
-    toc_path = BILINGUAL_DIR / "toc.json"
-    toc = json.loads(toc_path.read_text(encoding="utf-8"))
+def git_commit_and_push(message: str) -> None:
+    try:
+        subprocess.run(["git", "-C", str(PROJECT_ROOT), "add", "data/audiobook/"], check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+        diff = subprocess.run(["git", "-C", str(PROJECT_ROOT), "diff", "--cached", "--quiet"], check=False)
+        if diff.returncode == 0:
+            return
+        subprocess.run(["git", "-C", str(PROJECT_ROOT), "commit", "-m", message], check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+        res = subprocess.run(
+            ["git", "-C", str(PROJECT_ROOT), "push", "origin", "main"],
+            check=False, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, encoding="utf-8", errors="replace",
+        )
+        if res.returncode == 0:
+            print(f"  [Git] Đã push lên GitHub: {message}")
+        else:
+            print(f"  [Git Warn] Push lỗi (sẽ thử lại đợt sau): {res.stderr.strip()[:160]}")
+    except Exception as exc:
+        print(f"  [Git Warn] {exc}")
 
+
+async def build_audiobook(
+    lang: str,
+    voice: str,
+    start_chapter: int,
+    auto_push: bool,
+    push_every: int,
+) -> None:
+    toc = json.loads((BILINGUAL_DIR / "toc.json").read_text(encoding="utf-8"))
     chapters = toc.get("chapters", [])
     ordered = [c for c in chapters if int(c["chapter_id"].split("_")[1]) >= start_chapter]
     ordered += [c for c in chapters if int(c["chapter_id"].split("_")[1]) < start_chapter]
 
-    sem = asyncio.Semaphore(concurrency)
-    total_generated = 0
-    total_reused = 0
-    total_failed = 0
-    t_start = time.time()
+    out_dir = AUDIOBOOK_ROOT / lang
+    out_dir.mkdir(parents=True, exist_ok=True)
 
     print("=" * 74)
-    print(f"  STATIC AUDIO DATABASE | Lang: {lang.upper()} | Voice: {voice}")
-    print(f"  Output: {AUDIO_ROOT / lang} | Chapters: {len(ordered)} | Workers: {concurrency}")
+    print(f"  AUDIOBOOK BUILDER (1 MP3 / CHAPTER) | Lang: {lang.upper()} | Voice: {voice}")
+    print(f"  Output: {out_dir} | Chapters: {len(ordered)} | Auto-push: {auto_push}")
     print("=" * 74)
 
-    for ch_idx, entry in enumerate(ordered, start=1):
+    t_all = time.time()
+    created = skipped = failed = 0
+
+    for idx, entry in enumerate(ordered, start=1):
         ch_id = entry["chapter_id"]
+        mp3_path = out_dir / f"{ch_id}.mp3"
+        ts_path = out_dir / f"{ch_id}.json"
+
+        if mp3_path.exists() and mp3_path.stat().st_size > 0 and ts_path.exists():
+            skipped += 1
+            continue
+
         ch_file = BILINGUAL_DIR / f"{ch_id}.json"
         if not ch_file.exists():
             continue
 
         ch_data = json.loads(ch_file.read_text(encoding="utf-8"))
-        paragraphs = ch_data.get("paragraphs", [])
-        jobs = [
-            (p["id"], p.get(lang, ""))
-            for p in paragraphs
-            if p.get(lang, "").strip()
+        paras = [
+            (p["id"], clean_text_for_tts(p.get(lang, "")))
+            for p in ch_data.get("paragraphs", [])
+            if clean_text_for_tts(p.get(lang, ""))
         ]
-        if not jobs:
+        if not paras:
             continue
 
-        ch_out_dir = AUDIO_ROOT / lang / ch_id
         t0 = time.time()
-        results = await asyncio.gather(
-            *(
-                synthesize_paragraph(sem, text, voice, ch_out_dir / f"{pid}.mp3")
-                for pid, text in jobs
-            )
-        )
-
-        ch_gen = sum(1 for ok, reused in results if ok and not reused)
-        ch_reused = sum(1 for ok, reused in results if ok and reused)
-        ch_fail = sum(1 for ok, _ in results if not ok)
-
-        total_generated += ch_gen
-        total_reused += ch_reused
-        total_failed += ch_fail
-
-        update_manifest(lang, voice)
-
+        ok, dur = await synthesize_chapter(ch_id, paras, voice, mp3_path, ts_path)
         title = entry.get("title_vi") or entry.get("title_en")
-        print(
-            f"[{ch_idx:02d}/{len(ordered)}] {ch_id} ({title}): "
-            f"+{ch_gen} mới, {ch_reused} có sẵn, {ch_fail} lỗi ({time.time() - t0:.1f}s)"
-        )
 
-    elapsed = time.time() - t_start
+        if ok:
+            created += 1
+            update_manifest(lang, voice)
+            size_mb = mp3_path.stat().st_size / (1024 * 1024)
+            print(
+                f"[{idx:02d}/{len(ordered)}] {ch_id} ({title}): "
+                f"OK {size_mb:.2f}MB | {dur / 60:.1f} phút audio ({time.time() - t0:.1f}s)"
+            )
+            if auto_push and created % push_every == 0:
+                git_commit_and_push(f"Add {lang.upper()} chapter audiobook MP3s ({created} new, up to {ch_id})")
+            await asyncio.sleep(1.5)
+        else:
+            failed += 1
+
+    update_manifest(lang, voice)
+    if auto_push:
+        git_commit_and_push(f"Complete {lang.upper()} chapter audiobook MP3 database")
+
     print("=" * 74)
-    print(
-        f"HOÀN TẤT ({elapsed / 60:.1f} phút) | "
-        f"Tạo mới: {total_generated} | Có sẵn: {total_reused} | Lỗi: {total_failed}"
-    )
+    print(f"HOÀN TẤT ({(time.time() - t_all) / 60:.1f} phút) | Tạo mới: {created} | Đã có: {skipped} | Lỗi: {failed}")
     print("=" * 74)
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Build static MP3 database in data/audio/.")
-    parser.add_argument("--lang", choices=["vi", "en"], default="vi", help="Ngôn ngữ (vi/en).")
-    parser.add_argument("--voice", default="vi-VN-NamMinhNeural", help="Mã giọng Edge Neural TTS.")
-    parser.add_argument("--concurrency", type=int, default=4, help="Số luồng tải song song (mặc định: 4).")
-    parser.add_argument("--start-chapter", type=int, default=4, help="Bắt đầu từ chương số (mặc định: 4).")
+    parser = argparse.ArgumentParser(description="Build 1-MP3-per-chapter audiobook + timestamps.")
+    parser.add_argument("--lang", choices=["vi", "en"], default="vi")
+    parser.add_argument("--voice", default="vi-VN-NamMinhNeural")
+    parser.add_argument("--start-chapter", type=int, default=4)
+    parser.add_argument("--auto-push", action="store_true")
+    parser.add_argument("--push-every", type=int, default=12)
     args = parser.parse_args()
 
-    asyncio.run(build_database(args.lang, args.voice, args.concurrency, args.start_chapter))
+    asyncio.run(build_audiobook(args.lang, args.voice, args.start_chapter, args.auto_push, args.push_every))
 
 
 if __name__ == "__main__":

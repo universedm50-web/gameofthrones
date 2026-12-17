@@ -53,8 +53,9 @@
     saveTimer: 0,
     scrollRaf: 0,
     tts: {
-      ok: false, api: false, manifest: {}, set: { ...DEF_TTS },
+      ok: false, api: false, manifest: {}, bookManifest: {}, set: { ...DEF_TTS },
       audio: new Audio(), playing: false, paused: false, idx: -1, lang: "vi", tok: 0,
+      bookActive: false, bookChId: null, bookLang: null, bookTs: null,
       blobs: new Map(), activeAbort: null, prefetchAbort: null, preloadAbort: null, preloading: false,
     },
   };
@@ -340,13 +341,18 @@
   async function initTts() {
     state.tts.set = readStore(KEYS.TTS, DEF_TTS);
     applyTtsUI();
-    const [man, health] = await Promise.all([fetchJson("../data/audio/manifest.json"), fetchJson("/api/tts/health")]);
+    const [bookMan, man, health] = await Promise.all([
+      fetchJson("../data/audiobook/manifest.json"),
+      fetchJson("../data/audio/manifest.json"),
+      fetchJson("/api/tts/health"),
+    ]);
 
     let hasStatic = false;
-    if (man) {
+    for (const [src, target] of [[bookMan, state.tts.bookManifest], [man, state.tts.manifest]]) {
+      if (!src) continue;
       for (const l of ["vi", "en"]) {
-        if (man[l]?.chapters?.length) {
-          state.tts.manifest[l] = { voice: man[l].voice || "", chapters: new Set(man[l].chapters) };
+        if (src[l]?.chapters?.length) {
+          target[l] = { voice: src[l].voice || "", chapters: new Set(src[l].chapters) };
           hasStatic = true;
         }
       }
@@ -363,12 +369,20 @@
       if (v) { fillSelect(el.voiceEn, v.en || [], "voiceEn"); fillSelect(el.voiceVi, v.vi || [], "voiceVi"); }
     } else {
       el.btnPreload.classList.add("hidden");
-      fillSelect(el.voiceVi, state.tts.manifest.vi ? [{ id: state.tts.manifest.vi.voice, label: "Nam Minh — MP3 có sẵn" }] : [], "voiceVi");
-      fillSelect(el.voiceEn, state.tts.manifest.en ? [{ id: state.tts.manifest.en.voice, label: "English — MP3 có sẵn" }] : [], "voiceEn");
-      if (state.tts.manifest.vi && !state.tts.manifest.en) { state.tts.set.mode = "vi"; applyTtsUI(); }
+      const viInfo = state.tts.bookManifest.vi || state.tts.manifest.vi;
+      const enInfo = state.tts.bookManifest.en || state.tts.manifest.en;
+      fillSelect(el.voiceVi, viInfo ? [{ id: viInfo.voice, label: "Nam Minh — Audiobook MP3" }] : [], "voiceVi");
+      fillSelect(el.voiceEn, enInfo ? [{ id: enInfo.voice, label: "English — Audiobook MP3" }] : [], "voiceEn");
+      if (viInfo && !enInfo) { state.tts.set.mode = "vi"; applyTtsUI(); }
     }
     updateTtsIdle();
   }
+
+  const hasBookFor = (chId, lang, voice) => {
+    if (state.tts.set.mode === "bilingual") return false;
+    const info = state.tts.bookManifest[lang];
+    return Boolean(info?.chapters.has(chId) && (!state.tts.api || !info.voice || info.voice === voice));
+  };
 
   const hasStaticFor = (chId, lang, voice) => {
     const info = state.tts.manifest[lang];
@@ -417,8 +431,108 @@
 
   function stopTts() {
     state.tts.tok++; abortFetches();
-    state.tts.playing = state.tts.paused = false; state.tts.idx = -1;
+    state.tts.playing = state.tts.paused = state.tts.bookActive = false;
+    state.tts.idx = -1;
     resetAudio(); clearTtsHl(); updateTtsIdle();
+  }
+
+  function highlightPara(idx, lang, scroll = true) {
+    clearTtsHl();
+    const pair = el.content.querySelector(`.para-pair[data-idx="${idx}"]`);
+    if (!pair) return;
+    pair.classList.add("tts-active", lang === "vi" ? "tts-speaking-vi" : "tts-speaking-en");
+    if (lang === "vi" && state.set.mode === "tap-to-reveal") pair.classList.add("revealed");
+    pair.querySelector(`.para-tts-btn[data-lang="${lang}"]`)?.classList.add("speaking");
+    if (scroll) pair.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  function findParaIdxByTime(tsList, t) {
+    let lo = 0, hi = tsList.length - 1, ans = 0;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1;
+      if (tsList[mid].start <= t + 0.08) { ans = mid; lo = mid + 1; } else { hi = mid - 1; }
+    }
+    return ans;
+  }
+
+  async function playBookChapter(idx, lang) {
+    const chId = state.chId;
+    const paras = state.chData?.paragraphs || [];
+    if (!paras.length) return;
+
+    // Fast path: already loaded this chapter's audiobook MP3 -> instant seek!
+    if (state.tts.bookActive && state.tts.bookChId === chId && state.tts.bookLang === lang && state.tts.bookTs) {
+      const targetPara = paras[idx];
+      const tsItem = state.tts.bookTs.find((x) => x.id === targetPara?.id) || state.tts.bookTs[idx];
+      const a = state.tts.audio;
+      if (tsItem) a.currentTime = tsItem.start;
+      state.tts.idx = idx; state.tts.paused = false;
+      highlightPara(idx, lang, true);
+      el.playIcon.textContent = "⏸";
+      el.ttsStatus.textContent = `Audiobook: đoạn ${idx + 1}/${paras.length} (${lang.toUpperCase()})`;
+      a.play().catch(() => {});
+      updateSeekUI();
+      return;
+    }
+
+    const tok = ++state.tts.tok;
+    abortFetches(); resetAudio();
+    state.tts.playing = true; state.tts.paused = false; state.tts.idx = idx; state.tts.lang = lang;
+    el.playIcon.textContent = "⏳";
+    el.ttsStatus.textContent = `Đang mở Audiobook (${lang.toUpperCase()})...`;
+
+    const tsJson = await fetchJson(`../data/audiobook/${lang}/${chId}.json`);
+    if (state.tts.tok !== tok || !tsJson?.paragraphs?.length) {
+      // Fallback to per-paragraph if timestamp missing
+      state.tts.bookActive = false;
+      return false;
+    }
+
+    const tsList = tsJson.paragraphs;
+    state.tts.bookActive = true; state.tts.bookChId = chId; state.tts.bookLang = lang; state.tts.bookTs = tsList;
+    const pidToIdx = new Map(paras.map((p, i) => [p.id, i]));
+    const startItem = tsList.find((x) => x.id === paras[idx]?.id) || tsList[0];
+
+    const a = state.tts.audio;
+    a.src = `../data/audiobook/${lang}/${chId}.mp3`;
+    a.playbackRate = Number(state.tts.set.rate) || 1;
+    a.onloadedmetadata = () => {
+      if (state.tts.tok !== tok) return;
+      if (startItem && startItem.start > 0) a.currentTime = startItem.start;
+      updateSeekUI();
+    };
+    a.ontimeupdate = () => {
+      if (state.tts.tok !== tok) return;
+      updateSeekUI();
+      const tsPos = findParaIdxByTime(tsList, a.currentTime);
+      const pIdx = pidToIdx.get(tsList[tsPos]?.id);
+      if (pIdx !== undefined && pIdx !== state.tts.idx) {
+        state.tts.idx = pIdx;
+        highlightPara(pIdx, lang, true);
+        el.ttsStatus.textContent = `Audiobook: đoạn ${pIdx + 1}/${paras.length} (${lang.toUpperCase()})`;
+        if (state.chId && paras[pIdx]?.id) saveProgress(state.chId, paras[pIdx].id);
+      }
+    };
+    a.onended = () => {
+      if (state.tts.tok !== tok || !state.tts.playing) return;
+      advanceNextChapter();
+    };
+    a.onerror = () => {
+      if (state.tts.tok !== tok) return;
+      toast("Lỗi mở file Audiobook.");
+      stopTts();
+    };
+
+    highlightPara(idx, lang, true);
+    try {
+      await a.play();
+      if (state.tts.tok !== tok) return;
+      el.playIcon.textContent = "⏸";
+      el.ttsStatus.textContent = `Audiobook: đoạn ${idx + 1}/${paras.length} (${lang.toUpperCase()})`;
+      return true;
+    } catch {
+      return true;
+    }
   }
 
   async function fetchAudioUrl(text, voice, signal, meta) {
@@ -529,6 +643,14 @@
     const paras = state.chData?.paragraphs || [];
     if (idx < 0) { stopTts(); return; }
     if (idx >= paras.length) { advanceNextChapter(); return; }
+
+    // Priority 0: 1-MP3-per-chapter Audiobook (0ms gap, full-chapter seek!)
+    if (hasBookFor(state.chId, lang, voiceId(lang))) {
+      const ok = await playBookChapter(idx, lang);
+      if (ok !== false) return;
+    }
+    state.tts.bookActive = false;
+
     const p = paras[idx], txt = p[lang];
     if (!txt) { const n = nextStep(idx, lang); n ? playStep(n.idx, n.lang) : advanceNextChapter(); return; }
 
@@ -536,14 +658,7 @@
     abortFetches(); resetAudio();
     state.tts.playing = true; state.tts.paused = false; state.tts.idx = idx; state.tts.lang = lang;
 
-    clearTtsHl();
-    const pair = el.content.querySelector(`.para-pair[data-idx="${idx}"]`);
-    if (pair) {
-      pair.classList.add("tts-active", lang === "vi" ? "tts-speaking-vi" : "tts-speaking-en");
-      if (lang === "vi" && state.set.mode === "tap-to-reveal") pair.classList.add("revealed");
-      pair.querySelector(`.para-tts-btn[data-lang="${lang}"]`)?.classList.add("speaking");
-      pair.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
+    highlightPara(idx, lang, true);
 
     const v = voiceId(lang);
     el.playIcon.textContent = "⏸";
@@ -611,6 +726,11 @@
     const a = state.tts.audio, d = Number.isFinite(a.duration) ? a.duration : 0;
     if (d <= 0) return;
     const t = a.currentTime + sec;
+    if (state.tts.bookActive) {
+      a.currentTime = Math.max(0, Math.min(d - 0.1, t));
+      updateSeekUI();
+      return;
+    }
     if (t < 0) { a.currentTime <= 1.2 && state.tts.idx > 0 ? playStep(state.tts.idx - 1, state.tts.lang) : (a.currentTime = 0, updateSeekUI()); return; }
     if (t >= d) { const n = nextStep(state.tts.idx, state.tts.lang); n ? playStep(n.idx, n.lang) : advanceNextChapter(); return; }
     a.currentTime = t; updateSeekUI();
