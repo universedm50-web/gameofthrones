@@ -28,6 +28,7 @@
     settingsPanel: $("settingsPanel"), fontSizeSlider: $("fontSizeSlider"), fontSizeVal: $("fontSizeValue"),
     lhSlider: $("lineHeightSlider"), lhVal: $("lineHeightValue"),
     metaBadge: $("chapterMetaBadge"), titleEn: $("chapterTitleEn"), titleVi: $("chapterTitleVi"),
+    staticViLink: $("btnStaticViLink"),
     tapActions: $("tapRevealActions"), content: $("chapterContent"),
     btnPrevCh: $("btnPrevChapter"), btnNextCh: $("btnNextChapter"),
     galleryModal: $("galleryModal"), galleryMain: $("galleryMainGrid"), galleryCrests: $("galleryCrestGrid"),
@@ -140,6 +141,7 @@
     el.titleEn.textContent = data.title_en;
     el.titleVi.textContent = data.title_vi || "";
     el.toolbarChapter.textContent = `#${num} ${data.title_vi || data.title_en} (${data.title_en})`;
+    if (el.staticViLink) el.staticViLink.href = `vi/${chId}.html`;
     document.title = `${data.title_vi || data.title_en} — A Game of Thrones`;
 
     const paras = data.paragraphs || [];
