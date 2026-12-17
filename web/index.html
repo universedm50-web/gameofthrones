@@ -11,8 +11,8 @@
     href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=13" />
-  <script src="app.js?v=13" defer></script>
+  <link rel="stylesheet" href="styles.css?v=14" />
+  <script src="app.js?v=14" defer></script>
 </head>
 <body>
   <div class="progress-bar-track" aria-hidden="true">
@@ -113,10 +113,6 @@
     </div>
     <div class="drawer-controls">
       <input id="tocFilterInput" type="text" class="toc-filter-input" placeholder="Lọc chương (Bran, Jon, Prologue)..." />
-      <div class="toc-filter-tabs">
-        <button class="filter-tab active" data-filter="all">Tất cả</button>
-        <button class="filter-tab" data-filter="translated">Đã dịch</button>
-      </div>
     </div>
     <div id="tocList" class="toc-list"></div>
     <div class="drawer-footer">
@@ -170,33 +166,6 @@
     <img id="lightboxImg" src="" alt="" />
     <div id="lightboxCaption" class="lightbox-caption"></div>
   </div>
-
-  <section id="ttsPlayer" class="tts-player hidden" aria-label="Trình nghe Audiobook">
-    <div class="tts-seek-row">
-      <span id="ttsTimeCurrent" class="tts-time">0:00</span>
-      <input id="ttsSeekBar" class="tts-seek-bar" type="range" min="0" max="100" step="0.1" value="0" aria-label="Thanh tua" />
-      <span id="ttsTimeTotal" class="tts-time">0:00</span>
-    </div>
-    <div class="tts-player-inner">
-      <div class="tts-transport">
-        <button id="btnTtsPrev" class="tts-icon-btn" title="Đoạn trước">⏮</button>
-        <button id="btnTtsRewind" class="tts-seek-btn" title="Tua lùi 5 giây">-5s</button>
-        <button id="btnTtsPlayPause" class="tts-play-btn" title="Phát / Tạm dừng"><span id="ttsPlayIcon">▶</span></button>
-        <button id="btnTtsForward" class="tts-seek-btn" title="Tua tiến 5 giây">+5s</button>
-        <button id="btnTtsStop" class="tts-icon-btn" title="Dừng hẳn">⏹</button>
-        <button id="btnTtsNext" class="tts-icon-btn" title="Đoạn tiếp theo">⏭</button>
-        <div class="tts-status-wrap"><span id="ttsStatusText" class="tts-status-text">Audiobook · Sẵn sàng</span></div>
-      </div>
-      <div class="tts-controls">
-        <div class="tts-speed-group" role="group" aria-label="Tốc độ">
-          <button class="tts-speed-btn" data-rate="0.75">0.75x</button>
-          <button class="tts-speed-btn active" data-rate="1">1.0x</button>
-          <button class="tts-speed-btn" data-rate="1.25">1.25x</button>
-          <button class="tts-speed-btn" data-rate="1.5">1.5x</button>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <div id="toast" class="toast hidden"></div>
 </body>
