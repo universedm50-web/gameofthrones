@@ -1,9 +1,8 @@
 (() => {
   "use strict";
 
-  const KEYS = { SET: "got_reader_settings_v1", PROG: "got_reader_progress_v1", TTS: "got_reader_edge_tts_v1" };
+  const KEYS = { SET: "got_reader_settings_v1", PROG: "got_reader_progress_v1", RATE: "got_reader_audio_rate_v1" };
   const DEF_SET = { mode: "interleaved", theme: "sepia", font: "Lora", fontSize: 18, lineHeight: 1.75 };
-  const DEF_TTS = { mode: "vi", rate: 1, voiceEn: "en-GB-RyanNeural", voiceVi: "vi_VN-vais1000-medium" };
   const FONTS = { Lora: '"Lora",Georgia,serif', Merriweather: '"Merriweather",Georgia,serif', Georgia: 'Georgia,"Times New Roman",serif' };
   const GALLERY_MAIN = [
     ["assets/images/cover.jpeg", "Bìa sách — A Game of Thrones"],
@@ -33,16 +32,14 @@
     btnPrevCh: $("btnPrevChapter"), btnNextCh: $("btnNextChapter"),
     galleryModal: $("galleryModal"), galleryMain: $("galleryMainGrid"), galleryCrests: $("galleryCrestGrid"),
     lightbox: $("lightbox"), lightboxImg: $("lightboxImg"), lightboxCap: $("lightboxCaption"),
-    ttsPlayer: $("ttsPlayer"), seekBar: $("ttsSeekBar"), timeCur: $("ttsTimeCurrent"), timeTot: $("ttsTimeTotal"),
-    playIcon: $("ttsPlayIcon"), ttsStatus: $("ttsStatusText"),
-    btnPreload: $("btnPreloadChapter"), btnVoices: $("btnToggleVoices"), voicesDrawer: $("ttsVoicesDrawer"),
-    voiceEn: $("voiceSelectEn"), voiceVi: $("voiceSelectVi"), toast: $("toast"),
+    player: $("ttsPlayer"), seekBar: $("ttsSeekBar"), timeCur: $("ttsTimeCurrent"), timeTot: $("ttsTimeTotal"),
+    playIcon: $("ttsPlayIcon"), status: $("ttsStatusText"), toast: $("toast"),
   };
 
   const state = {
     set: { ...DEF_SET },
     chapters: [],
-    chapterCache: new Map(),
+    cache: new Map(),
     chId: null,
     chData: null,
     tocText: "",
@@ -52,15 +49,20 @@
     observer: null,
     saveTimer: 0,
     scrollRaf: 0,
-    tts: {
-      ok: false, api: false, manifest: {}, bookManifest: {}, set: { ...DEF_TTS },
-      audio: new Audio(), playing: false, paused: false, idx: -1, lang: "vi", tok: 0,
-      bookActive: false, bookChId: null, bookLang: null, bookTs: null,
-      blobs: new Map(), activeAbort: null, prefetchAbort: null, preloadAbort: null, preloading: false,
+    audio: {
+      el: new Audio(),
+      readyChapters: new Set(),
+      rate: 1,
+      playing: false,
+      paused: false,
+      loadedCh: null,
+      ts: null,
+      idx: -1,
+      tok: 0,
     },
   };
 
-  /* ---------- Utilities ---------- */
+  /* ---------- Helpers ---------- */
   const esc = (s) => String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const md = (s) => esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>");
   const fmtTime = (sec) => {
@@ -71,20 +73,15 @@
   const readStore = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || "{}") }; } catch { return { ...d }; } };
   const writeStore = (k, v) => localStorage.setItem(k, JSON.stringify(v));
   const toast = (msg) => {
-    el.toast.textContent = msg;
-    el.toast.classList.remove("hidden");
-    clearTimeout(toast._t);
-    toast._t = setTimeout(() => el.toast.classList.add("hidden"), 2500);
+    el.toast.textContent = msg; el.toast.classList.remove("hidden");
+    clearTimeout(toast._t); toast._t = setTimeout(() => el.toast.classList.add("hidden"), 2400);
   };
-  const fetchJson = async (url) => {
-    try { const r = await fetch(url); return r.ok ? await r.json() : null; } catch { return null; }
-  };
+  const fetchJson = async (url) => { try { const r = await fetch(url); return r.ok ? await r.json() : null; } catch { return null; } };
 
   /* ---------- Settings & Progress ---------- */
   function applySettings() {
     const { mode, theme, font, fontSize, lineHeight } = state.set;
-    el.html.dataset.mode = mode;
-    el.html.dataset.theme = theme;
+    el.html.dataset.mode = mode; el.html.dataset.theme = theme;
     el.html.style.setProperty("--reader-font", FONTS[font] || FONTS.Lora);
     el.html.style.setProperty("--reader-size", `${fontSize}px`);
     el.html.style.setProperty("--reader-lh", String(lineHeight));
@@ -96,56 +93,55 @@
     el.tapActions.classList.toggle("hidden", mode !== "tap-to-reveal");
   }
 
-  function saveProgress(chId, paraId) {
+  function saveProgress(chId, pid) {
     const p = readStore(KEYS.PROG, {});
     p.lastChapterId = chId;
-    if (paraId) { p.paragraphs = p.paragraphs || {}; p.paragraphs[chId] = paraId; }
+    if (pid) { p.paragraphs = p.paragraphs || {}; p.paragraphs[chId] = pid; }
     writeStore(KEYS.PROG, p);
   }
 
   /* ---------- Data & TOC ---------- */
-  async function loadChapterJson(chId) {
-    if (state.chapterCache.has(chId)) return state.chapterCache.get(chId);
-    let data = await fetchJson(`../data/bilingual/${chId}.json`);
-    let translated = true;
-    if (!data) { translated = false; data = await fetchJson(`../data/en/${chId}.json`); }
+  async function loadChapter(chId) {
+    if (state.cache.has(chId)) return state.cache.get(chId);
+    const data = await fetchJson(`../data/bilingual/${chId}.json`);
     if (!data) return null;
-    const entry = { data, translated };
-    if (state.chapterCache.size >= 15) state.chapterCache.delete(state.chapterCache.keys().next().value);
-    state.chapterCache.set(chId, entry);
-    return entry;
+    if (state.cache.size >= 15) state.cache.delete(state.cache.keys().next().value);
+    state.cache.set(chId, data);
+    return data;
   }
 
   async function initData() {
-    const [biToc, enToc] = await Promise.all([fetchJson("../data/bilingual/toc.json"), fetchJson("../data/en/toc.json")]);
-    const biMap = new Map((biToc?.chapters || []).map((c) => [c.chapter_id, c]));
-    state.chapters = (enToc?.chapters || biToc?.chapters || []).map((c) => {
-      const bi = biMap.get(c.chapter_id);
-      return { ...c, title_vi: bi ? bi.title_vi : null, translated: Boolean(bi) };
-    });
+    const [toc, man] = await Promise.all([
+      fetchJson("../data/bilingual/toc.json"),
+      fetchJson("../data/audiobook/manifest.json"),
+    ]);
 
-    const done = state.chapters.filter((c) => c.translated).length;
-    el.tocProgress.textContent = `Đã dịch: ${done} / ${state.chapters.length} mục`;
+    if (man?.vi?.chapters?.length) {
+      state.audio.readyChapters = new Set(man.vi.chapters);
+      el.player.classList.remove("hidden");
+      document.body.classList.add("tts-ready");
+    }
+
+    state.chapters = (toc?.chapters || []).map((c) => ({ ...c, translated: true }));
+    el.tocProgress.textContent = `${state.chapters.length} chương · ${state.audio.readyChapters.size} Audiobook`;
     renderToc();
 
     const saved = readStore(KEYS.PROG, {});
-    let startId = saved.lastChapterId;
-    if (!startId || !state.chapters.some((c) => c.chapter_id === startId)) {
-      const list = state.chapters.filter((c) => c.translated);
-      startId = list.length ? list[list.length - 1].chapter_id : state.chapters[0]?.chapter_id;
-    }
+    const startId = saved.lastChapterId && state.chapters.some((c) => c.chapter_id === saved.lastChapterId)
+      ? saved.lastChapterId
+      : (state.chapters.find((c) => c.chapter_id === "chapter_004")?.chapter_id || state.chapters[0]?.chapter_id);
     if (startId) await openChapter(startId, saved.paragraphs?.[startId] || null);
   }
 
   function renderToc() {
     const q = state.tocText.trim().toLowerCase();
     const groups = {
-      front_matter: ["Phần mở đầu (Front Matter)", []],
+      front_matter: ["Phần mở đầu", []],
       chapter: ["Các chương truyện chính", []],
-      appendix: ["Phụ lục & Gia phả (Appendix)", []],
+      appendix: ["Phụ lục & Gia phả", []],
     };
     for (const c of state.chapters) {
-      if (state.tocOnlyDone && !c.translated) continue;
+      if (state.tocOnlyDone && !state.audio.readyChapters.has(c.chapter_id)) continue;
       if (q && !`${c.chapter_id} ${c.title_en} ${c.title_vi || ""}`.toLowerCase().includes(q)) continue;
       (groups[c.section_type] || groups.chapter)[1].push(c);
     }
@@ -156,13 +152,12 @@
       html.push(`<div class="toc-group-label">${label}</div>`);
       for (const c of items) {
         const num = c.chapter_id.slice(8);
-        const title = c.title_vi ? `${num}. ${c.title_vi}` : `${num}. ${c.title_en}`;
-        const sub = c.title_vi ? `${c.title_en} · ${c.paragraph_count} đoạn` : `${c.paragraph_count} đoạn (EN)`;
+        const hasAudio = state.audio.readyChapters.has(c.chapter_id);
         html.push(
           `<button class="toc-item${c.chapter_id === state.chId ? " active" : ""}" data-ch="${c.chapter_id}">` +
-          `<div class="toc-item-main"><span class="toc-item-title">${esc(title)}</span>` +
-          `<span class="toc-item-sub">${esc(sub)}</span></div>` +
-          `<span class="toc-badge ${c.translated ? "done" : "pending"}">${c.translated ? "Đã dịch" : "Chưa dịch"}</span></button>`
+          `<div class="toc-item-main"><span class="toc-item-title">${esc(`${num}. ${c.title_vi || c.title_en}`)}</span>` +
+          `<span class="toc-item-sub">${esc(`${c.title_en} · ${c.paragraph_count} đoạn`)}</span></div>` +
+          `<span class="toc-badge ${hasAudio ? "done" : "pending"}">${hasAudio ? "🎧 Audio" : "Đọc chữ"}</span></button>`
         );
       }
     }
@@ -170,49 +165,33 @@
   }
 
   /* ---------- Chapter Rendering ---------- */
-  async function openChapter(chId, scrollParaId = null) {
-    cancelPreload();
-    stopTts();
+  async function openChapter(chId, scrollPid = null) {
+    stopAudio();
     state.chId = chId;
     clearSearch();
     el.content.innerHTML = '<div class="loading-state">Đang tải chương...</div>';
 
-    const loaded = await loadChapterJson(chId);
-    if (!loaded) { el.content.innerHTML = `<div class="loading-state">Không tải được ${esc(chId)}.</div>`; return; }
+    const data = await loadChapter(chId);
+    if (!data) { el.content.innerHTML = `<div class="loading-state">Không tải được ${esc(chId)}.</div>`; return; }
 
-    const { data, translated } = loaded;
     state.chData = data;
-    saveProgress(chId, scrollParaId);
+    saveProgress(chId, scrollPid);
 
     const num = chId.slice(8);
     const secMap = { front_matter: "Front Matter", chapter: "Chương truyện", appendix: "Phụ lục" };
     el.metaBadge.textContent = `${secMap[data.section_type] || "Mục"} · #${num}`;
     el.titleEn.textContent = data.title_en;
-    el.titleVi.textContent = translated ? (data.title_vi || "") : "(Chưa có bản dịch)";
-    el.toolbarChapter.textContent = translated && data.title_vi ? `#${num} ${data.title_vi} (${data.title_en})` : `#${num} ${data.title_en}`;
+    el.titleVi.textContent = data.title_vi || "";
+    el.toolbarChapter.textContent = `#${num} ${data.title_vi || data.title_en} (${data.title_en})`;
     document.title = `${data.title_vi || data.title_en} — A Game of Thrones`;
 
     const paras = data.paragraphs || [];
-    const parts = [];
-    if (!translated) {
-      parts.push('<div class="untranslated-banner"><strong>Chương chưa dịch.</strong> Đang hiển thị bản gốc tiếng Anh.</div>');
-    }
-    if (!paras.length) {
-      parts.push('<div class="loading-state">Trang phân cách (không có đoạn văn).</div>');
-    } else {
-      for (let i = 0; i < paras.length; i++) {
-        const p = paras[i];
-        const hasVi = translated && Boolean(p.vi);
-        parts.push(
-          `<div class="para-pair${hasVi ? " has-vi" : ""}" id="${p.id}" data-pid="${p.id}" data-idx="${i}">` +
-          `<div class="para-tts-actions"><button type="button" class="para-tts-btn" data-lang="en">🔊 EN</button>` +
-          (hasVi ? `<button type="button" class="para-tts-btn" data-lang="vi">🔊 VI</button>` : "") +
-          `</div><p class="para-en">${md(p.en)}</p>` +
-          (hasVi ? `<p class="para-vi">${md(p.vi)}</p>` : "") + `</div>`
-        );
-      }
-    }
-    el.content.innerHTML = parts.join("");
+    el.content.innerHTML = paras.length
+      ? paras.map((p, i) =>
+          `<div class="para-pair${p.vi ? " has-vi" : ""}" id="${p.id}" data-pid="${p.id}" data-idx="${i}">` +
+          `<p class="para-en">${md(p.en)}</p>${p.vi ? `<p class="para-vi">${md(p.vi)}</p>` : ""}</div>`
+        ).join("")
+      : '<div class="loading-state">Trang phân cách (không có đoạn văn).</div>';
 
     const idx = state.chapters.findIndex((c) => c.chapter_id === chId);
     const prev = idx > 0 ? state.chapters[idx - 1] : null;
@@ -224,28 +203,22 @@
     el.btnNextCh.textContent = next ? `${next.title_vi || next.title_en} →` : "Chương tiếp theo →";
     el.btnNextCh.onclick = next ? () => openChapter(next.chapter_id) : null;
 
-    // Prefetch next chapter JSON silently for 0ms chapter transitions
-    if (next) loadChapterJson(next.chapter_id);
-
+    if (next) loadChapter(next.chapter_id);
     renderToc();
     setupObserver();
-    updateTtsIdle();
+    updateIdleStatus();
 
-    if (scrollParaId) {
-      const target = $(scrollParaId);
-      if (target) requestAnimationFrame(() => { target.scrollIntoView({ block: "start" }); toast(`Mở lại vị trí cũ (${scrollParaId})`); });
+    if (scrollPid) {
+      const target = $(scrollPid);
+      if (target) requestAnimationFrame(() => target.scrollIntoView({ block: "start" }));
     } else {
       window.scrollTo(0, 0);
     }
     scheduleProgressBar();
-
-    if (state.tts.ok && paras.length) {
-      prefetchUpcoming({ idx: 0, lang: state.tts.set.mode === "vi" ? "vi" : "en" });
-    }
   }
 
   function setupObserver() {
-    if (state.observer) state.observer.disconnect();
+    state.observer?.disconnect();
     const pairs = el.content.querySelectorAll(".para-pair");
     if (!pairs.length) return;
     state.observer = new IntersectionObserver((entries) => {
@@ -271,9 +244,7 @@
   /* ---------- Search ---------- */
   function clearHighlights() {
     el.content.querySelectorAll("mark.search-hl").forEach((m) => {
-      const p = m.parentNode;
-      p.replaceChild(document.createTextNode(m.textContent), m);
-      p.normalize();
+      const p = m.parentNode; p.replaceChild(document.createTextNode(m.textContent), m); p.normalize();
     });
     state.matches = []; state.matchIdx = -1;
   }
@@ -320,426 +291,159 @@
     ).join("");
   }
 
-  /* ---------- Audio Engine (Static MP3 DB + Local Edge TTS Fallback) ---------- */
-  const voiceId = (lang) => (lang === "vi" ? state.tts.set.voiceVi : state.tts.set.voiceEn);
-
-  function applyTtsUI() {
-    const { mode, rate } = state.tts.set;
-    $$(".tts-mode-btn").forEach((b) => b.classList.toggle("active", b.dataset.ttsMode === mode));
-    $$(".tts-speed-btn").forEach((b) => b.classList.toggle("active", Number(b.dataset.rate) === Number(rate)));
-    state.tts.audio.playbackRate = Number(rate) || 1;
-  }
-
-  function fillSelect(sel, list, key) {
-    const saved = state.tts.set[key];
-    sel.innerHTML = list.map((v) => `<option value="${esc(v.id)}"${v.id === saved ? " selected" : ""}>${esc(v.label)}</option>`).join("");
-    if (list.length && !list.some((v) => v.id === saved)) {
-      sel.selectedIndex = 0; state.tts.set[key] = list[0].id; writeStore(KEYS.TTS, state.tts.set);
-    }
-  }
-
-  async function initTts() {
-    state.tts.set = readStore(KEYS.TTS, DEF_TTS);
-    applyTtsUI();
-    const [bookMan, man, health] = await Promise.all([
-      fetchJson("../data/audiobook/manifest.json"),
-      fetchJson("../data/audio/manifest.json"),
-      fetchJson("/api/tts/health"),
-    ]);
-
-    let hasStatic = false;
-    for (const [src, target] of [[bookMan, state.tts.bookManifest], [man, state.tts.manifest]]) {
-      if (!src) continue;
-      for (const l of ["vi", "en"]) {
-        if (src[l]?.chapters?.length) {
-          target[l] = { voice: src[l].voice || "", chapters: new Set(src[l].chapters) };
-          hasStatic = true;
-        }
-      }
-    }
-    state.tts.api = health?.status === "ok";
-    state.tts.ok = hasStatic || state.tts.api;
-    if (!state.tts.ok) return;
-
-    el.ttsPlayer.classList.remove("hidden");
-    document.body.classList.add("tts-ready");
-
-    if (state.tts.api) {
-      const v = await fetchJson("/api/tts/voices");
-      if (v) { fillSelect(el.voiceEn, v.en || [], "voiceEn"); fillSelect(el.voiceVi, v.vi || [], "voiceVi"); }
-    } else {
-      el.btnPreload.classList.add("hidden");
-      const viInfo = state.tts.bookManifest.vi || state.tts.manifest.vi;
-      const enInfo = state.tts.bookManifest.en || state.tts.manifest.en;
-      fillSelect(el.voiceVi, viInfo ? [{ id: viInfo.voice, label: "Piper Offline — Audiobook MP3" }] : [], "voiceVi");
-      fillSelect(el.voiceEn, enInfo ? [{ id: enInfo.voice, label: "English — Audiobook MP3" }] : [], "voiceEn");
-      if (viInfo && !enInfo) { state.tts.set.mode = "vi"; applyTtsUI(); }
-    }
-    updateTtsIdle();
-  }
-
-  const hasBookFor = (chId, lang, voice) => {
-    if (state.tts.set.mode === "bilingual") return false;
-    const info = state.tts.bookManifest[lang];
-    return Boolean(info?.chapters.has(chId) && (!state.tts.api || !info.voice || info.voice === voice));
-  };
-
-  const hasStaticFor = (chId, lang, voice) => {
-    const info = state.tts.manifest[lang];
-    return Boolean(info?.chapters.has(chId) && (!state.tts.api || !info.voice || info.voice === voice));
-  };
-
-  const nextStep = (idx, lang) => {
-    const paras = state.chData?.paragraphs || [];
-    const m = state.tts.set.mode;
-    if (m === "bilingual") {
-      if (lang === "en" && paras[idx]?.vi) return { idx, lang: "vi" };
-      return idx + 1 < paras.length ? { idx: idx + 1, lang: "en" } : null;
-    }
-    return idx + 1 < paras.length ? { idx: idx + 1, lang: m === "vi" ? "vi" : "en" } : null;
-  };
-
-  function abortFetches() {
-    state.tts.activeAbort?.abort(); state.tts.activeAbort = null;
-    state.tts.prefetchAbort?.abort(); state.tts.prefetchAbort = null;
+  /* ---------- Offline Piper Audiobook Engine (1 MP3 / Chapter) ---------- */
+  function applyRate(rate) {
+    state.audio.rate = rate;
+    state.audio.el.playbackRate = rate;
+    $$(".tts-speed-btn").forEach((b) => b.classList.toggle("active", Number(b.dataset.rate) === rate));
+    localStorage.setItem(KEYS.RATE, String(rate));
   }
 
   function updateSeekUI() {
-    const a = state.tts.audio, d = Number.isFinite(a.duration) ? a.duration : 0, c = Number.isFinite(a.currentTime) ? a.currentTime : 0;
+    const a = state.audio.el, d = Number.isFinite(a.duration) ? a.duration : 0, c = Number.isFinite(a.currentTime) ? a.currentTime : 0;
     el.timeCur.textContent = fmtTime(c); el.timeTot.textContent = fmtTime(d);
     el.seekBar.max = d > 0 ? String(d) : "100"; el.seekBar.value = d > 0 ? String(Math.min(c, d)) : "0";
   }
 
-  function resetAudio() {
-    const a = state.tts.audio;
-    a.onended = a.onerror = a.ontimeupdate = a.onloadedmetadata = null;
-    a.pause(); a.currentTime = 0;
-    el.seekBar.value = "0"; el.timeCur.textContent = el.timeTot.textContent = "0:00";
+  function clearAudioHl() { el.content.querySelectorAll(".tts-active").forEach((n) => n.classList.remove("tts-active")); }
+
+  function highlightPara(idx) {
+    clearAudioHl();
+    const pair = el.content.querySelector(`.para-pair[data-idx="${idx}"]`);
+    if (!pair) return;
+    pair.classList.add("tts-active");
+    if (state.set.mode === "tap-to-reveal") pair.classList.add("revealed");
+    pair.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 
-  function clearTtsHl() {
-    el.content.querySelectorAll(".tts-active").forEach((n) => n.classList.remove("tts-active", "tts-speaking-en", "tts-speaking-vi"));
-    el.content.querySelectorAll(".para-tts-btn.speaking").forEach((b) => b.classList.remove("speaking"));
-  }
-
-  function updateTtsIdle() {
-    if (state.tts.playing) return;
+  function updateIdleStatus() {
+    if (state.audio.playing) return;
+    const has = state.audio.readyChapters.has(state.chId);
     const n = state.chData?.paragraphs?.length || 0;
-    el.ttsStatus.textContent = n ? `Sẵn sàng · ${n} đoạn` : "Không có đoạn văn";
+    el.status.textContent = has ? `Audiobook · ${n} đoạn` : "Chương này đang xuất Audiobook...";
     el.playIcon.textContent = "▶";
   }
 
-  function stopTts() {
-    state.tts.tok++; abortFetches();
-    state.tts.playing = state.tts.paused = state.tts.bookActive = false;
-    state.tts.idx = -1;
-    resetAudio(); clearTtsHl(); updateTtsIdle();
+  function stopAudio() {
+    state.audio.tok++;
+    const a = state.audio.el;
+    a.onended = a.onerror = a.ontimeupdate = a.onloadedmetadata = null;
+    a.pause(); a.currentTime = 0;
+    state.audio.playing = state.audio.paused = false;
+    state.audio.loadedCh = null; state.audio.ts = null; state.audio.idx = -1;
+    el.seekBar.value = "0"; el.timeCur.textContent = el.timeTot.textContent = "0:00";
+    clearAudioHl(); updateIdleStatus();
   }
 
-  function highlightPara(idx, lang, scroll = true) {
-    clearTtsHl();
-    const pair = el.content.querySelector(`.para-pair[data-idx="${idx}"]`);
-    if (!pair) return;
-    pair.classList.add("tts-active", lang === "vi" ? "tts-speaking-vi" : "tts-speaking-en");
-    if (lang === "vi" && state.set.mode === "tap-to-reveal") pair.classList.add("revealed");
-    pair.querySelector(`.para-tts-btn[data-lang="${lang}"]`)?.classList.add("speaking");
-    if (scroll) pair.scrollIntoView({ behavior: "smooth", block: "center" });
-  }
-
-  function findParaIdxByTime(tsList, t) {
-    let lo = 0, hi = tsList.length - 1, ans = 0;
+  function findParaByTime(ts, t) {
+    let lo = 0, hi = ts.length - 1, ans = 0;
     while (lo <= hi) {
       const mid = (lo + hi) >> 1;
-      if (tsList[mid].start <= t + 0.08) { ans = mid; lo = mid + 1; } else { hi = mid - 1; }
+      if (ts[mid].start <= t + 0.08) { ans = mid; lo = mid + 1; } else { hi = mid - 1; }
     }
     return ans;
   }
 
-  async function playBookChapter(idx, lang) {
-    const chId = state.chId;
-    const paras = state.chData?.paragraphs || [];
+  async function playFromPara(idx) {
+    const chId = state.chId, paras = state.chData?.paragraphs || [];
     if (!paras.length) return;
+    if (!state.audio.readyChapters.has(chId)) {
+      toast("Chương này đang được xuất file Audiobook MP3.");
+      return;
+    }
 
-    // Fast path: already loaded this chapter's audiobook MP3 -> instant seek!
-    if (state.tts.bookActive && state.tts.bookChId === chId && state.tts.bookLang === lang && state.tts.bookTs) {
-      const targetPara = paras[idx];
-      const tsItem = state.tts.bookTs.find((x) => x.id === targetPara?.id) || state.tts.bookTs[idx];
-      const a = state.tts.audio;
-      if (tsItem) a.currentTime = tsItem.start;
-      state.tts.idx = idx; state.tts.paused = false;
-      highlightPara(idx, lang, true);
+    const clamped = Math.max(0, Math.min(paras.length - 1, idx));
+
+    // Fast seek if chapter MP3 is already loaded
+    if (state.audio.loadedCh === chId && state.audio.ts) {
+      const item = state.audio.ts.find((x) => x.id === paras[clamped].id) || state.audio.ts[clamped];
+      if (item) state.audio.el.currentTime = item.start;
+      state.audio.idx = clamped; state.audio.playing = true; state.audio.paused = false;
+      highlightPara(clamped);
       el.playIcon.textContent = "⏸";
-      el.ttsStatus.textContent = `Audiobook: đoạn ${idx + 1}/${paras.length} (${lang.toUpperCase()})`;
-      a.play().catch(() => {});
+      el.status.textContent = `Audiobook · đoạn ${clamped + 1}/${paras.length}`;
+      state.audio.el.play().catch(() => {});
       updateSeekUI();
       return;
     }
 
-    const tok = ++state.tts.tok;
-    abortFetches(); resetAudio();
-    state.tts.playing = true; state.tts.paused = false; state.tts.idx = idx; state.tts.lang = lang;
-    el.playIcon.textContent = "⏳";
-    el.ttsStatus.textContent = `Đang mở Audiobook (${lang.toUpperCase()})...`;
-
-    const tsJson = await fetchJson(`../data/audiobook/${lang}/${chId}.json`);
-    if (state.tts.tok !== tok || !tsJson?.paragraphs?.length) {
-      // Fallback to per-paragraph if timestamp missing
-      state.tts.bookActive = false;
-      return false;
+    const tok = ++state.audio.tok;
+    const tsJson = await fetchJson(`../data/audiobook/vi/${chId}.json`);
+    if (state.audio.tok !== tok || !tsJson?.paragraphs?.length) {
+      toast("Không tìm thấy dữ liệu Audiobook cho chương này.");
+      return;
     }
 
-    const tsList = tsJson.paragraphs;
-    state.tts.bookActive = true; state.tts.bookChId = chId; state.tts.bookLang = lang; state.tts.bookTs = tsList;
+    const ts = tsJson.paragraphs;
     const pidToIdx = new Map(paras.map((p, i) => [p.id, i]));
-    const startItem = tsList.find((x) => x.id === paras[idx]?.id) || tsList[0];
+    const startItem = ts.find((x) => x.id === paras[clamped].id) || ts[0];
 
-    const a = state.tts.audio;
-    a.src = `../data/audiobook/${lang}/${chId}.mp3`;
-    a.playbackRate = Number(state.tts.set.rate) || 1;
+    state.audio.loadedCh = chId; state.audio.ts = ts;
+    state.audio.playing = true; state.audio.paused = false; state.audio.idx = clamped;
+
+    const a = state.audio.el;
+    a.src = `../data/audiobook/vi/${chId}.mp3`;
+    a.playbackRate = state.audio.rate;
     a.onloadedmetadata = () => {
-      if (state.tts.tok !== tok) return;
-      if (startItem && startItem.start > 0) a.currentTime = startItem.start;
+      if (state.audio.tok !== tok) return;
+      if (startItem?.start > 0) a.currentTime = startItem.start;
       updateSeekUI();
     };
     a.ontimeupdate = () => {
-      if (state.tts.tok !== tok) return;
+      if (state.audio.tok !== tok) return;
       updateSeekUI();
-      const tsPos = findParaIdxByTime(tsList, a.currentTime);
-      const pIdx = pidToIdx.get(tsList[tsPos]?.id);
-      if (pIdx !== undefined && pIdx !== state.tts.idx) {
-        state.tts.idx = pIdx;
-        highlightPara(pIdx, lang, true);
-        el.ttsStatus.textContent = `Audiobook: đoạn ${pIdx + 1}/${paras.length} (${lang.toUpperCase()})`;
-        if (state.chId && paras[pIdx]?.id) saveProgress(state.chId, paras[pIdx].id);
+      const pIdx = pidToIdx.get(ts[findParaByTime(ts, a.currentTime)]?.id);
+      if (pIdx !== undefined && pIdx !== state.audio.idx) {
+        state.audio.idx = pIdx;
+        highlightPara(pIdx);
+        el.status.textContent = `Audiobook · đoạn ${pIdx + 1}/${paras.length}`;
+        saveProgress(chId, paras[pIdx].id);
       }
     };
-    a.onended = () => {
-      if (state.tts.tok !== tok || !state.tts.playing) return;
-      advanceNextChapter();
-    };
-    a.onerror = () => {
-      if (state.tts.tok !== tok) return;
-      toast("Lỗi mở file Audiobook.");
-      stopTts();
-    };
+    a.onended = () => { if (state.audio.tok === tok) advanceNextChapter(); };
+    a.onerror = () => { if (state.audio.tok === tok) { toast("Lỗi phát Audiobook."); stopAudio(); } };
 
-    highlightPara(idx, lang, true);
-    try {
-      await a.play();
-      if (state.tts.tok !== tok) return;
-      el.playIcon.textContent = "⏸";
-      el.ttsStatus.textContent = `Audiobook: đoạn ${idx + 1}/${paras.length} (${lang.toUpperCase()})`;
-      return true;
-    } catch {
-      return true;
-    }
-  }
-
-  async function fetchAudioUrl(text, voice, signal, meta) {
-    const key = `${voice}|${text}`;
-    if (state.tts.blobs.has(key)) return state.tts.blobs.get(key);
-
-    let res = null;
-    if (meta && hasStaticFor(meta.chId, meta.lang, voice)) {
-      try {
-        const r = await fetch(`../data/audio/${meta.lang}/${meta.chId}/${meta.pid}.mp3`, { signal });
-        if (r.ok) res = r;
-      } catch (e) { if (e?.name === "AbortError") throw e; }
-    }
-    if (!res) {
-      if (!state.tts.api) throw new Error("NO_STATIC_MP3");
-      res = await fetch("/api/tts", {
-        method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ text, voice }), signal,
-      });
-    }
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-
-    const url = URL.createObjectURL(await res.blob());
-    if (state.tts.blobs.size >= 300) {
-      const old = state.tts.blobs.keys().next().value;
-      URL.revokeObjectURL(state.tts.blobs.get(old));
-      state.tts.blobs.delete(old);
-    }
-    state.tts.blobs.set(key, url);
-    return url;
-  }
-
-  function prefetchUpcoming(step) {
-    if (!step) return;
-    state.tts.prefetchAbort?.abort();
-    const ctrl = (state.tts.prefetchAbort = new AbortController());
-    const paras = state.chData?.paragraphs || [], chId = state.chId;
-    const q = [];
-    for (let i = 0, cur = step; i < 4 && cur; i++, cur = nextStep(cur.idx, cur.lang)) q.push(cur);
-
-    Promise.all(Array.from({ length: Math.min(2, q.length) }, async () => {
-      while (q.length && !ctrl.signal.aborted) {
-        const s = q.shift(), p = paras[s.idx], txt = p?.[s.lang], v = voiceId(s.lang);
-        if (!txt || state.tts.blobs.has(`${v}|${txt}`)) continue;
-        try { await fetchAudioUrl(txt, v, ctrl.signal, { chId, pid: p.id, lang: s.lang }); } catch { return; }
-      }
-    })).catch(() => {});
-  }
-
-  function cancelPreload() {
-    state.tts.preloadAbort?.abort(); state.tts.preloadAbort = null; state.tts.preloading = false;
-    el.btnPreload.classList.remove("loading", "done"); el.btnPreload.textContent = "⬇ Tải cả chương";
-  }
-
-  async function togglePreload() {
-    if (!state.tts.api) return;
-    if (state.tts.preloading) { cancelPreload(); toast("Đã dừng tải trước."); return; }
-    const paras = state.chData?.paragraphs || [], chId = state.chId, m = state.tts.set.mode;
-    const tasks = [];
-    for (const p of paras) {
-      if ((m === "en" || m === "bilingual") && p.en) tasks.push({ t: p.en, v: voiceId("en"), pid: p.id, lang: "en" });
-      if ((m === "vi" || m === "bilingual") && p.vi) tasks.push({ t: p.vi, v: voiceId("vi"), pid: p.id, lang: "vi" });
-    }
-    if (!tasks.length) return;
-
-    const ctrl = (state.tts.preloadAbort = new AbortController());
-    state.tts.preloading = true;
-    el.btnPreload.classList.remove("done"); el.btnPreload.classList.add("loading");
-    let done = 0, cursor = 0;
-    el.btnPreload.textContent = `⏳ 0/${tasks.length}`;
-
-    await Promise.all(Array.from({ length: Math.min(4, tasks.length) }, async () => {
-      while (!ctrl.signal.aborted) {
-        const item = tasks[cursor++]; if (!item) break;
-        try { await fetchAudioUrl(item.t, item.v, ctrl.signal, { chId, pid: item.pid, lang: item.lang }); }
-        catch (e) { if (e?.name === "AbortError") return; }
-        if (!ctrl.signal.aborted) el.btnPreload.textContent = `⏳ ${++done}/${tasks.length}`;
-      }
-    }));
-
-    if (!ctrl.signal.aborted) {
-      state.tts.preloading = false; state.tts.preloadAbort = null;
-      el.btnPreload.classList.remove("loading"); el.btnPreload.classList.add("done");
-      el.btnPreload.textContent = `✓ Đã tải (${tasks.length})`;
-      toast("Đã tải xong giọng đọc cả chương!");
-    }
+    highlightPara(clamped);
+    el.playIcon.textContent = "⏸";
+    el.status.textContent = `Audiobook · đoạn ${clamped + 1}/${paras.length}`;
+    a.play().catch(() => {});
   }
 
   async function advanceNextChapter() {
-    const curIdx = state.chapters.findIndex((c) => c.chapter_id === state.chId);
-    const needVi = state.tts.set.mode === "vi";
-    const nextCh = state.chapters.slice(curIdx + 1).find((c) => (c.paragraph_count || 0) > 0 && (!needVi || c.translated));
-    if (!nextCh) { stopTts(); toast("Đã đọc hết toàn bộ cuốn sách!"); return; }
-    const lang = state.tts.set.mode === "vi" ? "vi" : "en";
-    toast(`Chuyển sang: ${nextCh.title_vi || nextCh.title_en}`);
-    await openChapter(nextCh.chapter_id);
-    playStep(0, lang);
-  }
-
-  function startFromPara(idx, explicitLang = null) {
-    if (!state.tts.ok) { toast("Chưa có dữ liệu giọng đọc."); return; }
-    if (explicitLang === "en" && state.tts.set.mode === "vi") { state.tts.set.mode = "en"; applyTtsUI(); writeStore(KEYS.TTS, state.tts.set); }
-    else if (explicitLang === "vi" && state.tts.set.mode === "en") { state.tts.set.mode = "vi"; applyTtsUI(); writeStore(KEYS.TTS, state.tts.set); }
-    playStep(idx, explicitLang || (state.tts.set.mode === "vi" ? "vi" : "en"));
-  }
-
-  async function playStep(idx, lang) {
-    const paras = state.chData?.paragraphs || [];
-    if (idx < 0) { stopTts(); return; }
-    if (idx >= paras.length) { advanceNextChapter(); return; }
-
-    // Priority 0: 1-MP3-per-chapter Audiobook (0ms gap, full-chapter seek!)
-    if (hasBookFor(state.chId, lang, voiceId(lang))) {
-      const ok = await playBookChapter(idx, lang);
-      if (ok !== false) return;
-    }
-    state.tts.bookActive = false;
-
-    const p = paras[idx], txt = p[lang];
-    if (!txt) { const n = nextStep(idx, lang); n ? playStep(n.idx, n.lang) : advanceNextChapter(); return; }
-
-    const tok = ++state.tts.tok;
-    abortFetches(); resetAudio();
-    state.tts.playing = true; state.tts.paused = false; state.tts.idx = idx; state.tts.lang = lang;
-
-    highlightPara(idx, lang, true);
-
-    const v = voiceId(lang);
-    el.playIcon.textContent = "⏸";
-    el.ttsStatus.textContent = `Đang đọc: đoạn ${idx + 1}/${paras.length} (${lang.toUpperCase()})`;
-    const loadTimer = state.tts.blobs.has(`${v}|${txt}`) ? 0 : setTimeout(() => {
-      if (state.tts.tok === tok && state.tts.playing) {
-        el.playIcon.textContent = "⏳";
-        el.ttsStatus.textContent = `Đang tải: đoạn ${idx + 1}/${paras.length} (${lang.toUpperCase()})...`;
-      }
-    }, 180);
-
-    if (state.chId && p.id) saveProgress(state.chId, p.id);
-    const ctrl = (state.tts.activeAbort = new AbortController());
-
-    try {
-      const url = await fetchAudioUrl(txt, v, ctrl.signal, { chId: state.chId, pid: p.id, lang });
-      clearTimeout(loadTimer);
-      if (state.tts.tok !== tok || !state.tts.playing) return;
-
-      const a = state.tts.audio;
-      a.src = url;
-      a.playbackRate = Number(state.tts.set.rate) || 1;
-      a.onloadedmetadata = a.ontimeupdate = updateSeekUI;
-      a.onended = () => {
-        if (state.tts.tok !== tok || !state.tts.playing) return;
-        const n = nextStep(idx, lang); n ? playStep(n.idx, n.lang) : advanceNextChapter();
-      };
-      a.onerror = () => {
-        if (state.tts.tok !== tok || !state.tts.playing) return;
-        const n = nextStep(idx, lang); n ? playStep(n.idx, n.lang) : advanceNextChapter();
-      };
-      await a.play();
-      if (state.tts.tok !== tok) return;
-
-      el.playIcon.textContent = "⏸";
-      el.ttsStatus.textContent = `Đang đọc: đoạn ${idx + 1}/${paras.length} (${lang.toUpperCase()})`;
-      prefetchUpcoming(nextStep(idx, lang));
-    } catch (e) {
-      clearTimeout(loadTimer);
-      if (e?.name === "AbortError" || state.tts.tok !== tok) return;
-      toast(e?.message === "NO_STATIC_MP3" ? "Chương/giọng này chưa có file MP3 sẵn." : "Lỗi tải giọng đọc.");
-      stopTts();
-    }
+    const cur = state.chapters.findIndex((c) => c.chapter_id === state.chId);
+    const next = state.chapters.slice(cur + 1).find((c) => (c.paragraph_count || 0) > 0 && state.audio.readyChapters.has(c.chapter_id));
+    if (!next) { stopAudio(); toast("Đã nghe hết các chương Audiobook hiện có!"); return; }
+    toast(`Chuyển sang: ${next.title_vi || next.title_en}`);
+    await openChapter(next.chapter_id);
+    playFromPara(0);
   }
 
   function togglePlayPause() {
-    if (!state.tts.ok) return;
     const total = state.chData?.paragraphs?.length || 0;
-    if (state.tts.playing && !state.tts.paused) {
-      state.tts.audio.pause(); state.tts.paused = true; el.playIcon.textContent = "▶";
-      el.ttsStatus.textContent = `Tạm dừng: đoạn ${state.tts.idx + 1}/${total}`; return;
+    if (state.audio.playing && !state.audio.paused) {
+      state.audio.el.pause(); state.audio.paused = true; el.playIcon.textContent = "▶";
+      el.status.textContent = `Tạm dừng · đoạn ${state.audio.idx + 1}/${total}`; return;
     }
-    if (state.tts.playing && state.tts.paused) {
-      state.tts.audio.play().catch(() => {}); state.tts.paused = false; el.playIcon.textContent = "⏸";
-      el.ttsStatus.textContent = `Đang đọc: đoạn ${state.tts.idx + 1}/${total} (${state.tts.lang.toUpperCase()})`; return;
+    if (state.audio.playing && state.audio.paused) {
+      state.audio.el.play().catch(() => {}); state.audio.paused = false; el.playIcon.textContent = "⏸";
+      el.status.textContent = `Audiobook · đoạn ${state.audio.idx + 1}/${total}`; return;
     }
     if (!total) return;
     const savedId = readStore(KEYS.PROG, {}).paragraphs?.[state.chId];
-    const startIdx = Math.max(0, state.chData.paragraphs.findIndex((p) => p.id === savedId));
-    startFromPara(startIdx, state.set.mode === "vi-only" ? "vi" : null);
+    playFromPara(Math.max(0, state.chData.paragraphs.findIndex((p) => p.id === savedId)));
   }
 
   function seekBy(sec) {
-    if (!state.tts.playing) return;
-    const a = state.tts.audio, d = Number.isFinite(a.duration) ? a.duration : 0;
-    if (d <= 0) return;
-    const t = a.currentTime + sec;
-    if (state.tts.bookActive) {
-      a.currentTime = Math.max(0, Math.min(d - 0.1, t));
-      updateSeekUI();
-      return;
-    }
-    if (t < 0) { a.currentTime <= 1.2 && state.tts.idx > 0 ? playStep(state.tts.idx - 1, state.tts.lang) : (a.currentTime = 0, updateSeekUI()); return; }
-    if (t >= d) { const n = nextStep(state.tts.idx, state.tts.lang); n ? playStep(n.idx, n.lang) : advanceNextChapter(); return; }
-    a.currentTime = t; updateSeekUI();
+    const a = state.audio.el, d = Number.isFinite(a.duration) ? a.duration : 0;
+    if (!state.audio.playing || d <= 0) return;
+    a.currentTime = Math.max(0, Math.min(d - 0.1, a.currentTime + sec));
+    updateSeekUI();
   }
 
-  /* ---------- Event Wiring (Delegated) ---------- */
+  /* ---------- Event Wiring ---------- */
   function bindEvents() {
-    const toggleDrawer = (open) => { el.tocDrawer.classList.toggle("open", open); el.drawerBackdrop.classList.toggle("hidden", !open); };
-    const toggleGallery = (open) => { toggleDrawer(false); el.galleryModal.classList.toggle("hidden", !open); };
+    const toggleDrawer = (o) => { el.tocDrawer.classList.toggle("open", o); el.drawerBackdrop.classList.toggle("hidden", !o); };
+    const toggleGallery = (o) => { toggleDrawer(false); el.galleryModal.classList.toggle("hidden", !o); };
     const closeLightbox = () => el.lightbox.classList.add("hidden");
 
     $("btnOpenDrawer").onclick = () => toggleDrawer(true);
@@ -749,42 +453,28 @@
     $("btnCloseLightbox").onclick = closeLightbox;
     el.lightbox.onclick = (e) => { if (e.target === el.lightbox) closeLightbox(); };
 
-    // Delegated gallery clicks
     const onGalleryClick = (e) => {
-      const card = e.target.closest("[data-src]");
-      if (!card) return;
-      el.lightboxImg.src = card.dataset.src; el.lightboxCap.textContent = card.dataset.cap;
+      const c = e.target.closest("[data-src]"); if (!c) return;
+      el.lightboxImg.src = c.dataset.src; el.lightboxCap.textContent = c.dataset.cap;
       el.lightbox.classList.remove("hidden");
     };
     el.galleryMain.onclick = el.galleryCrests.onclick = onGalleryClick;
 
-    // Delegated TOC clicks
-    el.tocList.onclick = (e) => {
-      const item = e.target.closest(".toc-item");
-      if (item) { toggleDrawer(false); openChapter(item.dataset.ch); }
-    };
+    el.tocList.onclick = (e) => { const item = e.target.closest(".toc-item"); if (item) { toggleDrawer(false); openChapter(item.dataset.ch); } };
     el.tocFilter.oninput = (e) => { state.tocText = e.target.value; renderToc(); };
     $$(".filter-tab").forEach((t) => (t.onclick = () => {
       $$(".filter-tab").forEach((x) => x.classList.remove("active"));
       t.classList.add("active"); state.tocOnlyDone = t.dataset.filter === "translated"; renderToc();
     }));
 
-    // Delegated paragraph clicks (TTS buttons + click-to-read + tap-to-reveal)
+    // Click any paragraph to jump audiobook directly to that paragraph (or reveal in tap-to-reveal mode)
     el.content.onclick = (e) => {
-      const btn = e.target.closest(".para-tts-btn");
       const pair = e.target.closest(".para-pair");
-      if (!pair) return;
-      const idx = Number(pair.dataset.idx);
-      if (btn) { startFromPara(idx, btn.dataset.lang); return; }
-      if (window.getSelection?.().toString().trim()) return;
-      if (e.target.closest(".para-en") && state.tts.ok) { startFromPara(idx, "en"); return; }
-      if (e.target.closest(".para-vi")) {
-        if (state.set.mode === "tap-to-reveal") { pair.classList.toggle("revealed"); return; }
-        if (state.tts.ok) startFromPara(idx, "vi");
-      }
+      if (!pair || window.getSelection?.().toString().trim()) return;
+      if (state.set.mode === "tap-to-reveal" && e.target.closest(".para-vi")) { pair.classList.toggle("revealed"); return; }
+      if (state.audio.readyChapters.has(state.chId)) playFromPara(Number(pair.dataset.idx));
     };
 
-    // Modes, Themes, Typography
     $$(".mode-btn").forEach((b) => (b.onclick = () => { state.set.mode = b.dataset.mode; applySettings(); writeStore(KEYS.SET, state.set); }));
     $$(".theme-btn").forEach((b) => (b.onclick = () => { state.set.theme = b.dataset.theme; applySettings(); writeStore(KEYS.SET, state.set); }));
     $$(".font-btn").forEach((b) => (b.onclick = () => { state.set.font = b.dataset.font; applySettings(); writeStore(KEYS.SET, state.set); }));
@@ -795,7 +485,6 @@
     $("btnToggleSettings").onclick = (e) => { e.stopPropagation(); el.settingsPanel.classList.toggle("hidden"); };
     document.addEventListener("click", (e) => { if (!el.settingsPanel.contains(e.target) && e.target !== $("btnToggleSettings")) el.settingsPanel.classList.add("hidden"); });
 
-    // Search
     $("btnToggleSearch").onclick = () => { el.searchBar.classList.toggle("hidden"); el.searchBar.classList.contains("hidden") ? clearSearch() : el.searchInput.focus(); };
     $("btnSearchClose").onclick = () => { el.searchBar.classList.add("hidden"); clearSearch(); };
     el.searchInput.oninput = (e) => runSearch(e.target.value);
@@ -804,29 +493,21 @@
     $("btnSearchPrev").onclick = () => jumpMatch(state.matchIdx - 1);
     $("btnScrollTop").onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
-    // Audio Controls
+    // Audiobook Controls
     $("btnTtsPlayPause").onclick = togglePlayPause;
-    $("btnTtsStop").onclick = stopTts;
-    $("btnTtsPrev").onclick = () => playStep(Math.max(0, (state.tts.idx >= 0 ? state.tts.idx : 0) - 1), state.tts.set.mode === "vi" ? "vi" : "en");
-    $("btnTtsNext").onclick = () => playStep(Math.min((state.chData?.paragraphs?.length || 1) - 1, (state.tts.idx >= 0 ? state.tts.idx : -1) + 1), state.tts.set.mode === "vi" ? "vi" : "en");
+    $("btnTtsStop").onclick = stopAudio;
+    $("btnTtsPrev").onclick = () => playFromPara((state.audio.idx >= 0 ? state.audio.idx : 0) - 1);
+    $("btnTtsNext").onclick = () => playFromPara((state.audio.idx >= 0 ? state.audio.idx : -1) + 1);
     $("btnTtsRewind").onclick = () => seekBy(-5);
     $("btnTtsForward").onclick = () => seekBy(5);
-    el.seekBar.oninput = (e) => { if (state.tts.playing && Number.isFinite(state.tts.audio.duration)) { state.tts.audio.currentTime = Number(e.target.value); updateSeekUI(); } };
-    el.btnPreload.onclick = togglePreload;
-    el.btnVoices.onclick = () => { const h = el.voicesDrawer.classList.toggle("hidden"); el.btnVoices.classList.toggle("active", !h); };
-    $$(".tts-mode-btn").forEach((b) => (b.onclick = () => {
-      state.tts.set.mode = b.dataset.ttsMode; applyTtsUI(); writeStore(KEYS.TTS, state.tts.set);
-      if (state.tts.playing && state.tts.idx >= 0) playStep(state.tts.idx, state.tts.set.mode === "vi" ? "vi" : "en");
-    }));
-    $$(".tts-speed-btn").forEach((b) => (b.onclick = () => { state.tts.set.rate = Number(b.dataset.rate); applyTtsUI(); writeStore(KEYS.TTS, state.tts.set); }));
-    el.voiceEn.onchange = (e) => { state.tts.set.voiceEn = e.target.value; writeStore(KEYS.TTS, state.tts.set); if (state.tts.playing && state.tts.idx >= 0) playStep(state.tts.idx, "en"); };
-    el.voiceVi.onchange = (e) => { state.tts.set.voiceVi = e.target.value; writeStore(KEYS.TTS, state.tts.set); if (state.tts.playing && state.tts.idx >= 0) playStep(state.tts.idx, "vi"); };
+    el.seekBar.oninput = (e) => { if (state.audio.playing && Number.isFinite(state.audio.el.duration)) { state.audio.el.currentTime = Number(e.target.value); updateSeekUI(); } };
+    $$(".tts-speed-btn").forEach((b) => (b.onclick = () => applyRate(Number(b.dataset.rate))));
 
     window.addEventListener("scroll", scheduleProgressBar, { passive: true });
-    window.addEventListener("beforeunload", stopTts);
-    window.addEventListener("pagehide", stopTts);
+    window.addEventListener("beforeunload", stopAudio);
+    window.addEventListener("pagehide", stopAudio);
     document.addEventListener("keydown", (e) => {
-      if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+      if (e.target.tagName === "INPUT") return;
       if (e.key === "/") { e.preventDefault(); el.searchBar.classList.remove("hidden"); el.searchInput.focus(); }
       else if (e.key === "Escape") { closeLightbox(); toggleGallery(false); toggleDrawer(false); el.settingsPanel.classList.add("hidden"); }
       else if (e.key.toLowerCase() === "m") toggleDrawer(!el.tocDrawer.classList.contains("open"));
@@ -835,8 +516,8 @@
 
   state.set = readStore(KEYS.SET, DEF_SET);
   applySettings();
+  applyRate(Number(localStorage.getItem(KEYS.RATE) || "1") || 1);
   initGallery();
   bindEvents();
-  initTts();
   initData();
 })();
