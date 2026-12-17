@@ -2,8 +2,17 @@
   "vi": {
     "voice": "vi_VN-vais1000-medium",
     "chapters": [
+      "chapter_001",
       "chapter_002",
-      "chapter_004"
+      "chapter_003",
+      "chapter_004",
+      "chapter_005",
+      "chapter_006",
+      "chapter_007",
+      "chapter_008",
+      "chapter_009",
+      "chapter_010",
+      "chapter_011"
     ]
   }
 }
