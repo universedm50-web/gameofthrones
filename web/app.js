@@ -58,6 +58,7 @@
     segById: new Map(),
     activeSegIdx: -1,
     autoPlayNext: false,
+    pendingSeek: null,
     toastTimer: 0,
     seeking: false,
   };
@@ -240,11 +241,13 @@
 
   function resetAudio() {
     el.audio.pause();
+    el.audio.muted = false;
     el.audio.removeAttribute("src");
     el.audio.load();
     state.audioMeta = null;
     state.segById.clear();
     state.activeSegIdx = -1;
+    state.pendingSeek = null;
     clearSpeakingHighlight();
     el.content.classList.remove("audio-ready");
     el.btnToggleAudio.classList.remove("audio-available");
@@ -333,17 +336,21 @@
     const seg = meta.segments[clamped];
     setAudioBarVisible(true);
     const startAt = Math.max(0, seg.start);
-    const startPlayback = () => {
+    el.audio.playbackRate = state.set.audioRate || 1.0;
+
+    if (el.audio.readyState >= 1) {
+      state.pendingSeek = null;
+      el.audio.muted = false;
       el.audio.currentTime = startAt;
-      el.audio.playbackRate = state.set.audioRate || 1.0;
       el.audio.play().catch(() => {});
       syncActiveSegment(startAt, true);
-    };
-    if (el.audio.readyState >= 1) {
-      startPlayback();
     } else {
-      el.audio.addEventListener("loadedmetadata", startPlayback, { once: true });
-      el.audio.load();
+      // Call play() synchronously inside user gesture so iOS Safari allows immediate playback
+      state.pendingSeek = startAt;
+      el.audio.muted = startAt > 0.05;
+      syncActiveSegment(startAt, true);
+      const p = el.audio.play();
+      if (p && typeof p.catch === "function") p.catch(() => { el.audio.muted = false; });
     }
   }
 
@@ -547,7 +554,21 @@
       state.seeking = false;
       syncActiveSegment(t, true);
     };
-    el.audio.addEventListener("timeupdate", () => syncActiveSegment(el.audio.currentTime, true));
+    const applyPendingSeek = () => {
+      if (state.pendingSeek === null) return;
+      const target = state.pendingSeek;
+      state.pendingSeek = null;
+      try { el.audio.currentTime = target; } catch {}
+      el.audio.muted = false;
+      el.audio.playbackRate = state.set.audioRate || 1.0;
+      syncActiveSegment(target, true);
+    };
+    el.audio.addEventListener("loadedmetadata", applyPendingSeek);
+    el.audio.addEventListener("canplay", applyPendingSeek);
+    el.audio.addEventListener("timeupdate", () => {
+      if (state.pendingSeek !== null) return;
+      syncActiveSegment(el.audio.currentTime, true);
+    });
     el.audio.addEventListener("play", updatePlayButtonUI);
     el.audio.addEventListener("pause", updatePlayButtonUI);
     el.audio.addEventListener("ended", () => {

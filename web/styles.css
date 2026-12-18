@@ -187,7 +187,7 @@ body.has-audio-bar .reader-main { padding-bottom: 132px; }
 .icon-btn.audio-available { color: var(--accent); border-color: var(--accent-soft); background: var(--accent-soft); }
 .toc-badge.has-audio { background: var(--accent-soft); color: var(--accent); }
 
-.audio-ready .para-pair { position: relative; cursor: pointer; transition: background .15s ease, box-shadow .15s ease; }
+.audio-ready .para-pair { position: relative; padding-right: 36px; cursor: pointer; transition: background .15s ease, box-shadow .15s ease; }
 .para-pair.speaking {
   background: var(--accent-soft);
   box-shadow: inset 3px 0 0 var(--accent);
