@@ -97,6 +97,14 @@ input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer;
 .drawer-title { margin: 0; font-family: "Cinzel", Georgia, serif; font-size: .98rem; color: var(--accent); }
 .drawer-author { margin: 2px 0 3px; font-size: .78rem; color: var(--text-muted); }
 .drawer-progress { margin: 0; font-size: .76rem; font-weight: 600; color: var(--text-vi); }
+.book-switcher { display: flex; gap: 6px; padding: 8px 12px; border-bottom: 1px solid var(--border); background: var(--bg-surface); flex-wrap: wrap; }
+.book-tab-btn {
+  flex: 1 1 auto; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--bg-elevated); color: var(--text-muted); font-size: .78rem; font-weight: 600;
+  cursor: pointer; text-align: center; white-space: nowrap;
+}
+.book-tab-btn:hover { color: var(--text-en); border-color: var(--accent); }
+.book-tab-btn.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
 .drawer-controls { padding: 10px 12px; border-bottom: 1px solid var(--border); }
 .toc-filter-input { width: 100%; background: var(--bg-page); }
 .toc-list { flex: 1; overflow-y: auto; padding: 6px 8px; contain: content; }

@@ -1,0 +1,663 @@
+{
+  "book_title": "A Clash of Kings",
+  "translated_chapters": 82,
+  "translated_paragraphs": 8636,
+  "chapters": [
+    {
+      "chapter_id": "chapter_001",
+      "source_file": "dummy_split_001.html",
+      "title_en": "Title Page",
+      "title_vi": "Trang Tiêu Đề",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_002",
+      "source_file": "dummy_split_002.html",
+      "title_en": "COPYRIGHT & PUBLISHING INFO",
+      "title_vi": "BẢN QUYỀN VÀ THÔNG TIN XUẤT BẢN",
+      "section_type": "front_matter",
+      "paragraph_count": 96
+    },
+    {
+      "chapter_id": "chapter_003",
+      "source_file": "dummy_split_003.html",
+      "title_en": "Dedication",
+      "title_vi": "Lời đề tặng",
+      "section_type": "front_matter",
+      "paragraph_count": 1
+    },
+    {
+      "chapter_id": "chapter_004",
+      "source_file": "dummy_split_004.html",
+      "title_en": "The North",
+      "title_vi": "Phương Bắc",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_005",
+      "source_file": "dummy_split_005.html",
+      "title_en": "The South",
+      "title_vi": "Phương Nam",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_006",
+      "source_file": "dummy_split_006.html",
+      "title_en": "Prologue",
+      "title_vi": "Mở đầu",
+      "section_type": "chapter",
+      "paragraph_count": 187
+    },
+    {
+      "chapter_id": "chapter_007",
+      "source_file": "dummy_split_007.html",
+      "title_en": "ARYA",
+      "title_vi": "ARYA",
+      "section_type": "chapter",
+      "paragraph_count": 45
+    },
+    {
+      "chapter_id": "chapter_008",
+      "source_file": "dummy_split_008.html",
+      "title_en": "SANSA",
+      "title_vi": "SANSA",
+      "section_type": "chapter",
+      "paragraph_count": 121
+    },
+    {
+      "chapter_id": "chapter_009",
+      "source_file": "dummy_split_009.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 160
+    },
+    {
+      "chapter_id": "chapter_010",
+      "source_file": "dummy_split_010.html",
+      "title_en": "BRAN",
+      "title_vi": "Bran",
+      "section_type": "chapter",
+      "paragraph_count": 87
+    },
+    {
+      "chapter_id": "chapter_011",
+      "source_file": "dummy_split_011.html",
+      "title_en": "ARYA",
+      "title_vi": "Arya",
+      "section_type": "chapter",
+      "paragraph_count": 115
+    },
+    {
+      "chapter_id": "chapter_012",
+      "source_file": "dummy_split_012.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 120
+    },
+    {
+      "chapter_id": "chapter_013",
+      "source_file": "dummy_split_013.html",
+      "title_en": "CATELYN",
+      "title_vi": "Catelyn",
+      "section_type": "chapter",
+      "paragraph_count": 127
+    },
+    {
+      "chapter_id": "chapter_014",
+      "source_file": "dummy_split_014.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 148
+    },
+    {
+      "chapter_id": "chapter_015",
+      "source_file": "dummy_split_015.html",
+      "title_en": "ARYA",
+      "title_vi": "ARYA",
+      "section_type": "chapter",
+      "paragraph_count": 56
+    },
+    {
+      "chapter_id": "chapter_016",
+      "source_file": "dummy_split_016.html",
+      "title_en": "DAVOS",
+      "title_vi": "Davos",
+      "section_type": "chapter",
+      "paragraph_count": 128
+    },
+    {
+      "chapter_id": "chapter_017",
+      "source_file": "dummy_split_017.html",
+      "title_en": "THEON",
+      "title_vi": "Theon",
+      "section_type": "chapter",
+      "paragraph_count": 180
+    },
+    {
+      "chapter_id": "chapter_018",
+      "source_file": "dummy_split_018.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 103
+    },
+    {
+      "chapter_id": "chapter_019",
+      "source_file": "dummy_split_019.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 55
+    },
+    {
+      "chapter_id": "chapter_020",
+      "source_file": "dummy_split_020.html",
+      "title_en": "ARYA",
+      "title_vi": "Arya",
+      "section_type": "chapter",
+      "paragraph_count": 106
+    },
+    {
+      "chapter_id": "chapter_021",
+      "source_file": "dummy_split_021.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 140
+    },
+    {
+      "chapter_id": "chapter_022",
+      "source_file": "dummy_split_022.html",
+      "title_en": "BRAN",
+      "title_vi": "Bran",
+      "section_type": "chapter",
+      "paragraph_count": 143
+    },
+    {
+      "chapter_id": "chapter_023",
+      "source_file": "dummy_split_023.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 188
+    },
+    {
+      "chapter_id": "chapter_024",
+      "source_file": "dummy_split_024.html",
+      "title_en": "SANSA",
+      "title_vi": "Sansa",
+      "section_type": "chapter",
+      "paragraph_count": 83
+    },
+    {
+      "chapter_id": "chapter_025",
+      "source_file": "dummy_split_025.html",
+      "title_en": "ARYA",
+      "title_vi": "ARYA",
+      "section_type": "chapter",
+      "paragraph_count": 158
+    },
+    {
+      "chapter_id": "chapter_026",
+      "source_file": "dummy_split_026.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 136
+    },
+    {
+      "chapter_id": "chapter_027",
+      "source_file": "dummy_split_027.html",
+      "title_en": "BRAN",
+      "title_vi": "Bran",
+      "section_type": "chapter",
+      "paragraph_count": 67
+    },
+    {
+      "chapter_id": "chapter_028",
+      "source_file": "dummy_split_028.html",
+      "title_en": "CATELYN",
+      "title_vi": "Catelyn",
+      "section_type": "chapter",
+      "paragraph_count": 141
+    },
+    {
+      "chapter_id": "chapter_029",
+      "source_file": "dummy_split_029.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 206
+    },
+    {
+      "chapter_id": "chapter_030",
+      "source_file": "dummy_split_030.html",
+      "title_en": "THEON",
+      "title_vi": "Theon",
+      "section_type": "chapter",
+      "paragraph_count": 211
+    },
+    {
+      "chapter_id": "chapter_031",
+      "source_file": "dummy_split_031.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 165
+    },
+    {
+      "chapter_id": "chapter_032",
+      "source_file": "dummy_split_032.html",
+      "title_en": "ARYA",
+      "title_vi": "Arya",
+      "section_type": "chapter",
+      "paragraph_count": 43
+    },
+    {
+      "chapter_id": "chapter_033",
+      "source_file": "dummy_split_033.html",
+      "title_en": "DAENERYS",
+      "title_vi": "DAENERYS",
+      "section_type": "chapter",
+      "paragraph_count": 78
+    },
+    {
+      "chapter_id": "chapter_034",
+      "source_file": "dummy_split_034.html",
+      "title_en": "BRAN",
+      "title_vi": "Bran",
+      "section_type": "chapter",
+      "paragraph_count": 119
+    },
+    {
+      "chapter_id": "chapter_035",
+      "source_file": "dummy_split_035.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 99
+    },
+    {
+      "chapter_id": "chapter_036",
+      "source_file": "dummy_split_036.html",
+      "title_en": "ARYA",
+      "title_vi": "Arya",
+      "section_type": "chapter",
+      "paragraph_count": 69
+    },
+    {
+      "chapter_id": "chapter_037",
+      "source_file": "dummy_split_037.html",
+      "title_en": "CATELYN",
+      "title_vi": "Catelyn",
+      "section_type": "chapter",
+      "paragraph_count": 148
+    },
+    {
+      "chapter_id": "chapter_038",
+      "source_file": "dummy_split_038.html",
+      "title_en": "SANSA",
+      "title_vi": "Sansa",
+      "section_type": "chapter",
+      "paragraph_count": 95
+    },
+    {
+      "chapter_id": "chapter_039",
+      "source_file": "dummy_split_039.html",
+      "title_en": "CATELYN",
+      "title_vi": "Catelyn",
+      "section_type": "chapter",
+      "paragraph_count": 73
+    },
+    {
+      "chapter_id": "chapter_040",
+      "source_file": "dummy_split_040.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 91
+    },
+    {
+      "chapter_id": "chapter_041",
+      "source_file": "dummy_split_041.html",
+      "title_en": "BRAN",
+      "title_vi": "Bran",
+      "section_type": "chapter",
+      "paragraph_count": 87
+    },
+    {
+      "chapter_id": "chapter_042",
+      "source_file": "dummy_split_042.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 99
+    },
+    {
+      "chapter_id": "chapter_043",
+      "source_file": "dummy_split_043.html",
+      "title_en": "THEON",
+      "title_vi": "Theon",
+      "section_type": "chapter",
+      "paragraph_count": 77
+    },
+    {
+      "chapter_id": "chapter_044",
+      "source_file": "dummy_split_044.html",
+      "title_en": "ARYA",
+      "title_vi": "Arya",
+      "section_type": "chapter",
+      "paragraph_count": 58
+    },
+    {
+      "chapter_id": "chapter_045",
+      "source_file": "dummy_split_045.html",
+      "title_en": "CATELYN",
+      "title_vi": "Catelyn",
+      "section_type": "chapter",
+      "paragraph_count": 162
+    },
+    {
+      "chapter_id": "chapter_046",
+      "source_file": "dummy_split_046.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 110
+    },
+    {
+      "chapter_id": "chapter_047",
+      "source_file": "dummy_split_047.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 126
+    },
+    {
+      "chapter_id": "chapter_048",
+      "source_file": "dummy_split_048.html",
+      "title_en": "DAVOS",
+      "title_vi": "Davos",
+      "section_type": "chapter",
+      "paragraph_count": 174
+    },
+    {
+      "chapter_id": "chapter_049",
+      "source_file": "dummy_split_049.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 88
+    },
+    {
+      "chapter_id": "chapter_050",
+      "source_file": "dummy_split_050.html",
+      "title_en": "TYRION",
+      "title_vi": "TYRION",
+      "section_type": "chapter",
+      "paragraph_count": 146
+    },
+    {
+      "chapter_id": "chapter_051",
+      "source_file": "dummy_split_051.html",
+      "title_en": "CATELYN",
+      "title_vi": "Catelyn",
+      "section_type": "chapter",
+      "paragraph_count": 98
+    },
+    {
+      "chapter_id": "chapter_052",
+      "source_file": "dummy_split_052.html",
+      "title_en": "BRAN",
+      "title_vi": "Bran",
+      "section_type": "chapter",
+      "paragraph_count": 90
+    },
+    {
+      "chapter_id": "chapter_053",
+      "source_file": "dummy_split_053.html",
+      "title_en": "ARYA",
+      "title_vi": "ARYA",
+      "section_type": "chapter",
+      "paragraph_count": 193
+    },
+    {
+      "chapter_id": "chapter_054",
+      "source_file": "dummy_split_054.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 84
+    },
+    {
+      "chapter_id": "chapter_055",
+      "source_file": "dummy_split_055.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 71
+    },
+    {
+      "chapter_id": "chapter_056",
+      "source_file": "dummy_split_056.html",
+      "title_en": "THEON",
+      "title_vi": "THEON",
+      "section_type": "chapter",
+      "paragraph_count": 121
+    },
+    {
+      "chapter_id": "chapter_057",
+      "source_file": "dummy_split_057.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 131
+    },
+    {
+      "chapter_id": "chapter_058",
+      "source_file": "dummy_split_058.html",
+      "title_en": "SANSA",
+      "title_vi": "SANSA",
+      "section_type": "chapter",
+      "paragraph_count": 90
+    },
+    {
+      "chapter_id": "chapter_059",
+      "source_file": "dummy_split_059.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 91
+    },
+    {
+      "chapter_id": "chapter_060",
+      "source_file": "dummy_split_060.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 115
+    },
+    {
+      "chapter_id": "chapter_061",
+      "source_file": "dummy_split_061.html",
+      "title_en": "CATELYN",
+      "title_vi": "Catelyn",
+      "section_type": "chapter",
+      "paragraph_count": 164
+    },
+    {
+      "chapter_id": "chapter_062",
+      "source_file": "dummy_split_062.html",
+      "title_en": "THEON",
+      "title_vi": "Theon",
+      "section_type": "chapter",
+      "paragraph_count": 74
+    },
+    {
+      "chapter_id": "chapter_063",
+      "source_file": "dummy_split_063.html",
+      "title_en": "SANSA",
+      "title_vi": "SANSA",
+      "section_type": "chapter",
+      "paragraph_count": 53
+    },
+    {
+      "chapter_id": "chapter_064",
+      "source_file": "dummy_split_064.html",
+      "title_en": "DAVOS",
+      "title_vi": "Davos",
+      "section_type": "chapter",
+      "paragraph_count": 70
+    },
+    {
+      "chapter_id": "chapter_065",
+      "source_file": "dummy_split_065.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 40
+    },
+    {
+      "chapter_id": "chapter_066",
+      "source_file": "dummy_split_066.html",
+      "title_en": "SANSA",
+      "title_vi": "SANSA",
+      "section_type": "chapter",
+      "paragraph_count": 58
+    },
+    {
+      "chapter_id": "chapter_067",
+      "source_file": "dummy_split_067.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 34
+    },
+    {
+      "chapter_id": "chapter_068",
+      "source_file": "dummy_split_068.html",
+      "title_en": "SANSA",
+      "title_vi": "SANSA",
+      "section_type": "chapter",
+      "paragraph_count": 62
+    },
+    {
+      "chapter_id": "chapter_069",
+      "source_file": "dummy_split_069.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 127
+    },
+    {
+      "chapter_id": "chapter_070",
+      "source_file": "dummy_split_070.html",
+      "title_en": "ARYA",
+      "title_vi": "Arya",
+      "section_type": "chapter",
+      "paragraph_count": 154
+    },
+    {
+      "chapter_id": "chapter_071",
+      "source_file": "dummy_split_071.html",
+      "title_en": "SANSA",
+      "title_vi": "Sansa",
+      "section_type": "chapter",
+      "paragraph_count": 67
+    },
+    {
+      "chapter_id": "chapter_072",
+      "source_file": "dummy_split_072.html",
+      "title_en": "THEON",
+      "title_vi": "Theon",
+      "section_type": "chapter",
+      "paragraph_count": 128
+    },
+    {
+      "chapter_id": "chapter_073",
+      "source_file": "dummy_split_073.html",
+      "title_en": "TYRION",
+      "title_vi": "TYRION",
+      "section_type": "chapter",
+      "paragraph_count": 69
+    },
+    {
+      "chapter_id": "chapter_074",
+      "source_file": "dummy_split_074.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 116
+    },
+    {
+      "chapter_id": "chapter_075",
+      "source_file": "dummy_split_075.html",
+      "title_en": "BRAN",
+      "title_vi": "Bran",
+      "section_type": "chapter",
+      "paragraph_count": 101
+    },
+    {
+      "chapter_id": "chapter_076",
+      "source_file": "dummy_split_076.html",
+      "title_en": "APPENDIX",
+      "title_vi": "Phụ lục",
+      "section_type": "appendix",
+      "paragraph_count": 267
+    },
+    {
+      "chapter_id": "chapter_077",
+      "source_file": "dummy_split_077.html",
+      "title_en": "OTHER HOUSES GREAT AND SMALL",
+      "title_vi": "Các gia tộc khác, lớn và nhỏ",
+      "section_type": "appendix",
+      "paragraph_count": 328
+    },
+    {
+      "chapter_id": "chapter_078",
+      "source_file": "dummy_split_078.html",
+      "title_en": "Acknowledgments",
+      "title_vi": "Lời cảm ơn",
+      "section_type": "appendix",
+      "paragraph_count": 5
+    },
+    {
+      "chapter_id": "chapter_079",
+      "source_file": "dummy_split_079.html",
+      "title_en": "Books by George R. R. Martin",
+      "title_vi": "Các tác phẩm của George R. R. Martin",
+      "section_type": "appendix",
+      "paragraph_count": 27
+    },
+    {
+      "chapter_id": "chapter_080",
+      "source_file": "dummy_split_080.html",
+      "title_en": "Praise for George R. R. Martin’s A GAME OF THRONES",
+      "title_vi": "Lời khen ngợi dành cho tác phẩm A GAME OF THRONES của George R. R. Martin",
+      "section_type": "appendix",
+      "paragraph_count": 22
+    },
+    {
+      "chapter_id": "chapter_081",
+      "source_file": "dummy_split_081.html",
+      "title_en": "Preview",
+      "title_vi": "Đoạn trích",
+      "section_type": "appendix",
+      "paragraph_count": 153
+    },
+    {
+      "chapter_id": "chapter_082",
+      "source_file": "dummy_split_082.html",
+      "title_en": "Copyright Page",
+      "title_vi": "Trang bản quyền",
+      "section_type": "appendix",
+      "paragraph_count": 18
+    }
+  ]
+}

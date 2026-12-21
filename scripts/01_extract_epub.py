@@ -2,13 +2,14 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
 import warnings
 import xml.etree.ElementTree as ET
 import zipfile
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 from bs4 import BeautifulSoup, NavigableString, Tag, XMLParsedAsHTMLWarning
 
@@ -28,9 +29,26 @@ NCX_PATH = "OEBPS/toc.ncx"
 IMAGES_PREFIX = "OEBPS/Images/"
 
 
-def parse_opf_spine(zf: zipfile.ZipFile) -> list[str]:
-    """Return ordered list of OEBPS-relative hrefs from content.opf spine."""
-    opf_xml = zf.read(OPF_PATH).decode("utf-8")
+def find_opf_and_ncx(zf: zipfile.ZipFile) -> tuple[str, str | None, str]:
+    """Locate content.opf, toc.ncx, and the OPF base directory inside an EPUB."""
+    names = zf.namelist()
+    opf = next((n for n in names if n.lower().endswith(".opf")), None)
+    if not opf:
+        raise FileNotFoundError("Could not find .opf manifest inside EPUB")
+    ncx = next((n for n in names if n.lower().endswith(".ncx")), None)
+    base_dir = str(PurePosixPath(opf).parent)
+    if base_dir == ".":
+        base_dir = ""
+    return opf, ncx, base_dir
+
+
+def resolve_member(base_dir: str, href: str) -> str:
+    return f"{base_dir}/{href}" if base_dir else href
+
+
+def parse_opf_spine(zf: zipfile.ZipFile, opf_path: str) -> list[str]:
+    """Return ordered list of OPF-relative hrefs from content.opf spine."""
+    opf_xml = zf.read(opf_path).decode("utf-8")
     root = ET.fromstring(opf_xml)
     ns = {"opf": "http://www.idpf.org/2007/opf"}
 
@@ -50,9 +68,11 @@ def parse_opf_spine(zf: zipfile.ZipFile) -> list[str]:
     return spine_hrefs
 
 
-def parse_toc_ncx(zf: zipfile.ZipFile) -> dict[str, str]:
-    """Return mapping of OEBPS-relative href -> chapter title from toc.ncx."""
-    ncx_xml = zf.read(NCX_PATH).decode("utf-8")
+def parse_toc_ncx(zf: zipfile.ZipFile, ncx_path: str | None) -> dict[str, str]:
+    """Return mapping of OPF-relative href -> chapter title from toc.ncx."""
+    if not ncx_path:
+        return {}
+    ncx_xml = zf.read(ncx_path).decode("utf-8")
     root = ET.fromstring(ncx_xml)
     ns = {"ncx": "http://www.daisy.org/z3986/2005/ncx/"}
 
@@ -70,14 +90,15 @@ def parse_toc_ncx(zf: zipfile.ZipFile) -> dict[str, str]:
     return toc_map
 
 
-def extract_images(zf: zipfile.ZipFile) -> int:
-    """Extract all images from OEBPS/Images/ to web/assets/images/."""
-    OUTPUT_IMAGES_DIR.mkdir(parents=True, exist_ok=True)
+def extract_images(zf: zipfile.ZipFile, out_images_dir: Path) -> int:
+    """Extract all image files from the EPUB into out_images_dir."""
+    out_images_dir.mkdir(parents=True, exist_ok=True)
+    exts = {".jpg", ".jpeg", ".png", ".gif", ".webp"}
     count = 0
     for member in zf.namelist():
-        if member.startswith(IMAGES_PREFIX) and not member.endswith("/"):
+        if not member.endswith("/") and Path(member).suffix.lower() in exts:
             filename = Path(member).name
-            dest_path = OUTPUT_IMAGES_DIR / filename
+            dest_path = out_images_dir / filename
             dest_path.write_bytes(zf.read(member))
             count += 1
     return count
@@ -137,19 +158,30 @@ def extract_paragraphs(html_content: str) -> list[str]:
 
 def classify_sections(items: list[dict]) -> None:
     """Classify each item into front_matter, chapter, or appendix."""
-    seen_prologue = False
+    seen_story_start = False
     seen_appendix = False
 
     for item in items:
         title_upper = item["title_en"].upper()
-        if title_upper == "PROLOGUE":
-            seen_prologue = True
-        if title_upper == "APPENDIX" or title_upper.startswith("HOUSE ") or title_upper == "ACKNOWLEDGMENTS":
+        if (
+            title_upper == "PROLOGUE"
+            or title_upper.startswith("BOOK ONE")
+            or title_upper.startswith("CHAPTER ")
+        ):
+            seen_story_start = True
+        if (
+            title_upper == "APPENDIX"
+            or title_upper.startswith("APPENDIX ")
+            or title_upper.startswith("HOUSE ")
+            or title_upper == "ACKNOWLEDGMENTS"
+            or title_upper.startswith("TERMINOLOGY")
+            or title_upper.startswith("AFTERWORD")
+        ):
             seen_appendix = True
 
         if seen_appendix:
             item["section_type"] = "appendix"
-        elif seen_prologue:
+        elif seen_story_start:
             item["section_type"] = "chapter"
         else:
             item["section_type"] = "front_matter"
@@ -166,22 +198,34 @@ def infer_fallback_title(href: str, paragraphs: list[str]) -> str:
 
 
 def main() -> None:
-    if not EPUB_PATH.exists():
-        raise FileNotFoundError(f"EPUB file not found: {EPUB_PATH}")
+    parser = argparse.ArgumentParser(description="Extract EPUB chapters, TOC, and images.")
+    parser.add_argument("--epub", type=Path, default=EPUB_PATH, help="Path to source EPUB")
+    parser.add_argument("--out-en", type=Path, default=OUTPUT_EN_DIR, help="Output directory for English JSONs")
+    parser.add_argument("--out-images", type=Path, default=OUTPUT_IMAGES_DIR, help="Output directory for images")
+    parser.add_argument("--book-title", default="A Game of Thrones", help="Book title for toc.json")
+    args = parser.parse_args()
 
-    OUTPUT_EN_DIR.mkdir(parents=True, exist_ok=True)
-    # Remove stale chapter JSON files if re-running
-    for old_file in OUTPUT_EN_DIR.glob("chapter_*.json"):
+    epub_path: Path = args.epub
+    out_en_dir: Path = args.out_en
+    out_images_dir: Path = args.out_images
+    book_title: str = args.book_title
+
+    if not epub_path.exists():
+        raise FileNotFoundError(f"EPUB file not found: {epub_path}")
+
+    out_en_dir.mkdir(parents=True, exist_ok=True)
+    for old_file in out_en_dir.glob("chapter_*.json"):
         old_file.unlink()
 
-    with zipfile.ZipFile(EPUB_PATH, "r") as zf:
-        image_count = extract_images(zf)
-        spine_hrefs = parse_opf_spine(zf)
-        toc_map = parse_toc_ncx(zf)
+    with zipfile.ZipFile(epub_path, "r") as zf:
+        opf_path, ncx_path, base_dir = find_opf_and_ncx(zf)
+        image_count = extract_images(zf, out_images_dir)
+        spine_hrefs = parse_opf_spine(zf, opf_path)
+        toc_map = parse_toc_ncx(zf, ncx_path)
 
         raw_chapters: list[dict] = []
         for href in spine_hrefs:
-            full_member = f"OEBPS/{href}"
+            full_member = resolve_member(base_dir, href)
             if full_member not in zf.namelist():
                 continue
 
@@ -225,7 +269,7 @@ def main() -> None:
             "paragraphs": formatted_paragraphs,
         }
 
-        chapter_file = OUTPUT_EN_DIR / f"{chapter_id}.json"
+        chapter_file = out_en_dir / f"{chapter_id}.json"
         with chapter_file.open("w", encoding="utf-8") as f:
             json.dump(chapter_data, f, ensure_ascii=False, indent=2)
 
@@ -242,27 +286,26 @@ def main() -> None:
         )
 
     toc_data = {
-        "book_title": "A Game of Thrones",
-        "source_epub": EPUB_PATH.name,
+        "book_title": book_title,
+        "source_epub": epub_path.name,
         "total_chapters": len(toc_entries),
         "total_paragraphs": total_paragraphs,
         "extracted_images": image_count,
         "chapters": toc_entries,
     }
 
-    toc_file = OUTPUT_EN_DIR / "toc.json"
+    toc_file = out_en_dir / "toc.json"
     with toc_file.open("w", encoding="utf-8") as f:
         json.dump(toc_data, f, ensure_ascii=False, indent=2)
 
-    # Print summary table
     print("=" * 88)
-    print("EPUB EXTRACTION SUMMARY - A Game of Thrones")
+    print(f"EPUB EXTRACTION SUMMARY - {book_title}")
     print("=" * 88)
     print(f"Total chapters / sections : {len(toc_entries)}")
     print(f"Total paragraphs          : {total_paragraphs:,}")
     print(f"Extracted images          : {image_count}")
-    print(f"Output directory          : {OUTPUT_EN_DIR}")
-    print(f"Images directory          : {OUTPUT_IMAGES_DIR}")
+    print(f"Output directory          : {out_en_dir}")
+    print(f"Images directory          : {out_images_dir}")
     print("-" * 88)
 
     header = f"{'ID':<12} | {'Type':<12} | {'Title':<34} | {'Paras':>6} | {'Source File'}"

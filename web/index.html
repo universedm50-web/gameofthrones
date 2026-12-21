@@ -11,8 +11,8 @@
     href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=18" />
-  <script src="app.js?v=18" defer></script>
+  <link rel="stylesheet" href="styles.css?v=19" />
+  <script src="app.js?v=20" defer></script>
 </head>
 <body>
   <div class="progress-bar-track" aria-hidden="true">
@@ -28,7 +28,7 @@
         <span class="btn-label">Mục lục</span>
       </button>
       <div class="toolbar-brand">
-        <span class="brand-title">A Game of Thrones</span>
+        <span id="toolbarBookTitle" class="brand-title">A Game of Thrones</span>
         <span id="toolbarChapterLabel" class="brand-chapter">Đang tải...</span>
       </div>
     </div>
@@ -110,15 +110,16 @@
   <nav id="tocDrawer" class="toc-drawer" aria-label="Mục lục">
     <div class="drawer-header">
       <div class="drawer-book-info">
-        <img src="assets/images/cover.jpeg" alt="Cover" class="drawer-cover" loading="lazy" decoding="async" />
+        <img id="drawerCoverImg" src="assets/images/cover.jpeg" alt="Cover" class="drawer-cover" loading="lazy" decoding="async" />
         <div>
-          <h2 class="drawer-title">A Game of Thrones</h2>
-          <p class="drawer-author">George R. R. Martin</p>
+          <h2 id="drawerBookTitle" class="drawer-title">A Game of Thrones</h2>
+          <p id="drawerAuthor" class="drawer-author">George R. R. Martin</p>
           <p id="tocProgressText" class="drawer-progress">Đang tải...</p>
         </div>
       </div>
       <button id="btnCloseDrawer" class="icon-btn" aria-label="Đóng">✕</button>
     </div>
+    <div id="bookSwitcher" class="book-switcher" role="tablist" aria-label="Chọn tập truyện"></div>
     <div class="drawer-controls">
       <input id="tocFilterInput" type="text" class="toc-filter-input" placeholder="Lọc chương (Bran, Jon, Prologue)..." />
     </div>
@@ -163,7 +164,7 @@
       <div class="modal-body">
         <h3 class="gallery-section-title">Bìa sách &amp; Bản đồ</h3>
         <div id="galleryMainGrid" class="gallery-grid"></div>
-        <h3 class="gallery-section-title">Gia huy các Đại Gia Tộc</h3>
+        <h3 id="galleryCrestTitle" class="gallery-section-title">Gia huy các Đại Gia Tộc</h3>
         <div id="galleryCrestGrid" class="gallery-crest-grid"></div>
       </div>
     </div>

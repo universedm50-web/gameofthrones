@@ -1,0 +1,739 @@
+{
+  "chapter_id": "chapter_050",
+  "source_file": "dummy_split_050.html",
+  "title_en": "TYRION",
+  "title_vi": "TYRION",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c050_p0001",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c050_p0002",
+      "en": "The queen intends to send Prince Tommen away.” They knelt alone in the hushed dimness of the sept, surrounded by shadows and flickering candles, but even so Lancel kept his voice low. “Lord Gyles will take him to Rosby, and conceal him there in the guise of a page. They plan to darken his hair and tell everyone that he is the son of a hedge knight.”",
+      "vi": "“Hoàng hậu dự định đưa Hoàng tử Tommen đi.” Họ quỳ một mình trong không gian mờ ảo tĩnh mịch của điện thờ, bao quanh bởi những bóng đen và ánh nến chập chờn, nhưng Lancel vẫn hạ thấp giọng. “Lãnh chúa Gyles sẽ đưa thằng bé đến Rosby và giấu nó ở đó dưới thân phận một tiểu đồng. Họ định nhuộm tóc thằng bé và nói với mọi người rằng nó là con trai của một hiệp sĩ lang thang.”"
+    },
+    {
+      "id": "c050_p0003",
+      "en": "“Is it the mob she fears? Or me?”",
+      "vi": "“Nàng sợ đám đông nổi loạn? Hay là sợ ta?”"
+    },
+    {
+      "id": "c050_p0004",
+      "en": "“Both,” said Lancel.",
+      "vi": "“Cả hai,” Lancel đáp."
+    },
+    {
+      "id": "c050_p0005",
+      "en": "“Ah.” Tyrion had known nothing of this ploy. Had Varys’s little birds failed him for once? Even spiders must nod, he supposed . . . or was the eunuch playing a deeper and more subtle game than he knew? “You have my thanks, ser.”",
+      "vi": "“À.” Tyrion hoàn toàn không biết gì về âm mưu này. Chẳng lẽ những chú chim nhỏ của Varys đã thất bại lần này sao? Hắn tự nhủ, ngay cả những con nhện cũng có lúc phải lơ là... hay là gã thái giám đó đang chơi một ván cờ sâu xa và tinh vi hơn hắn tưởng? “Ta cảm ơn ngươi, hiệp sĩ.”"
+    },
+    {
+      "id": "c050_p0006",
+      "en": "“Will you grant me the boon I asked of you?”",
+      "vi": "“Ngài sẽ ban cho ta ân huệ mà ta đã cầu xin chứ?”"
+    },
+    {
+      "id": "c050_p0007",
+      "en": "“Perhaps.” Lancel wanted his own command in the next battle. A splendid way to die before he finished growing that mustache, but young knights always think themselves invincible.",
+      "vi": "“Có lẽ vậy.” Lancel muốn có quyền chỉ huy riêng trong trận chiến sắp tới. Một cách tuyệt vời để chết trước khi kịp nuôi xong bộ ria mép, nhưng những hiệp sĩ trẻ luôn tự cho mình là bất bại."
+    },
+    {
+      "id": "c050_p0008",
+      "en": "Tyrion lingered after his cousin had slipped away. At the Warrior’s altar, he used one candle to light another. *Watch over my brother, you bloody bastard, he’s one of yours.* He lit a second candle to the Stranger, for himself.",
+      "vi": "Tyrion nán lại sau khi người em họ đã lẻn đi. Tại bàn thờ của Chiến Thần, hắn dùng ngọn nến này thắp cho ngọn nến kia. *Hãy che chở cho anh trai ta, tên khốn đẫm máu kia, anh ấy là người của ngươi đấy.* Hắn thắp thêm một ngọn nến nữa cho Kẻ Lạ Mặt, vì chính bản thân mình."
+    },
+    {
+      "id": "c050_p0009",
+      "en": "That night, when the Red Keep was dark, Bronn arrived to find him sealing a letter. “Take this to Ser Jacelyn Bywater.” The dwarf dribbled hot golden wax down onto the parchment.",
+      "vi": "Đêm đó, khi Hồng Thành chìm trong bóng tối, Bronn đến và thấy hắn đang niêm phong một lá thư. “Mang cái này đến cho Hiệp sĩ Jacelyn Bywater.” Gã lùn nhỏ những giọt sáp vàng nóng chảy xuống tấm giấy da."
+    },
+    {
+      "id": "c050_p0010",
+      "en": "“What does it say?” Bronn could not read, so he asked impudent questions.",
+      "vi": "“Trong đó viết gì vậy?” Bronn không biết chữ, nên gã cứ hỏi những câu xấc xược."
+    },
+    {
+      "id": "c050_p0011",
+      "en": "“That he’s to take fifty of his best swords and scout the roseroad.” Tyrion pressed his seal into the soft wax.",
+      "vi": "“Rằng hắn phải dẫn năm mươi kiếm sĩ giỏi nhất đi trinh sát con đường hoa hồng.” Tyrion ấn con dấu của mình vào lớp sáp mềm."
+    },
+    {
+      "id": "c050_p0012",
+      "en": "“Stannis is more like to come up the kingsroad.”",
+      "vi": "“Stannis có khả năng sẽ tiến quân theo con đường hoàng gia hơn.”"
+    },
+    {
+      "id": "c050_p0013",
+      "en": "“Oh, I know. Tell Bywater to disregard what’s in the letter and take his men north. He’s to lay a trap along the Rosby road. Lord Gyles will depart for his castle in a day or two, with a dozen men-at-arms, some servants, and my nephew. Prince Tommen may be dressed as a page.”",
+      "vi": "“Ồ, ta biết chứ. Hãy bảo Bywater đừng bận tâm đến nội dung trong thư mà hãy dẫn quân về phía bắc. Hắn phải giăng bẫy dọc theo con đường Rosby. Lãnh chúa Gyles sẽ khởi hành về lâu đài của ông ta trong một hoặc hai ngày tới, cùng với một tá lính, vài người hầu và cháu trai ta. Hoàng tử Tommen có thể sẽ cải trang thành một tiểu đồng.”"
+    },
+    {
+      "id": "c050_p0014",
+      "en": "“You want the boy brought back, is that it?”",
+      "vi": "“Ngài muốn đưa thằng bé trở lại, đúng không?”"
+    },
+    {
+      "id": "c050_p0015",
+      "en": "“No. I want him taken on to the castle.” Removing the boy from the city was one of his sister’s better notions, Tyrion had decided. At Rosby, Tommen would be safe from the mob, and keeping him apart from his brother also made things more difficult for Stannis; even if he took King’s Landing and executed Joffrey, he’d still have a Lannister claimant to contend with. “Lord Gyles is too sickly to run and too craven to fight. He’ll command his castellan to open the gates. Once inside the walls, Bywater is to expel the garrison and hold Tommen there safe. Ask him how he likes the sound of *Lord* Bywater.”",
+      "vi": "“Không. Ta muốn nó được đưa đến lâu đài đó.” Tyrion đã quyết định rằng việc đưa thằng bé rời khỏi thành phố là một trong những ý tưởng sáng suốt hơn của chị gái hắn. Tại Rosby, Tommen sẽ an toàn trước đám đông, và việc giữ thằng bé tách biệt khỏi anh trai nó cũng gây khó khăn cho Stannis; ngay cả khi hắn chiếm được Vương Đô và hành quyết Joffrey, hắn vẫn sẽ phải đối mặt với một người thừa kế nhà Lannister khác. “Lãnh chúa Gyles quá ốm yếu để chạy trốn và quá hèn nhát để chiến đấu. Ông ta sẽ ra lệnh cho quản gia mở cổng. Một khi đã vào bên trong tường thành, Bywater phải trục xuất đội quân đồn trú và giữ Tommen an toàn ở đó. Hãy hỏi hắn xem hắn thấy cái tên *Lãnh chúa* Bywater nghe thế nào.”"
+    },
+    {
+      "id": "c050_p0016",
+      "en": "“Lord Bronn would sound better. I could grab the boy for you just as well. I’ll dandle him on my knee and sing him nursery songs if there’s a lordship in it.”",
+      "vi": "“Lãnh chúa Bronn nghe sẽ hay hơn. Ta cũng có thể bắt thằng bé cho ngài dễ như chơi. Ta sẽ bế nó trên đầu gối và hát ru cho nó nếu có một tước vị lãnh chúa chờ đợi.”"
+    },
+    {
+      "id": "c050_p0017",
+      "en": "“I need you here,” said Tyrion. *And I don’t trust you with my nephew.* Should any ill befall Joffrey, the Lannister claim to the Iron Throne would rest on Tommen’s young shoulders. Ser Jacelyn’s gold cloaks would defend the boy; Bronn’s sellswords were more apt to sell him to his enemies.",
+      "vi": "“Ta cần ngươi ở đây,” Tyrion nói. *Và ta không tin tưởng ngươi với cháu trai ta.* Nếu có bất trắc gì xảy ra với Joffrey, quyền thừa kế Ngai Sắt của nhà Lannister sẽ đặt lên đôi vai non trẻ của Tommen. Đội Áo Choàng Vàng của Hiệp sĩ Jacelyn sẽ bảo vệ thằng bé; còn đám lính đánh thuê của Bronn thì có khả năng sẽ bán đứng nó cho kẻ thù hơn."
+    },
+    {
+      "id": "c050_p0018",
+      "en": "“What should the new lord do with the old one?”",
+      "vi": "“Vị lãnh chúa mới nên làm gì với vị lãnh chúa cũ?”"
+    },
+    {
+      "id": "c050_p0019",
+      "en": "“Whatever he pleases, so long as he remembers to feed him. I don’t want him dying.” Tyrion pushed away from the table. “My sister will send one of the Kingsguard with the prince.”",
+      "vi": "“Làm gì tùy hắn, miễn là nhớ cho ông ta ăn. Ta không muốn ông ta chết.” Tyrion đẩy bàn ra. “Chị ta sẽ cử một thành viên Ngự Lâm Quân đi cùng hoàng tử.”"
+    },
+    {
+      "id": "c050_p0020",
+      "en": "Bronn was not concerned. “The Hound is Joffrey’s dog, he won’t leave him. Ironhand’s gold cloaks should be able to handle the others easy enough.”",
+      "vi": "Bronn không hề lo lắng. “Chó Săn là con chó của Joffrey, hắn sẽ không rời xa cậu ta đâu. Đội Áo Choàng Vàng của Ironhand chắc chắn có thể xử lý những kẻ còn lại một cách dễ dàng.”"
+    },
+    {
+      "id": "c050_p0021",
+      "en": "“If it comes to killing, tell Ser Jacelyn I won’t have it done in front of Tommen.” Tyrion donned a heavy cloak of dark brown wool. “My nephew is tenderhearted.”",
+      "vi": "“Nếu phải ra tay đổ máu, hãy bảo Lãnh chúa Jacelyn rằng ta không muốn chuyện đó xảy ra trước mặt Tommen.” Tyrion khoác lên mình chiếc áo choàng dày bằng len màu nâu sẫm. “Cháu ta có một trái tim mong manh.”"
+    },
+    {
+      "id": "c050_p0022",
+      "en": "“Are you certain he’s a Lannister?”",
+      "vi": "“Ngài chắc chắn nó là một Lannister chứ?”"
+    },
+    {
+      "id": "c050_p0023",
+      "en": "“I’m certain of nothing but winter and battle,” he said. “Come. I’m riding with you part of the way.”",
+      "vi": "“Ta chẳng chắc chắn điều gì ngoài mùa đông và chiến tranh,” hắn nói. “Đi nào. Ta sẽ đi cùng ngươi một đoạn đường.”"
+    },
+    {
+      "id": "c050_p0024",
+      "en": "“Chataya’s?”",
+      "vi": "“Tửu quán của Chataya ư?”"
+    },
+    {
+      "id": "c050_p0025",
+      "en": "“You know me too well.”",
+      "vi": "“Ngươi quá hiểu ta.”"
+    },
+    {
+      "id": "c050_p0026",
+      "en": "They left through a postern gate in the north wall. Tyrion put his heels into his horse and clattered down Shadowblack Lane. A few furtive shapes darted into alleys at the sound of hoofbeats on the cobbles, but no one dared accost them. The council had extended his curfew; it was death to be taken on the streets after the evenfall bells had sung. The measure had restored a degree of peace to King’s Landing and quartered the number of corpses found in the alleys of a morning, yet Varys said the people cursed him for it. *They should be thankful they have the breath to curse.* A pair of gold cloaks confronted them as they were making their way along Coppersmith’s Wynd, but when they realized whom they’d challenged they begged the Hand’s pardons and waved them on. Bronn turned south for the Mud Gate and they parted company.",
+      "vi": "Họ rời đi qua một cánh cổng phụ ở bức tường phía bắc. Tyrion thúc gót chân vào mạn sườn ngựa, phi nước kiệu lộc cộc dọc theo ngõ Shadowblack. V vài bóng người lén lút lẩn khuất vào các con hẻm khi nghe tiếng móng ngựa vang lên trên những viên đá cuội, nhưng không ai dám chặn đường họ. Tiểu hội đồng đã kéo dài thời gian giới nghiêm; ra đường sau khi chuông chiều vang lên đồng nghĩa với cái chết. Biện pháp này đã mang lại một phần sự yên bình cho Vương Đô và giảm đi một nửa số tử thi được tìm thấy trong các con hẻm mỗi sáng, thế nhưng Varys bảo rằng người dân đang nguyền rủa hắn vì điều đó. *Họ nên thấy biết ơn vì vẫn còn hơi thở để mà nguyền rủa.* Một cặp lính thuộc Đội Áo Choàng Vàng chặn họ lại khi họ đang đi dọc theo hẻm Thợ Đồng, nhưng khi nhận ra kẻ họ vừa thách thức là ai, họ liền van xin Cánh Tay Phải của Nhà Vua tha thứ và vẫy tay cho qua. Bronn rẽ về phía nam để đến Cổng Bùn và họ chia tay nhau."
+    },
+    {
+      "id": "c050_p0027",
+      "en": "Tyrion rode on toward Chataya’s, but suddenly his patience deserted him. He twisted in the saddle, scanning the street behind. There were no signs of followers. Every window was dark or tightly shuttered. He heard nothing but the wind swirling down the alleys. *If Cersei has someone stalking me tonight, he must be disguised as a rat.* “Bugger it all,” he muttered. He was sick of caution. Wheeling his horse around, he dug in his spurs. *If anyone’s after me, we’ll see how well they ride.* He flew through the moonlight streets, clattering over cobbles, darting down narrow alleys and up twisty wynds, racing to his love.",
+      "vi": "Tyrion tiếp tục cưỡi ngựa hướng về tửu quán của Chataya, nhưng đột nhiên sự kiên nhẫn của hắn cạn sạch. Hắn xoay người trên yên ngựa, quét mắt nhìn con phố phía sau. Không có dấu hiệu của kẻ bám đuôi. Mọi khung cửa sổ đều tối om hoặc đóng sập cửa chớp. Hắn không nghe thấy gì ngoài tiếng gió cuồn cuộn thổi xuống các con hẻm. *Nếu Cersei có kẻ đang theo dõi ta đêm nay, chắc hẳn kẻ đó phải hóa trang thành một con chuột.* “Mặc xừ nó chứ,” hắn lầm bầm. Hắn đã chán ngấy sự cẩn trọng. Quay đầu ngựa lại, hắn cắm phập cựa vào bụng ngựa. *Nếu có kẻ nào đang săn đuổi ta, để xem chúng cưỡi ngựa giỏi đến mức nào.* Hắn phi nước đại qua những con phố ngập ánh trăng, lộc cộc trên những viên đá cuội, lao vụt qua những con hẻm hẹp và uốn lượn, phóng băng băng đến với tình yêu của mình."
+    },
+    {
+      "id": "c050_p0028",
+      "en": "As he hammered on the gate he heard music wafting faintly over the spiked stone walls. One of the Ibbenese ushered him inside. Tyrion gave the man his horse and said, “Who is that?” The diamond-shaped panes of the longhall windows shone with yellow light, and he could hear a man singing.",
+      "vi": "Khi hắn đập cửa, hắn nghe thấy tiếng âm nhạc văng vẳng thoảng qua những bức tường đá có gai nhọn. Một người gốc Ibben mở cửa dẫn hắn vào trong. Tyrion giao con ngựa của mình cho người đó và hỏi, “Ai đang hát thế?” Những ô cửa sổ hình kim cương của đại sảnh tỏa ra ánh sáng màu vàng rực, và hắn có thể nghe thấy tiếng một người đàn ông đang hát."
+    },
+    {
+      "id": "c050_p0029",
+      "en": "The Ibbenese shrugged. “Fatbelly singer.”",
+      "vi": "Người gốc Ibben nhún vai. “Ca sĩ Bụng Phệ.”"
+    },
+    {
+      "id": "c050_p0030",
+      "en": "The sound swelled as he walked from the stable to the house. Tyrion had never been fond of singers, and he liked this one even less than the run of the breed, sight unseen. When he pushed open the door, the man broke off. “My lord Hand.” He knelt, balding and kettle-bellied, murmuring, “An honor, an honor.”",
+      "vi": "Âm thanh lớn dần khi hắn bước từ chuồng ngựa vào nhà. Tyrion chưa bao giờ có thiện cảm với những kẻ hát rong, và hắn càng ít thích kẻ này hơn so với những kẻ thông thường, dẫu chưa hề giáp mặt. Khi hắn đẩy cửa bước vào, người đàn ông liền ngưng hát. “Thưa ngài Cánh Tay Phải.” Gã quỳ xuống, đầu hói và bụng phệ như cái ấm nước, thì thầm, “Thật là vinh hạnh, thật là vinh hạnh.”"
+    },
+    {
+      "id": "c050_p0031",
+      "en": "“M’lord.” Shae smiled at the sight of him. He liked that smile, the quick unthinking way it came to her pretty face. The girl wore her purple silk, belted with a cloth-of-silver sash. The colors favored her dark hair and the smooth cream of her skin.",
+      "vi": "“Thưa ngài.” Shae mỉm cười khi thấy hắn. Hắn thích nụ cười ấy, cái cách nó hiện lên khuôn mặt xinh đẹp của nàng thật tự nhiên và nhanh chóng. Cô gái mặc chiếc áo lụa màu tím, thắt lưng bằng một dải lụa thêu chỉ bạc. Gam màu ấy rất hợp với mái tóc tối màu và làn da trắng mịn như kem của nàng."
+    },
+    {
+      "id": "c050_p0032",
+      "en": "“Sweetling,” he called her. “And who is this?”",
+      "vi": "“Cục cưng,” hắn gọi nàng. “Và đây là ai?”"
+    },
+    {
+      "id": "c050_p0033",
+      "en": "The singer raised his eyes. “I am called Symon Silver Tongue, my lord. A player, a singer, a taleteller—”",
+      "vi": "Gã ca sĩ ngước mắt lên. “Hạ thần được gọi là Symon Lưỡi Bạc, thưa ngài. Một nhạc công, một ca sĩ, một người kể chuyện—”"
+    },
+    {
+      "id": "c050_p0034",
+      "en": "“And a great fool,” Tyrion finished. “What did you call me, when I entered?”",
+      "vi": "“Và một kẻ ngốc vĩ đại,” Tyrion nói tiếp. “Ngươi đã gọi ta là gì khi ta bước vào?”"
+    },
+    {
+      "id": "c050_p0035",
+      "en": "“Call? I only . . .” The silver in Symon’s tongue seemed to have turned to lead. “My lord Hand, I said, an honor . . .”",
+      "vi": "“Gọi ư? Hạ thần chỉ... Lưỡi Bạc trong miệng Symon dường như đã hóa thành chì. “Thưa ngài Cánh Tay Phải, hạ thần chỉ nói là, thật vinh hạnh...”"
+    },
+    {
+      "id": "c050_p0036",
+      "en": "“A wiser man would have pretended not to recognize me. Not that I would have been fooled, but you ought to have tried. What am I to do with you now? You know of my sweet Shae, you know where she dwells, you know that I visit by night alone.”",
+      "vi": "“Một kẻ khôn ngoan hơn sẽ giả vờ như không nhận ra ta. Không phải là ta sẽ bị lừa, nhưng lẽ ra ngươi phải thử chứ. Giờ ta phải làm gì với ngươi đây? Ngươi biết về Shae ngọt ngào của ta, ngươi biết nơi nàng ở, ngươi biết rằng ta đến thăm một mình vào ban đêm.”"
+    },
+    {
+      "id": "c050_p0037",
+      "en": "“I swear, I’ll tell no one . . .”",
+      "vi": "“Hạ thần xin thề, hạ thần sẽ không nói với ai đâu...”"
+    },
+    {
+      "id": "c050_p0038",
+      "en": "“On that much we agree. Good night to you.” Tyrion led Shae up the stairs.",
+      "vi": "“Về điểm đó thì chúng ta đồng quan điểm. Chúc ngươi ngủ ngon.” Tyrion dắt Shae bước lên lầu."
+    },
+    {
+      "id": "c050_p0039",
+      "en": "“My singer may never sing again now,” she teased. “You’ve scared the voice from him.”",
+      "vi": "“Gã ca sĩ của em có lẽ sẽ chẳng bao giờ dám hát nữa mất,” nàng trêu chọc. “Ngài đã dọa cho gã mất hết cả giọng rồi kìa.”"
+    },
+    {
+      "id": "c050_p0040",
+      "en": "“A little fear will help him reach those high notes.”",
+      "vi": "“Một chút sợ hãi sẽ giúp hắn lên được những nốt cao đó.”"
+    },
+    {
+      "id": "c050_p0041",
+      "en": "She closed the door to their bedchamber. “You won’t hurt him, will you?” She lit a scented candle and knelt to pull off his boots. “His songs cheer me on the nights you don’t come.”",
+      "vi": "Nàng đóng cánh cửa phòng ngủ lại. “Ngài sẽ không làm tổn thương hắn chứ?” Nàng thắp một ngọn nến thơm rồi quỳ xuống cởi bốt cho hắn. “Những bài hát của hắn làm em vui trong những đêm ngài không đến.”"
+    },
+    {
+      "id": "c050_p0042",
+      "en": "“Would that I could come every night,” he said as she rubbed his bare feet. “How well does he sing?”",
+      "vi": "“Ước gì đêm nào ta cũng đến được,” hắn nói trong khi nàng xoa bóp đôi chân trần của mình. “Hắn hát hay đến mức nào?”"
+    },
+    {
+      "id": "c050_p0043",
+      "en": "“Better than some. Not so good as others.”",
+      "vi": "“Hay hơn vài người. Nhưng cũng thua những người khác.”"
+    },
+    {
+      "id": "c050_p0044",
+      "en": "Tyrion opened her robe and buried his face between her breasts. She always smelled clean to him, even in this reeking sty of a city. “Keep him if you like, but keep him close. I won’t have him wandering the city spreading tales in pot-shops.”",
+      "vi": "Tyrion cởi áo choàng của nàng ra và vùi mặt vào giữa bộ ngực đầy đặn. Nàng lúc nào cũng tỏa ra mùi hương sạch sẽ đối với hắn, ngay cả giữa cái thành phố hôi hám này. “Cứ giữ hắn lại nếu em thích, nhưng phải để hắn ở gần. Ta không muốn hắn lang thang khắp thành phố để thêu dệt chuyện gẫu trong các quán rượu.”"
+    },
+    {
+      "id": "c050_p0045",
+      "en": "“He won’t—” she started.",
+      "vi": "“Hắn sẽ không—” nàng mở lời."
+    },
+    {
+      "id": "c050_p0046",
+      "en": "Tyrion covered her mouth with his own. He’d had talk enough; he needed the sweet simplicity of the pleasure he found between Shae’s thighs. Here, at least, he was welcome, wanted.",
+      "vi": "Tyrion dùng môi mình chặn miệng nàng lại. Lời qua tiếng lại thế là đủ rồi; hắn cần sự ngọt ngào giản đơn từ khoái cảm mà hắn tìm thấy giữa đôi chân của Shae. Ít nhất ở đây, hắn được chào đón, được khao khát."
+    },
+    {
+      "id": "c050_p0047",
+      "en": "Afterward, he eased his arm out from under her head, slipped on his tunic, and went down to the garden. A half-moon silvered the leaves of the fruit trees and shone on the surface of the stone bathing pond. Tyrion seated himself beside the water. Somewhere off to his right a cricket was chirping, a curiously homey sound. *It is peaceful here,* he thought, *but for how long?*",
+      "vi": "Sau đó, hắn rút tay ra khỏi dưới đầu nàng, mặc chiếc áo tunh vào rồi đi xuống khu vườn. Ánh trăng lưỡi liềm nhuộm bạc những tán cây ăn quả và lấp lánh trên mặt hồ tắm bằng đá. Tyrion ngồi xuống mép nước. Đâu đó bên phía tay phải, một con dế đang kêu vang, một âm thanh mang lại cảm giác thân thuộc đến kỳ lạ. *Ở đây thật yên bình,* hắn nghĩ, *nhưng được bao lâu?*"
+    },
+    {
+      "id": "c050_p0048",
+      "en": "A whiff of something rank made him turn his head. Shae stood in the door behind him, dressed in the silvery robe he’d given her. *I loved a maid as white as winter, with moonglow in her hair.* Behind her stood one of the begging brothers, a portly man in filthy patched robes, his bare feet crusty with dirt, a bowl hung about his neck on a leather thong where a septon would have worn a crystal. The smell of him would have gagged a rat.",
+      "vi": "Một luồng mùi hôi thối thoang thoảng khiến hắn phải quay đầu lại. Shae đứng ở cánh cửa phía sau, khoác trên mình chiếc áo choàng màu bạc mà hắn đã tặng nàng. *Ta yêu một thiếu nữ trắng muốt tựa mùa đông, với ánh trăng đọng trong làn tóc.* Đứng sau nàng là một gã khất thực, một kẻ mập mạp trong bộ y phục vá víu bẩn thỉu, đôi chân trần đóng váng bụi đất, trên cổ đeo một chiếc bát treo bằng dây da thay vì viên ngọc thạch mà một vị tu sĩ thường đeo. Mùi hương trên người gã đủ làm một con chuột phải nôn mửa."
+    },
+    {
+      "id": "c050_p0049",
+      "en": "“Lord Varys has come to see you,” Shae announced.",
+      "vi": "“Lãnh chúa Varys đã đến gặp ngài,” Shae thông báo."
+    },
+    {
+      "id": "c050_p0050",
+      "en": "The begging brother blinked at her, astonished. Tyrion laughed. “To be sure. How is it you knew him when I did not?”",
+      "vi": "Gã khất thực chớp mắt nhìn nàng, đầy kinh ngạc. Tyrion bật cười. “Quả thật. Sao em lại nhận ra lão trong khi ta thì không?”"
+    },
+    {
+      "id": "c050_p0051",
+      "en": "She shrugged. “It’s still him. Only dressed different.”",
+      "vi": "Nàng nhún vai. “Vẫn là lão ta thôi. Chỉ là ăn mặc khác đi.”"
+    },
+    {
+      "id": "c050_p0052",
+      "en": "“A different look, a different smell, a different way of walking,” said Tyrion. “Most men would be deceived.”",
+      "vi": "“Một diện mạo khác, một mùi hương khác, một dáng đi khác,” Tyrion nói. “Hầu hết mọi người sẽ bị đánh lừa.”"
+    },
+    {
+      "id": "c050_p0053",
+      "en": "“And most women, maybe. But not whores. A whore learns to see the man, not his garb, or she turns up dead in an alley.”",
+      "vi": "“Và hầu hết phụ nữ nữa, có lẽ vậy. Nhưng kỹ nữ thì không. Một cô kỹ nữ phải học cách nhìn thấu con người chứ không phải y phục của hắn, nếu không muốn nằm chết phơi thây trong một con hẻm.”"
+    },
+    {
+      "id": "c050_p0054",
+      "en": "Varys looked pained, and not because of the false scabs on his feet. Tyrion chuckled. “Shae, would you bring us some wine?” He might need a drink. Whatever brought the eunuch here in the dead of night was not like to be good.",
+      "vi": "Varys tỏ vẻ đau đớn, và không phải vì những vết vảy giả trên chân lão. Tyrion khúc khích cười. “Shae, em mang cho chúng ta chút rượu được không?” Hắn có lẽ cần uống một ly. Bất cứ thứ gì đưa thái giám này đến đây vào lúc nửa đêm chắc chắn chẳng có gì là tốt đẹp."
+    },
+    {
+      "id": "c050_p0055",
+      "en": "“I almost fear to tell you why I’ve come, my lord,” Varys said when Shae had left them. “I bring dire tidings.”",
+      "vi": "“Ta suýt nữa không dám nói cho ngài biết lý do mình đến, thưa lãnh chúa,” Varys nói khi Shae đã rời đi. “Ta mang đến những tin dữ.”"
+    },
+    {
+      "id": "c050_p0056",
+      "en": "“You ought to dress in black feathers, Varys, you’re as bad an omen as any raven.” Awkwardly, Tyrion pushed to his feet, half afraid to ask the next question. “Is it Jaime?” *If they have harmed him, nothing will save them.*",
+      "vi": "“Ngươi nên mặc bộ lông vũ màu đen đi, Varys, ngươi chẳng khác gì một điềm gở báo tang tóc.” Với vẻ vụng về, Tyrion đứng phắt dậy, lòng hơi e sợ khi phải cất câu hỏi tiếp theo. “Có phải chuyện của Jaime không?” *Nếu bọn chúng dám làm hại nó, sẽ không gì cứu nổi chúng đâu.*"
+    },
+    {
+      "id": "c050_p0057",
+      "en": "“No, my lord. A different matter. Ser Cortnay Penrose is dead. Storm’s End has opened its gates to Stannis Baratheon.”",
+      "vi": "“Không, thưa lãnh chúa. Là một chuyện khác. Hiệp sĩ Cortnay Penrose đã tử trận. Thành Storm’s End đã mở cửa đầu hàng Stannis Baratheon.”"
+    },
+    {
+      "id": "c050_p0058",
+      "en": "Dismay drove all other thoughts from Tyrion’s mind. When Shae returned with the wine, he took one sip and flung the cup away to explode against the side of the house. She raised a hand to shield herself from the shards as the wine ran down the stones in long fingers, black in the moonlight. “*Damn* him!” Tyrion said.",
+      "vi": "Sự hoảng hốt quét sạch mọi suy nghĩ khác khỏi tâm trí Tyrion. Khi Shae quay lại với bình rượu, hắn nhấp một ngụm rồi vung tay ném mạnh chiếc cốc vỡ nát vào bức tường bên cạnh ngôi nhà. Nàng giơ tay che chắn những mảnh vỡ trong khi dòng rượu đỏ chảy dài trên những phiến đá thành từng vệt dài, đen thẫm dưới ánh trăng. “*Mẹ kiếp* hắn!” Tyrion thốt lên."
+    },
+    {
+      "id": "c050_p0059",
+      "en": "Varys smiled, showing a mouth full of rotted teeth. “Who, my lord? Ser Cortnay or Lord Stannis?”",
+      "vi": "Varys mỉm cười, để lộ hàm răng sâu hoắm. “Ý ngài là ai, thưa lãnh chúa? Hiệp sĩ Cortnay hay Lãnh chúa Stannis?”"
+    },
+    {
+      "id": "c050_p0060",
+      "en": "“Both of them.” Storm’s End was strong, it should have been able to hold out for half a year or more . . . time enough for his father to finish with Robb Stark. “How did this happen?”",
+      "vi": "“Cả hai.” Storm’s End vốn kiên cố, lẽ ra nó phải trụ vững được nửa năm hoặc lâu hơn thế... đủ thời gian để phụ thân hắn giải quyết xong xuôi với Robb Stark. “Làm sao chuyện này lại xảy ra được chứ?”"
+    },
+    {
+      "id": "c050_p0061",
+      "en": "Varys glanced at Shae. “My lord, must we trouble your sweet lady’s sleep with such grim and bloody talk?”",
+      "vi": "Varys liếc nhìn Shae. “Thưa đại nhân, chúng ta có nhất thiết phải làm phiền giấc ngủ của vị tiểu thư ngọt ngào này bằng những câu chuyện u ám và đẫm máu thế không?”"
+    },
+    {
+      "id": "c050_p0062",
+      "en": "“A lady might be afraid,” said Shae, “but I’m not.”",
+      "vi": "“Một tiểu thư thì có thể sợ,” Shae nói, “nhưng ta thì không.”"
+    },
+    {
+      "id": "c050_p0063",
+      "en": "“You should be,” Tyrion told her. “With Storm’s End fallen, Stannis will soon turn his attention toward King’s Landing.” He regretted flinging away that wine now. “Lord Varys, give us a moment, and I’ll ride back to the castle with you.”",
+      "vi": "“Em nên sợ mới phải,” Tyrion bảo nàng. “Khi Storm’s End thất thủ, Stannis sẽ sớm chuyển hướng sự chú ý về phía Vương Đô.” Giờ thì hắn thấy hối hận vì đã vứt đi ly rượu đó. “Lãnh chúa Varys, chờ ta một lát, ta sẽ cùng ngài cưỡi ngựa quay về lâu đài.”"
+    },
+    {
+      "id": "c050_p0064",
+      "en": "“I shall wait in the stables.” He bowed and stomped off.",
+      "vi": "“Ta sẽ đợi ở chuồng ngựa.” Hắn cúi đầu rồi nện bước bỏ đi."
+    },
+    {
+      "id": "c050_p0065",
+      "en": "Tyrion drew Shae down beside him. “You are not safe here.”",
+      "vi": "Tyrion kéo Shae ngồi xuống bên cạnh. “Em không được an toàn ở đây đâu.”"
+    },
+    {
+      "id": "c050_p0066",
+      "en": "“I have my walls, and the guards you gave me.”",
+      "vi": "“Em có những bức tường, và cả lính canh ngài giao cho em nữa.”"
+    },
+    {
+      "id": "c050_p0067",
+      "en": "“Sellswords,” Tyrion said. “They like my gold well enough, but will they die for it? As for these walls, a man could stand on another’s shoulders and be over in a heartbeat. A manse much like this one was burned during the riots. They killed the goldsmith who owned it for the crime of having a full larder, just as they tore the High Septon to pieces, raped Lollys half a hundred times, and smashed Ser Aron’s skull in. What do you think they would do if they got their hands on the Hand’s lady?”",
+      "vi": "“Lính đánh thuê,” Tyrion nói. “Chúng khá thích vàng của ta, nhưng liệu chúng có chịu chết vì nó không? Còn về những bức tường này, một kẻ có thể đứng trên vai kẻ khác là vượt qua được trong chớp mắt. Một căn dinh thự giống hệt nơi này đã bị thiêu trụi trong các vụ bạo loạn. Bọn chúng đã giết gã thợ kim hoàn sở hữu nó chỉ vì tội tích trữ đầy kho lương thực, giống như cách chúng xé xác Đại Tư Tế thành từng mảnh, cưỡng bức Lollys hàng chục lần, và đập nát hộp sọ của hiệp sĩ Aron. Em nghĩ bọn chúng sẽ làm gì nếu tóm được người tình của Cánh Tay Phải?”"
+    },
+    {
+      "id": "c050_p0068",
+      "en": "“The Hand’s whore, you mean?” She looked at him with those big bold eyes of hers. “Though I would be your lady, m’lord. I’d dress in all the beautiful things you gave me, in satin and samite and cloth-of-gold, and I’d wear your jewels and hold your hand and sit by you at feasts. I could give you sons, I know I could . . . and I vow I’d never shame you.”",
+      "vi": "“Ý ngài là con đĩ của Cánh Tay Phải chứ?” Nàng nhìn hắn bằng đôi mắt to và táo bạo đó. “Dù sao em cũng sẽ là phu nhân của ngài, thưa đại nhân. Em sẽ mặc tất cả những bộ xiêm y lộng lẫy mà ngài tặng, bằng lụa xa tanh, lụa samite và vải dệt kim tuyến, em sẽ đeo trang sức của ngài, nắm tay ngài và ngồi bên ngài trong các bữa tiệc. Em có thể sinh cho ngài những đứa con trai, em biết chắc là mình làm được... và em thề sẽ không bao giờ làm ngài hổ thẹn.”"
+    },
+    {
+      "id": "c050_p0069",
+      "en": "*My love for you shames me enough.* “A sweet dream, Shae. Now put it aside, I beg you. It can never be.”",
+      "vi": "*Tình yêu của ta dành cho em đã đủ làm ta hổ thẹn lắm rồi.* “Đó là một giấc mơ ngọt ngào, Shae. Giờ hãy gạt nó sang một bên, ta cầu xin em. Chuyện đó không bao giờ thành hiện thực được đâu.”"
+    },
+    {
+      "id": "c050_p0070",
+      "en": "“Because of the queen? I’m not afraid of her either.”",
+      "vi": "“Vì hoàng hậu ư? Em cũng chẳng sợ ả ta đâu.”"
+    },
+    {
+      "id": "c050_p0071",
+      "en": "“I am.”",
+      "vi": "“Còn ta thì sợ.”"
+    },
+    {
+      "id": "c050_p0072",
+      "en": "“Then *kill* her and be done with it. It’s not as if there was any love between you.”",
+      "vi": "“Vậy thì *giết* ả đi cho rồi. Dù gì hai người có ưa gì nhau đâu.”"
+    },
+    {
+      "id": "c050_p0073",
+      "en": "Tyrion sighed. “She’s my sister. The man who kills his own blood is cursed forever in the sight of gods and men. Moreover, whatever you and I may think of Cersei, my father and brother hold her dear. I can scheme with any man in the Seven Kingdoms, but the gods have not equipped me to face Jaime with swords in hand.”",
+      "vi": "Tyrion thở dài. “Ả là chị ruột của ta. Kẻ nào giết người cùng dòng máu với mình sẽ bị nguyền rủa đời đời trước mặt thần linh và con người. Hơn nữa, dù em và ta có nghĩ gì về Cersei đi nữa, phụ thân và huynh trưởng ta vẫn vô cùng quý trọng ả. Ta có thể mưu lược với bất kỳ ai tại Bảy Vương Quốc, nhưng các vị thần không ban cho ta khả năng đối đầu với Jaime khi tay cầm gươm.”"
+    },
+    {
+      "id": "c050_p0074",
+      "en": "“The Young Wolf and Lord Stannis have swords and they don’t scare you.”",
+      "vi": "“Thiếu Lang Vương và Lãnh chúa Stannis cũng có gươm đấy thôi mà ngài có sợ họ đâu.”"
+    },
+    {
+      "id": "c050_p0075",
+      "en": "*How little you know, sweetling.* “Against them I have all the power of House Lannister. Against Jaime or my father, I have no more than a twisted back and a pair of stunted legs.”",
+      "vi": "*Em hiểu ít biết bao, cô bé ngốc nghếch.* “Chống lại họ, ta có toàn bộ sức mạnh của Nhà Lannister. Còn chống lại Jaime hay phụ thân ta, ta chẳng có gì ngoài một chiếc lưng gù và đôi chân còi cọc.”"
+    },
+    {
+      "id": "c050_p0076",
+      "en": "“You have me.” Shae kissed him, her arms sliding around his neck as she pressed her body to his.",
+      "vi": "“Ngài có em.” Shae hôn hắn, vòng tay ôm lấy cổ hắn khi nàng áp sát cơ thể vào người hắn."
+    },
+    {
+      "id": "c050_p0077",
+      "en": "The kiss aroused him, as her kisses always did, but this time Tyrion gently disentangled himself. “Not now. Sweetling, I have . . . well, call it the seed of a plan. I think I might be able to bring you into the castle kitchens.”",
+      "vi": "Nụ hôn khơi gợi dục vọng trong hắn, như mọi nụ hôn của nàng vẫn thế, nhưng lần này Tyrion nhẹ nhàng gỡ tay nàng ra. “Không phải bây giờ. Cô bé ngoan, ta có... ừm, cứ gọi là manh mún của một kế hoạch đi. Ta nghĩ mình có thể đưa em vào khu bếp trong lâu đài.”"
+    },
+    {
+      "id": "c050_p0078",
+      "en": "Shae’s face went still. “The kitchens?”",
+      "vi": "Khuôn mặt Shae bỗng trở nên bất động. “Khu bếp?”"
+    },
+    {
+      "id": "c050_p0079",
+      "en": "“Yes. If I act through Varys, no one will be the wiser.”",
+      "vi": "“Đúng vậy. Nếu ta hành động thông qua Varys, sẽ chẳng ai hay biết đâu.”"
+    },
+    {
+      "id": "c050_p0080",
+      "en": "She giggled. “M’lord, I’d poison you. Every man who’s tasted my cooking has told me what a good whore I am.”",
+      "vi": "Nàng khúc khích cười. “Thưa đại nhân, em sẽ đầu độc ngài mất. Mọi người đàn ông từng nếm món ăn của em đều bảo rằng em là một con đĩ tuyệt vời đến thế nào.”"
+    },
+    {
+      "id": "c050_p0081",
+      "en": "“The Red Keep has sufficient cooks. Butchers and bakers too. You’d need to pose as a scullion.”",
+      "vi": "“Hồng Thành không thiếu đầu bếp. Cả thợ mổ lẫn thợ làm bánh nữa. Em sẽ phải đóng giả làm một đứa ở lò. ”"
+    },
+    {
+      "id": "c050_p0082",
+      "en": "“A pot girl,” she said, “in scratchy brown roughspun. Is that how m’lord wants to see me?”",
+      "vi": "“Một đứa chà nồi,” nàng nói, “trong bộ vải bố thô ráp ngứa ngáy. Đó là cách đại nhân muốn nhìn thấy em sao?”"
+    },
+    {
+      "id": "c050_p0083",
+      "en": "“M’lord wants to see you alive,” Tyrion said. “You can scarcely scour pots in silk and velvet.”",
+      "vi": "“Đại nhân muốn nhìn thấy em còn sống,” Tyrion nói. “Em khó lòng cọ rửa xoong nồi trong lụa là nhung gấm được.”"
+    },
+    {
+      "id": "c050_p0084",
+      "en": "“Has m’lord grown tired of me?” She reached a hand under his tunic and found his cock. In two quick strokes she had it hard. “*He* still wants me.” She laughed. “Would you like to fuck your kitchen wench, m’lord? You can dust me with flour and suck gravy off my titties if you . . .”",
+      "vi": "“Đại nhân đã chán em rồi ư?” Nàng luồn tay vào dưới vạt áo tunic của hắn và tìm thấy dương vật hắn. Chỉ với hai nhịp vuốt nhanh, nó đã cứng ngắc. “*Hắn* vẫn muốn em đấy.” Nàng cười khúc khích. “Ngài có muốn địt con nhỏ phục vụ bếp núc của ngài không, thưa đại nhân? Ngài có thể rắc bột mì lên người em và mút nước sốt từ bầu vú em nếu ngài . . .”"
+    },
+    {
+      "id": "c050_p0085",
+      "en": "“Stop it.” The way she was acting reminded him of Dancy, who had tried so hard to win her wager. He yanked her hand away to keep her from further mischief. “This is not the time for bed sport, Shae. Your life may be at stake.”",
+      "vi": "“Dừng lại đi.” Cử chỉ của nàng khiến hắn nhớ đến Dancy, kẻ đã cố gắng hết sức để thắng cuộc cá cược của cô ta. Hắn giật phắt tay nàng ra để ngăn nàng làm trò tinh quái thêm nữa. “Bây giờ không phải lúc cho chuyện giường chiếu, Shae. Mạng sống của em có thể đang gặp nguy hiểm đấy.”"
+    },
+    {
+      "id": "c050_p0086",
+      "en": "Her grin was gone. “If I’ve displeased m’lord, I never meant it, only . . . couldn’t you just give me more guards?”",
+      "vi": "Nụ cười trên môi nàng biến mất. “Nếu em làm đại nhân phật ý, em tuyệt đối không có ý đó, chỉ là . . . ngài không thể cho em thêm vệ binh sao?”"
+    },
+    {
+      "id": "c050_p0087",
+      "en": "Tyrion breathed a deep sigh. *Remember how young she is,* he told himself. He took her hand. “Your gems can be replaced, and new gowns can be sewn twice as lovely as the old. To me, you’re the most precious thing within these walls. The Red Keep is not safe either, but it’s a deal safer than here. I want you there.”",
+      "vi": "Tyrion thở dài một hơi thật sâu. *Hãy nhớ nàng ấy còn trẻ biết bao,* hắn tự nhủ. Hắn nắm lấy tay nàng. “Đồ trang sức của em có thể thay thế được, và những chiếc áo dài mới có thể được may đẹp gấp đôi những chiếc cũ. Đối với anh, em là báu vật quý giá nhất trong những bức tường này. Hồng Thành cũng chẳng an toàn gì, nhưng còn an toàn chán so với ở đây. Anh muốn em ở đó.”"
+    },
+    {
+      "id": "c050_p0088",
+      "en": "“In the kitchens.” Her voice was flat. “Scouring pots.”",
+      "vi": "“Trong khu bếp.” Giọng nàng phẳng lặng. “Cọ rửa xoong nồi.”"
+    },
+    {
+      "id": "c050_p0089",
+      "en": "“For a short while.”",
+      "vi": "“Chỉ một thời gian ngắn thôi.”"
+    },
+    {
+      "id": "c050_p0090",
+      "en": "“My father made me his kitchen wench,” she said, her mouth twisting. “That was why I ran off.”",
+      "vi": "“Cha em từng bắt em làm đứa ở trong bếp của lão,” nàng nói, miệng giật giật. “Đó là lý do em bỏ trốn.”"
+    },
+    {
+      "id": "c050_p0091",
+      "en": "“You told me you ran off because your father made you his whore,” he reminded her.",
+      "vi": "“Em đã bảo với anh là em bỏ trốn vì cha em biến em thành con đĩ của lão cơ mà,” hắn nhắc nhở nàng."
+    },
+    {
+      "id": "c050_p0092",
+      "en": "“That too. I didn’t like scouring his pots no more than I liked his cock in me.” She tossed her head. “Why can’t you keep me in your tower? Half the lords at court keep bedwarmers.”",
+      "vi": "“Cả chuyện đó nữa. Em chẳng thích cọ rửa xoong nồi cho lão hơn là thích con cặc của lão nhét vào người em đâu.” Nàng hất đầu. “Sao anh không giữ em ở tháp của anh? Một nửa số lãnh chúa tại triều đình đều giữ người sưởi giường mà.”"
+    },
+    {
+      "id": "c050_p0093",
+      "en": "“I was expressly forbidden to take you to court.”",
+      "vi": "“Anh đã bị cấm ngặt không được đưa em đến triều đình.”"
+    },
+    {
+      "id": "c050_p0094",
+      "en": "“By your stupid father.” Shae pouted. “You’re old enough to keep all the whores you want. Does he take you for a beardless boy? What could he do, spank you?”",
+      "vi": "“Bởi cái lão cha ngốc nghếch của anh.” Shae bĩu môi. “Anh đã đủ lớn để giữ bao nhiêu con đĩ tùy thích. Lão tưởng anh là một thằng nhóc chưa mọc râu chắc? Lão có thể làm gì chứ, đánh đòn anh à?”"
+    },
+    {
+      "id": "c050_p0095",
+      "en": "He slapped her. Not hard, but hard enough. “Damn you,” he said. “*Damn* you. *Never* mock me. Not *you.*”",
+      "vi": "Hắn tát nàng. Không mạnh lắm, nhưng cũng đủ đau. “Khốn kiếp,” hắn nói. “*Khốn kiếp* cho em. *Đừng bao giờ* dám chế nhạo ta. Không phải là *em*.”"
+    },
+    {
+      "id": "c050_p0096",
+      "en": "For a moment Shae did not speak. The only sound was the cricket, chirping, chirping. “Beg pardon, m’lord,” she said at last, in a heavy wooden voice. “I never meant to be impudent.”",
+      "vi": "Trong chốc lát Shae không nói gì. Âm thanh duy nhất là tiếng dế kêu rả rích, rả rích. “Xin tha thứ cho em, thưa đại nhân,” cuối cùng nàng nói với một giọng nặng nề và khô khan. “Em chưa bao giờ có ý hỗn láo.”"
+    },
+    {
+      "id": "c050_p0097",
+      "en": "*And I never meant to strike you. Gods be good, am I turning into Cersei?* “That was ill done,” he said. “On both our parts. Shae, you do not understand.” Words he had never meant to speak came tumbling out of him like mummers from a hollow horse. “When I was thirteen, I wed a crofter’s daughter. Or so I thought her. I was blind with love for her, and thought she felt the same for me, but my father rubbed my face in the truth. My bride was a whore Jaime had hired to give me my first taste of manhood.” *And I believed all of it, fool that I was.* “To drive the lesson home, Lord Tywin gave my wife to a barracks of his guardsmen to use as they pleased, and commanded me to watch.” *And to take her one last time, after the rest were done. One last time, with no trace of love or tenderness remaining. “So you will remember her as she truly is,” he said, and I should have defied him, but my cock betrayed me, and I did as I was bid.* “After he was done with her, my father had the marriage undone. It was as if we had never been wed, the septons said.” He squeezed her hand. “Please, let’s have no more talk of the Tower of the Hand. You will be in the kitchens only a little while. Once we’re done with Stannis, you’ll have another manse, and silks as soft as your hands.”",
+      "vi": "*Và ta chưa bao giờ có ý định đánh em. Xin các thần phù hộ, có phải ta đang biến thành Cersei rồi không?* “Đó là việc làm tồi tệ,” hắn nói. “Từ cả hai phía chúng ta. Shae, em không hiểu đâu.” Những lời mà hắn chưa từng định nói cứ tuôn trào ra khỏi miệng hắn như những gã hề diễn kịch chui ra từ con ngựa gỗ rỗng ruột. “Khi ta mười ba tuổi, ta đã kết hôn với con gái một tá điền. Hoặc ta tưởng cô ấy là như vậy. Ta mù quáng vì yêu cô ấy, và nghĩ rằng cô ấy cũng cảm thấy như vậy đối với ta, nhưng cha ta đã vùi mặt ta vào sự thật phũ phàng. Cô dâu của ta là một con đĩ mà Jaime đã thuê để cho ta nếm trải mùi vị đàn ông đầu tiên.” *Và ta đã tin tất cả những điều đó, đúng là một tên ngốc.* “Để khắc sâu bài học đó, Lãnh chúa Tywin đã ném vợ ta cho một doanh trại cận vệ của lão muốn làm gì thì tùy, và ra lệnh cho ta phải đứng xem.” *Và phải chiếm đoạt cô ấy lần cuối cùng, sau khi những người khác đã xong việc. Lần cuối cùng, không còn chút tình yêu hay sự dịu dàng nào sót lại. “Rồi con sẽ nhớ đến cô ta đúng với bản chất thật của cô ta,” lão đã nói thế, và đáng lẽ ta nên chống lại lão, nhưng con cặc của ta đã phản bội ta, và ta đã làm theo những gì được sai bảo.* “Sau khi chơi đùa xong với cô ấy, cha ta đã hủy bỏ cuộc hôn nhân. Cứ như thể chúng ta chưa từng kết hôn, các tu sĩ đã nói vậy.” Hắn siết chặt tay nàng. “Làm ơn, đừng nói gì nữa về Tòa Tháp của Cánh Tay. Em sẽ ở trong khu bếp chỉ một thời gian ngắn thôi. Một khi chúng ta giải quyết xong Stannis, em sẽ có một dinh thự khác, và những tấm lụa mềm mại như đôi tay em.”"
+    },
+    {
+      "id": "c050_p0098",
+      "en": "Shae’s eyes had grown large but he could not read what lay behind them. “My hands won’t be soft if I clean ovens and scrape plates all day. Will you still want them touching you when they’re all red and raw and cracked from hot water and lye soap?”",
+      "vi": "Đôi mắt Shae mở lớn nhưng hắn không thể đọc được những gì ẩn giấu đằng sau chúng. “Tay em sẽ chẳng còn mềm mại nếu em phải cọ lò và cạo đĩa suốt cả ngày. Liệu anh có còn muốn chúng chạm vào người anh khi chúng đỏ ửng, tấy đỏ và nứt nẻ vì nước nóng và xà phòng kiềm không?”"
+    },
+    {
+      "id": "c050_p0099",
+      "en": "“More than ever,” he said. “When I look at them, they’ll remind me how brave you were.”",
+      "vi": "“Hơn bao giờ hết,” hắn nói. “Khi anh nhìn vào chúng, chúng sẽ nhắc nhở anh rằng em đã dũng cảm nhường nào.”"
+    },
+    {
+      "id": "c050_p0100",
+      "en": "He could not say if she believed him. She lowered her eyes. “I am yours to command, m’lord.”",
+      "vi": "Hắn không thể chắc liệu nàng có tin lời hắn không. Nàng hạ mắt xuống. “Em thuộc về lệnh của ngài, thưa đại nhân.”"
+    },
+    {
+      "id": "c050_p0101",
+      "en": "It was as much acceptance as she could give tonight, he saw that plain enough. He kissed her cheek where he’d struck her, to take some sting from the blow. “I will send for you.”",
+      "vi": "Đó là sự chấp thuận tối đa mà nàng có thể đưa ra vào đêm nay, hắn hiểu rõ điều đó. Hắn hôn lên má nàng chỗ hắn vừa tát, để xoa dịu phần nào nỗi đau từ cú đánh. “Ta sẽ cho người tới gọi em.”"
+    },
+    {
+      "id": "c050_p0102",
+      "en": "Varys was waiting in the stables, as promised. His horse looked spavined and half-dead. Tyrion mounted up; one of the sellswords opened the gates. They rode out in silence. *Why did I tell her about Tysha, gods help me?* he asked himself, suddenly afraid. There were some secrets that should never be spoken, some shames a man should take to his grave. What did he want from her, forgiveness? The way she had looked at him, what did that mean? Did she hate the thought of scouring pots that much, or was it his confession? *How could I tell her that and still think she would love me?* part of him said, and another part mocked, saying, *Fool of a dwarf, it is only the gold and jewels the whore loves.*",
+      "vi": "Varys đang đợi ở chuồng ngựa như đã hứa. Con ngựa của hắn trông gầy guộc và thoi thóp như sắp chết. Tyrion trèo lên yên; một tên lính đánh thuê mở cổng. Họ phóng ngựa ra ngoài trong sự im lặng. *Sao ta lại kể cho nàng nghe về Tysha, xin thần linh hãy phù hộ ta?* hắn tự hỏi, bất chợt cảm thấy sợ hãi. Có những bí mật không bao giờ nên thốt ra, có những sự xấu hổ mà một người đàn ông nên mang theo xuống mồ. Hắn muốn gì từ nàng, sự tha thứ chăng? Cách nàng nhìn hắn, điều đó có ý nghĩa gì? Nàng căm ghét ý nghĩ cọ rửa nồi chéo đến thế sao, hay đó là vì lời thú tội của hắn? *Làm sao mình có thể kể chuyện đó mà vẫn nghĩ nàng sẽ yêu mình?* một phần trong hắn tự hỏi, và phần khác chế giễu, *Đồ lùn ngốc nghếch, con đĩ ấy chỉ yêu vàng và ngọc ngà mà thôi.*"
+    },
+    {
+      "id": "c050_p0103",
+      "en": "His scarred elbow was throbbing, jarred every time the horse set down a hoof. Sometimes he could almost fancy he heard the bones grinding together inside. Perhaps he should see a maester, get some potion for the pain . . . but since Pycelle had revealed himself for what he was, Tyrion Lannister mistrusted the maesters. The gods only knew who they were conspiring with, or what they had mixed in those potions they gave you. “Varys,” he said. “I need to bring Shae into the castle without Cersei becoming aware.” Briefly, he sketched out his kitchen scheme.",
+      "vi": "Khuỷu tay đầy sẹo của hắn đang nhức buốt, chấn động mỗi khi con ngựa hạ móng xuống đất. Đôi khi hắn tưởng chừng như nghe thấy tiếng xương khớp cọ xát vào nhau bên trong. Có lẽ hắn nên gặp một học sĩ (Maester), lấy vài liều thuốc giảm đau... nhưng kể từ khi Pycelle phơi bày bản chất thật của mình, Tyrion Lannister đã mất niềm tin vào các học sĩ (Maester). Chỉ có các vị thần mới biết họ đang mưu đồ với ai, hay họ đã pha những gì vào những thứ thuốc mà họ đưa cho ngươi. “Varys,” hắn nói. “Ta cần đưa Shae vào lâu đài mà không để Cersei hay biết.” Ngắn gọn, hắn phác thảo kế hoạch nhà bếp của mình."
+    },
+    {
+      "id": "c050_p0104",
+      "en": "When he was done, the eunuch made a little clucking sound. “I will do as my lord commands, of course . . . but I must warn you, the kitchens are full of eyes and ears. Even if the girl falls under no particular suspicion, she will be subject to a thousand questions. Where was she born? Who were her parents? How did she come to King’s Landing? The truth will never do, so she must lie . . . and lie, and lie.” He glanced down at Tyrion. “And such a pretty young kitchen wench will incite lust as well as curiosity. She will be touched, pinched, patted, and fondled. Pot boys will crawl under her blankets of a night. Some lonely cook may seek to wed her. Bakers will knead her breasts with floured hands.”",
+      "vi": "Khi hắn nói xong, vị thái giám phát ra một tiếng kêu khúc khích nhỏ. “Tôi sẽ làm theo lệnh của lãnh chúa, dĩ nhiên rồi... nhưng tôi phải cảnh báo ngài, nhà bếp đầy rẫy tai mắt. Ngay cả khi cô gái không rơi vào diện tình nghi đặc biệt nào, con bé vẫn sẽ phải chịu hàng ngàn câu hỏi. Nó sinh ra ở đâu? Cha mẹ nó là ai? Nó đến Vương Đô (King's Landing) bằng cách nào? Sự thật thì chẳng bao giờ ổn cả, nên nó buộc phải nói dối... và nói dối, rồi lại nói dối.” Ông ta liếc nhìn Tyrion xuống dưới. “Và một cô phụ bếp trẻ trung xinh đẹp như vậy sẽ khơi gợi cả dục vọng lẫn sự tò mò. Con bé sẽ bị chạm vào, cấu véo, vỗ về và ve vả. Những đứa trẻ nhóm lò sẽ bò vào chăn của nó ban đêm. Gã đầu bếp cô độc nào đó có thể muốn cưới nó. Thợ làm bánh sẽ nhào nặn bộ ngực nó bằng đôi tay dính bột.”"
+    },
+    {
+      "id": "c050_p0105",
+      "en": "“I’d sooner have her fondled than stabbed,” said Tyrion.",
+      "vi": "“Ta thà để con bé bị ve vả còn hơn bị đâm thấu tim,” Tyrion nói."
+    },
+    {
+      "id": "c050_p0106",
+      "en": "Varys rode on a few paces and said, “It might be that there is another way. As it happens, the maidservant who attends Lady Tanda’s daughter has been filching her jewels. Were I to inform Lady Tanda, she would be forced to dismiss the girl at once. And the daughter would require a new maidservant.”",
+      "vi": "Varys đi ngựa lên trước vài bước và nói, “Có lẽ vẫn còn một cách khác. Tình cờ là, người hầu gái phục vụ con gái của phu nhân Tanda đã ăn cắp trang sức của bà ấy. Nếu tôi báo cho phu nhân Tanda, bà ấy sẽ buộc phải sa thải cô ta ngay lập tức. Và cô con gái sẽ cần một người hầu gái mới.”"
+    },
+    {
+      "id": "c050_p0107",
+      "en": "“I see.” This had possibilities, Tyrion saw at once. A lady’s bedmaid wore finer garb than a scullion, and often even a jewel or two. Shae should be pleased by that. And Cersei thought Lady Tanda tedious and hysterical, and Lollys a bovine lackwit. She was not like to pay them any friendly calls.",
+      "vi": "“Ta hiểu rồi.” Điều này rất khả thi, Tyrion nhận ra ngay lập tức. Người hầu phòng của một quý bà ăn mặc đẹp đẽ hơn kẻ ở bếp, và thường còn mang theo một hoặc hai viên ngọc. Shae hẳn sẽ thích điều đó. Và Cersei thì nghĩ phu nhân Tanda thật tẻ nhạt và hay làm quá, còn Lollys thì ngốc nghếch như bò. Nả ta hẳn sẽ chẳng thèm ghé qua thăm hỏi gì họ đâu."
+    },
+    {
+      "id": "c050_p0108",
+      "en": "“Lollys is timid and trusting,” Varys said. “She will accept any tale she is told. Since the mob took her maidenhood she is afraid to leave her chambers, so Shae will be out of sight . . . but conveniently close, should you have need of comfort.”",
+      "vi": "“Lollys rất nhút nhát và dễ tin người,” Varys nói. “Cô ấy sẽ chấp nhận bất kỳ câu chuyện nào được kể. Kể từ khi đám đông cướp đi trinh tiết, cô ấy rất sợ phải rời khỏi phòng, vì vậy Shae sẽ khuất mắt... nhưng lại ở rất gần một cách thuận tiện, nếu ngài cần sự an ủi.”"
+    },
+    {
+      "id": "c050_p0109",
+      "en": "“The Tower of the Hand is watched, you know as well as I. Cersei would be certain to grow curious if Lollys’s bedmaid starting paying me calls.”",
+      "vi": "“Tháp Cánh Tay Phải đang bị theo dõi, ngươi rõ điều đó cũng như ta. Cersei chắc chắn sẽ trở nên tò mò nếu người hầu phòng của Lollys bắt đầu đến gặp ta.”"
+    },
+    {
+      "id": "c050_p0110",
+      "en": "“I might be able to slip the child into your bedchamber unseen. Chataya’s is not the only house to boast a hidden door.”",
+      "vi": "“Tôi có thể lén đưa đứa trẻ vào phòng ngủ của ngài mà không ai thấy. Nhà của Chataya không phải là nơi duy nhất có cửa bí mật.”"
+    },
+    {
+      "id": "c050_p0111",
+      "en": "“A secret access? To *my* chambers?” Tyrion was more annoyed than surprised. Why else would Maegor the Cruel have ordered death for all the builders who had worked on his castle, except to preserve such secrets? “Yes, I suppose there would be. Where will I find the door? In my solar? My bedchamber?”",
+      "vi": "“Lối đi bí mật ư? Dẫn đến phòng của *ta* á?” Tyrion cảm thấy bực bội nhiều hơn là ngạc nhiên. Vì lý do gì khác mà Maegor Kẻ Tàn Sát lại ra lệnh giết tất cả những thợ xây đã làm việc cho lâu đài của hắn, nếu không phải để bảo vệ những bí mật như vậy? “Được rồi, ta đoán là sẽ có. Ta sẽ tìm cánh cửa đó ở đâu? Trong phòng làm việc của ta? Phòng ngủ của ta?”"
+    },
+    {
+      "id": "c050_p0112",
+      "en": "“My friend, you would not force me to reveal *all* my little secrets, would you?”",
+      "vi": "“Thưa ngài, ngài không định ép tôi tiết lộ *tất cả* những bí mật nhỏ của mình chứ?”"
+    },
+    {
+      "id": "c050_p0113",
+      "en": "“Henceforth think of them as *our* little secrets, Varys.” Tyrion glanced up at the eunuch in his smelly mummer’s garb. “Assuming you *are* on my side . . .”",
+      "vi": "“Từ giờ trở đi, hãy coi chúng là những bí mật nhỏ của *chúng ta*, Varys.” Tyrion ngước nhìn tên thái giám trong bộ trang phục diễn viên nồng nặc mùi. “Với giả thiết là ngươi *đang* đứng về phía ta...”"
+    },
+    {
+      "id": "c050_p0114",
+      "en": "“Can you doubt it?”",
+      "vi": "“Ngài có thể nghi ngờ điều đó sao?”"
+    },
+    {
+      "id": "c050_p0115",
+      "en": "“Why no, I trust you implicitly.” A bitter laugh echoed off the shuttered windows. “I trust you like one of my own blood, in truth. Now tell me how Cortnay Penrose died.”",
+      "vi": "“Sao lại không, ta hoàn toàn tin tưởng ngươi.” Một tiếng cười cay đắng vang vọng qua những ô cửa sổ đóng kín. “Thành thật mà nói, ta tin tưởng ngươi như ruột thịt của chính mình. Giờ thì hãy nói cho ta nghe Cortnay Penrose đã chết như thế nào đi.”"
+    },
+    {
+      "id": "c050_p0116",
+      "en": "“It is said that he threw himself from a tower.”",
+      "vi": "“Người ta nói rằng ông ấy đã tự gieo mình từ trên tháp xuống.”"
+    },
+    {
+      "id": "c050_p0117",
+      "en": "“Threw *himself?* No, I will not believe that!”",
+      "vi": "“Tự *gieo mình?* Không, ta sẽ không bao giờ tin điều đó!”"
+    },
+    {
+      "id": "c050_p0118",
+      "en": "“His guards saw no man enter his chambers, nor did they find any within afterward.”",
+      "vi": "“Lính canh của ông ấy không thấy ai đột nhập vào phòng, cũng chẳng tìm thấy ai bên trong sau đó.”"
+    },
+    {
+      "id": "c050_p0119",
+      "en": "“Then the killer entered earlier and hid under the bed,” Tyrion suggested, “or he climbed down from the roof on a rope. Perhaps the guards are lying. Who’s to say they did not do the thing themselves?”",
+      "vi": "“Thế thì kẻ sát nhân đã vào từ trước và trốn dưới gầm giường,” Tyrion gợi ý, “hoặc hắn leo từ mái nhà xuống bằng dây thừng. Biết đâu đám lính canh đang nói dối. Ai mà dám chắc chính bọn chúng đã làm chuyện đó?”"
+    },
+    {
+      "id": "c050_p0120",
+      "en": "“Doubtless you are right, my lord.”",
+      "vi": "“Chắc chắn ngài nói rất đúng, thưa lãnh chúa.”"
+    },
+    {
+      "id": "c050_p0121",
+      "en": "His smug tone said otherwise. “But you do not think so? How was it done, then?”",
+      "vi": "Giọng điệu đắc ý của hắn lại mang một hàm ý khác. “Nhưng ngài không nghĩ vậy sao? Thế thì chuyện đó được thực hiện ra sao?”"
+    },
+    {
+      "id": "c050_p0122",
+      "en": "For a long moment Varys said nothing. The only sound was the stately *clack* of horseshoes on cobbles. Finally the eunuch cleared his throat. “My lord, do you believe in the old powers?”",
+      "vi": "Trong một khoảnh khắc dài, Varys không nói gì. Âm thanh duy nhất là tiếng móng ngựa lộc cộc đều đặn trên những viên đá cuội. Cuối cùng, vị thái giám hắng giọng. “Thưa lãnh chúa, ngài có tin vào những năng lực cổ xưa không?”"
+    },
+    {
+      "id": "c050_p0123",
+      "en": "“Magic, you mean?” Tyrion said impatiently. “Bloodspells, curses, shapeshifting, those sorts of things?” He snorted. “Do you mean to suggest that Ser Cortnay was magicked to his death?”",
+      "vi": "“Ý ngươi là ma thuật?” Tyrion thiếu kiên nhẫn hỏi. “Phép thuật máu, lời nguyền, hóa phép, những thứ đại loại thế sao?” Hắn khịt mũi. “Ngươi muốn ám chỉ rằng Lãnh chúa Cortnay đã bị dùng bùa phép để giết chết ư?”"
+    },
+    {
+      "id": "c050_p0124",
+      "en": "“Ser Cortnay had challenged Lord Stannis to single combat on the morning he died. I ask you, is this the act of a man lost to despair? Then there is the matter of Lord Renly’s mysterious and most fortuitous murder, even as his battle lines were forming up to sweep his brother from the field.” The eunuch paused a moment. “My lord, you once asked me how it was that I was cut.”",
+      "vi": "“Lãnh chúa Cortnay đã thách thức Lãnh chúa Stannis đấu tay đôi vào buổi sáng ông ấy qua đời. Ta xin hỏi ngài, đó có phải là hành động của một kẻ đã rơi vào đường cùng tuyệt vọng không? Rồi còn vấn đề về cái chết bí ẩn và đầy thuận lợi của Lãnh chúa Renly, ngay lúc các chiến tuyến của ngài ấy đang dàn trận để quét sạch người anh trai ra khỏi chiến trường.” Vị thái giám ngưng lại một lát. “Thưa lãnh chúa, ngài từng hỏi ta vì sao ta lại bị hoạn.”"
+    },
+    {
+      "id": "c050_p0125",
+      "en": "“I recall,” said Tyrion. “You did not want to talk of it.”",
+      "vi": "“Ta nhớ chứ,” Tyrion nói. “Ngươi đã không muốn nói về chuyện đó.”"
+    },
+    {
+      "id": "c050_p0126",
+      "en": "“Nor do I, but . . .” This pause was longer than the one before, and when Varys spoke again his voice was different somehow. “I was an orphan boy apprenticed to a traveling folly. Our master owned a fat little cog and we sailed up and down the narrow sea performing in all the Free Cities and from time to time in Oldtown and King’s Landing.",
+      "vi": "“Ta cũng chẳng muốn, nhưng mà . . .” Khoảng lặng này còn kéo dài hơn lần trước, và khi Varys cất lời lần nữa, giọng hắn có phần khác lạ. “Ta từng là một đứa trẻ mồ côi được gửi làm học việc cho một gánh hát lưu động. Chủ nhân của chúng ta sở hữu một con tàu cog nhỏ mập mạp, và chúng ta buông buồm xuôi ngược trên vùng biển hẹp, biểu diễn ở tất cả các Thành Phố Tự Do, và thỉnh thoảng ở Oldtown và Vương Đô (King's Landing)."
+    },
+    {
+      "id": "c050_p0127",
+      "en": "“One day at Myr, a certain man came to our folly. After the performance, he made an offer for me that my master found too tempting to refuse. I was in terror. I feared the man meant to use me as I had heard men used small boys, but in truth the only part of me he had need of was my manhood. He gave me a potion that made me powerless to move or speak, yet did nothing to dull my senses. With a long hooked blade, he sliced me root and stem, chanting all the while. I watched him burn my manly parts on a brazier. The flames turned blue, and I heard a voice answer his call, though I did not understand the words they spoke.",
+      "vi": "“Một ngày nọ ở Myr, một kẻ nào đó đã đến xem gánh hát của chúng tôi. Sau buổi biểu diễn, hắn đưa ra một mức giá cho tôi mà chủ nhân của tôi thấy quá hời để từ chối. Tôi vô cùng khiếp sợ. Tôi sợ rằng gã định lợi dụng tôi như tôi từng nghe kể về cách người ta lợi dụng những đứa trẻ nhỏ, nhưng sự thật là phần duy nhất trên cơ thể tôi mà hắn cần lại chính là nam căn của tôi. Hắn cho tôi uống một loại thuốc khiến tôi không thể cử động hay nói năng, nhưng lại không làm giảm bớt chút giác quan nào của tôi. Với một lưỡi dao dài có móc, hắn cắt phăng tôi đi từ gốc, miệng lẩm bẩm đọc chú suốt thời gian đó. Tôi nhìn hắn đốt đi bộ phận nam tính của mình trên một cái lò than. Ngọn lửa chuyển sang màu xanh, và tôi nghe thấy một tiếng gọi đáp lại lời hắn, dẫu tôi không hiểu những từ ngữ họ thốt ra."
+    },
+    {
+      "id": "c050_p0128",
+      "en": "“The mummers had sailed by the time he was done with me. Once I had served his purpose, the man had no further interest in me, so he put me out. When I asked him what I should do now, he answered that he supposed I should die. To spite him, I resolved to live. I begged, I stole, and I sold what parts of my body still remained to me. Soon I was as good a thief as any in Myr, and when I was older I learned that often the contents of a man’s letters are more valuable than the contents of his purse.",
+      "vi": "“Lũ nghệ sĩ đã nhổ neo rời đi khi hắn xử lý xong xuôi với tôi. Một khi tôi đã hoàn thành mục đích của hắn, gã chẳng còn chút hứng thú nào với tôi nữa, thế nên hắn vứt tôi ra đường. Khi tôi hỏi hắn rằng bây giờ tôi nên làm gì, hắn đáp rằng chắc là tôi nên chết đi. Để chọc tức hắn, tôi tự quyết tâm phải sống. Tôi ăn xin, tôi ăn cắp, và tôi bán những phần cơ thể vẫn còn lại của mình. Chẳng mấy chốc tôi đã trở thành một tên trộm cừ khôi chẳng kém ai ở Myr, và khi lớn hơn, tôi nhận ra rằng thường thì nội dung trong những bức thư của một người lại có giá trị hơn cả tiền bạc trong túi hắn."
+    },
+    {
+      "id": "c050_p0129",
+      "en": "“Yet I still dream of that night, my lord. Not of the sorcerer, nor his blade, nor even the way my manhood shriveled as it burned. I dream of the voice. The voice from the flames. Was it a god, a demon, some conjurer’s trick? I could not tell you, and I know all the tricks. All I can say for a certainty is that he called it, and it answered, and since that day I have hated magic and all those who practice it. If Lord Stannis is one such, I mean to see him dead.”",
+      "vi": "“Tuy vậy, tôi vẫn mơ về đêm đó, thưa lãnh chúa. Không phải về tên phù thủy, không phải về lưỡi dao của hắn, thậm chí không phải về khoảnh khắc nam căn của tôi teo lại khi cháy thành than. Tôi mơ về giọng nói. Giọng nói cất lên từ ngọn lửa. Đó là một vị thần, một con quỷ, hay một trò bịp bợm nào đó của ảo thuật gia? Tôi không thể nói cho ngài biết được, và tôi hiểu tất cả các thủ thuật. Tất cả những gì tôi có thể chắc chắn là hắn đã gọi, và nó đã đáp lời, và kể từ ngày hôm đó, tôi căm ghét ma thuật cùng tất cả những kẻ thực hành nó. Nếu Lãnh chúa Stannis là một kẻ như vậy, tôi nhất định sẽ tìm cách trừ khử hắn.”"
+    },
+    {
+      "id": "c050_p0130",
+      "en": "When he was done, they rode in silence for a time. Finally Tyrion said, “A harrowing tale. I’m sorry.”",
+      "vi": "Khi hắn dứt lời, họ cứ thế im lặng cưỡi ngựa một lúc lâu. Cuối cùng, Tyrion lên tiếng: “Đúng là một câu chuyện kinh hoàng. Ta rất tiếc.”"
+    },
+    {
+      "id": "c050_p0131",
+      "en": "The eunuch sighed. “You are sorry, but you do not believe me. No, my lord, no need to apologize. I was drugged and in pain and it was a very long time ago and far across the sea. No doubt I dreamed that voice. I’ve told myself as much a thousand times.”",
+      "vi": "Vị thái giám thở dài. “Ngài tiếc thật đấy, nhưng ngài không tin ta. Không, thưa lãnh chúa, không cần phải xin lỗi đâu. Lúc đó ta đã bị chuốc thuốc, đau đớn, và chuyện đó đã xảy ra từ rất lâu rồi, ở tận bên kia đại dương. Chắc chắn là ta đã mơ thấy giọng nói đó. Ta đã tự nhủ với bản thân điều đó hàng nghìn lần.”"
+    },
+    {
+      "id": "c050_p0132",
+      "en": "“I believe in steel swords, gold coins, and men’s wits,” said Tyrion. “And I believe there once were dragons. I’ve seen their skulls, after all.”",
+      "vi": "“Ta chỉ tin vào gươm thép, tiền vàng và trí khôn của con người,” Tyrion nói. “Và ta tin rằng ngày xưa từng có rồng. Dẫu sao thì ta cũng đã tận mắt thấy hộp sọ của chúng rồi.”"
+    },
+    {
+      "id": "c050_p0133",
+      "en": "“Let us hope that is the worst thing you ever see, my lord.”",
+      "vi": "“Mong rằng đó là điều tồi tệ nhất mà ngài từng thấy trong đời, thưa lãnh chúa.”"
+    },
+    {
+      "id": "c050_p0134",
+      "en": "“On that we agree.” Tyrion smiled. “And for Ser Cortnay’s death, well, we know Stannis hired sellsails from the Free Cities. Perhaps he bought himself a skilled assassin as well.”",
+      "vi": "“Về điểm này thì chúng ta đồng quan điểm.” Tyrion mỉm cười. “Và về cái chết của Lãnh chúa Cortnay, ừm, chúng ta đều biết Stannis đã thuê lính đánh thuê từ các Thành Phố Tự Do. Biết đâu hắn cũng tự tậu cho mình một sát thủ lão luyện thì sao.”"
+    },
+    {
+      "id": "c050_p0135",
+      "en": "“A *very* skilled assassin.”",
+      "vi": "“Một sát thủ *rất* lão luyện.”"
+    },
+    {
+      "id": "c050_p0136",
+      "en": "“There are such. I used to dream that one day I’d be rich enough to send a Faceless Man after my sweet sister.”",
+      "vi": "“Những kẻ như vậy vẫn tồn tại. Ta từng mơ có một ngày mình đủ giàu để phái một Kẻ Không Mặt (Faceless Man) đến xử lý người chị yêu dấu của ta.”"
+    },
+    {
+      "id": "c050_p0137",
+      "en": "“Regardless of how Ser Cortnay died,” said Varys, “he is dead, the castle fallen. Stannis is free to march.”",
+      "vi": "“Dù Lãnh chúa Cortnay có chết thế nào đi nữa,” Varys nói, “ông ta cũng đã chết, và thành trì đã thất thủ. Stannis giờ đây có thể tự do tiến quân.”"
+    },
+    {
+      "id": "c050_p0138",
+      "en": "“Any chance we might convince the Dornishmen to descend on the Marches?” asked Tyrion.",
+      "vi": "“Liệu có chút hy vọng nào để chúng ta thuyết phục người Dorne kéo quân xuống vùng Biên Thùy không?” Tyrion hỏi."
+    },
+    {
+      "id": "c050_p0139",
+      "en": "“None.”",
+      "vi": "“Không một chút hy vọng nào.”"
+    },
+    {
+      "id": "c050_p0140",
+      "en": "“A pity. Well, the threat may serve to keep the Marcher lords close to their castles, at least. What news of my father?”",
+      "vi": "“Thật đáng tiếc. Chà, ít nhất thì mối đe dọa này cũng đủ sức giữ chân các lãnh chúa vùng Biên Thùy ở lại lâu đài của họ. Có tin tức gì về cha ta chưa?”"
+    },
+    {
+      "id": "c050_p0141",
+      "en": "“If Lord Tywin has won across the Red Fork, no word has reached me yet. If he does not hasten, he may be trapped between his foes. The Oakheart leaf and the Rowan tree have been seen north of the Mander.”",
+      "vi": "“Nếu Lãnh chúa Tywin đã giành chiến thắng bên kia Nhánh Sông Đỏ, thì tin tức vẫn chưa tới tai ta. Nếu ngài ấy không khẩn trương, ngài ấy có thể bị kẹp giữa vòng vây kẻ thù. Lá của gia tộc Oakheart và cây của gia tộc Rowan đã xuất hiện ở phía bắc sông Mander.”"
+    },
+    {
+      "id": "c050_p0142",
+      "en": "“No word from Littlefinger?”",
+      "vi": "“Không có tin tức gì từ Ngón Úy sao?”"
+    },
+    {
+      "id": "c050_p0143",
+      "en": "“Perhaps he never reached Bitterbridge. Or perhaps he’s died there. Lord Tarly has seized Renly’s stores and put a great many to the sword; Florents, chiefly. Lord Caswell has shut himself up in his castle.”",
+      "vi": "“Có lẽ hắn chưa bao giờ tới Cầu Đắng. Hoặc có lẽ hắn đã chết ở đó. Lãnh chúa Tarly đã tịch thu kho lương của Renly và tàn sát rất nhiều người; chủ yếu là dòng họ Florent. Lãnh chúa Caswell đã tự giam mình trong lâu đài.”"
+    },
+    {
+      "id": "c050_p0144",
+      "en": "Tyrion threw back his head and laughed.",
+      "vi": "Tyrion ngửa cổ cười lớn."
+    },
+    {
+      "id": "c050_p0145",
+      "en": "Varys reined up, nonplussed. “My lord?”",
+      "vi": "Varys liền kìm cương, ngơ ngác. “Thưa đại nhân?”"
+    },
+    {
+      "id": "c050_p0146",
+      "en": "“Don’t you see the jest, Lord Varys?” Tyrion waved a hand at the shuttered windows, at all the sleeping city. “Storm’s End is fallen and Stannis is coming with fire and steel and the gods alone know what dark powers, and the good folk don’t have Jaime to protect them, nor Robert nor Renly nor Rhaegar nor their precious Knight of Flowers. Only me, the one they hate.” He laughed again. “The dwarf, the evil counselor, the twisted little monkey demon. I’m all that stands between them and chaos.”",
+      "vi": "“Ngươi không thấy trò cười này sao, Lãnh chúa Varys?” Tyrion xua tay về phía những khung cửa sổ đóng kín, về phía toàn bộ thành phố đang chìm trong giấc ngủ. “Tổ Nạn đã thất thủ và Stannis đang kéo đến với lửa, sắt cùng những thế lực hắc ám mà chỉ các vị thần mới biết rõ, trong khi người dân lành lại chẳng có Jaime để che chở, chẳng có cả Robert, Renly, Rhaegar hay Hiệp sĩ Hoa quý giá của họ. Chỉ có ta, kẻ mà họ căm ghét.” Hắn lại cười lớn. “Gã lợn lòi tật nguyền, vị mưu sĩ ác độc, con yêu quái khỉ đột vặn vẹo. Ta là tất cả những gì đứng giữa họ và sự hỗn mang.”"
+    }
+  ]
+}

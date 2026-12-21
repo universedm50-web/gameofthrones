@@ -34,9 +34,9 @@ CACHE_DIR = PROJECT_ROOT / "data" / "audio_cache" / "vi"
 OUT_DIR = PROJECT_ROOT / "web" / "audio" / "vi"
 
 DEFAULT_VOICE = "vi-VN-NamMinhNeural"
-DEFAULT_CONCURRENCY = 6
-MAX_CHUNK_CHARS = 160
-REQUEST_TIMEOUT_SEC = 18
+DEFAULT_CONCURRENCY = 3
+MAX_CHUNK_CHARS = 150
+REQUEST_TIMEOUT_SEC = 28
 
 # MPEG Layer III lookup tables for exact frame parsing
 _BITRATES_V1_L3 = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 0]
@@ -230,6 +230,7 @@ async def synth_chunk_trimmed(
                             last_end = max(last_end, off + dur)
 
                 await asyncio.wait_for(_collect(), timeout=REQUEST_TIMEOUT_SEC)
+                await asyncio.sleep(0.25)
 
             if len(audio_buf) > 200:
                 raw = bytes(audio_buf)
@@ -348,6 +349,18 @@ async def generate_chapter(
         *(_worker(i, pid, txt) for i, (pid, txt) in enumerate(items))
     )
 
+    # Immediate in-chapter retry for any paragraphs that failed due to transient rate-limiting
+    missing_indices = [i for i, (_, p_file, ok) in enumerate(results) if not ok or not p_file.exists()]
+    if missing_indices and len(missing_indices) < len(items):
+        print(f"    {ch_id}: thu lai ngay {len(missing_indices)} doan bi gian doan sau 8s...", flush=True)
+        await asyncio.sleep(8)
+        retry_sem = asyncio.Semaphore(max(1, min(2, concurrency)))
+        for i in missing_indices:
+            pid, txt = items[i]
+            p_file = ch_cache / f"{i:04d}_{pid}.mp3"
+            ok = await synth_paragraph(txt, p_file, voice, retry_sem)
+            results[i] = (pid, p_file, ok)
+
     merged = bytearray()
     segments: list[dict] = []
     cursor = 0.0
@@ -411,15 +424,16 @@ def load_ordered_chapter_ids() -> list[str]:
     return [c["chapter_id"] for c in chapters]
 
 
-def git_push_batch(total_ready: int, total_all: int) -> None:
-    """Commit and push newly generated web/audio/ files to GitHub."""
+def git_push_batch(total_ready: int, total_all: int, git_label: str = "Vietnamese TTS audio") -> None:
+    """Commit and push newly generated audio files to GitHub."""
     try:
+        rel_out = str(OUT_DIR.relative_to(PROJECT_ROOT))
         subprocess.run(
-            ["git", "-C", str(PROJECT_ROOT), "add", "web/audio/", "scripts/04_generate_tts.py", "run_tts.bat"],
+            ["git", "-C", str(PROJECT_ROOT), "add", rel_out, "scripts/04_generate_tts.py"],
             check=True,
             capture_output=True,
         )
-        msg = f"Add Vietnamese TTS audio ({total_ready}/{total_all} chapters ready)"
+        msg = f"Add {git_label} ({total_ready}/{total_all} chapters ready)"
         c = subprocess.run(
             ["git", "-C", str(PROJECT_ROOT), "commit", "-m", msg],
             check=False,
@@ -510,6 +524,7 @@ async def main_async(args: argparse.Namespace) -> int:
 
 
 def main() -> int:
+    global BILINGUAL_DIR, OUT_DIR, CACHE_DIR
     if sys.platform == "win32":
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
         sys.stderr.reconfigure(encoding="utf-8", errors="replace")
@@ -521,7 +536,14 @@ def main() -> int:
     parser.add_argument("--concurrency", type=int, default=DEFAULT_CONCURRENCY, help="Parallel chunk requests")
     parser.add_argument("--push-every", type=int, default=0, help="Auto git commit & push every N newly generated chapters")
     parser.add_argument("--force", action="store_true", help="Overwrite existing audio files")
+    parser.add_argument("--bilingual-dir", type=Path, default=BILINGUAL_DIR, help="Source bilingual JSON directory")
+    parser.add_argument("--out-dir", type=Path, default=OUT_DIR, help="Output audio directory")
+    parser.add_argument("--cache-dir", type=Path, default=CACHE_DIR, help="Temporary cache directory")
     args = parser.parse_args()
+
+    BILINGUAL_DIR = args.bilingual_dir
+    OUT_DIR = args.out_dir
+    CACHE_DIR = args.cache_dir
     return asyncio.run(main_async(args))
 
 

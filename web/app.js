@@ -22,8 +22,9 @@
 
   const el = {
     html: document.documentElement,
-    progressBar: $("readingProgressBar"), toolbarChapter: $("toolbarChapterLabel"),
-    tocDrawer: $("tocDrawer"), drawerBackdrop: $("drawerBackdrop"), tocProgress: $("tocProgressText"),
+    progressBar: $("readingProgressBar"), toolbarBookTitle: $("toolbarBookTitle"), toolbarChapter: $("toolbarChapterLabel"),
+    tocDrawer: $("tocDrawer"), drawerBackdrop: $("drawerBackdrop"), drawerCoverImg: $("drawerCoverImg"),
+    drawerBookTitle: $("drawerBookTitle"), drawerAuthor: $("drawerAuthor"), bookSwitcher: $("bookSwitcher"), tocProgress: $("tocProgressText"),
     tocFilter: $("tocFilterInput"), tocList: $("tocList"),
     searchBar: $("searchBar"), searchInput: $("chapterSearchInput"), searchInfo: $("searchMatchInfo"),
     settingsPanel: $("settingsPanel"), fontSizeSlider: $("fontSizeSlider"), fontSizeVal: $("fontSizeValue"),
@@ -32,7 +33,8 @@
     staticViLink: $("btnStaticViLink"),
     tapActions: $("tapRevealActions"), content: $("chapterContent"),
     btnPrevCh: $("btnPrevChapter"), btnNextCh: $("btnNextChapter"),
-    galleryModal: $("galleryModal"), galleryMain: $("galleryMainGrid"), galleryCrests: $("galleryCrestGrid"),
+    galleryModal: $("galleryModal"), galleryTitle: $("galleryTitle"), galleryMain: $("galleryMainGrid"),
+    galleryCrestTitle: $("galleryCrestTitle"), galleryCrests: $("galleryCrestGrid"),
     lightbox: $("lightbox"), lightboxImg: $("lightboxImg"), lightboxCap: $("lightboxCaption"),
     btnToggleAudio: $("btnToggleAudio"), audioBar: $("audioBar"), audio: $("chapterAudio"),
     audioSeek: $("audioSeek"), btnAudioPlay: $("btnAudioPlay"), btnAudioPrev: $("btnAudioPrev"),
@@ -44,6 +46,8 @@
 
   const state = {
     set: { ...DEF_SET },
+    books: [],
+    book: null,
     chapters: [],
     cache: new Map(),
     chId: null,
@@ -102,35 +106,91 @@
 
   function saveProgress(chId, pid) {
     const p = readStore(KEYS.PROG, {});
-    p.lastChapterId = chId;
-    if (pid) { p.paragraphs = p.paragraphs || {}; p.paragraphs[chId] = pid; }
+    const bid = state.book?.id || "book1";
+    p.lastBookId = bid;
+    p.books = p.books || {};
+    p.books[bid] = p.books[bid] || {};
+    p.books[bid].lastChapterId = chId;
+    if (pid) {
+      p.books[bid].paragraphs = p.books[bid].paragraphs || {};
+      p.books[bid].paragraphs[chId] = pid;
+    }
+    if (bid === "book1") {
+      p.lastChapterId = chId;
+      if (pid) { p.paragraphs = p.paragraphs || {}; p.paragraphs[chId] = pid; }
+    }
     writeStore(KEYS.PROG, p);
   }
 
   async function loadChapter(chId) {
-    if (state.cache.has(chId)) return state.cache.get(chId);
-    const data = await fetchJson(`../data/bilingual/${chId}.json`);
+    const bid = state.book?.id || "book1";
+    const key = `${bid}:${chId}`;
+    if (state.cache.has(key)) return state.cache.get(key);
+    const dataDir = state.book?.dataDir || "../data/bilingual";
+    const data = await fetchJson(`${dataDir}/${chId}.json`);
     if (!data) return null;
     if (state.cache.size >= 15) state.cache.delete(state.cache.keys().next().value);
-    state.cache.set(chId, data);
+    state.cache.set(key, data);
     return data;
   }
 
-  async function initData() {
+  function renderBookSwitcher() {
+    if (!el.bookSwitcher || state.books.length <= 1) return;
+    el.bookSwitcher.innerHTML = state.books.map((b) =>
+      `<button class="book-tab-btn${b.id === state.book?.id ? " active" : ""}" data-book="${b.id}" role="tab" aria-selected="${b.id === state.book?.id}">${esc(b.shortLabel)} · ${esc(b.title)}</button>`
+    ).join("");
+  }
+
+  async function selectBook(bookId, openSaved = true) {
+    const bk = state.books.find((b) => b.id === bookId) || state.books[0];
+    if (!bk) return;
+    state.book = bk;
+    state.chId = null;
+    resetAudio();
+    setAudioBarVisible(false);
+
+    if (el.toolbarBookTitle) el.toolbarBookTitle.textContent = bk.title;
+    if (el.drawerBookTitle) el.drawerBookTitle.textContent = bk.title;
+    if (el.drawerAuthor) el.drawerAuthor.textContent = bk.author || "George R. R. Martin";
+    if (el.drawerCoverImg && bk.cover) el.drawerCoverImg.src = bk.cover;
+    if (el.staticViLink) el.staticViLink.classList.toggle("hidden", !bk.hasStaticVi);
+    renderBookSwitcher();
+    renderGallery();
+
     const [toc, audioIdx] = await Promise.all([
-      fetchJson("../data/bilingual/toc.json"),
-      fetchJson("audio/vi/index.json"),
+      fetchJson(`${bk.dataDir}/toc.json`),
+      fetchJson(`${bk.audioDir}/index.json`),
     ]);
     state.audioChapters = new Set(audioIdx?.chapters || []);
     state.chapters = toc?.chapters || [];
-    el.tocProgress.textContent = `Trọn bộ ${state.chapters.length} mục song ngữ`;
+    el.tocProgress.textContent = state.chapters.length
+      ? `${bk.shortLabel} · ${state.chapters.length} mục song ngữ`
+      : `${bk.shortLabel} · Đang dịch...`;
     renderToc();
 
+    if (!state.chapters.length) {
+      el.content.innerHTML = `<div class="loading-state">${esc(bk.title)} đang được dịch, vui lòng quay lại sau ít phút...</div>`;
+      return;
+    }
+
     const saved = readStore(KEYS.PROG, {});
-    const startId = saved.lastChapterId && state.chapters.some((c) => c.chapter_id === saved.lastChapterId)
-      ? saved.lastChapterId
-      : (state.chapters.find((c) => c.chapter_id === "chapter_004")?.chapter_id || state.chapters[0]?.chapter_id);
-    if (startId) await openChapter(startId, saved.paragraphs?.[startId] || null);
+    const bSaved = saved.books?.[bk.id] || (bk.id === "book1" ? saved : {});
+    const startId = openSaved && bSaved.lastChapterId && state.chapters.some((c) => c.chapter_id === bSaved.lastChapterId)
+      ? bSaved.lastChapterId
+      : (state.chapters.find((c) => c.chapter_id === bk.defaultChapter)?.chapter_id || state.chapters[0]?.chapter_id);
+    if (startId) await openChapter(startId, openSaved ? (bSaved.paragraphs?.[startId] || null) : null);
+  }
+
+  async function initData() {
+    const books = await fetchJson("books.json");
+    state.books = Array.isArray(books) && books.length ? books : [{
+      id: "book1", shortLabel: "Tập 1", title: "A Game of Thrones",
+      dataDir: "../data/bilingual", audioDir: "audio/vi",
+      cover: "assets/images/cover.jpeg", defaultChapter: "chapter_004", hasStaticVi: true,
+    }];
+    const saved = readStore(KEYS.PROG, {});
+    const startBook = saved.lastBookId && state.books.some((b) => b.id === saved.lastBookId) ? saved.lastBookId : state.books[0].id;
+    await selectBook(startBook, true);
   }
 
   function renderToc() {
@@ -178,8 +238,8 @@
     el.titleEn.textContent = data.title_en;
     el.titleVi.textContent = data.title_vi || "";
     el.toolbarChapter.textContent = `#${num} ${data.title_vi || data.title_en} (${data.title_en})`;
-    if (el.staticViLink) el.staticViLink.href = `vi/${chId}.html`;
-    document.title = `${data.title_vi || data.title_en} — A Game of Thrones`;
+    if (el.staticViLink && state.book?.hasStaticVi) el.staticViLink.href = `${state.book.staticViDir || "vi"}/${chId}.html`;
+    document.title = `${data.title_vi || data.title_en} — ${state.book?.title || "A Game of Thrones"}`;
 
     const paras = data.paragraphs || [];
     el.content.classList.remove("audio-ready");
@@ -262,7 +322,8 @@
     state.autoPlayNext = false;
     resetAudio();
 
-    const meta = await fetchJson(`audio/vi/${chId}.json`);
+    const audioDir = state.book?.audioDir || "audio/vi";
+    const meta = await fetchJson(`${audioDir}/${chId}.json`);
     if (state.chId !== chId) return;
     if (!meta || !meta.segments?.length) {
       setAudioBarVisible(false);
@@ -274,7 +335,7 @@
     state.audioChapters.add(chId);
     el.content.classList.add("audio-ready");
     el.btnToggleAudio.classList.add("audio-available");
-    el.audio.src = `audio/vi/${chId}.mp3?v=${meta.duration}`;
+    el.audio.src = `${audioDir}/${chId}.mp3?v=${meta.duration}`;
     el.audio.playbackRate = state.set.audioRate || 1.0;
     el.audioTimeLabel.textContent = `00:00 / ${fmtTime(meta.duration)}`;
     el.audioParaLabel.textContent = `Nhấn vào đoạn bất kỳ để nghe`;
@@ -463,11 +524,21 @@
     el.searchInfo.textContent = `${state.matchIdx + 1} / ${state.matches.length}`;
   }
 
-  function initGallery() {
-    el.galleryMain.innerHTML = GALLERY_MAIN.map(([s, t]) =>
+  function renderGallery() {
+    const bk = state.book;
+    const mainItems = Array.isArray(bk?.galleryMain) ? bk.galleryMain : GALLERY_MAIN;
+    const crestItems = Array.isArray(bk?.galleryCrests) ? bk.galleryCrests : GALLERY_CRESTS;
+    if (el.galleryTitle) {
+      el.galleryTitle.textContent = crestItems.length
+        ? "Bìa sách, Bản đồ & Gia huy"
+        : `Bìa sách & Bản đồ — ${bk?.title || ""}`;
+    }
+    el.galleryMain.innerHTML = mainItems.map(([s, t]) =>
       `<div class="gallery-card" data-src="${s}" data-cap="${esc(t)}"><img src="${s}" alt="${esc(t)}" loading="lazy" decoding="async" /><div class="gallery-card-caption">${esc(t)}</div></div>`
     ).join("");
-    el.galleryCrests.innerHTML = GALLERY_CRESTS.map(([f, t]) =>
+    if (el.galleryCrestTitle) el.galleryCrestTitle.classList.toggle("hidden", !crestItems.length);
+    el.galleryCrests.classList.toggle("hidden", !crestItems.length);
+    el.galleryCrests.innerHTML = crestItems.map(([f, t]) =>
       `<div class="crest-card" data-src="assets/images/${f}" data-cap="${esc(t)}"><img src="assets/images/${f}" alt="${esc(t)}" loading="lazy" decoding="async" /><span>${esc(t)}</span></div>`
     ).join("");
   }
@@ -492,6 +563,7 @@
     el.galleryMain.onclick = el.galleryCrests.onclick = onGalleryClick;
 
     el.tocList.onclick = (e) => { const item = e.target.closest(".toc-item"); if (item) { toggleDrawer(false); openChapter(item.dataset.ch); } };
+    if (el.bookSwitcher) el.bookSwitcher.onclick = (e) => { const b = e.target.closest(".book-tab-btn"); if (b && b.dataset.book !== state.book?.id) selectBook(b.dataset.book, true); };
     el.tocFilter.oninput = (e) => { state.tocText = e.target.value; renderToc(); };
 
     el.content.onclick = (e) => {
@@ -613,7 +685,7 @@
 
   state.set = readStore(KEYS.SET, DEF_SET);
   applySettings();
-  initGallery();
+  renderGallery();
   bindEvents();
   initData();
 })();

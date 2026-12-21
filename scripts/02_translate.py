@@ -53,19 +53,23 @@ class TranslatedTitle(BaseModel):
     title_vi: str
 
 
-def load_glossary() -> dict[str, Any]:
-    with GLOSSARY_PATH.open("r", encoding="utf-8") as f:
+def load_glossary(glossary_path: Path = GLOSSARY_PATH) -> dict[str, Any]:
+    with glossary_path.open("r", encoding="utf-8") as f:
         return json.load(f)
 
 
 def build_system_instruction(glossary: dict[str, Any]) -> str:
+    role = glossary.get(
+        "system_role",
+        "Bạn là dịch giả văn học chuyên dịch tiểu thuyết kỳ ảo cổ trang phương Tây "
+        "(A Song of Ice and Fire / A Game of Thrones của George R. R. Martin) sang tiếng Việt.",
+    )
     rules = "\n".join(f"- {rule}" for rule in glossary.get("style_rules", []))
     terms = "\n".join(
         f"- {en} -> {vi}" for en, vi in glossary.get("terms", {}).items()
     )
     return (
-        "Bạn là dịch giả văn học chuyên dịch tiểu thuyết kỳ ảo cổ trang phương Tây "
-        "(A Song of Ice and Fire / A Game of Thrones của George R. R. Martin) sang tiếng Việt.\n\n"
+        f"{role}\n\n"
         "QUY TẮC DỊCH THUẬT:\n"
         f"{rules}\n"
         "- Giữ nguyên định dạng in nghiêng markdown (*...*) nếu bản gốc có.\n"
@@ -216,7 +220,7 @@ def call_with_rate_limit_handling(
 ) -> Any:
     """Invoke generate_content with 429 exponential backoff, 503/504 model failover, and daily quota detection."""
     for model_idx, model_name in enumerate(models):
-        for attempt in range(len(RATE_LIMIT_BACKOFFS) + 1):
+        for attempt in range(max(len(RATE_LIMIT_BACKOFFS), 4) + 1):
             try:
                 return client.models.generate_content(
                     model=model_name,
@@ -230,22 +234,27 @@ def call_with_rate_limit_handling(
                     raise
 
                 if is_429 and _is_daily_quota_error(exc):
+                    if model_idx + 1 < len(models):
+                        next_model = models[model_idx + 1]
+                        print(f"[Daily Quota] {model_name} hết hạn mức ngày, chuyển sang model dự phòng: {next_model}...")
+                        break
                     raise QuotaExhaustedError(f"Đã chạm hạn mức ngày (daily quota): {exc}") from exc
 
                 if is_503:
-                    # On 503/504 high demand, switch to fallback Flash model quickly if available
+                    # Retry transient 503/504 a few times on the same model with short backoff before failing over
+                    short_waits = [5, 10, 15, 25]
+                    if attempt < len(short_waits):
+                        wait_sec = short_waits[attempt]
+                        print(f"[Server 503/504] {model_name} tạm quá tải, chờ {wait_sec}s thử lại (lần {attempt + 1}/{len(short_waits)})...")
+                        time.sleep(wait_sec)
+                        continue
                     if model_idx + 1 < len(models):
                         next_model = models[model_idx + 1]
-                        print(f"[Server 503/504] {model_name} quá tải, chuyển sang model dự phòng: {next_model}...")
+                        print(f"[Server 503/504] {model_name} vẫn quá tải, chuyển sang model dự phòng: {next_model}...")
                         break
-                    if attempt >= len(RATE_LIMIT_BACKOFFS):
-                        raise QuotaExhaustedError(
-                            f"Model {model_name} vẫn quá tải (503/504) sau {len(RATE_LIMIT_BACKOFFS)} lần thử: {exc}"
-                        ) from exc
-                    wait_sec = RATE_LIMIT_BACKOFFS[attempt]
-                    print(f"[Server 503/504] Chờ {wait_sec}s trước khi thử lại (lần {attempt + 1}/{len(RATE_LIMIT_BACKOFFS)})...")
-                    time.sleep(wait_sec)
-                    continue
+                    raise QuotaExhaustedError(
+                        f"Model {model_name} vẫn quá tải (503/504) sau {len(short_waits)} lần thử: {exc}"
+                    ) from exc
 
                 # 429 rate limit exponential backoff: 30s -> 60s -> 120s
                 if attempt >= len(RATE_LIMIT_BACKOFFS):
@@ -269,12 +278,15 @@ def translate_title(
 ) -> str:
     """Translate chapter/section title to Vietnamese using structured output."""
     prompt = (
-        f"Dịch tiêu đề chương/mục sau của tiểu thuyết 'A Game of Thrones' sang tiếng Việt "
+        f"Dịch tiêu đề chương/mục sau của tiểu thuyết '{BOOK_TITLE}' sang tiếng Việt "
         f"(section_type: {section_type}).\n"
         "- Nếu là tên riêng nhân vật POV (như BRAN, CATELYN, DAENERYS, EDDARD, JON, ARYA, TYRION, SANSA), "
         "hãy giữ nguyên tên nhân vật (viết hoa chữ cái đầu hoặc in hoa gọn gàng, ví dụ: 'Bran').\n"
         "- Nếu là PROLOGUE, dịch là 'Mở đầu' (hoặc 'Chương mở đầu').\n"
-        "- Nếu là tên gia tộc như HOUSE STARK, dịch là 'Nhà Stark'.\n\n"
+        "- Nếu là tên gia tộc như HOUSE STARK, dịch là 'Nhà Stark'.\n"
+        "- Nếu là Chapter 01, Chapter 02..., dịch gọn là 'Chương 1', 'Chương 2'...\n"
+        "- Nếu là Book One: Dune, dịch là 'Quyển Một: Dune' (tương tự cho Book Two, Book Three).\n"
+        "- Nếu là Appendix I: ..., dịch là 'Phụ lục I: ...'.\n\n"
         f"Tiêu đề gốc: {title_en}"
     )
 
@@ -392,8 +404,11 @@ def save_json(path: Path, data: Any) -> None:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
+BOOK_TITLE = "A Game of Thrones"
+
+
 def update_bilingual_toc() -> None:
-    """Rebuild data/bilingual/toc.json from all completed bilingual chapter files."""
+    """Rebuild bilingual toc.json from all completed bilingual chapter files."""
     BILINGUAL_DIR.mkdir(parents=True, exist_ok=True)
     chapter_files = sorted(
         p for p in BILINGUAL_DIR.glob("chapter_*.json") if not p.name.endswith(".partial.json")
@@ -419,7 +434,7 @@ def update_bilingual_toc() -> None:
         )
 
     toc_data = {
-        "book_title": "A Game of Thrones",
+        "book_title": BOOK_TITLE,
         "translated_chapters": len(entries),
         "translated_paragraphs": total_paragraphs,
         "chapters": entries,
@@ -585,20 +600,43 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Dịch lại từ đầu kể cả khi file đã tồn tại.",
     )
+    parser.add_argument("--en-dir", type=Path, default=EN_DIR, help="Thư mục đầu vào data/en")
+    parser.add_argument("--out-dir", type=Path, default=BILINGUAL_DIR, help="Thư mục đầu ra data/bilingual")
+    parser.add_argument("--glossary", type=Path, default=GLOSSARY_PATH, help="File glossary JSON cho bộ truyện")
+    parser.add_argument("--book-title", default=None, help="Tên sách ghi vào toc.json")
+    parser.add_argument("--model", default=None, help="Chỉ định trực tiếp model ưu tiên (ví dụ: gemini-3.5-flash-lite)")
+    parser.add_argument("--delay", type=float, default=REQUEST_DELAY_SECONDS, help="Độ trễ giữa các batch (giây)")
     return parser.parse_args()
 
 
 def main() -> None:
+    global EN_DIR, BILINGUAL_DIR, BOOK_TITLE, REQUEST_DELAY_SECONDS
     args = parse_args()
+    EN_DIR = args.en_dir
+    BILINGUAL_DIR = args.out_dir
+    REQUEST_DELAY_SECONDS = args.delay
+    if args.book_title:
+        BOOK_TITLE = args.book_title
+    elif (EN_DIR / "toc.json").exists():
+        try:
+            BOOK_TITLE = json.loads((EN_DIR / "toc.json").read_text(encoding="utf-8")).get("book_title", BOOK_TITLE)
+        except Exception:
+            pass
     load_dotenv(ENV_PATH)
 
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
         raise ValueError(f"Không tìm thấy GEMINI_API_KEY trong {ENV_PATH}")
 
-    glossary = load_glossary()
+    glossary = load_glossary(args.glossary)
     system_instruction = build_system_instruction(glossary)
-    client, models = init_genai_client(api_key)
+    if args.model:
+        client = genai.Client(api_key=api_key, http_options=types.HttpOptions(timeout=120000))
+        fallbacks = [m for m in ("gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.6-flash", "gemini-3.1-flash-lite") if m != args.model]
+        models = [args.model] + fallbacks
+        print(f"[Init] Dùng model chỉ định: {models[0]} | Dự phòng: {models[1:]}")
+    else:
+        client, models = init_genai_client(api_key)
 
     if args.chapter is not None:
         out_path = translate_chapter(

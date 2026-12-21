@@ -1,0 +1,584 @@
+{
+  "chapter_id": "chapter_011",
+  "source_file": "dummy_split_011.html",
+  "title_en": "ARYA",
+  "title_vi": "Arya",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c011_p0001",
+      "en": "ARYA",
+      "vi": "ARYA"
+    },
+    {
+      "id": "c011_p0002",
+      "en": "They traveled dawn to dusk, past woods and orchards and neatly tended fields, through small villages, crowded market towns, and stout holdfasts. Come dark, they would make camp and eat by the light of the Red Sword. The men took turns standing watch. Arya would glimpse firelight flickering through the trees from the camps of other travelers. There seemed to be more camps every night, and more traffic on the kingsroad by day.",
+      "vi": "Họ hành trình từ rạng đông cho đến chạng vạng, qua những khu rừng, vườn cây ăn trái và cánh đồng được cày xới ngăn nắp, qua những ngôi làng nhỏ, các thị trấn chợ búa đông đúc và những pháo đài vững chãi. Khi màn đêm buông xuống, họ dựng trại và ăn uống dưới ánh sáng của Thanh Kiếm Đỏ. Đám đàn ông luân phiên đứng gác. Arya thỉnh thoảng thoáng thấy ánh lửa chập chờn qua những tán cây từ trại của những lữ khách khác. Dường như mỗi đêm lại có thêm nhiều trại hơn, và ban ngày trên con đường cái quan lại càng thêm tấp nập."
+    },
+    {
+      "id": "c011_p0003",
+      "en": "Morn, noon, and night they came, old folks and little children, big men and small ones, barefoot girls and women with babes at their breasts. Some drove farm wagons or bumped along in the back of ox carts. More rode: draft horses, ponies, mules, donkeys, anything that would walk or run or roll. One woman led a milk cow with a little girl on its back. Arya saw a smith pushing a wheelbarrow with his tools inside, hammers and tongs and even an anvil, and a little while later a different man with a different wheelbarrow, only inside this one were two babies in a blanket. Most came on foot, with their goods on their shoulders and weary, wary looks upon their faces. They walked south, toward the city, toward King’s Landing, and only one in a hundred spared so much as a word for Yoren and his charges, traveling north. She wondered why no one else was going the same way as them.",
+      "vi": "Sáng, trưa, tối, họ cứ thế kéo đến, người già lẫn trẻ nhỏ, người to lớn lẫn kẻ thấp bé, những cô bé chân trần và những người phụ nữ ôm con thơ trước ngực. Vẻ thì đánh xe ngựa nông trang, kẻ xóc nảy ở phía sau những chiếc xe bò kéo. Phần đông đi ngựa: ngựa thợ, ngựa lùn, ngựa bươu, lừa, bất cứ con vật nào có thể đi, chạy hoặc lê bước. Một người phụ nữ dắt theo một con bò sữa với một bé gái ngồi trên lưng. Arya nhìn thấy một thợ rèn đang đẩy chiếc xe cút kít chứa đầy dụng cụ bên trong, nào búa, kìm và cả cái đe, và một lúc sau là một người đàn ông khác với chiếc xe cút kít khác, chỉ có điều bên trong chiếc xe này là hai đứa trẻ sinh đôi được quấn trong một chiếc chăn. Hầu hết đều đi bộ, với hành lý vác trên vai và vẻ mặt mệt mỏi, đầy cảnh giác. Họ đi về phương nam, hướng về thành phố, hướng về Vương Đô (King's Landing), và cứ một trăm người thì chỉ có vỏn vẹn một người thốt lên được một lời với Yoren và đoàn người đang đi về phương bắc của ông. Con bé tự hỏi tại sao không một ai đi cùng hướng với họ."
+    },
+    {
+      "id": "c011_p0004",
+      "en": "Many of the travelers were armed; Arya saw daggers and dirks, scythes and axes, and here and there a sword. Some had made clubs from tree limbs, or carved knobby staffs. They fingered their weapons and gave lingering looks at the wagons as they rolled by, yet in the end they let the column pass. Thirty was too many, no matter what they had in those wagons.",
+      "vi": "Nhiều lữ khách mang theo vũ khí; Arya nhìn thấy dao găm, dao bầu, lưỡi hái và rìu, và đây đó là cả gươm giáo. Vài người bẻ cành cây làm gậy gộc, hoặc gọt giũa những cây gậy gồ ghề. Họ sờ soạng vũ khí và liếc nhìn những cỗ xe đầy ẩn ý khi chúng lăn bánh qua, nhưng cuối cùng họ vẫn để đoàn người đi qua. Ba mươi người là quá đông, bất kể trong những cỗ xe đó chứa thứ gì đi nữa."
+    },
+    {
+      "id": "c011_p0005",
+      "en": "*Look with your eyes,* Syrio had said, *listen with your ears.*",
+      "vi": "*Hãy nhìn bằng đôi mắt của con,* Syrio đã dạy, *hãy lắng nghe bằng đôi tai của con.*"
+    },
+    {
+      "id": "c011_p0006",
+      "en": "One day a madwoman began to scream at them from the side of the road. “Fools! They’ll kill you, fools!” She was scarecrow thin, with hollow eyes and bloody feet.",
+      "vi": "Một hôm, một người đàn bà điên bắt đầu thét vào mặt họ từ bên lề đường. \"Đồ ngu! Bọn chúng sẽ giết tụi mày, đồ ngu!\" Mụ gầy đét như bù nhìn rơm, với đôi mắt trũng sâu và bàn chân đẫm máu."
+    },
+    {
+      "id": "c011_p0007",
+      "en": "The next morning, a sleek merchant on a grey mare reined up by Yoren and offered to buy his wagons and everything in them for a quarter of their worth. “It’s war, they’ll take what they want, you’ll do better selling to me, my friend.” Yoren turned away with a twist of his crooked shoulders, and spat.",
+      "vi": "Sáng hôm sau, một thương gia bảnh chọe cưỡi con ngựa cái màu xám phi đến chặn trước mặt Yoren, ngỏ ý mua lại những cỗ xe của ông cùng mọi thứ bên trong với giá chỉ bằng một phần tư giá trị thực. \"Chiến tranh rồi, chúng sẽ cướp bất cứ thứ gì chúng muốn, bán cho tôi thì anh sẽ có lợi hơn đấy, bạn tôi ơi.\" Yoren quay đi với một cái nhún vai đầy lệch lạc và nhổ một bãi nước bọt."
+    },
+    {
+      "id": "c011_p0008",
+      "en": "Arya noticed the first grave that same day; a small mound beside the road, dug for a child. A crystal had been set in the soft earth, and Lommy wanted to take it until the Bull told him he’d better leave the dead alone. A few leagues farther on, Praed pointed out more graves, a whole row freshly dug. After that, a day hardly passed without one.",
+      "vi": "Cũng vào ngày hôm ấy, Arya nhận thấy ngôi mộ đầu tiên; một nấm mồ nhỏ bên lề đường, được đào cho một đứa trẻ. Một viên tinh thể đã được đặt lên lớp đất mềm, và Lommy muốn lấy nó cho đến khi gã Lực Điền bảo cậu tốt nhất nên để người chết được yên. Đi thêm vài dặm nữa, Praed chỉ cho họ thấy những ngôi mộ khác, cả một hàng vừa mới được đào xong. Kể từ đó, hầu như ngày nào cũng có ít nhất một ngôi mộ."
+    },
+    {
+      "id": "c011_p0009",
+      "en": "One time Arya woke in the dark, frightened for no reason she could name. Above, the Red Sword shared the sky with half a thousand stars. The night seemed oddly quiet to her, though she could hear Yoren’s muttered snores, the crackle of the fire, even the muffled stirrings of the donkeys. Yet somehow it felt as though the world were holding its breath, and the silence made her shiver. She went back to sleep clutching Needle.",
+      "vi": "Có lần Arya tỉnh giấc trong đêm tối, sợ hãi mà chẳng vì một lý do cụ thể nào. Phía trên cao, Thanh Kiếm Đỏ cùng hàng nửa vạn vì sao đang chia sẻ bầu trời đêm. Đêm hôm ấy dường như yên tĩnh đến kỳ lạ đối với con bé, dẫu nó vẫn có thể nghe thấy tiếng ngáy khò khè của Yoren, tiếng củi cháy lách tách, thậm chí cả tiếng cựa quậy bị nén lại của bầy lừa. Thế nhưng, không hiểu sao nó có cảm giác như thế giới đang nín thở, và sự tĩnh lặng ấy khiến nó rùng mình. Nó nhắm mắt ngủ lại, tay vẫn ôm chặt thanh Needle."
+    },
+    {
+      "id": "c011_p0010",
+      "en": "Come morning, when Praed did not awaken, Arya realized that it had been his coughing she had missed. They dug a grave of their own then, burying the sellsword where he’d slept. Yoren stripped him of his valuables before they threw the dirt on him. One man claimed his boots, another his dagger. His mail shirt and helm were parceled out. His longsword Yoren handed to the Bull. “Arms like yours, might be you can learn to use this,” he told him. A boy called Tarber tossed a handful of acorns on top of Praed’s body, so an oak might grow to mark his place.",
+      "vi": "Đến sáng, khi Praed mãi không thức dậy, Arya mới nhận ra tiếng ho của lão chính là âm thanh mà nó đã không còn nghe thấy nữa. Lúc đó họ đành tự đào một ngôi mộ cho riêng mình, chôn cất gã lính đánh thuê ngay nơi gã đã ngủ. Yoren lột sạch những vật có giá trị trên người lão trước khi họ lấp đất lên. Người này đòi đôi bốt, kẻ khác đòi con dao găm của lão. Áo xích và mũ giáp của lão được chia chác. Thanh trường kiếm được Yoren trao cho gã Lực Điền. \"Cánh tay như cậu, biết đâu lại học được cách dùng thứ này,\" ông bảo gã. Một cậu bé tên Tarber bốc một nắm quả sồi rải lên trên thi thể Praed, để một cây sồi có thể mọc lên làm dấu mộ cho lão."
+    },
+    {
+      "id": "c011_p0011",
+      "en": "That evening they stopped in a village at an ivy-covered inn. Yoren counted the coins in his purse and decided they had enough for a hot meal. “We’ll sleep outside, same as ever, but they got a bathhouse here, if any of you feels the need o’ hot water and a lick o’ soap.”",
+      "vi": "Buổi tối hôm đó, họ dừng chân tại một ngôi làng bên một quán trọ phủ đầy dây thường xuân. Yoren đếm những đồng xu trong túi và quyết định họ có đủ tiền cho một bữa ăn nóng. \"Chúng ta sẽ ngủ ngoài trời như mọi khi, nhưng ở đây có nhà tắm, nếu đứa nào thấy cần nước nóng và một cục xà phòng.\""
+    },
+    {
+      "id": "c011_p0012",
+      "en": "Arya did not dare, even though she smelled as bad as Yoren by now, all sour and stinky. Some of the creatures living in her clothes had come all the way from Flea Bottom with her; it didn’t seem right to drown them. Tarber and Hot Pie and the Bull joined the line of men headed for the tubs. Others settled down in front of the bathhouse. The rest crowded into the common room. Yoren even sent Lommy out with tankards for the three in fetters, who’d been left chained up in the back of their wagon.",
+      "vi": "Arya không dám bén mảng tới, dẫu cho lúc này nó cũng bốc mùi chẳng kém gì Yoren, chua ngoét và hôi rình. Vài sinh vật sống trên quần áo của con bé đã theo nó từ tận khu Flea Bottom (Đáy Bọ Chét) đến đây; vứt bỏ chúng đi có vẻ không phải phép cho lắm. Tarber, Bánh Nướng (Hot Pie) và gã Lực Điền gia nhập hàng ngũ những người đàn ông đang tiến về phía những cái bồn tắm. Những kẻ khác ngả lưng ngay trước nhà tắm. Số còn lại chen chúc vào căn phòng chung. Yoren thậm chí còn sai Lommy mang vại ra cho ba kẻ đang bị cùm chân, những kẻ bị xích lại ở phía sau xe."
+    },
+    {
+      "id": "c011_p0013",
+      "en": "Washed and unwashed alike supped on hot pork pies and baked apples. The innkeeper gave them a round of beer on the house. “I had a brother took the black, years ago. Serving boy, clever, but one day he got seen filching pepper from m’lord’s table. He liked the taste of it, is all. Just a pinch o’ pepper, but Ser Malcolm was a hard man. You get pepper on the Wall?” When Yoren shook his head, the man sighed. “Shame. Lync loved that pepper.”",
+      "vi": "Cả người tắm lẫn kẻ không tắm đều dùng bữa tối với bánh nướng thịt heo nóng hổi và táo nướng. Chủ quán trọ hào phóng đãi họ một vại bia. \"Nhiều năm trước, tôi có người em trai đã gia nhập Đội Tuần Đêm. Thằng bé làm bồi bàn, rất thông minh, nhưng rồi một hôm nó bị bắt quả tang đang ăn trộm hạt tiêu từ bàn ăn của lãnh chúa. Nó chỉ thích vị của nó thôi mà. Chỉ một nhúm hạt tiêu nhỏ, nhưng ngài Malcolm lại là một kẻ cay nghiệt. Trên Bức Tường có hạt tiêu không hả các cậu?\" Khi Yoren lắc đầu, người đàn ông thở dài. \"Thật tiếc quá. Lync rất thích hạt tiêu.\""
+    },
+    {
+      "id": "c011_p0014",
+      "en": "Arya sipped at her tankard cautiously, between spoonfuls of pie still warm from the oven. Her father sometimes let them have a cup of beer, she remembered. Sansa used to make a face at the taste and say that wine was ever so much finer, but Arya had liked it well enough. It made her sad to think of Sansa and her father.",
+      "vi": "Arya thận trọng nhấp từng ngụm trong chiếc vại của mình, xen kẽ với những thìa bánh nướng vẫn còn ấm từ trong lò. Nó nhớ có đôi khi cha cũng cho chúng uống một cốc bia. Sansa thường nhăn mặt trước vị của nó và bảo rượu vang ngon hơn nhiều, nhưng Arya lại khá thích thứ đồ uống này. Nghĩ đến Sansa và cha khiến lòng nó buồn bã."
+    },
+    {
+      "id": "c011_p0015",
+      "en": "The inn was full of people moving south, and the common room erupted in scorn when Yoren said they were traveling the other way. “You’ll be back soon enough,” the innkeeper vowed. “There’s no going north. Half the fields are burnt, and what folks are left are walled up inside their holdfasts. One bunch rides off at dawn and another one shows up by dusk.”",
+      "vi": "Quán trọ chật cứng những kẻ đang di chuyển về phương nam, và căn phòng chung bỗng vang lên những tiếng cười nhạo khinh miệt khi Yoren nói rằng họ đang đi theo chiều ngược lại. \"Các ngươi sẽ sớm quay lại thôi,\" chủ quán trọ quả quyết. \"Làm gì có đường đi về phương bắc. Một nửa số cánh đồng đã bị thiêu rụi, và những kẻ còn sống sót thì đều đóng cửa cố thủ trong các pháo đài của mình. Lũ này vừa rầm rộ kéo đi lúc bình minh thì lũ khác lại xuất hiện vào lúc chạng vạng.\""
+    },
+    {
+      "id": "c011_p0016",
+      "en": "“That’s nothing to us,” Yoren insisted stubbornly. “Tully or Lannister, makes no matter. The Watch takes no part.”",
+      "vi": "\"Điều đó chẳng can hệ gì đến chúng tôi,\" Yoren bướng bỉnh khẳng định. \"Tully hay Lannister, thế nào cũng mặc. Đội Tuần Đêm không can thiệp.\""
+    },
+    {
+      "id": "c011_p0017",
+      "en": "*Lord Tully is my grandfather,* Arya thought. It mattered to *her,* but she chewed her lip and kept quiet, listening.",
+      "vi": "*Lãnh chúa Tully là ông ngoại của ta,* Arya thầm nghĩ. Điều đó rất quan trọng đối với *nó,* nhưng nó cắn môi và giữ im lặng, chăm chú lắng nghe."
+    },
+    {
+      "id": "c011_p0018",
+      "en": "“It’s more than Lannister and Tully,” the innkeeper said. “There’s wild men down from the Mountains of the Moon, try telling *them* you take no part. And the Starks are in it too, the young lord’s come down, the dead Hand’s son . . .”",
+      "vi": "\"Mọi chuyện không chỉ dừng lại ở Lannister và Tully đâu,\" chủ quán trọ nói. \"Còn có đám man tộc từ Dãy Núi Cung Trăng tràn xuống, cứ thử bảo với *bọn chúng* là các ngươi không can thiệp xem sao. Và nhà Stark cũng nhúng tay vào rồi đấy, vị lãnh chúa trẻ tuổi đã kéo quân xuống, con trai của vị Cánh Tay Phải quá cố...\""
+    },
+    {
+      "id": "c011_p0019",
+      "en": "Arya sat up straight, straining to hear. Did he mean *Robb*?",
+      "vi": "Arya ngồi thẳng người lên, căng tai lắng nghe. Ý hắn có phải là *Robb* không?"
+    },
+    {
+      "id": "c011_p0020",
+      "en": "“I heard the boy rides to battle on a wolf,” said a yellow-haired man with a tankard in his hand.",
+      "vi": "\"Ta nghe nói thằng bé cưỡi sói ra trận,\" một gã đàn ông tóc vàng tay cầm vại bia lên tiếng."
+    },
+    {
+      "id": "c011_p0021",
+      "en": "“Fool’s talk.” Yoren spat.",
+      "vi": "\"Lời nhảm nhí của kẻ ngốc,\" Yoren hắt ra một bãi nước bọt."
+    },
+    {
+      "id": "c011_p0022",
+      "en": "“The man I heard it from, he saw it himself. A wolf big as a horse, he swore.”",
+      "vi": "\"Gã kể cho ta nghe chính mắt đã thấy đấy. Lão thề là một con sói to như ngựa cơ.\""
+    },
+    {
+      "id": "c011_p0023",
+      "en": "“Swearing don’t make it true, Hod,” the innkeeper said. “You keep swearing you’ll pay what you owe me, and I’ve yet to see a copper.” The common room erupted in laughter, and the man with the yellow hair turned red.",
+      "vi": "\"Thề thốt không làm cho chuyện đó thành sự thật được đâu, Hod,\" chủ quán trọ nói. \"Ngươi cứ thề sẽ trả tiền nợ ta, nhưng ta còn chưa thấy lấy một đồng xu đồng nào đây này.\" Cả gian phòng chung bật cười sảng khoái, và gã đàn ông tóc vàng đỏ bừng mặt."
+    },
+    {
+      "id": "c011_p0024",
+      "en": "“It’s been a bad year for wolves,” volunteered a sallow man in a travel-stained green cloak. “Around the Gods Eye, the packs have grown bolder’n anyone can remember. Sheep, cows, dogs, makes no matter, they kill as they like, and they got no fear of men. It’s worth your life to go into those woods by night.”",
+      "vi": "\"Năm nay là một năm tồi tệ đối với bầy sói,\" một gã da xám xịt khoác chiếc áo choàng xanh dính đầy bụi đường xen vào. \"Quanh vùng Thần Nhãn, các bầy sói ngày càng lộng hành hơn bất cứ ai có thể nhớ. Cừu, bò, chó, chẳng từ thứ gì, chúng thích là giết và chẳng hề sợ hãi con người chút nào. Mất mạng như chơi nếu ngươi dám bén mảng vào khu rừng đó vào ban đêm đấy.\""
+    },
+    {
+      "id": "c011_p0025",
+      "en": "“Ah, that’s more tales, and no more true than the other.”",
+      "vi": "\"Ồ, đó lại là những câu chuyện thêu dệt, chẳng có gì là thật hơn mấy chuyện kia cả.\""
+    },
+    {
+      "id": "c011_p0026",
+      "en": "“I heard the same thing from my cousin, and she’s not the sort to lie,” an old woman said. “She says there’s this great pack, hundreds of them, mankillers. The one that leads them is a she-wolf, a bitch from the seventh hell.”",
+      "vi": "\"Ta nghe chính người họ hàng của ta kể y hệt vậy, và con bé không phải kiểu người hay nói dối đâu,\" một bà cụ nói. \"Nó bảo có một bầy sói khổng lồ, hàng trăm con, chuyên ăn thịt người. Con đầu đàn là một con sói cái, một con quái vật đến từ tầng địa ngục thứ bảy.\""
+    },
+    {
+      "id": "c011_p0027",
+      "en": "*A she-wolf.* Arya sloshed her beer, wondering. Was the Gods Eye near the Trident? She wished she had a map. It had been near the Trident that she’d left Nymeria. She hadn’t wanted to, but Jory said they had no choice, that if the wolf came back with them she’d be killed for biting Joffrey, even though he’d deserved it. They’d had to shout and scream and throw stones, and it wasn’t until a few of Arya’s stones struck home that the direwolf had finally stopped following them. *She probably wouldn’t even know me now,* Arya thought. *Or if she did, she’d hate me.*",
+      "vi": "*Một con sói cái.* Arya khua khua ly bia, lòng thầm suy nghĩ. Vùng Thần Nhãn có nằm gần sông Trident không nhỉ? Ước gì con bé có một tấm bản đồ. Đó là gần sông Trident, nơi con bé đã bỏ lại Nymeria. Con bé không hề muốn thế, nhưng Jory bảo họ không còn lựa chọn nào khác, rằng nếu con sói quay lại cùng họ, nó sẽ bị giết vì tội cắn Joffrey, dù hắn hoàn toàn đáng đời. Họ đã phải la hét, gào thét và ném đá, và phải đợi đến khi vài hòn đá của Arya ném trúng đích thì con sói tuyết mới chịu ngừng bám theo họ. *Chắc bây giờ nó thậm chí còn chẳng nhận ra mình nữa,* Arya nghĩ. *Hoặc nếu có nhận ra, chắc nó sẽ căm ghét mình.*"
+    },
+    {
+      "id": "c011_p0028",
+      "en": "The man in the green cloak said, “I heard how this hellbitch walked into a village one day . . . a market day, people everywhere, and she walks in bold as you please and tears a baby from his mother’s arms. When the tale reached Lord Mooton, him and his sons swore they’d put an end to her. They tracked her to her lair with a pack of wolfhounds, and barely escaped with their skins. Not one of those dogs came back, not one.”",
+      "vi": "Gã mặc áo choàng xanh kể tiếp: \"Ta nghe kể về việc con quái cái này đột nhập vào một ngôi làng nọ... đúng vào ngày hội chợ, người đông như kiến, vậy mà nó cứ thế hiên ngang bước vào rồi giật phăng một đứa trẻ khỏi vòng tay mẹ nó. Khi câu chuyện truyền đến tai Lãnh chúa Mooton, ông cùng các con trai đã thề sẽ tiêu diệt nó. Họ lần theo dấu vết nó về tới hang ổ với một bầy chó săn sói, và suýt mất mạng mới chạy thoát nổi. Không một con chó nào trong số đó quay về, không một con.\""
+    },
+    {
+      "id": "c011_p0029",
+      "en": "“That’s just a story,” Arya blurted out before she could stop herself. “Wolves don’t eat babies.”",
+      "vi": "\"Đó chỉ là chuyện bị đặt thôi,\" Arya thốt lên trước khi kịp kiềm chế bản thân. \"Sói không ăn thịt trẻ con.\""
+    },
+    {
+      "id": "c011_p0030",
+      "en": "“And what would you know about it, lad?” asked the man in the green cloak.",
+      "vi": "\"Và ranh con thì biết cái quái gì về chuyện này?\" gã mặc áo choàng xanh hỏi."
+    },
+    {
+      "id": "c011_p0031",
+      "en": "Before she could think of an answer, Yoren had her by the arm. “The boy’s greensick on beer, that’s all it is.”",
+      "vi": "Trước khi con bé kịp nghĩ ra câu trả lời, Yoren đã túm lấy cánh tay nó. \"Thằng bé bị say bia nên sinh ra lú lẫn thôi, chỉ có vậy.\""
+    },
+    {
+      "id": "c011_p0032",
+      "en": "“No I’m not. They *don’t* eat babies . . .”",
+      "vi": "\"Không phải cháu. Bọn chúng *không hề* ăn thịt trẻ con...\""
+    },
+    {
+      "id": "c011_p0033",
+      "en": "“Outside, *boy . . .* and see that you stay there until you learn to shut your mouth when men are talking.” He gave her a stiff shove, toward the side door that led back to the stables. “Go on now. See that the stableboy has watered our horses.”",
+      "vi": "\"Ra ngoài đi, *nhóc...* và ở yên ngoài đó cho đến khi ngươi học được cách ngậm cái mồm lại lúc người lớn đang nói chuyện.\" Lão đẩy con bé một cái mạnh tay, hướng về phía cửa hông dẫn ra chuồng ngựa. \"Đi ngay đi. Xem thằng bé chuồng ngựa đã cho đám ngựa uống nước chưa.\""
+    },
+    {
+      "id": "c011_p0034",
+      "en": "Arya went outside, stiff with fury. “They *don’t,*” she muttered, kicking at a rock as she stalked off. It went rolling and fetched up under the wagons.",
+      "vi": "Arya bước ra ngoài, cơn giận làm người cứng đờ. \"Chúng *không hề* ăn,\" con bé lầm bầm, đá văng một hòn đá khi bước đi phăng phăng. Hòn đá lăn lóc rồi chui tọt xuống dưới gầm xe ngựa."
+    },
+    {
+      "id": "c011_p0035",
+      "en": "“Boy,” a friendly voice called out. “Lovely boy.”",
+      "vi": "\"Này nhóc,\" một giọng nói thân thiện cất lên. \"Cậu nhóc dễ thương.\""
+    },
+    {
+      "id": "c011_p0036",
+      "en": "One of the men in irons was talking to her. Warily, Arya approached the wagon, one hand on Needle’s hilt.",
+      "vi": "Một trong những gã đang bị xiềng xích đang nói chuyện với con bé. Cảnh giác, Arya tiến lại gần chiếc xe ngựa, một tay đặt lên chuôi kiếm Needle."
+    },
+    {
+      "id": "c011_p0037",
+      "en": "The prisoner lifted an empty tankard, his chains rattling. “A man could use another taste of beer. A man has a thirst, wearing these heavy bracelets.” He was the youngest of the three, slender, fine-featured, always smiling. His hair was red on one side and white on the other, all matted and filthy from cage and travel. “A man could use a bath too,” he said, when he saw the way Arya was looking at him. “A boy could make a friend.”",
+      "vi": "Tên tù nhân giơ cái vại bia rỗng lên, xiềng xích khua lủng lẳng. \"Người ta có thể uống thêm chút bia đấy chứ. Cổ họng khát khô cả rồi khi phải mang mấy chiếc vòng tay nặng nề này đây.\" Hắn là kẻ trẻ nhất trong ba tên, mảnh khảnh, đường nét thanh tú, lúc nào cũng mỉm cười. Mái tóc hắn đỏ một bên và trắng bên còn lại, bết bát và dơ dáy sau những ngày ngồi lồng sắt và di chuyển. \"Người ta cũng cần được tắm rửa nữa,\" hắn nói khi thấy cách Arya nhìn mình. \"Một cậu nhóc có thể kết bạn mà.\""
+    },
+    {
+      "id": "c011_p0038",
+      "en": "“I have friends,” Arya said.",
+      "vi": "\"Ta có bạn rồi,\" Arya đáp."
+    },
+    {
+      "id": "c011_p0039",
+      "en": "“None I can see,” said the one without a nose. He was squat and thick, with huge hands. Black hair covered his arms and legs and chest, even his back. He reminded Arya of a drawing she had once seen in a book, of an ape from the Summer Isles. The hole in his face made it hard to look at him for long.",
+      "vi": "\"Chẳng thấy đứa nào cả,\" tên không mũi nói. Hắn lùn và đậm người, với đôi bàn tay khổng lồ. Lông đen phủ kín tay, chân, ngực, thậm chí cả lưng hắn. Hắn làm Arya nhớ đến bức vẽ từng thấy trong một cuốn sách về loài vượn ở Quần đảo Mùa Hè. Chiếc lỗ hổng trên khuôn mặt khiến người ta khó lòng nhìn hắn lâu được."
+    },
+    {
+      "id": "c011_p0040",
+      "en": "The bald one opened his mouth and *hissed* like some immense white lizard. When Arya flinched back, startled, he opened his mouth wide and waggled his tongue at her, only it was more a stump than a tongue. “Stop that,” she blurted.",
+      "vi": "Tên trọc đầu há miệng và *xì* một tiếng giống như loài thằn lằn trắng khổng lồ nào đó. Khi Arya giật mình lùi lại, hắn há miệng rộng hơn và lè lưỡi trêu chọc con bé, chỉ là chiếc lưỡi ấy cụt ngủn như một mỏm thịt. \"Thôi ngay cái trò đó đi,\" con bé bực bội thốt lên."
+    },
+    {
+      "id": "c011_p0041",
+      "en": "“A man does not choose his companions in the black cells,” the handsome one with the red-and-white hair said. Something about the way he talked reminded her of Syrio; it was the same, yet different too. “These two, they have no courtesy. A man must ask forgiveness. You are called Arry, is that not so?”",
+      "vi": "\"Kẻ nào đó chẳng thể chọn bạn đồng hành trong những ngục tối,\" tên tuấn tú với mái tóc đỏ-trắng nói. Điều gì đó trong cách hắn nói chuyện làm con bé nhớ đến Syrio; vừa giống, lại vừa khác. \"Hai tên này thiếu phép lịch sự. Một người phải biết xin lỗi chứ. Ngươi tên là Arry, đúng không?\""
+    },
+    {
+      "id": "c011_p0042",
+      "en": "“Lumpyhead,” said the noseless one. “Lumpyhead Lumpyface Stickboy. Have a care, Lorath, he’ll hit you with his stick.”",
+      "vi": "\"Đầu cục thịt,\" tên không mũi nói. \"Đầu cục thịt, mặt cục thịt, thằng nhóc que củi. Cẩn thận đấy, người Lorath, nó sẽ đập ngươi bằng cái gậy của nó đấy.\""
+    },
+    {
+      "id": "c011_p0043",
+      "en": "“A man must be ashamed of the company he keeps, Arry,” the handsome one said. “This man has the honor to be Jaqen H’ghar, once of the Free City of Lorath. Would that he were home. This man’s ill-bred companions in captivity are named Rorge”—he waved his tankard at the noseless man—“and Biter.” Biter *hissed* at her again, displaying a mouthful of yellowed teeth filed into points. “A man must have some name, is that not so? Biter cannot speak and Biter cannot write, yet his teeth are very sharp, so a man calls him Biter and he smiles. Are you charmed?”",
+      "vi": "\"Kẻ nào đó hẳn phải thấy xấu hổ vì những kẻ giao du cùng, Arry,\" tên tuấn tú nói. \"Hắn đây có vinh dự là Jaqen H'ghar, từng ở Thành phố Tự do Lorath. Giá mà hắn được về nhà. Những kẻ đồng hành kém giáo dục trong ngục tù của kẻ này tên là Rorge\"—hắn giơ chiếc vại hướng về phía tên không mũi—\"và Biter.\" Biter lại *xì* một tiếng với con bé, khoe hàm răng ngả vàng được mài nhọn hoắt. \"Một người phải có cái tên chứ, phải không nào? Biter không biết nói và Biter cũng chẳng biết viết, nhưng răng của hắn rất sắc, thế nên người ta gọi hắn là Biter và hắn mỉm cười. Ngươi có thấy mê hoặc không?\""
+    },
+    {
+      "id": "c011_p0044",
+      "en": "Arya backed away from the wagon. “No.” *They can’t hurt me,* she told herself, *they’re all chained up.*",
+      "vi": "Arya lùi xa khỏi chiếc xe ngựa. \"Không.\" *Chúng không làm gì được mình đâu,* con bé tự nhủ, *hắn bị xích lại hết cả rồi mà.*"
+    },
+    {
+      "id": "c011_p0045",
+      "en": "He turned his tankard upside down. “A man must weep.”",
+      "vi": "Hắn dốc ngược chiếc vại của mình xuống. \"Một người phải khóc thương.\""
+    },
+    {
+      "id": "c011_p0046",
+      "en": "Rorge, the noseless one, flung his drinking cup at her with a curse. His manacles made him clumsy, yet even so he would have sent the heavy pewter tankard crashing into her head if Arya hadn’t leapt aside. “You get us some beer, pimple. *Now!*”",
+      "vi": "Rorge, tên không mũi, ném cái cốc uống nước về phía con bé kèm theo một tiếng chửi thề. Cùm sắt khiến hắn vụng về, nhưng dù vậy hắn cũng suýt ném chiếc vại thiếc nặng nề vào đầu Arya nếu con bé không nhanh nhẹn nhảy tránh sang một bên. \"Mày kiếm cho bọn tao ít bia đi, đồ mặt mụn. *Mau lên!*\""
+    },
+    {
+      "id": "c011_p0047",
+      "en": "“You shut your mouth!” Arya tried to think what Syrio would have done. She drew her wooden practice sword.",
+      "vi": "\"Mày câm mồm đi!\" Arya cố nghĩ xem Syrio sẽ làm gì. Con bé rút thanh kiếm gỗ tập luyện ra."
+    },
+    {
+      "id": "c011_p0048",
+      "en": "“Come closer,” Rorge said, “and I’ll shove that stick up your bunghole and fuck you bloody.”",
+      "vi": "\"Lại đây nào,\" Rorge nói, \"và tao sẽ nhét cái gậy đó vào đít mày rồi đục cho mày ra bã đấy.\""
+    },
+    {
+      "id": "c011_p0049",
+      "en": "*Fear cuts deeper than swords.* Arya made herself approach the wagon. Every step was harder than the one before. *Fierce as a wolverine, calm as still water.* The words sang in her head. Syrio would not have been afraid. She was almost close enough to touch the wheel when Biter lurched to his feet and grabbed for her, his irons clanking and rattling. The manacles brought his hands up short, half a foot from her face. He *hissed.*",
+      "vi": "*Nỗi sợ bén hơn gươm.* Arya buộc mình phải tiến lại gần chiếc xe ngựa. Mỗi bước đi đều khó khăn hơn bước trước. *Dữ dội như chồn wolverine, tĩnh lặng như mặt nước hồ.* Những lời ấy vang vọng trong đầu con bé. Syrio sẽ không sợ hãi. Con bé suýt đứng đủ gần để chạm vào bánh xe thì Biter lồm cồm chồm dậy và chồm lấy con bé, xiềng xích leng keng và kêu lạch cạch. Chiếc cùm níu hai tay hắn lại, chỉ cách mặt con bé nửa bàn chân. Hắn *xì* một tiếng."
+    },
+    {
+      "id": "c011_p0050",
+      "en": "She hit him. Hard, right between his little eyes.",
+      "vi": "Con bé đánh hắn. Thật mạnh, ngay giữa đôi mắt ti tịt."
+    },
+    {
+      "id": "c011_p0051",
+      "en": "Screaming, Biter reeled back, and then threw all his weight against his chains. The links slithered and turned and grew taut, and Arya heard the creak of old dry wood as the great iron rings strained against the floorboards of the wagon. Huge pale hands groped for her while veins bulged along Biter’s arms, but the bonds held, and finally the man collapsed backward. Blood ran from the weeping sores on his cheeks.",
+      "vi": "Thét lên một tiếng, Biter lảo đảo lùi lại, rồi dồn toàn bộ trọng lượng cơ thể vào xiềng xích. Các mắt xích trượt đi, xoắn lại và căng cứng, và Arya nghe thấy tiếng cóót kít của gỗ khô cũ kỹ khi những vòng sắt lớn gồng mình chống lại các ván sàn của xe ngựa. Những bàn tay to lớn, nhợt nhạt khua khoắng tìm kiếm con bé trong khi các thớ gân nổi cộm dọc theo cánh tay Biter, nhưng xiềng xích vẫn chịu đựng được, và cuối cùng gã ngã ngửa ra sau. Máu rỉ ra từ những vết loét đang rớm nước trên đôi má hắn."
+    },
+    {
+      "id": "c011_p0052",
+      "en": "“A boy has more courage than sense,” the one who had named himself Jaqen H’ghar observed.",
+      "vi": "\"Một cậu nhóc có nhiều sự can đảm hơn là trí khôn,\" kẻ tự xưng là Jaqen H’ghar nhận xét."
+    },
+    {
+      "id": "c011_p0053",
+      "en": "Arya edged backward away from the wagon. When she felt the hand on her shoulder, she whirled, bringing up her stick sword again, but it was only the Bull. “What are you doing?”",
+      "vi": "Arya lùi dần khỏi chiếc xe ngựa. Khi cảm thấy bàn tay đặt lên vai mình, con bé quay phắt lại, giơ thanh kiếm gỗ lên lần nữa, nhưng hóa ra chỉ là Gã Lực Lưỡng. \"Cậu đang làm gì thế?\""
+    },
+    {
+      "id": "c011_p0054",
+      "en": "He raised his hands defensively. “Yoren said none of us should go near those three.”",
+      "vi": "Cậu ta giơ hai tay lên ra vẻ thủ thế. \"Yoren bảo không ai trong chúng ta được đến gần ba kẻ đó cơ mà.\""
+    },
+    {
+      "id": "c011_p0055",
+      "en": "“They don’t scare me,” Arya said.",
+      "vi": "\"Họ có làm ta sợ đâu,\" Arya nói."
+    },
+    {
+      "id": "c011_p0056",
+      "en": "“Then you’re stupid. They scare *me.*” The Bull’s hand fell to the hilt of his sword, and Rorge began to laugh. “Let’s get away from them.”",
+      "vi": "\"Thế thì cậu ngốc rồi. Bọn chúng làm *tôi* sợ đấy.\" Tay Gã Lực Lưỡng hạ xuống chuôi kiếm, và Rorge bắt đầu cười lớn. \"Tránh xa bọn chúng ra nào.\""
+    },
+    {
+      "id": "c011_p0057",
+      "en": "Arya scuffed at the ground with her foot, but she let the Bull lead her around to the front of the inn. Rorge’s laughter and Biter’s hissing followed them. “Want to fight?” she asked the Bull. She wanted to hit something.",
+      "vi": "Arya lấy chân đá cào xuống đất, nhưng vẫn để Gã Lực Lưỡng kéo mình ra phía trước quán trọ. Tiếng cười của Rorge và tiếng xì xì của Biter vẫn bám theo sau họ. \"Muốn đánh nhau không?\" con bé hỏi Gã Lực Lưỡng. Con bé đang muốn đấm thứ gì đó."
+    },
+    {
+      "id": "c011_p0058",
+      "en": "He blinked at her, startled. Strands of thick black hair, still wet from the bathhouse, fell across his deep blue eyes. “I’d hurt you.”",
+      "vi": "Cậu ta chớp mắt nhìn con bé, vẻ đầy kinh ngạc. Những lọn tóc đen dày, vẫn còn ướt sau khi tắm, xõa xuống đôi mắt xanh thẫm. \"Tôi sẽ làm cậu bị thương đấy.\""
+    },
+    {
+      "id": "c011_p0059",
+      "en": "“You would not.”",
+      "vi": "\"Cậu không làm được đâu.\""
+    },
+    {
+      "id": "c011_p0060",
+      "en": "“You don’t know how strong I am.”",
+      "vi": "\"Cậu không biết tôi khỏe thế nào đâu.\""
+    },
+    {
+      "id": "c011_p0061",
+      "en": "“You don’t know how quick I am.”",
+      "vi": "\"Cậu không biết tôi nhanh thế nào đâu.\""
+    },
+    {
+      "id": "c011_p0062",
+      "en": "“You’re asking for it, Arry.” He drew Praed’s longsword. “This is cheap steel, but it’s a real sword.”",
+      "vi": "\"Cậu đang chuốc lấy rắc rối đấy, Arry.\" Cậu ta rút thanh trường kiếm của Praed khỏi vỏ. \"Đây chỉ là thứ thép rẻ tiền, nhưng nó là một thanh kiếm thật.\""
+    },
+    {
+      "id": "c011_p0063",
+      "en": "Arya unsheathed Needle. “This is good steel, so it’s realer than yours.”",
+      "vi": "Arya rút thanh Kim Châm. \"Đây là thép tốt, nên nó thật hơn kiếm của cậu.\""
+    },
+    {
+      "id": "c011_p0064",
+      "en": "The Bull shook his head. “Promise not to cry if I cut you?”",
+      "vi": "Thằng nhóc Lực Sĩ lắc đầu. \"Hứa là không khóc nhè nếu tao làm mày bị thương nhé?\""
+    },
+    {
+      "id": "c011_p0065",
+      "en": "“I’ll promise if you will.” She turned sideways, into her water dancer’s stance, but the Bull did not move. He was looking at something behind her. “What’s wrong?”",
+      "vi": "\"Tôi sẽ hứa nếu cậu cũng thế.\" Con bé xoay người sang một bên, thủ thế vũ công mặt nước, nhưng Lực Sĩ không nhúc nhích. Cậu ta đang nhìn cái gì đó ở phía sau con bé. \"Có chuyện gì thế?\""
+    },
+    {
+      "id": "c011_p0066",
+      "en": "“Gold cloaks.” His face closed up tight.",
+      "vi": "\"Áo choàng vàng.\" Mặt cậu ta chợt đanh lại."
+    },
+    {
+      "id": "c011_p0067",
+      "en": "*It couldn’t be,* Arya thought, but when she glanced back, they were riding up the kingsroad, six in the black ringmail and golden cloaks of the City Watch. One was an officer; he wore a black enamel breastplate ornamented with four golden disks. They drew up in front of the inn. *Look with your eyes,* Syrio’s voice seemed to whisper. Her eyes saw white lather under their saddles; the horses had been ridden long and hard. Calm as still water, she took the Bull by the arm and drew him back behind a tall flowering hedge.",
+      "vi": "*Không thể nào,* Arya nghĩ, nhưng khi quay lại liếc nhìn, nàng thấy họ đang phi ngựa tới trên con đường cái quan, sáu tên mặc giáp xích đen và khoác áo choàng vàng của Đội Cận Vệ Thành Phố. Một tên là sĩ quan; hắn mặc chiếc giáp ngực bằng men đen trang trí bốn chiếc huy hiệu bằng vàng. Chúng dừng ngựa ngay trước quán trọ. *Hãy nhìn bằng đôi mắt của ngươi,* giọng Syrio như đang thì thầm bên tai. Mắt nàng nhìn thấy những vệt bọt trắng dưới yên ngựa; những con ngựa đã bị thúc phiền hà suốt một quãng đường dài và vất vả. Tĩnh lặng như mặt nước hồ thu, nàng nắm lấy tay Lực Sĩ và kéo cậu ta lùi lại phía sau một hàng rào hoa cao."
+    },
+    {
+      "id": "c011_p0068",
+      "en": "“What is it?” he asked. “What are you doing? Let go.”",
+      "vi": "\"Gì thế?\" cậu ta hỏi. \"Cậu đang làm gì vậy? Buông ra xem nào.\""
+    },
+    {
+      "id": "c011_p0069",
+      "en": "*“Quiet as a shadow,”* she whispered, pulling him down.",
+      "vi": "*“Lặng lẽ như một chiếc bóng,”* nàng thì thầm, kéo cậu ta khom xuống."
+    },
+    {
+      "id": "c011_p0070",
+      "en": "Some of Yoren’s other charges were sitting in front of the bathhouse, waiting their turn at a tub. “You men,” one of the gold cloaks shouted. “You the ones left to take the black?”",
+      "vi": "Vài thành viên khác trong nhóm của Yoren đang ngồi trước nhà tắm, chờ đến lượt dùng thùng nước. \"Này mấy tên kia,\" một tên lính áo choàng vàng hét lớn. \"Mấy người là đám người đến để gia nhập Đội Tuần Đêm phải không?\""
+    },
+    {
+      "id": "c011_p0071",
+      "en": "“We might be,” came the cautious answer.",
+      "vi": "\"Có thể bọn ta đúng là vậy,\" câu trả lời vang lên đầy thận trọng."
+    },
+    {
+      "id": "c011_p0072",
+      "en": "“We’d rather join you boys,” old Reysen said. “We hear it’s *cold* on that Wall.”",
+      "vi": "\"Bọn ta thà gia nhập với các cậu còn hơn,\" lão Reysen nói. \"Bọn ta nghe nói trên Bức Tường đó *lạnh* lắm.\""
+    },
+    {
+      "id": "c011_p0073",
+      "en": "The gold cloak officer dismounted. “I have a warrant for a certain boy—”",
+      "vi": "Tên sĩ quan áo choàng vàng xuống ngựa. \"Ta có lệnh bắt giữ một thằng bé...\""
+    },
+    {
+      "id": "c011_p0074",
+      "en": "Yoren stepped out of the inn, fingering his tangled black beard. “Who is it wants this boy?”",
+      "vi": "Yoren bước ra khỏi quán trọ, đưa tay vuốt bộ râu đen rối bù. \"Kẻ nào muốn tìm thằng bé này?\""
+    },
+    {
+      "id": "c011_p0075",
+      "en": "The other gold cloaks were dismounting to stand beside their horses. “Why are we hiding?” the Bull whispered.",
+      "vi": "Những tên lính áo choàng vàng khác đang xuống ngựa và đứng bên cạnh vật cưỡi của chúng. \"Sao chúng ta phải trốn?\" Lực Sĩ thì thầm."
+    },
+    {
+      "id": "c011_p0076",
+      "en": "“It’s me they want,” Arya whispered back. His ear smelled of soap. “You be quiet.”",
+      "vi": "Arya thì thầm đáp lại: \"Bọn chúng muốn tìm tôi đấy. Cậu im lặng đi.\" Tai cậu ta vương phảng phất mùi xà phòng."
+    },
+    {
+      "id": "c011_p0077",
+      "en": "“The queen wants him, old man, not that it’s your concern,” the officer said, drawing a ribbon from his belt. “Here, Her Grace’s seal and warrant.”",
+      "vi": "Tên sĩ quan nói, rút một dải ruy băng từ thắt lưng ra: \"Hoàng hậu muốn tìm nó, lão già kia, việc đó không liên quan gì đến ngươi. Đây, con dấu và lệnh bắt giữ của Thái Hậu.\""
+    },
+    {
+      "id": "c011_p0078",
+      "en": "Behind the hedge, the Bull shook his head doubtfully. “Why would the queen want *you,* Arry?”",
+      "vi": "Nấp sau hàng rào, Lực Sĩ lắc đầu đầy ngờ vực. \"Sao hoàng hậu lại muốn tìm *cậu* chứ, Arry?\""
+    },
+    {
+      "id": "c011_p0079",
+      "en": "She punched his shoulder. “Be *quiet*!”",
+      "vi": "Nàng đấm nhẹ vào vai cậu ta. \"*Im lặng* ngay!\""
+    },
+    {
+      "id": "c011_p0080",
+      "en": "Yoren fingered the warrant ribbon with its blob of golden wax. “Pretty.” He spit. “Thing is, the boy’s in the Night’s Watch now. What he done back in the city don’t mean piss-all.”",
+      "vi": "Yoren ngón tay mân mê dải ruy băng có gắn một giọt sáp vàng lớn. \"Đẹp phết.\" Lão nhổ nước bọt. \"Vấn đề là, thằng bé giờ đã thuộc về Đội Tuần Đêm rồi. Những gì nó gây ra trong thành phố chẳng có nghĩa lý chó gì nữa hết.\""
+    },
+    {
+      "id": "c011_p0081",
+      "en": "“The queen’s not interested in your views, old man, and neither am I,” the officer said. “I’ll have the boy.”",
+      "vi": "\"Hoàng hậu không quan tâm đến ý kiến của ông, đồ già dịch, và ta cũng vậy,\" tên sĩ quan nói. \"Ta phải bắt cho bằng được thằng bé.\""
+    },
+    {
+      "id": "c011_p0082",
+      "en": "Arya thought about running, but she knew she wouldn’t get far on her donkey when the gold cloaks had horses. And she was so tired of running. She’d run when Ser Meryn came for her, and again when they killed her father. If she was a real water dancer, she would go out there with Needle and kill all of them, and never run from anyone ever again.",
+      "vi": "Arya thoáng nghĩ đến việc bỏ chạy, nhưng nàng thừa biết mình chẳng thể đi được bao xa trên lưng con lừa khi đám lính áo vàng có ngựa. Và nàng đã quá mệt mỏi với việc chạy trốn rồi. Nàng từng chạy khi Lãnh chúa Meryn đến tìm mình, và lại chạy khi chúng sát hại cha nàng. Nếu nàng thực sự là một vũ công nước, nàng sẽ lao ra đó cùng thanh Needle, tiêu diệt tất cả bọn chúng, và không bao giờ phải trốn chạy bất kỳ ai nữa."
+    },
+    {
+      "id": "c011_p0083",
+      "en": "“You’ll have no one,” Yoren said stubbornly. “There’s laws on such things.”",
+      "vi": "\"Ngươi chẳng bắt được ai hết,\" Yoren bướng bỉnh đáp. \"Làm gì có chuyện qua mặt được luật pháp.\""
+    },
+    {
+      "id": "c011_p0084",
+      "en": "The gold cloak drew a shortsword. “Here’s your law.”",
+      "vi": "Tên lính áo vàng rút thanh đoản kiếm ra. \"Luật pháp của ngươi đây này.\""
+    },
+    {
+      "id": "c011_p0085",
+      "en": "Yoren looked at the blade. “That’s no law, just a sword. Happens I got one too.”",
+      "vi": "Yoren liếc nhìn lưỡi kiếm. \"Đấy không phải luật pháp, chỉ là một thanh kiếm thôi. Xui xẻo cho ngươi là tao cũng có một cây.\""
+    },
+    {
+      "id": "c011_p0086",
+      "en": "The officer smiled. “Old fool. I have five men with me.”",
+      "vi": "Tên sĩ quan mỉm cười. \"Lão già ngu ngốc. Tao đi cùng năm tên thủ hạ cơ mà.\""
+    },
+    {
+      "id": "c011_p0087",
+      "en": "Yoren spat. “Happens I got thirty.”",
+      "vi": "Yoren nhổ nước bọt. \"Xui cho ngươi là tao có tận ba mươi người.\""
+    },
+    {
+      "id": "c011_p0088",
+      "en": "The gold cloak laughed. “This lot?” said a big lout with a broken nose. “Who’s first?” he shouted, showing his steel.",
+      "vi": "Tên lính áo vàng cười lớn. \"Mấy cái thứ này á?\" một tên hộ pháp gãy mũi cất tiếng. \"Đứa nào lên trước?\" hắn hô lên, tuốt gươm dọa dẫm."
+    },
+    {
+      "id": "c011_p0089",
+      "en": "Tarber plucked a pitchfork out of a bale of hay. “I am.”",
+      "vi": "Tarber chộp lấy một chiếc chĩa từ đống cỏ khô. \"Là tao đây.\""
+    },
+    {
+      "id": "c011_p0090",
+      "en": "“No, I am,” called Cutjack, the plump stonemason, pulling his hammer off the leather apron he always wore.",
+      "vi": "\"Không, là ta,\" Cutjack, gã thợ đá tròn vo, lên tiếng trong lúc tháo chiếc búa treo ở tấm tạp dề da mà gã luôn mặc."
+    },
+    {
+      "id": "c011_p0091",
+      "en": "“Me.” Kurz came up off the ground with his skinning knife in hand.",
+      "vi": "\"Là tao.\" Kurz lồm cồm đứng dậy, tay lăm lăm con dao lột da."
+    },
+    {
+      "id": "c011_p0092",
+      "en": "“Me and him.” Koss strung his longbow.",
+      "vi": "\"Tao và hắn.\" Koss lắp dây vào chiếc trường cung của mình."
+    },
+    {
+      "id": "c011_p0093",
+      "en": "“All of us,” said Reysen, snatching up the tall hardwood walking staff he carried.",
+      "vi": "\"Tất cả chúng ta,\" Reysen nói, giật lấy cây gậy đi đường bằng gỗ cứng dài mà hắn vẫn mang theo."
+    },
+    {
+      "id": "c011_p0094",
+      "en": "Dobber stepped naked out of the bathhouse with his clothes in a bundle, saw what was happening, and dropped everything but his dagger. “Is it a fight?” he asked.",
+      "vi": "Dobber từ nhà tắm bước ra với tư trang cuộn tròn trên tay, thấy tình hình hỗn loạn liền vứt hết mọi thứ, chỉ giữ lại con dao găm. \"Đánh nhau à?\" hắn hỏi."
+    },
+    {
+      "id": "c011_p0095",
+      "en": "“I guess,” said Hot Pie, scrambling on all fours for a big rock to throw. Arya could not believe what she was seeing. She *hated* Hot Pie! Why would he risk himself for her?",
+      "vi": "\"Chắc vậy,\" Hot Pie vừa nói vừa bò bằng cả tay lẫn chân để kiếm một hòn đá lớn ném đi. Arya không thể tin nổi vào mắt mình. Nàng *căm ghét* Hot Pie! Sao hắn lại phải liều mạng vì nàng chứ?"
+    },
+    {
+      "id": "c011_p0096",
+      "en": "The one with the broken nose still thought it was funny. “You girls put away them rocks and sticks before you get spanked. None of you knows what end of a sword to hold.”",
+      "vi": "Tên gãy mũi vẫn thấy trò này thật buồn cười. \"Mấy đứa nhóc tụi mày dẹp đống gậy gộc đá sỏi ấy đi trước khi bị đòn nhừ tử nhé. Chẳng đứa nào biết đầu nào mới là lưỡi kiếm đâu.\""
+    },
+    {
+      "id": "c011_p0097",
+      "en": "*“I do!”* Arya wouldn’t let them die for her like Syrio. She wouldn’t! Shoving through the hedge with Needle in hand, she slid into a water dancer’s stance.",
+      "vi": "*\"Ta biết chứ!\"* Arya không đời nào để họ chết vì mình như Syrio từng làm. Nhất định là không! Chui qua hàng rào với thanh Needle trong tay, nàng trượt người vào thế thủ của vũ công nước."
+    },
+    {
+      "id": "c011_p0098",
+      "en": "Broken Nose guffawed. The officer looked her up and down. “Put the blade away, little girl, no one wants to hurt you.”",
+      "vi": "Tên Gãy Mũi cười ha hả. Tên sĩ quan đảo mắt nhìn nàng từ đầu đến chân. \"Cất thanh kiếm đó đi, cô bé ạ, không ai muốn làm hại cháu đâu.\""
+    },
+    {
+      "id": "c011_p0099",
+      "en": "“I’m *not* a girl!” she yelled, furious. What was wrong with them? They rode all this way for her and here she was and they were just smiling at her. “I’m the one you want.”",
+      "vi": "\"Ta *không phải* con gái!\" nàng thét lên trong cơn thịnh nộ. Bọn họ bị làm sao thế nhỉ? Họ lặn lội đến tận đây vì nàng, để rồi khi nàng đứng lù lù ở đây thì họ lại chỉ mỉm cười nhìn nàng. \"Ta mới là người các ngươi muốn tìm.\""
+    },
+    {
+      "id": "c011_p0100",
+      "en": "“*He’s* the one we want.” The officer jabbed his shortsword toward the Bull, who’d come forward to stand beside her, Praed’s cheap steel in his hand.",
+      "vi": "\"*Thằng bé* mới là kẻ chúng tao muốn.\" Tên sĩ quan chĩa thẳng đoản kiếm về phía Lực Sĩ — người vừa bước lên đứng cạnh nàng, tay nắm chặt thanh kiếm rẻ tiền của Praed."
+    },
+    {
+      "id": "c011_p0101",
+      "en": "But it was a mistake to take his eyes off Yoren, even for an instant. Quick as that, the black brother’s sword was pressed to the apple of the officer’s throat. “Neither’s the one you get, less you want me to see if your apple’s ripe yet. I got me ten, fifteen more brothers in that inn, if you still need convincing. I was you, I’d let loose of that gutcutter, spread my cheeks over that fat little horse, and gallop on back to the city.” He spat, and poked harder with the point of his sword. “Now.”",
+      "vi": "Nhưng đó là một sai lầm khi dám rời mắt khỏi Yoren, dù chỉ là trong chớp mắt. Nhanh như cắt, thanh kiếm của thành viên Đội Tuần Đêm đã kề sát ngay yết hầu của tên sĩ quan. \"Cả hai đứa chúng nó ngươi đều không được động vào, trừ khi ngươi muốn ta thử xem yết hầu của ngươi đã chín chưa. Ta còn độ mười, mười lăm huynh đệ nữa trong cái quán trọ kia đấy, nếu ngươi vẫn cần thêm sự thuyết phục. Mà nếu ta là ngươi, ta sẽ vứt ngay cái món vũ khí đó đi, dang hai chân kẹp lấy con ngựa béo ụ kia, rồi phi nước đại về lại thành phố.\" Hắn nhổ nước bọt, và giũ mũi kiếm dí mạnh hơn. \"Giờ thì cút.\""
+    },
+    {
+      "id": "c011_p0102",
+      "en": "The officer’s fingers uncurled. His sword fell in the dust.",
+      "vi": "Những ngón tay của tên sĩ quan buông thõng. Thanh kiếm của hắn rơi xuống đám bụi đường."
+    },
+    {
+      "id": "c011_p0103",
+      "en": "“We’ll just keep that,” Yoren said. “Good steel’s always needed on the Wall.”",
+      "vi": "\"Bọn ta sẽ giữ cái này,\" Yoren nói. \"Thép tốt thì lúc nào cũng cần trên Bức Tường.\""
+    },
+    {
+      "id": "c011_p0104",
+      "en": "“As you say. For now. Men.” The gold cloaks sheathed and mounted up. “You’d best scamper up to that Wall of yours in a hurry, old man. The next time I catch you, I believe I’ll have your head to go with the bastard boy’s.”",
+      "vi": "\"Tùy ngươi. Cho đến lúc này. Hỡi các binh sĩ.\" Bọn áo choàng vàng đút kiếm vào vỏ và trèo lên yên ngựa. \"Tốt hơn là ngươi nên nhanh chân chuồn lên cái Bức Tường của mình đi, lão già ạ. Lần tới khi ta tóm được ngươi, ta tin là ta sẽ lấy cả cái đầu của ngươi mang đi chung với thằng con hoang đấy.\""
+    },
+    {
+      "id": "c011_p0105",
+      "en": "“Better men than you have tried.” Yoren slapped the rump of the officer’s horse with the flat of his sword and sent him reeling off down the kingsroad. His men followed.",
+      "vi": "\"Những kẻ giỏi hơn ngươi đã thử rồi đấy.\" Yoren dùng sống kiếm vỗ vào mông con ngựa của tên sĩ quan, khiến nó lảo đảo phi ngược về hướng con đường cái quan. Đám thuộc hạ của hắn liền sải vó đuổi theo."
+    },
+    {
+      "id": "c011_p0106",
+      "en": "When they were out of sight, Hot Pie began to whoop, but Yoren looked angrier than ever. “Fool! You think he’s done with us? Next time he won’t prance up and hand me no damn ribbon. Get the rest out o’ them baths, we need to be moving. Ride all night, maybe we can stay ahead o’ them for a bit.” He scooped up the shortsword the officer had dropped. “Who wants this?”",
+      "vi": "Khi bọn chúng đã khuất dạng, Bánh Nướng bắt đầu hò reo sung sướng, nhưng mặt Yoren lại càng tỏ ra giận dữ hơn bao giờ hết. \"Đồ ngu! Ngươi nghĩ hắn đã tha cho chúng ta chắc? Lần tới thì hắn sẽ không thèm đến đây để chơi trò thân thiện đâu. Lôi những đứa còn lại ra khỏi đống bồn tắm đó mau, chúng ta phải xuất phát thôi. Cứ phi ngựa suốt đêm, may ra chúng ta mới có thể giữ khoảng cách với bọn chúng được một thời gian.\" Hắn cúi xuống nhặt thanh đoản kiếm mà tên sĩ quan vừa làm rơi. \"Đứa nào muốn cái này?\""
+    },
+    {
+      "id": "c011_p0107",
+      "en": "“Me!” Hot Pie yelled.",
+      "vi": "\"Con ạ!\" Bánh Nướng la lên."
+    },
+    {
+      "id": "c011_p0108",
+      "en": "“Don’t be using it on Arry.” He handed the boy the sword, hilt first, and walked over to Arya, but it was the Bull he spoke to. “Queen wants you bad, boy.”",
+      "vi": "\"Đừng có mang ra mà đâm Arry đấy.\" Hắn đưa thanh kiếm cho thằng bé, chìa phần chuôi ra trước, rồi bước đến chỗ Arya, nhưng người hắn đang muốn nói chuyện lại là Lực Sĩ. \"Hoàng hậu đang lùng bắt mày gắt gao lắm đấy, nhóc ạ.\""
+    },
+    {
+      "id": "c011_p0109",
+      "en": "Arya was lost. “Why should she want *him*?”",
+      "vi": "Arya bối rối. \"Sao mụ ta lại muốn bắt *nó*?\""
+    },
+    {
+      "id": "c011_p0110",
+      "en": "The Bull scowled at her. “Why should she want *you*? You’re nothing but a little gutter rat!”",
+      "vi": "Lực Sĩ trừng mắt nhìn nàng. \"Sao mụ ta lại muốn bắt *mày*? Mày chẳng qua chỉ là một con nhóc cống rãnh!\""
+    },
+    {
+      "id": "c011_p0111",
+      "en": "“Well, you’re nothing but a bastard boy!” Or maybe he was only *pretending* to be a bastard boy. “What’s your true name?”",
+      "vi": "\"Ừ thì, mày cũng chẳng là gì ngoài một thằng con hoang!\" Hoặc có lẽ hắn chỉ đang *giả vờ* làm một thằng con hoang. \"Tên thật của mày là gì?\""
+    },
+    {
+      "id": "c011_p0112",
+      "en": "“Gendry,” he said, like he wasn’t quite sure.",
+      "vi": "\"Gendry,\" hắn đáp, cứ như thể bản thân cũng chưa hoàn toàn chắc chắn."
+    },
+    {
+      "id": "c011_p0113",
+      "en": "“Don’t see why no one wants neither o’ you,” Yoren said, “but they can’t have you regardless. You ride them two coursers. First sight of a gold cloak, make for the Wall like a dragon’s on your tail. The rest o’ us don’t mean spit to them.”",
+      "vi": "\"Ta không hiểu sao chẳng ai thèm buông tha cho cả hai đứa chúng mày nữa,\" Yoren nói, \"nhưng dù thế nào thì chúng nó cũng không chạm tay được vào tụi mày đâu. Hai đứa bây hãy cưỡi hai con ngựa chiến đó. Hễ thấy bóng dáng của tên áo choàng vàng nào, hãy phi như bay về hướng Bức Tường cứ như có rồng đang đuổi theo sau đít ấy. Bọn ta số lượng đông đảo thế này chẳng có nghĩa lý gì với chúng nó đâu.\""
+    },
+    {
+      "id": "c011_p0114",
+      "en": "“Except for you,” Arya pointed out. “That man said he’d take your head too.”",
+      "vi": "\"Trừ ông ra nhé,\" Arya chỉ rõ. \"Tên đó nói hắn sẽ lấy cả đầu ông nữa mà.\""
+    },
+    {
+      "id": "c011_p0115",
+      "en": "“Well, as to that,” Yoren said, “if he can get it off my shoulders, he’s welcome to it.”",
+      "vi": "\"Ừ thì, nói về chuyện đó,\" Yoren đáp, \"nếu hắn có bản lĩnh lấy nó khỏi cổ ta, thì ta sẵn sàng dâng không cho hắn.\""
+    }
+  ]
+}

@@ -1,0 +1,1039 @@
+{
+  "chapter_id": "chapter_029",
+  "source_file": "dummy_split_029.html",
+  "title_en": "JON",
+  "title_vi": "Jon",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c029_p0001",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c029_p0002",
+      "en": "A blowing rain lashed at Jon’s face as he spurred his horse across the swollen stream. Beside him, Lord Commander Mormont gave the hood of his cloak a tug, muttering curses on the weather. His raven sat on his shoulder, feathers ruffled, as soaked and grumpy as the Old Bear himself. A gust of wind sent wet leaves flapping round them like a flock of dead birds. *The haunted forest,* Jon thought ruefully. *The drowned forest, more like it.*",
+      "vi": "Cơn mưa tầm tã quất thẳng vào mặt Jon khi cậu thúc ngựa băng qua con suối đang dâng cao. Bên cạnh cậu, Tổng Chỉ Huy Mormont kéo chiếc mũ trùm áo choàng, lầm bầm chửi rủa thời tiết. Con quạ của ông đậu trên vai, lông lá xù xì, ướt sũng và cáu kỉnh y hệt như chính Lão Gấu vậy. Một cơn gió mạnh thổi qua khiến những chiếc lá ướt át bay lượn quanh họ như một đàn chim chết. *Khu rừng ma ám,* Jon nghĩ một cách chua chát. *Đúng hơn là khu rừng chết đuối thì có.*"
+    },
+    {
+      "id": "c029_p0003",
+      "en": "He hoped Sam was holding up, back down the column. He was not a good rider even in fair weather, and six days of rain had made the ground treacherous, all soft mud and hidden rocks. When the wind blew, it drove the water right into their eyes. The Wall would be flowing off to the south, the melting ice mingling with warm rain to wash down in sheets and rivers. Pyp and Toad would be sitting near the fire in the common room, drinking cups of mulled wine before their supper. Jon envied them. His wet wool clung to him sodden and itching, his neck and shoulders ached fiercely from the weight of mail and sword, and he was sick of salt cod, salt beef, and hard cheese.",
+      "vi": "Cậu hy vọng Sam vẫn ổn khi đang ở phía sau đoàn người. Cậu ấy vốn không phải là tay cưỡi ngựa giỏi ngay cả trong thời tiết đẹp, và sáu ngày mưa liên tiếp đã khiến mặt đất trở nên nguy hiểm, toàn bùn lầy nhão nhoét và đá tảng ẩn khuất. Mỗi khi gió thổi, nó lại tạt nước thẳng vào mắt họ. Bức Tường hẳn đang chảy tràn xuống phía nam, băng tan hòa cùng mưa ấm tạo thành những dòng thác và con sông nhỏ. Pyp và Toad chắc hẳn đang ngồi gần lò sưởi trong phòng chung, nhâm nhi những chén rượu vang nóng trước bữa tối. Jon thấy ghen tị với họ. Bộ đồ len ướt sũng dính chặt vào người cậu gây ngứa ngáy, cổ và vai cậu đau nhức dữ dội vì sức nặng của áo giáp lưới và thanh kiếm, và cậu đã phát ngán món cá tuyết muối, thịt bò muối và phô mai cứng."
+    },
+    {
+      "id": "c029_p0004",
+      "en": "Up ahead a hunting horn sounded a quavering note, half drowned beneath the constant patter of the rain. “Buckwell’s horn,” the Old Bear announced. “The gods are good; Craster’s still there.” His raven gave a single flap of his big wings, croaked *“Corn,”* and ruffled his feathers up again.",
+      "vi": "Phía trước, một tiếng tù và săn bắn vang lên run rẩy, gần như bị nhấn chìm dưới tiếng mưa rơi không ngớt. “Tù và của Buckwell,” Lão Gấu thông báo. “Các vị thần thật nhân từ; Craster vẫn còn ở đó.” Con quạ của ông vỗ đôi cánh lớn một cái, kêu lên *“Ngô,”* rồi lại xù lông lên."
+    },
+    {
+      "id": "c029_p0005",
+      "en": "Jon had often heard the black brothers tell tales of Craster and his keep. Now he would see it with his own eyes. After seven empty villages, they had all come to dread finding Craster’s as dead and desolate as the rest, but it seemed they would be spared that. *Perhaps the Old Bear will finally get some answers,* he thought. *Anyway, we’ll be out of the rain.*",
+      "vi": "Jon đã nhiều lần nghe các anh em áo đen kể chuyện về Craster và thành trì của lão. Giờ thì cậu sắp được tận mắt chứng kiến. Sau bảy ngôi làng bỏ hoang, tất cả bọn họ đều lo sợ sẽ lại tìm thấy nơi ở của Craster trong cảnh chết chóc và hoang tàn như những nơi khác, nhưng có vẻ như họ sẽ không phải chịu cảnh đó. *Có lẽ Lão Gấu cuối cùng cũng sẽ có được vài câu trả lời,* cậu nghĩ. *Dù sao thì, chúng ta cũng sẽ được thoát khỏi cơn mưa này.*"
+    },
+    {
+      "id": "c029_p0006",
+      "en": "Thoren Smallwood swore that Craster was a friend to the Watch, despite his unsavory reputation. “The man’s half-mad, I won’t deny it,” he’d told the Old Bear, “but you’d be the same if you’d spent your life in this cursed wood. Even so, he’s never turned a ranger away from his fire, nor does he love Mance Rayder. He’ll give us good counsel.”",
+      "vi": "Thoren Smallwood thề rằng Craster là bạn của Đội Tuần Đêm, bất chấp tai tiếng không mấy tốt đẹp của lão. “Gã đó nửa điên nửa tỉnh, tôi không phủ nhận,” hắn đã nói với Lão Gấu, “nhưng ngài cũng sẽ như vậy nếu dành cả đời mình trong khu rừng bị nguyền rủa này. Dù sao thì, lão chưa bao giờ từ chối một kiểm lâm nào bên lò sưởi của lão, lão cũng chẳng ưa gì Mance Rayder. Lão sẽ cho chúng ta lời khuyên hữu ích.”"
+    },
+    {
+      "id": "c029_p0007",
+      "en": "*So long as he gives us a hot meal and a chance to dry our clothes, I’ll be happy.* Dywen said Craster was a kinslayer, liar, raper, and craven, and hinted that he trafficked with slavers and demons. “And worse,” the old forester would add, clacking his wooden teeth. “There’s a *cold* smell to that one, there is.”",
+      "vi": "*Chỉ cần lão cho chúng ta một bữa ăn nóng và cơ hội để làm khô quần áo, tôi đã thấy hạnh phúc rồi.* Dywen nói Craster là kẻ giết người thân, kẻ nói dối, kẻ cưỡng hiếp và là kẻ hèn nhát, đồng thời ám chỉ rằng lão buôn bán với bọn buôn nô lệ và lũ quỷ. “Và còn tệ hơn thế,” gã kiểm lâm già nói thêm, tiếng răng gỗ va vào nhau lạch cạch. “Có một mùi *lạnh lẽo* tỏa ra từ gã đó, thật đấy.”"
+    },
+    {
+      "id": "c029_p0008",
+      "en": "“Jon,” Lord Mormont commanded, “ride back along the column and spread the word. And remind the officers that I want no trouble about Craster’s wives. The men are to mind their hands and speak to these women as little as need be.”",
+      "vi": "“Jon,” Tổng Chỉ Huy Mormont ra lệnh, “hãy cưỡi ngựa ngược lại dọc theo đoàn người và truyền tin. Và nhắc nhở các sĩ quan rằng ta không muốn có bất kỳ rắc rối nào liên quan đến những người vợ của Craster. Đám lính phải biết giữ mình và hạn chế nói chuyện với những người phụ nữ đó càng ít càng tốt.”"
+    },
+    {
+      "id": "c029_p0009",
+      "en": "“Aye, my lord.” Jon turned his horse back the way they’d come. It was pleasant to have the rain out of his face, if only for a little while. Everyone he passed seemed to be weeping. The march was strung out through half a mile of woods.",
+      "vi": "“Rõ, thưa ngài.” Jon quay ngựa trở lại con đường họ vừa đi qua. Thật dễ chịu khi không còn bị mưa tạt vào mặt, dù chỉ trong chốc lát. Mọi người mà cậu đi ngang qua trông đều như đang khóc. Đoàn quân kéo dài suốt nửa dặm đường xuyên qua rừng."
+    },
+    {
+      "id": "c029_p0010",
+      "en": "In the midst of the baggage train, Jon passed Samwell Tarly, slumped in his saddle under a wide floppy hat. He was riding one dray horse and leading the others. The drumming of the rain against the hoods of their cages had the ravens squawking and fluttering. “You put a fox in with them?” Jon called out.",
+      "vi": "Ở giữa đoàn xe chở hành lý, Jon đi ngang qua Samwell Tarly, đang gục đầu trên yên ngựa dưới chiếc mũ rộng vành. Cậu ấy đang cưỡi một con ngựa kéo và dắt theo những con khác. Tiếng mưa gõ vào nóc những chiếc lồng khiến lũ quạ kêu quang quác và đập cánh loạn xạ. “Anh nhốt một con cáo vào cùng với chúng à?” Jon gọi lớn."
+    },
+    {
+      "id": "c029_p0011",
+      "en": "Water ran off the brim of Sam’s hat as he lifted his head. “Oh, hullo, Jon. No, they just hate the rain, the same as us.”",
+      "vi": "Nước chảy ròng ròng từ vành mũ của Sam khi cậu ngẩng đầu lên. “Ồ, chào Jon. Không, chúng chỉ ghét mưa thôi, cũng giống như chúng ta vậy.”"
+    },
+    {
+      "id": "c029_p0012",
+      "en": "“How are you faring, Sam?”",
+      "vi": "“Anh thấy thế nào, Sam?”"
+    },
+    {
+      "id": "c029_p0013",
+      "en": "“Wetly.” The fat boy managed a smile. “Nothing has killed me yet, though.”",
+      "vi": "“Ướt như chuột lột.” Chàng trai béo mập cố nở một nụ cười. “Nhưng chưa có gì giết chết tôi cả.”"
+    },
+    {
+      "id": "c029_p0014",
+      "en": "“Good. Craster’s Keep is just ahead. If the gods are good, he’ll let us sleep by his fire.”",
+      "vi": "“Tốt lắm. Thành trì của Craster ở ngay phía trước thôi. Nếu các vị thần nhân từ, lão sẽ để chúng ta ngủ bên lò sưởi của lão.”"
+    },
+    {
+      "id": "c029_p0015",
+      "en": "Sam looked dubious. “Dolorous Edd says Craster’s a terrible savage. He marries his daughters and obeys no laws but those he makes himself. And Dywen told Grenn he’s got black blood in his veins. His mother was a wildling woman who lay with a ranger, so he’s a bas . . .” Suddenly he realized what he was about to say.",
+      "vi": "Sam tỏ vẻ nghi ngờ. “Dolorous Edd nói Craster là một kẻ man di tàn bạo. Lão cưới chính con gái mình và không tuân theo bất kỳ luật lệ nào ngoài những luật lệ do chính lão đặt ra. Và Dywen nói với Grenn rằng trong huyết quản lão có dòng máu đen. Mẹ lão là một phụ nữ Man Tộc đã nằm cùng một kiểm lâm, nên lão là một đứa con ho...” Đột nhiên cậu nhận ra mình sắp nói gì."
+    },
+    {
+      "id": "c029_p0016",
+      "en": "“A bastard,” Jon said with a laugh. “You can say it, Sam. I’ve heard the word before.” He put the spurs to his surefooted little garron. “I need to hunt down Ser Ottyn. Be careful around Craster’s women.” As if Samwell Tarly needed warning on that score. “We’ll talk later, after we’ve made camp.”",
+      "vi": "“Một đứa con hoang,” Jon cười nói. “Anh có thể nói ra mà, Sam. Tôi đã nghe từ đó nhiều rồi.” Cậu thúc ngựa vào con ngựa nhỏ vững chãi của mình. “Tôi cần phải tìm Ser Ottyn. Hãy cẩn thận với những người phụ nữ của Craster.” Như thể Samwell Tarly cần lời cảnh báo về điều đó vậy. “Chúng ta sẽ nói chuyện sau, khi đã dựng trại xong.”"
+    },
+    {
+      "id": "c029_p0017",
+      "en": "Jon carried the word back to Ser Ottyn Wythers, plodding along with the rear guard. A small prune-faced man of an age with Mormont, Ser Ottyn always looked tired, even at Castle Black, and the rain had beaten him down unmercifully. “Welcome tidings,” he said. “This wet has soaked my bones, and even my saddle sores complain of saddle sores.”",
+      "vi": "Jon mang tin tức quay lại cho Ser Ottyn Wythers, người đang lê bước cùng đội hậu quân. Là một người đàn ông mặt nhăn nheo cùng tuổi với Mormont, Ser Ottyn lúc nào cũng trông mệt mỏi, ngay cả khi ở Lâu đài Đen, và cơn mưa đã quật ngã ông một cách không thương tiếc. “Tin tốt lành,” ông nói. “Cái sự ẩm ướt này đã ngấm vào tận xương tủy ta, và ngay cả những vết loét trên yên ngựa cũng đang kêu gào đây này.”"
+    },
+    {
+      "id": "c029_p0018",
+      "en": "On his way back, Jon swung wide of the column’s line of march and took a shorter path through the thick of the wood. The sounds of man and horse diminished, swallowed up by the wet green wild, and soon enough he could hear only the steady wash of rain against leaf and tree and rock. It was midafternoon, yet the forest seemed as dark as dusk. Jon wove a path between rocks and puddles, past great oaks, grey-green sentinels, and black-barked ironwoods. In places the branches wove a canopy overhead and he was given a moment’s respite from the drumming of the rain against his head. As he rode past a lightning-blasted chestnut tree overgrown with wild white roses, he heard something rustling in the underbrush. *“Ghost,”* he called out. “Ghost, to me.”",
+      "vi": "Trên đường quay lại, Jon đi vòng ra xa đoàn quân và chọn một con đường tắt xuyên qua khu rừng rậm rạp. Những âm thanh của người và ngựa nhỏ dần, bị nuốt chửng bởi vùng hoang dã xanh mướt ướt át, và chẳng bao lâu sau cậu chỉ còn nghe thấy tiếng mưa rơi đều đặn trên lá, cây và đá. Mới chỉ giữa buổi chiều, nhưng khu rừng trông đã tối tăm như lúc chạng vạng. Jon len lỏi giữa những tảng đá và vũng nước, đi qua những cây sồi lớn, những cây lính gác xám xanh và những cây gỗ sắt vỏ đen. Ở một vài nơi, những tán cây đan xen phía trên đầu giúp cậu có một khoảnh khắc nghỉ ngơi khỏi tiếng mưa gõ vào đầu. Khi cưỡi ngựa qua một cây dẻ bị sét đánh, mọc đầy hoa hồng trắng dại, cậu nghe thấy tiếng sột soạt trong bụi rậm. *“Ghost,”* cậu gọi. “Ghost, lại đây với ta.”"
+    },
+    {
+      "id": "c029_p0019",
+      "en": "But it was Dywen who emerged from the greenery, forking a shaggy grey garron with Grenn ahorse beside him. The Old Bear had deployed outriders to either side of the main column, to screen their march and warn of the approach of any enemies, and even there he took no chances, sending the men out in pairs.",
+      "vi": "Nhưng người xuất hiện từ đám cây cối lại là Dywen, đang cưỡi một con ngựa xám lông xù, bên cạnh là Grenn cũng đang cưỡi ngựa. Lão Gấu đã bố trí những người lính trinh sát ở hai bên đoàn quân chính để bảo vệ cuộc hành quân và cảnh báo sự tiếp cận của bất kỳ kẻ thù nào, và ngay cả ở đó, ông cũng không hề chủ quan, luôn cử người đi theo cặp."
+    },
+    {
+      "id": "c029_p0020",
+      "en": "“Ah, it’s you, Lord Snow.” Dywen smiled an oaken smile; his teeth were carved of wood, and fit badly. “Thought me and the boy had us one o’ them Others to deal with. Lose your wolf?”",
+      "vi": "“À, là ngài, Lãnh chúa Snow.” Dywen nở một nụ cười cứng đờ; hàm răng của lão được tạc bằng gỗ và không khớp lắm. “Tôi cứ tưởng tôi và cậu nhóc này phải đối mặt với một trong những Bóng Trắng đó chứ. Mất dấu con sói của ngài rồi à?”"
+    },
+    {
+      "id": "c029_p0021",
+      "en": "“He’s off hunting.” Ghost did not like to travel with the column, but he would not be far. When they made camp for the night, he’d find his way to Jon at the Lord Commander’s tent.",
+      "vi": "“Nó đi săn rồi.” Ghost không thích đi cùng đoàn quân, nhưng nó cũng không ở quá xa đâu. Khi họ dựng trại qua đêm, nó sẽ tự tìm đường đến chỗ ta tại lều của Tổng Chỉ Huy."
+    },
+    {
+      "id": "c029_p0022",
+      "en": "“Fishing, I’d call it, in this wet,” Dywen said.",
+      "vi": "“Tôi thì gọi đó là đi câu cá trong cái thời tiết ẩm ướt này,” Dywen nói."
+    },
+    {
+      "id": "c029_p0023",
+      "en": "“My mother always said rain was good for growing crops,” Grenn put in hopefully.",
+      "vi": "“Mẹ tôi luôn bảo mưa tốt cho mùa màng,” Grenn hy vọng nói."
+    },
+    {
+      "id": "c029_p0024",
+      "en": "“Aye, a good crop of mildew,” Dywen said. “The best thing about a rain like this, it saves a man from taking baths.” He made a clacking sound on his wooden teeth.",
+      "vi": "“Phải, một mùa màng bội thu nấm mốc,” Dywen đáp. “Điều tuyệt nhất của trận mưa thế này là nó giúp người ta khỏi phải tắm rửa.” Lão tặc lưỡi tạo ra tiếng lạch cạch trên hàm răng gỗ."
+    },
+    {
+      "id": "c029_p0025",
+      "en": "“Buckwell’s found Craster,” Jon told them.",
+      "vi": "“Buckwell đã tìm thấy Craster,” Jon nói với họ."
+    },
+    {
+      "id": "c029_p0026",
+      "en": "“Had he lost him?” Dywen chuckled. “See that you young bucks don’t go nosing about Craster’s wives, you hear?”",
+      "vi": "“Ông ta có làm mất dấu lão không?” Dywen cười khúc khích. “Liệu mà giữ cái mũi của các cậu lại, đừng có tò mò về mấy bà vợ của Craster đấy, nghe chưa?”"
+    },
+    {
+      "id": "c029_p0027",
+      "en": "Jon smiled. “Want them all for yourself, Dywen?”",
+      "vi": "Jon mỉm cười. “Ông muốn giữ hết cho riêng mình à, Dywen?”"
+    },
+    {
+      "id": "c029_p0028",
+      "en": "Dywen clacked his teeth some more. “Might be I do. Craster’s got ten fingers and one cock, so he don’t count but to eleven. He’d never miss a couple.”",
+      "vi": "Dywen lại tặc lưỡi. “Biết đâu đấy. Craster có mười ngón tay và một cái của quý, nên lão chỉ đếm đến mười một là hết. Lão sẽ chẳng bao giờ nhận ra nếu mất đi một vài người đâu.”"
+    },
+    {
+      "id": "c029_p0029",
+      "en": "“How many wives does he have, truly?” Grenn asked.",
+      "vi": "“Lão có bao nhiêu người vợ, thực sự ấy?” Grenn hỏi."
+    },
+    {
+      "id": "c029_p0030",
+      "en": "“More’n you ever will, brother. Well, it’s not so hard when you breed your own. There’s your beast, Snow.”",
+      "vi": "“Nhiều hơn số cậu sẽ có đấy, người anh em. Chà, cũng chẳng khó gì khi cậu tự nhân giống lấy. Con thú của cậu kia kìa, Snow.”"
+    },
+    {
+      "id": "c029_p0031",
+      "en": "Ghost was trotting along beside Jon’s horse with tail held high, his white fur ruffed up thick against the rain. He moved so silently Jon could not have said just when he appeared. Grenn’s mount shied at the scent of him; even now, after more than a year, the horses were uneasy in the presence of the direwolf. “With me, Ghost.” Jon spurred off to Craster’s Keep.",
+      "vi": "Ghost đang chạy lon ton bên cạnh ngựa của Jon với cái đuôi dựng cao, bộ lông trắng xù lên dày đặc để chống lại cơn mưa. Nó di chuyển lặng lẽ đến mức Jon không thể biết chính xác nó xuất hiện từ lúc nào. Con ngựa của Grenn giật mình vì đánh hơi thấy nó; ngay cả bây giờ, sau hơn một năm, lũ ngựa vẫn không thoải mái khi có mặt con Sói Tuyết. “Đi với ta, Ghost.” Jon thúc ngựa hướng về phía thành trì của Craster."
+    },
+    {
+      "id": "c029_p0032",
+      "en": "He had never thought to find a stone castle on the far side of the Wall, but he *had* pictured some sort of motte-and-bailey with a wooden palisade and a timber tower keep. What they found instead was a midden heap, a pigsty, an empty sheepfold, and a windowless daub-and-wattle hall scarce worthy of the name. It was long and low, chinked together from logs and roofed with sod. The compound stood atop a rise too modest to name a hill, surrounded by an earthen dike. Brown rivulets flowed down the slope where the rain had eaten gaping holes in the defenses, to join a rushing brook that curved around to the north, its thick waters turned into a murky torrent by the rains.",
+      "vi": "Cậu chưa bao giờ nghĩ sẽ tìm thấy một lâu đài đá ở phía bên kia Bức Tường, nhưng cậu *đã* hình dung ra một kiểu thành trì có hào bao quanh với hàng rào gỗ và tháp canh bằng gỗ. Thay vào đó, những gì họ tìm thấy lại là một đống rác, một chuồng lợn, một ràn cừu trống không và một gian sảnh vách đất không cửa sổ chẳng xứng với cái tên lâu đài. Nó dài và thấp, được ghép lại từ những khúc gỗ và lợp bằng cỏ. Khu nhà nằm trên một gò đất quá nhỏ để gọi là đồi, bao quanh bởi một con đê đất. Những dòng nước nâu chảy xuống sườn dốc nơi mưa đã khoét những lỗ hổng lớn trên hệ thống phòng thủ, rồi hòa vào một con suối chảy xiết uốn quanh về phía bắc, dòng nước đặc quánh của nó đã biến thành một dòng thác đục ngầu vì mưa."
+    },
+    {
+      "id": "c029_p0033",
+      "en": "On the southwest, he found an open gate flanked by a pair of animal skulls on high poles: a bear to one side, a ram to the other. Bits of flesh still clung to the bear skull, Jon noted as he joined the line riding past. Within, Jarmen Buckwell’s scouts and men from Thoren Smallwood’s van were setting up horse lines and struggling to raise tents. A host of piglets rooted about three huge sows in the sty. Nearby, a small girl pulled carrots from a garden, naked in the rain, while two women tied a pig for slaughter. The animal’s squeals were high and horrible, almost human in their distress. Chett’s hounds barked wildly in answer, snarling and snapping despite his curses, with a pair of Craster’s dogs barking back. When they saw Ghost, some of the dogs broke off and ran, while others began to bay and growl. The direwolf ignored them, as did Jon.",
+      "vi": "Ở phía tây nam, cậu tìm thấy một cổng mở được canh giữ bởi hai hộp sọ động vật trên những cây cột cao: một con gấu ở một bên, một con cừu ở bên kia. Jon nhận thấy những mẩu thịt vẫn còn bám trên hộp sọ con gấu khi cậu nhập vào hàng người đang cưỡi ngựa đi qua. Bên trong, những người trinh sát của Jarmen Buckwell và quân của Thoren Smallwood đang dựng hàng rào ngựa và chật vật dựng lều. Một đàn lợn con đang ủi đất quanh ba con lợn nái khổng lồ trong chuồng. Gần đó, một cô bé đang nhổ cà rốt từ vườn, trần truồng dưới mưa, trong khi hai người phụ nữ đang trói một con lợn để giết thịt. Tiếng kêu của con vật cao vút và kinh hoàng, nghe gần như tiếng người trong cơn đau đớn. Những con chó săn của Chett sủa dữ dội đáp lại, gầm gừ và nhe nanh bất chấp những lời nguyền rủa của lão, cùng với một cặp chó của Craster sủa lại. Khi thấy Ghost, vài con chó bỏ chạy, trong khi những con khác bắt đầu hú và gầm gừ. Con Sói Tuyết phớt lờ chúng, và Jon cũng vậy."
+    },
+    {
+      "id": "c029_p0034",
+      "en": "*Well, thirty of us will be warm and dry,* Jon thought once he’d gotten a good look at the hall. *Perhaps as many as fifty.* The place was much too small to sleep two hundred men, so most would need to remain outside. And where to put them? The rain had turned half the compound yard to ankle-deep puddles and the rest to sucking mud. Another dismal night was in prospect.",
+      "vi": "*Chà, ba mươi người chúng ta sẽ được ấm áp và khô ráo,* Jon nghĩ sau khi đã nhìn kỹ gian sảnh. *Có lẽ lên đến năm mươi người.* Nơi này quá nhỏ để chứa hai trăm người ngủ, vì vậy hầu hết sẽ phải ở ngoài trời. Và đặt họ ở đâu đây? Cơn mưa đã biến một nửa sân khu nhà thành những vũng nước ngập đến mắt cá chân và phần còn lại thành bùn lầy nhão nhoét. Một đêm ảm đạm nữa lại đang chờ đợi phía trước."
+    },
+    {
+      "id": "c029_p0035",
+      "en": "The Lord Commander had entrusted his mount to Dolorous Edd. He was cleaning mud out of the horse’s hooves as Jon dismounted. “Lord Mormont’s in the hall,” he announced. “He said for you to join him. Best leave the wolf outside, he looks hungry enough to eat one of Craster’s children. Well, truth be told, *I’m* hungry enough to eat one of Craster’s children, so long as he was served hot. Go on, I’ll see to your horse. If it’s warm and dry inside, don’t tell me, I wasn’t asked in.” He flicked a glob of wet mud out from under a horseshoe. “Does this mud look like shit to you? Could it be that this whole hill is made of Craster’s shit?”",
+      "vi": "Tổng Chỉ Huy đã giao ngựa của mình cho Dolorous Edd. Hắn đang làm sạch bùn khỏi móng ngựa khi Jon xuống ngựa. “Lãnh chúa Mormont đang ở trong sảnh,” hắn thông báo. “Ngài bảo cậu vào gặp ngài ấy. Tốt nhất là để con sói ở ngoài, nó trông đủ đói để ăn thịt một trong những đứa con của Craster đấy. Chà, nói thật lòng thì *tôi* cũng đủ đói để ăn thịt một đứa con của Craster, miễn là nó được phục vụ khi còn nóng. Đi đi, tôi sẽ lo cho con ngựa của cậu. Nếu bên trong ấm áp và khô ráo, đừng nói với tôi, tôi không được mời vào.” Hắn hất một cục bùn ướt ra khỏi móng ngựa. “Cục bùn này trông có giống phân không nhỉ? Liệu có phải cả cái đồi này được làm từ phân của Craster không?”"
+    },
+    {
+      "id": "c029_p0036",
+      "en": "Jon smiled. “Well, I hear he’s been here a long time.”",
+      "vi": "Jon mỉm cười. “Chà, tôi nghe nói lão đã ở đây rất lâu rồi.”"
+    },
+    {
+      "id": "c029_p0037",
+      "en": "“You cheer me not. Go see the Old Bear.”",
+      "vi": "“Cậu chẳng làm tôi vui lên chút nào. Đi gặp Lão Gấu đi.”"
+    },
+    {
+      "id": "c029_p0038",
+      "en": "“Ghost, stay,” he commanded. The door to Craster’s Keep was made of two flaps of deerhide. Jon shoved between them, stooping to pass under the low lintel. Two dozen of the chief rangers had preceded him, and were standing around the firepit in the center of the dirt floor while puddles collected about their boots. The hall stank of soot, dung, and wet dog. The air was heavy with smoke, yet somehow still damp. Rain leaked through the smoke hole in the roof. It was all a single room, with a sleeping loft above reached by a pair of splintery ladders.",
+      "vi": "“Ghost, ở lại,” cậu ra lệnh. Cửa vào thành trì của Craster được làm bằng hai tấm da hươu. Jon lách qua giữa chúng, cúi người để đi dưới khung cửa thấp. Hai mươi bốn người lính trinh sát chủ chốt đã vào trước cậu, và đang đứng quanh hố lửa ở giữa sàn đất trong khi những vũng nước đọng lại quanh ủng của họ. Gian sảnh nồng nặc mùi bồ hóng, phân và chó ướt. Không khí đặc quánh khói, nhưng bằng cách nào đó vẫn ẩm ướt. Mưa rò rỉ qua lỗ thông khói trên mái nhà. Tất cả chỉ là một căn phòng duy nhất, với một gác xép ngủ phía trên được dẫn lên bởi một cặp thang gỗ đầy dằm."
+    },
+    {
+      "id": "c029_p0039",
+      "en": "Jon remembered how he’d felt the day they had left the Wall: nervous as a maiden, but eager to glimpse the mysteries and wonders beyond each new horizon. *Well, here’s one of the wonders,* he told himself, gazing about the squalid, foul-smelling hall. The acrid smoke was making his eyes water. *A pity that Pyp and Toad can’t see all they’re missing.*",
+      "vi": "Jon nhớ lại cảm giác của mình vào ngày họ rời Bức Tường: lo lắng như một thiếu nữ, nhưng khao khát được thoáng thấy những bí ẩn và kỳ quan phía sau mỗi chân trời mới. *Chà, đây là một trong những kỳ quan đó,* cậu tự nhủ, nhìn quanh gian sảnh bẩn thỉu, hôi hám. Làn khói cay nồng khiến mắt cậu chảy nước. *Tiếc là Pyp và Toad không thể thấy tất cả những gì họ đang bỏ lỡ.*"
+    },
+    {
+      "id": "c029_p0040",
+      "en": "Craster sat above the fire, the only man to enjoy his own chair. Even Lord Commander Mormont must seat himself on the common bench, with his raven muttering on his shoulder. Jarman Buckwell stood behind, dripping from patched mail and shiny wet leather, beside Thoren Smallwood in the late Ser Jaremy’s heavy breastplate and sable-trimmed cloak.",
+      "vi": "Craster ngồi phía trên đống lửa, người duy nhất được hưởng cái ghế của riêng mình. Ngay cả Tổng Chỉ Huy Mormont cũng phải ngồi trên băng ghế chung, với con quạ đang lầm bầm trên vai. Jarman Buckwell đứng phía sau, nước nhỏ giọt từ bộ giáp xích chắp vá và lớp da ướt sũng, bên cạnh Thoren Smallwood đang mặc bộ giáp ngực nặng nề và chiếc áo choàng viền lông chồn của Hiệp sĩ Jaremy quá cố."
+    },
+    {
+      "id": "c029_p0041",
+      "en": "Craster’s sheepskin jerkin and cloak of sewn skins made a shabby contrast, but around one thick wrist was a heavy ring that had the glint of gold. He looked to be a powerful man, though well into the winter of his days now, his mane of hair grey going to white. A flat nose and a drooping mouth gave him a cruel look, and one of his ears was missing. *So this is a wildling.* Jon remembered Old Nan’s tales of the savage folk who drank blood from human skulls. Craster seemed to be drinking a thin yellow beer from a chipped stone cup. Perhaps he had not heard the stories.",
+      "vi": "Chiếc áo da cừu và tấm áo choàng may bằng da thú của Craster trông có vẻ luộm thuộm, nhưng quanh cổ tay dày cộp của hắn lại đeo một chiếc nhẫn nặng trĩu ánh lên sắc vàng. Trông hắn có vẻ là một kẻ cường tráng, dù đã bước vào những năm tháng xế chiều của cuộc đời, mái tóc bờm xờm đã ngả sang màu trắng bạc. Chiếc mũi tẹt và đôi môi xệ xuống mang lại cho hắn vẻ mặt tàn nhẫn, và hắn bị mất một bên tai. *Thì ra đây là một kẻ Man Tộc.* Jon nhớ lại những câu chuyện của Nan Già về những con người dã man uống máu từ sọ người. Craster có vẻ đang uống một loại bia vàng nhạt từ một chiếc cốc đá mẻ. Có lẽ hắn chưa từng nghe qua những câu chuyện đó."
+    },
+    {
+      "id": "c029_p0042",
+      "en": "“I’ve not seen Benjen Stark for three years,” he was telling Mormont. “And if truth be told, I never once missed him.” A half-dozen black puppies and the odd pig or two skulked among the benches, while women in ragged deerskins passed horns of beer, stirred the fire, and chopped carrots and onions into a kettle.",
+      "vi": "“Ta đã không gặp Benjen Stark ba năm nay rồi,” hắn đang nói với Mormont. “Và nếu nói thật lòng, chưa có lúc nào ta nhớ lấy hắn ta dù chỉ một lần.” Nửa tá chó con lông đen và vài con lợn kỳ lạ lảng vảng giữa những chiếc băng ghế, trong khi những người phụ nữ mặc áo da hươu rách rưới chuyền tay nhau những sừng bia, khuấy đống lửa, và thái cà rốt cùng hành tây vào một cái vạc."
+    },
+    {
+      "id": "c029_p0043",
+      "en": "“He ought to have passed here last year,” said Thoren Smallwood. A dog came sniffing round his leg. He kicked it and sent it off yipping.",
+      "vi": "“Lẽ ra hắn phải đi qua đây vào năm ngoái,” Thoren Smallwood nói. Một con chó đến ngửi ngửi quanh chân ông. Ông liền đá nó một cái và đuổi nó đi trong tiếng kêu ẳng ẳng."
+    },
+    {
+      "id": "c029_p0044",
+      "en": "Lord Mormont said, “Ben was searching for Ser Waymar Royce, who’d vanished with Gared and young Will.”",
+      "vi": "Lãnh chúa Mormont nói, “Ben đang tìm kiếm Hiệp sĩ Waymar Royce, kẻ đã biến mất cùng Gared và cậu thiếu niên Will.”"
+    },
+    {
+      "id": "c029_p0045",
+      "en": "“Aye, those three I recall. The lordling no older than one of these pups. Too proud to sleep under my roof, him in his sable cloak and black steel. My wives give him big cow eyes all the same.” He turned his squint on the nearest of the women. “Gared says they were chasing raiders. I told him, with a commander that green, best not catch ’em. Gared wasn’t half-bad, for a crow. Had less ears than me, that one. The ’bite took ’em, same as mine.” Craster laughed. “Now I hear he got no head neither. The ‘bite do that too?”",
+      "vi": "“Phải, ba kẻ đó thì ta nhớ. Thằng ranh con quý tộc chẳng lớn hơn một trong mấy con chó con này là bao. Quá kiêu ngạo để ngủ dưới mái nhà của ta, hắn ta trong bộ áo choàng lông chồn và giáp thép đen. Mấy người vợ của ta vẫn cứ nhìn hắn với đôi mắt thèm thuồng đấy thôi.” Hắn đảo cặp mắt lé sang người phụ nữ gần nhất. “Gared nói bọn chúng đang truy đuổi những kẻ cướp bóc. Ta đã bảo hắn, với một vị chỉ huy non tay cỡ đó, tốt nhất là đừng bắt chúng. Gared cũng chẳng tệ lắm, đối với một con quạ. Ít tai hơn cả ta, gã đó. Băng giá đã cướp mất chúng, giống như của ta vậy.” Craster cười lớn. “Giờ ta nghe nói hắn cũng chẳng còn cả đầu nữa rồi. Băng giá cũng làm thế à?”"
+    },
+    {
+      "id": "c029_p0046",
+      "en": "Jon remembered a spray of red blood on white snow, and the way Theon Greyjoy had kicked the dead man’s head. *The man was a deserter.* On the way back to Winterfell, Jon and Robb had raced, and found six direwolf pups in the snow. A thousand years ago.",
+      "vi": "Jon nhớ lại vệt máu đỏ trên tuyết trắng, và cách Theon Greyjoy đá vào cái đầu của kẻ đã chết. *Gã đó là một kẻ đào ngũ.* Trên đường trở về Winterfell, Jon và Robb đã thi chạy, và tìm thấy sáu con sói tuyết con trong tuyết. Từ một ngàn năm trước."
+    },
+    {
+      "id": "c029_p0047",
+      "en": "“When Ser Waymar left you, where was he bound?”",
+      "vi": "“Khi Hiệp sĩ Waymar rời khỏi chỗ ông, ngài ấy hướng về đâu?”"
+    },
+    {
+      "id": "c029_p0048",
+      "en": "Craster gave a shrug. “Happens I have better things to do than tend to the comings and goings of crows.” He drank a pull of beer and set the cup aside. “Had no good southron wine up here for a bear’s night. I could use me some wine, and a new axe. Mine’s lost its bite, can’t have that, I got me women to protect.” He gazed around at his scurrying wives.",
+      "vi": "Craster nhún vai. “Tình cờ là ta có nhiều việc quan trọng hơn để làm ngoài việc quan tâm đến chuyện đi lại của lũ quạ.” Hắn uống một ngụm bia rồi đặt chiếc cốc sang một bên. “Ở đây chẳng có lấy một giọt rượu ngon phương Nam nào cho một đêm mùa đông khắc nghiệt. Ta rất cần chút rượu, và một cái rìu mới. Cái của ta đã cùn mất rồi, không thể để thế được, ta còn phải bảo vệ những người vợ của mình.” Hắn đảo mắt nhìn quanh những người vợ đang thoăn thoắt chạy quanh."
+    },
+    {
+      "id": "c029_p0049",
+      "en": "“You are few here, and isolated,” Mormont said. “If you like, I’ll detail some men to escort you south to the Wall.”",
+      "vi": "“Các người ở đây thưa thớt và bị cô lập,” Mormont nói. “Nếu ông muốn, ta sẽ cắt cử vài người hộ tống ông về phía nam tới Bức Tường.”"
+    },
+    {
+      "id": "c029_p0050",
+      "en": "The raven seemed to like the notion. *“Wall,”* it screamed, spreading black wings like a high collar behind Mormont’s head.",
+      "vi": "Con quạ có vẻ thích ý kiến đó. *“Bức Tường,”* nó hét lên, xòe đôi cánh đen giống như chiếc cổ áo cao phía sau đầu Mormont."
+    },
+    {
+      "id": "c029_p0051",
+      "en": "Their host gave a nasty smile, showing a mouthful of broken brown teeth. “And what would we do there, serve you at supper? We’re free folk here. Craster serves no man.”",
+      "vi": "Chủ nhân của họ nở một nụ cười khó coi, để lộ hàm răng sứt mẻ màu nâu. “Và chúng ta sẽ làm gì ở đó, hầu hạ các người ăn tối phỏng? Chúng ta là người tự do ở đây. Craster không phục vụ bất kỳ ai.”"
+    },
+    {
+      "id": "c029_p0052",
+      "en": "“These are bad times to dwell alone in the wild. The cold winds are rising.”",
+      "vi": "“Đây là những thời điểm tồi tệ để sống đơn độc nơi hoang dã. Những cơn gió lạnh đang nổi lên.”"
+    },
+    {
+      "id": "c029_p0053",
+      "en": "“Let them rise. My roots are sunk deep.” Craster grabbed a passing woman by the wrist. “Tell him, wife. Tell the Lord Crow how well content we are.”",
+      "vi": "“Cứ để chúng nổi lên. Rễ của ta đã cắm sâu rồi.” Craster chộp lấy cổ tay một người phụ nữ đi ngang qua. “Nói cho ông ta biết đi, vợ ta. Hãy nói cho Lãnh chúa Quạ biết chúng ta mãn nguyện đến nhường nào.”"
+    },
+    {
+      "id": "c029_p0054",
+      "en": "The woman licked at thin lips. “This is our place. Craster keeps us safe. Better to die free than live a slave.”",
+      "vi": "Người phụ nữ liếm đôi môi mỏng. “Đây là nhà của chúng ta. Craster bảo vệ chúng ta bình an. Thà chết tự do còn hơn sống làm nô lệ.”"
+    },
+    {
+      "id": "c029_p0055",
+      "en": "*“Slave,”* muttered the raven.",
+      "vi": "*“Nô lệ,”* con quạ lẩm bẩm."
+    },
+    {
+      "id": "c029_p0056",
+      "en": "Mormont leaned forward. “Every village we have passed has been abandoned. Yours are the first living faces we’ve seen since we left the Wall. The people are gone . . . whether dead, fled, or taken, I could not say. The animals as well. Nothing is left. And earlier, we found the bodies of two of Ben Stark’s rangers only a few leagues from the Wall. They were pale and cold, with black hands and black feet and wounds that did not bleed. Yet when we took them back to Castle Black they rose in the night and killed. One slew Ser Jaremy Rykker and the other came for me, which tells me that they remember some of what they knew when they lived, but there was no human mercy left in them.”",
+      "vi": "Mormont chồm người về phía trước. “Mỗi ngôi làng chúng ta đi qua đều đã bị bỏ hoang. Làng của ông là những gương mặt sống đầu tiên chúng ta thấy kể từ khi rời Bức Tường. Con người đã đi đâu mất... dù là chết, bỏ trốn, hay bị bắt đi, ta không thể nói được. Lũ gia súc cũng vậy. Chẳng còn lại gì cả. Và trước đó, chúng ta đã tìm thấy thi thể của hai người lính trinh sát của Ben Stark chỉ cách Bức Tường vài dặm. Họ trắng bệch và lạnh ngắt, với đôi tay và đôi bàn chân đen sì cùng những vết thương không hề rỉ máu. Thế nhưng khi chúng ta mang họ trở lại Lâu Đài Đen, họ đã sống dậy vào ban đêm và giết chóc. Một kẻ đã sát hại Hiệp sĩ Jaremy Rykker và kẻ kia nhắm vào ta, điều đó cho ta thấy rằng họ vẫn nhớ được phần nào những gì họ biết khi còn sống, nhưng chẳng còn chút lòng trắc ẩn nào của con người sót lại trong họ nữa.”"
+    },
+    {
+      "id": "c029_p0057",
+      "en": "The woman’s mouth hung open, a wet pink cave, but Craster only gave a snort. “We’ve had no such troubles here . . . and I’ll thank you not to tell such evil tales under my roof. I’m a godly man, and the gods keep me safe. If wights come walking, I’ll know how to send them back to their graves. Though I could use me a sharp new axe.” He sent his wife scurrying with a slap on her leg and a shout of “More beer, and be quick about it.”",
+      "vi": "Miệng người phụ nữ há hốc, như một cái hang hồng ướt át, nhưng Craster chỉ hừ mũi. “Chúng ta không gặp rắc rối nào như thế ở đây cả... và ta sẽ cảm ơn nếu các người không kể những câu chuyện tà ác đó dưới mái nhà của ta. Ta là một kẻ kính sợ thần linh, và các vị thần che chở cho ta. Nếu lũ xác sống mò tới, ta sẽ biết cách tống chúng trở về mồ. Dù rằng ta rất cần một chiếc rìu mới thật bén.” Hắn đuổi người vợ đi bằng một cái tát vào chân cùng tiếng quát “Thêm bia vào, và làm cho nhanh lên.”"
+    },
+    {
+      "id": "c029_p0058",
+      "en": "“No trouble from the dead,” Jarmen Buckwell said, “but what of the living, my lord? What of your king?”",
+      "vi": "“Không gặp rắc rối từ người chết,” Jarmen Buckwell nói, “nhưng còn những người sống thì sao, thưa lãnh chúa? Còn vị vua của ông thì sao?”"
+    },
+    {
+      "id": "c029_p0059",
+      "en": "*“King!”* cried Mormont’s raven. *“King, king, king.”*",
+      "vi": "*“Vua!”* con quạ của Mormont kêu lên. *“Vua, vua, vua.”*"
+    },
+    {
+      "id": "c029_p0060",
+      "en": "“That Mance Rayder?” Craster spit into the fire. “King-beyond-the-Wall. What do free folk want with kings?” He turned his squint on Mormont. “There’s much I could tell you o’ Rayder and his doings, if I had a mind. This o’ the empty villages, that’s his work. You would have found this hall abandoned as well, if I were a man to scrape to such. He sends a rider, tells me I must leave my own keep to come grovel at his feet. I sent the man back, but kept his tongue. It’s nailed to that wall there.” He pointed. “Might be that I could tell you where to seek Mance Rayder. If I had a mind.” The brown smile again. “But we’ll have time enough for that. You’ll be wanting to sleep beneath my roof, belike, and eat me out of pigs.”",
+      "vi": "“Cái tên Mance Rayder đó á?” Craster nhổ nước bọt vào đống lửa. “Vua-Bên-Kia-Bức-Tường. Người tự do thì cần gì đến vua chúa?” Hắn đảo cặp mắt lé nhìn Mormont. “Có rất nhiều điều ta có thể kể cho ông nghe về Rayder và hành động của hắn, nếu ta có nhã ý. Vụ những ngôi làng trống hoác kia, đó là tác phẩm của hắn. Các người cũng đã thấy gian sảnh này bị bỏ hoang rồi, nếu ta là kẻ chịu cúi đầu trước những kẻ như thế. Hắn cử một sứ giả đến, bảo rằng ta phải rời khỏi thành trì của chính mình để đến quỳ lạy dưới chân hắn. Ta đã đuổi tên sứ giả đó về, nhưng giữ lại cái lưỡi của hắn. Nó đang được đóng đinh lên bức tường đằng kia kìa.” Hắn chỉ tay. “Biết đâu ta có thể cho các người biết phải tìm Mance Rayder ở đâu. Nếu ta có nhã ý.” Lại nụ cười với hàm răng nâu. “Nhưng chúng ta sẽ có đủ thời gian cho việc đó. Chắc các người đang muốn ngủ dưới mái nhà của ta, và ăn sạch lũ lợn của ta cho mà xem.”"
+    },
+    {
+      "id": "c029_p0061",
+      "en": "“A roof would be most welcome, my lord,” Mormont said. “We’ve had hard riding, and too much wet.”",
+      "vi": "“Có một mái nhà che mưa che nắng thì thật quý hóa biết bao, thưa lãnh chúa,” Mormont nói. “Chúng tôi đã phải cưỡi ngựa vất vả suốt chặng đường dài, và dầm mưa quá nhiều.”"
+    },
+    {
+      "id": "c029_p0062",
+      "en": "“Then you’ll guest here for a night. No longer, I’m not that fond o’ crows. The loft’s for me and mine, but you’ll have all the floor you like. I’ve meat and beer for twenty, no more. The rest o’ your black crows can peck after their own corn.”",
+      "vi": "“Thế thì các người sẽ trọ lại đây một đêm. Không hơn đâu, ta không ưa mấy con quạ các người đến thế đâu. Gác xép là chỗ cho ta và người nhà ta, nhưng các người cứ thoải mái nằm kín cái sàn nhà này. Ta chỉ có đủ thịt và bia cho hai mươi người, không hơn. Lũ quạ đen còn lại của các người tự đi mà nhặt hạt của chúng đi.”"
+    },
+    {
+      "id": "c029_p0063",
+      "en": "“We’ve packed in our own supplies, my lord,” said the Old Bear. “We should be pleased to share our food and wine.”",
+      "vi": "“Chúng tôi đã mang theo lương thảo của riêng mình, thưa lãnh chúa,” Lão Gấu nói. “Chúng tôi rất sẵn lòng chia sẻ thức ăn và rượu ngon.”"
+    },
+    {
+      "id": "c029_p0064",
+      "en": "Craster wiped his drooping mouth with the back of a hairy hand. “I’ll taste your wine, Lord Crow, that I will. One more thing. Any man lays a hand on my wives, he loses the hand.”",
+      "vi": "Craster dùng mu bàn tay đầy lông quệt miệng. “Ta sẽ nếm thử rượu của ngươi, Lãnh chúa Quạ, ta sẽ nếm. Còn một chuyện nữa. Đứa nào dám táy máy tay chân với vợ ta, ta sẽ cho lìa khỏi xác cái tay đó.”"
+    },
+    {
+      "id": "c029_p0065",
+      "en": "“Your roof, your rule,” said Thoren Smallwood, and Lord Mormont nodded stiffly, though he looked none too pleased.",
+      "vi": "“Mái nhà của ông, luật lệ của ông,” Thoren Smallwood nói, và Lãnh chúa Mormont cứng nhắc gật đầu, dẫu trông ông chẳng lấy làm vừa lòng cho lắm."
+    },
+    {
+      "id": "c029_p0066",
+      "en": "“That’s settled, then.” Craster grudged them a grunt. “D’ya have a man can draw a map?”",
+      "vi": "“Thế thì quyết định vậy đi.” Craster miễn cưỡng hừ một tiếng. “Đứa nào trong đám các ngươi vẽ được bản đồ không?”"
+    },
+    {
+      "id": "c029_p0067",
+      "en": "“Sam Tarly can.” Jon pushed forward. “Sam loves maps.”",
+      "vi": "“Sam Tarly vẽ được.” Jon bước lên trước. “Sam rất thích vẽ bản đồ.”"
+    },
+    {
+      "id": "c029_p0068",
+      "en": "Mormont beckoned him closer. “Send him here after he’s eaten. Have him bring quill and parchment. And find Tollett as well. Tell him to bring my axe. A guest gift for our host.”",
+      "vi": "Mormont ra hiệu cho cậu lại gần. “Bảo nó đến đây sau khi ăn xong. Dặn mang theo bút lông và giấy da. Cả Tollett nữa. Bảo anh ta mang theo cái rìu của ta. Một món quà khách quý dành cho chủ nhà.”"
+    },
+    {
+      "id": "c029_p0069",
+      "en": "“Who’s this one now?” Craster said before Jon could go. “He has the look of a Stark.”",
+      "vi": "“Thế còn thằng nhóc này là ai?” Craster hỏi trước khi Jon kịp rời đi. “Trông nó có nét mặt của nhà Stark.”"
+    },
+    {
+      "id": "c029_p0070",
+      "en": "“My steward and squire, Jon Snow.”",
+      "vi": "“Quản gia kiêm hầu cận của ta, Jon Snow.”"
+    },
+    {
+      "id": "c029_p0071",
+      "en": "“A bastard, is it?” Craster looked Jon up and down. “Man wants to bed a woman, seems like he ought to take her to wife. That’s what I do.” He shooed Jon off with a wave. “Well, run and do your service, bastard, and see that axe is good and sharp now, I’ve no use for dull steel.”",
+      "vi": "“Là một đứa con hoang à?” Craster đảo mắt đánh giá Jon từ đầu tới chân. “Đã muốn ngủ với đàn bà, thì có vẻ như phải cưới người ta làm vợ mới đúng phép. Đó là việc ta làm.” Hắn xua tay đuổi Jon đi. “Thôi, mau đi làm việc của ngươi đi, thằng con hoang, và nhớ mài cái rìu cho thật sắc bén vào, ta không có chỗ dùng cho thứ thép cùn đâu.”"
+    },
+    {
+      "id": "c029_p0072",
+      "en": "Jon Snow bowed stiffly and took his leave. Ser Ottyn Wythers was coming in as he was leaving, and they almost collided at the deerhide door. Outside, the rain seemed to have slackened. Tents had gone up all over the compound. Jon could see the tops of others under the trees.",
+      "vi": "Jon Snow cứng nhắc cúi đầu rồi cáo lui. Hiệp sĩ Ottyn Wythers đang bước vào đúng lúc cậu đi ra, và suýt nữa họ đâm sầm vào nhau ở khung cửa bằng da hươu. Bên ngoài, trời có vẻ đã ngớt mưa. Lều bạt đã được dựng lên khắp nơi trong khu vực trại. Jon có thể thấy đỉnh của những chiếc lều khác thấp thoáng dưới những tán cây."
+    },
+    {
+      "id": "c029_p0073",
+      "en": "Dolorous Edd was feeding the horses. “Give the wildling an axe, why not?” He pointed out Mormont’s weapon, a short-hafted battle-axe with gold scrollwork inlaid on the black steel blade. “He’ll give it back, I vow. Buried in the Old Bear’s skull, like as not. Why not give him *all* our axes, and our swords as well? I mislike the way they clank and rattle as we ride. We’d travel faster without them, straight to hell’s door. Does it rain in hell, I wonder? Perhaps Craster would like a nice hat instead.”",
+      "vi": "Dolorous Edd đang cho ngựa ăn. “Đưa cho tên man tộc một cái rìu, sao lại không nhỉ?” Anh ta chỉ vào vũ khí của Mormont, một chiếc rìu chiến cán ngắn có khảm hoa văn bằng vàng trên lưỡi thép đen. “Hắn sẽ trả lại nó thôi, ta thề đấy. Khéo lại cắm ngập vào sọ Lão Gấu ấy chứ. Sao không giao *tất cả* rìu của chúng ta cho hắn luôn, cả gươm nữa? Ta chẳng thích cái tiếng chúng va vào nhau lanh lảnh mỗi khi chúng ta di chuyển chút nào. Không có chúng, ta sẽ đến cửa địa ngục nhanh hơn. Không biết ở địa ngục có mưa không nhỉ? Hay là Craster thích một chiếc mũ đẹp hơn chăng.”"
+    },
+    {
+      "id": "c029_p0074",
+      "en": "Jon smiled. “He wants an axe. And wine as well.”",
+      "vi": "Jon mỉm cười. “Hắn muốn một cái rìu. Cả rượu nữa.”"
+    },
+    {
+      "id": "c029_p0075",
+      "en": "“See, the Old Bear’s clever. If we get the wildling well and truly drunk, perhaps he’ll only cut off an ear when he tries to slay us with that axe. I have two ears but only one head.”",
+      "vi": "“Thấy chưa, Lão Gấu khôn ngoan lắm. Nếu chúng ta chuốc cho tên man tộc đó thật say, có lẽ khi dùng chiếc rìu đó để tiễn chúng ta về chầu trời, hắn sẽ chỉ cắt đi một cái tai của ta thôi. Ta có tận hai cái tai nhưng chỉ có một cái đầu.”"
+    },
+    {
+      "id": "c029_p0076",
+      "en": "“Smallwood says Craster is a friend to the Watch.”",
+      "vi": "“Smallwood bảo rằng Craster là bạn của Đội Tuần Đêm.”"
+    },
+    {
+      "id": "c029_p0077",
+      "en": "“Do you know the difference between a wildling who’s a friend to the Watch and one who’s not?” asked the dour squire. “Our enemies leave our bodies for the crows and the wolves. Our friends bury us in secret graves. I wonder how long that bear’s been nailed up on that gate, and what Craster had there before we came hallooing?” Edd looked at the axe doubtfully, the rain running down his long face. “Is it dry in there?”",
+      "vi": "“Anh có biết sự khác biệt giữa một tên man tộc làm bạn với Đội Tuần Đêm và một kẻ không phải bạn là gì không?” người hầu cận ủ rũ hỏi. “Kẻ thù thì vứt xác chúng ta cho quạ và sói. Còn bạn bè sẽ chôn chúng ta trong những ngôi mộ bí mật. Ta tự hỏi cái xác con gấu đó đã bị đóng đinh trên cánh cổng ấy bao lâu rồi, và trước khi chúng ta đến hô hoán ở đây thì Craster từng để cái gì ở đó?” Edd đăm đăm nhìn chiếc rìu với vẻ nghi ngờ, dòng nước mưa đang chảy ròng ròng trên khuôn mặt dài ngoẵng của anh ta. “Trong đó có khô ráo không?”"
+    },
+    {
+      "id": "c029_p0078",
+      "en": "“Drier than out here.”",
+      "vi": "“Khô hơn ngoài này.”"
+    },
+    {
+      "id": "c029_p0079",
+      "en": "“If I lurk about after, not too close to the fire, belike they’ll take no note of me till morn. The ones under his roof will be the first he murders, but at least we’ll die dry.”",
+      "vi": "“Nếu ta cứ lảng vảng ở ngoài sau đó, không đứng quá sát đống lửa, có lẽ họ sẽ chẳng thèm để ý đến ta cho đến sáng. Những kẻ ở dưới mái nhà hắn chắc chắn sẽ là những người đầu tiên bị hắn giết, nhưng ít ra chúng ta sẽ được chết trong khô ráo.”"
+    },
+    {
+      "id": "c029_p0080",
+      "en": "Jon had to laugh. “Craster’s one man. We’re two hundred. I doubt he’ll murder anyone.”",
+      "vi": "Jon không thể không phì cười. “Craster chỉ là một người. Chúng ta có hai trăm người. Ta nghi là hắn sẽ chẳng giết ai đâu.”"
+    },
+    {
+      "id": "c029_p0081",
+      "en": "“You cheer me,” said Edd, sounding utterly morose. “And besides, there’s much to be said for a good sharp axe. I’d hate to be murdered with a maul. I saw a man hit in the brow with a maul once. Scarce split the skin at all, but his head turned mushy and swelled up big as a gourd, only purply-red. A comely man, but he died ugly. It’s good that we’re not giving them mauls.” Edd walked away shaking his head, his sodden black cloak shedding rain behind him.",
+      "vi": "“Ngươi làm ta phấn chấn hẳn lên đấy,” Edd đáp, giọng điệu hoàn toàn ủ rũ. “Hơn nữa, có rất nhiều điều để nói về một chiếc rìu sắc bén. Ta sẽ rất ghét việc bị sát hại bằng búa tạ. Ta từng thấy một gã bị búa tạ giáng thẳng vào trán. Da gần như chẳng rách chút nào, nhưng đầu gã bấy nhầy ra và sưng phồng lên to bằng quả bầu, chỉ có điều mang một màu đỏ tím. Một gã khôi ngô, nhưng cái chết lại trông thật thê thảm. Thật may là chúng ta không giao búa tạ cho bọn chúng.” Edd bỏ đi, lắc đầu ngầy ngẩy, chiếc áo choàng đen sũng nước tung bay giọt mưa phía sau."
+    },
+    {
+      "id": "c029_p0082",
+      "en": "Jon got the horses fed before he stopped to think of his own supper. He was wondering where to find Sam when he heard a shout of fear. *“Wolf!”* He sprinted around the hall toward the cry, the earth sucking at his boots. One of Craster’s women was backed up against the mud-spattered wall of the keep. “Keep away,” she was shouting at Ghost. “You keep away!” The direwolf had a rabbit in his mouth and another dead and bloody on the ground before him. “Get it away, m’lord,” she pleaded when she saw him.",
+      "vi": "Jon cho ngựa ăn xong mới dừng lại để lo bữa tối cho chính mình. Cậu đang tự hỏi nên tìm Sam ở đâu thì nghe thấy một tiếng thét hoảng sợ. *“Sói!”* Cậu chạy cắm cổ vòng qua tòa sảnh lớn về hướng tiếng thét, bùn đất dưới chân như níu chặt lấy đôi bốt. Một trong những người phụ nữ của Craster đang nép sát vào bức tường dính đầy bùn đất của pháo đài. “Tránh xa ra,” ả đang thét lên với Ghost. “Mày tránh xa ra!” Con Sói Tuyết đang ngậm một con thỏ trong miệng và một con khác đã chết đẫm máu nằm trên mặt đất trước mặt nó. “Hãy bắt nó đi, thưa lãnh chúa,” ả van xin khi nhìn thấy cậu."
+    },
+    {
+      "id": "c029_p0083",
+      "en": "“He won’t hurt you.” He knew at once what had happened; a wooden hutch, its slats shattered, lay on its side in the wet grass. “He must have been hungry. We haven’t seen much game.” Jon whistled. The direwolf bolted down the rabbit, crunching the small bones between his teeth, and padded over to him.",
+      "vi": "“Nó sẽ không làm hại cô đâu.” Cậu hiểu ngay chuyện gì đã xảy ra; một chiếc chuồng gỗ, những thanh chắn đã vỡ nát, nằm lăn lóc trên bãi cỏ ướt. “Chắc chắn nó đã đói. Chúng ta chẳng thấy nhiều thú rừng cho lắm.” Jon huýt sáo. Con Sói Tuyết nuốt chửng con thỏ, nghiến nát những chiếc xương nhỏ trong hàm răng, rồi lững thững bước về phía cậu."
+    },
+    {
+      "id": "c029_p0084",
+      "en": "The woman regarded them with nervous eyes. She was younger than he’d thought at first. A girl of fifteen or sixteen years, he judged, dark hair plastered across a gaunt face by the falling rain, her bare feet muddy to the ankles. The body under the sewn skins was showing in the early turns of pregnancy. “Are you one of Craster’s daughters?” he asked.",
+      "vi": "Người phụ nữ nhìn họ bằng đôi mắt đầy lo âu. Cô ta trẻ hơn so với tưởng tượng ban đầu của cậu. Cậu đoán chừng một cô gái mười lăm hay mười sáu tuổi, mái tóc đen bết vào khuôn mặt hốc hác vì những hạt mưa rơi, đôi chân trần lem luốc bùn đất đến tận mắt cá. Thân hình dưới lớp da thú may vá đang lộ rõ dấu hiệu mang thai ở giai đoạn đầu. “Cô là một trong những người con gái của Craster phải không?” cậu hỏi."
+    },
+    {
+      "id": "c029_p0085",
+      "en": "She put a hand over her belly. “Wife now.” Edging away from the wolf, she knelt mournfully beside the broken hutch. “I was going to breed them rabbits. There’s no sheep left.”",
+      "vi": "Cô ta đặt một tay lên bụng. “Giờ là vợ rồi.” Lùi xa khỏi con sói, cô ta quỳ xuống với vẻ đau buồn bên chiếc chuồng bị phá hủy. “Tôi định nuôi đám thỏ đó. Chẳng còn con cừu nào sót lại nữa.”"
+    },
+    {
+      "id": "c029_p0086",
+      "en": "“The Watch will make good for them.” Jon had no coin of his own, or he would have offered it to her . . . though he was not sure what good a few coppers or even a silver piece would do her beyond the Wall. “I’ll speak to Lord Mormont on the morrow.”",
+      "vi": "“Đội Tuần Đêm sẽ đền bù cho cô.” Jon không có đồng xu nào của riêng mình, bằng không cậu đã đưa cho cô ta... mặc dù cậu không chắc vài đồng xu đồng hay thậm chí một đồng bạc thì có ích gì cho cô ta ở bên kia Bức Tường. “Ta sẽ nói chuyện với Lãnh chúa Mormont vào ngày mai.”"
+    },
+    {
+      "id": "c029_p0087",
+      "en": "She wiped her hands on her skirt. “M’lord—”",
+      "vi": "Cô ta lau hai tay lên váy. “Thưa lãnh chúa—”"
+    },
+    {
+      "id": "c029_p0088",
+      "en": "“I’m no lord.”",
+      "vi": "“Ta không phải lãnh chúa.”"
+    },
+    {
+      "id": "c029_p0089",
+      "en": "But others had come crowding round, drawn by the woman’s scream and the crash of the rabbit hutch. “Don’t you believe him, girl,” called out Lark the Sisterman, a ranger mean as a cur. “That’s Lord Snow himself.”",
+      "vi": "Nhưng những người khác đã kéo đến vây quanh, bị thu hút bởi tiếng thét của người phụ nữ và tiếng đổ vỡ của chuồng thỏ. “Đừng có tin lời hắn, cô gái,” Lark người xứ Sisters, một kiểm lâm độc ác như chó hoang, gọi lớn. “Đó chính là Lãnh chúa Snow đấy.”"
+    },
+    {
+      "id": "c029_p0090",
+      "en": "“Bastard of Winterfell and brother to kings,” mocked Chett, who’d left his hounds to see what the commotion was about.",
+      "vi": "“Con hoang thành Winterfell và huynh đệ của các vị vua,” Chett chế nhạo, kẻ đã rời bỏ bầy chó săn của mình để xem có chuyện náo động gì xảy ra."
+    },
+    {
+      "id": "c029_p0091",
+      "en": "“That wolf’s looking at you hungry, girl,” Lark said. “Might be it fancies that tender bit in your belly.”",
+      "vi": "“Con sói đó đang nhìn cô với ánh mắt thèm thuồng đấy, cô gái,” Lark nói. “Biết đâu nó lại thích thứ mềm mại trong bụng cô thì sao.”"
+    },
+    {
+      "id": "c029_p0092",
+      "en": "Jon was not amused. “You’re scaring her.”",
+      "vi": "Jon không hề cảm thấy buồn cười. “Các người đang làm cô ấy sợ đấy.”"
+    },
+    {
+      "id": "c029_p0093",
+      "en": "“Warning her, more like.” Chett’s grin was as ugly as the boils that covered most of his face.",
+      "vi": "“Cảnh báo thì đúng hơn.” Nụ cười của Chett trông gớm ghiếc chẳng khác gì những nốt mụn nhọt che kín khuôn mặt hắn."
+    },
+    {
+      "id": "c029_p0094",
+      "en": "“We’re not to talk to you,” the girl remembered suddenly.",
+      "vi": "“Chúng ta không được phép nói chuyện với ngươi,” cô gái chợt nhớ ra."
+    },
+    {
+      "id": "c029_p0095",
+      "en": "“Wait,” Jon said, too late. She bolted, ran.",
+      "vi": "“Đợi đã,” Jon nói, nhưng đã quá muộn. Cô ta vùng chạy, cắm cổ chạy."
+    },
+    {
+      "id": "c029_p0096",
+      "en": "Lark made a grab for the second rabbit, but Ghost was quicker. When he bared his teeth, the Sisterman slipped in the mud and went down on his bony butt. The others laughed. The direwolf took the rabbit in his mouth and brought it to Jon.",
+      "vi": "Lark chồm tới định giật lấy con thỏ thứ hai, nhưng Ghost nhanh hơn nhiều. Khi nó nhe nanh gầm gừ, gã người xứ Sisters trượt chân ngã sấp ngả ngửa xuống vũng bùn bằng cái mông toàn xương. Những kẻ khác cười phá lên. Con Sói Tuyết ngậm con thỏ trong miệng và mang nó lại cho Jon."
+    },
+    {
+      "id": "c029_p0097",
+      "en": "“There was no call to scare the girl,” he told them.",
+      "vi": "“Chẳng có lý do gì để dọa nạt cô gái đó cả,” cậu nói với bọn chúng."
+    },
+    {
+      "id": "c029_p0098",
+      "en": "“We’ll hear no scolds from you, bastard.” Chett blamed Jon for the loss of his comfortable position with Maester Aemon, and not without justice. If he had not gone to Aemon about Sam Tarly, Chett would still be tending an old blind man instead of a pack of ill-tempered hunting hounds. “You may be the Lord Commander’s pet, but you’re not the Lord Commander . . . and you wouldn’t talk so bloody bold without that monster of yours always about.”",
+      "vi": "“Bọn tao không cần nghe mày giáo huấn đâu, đồ con hoang.” Chett đổi tội cho Jon vì đã mất đi vị trí thoải mái cạnh Học sĩ Aemon, và không phải là không có lý. Nếu hắn không đến gặp Aemon về chuyện của Sam Tarly, thì Chett vẫn đang chăm sóc một lão già mù thay vì một bầy chó săn hung hãn. “Mày có thể là đứa cưng chiều của Tổng Chỉ Huy, nhưng mày không phải Tổng Chỉ Huy... và mày sẽ chẳng dám lớn tiếng hỗn xược thế nếu không có con quái vật lúc nào cũng kè kè bên cạnh.”"
+    },
+    {
+      "id": "c029_p0099",
+      "en": "“I’ll not fight a brother while we’re beyond the Wall,” Jon answered, his voice cooler than he felt.",
+      "vi": "“Ta sẽ không đánh nhau với huynh đệ khi chúng ta đang ở bên kia Bức Tường,” Jon đáp, giọng cậu bình tĩnh hơn nhiều so với cảm xúc thực tế trong lòng."
+    },
+    {
+      "id": "c029_p0100",
+      "en": "Lark got to one knee. “He’s afraid of you, Chett. On the Sisters, we have a name for them like him.”",
+      "vi": "Lark chống một gối đứng dậy. “Hắn ta sợ mày đấy, Chett ạ. Trên quần đảo Sisters, chúng tao có một từ để gọi những kẻ giống như hắn.”"
+    },
+    {
+      "id": "c029_p0101",
+      "en": "“I know all the names. Save your breath.” He walked away, Ghost at his side. The rain had dwindled to a thin drizzle by the time he reached the gate. Dusk would be on them soon, followed by another wet dark dismal night. The clouds would hide moon and stars and Mormont’s Torch, turning the woods black as pitch. Every piss would be an adventure, if not quite of the sort Jon Snow had once envisioned.",
+      "vi": "“Ta biết hết mấy cái tên đó rồi. Đỡ tốn hơi đi.” Cậu bỏ đi, Ghost theo sát bên cạnh. Mưa đã ngớt thành những hạt phùn mỏng khi cậu tới cổng. Bóng tối sắp bao trùm lấy họ, theo sau là một đêm ảm đạm, ẩm ướt và lạnh lẽo nữa. Những đám mây sẽ che khuất mặt trăng, các vì sao và cả Ngọn đuốc của Mormont, biến khu rừng thành một màu đen kịt. Mỗi lần đi vệ sinh sẽ là một cuộc phiêu lưu, dù không phải kiểu phiêu lưu mà Jon Snow từng hình dung."
+    },
+    {
+      "id": "c029_p0102",
+      "en": "Out under the trees, some rangers had found enough duff and dry wood to start a fire beneath a slanting ridge of slate. Others had raised tents or made rude shelters by stretching their cloaks over low branches. Giant had crammed himself inside the hollow of a dead oak. “How d’ye like my castle, Lord Snow?”",
+      "vi": "Dưới những tán cây, vài người tuần đêm đã tìm đủ lá khô và củi khô để nhóm lửa bên dưới một gờ đá phiến nghiêng. Những người khác thì dựng lều hoặc làm những chỗ trú ẩn tạm bợ bằng cách căng áo choàng qua những cành cây thấp. Giant đã tự nhét mình vào trong hốc của một thân sồi mục. “Ngài thấy tòa lâu đài của ta thế nào, Lãnh chúa Snow?”"
+    },
+    {
+      "id": "c029_p0103",
+      "en": "“It looks snug. You know where Sam is?”",
+      "vi": "“Trông cũng ấm cúng đấy. Anh có biết Sam đang ở đâu không?”"
+    },
+    {
+      "id": "c029_p0104",
+      "en": "“Keep on the way you were. If you come on Ser Ottyn’s pavilion, you’ve gone too far.” Giant smiled. “Unless Sam’s found him a tree too. What a tree *that* would be.”",
+      "vi": "“Cứ đi tiếp con đường cậu đang đi ấy. Nếu cậu thấy lều của Hiệp sĩ Ottyn thì là đi quá rồi.” Giant mỉm cười. “Trừ khi Sam cũng tìm được một cái cây cho riêng mình. Mà nếu thế thì đó đúng là một cái cây đặc biệt đấy.”"
+    },
+    {
+      "id": "c029_p0105",
+      "en": "It was Ghost who found Sam in the end. The direwolf shot ahead like a quarrel from a crossbow. Under an outcrop of rock that gave some small degree of shelter from the rain, Sam was feeding the ravens. His boots squished when he moved. “My feet are soaked through,” he admitted miserably. “When I climbed off my horse, I stepped in a hole and went in up to my knees.”",
+      "vi": "Cuối cùng thì chính Ghost đã tìm thấy Sam. Con Sói Tuyết lao đi như một mũi tên nỏ. Dưới một mỏm đá che chắn được phần nào cơn mưa, Sam đang cho lũ quạ ăn. Đôi ủng của cậu ta kêu sũng nước mỗi khi di chuyển. “Chân tôi ướt sũng rồi,” cậu ta khổ sở thừa nhận. “Lúc leo xuống ngựa, tôi bước hụt vào một cái hố và ngập đến tận đầu gối.”"
+    },
+    {
+      "id": "c029_p0106",
+      "en": "“Take off your boots and dry your stockings. I’ll find some dry wood. If the ground’s not wet under the rock, we might be able to get a fire burning.” Jon showed Sam the rabbit. “And we’ll feast.”",
+      "vi": "“Cởi ủng ra và hong khô tất đi. Ta sẽ đi tìm ít củi khô. Nếu mặt đất dưới mỏm đá này không bị ướt, chúng ta có thể nhóm lửa được.” Jon cho Sam xem con thỏ. “Và chúng ta sẽ có một bữa tiệc.”"
+    },
+    {
+      "id": "c029_p0107",
+      "en": "“Won’t you be attending Lord Mormont in the hall?”",
+      "vi": "“Cậu không đến gặp Lãnh chúa Mormont trong đại sảnh sao?”"
+    },
+    {
+      "id": "c029_p0108",
+      "en": "“No, but you will. The Old Bear wants you to map for him. Craster says he’ll find Mance Rayder for us.”",
+      "vi": "“Không, nhưng cậu thì có. Lão Gấu Già muốn cậu vẽ bản đồ cho ông ấy. Craster nói hắn sẽ tìm Mance Rayder cho chúng ta.”"
+    },
+    {
+      "id": "c029_p0109",
+      "en": "“Oh.” Sam did not look anxious to meet Craster, even if it meant a warm fire.",
+      "vi": "“Ồ.” Sam trông không có vẻ gì là háo hức muốn gặp Craster, ngay cả khi điều đó đồng nghĩa với việc có một đống lửa ấm áp."
+    },
+    {
+      "id": "c029_p0110",
+      "en": "“He said eat first, though. Dry your feet.” Jon went to gather fuel, digging down under deadfalls for the drier wood beneath and peeling back layers of sodden pine needles until he found likely kindling. Even then, it seemed to take forever for a spark to catch. He hung his cloak from the rock to keep the rain off his smoky little fire, making them a small snug alcove.",
+      "vi": "“Nhưng ông ấy bảo cứ ăn trước đã. Hong khô chân đi.” Jon đi gom củi, đào sâu xuống dưới những thân cây đổ để tìm lớp gỗ khô hơn bên dưới và bóc đi từng lớp lá thông sũng nước cho đến khi tìm được thứ có thể nhóm lửa. Dẫu vậy, phải mất một lúc lâu đốm lửa mới bén. Cậu treo áo choàng lên mỏm đá để che mưa cho đống lửa nhỏ đầy khói, tạo thành một hốc nhỏ ấm cúng cho cả hai."
+    },
+    {
+      "id": "c029_p0111",
+      "en": "As he knelt to skin the rabbit, Sam pulled off his boots. “I think there’s moss growing between my toes,” he declared mournfully, wriggling the toes in question. “The rabbit will taste good. I don’t even mind about the blood and all.” He looked away. “Well, only a little . . .”",
+      "vi": "Khi Jon quỳ xuống lột da con thỏ, Sam cởi ủng ra. “Tôi nghĩ rêu đang mọc giữa các ngón chân tôi rồi,” cậu ta than thở, cử động những ngón chân. “Thịt thỏ chắc sẽ ngon lắm. Tôi thậm chí không thấy sợ máu me nữa.” Cậu ta nhìn đi chỗ khác. “À, chỉ một chút thôi...”"
+    },
+    {
+      "id": "c029_p0112",
+      "en": "Jon spitted the carcass, banked the fire with a pair of rocks, and balanced their meal atop them. The rabbit had been a scrawny thing, but as it cooked it smelled like a king’s feast. Other rangers gave them envious looks. Even Ghost looked up hungrily, flames shining in his red eyes as he sniffed. “You had yours before,” Jon reminded him.",
+      "vi": "Jon xiên con thỏ, xếp hai hòn đá làm bếp và đặt bữa ăn lên trên. Con thỏ vốn gầy gò, nhưng khi chín, mùi thơm của nó chẳng khác nào một bữa tiệc của nhà vua. Những người tuần đêm khác nhìn họ đầy ghen tị. Ngay cả Ghost cũng ngước lên nhìn đầy thèm thuồng, ánh lửa phản chiếu trong đôi mắt đỏ khi nó đánh hơi. “Mày đã ăn phần của mày rồi mà,” Jon nhắc nhở nó."
+    },
+    {
+      "id": "c029_p0113",
+      "en": "“Is Craster as savage as the rangers say?” Sam asked. The rabbit was a shade underdone, but tasted wonderful. “What’s his castle like?”",
+      "vi": "“Craster có man rợ như lời mấy người tuần đêm nói không?” Sam hỏi. Con thỏ vẫn còn hơi tái, nhưng hương vị thì tuyệt vời. “Lâu đài của hắn trông thế nào?”"
+    },
+    {
+      "id": "c029_p0114",
+      "en": "“A midden heap with a roof and a firepit.” Jon told Sam what he had seen and heard in Craster’s Keep.",
+      "vi": "“Một đống rác có mái che và một cái hố lửa.” Jon kể cho Sam nghe những gì cậu đã thấy và nghe được ở thành trì của Craster."
+    },
+    {
+      "id": "c029_p0115",
+      "en": "By the time the telling was done, it was dark outside and Sam was licking his fingers. “That was good, but now I’d like a leg of lamb. A whole leg, just for me, sauced with mint and honey and cloves. Did you see any lambs?”",
+      "vi": "Khi câu chuyện kết thúc, bên ngoài trời đã tối mịt và Sam đang liếm ngón tay. “Thịt ngon thật, nhưng giờ tôi lại thèm một cái đùi cừu. Một cái đùi nguyên vẹn, chỉ dành riêng cho tôi thôi, rưới sốt bạc hà, mật ong và đinh hương. Cậu có thấy con cừu nào không?”"
+    },
+    {
+      "id": "c029_p0116",
+      "en": "“There was a sheepfold, but no sheep.”",
+      "vi": "“Có một cái chuồng cừu, nhưng chẳng có con cừu nào cả.”"
+    },
+    {
+      "id": "c029_p0117",
+      "en": "“How does he feed all his men?”",
+      "vi": "“Vậy hắn nuôi đám người của mình bằng cách nào?”"
+    },
+    {
+      "id": "c029_p0118",
+      "en": "“I didn’t see any men. Just Craster and his women and a few small girls. I wonder he’s able to hold the place. His defenses were nothing to speak of, only a muddy dike. You had better go up to the hall and draw that map. Can you find the way?”",
+      "vi": "“Ta không thấy người nào cả. Chỉ có Craster, đám phụ nữ và vài đứa trẻ nhỏ. Ta tự hỏi làm sao hắn giữ được nơi đó. Hệ thống phòng thủ của hắn chẳng đáng nhắc tới, chỉ là một con đê bùn. Cậu nên lên đại sảnh và vẽ bản đồ đó đi. Cậu có tìm được đường không?”"
+    },
+    {
+      "id": "c029_p0119",
+      "en": "“If I don’t fall in the mud.” Sam struggled back into his boots, collected quill and parchment, and shouldered out into the night, the rain pattering down on his cloak and floppy hat.",
+      "vi": "“Nếu tôi không ngã xuống bùn.” Sam chật vật xỏ lại đôi ủng, thu gom bút lông và giấy da, rồi bước ra màn đêm, tiếng mưa rơi lộp độp trên áo choàng và chiếc mũ rộng vành của cậu ta."
+    },
+    {
+      "id": "c029_p0120",
+      "en": "Ghost laid his head on his paws and went to sleep by the fire. Jon stretched out beside him, grateful for the warmth. He was cold and wet, but not so cold and wet as he’d been a short time before. *Perhaps tonight the Old Bear will learn something that will lead us to Uncle Benjen.*",
+      "vi": "Ghost đặt đầu lên hai chân trước và chìm vào giấc ngủ bên đống lửa. Jon duỗi người nằm xuống cạnh nó, cảm kích hơi ấm tỏa ra. Cậu vẫn lạnh và ướt, nhưng không còn lạnh và ướt như lúc trước nữa. *Hy vọng đêm nay Lão Gấu Già sẽ biết được điều gì đó dẫn chúng ta tới chỗ chú Benjen.*"
+    },
+    {
+      "id": "c029_p0121",
+      "en": "He woke to the sight of his own breath misting in the cold morning air. When he moved, his bones ached. Ghost was gone, the fire burnt out. Jon reached to pull aside the cloak he’d hung over the rock, and found it stiff and frozen. He crept beneath it and stood up in a forest turned to crystal.",
+      "vi": "Cậu tỉnh giấc khi nhìn thấy hơi thở của chính mình hóa thành làn sương mờ trong không khí buổi sáng giá lạnh. Khi cử động, các khớp xương nhức mỏi. Ghost đã đi đâu mất, đống lửa đã tắt ngấm. Jon với tay kéo tấm áo choàng mà cậu đã treo lên vách đá, và nhận ra nó đã cứng đờ vì đóng băng. Cậu luồn người xuống dưới và đứng dậy giữa một khu rừng đã hóa thành pha lê."
+    },
+    {
+      "id": "c029_p0122",
+      "en": "The pale pink light of dawn sparkled on branch and leaf and stone. Every blade of grass was carved from emerald, every drip of water turned to diamond. Flowers and mushrooms alike wore coats of glass. Even the mud puddles had a bright brown sheen. Through the shimmering greenery, the black tents of his brothers were encased in a fine glaze of ice.",
+      "vi": "Ánh sáng hồng nhạt của bình minh lấp lánh trên từng nhành cây, phiến lá và hòn đá. Từng ngọn cỏ như được khắc từ ngọc lục bảo, từng giọt nước hóa thành kim cương. Hoa và nấm đều khoác lên mình lớp áo bằng thủy tinh. Ngay cả những vũng bùn cũng phủ một lớp ánh nâu sáng rực. Xuyên qua tán lá xanh mướt lung linh, những chiếc lều đen của các huynh đệ đang được tráng một lớp băng mỏng."
+    },
+    {
+      "id": "c029_p0123",
+      "en": "*So there is magic beyond the Wall after all.* He found himself thinking of his sisters, perhaps because he’d dreamed of them last night. Sansa would call this an enchantment, and tears would fill her eyes at the wonder of it, but Arya would run out laughing and shouting, wanting to touch it all.",
+      "vi": "*Hóa ra quả thật có phép thuật bên kia Bức Tường.* Cậu lại nghĩ về các cô em gái, có lẽ vì tối qua cậu đã mơ về chúng. Sansa sẽ gọi đây là một phép thần thông, và nước mắt sẽ ngấn đầy mi trước vẻ kỳ diệu của nó, nhưng Arya sẽ vừa cười vừa nhảy cất tiếng hò reo, muốn chạm tay vào tất cả."
+    },
+    {
+      "id": "c029_p0124",
+      "en": "*“Lord Snow?”* he heard. Soft and meek. He turned.",
+      "vi": "*“Lãnh chúa Snow?”* cậu nghe thấy tiếng gọi. Nhỏ nhẹ và rụt rè. Cậu quay đầu lại."
+    },
+    {
+      "id": "c029_p0125",
+      "en": "Crouched atop the rock that had sheltered him during the night was the rabbit keeper, wrapped in a black cloak so large it drowned her. *Sam’s cloak,* Jon realized at once. *Why is she wearing Sam’s cloak?* “The fat one told me I’d find you here, m’lord,” she said.",
+      "vi": "Đang nép mình trên đỉnh tảng đá từng che chở cho cậu suốt đêm qua chính là cô gái nuôi thỏ, khoác một chiếc áo choàng đen to đến mức nuốt chửng lấy người cô. *Áo choàng của Sam,* Jon nhận ra ngay lập tức. *Tại sao cô ấy lại mặc áo choàng của Sam?* “Gã béo nói tôi sẽ tìm thấy ngài ở đây, thưa lãnh chúa,” cô nói."
+    },
+    {
+      "id": "c029_p0126",
+      "en": "“We ate the rabbit, if that’s what you came for.” The admission made him feel absurdly guilty.",
+      "vi": "“Bọn ta đã ăn thịt con thỏ rồi, nếu cô đến vì chuyện đó.” Lời thú nhận khiến cậu cảm thấy áy náy một cách vô lý."
+    },
+    {
+      "id": "c029_p0127",
+      "en": "“Old Lord Crow, him with the talking bird, he gave Craster a crossbow worth a hundred rabbits.” Her arms closed over the swell of her belly. “Is it true, m’lord? Are you brother to a king?”",
+      "vi": "“Lão Quạ Già, kẻ có con chim biết nói ấy, đã tặng Craster một chiếc nỏ trị giá cả trăm con thỏ.” Hai tay cô ôm lấy phần bụng đang nhô lên. “Có thật không, thưa lãnh chúa? Ngài là anh em với một vị vua sao?”"
+    },
+    {
+      "id": "c029_p0128",
+      "en": "“A half brother,” he admitted. “I’m Ned Stark’s bastard. My brother Robb is the King in the North. Why are you here?”",
+      "vi": "“Cùng cha khác mẹ,” cậu thừa nhận. “Ta là con hoang của Ned Stark. Anh trai Robb của ta là Vua ở Phương Bắc. Sao cô lại ở đây?”"
+    },
+    {
+      "id": "c029_p0129",
+      "en": "“The fat one, that Sam, he said to see you. He give me his cloak, so no one would say I didn’t belong.”",
+      "vi": "“Gã béo, cái gã Sam đó, bảo tôi đến tìm ngài. Gã cho tôi mượn áo choàng để không ai dám nói tôi là người lạ.”"
+    },
+    {
+      "id": "c029_p0130",
+      "en": "“Won’t Craster be angry with you?”",
+      "vi": "“Craster sẽ không nổi giận với cô chứ?”"
+    },
+    {
+      "id": "c029_p0131",
+      "en": "“My father drank overmuch of the Lord Crow’s wine last night. He’ll sleep most of the day.” Her breath frosted the air in small nervous puffs. “They say the king gives justice and protects the weak.” She started to climb off the rock, awkwardly, but the ice had made it slippery and her foot went out from under her. Jon caught her before she could fall, and helped her safely down. The woman knelt on the icy ground. “M’lord, I beg you—”",
+      "vi": "“Cha tôi hôm qua uống quá chén rượu của Lãnh chúa Quạ. Ổng sẽ ngủ suốt cả ngày.” Hơi thở của cô phả ra làn sương nhỏ ngập ngừng, lo lắng. “Họ nói nhà vua ban hành công lý và bảo vệ những kẻ yếu.” Cô bắt đầu trèo xuống tảng đá, có chút vụng về, nhưng lớp băng khiến nó trơn trượt và chân cô hụt đi. Jon đỡ lấy cô trước khi kịp ngã, giúp cô xuống đất an toàn. Người phụ nữ quỳ sụp xuống nền đất băng giá. “Thưa lãnh chúa, tôi cầu xin ngài—”"
+    },
+    {
+      "id": "c029_p0132",
+      "en": "“Don’t beg me anything. Go back to your hall, you shouldn’t be here. We were commanded not to speak to Craster’s women.”",
+      "vi": "“Đừng cầu xin ta điều gì cả. Trở về đại sảnh của cô đi, cô không nên ở đây. Chúng ta đã có lệnh không được trò chuyện với những người phụ nữ của Craster.”"
+    },
+    {
+      "id": "c029_p0133",
+      "en": "“You don’t have to speak with me, m’lord. Just take me with you, when you go, that’s all I ask.”",
+      "vi": "“Ngài không cần phải nói chuyện với tôi, thưa lãnh chúa. Chỉ cần mang tôi đi cùng khi ngài rời đi, đó là tất cả những gì tôi xin.”"
+    },
+    {
+      "id": "c029_p0134",
+      "en": "*All she asks,* he thought. *As if that were nothing.*",
+      "vi": "*Tất cả những gì cô ấy xin,* cậu thầm nghĩ. *Cứ như thể điều đó nhẹ tựa lông hồng.*"
+    },
+    {
+      "id": "c029_p0135",
+      "en": "“I’ll . . . I’ll be your wife, if you like. My father, he’s got nineteen now, one less won’t hurt him none.”",
+      "vi": "“Tôi sẽ... tôi sẽ làm vợ ngài, nếu ngài thích. Cha tôi, ổng đã có mười chín người rồi, thiếu một người cũng chẳng sao đâu.”"
+    },
+    {
+      "id": "c029_p0136",
+      "en": "“Black brothers are sworn never to take wives, don’t you know that? And we’re guests in your father’s hall besides.”",
+      "vi": "“Huynh đệ Đội Tuần Đêm đã thề không bao giờ lấy vợ, cô không biết điều đó sao? Hơn nữa, chúng ta còn là khách trong đại sảnh của cha cô.”"
+    },
+    {
+      "id": "c029_p0137",
+      "en": "“Not *you,*” she said. “I watched. You never ate at his board, nor slept by his fire. He never gave you guest-right, so you’re not bound to him. It’s for the baby I have to go.”",
+      "vi": "“Không phải *ngài*,” cô nói. “Tôi đã quan sát. Ngài chưa từng ăn uống ở bàn tiệc của ổng, cũng chẳng ngủ bên đống lửa của ổng. Ổng chưa từng trao cho ngài quyền của khách, nên ngài không bị ràng buộc với ổng. Tôi phải đi vì đứa bé trong bụng.”"
+    },
+    {
+      "id": "c029_p0138",
+      "en": "“I don’t even know your name.”",
+      "vi": "“Ta thậm chí còn không biết tên cô.”"
+    },
+    {
+      "id": "c029_p0139",
+      "en": "“Gilly, he called me. For the gillyflower.”",
+      "vi": "“Gilly, ổng gọi tôi như vậy. Lấy theo tên loài hoa cẩm chướng.”"
+    },
+    {
+      "id": "c029_p0140",
+      "en": "“That’s pretty.” He remembered Sansa telling him once that he should say that whenever a lady told him her name. He could not help the girl, but perhaps the courtesy would please her. “Is it Craster who frightens you, Gilly?”",
+      "vi": "“Cái tên rất đẹp.” Cậu nhớ tới lời Sansa từng dặn rằng cậu nên nói câu đó mỗi khi một tiểu thư cho biết tên mình. Cậu không thể giúp đỡ cô gái này, nhưng có lẽ sự lịch thiệp ấy sẽ khiến cô vui lòng. “Craster là kẻ làm cô sợ hãi phải không, Gilly?”"
+    },
+    {
+      "id": "c029_p0141",
+      "en": "“For the baby, not for me. If it’s a girl, that’s not so bad, she’ll grow a few years and he’ll marry her. But Nella says it’s to be a boy, and she’s had six and knows these things. He gives the boys to the gods. Come the white cold, he does, and of late it comes more often. That’s why he started giving them sheep, even though he has a taste for mutton. Only now the sheep’s gone too. Next it will be dogs, till . . .” She lowered her eyes and stroked her belly.",
+      "vi": "“Cho đứa bé, chứ không phải cho tôi. Nếu là con gái thì còn đỡ, nó sẽ lớn lên vài tuổi và lão ta sẽ cưới nó. Nhưng Nella bảo đó sẽ là một bé trai, và ổng đã có sáu đứa con nên rành mấy chuyện này lắm. Lão dâng những đứa con trai cho thần linh. Khi cái lạnh trắng buốt kéo tới, lão vẫn làm thế, và dạo này việc đó diễn ra thường xuyên hơn. Đó là lý do vì sao lão bắt đầu dâng cừu, dù bản thân rất thích thịt cừu. Chỉ là giờ cừu cũng chẳng còn. Tiếp theo sẽ là lũ chó, cho đến khi...” Cô cúi gằm mặt và xoa lấy bụng mình."
+    },
+    {
+      "id": "c029_p0142",
+      "en": "“What gods?” Jon was remembering that they’d seen no boys in Craster’s Keep, nor men either, save Craster himself.",
+      "vi": "“Thần linh nào?” Jon sực nhớ lại rằng họ không hề thấy đứa con trai nào ở Thành Trì của Craster, cả đàn ông cũng không, ngoại trừ chính Craster."
+    },
+    {
+      "id": "c029_p0143",
+      "en": "“The cold gods,” she said. “The ones in the night. The white shadows.”",
+      "vi": "“Các vị thần lạnh giá,” cô nói. “Những kẻ ngự trong đêm tối. Những bóng trắng.”"
+    },
+    {
+      "id": "c029_p0144",
+      "en": "And suddenly Jon was back in the Lord Commander’s Tower again. A severed hand was climbing his calf and when he pried it off with the point of his longsword, it lay writhing, fingers opening and closing. The dead man rose to his feet, blue eyes shining in that gashed and swollen face. Ropes of torn flesh hung from the great wound in his belly, yet there was no blood.",
+      "vi": "Và bỗng nhiên Jon lại thấy mình quay trở lại Tháp Tổng Chỉ Huy. Một bàn tay cụt đang bấu víu leo lên bắp chân cậu, và khi cậu dùng mũi thanh thanh kiếm dài cạy nó ra, nó nằm giãy giụa, những ngón tay liên tục mở ra rồi khép lại. Xác chết đứng phắt dậy, đôi mắt xanh thẳm ánh lên trên khuôn mặt rách nát và sưng phù. Những dải thịt rách rưới thủng thỉu rủ xuống từ vết thương lớn ở bụng, thế nhưng lại chẳng có lấy một giọt máu."
+    },
+    {
+      "id": "c029_p0145",
+      "en": "“What color are their eyes?” he asked her.",
+      "vi": "“Mắt chúng màu gì?” cậu hỏi cô."
+    },
+    {
+      "id": "c029_p0146",
+      "en": "“Blue. As bright as blue stars, and as cold.”",
+      "vi": "“Màu xanh. Sáng rực như những vì sao xanh, và lạnh lẽo.”"
+    },
+    {
+      "id": "c029_p0147",
+      "en": "*She has seen them,* he thought. *Craster lied.*",
+      "vi": "*Cô ấy đã nhìn thấy chúng,* cậu nghĩ. *Craster đã nói dối.*"
+    },
+    {
+      "id": "c029_p0148",
+      "en": "“Will you take me? Just so far as the Wall—”",
+      "vi": "“Ngài có đưa tôi đi cùng không? Chỉ tới Bức Tường thôi cũng được—”"
+    },
+    {
+      "id": "c029_p0149",
+      "en": "“We do not ride for the Wall. We ride north, after Mance Rayder and these Others, these white shadows and their wights. We *seek* them, Gilly. Your babe would not be safe with us.”",
+      "vi": "“Chúng ta không cưỡi ngựa về hướng Bức Tường. Chúng ta tiến về phương bắc, truy đuổi Mance Rayder cùng lũ Bóng Trắng, những cái bóng trắng này và đội quân xác sống của chúng. Chúng ta *săn lùng* chúng, Gilly. Đứa con của cô sẽ chẳng được an toàn khi đi cùng chúng ta đâu.”"
+    },
+    {
+      "id": "c029_p0150",
+      "en": "Her fear was plain on her face. “You will come back, though. When your warring’s done, you’ll pass this way again.”",
+      "vi": "Nỗi sợ hãi hiện rõ trên khuôn mặt cô. “Nhưng rồi ngài sẽ quay lại chứ? Khi cuộc chiến của các ngài kết thúc, ngài sẽ đi qua con đường này một lần nữa.”"
+    },
+    {
+      "id": "c029_p0151",
+      "en": "“We may.” *If any of us still live.* “That’s for the Old Bear to say, the one you call the Lord Crow. I’m only his squire. I do not choose the road I ride.”",
+      "vi": "“Có thể.” *Nếu bất kỳ ai trong số chúng ta còn sống.* “Điều đó là do Lão Gấu quyết định, người mà cô gọi là Chúa Quạ. Ta chỉ là tùy tùng của ngài ấy. Ta không được tự chọn con đường mình sẽ đi.”"
+    },
+    {
+      "id": "c029_p0152",
+      "en": "“No.” He could hear the defeat in her voice. “Sorry to be of trouble, m’lord. I only . . . they said the king keeps people safe, and I thought . . .” Despairing, she ran, Sam’s cloak flapping behind her like great black wings.",
+      "vi": "“Không.” Cậu có thể nghe thấy sự tuyệt vọng trong giọng nói của cô. “Xin lỗi vì đã làm phiền, thưa lãnh chúa. Tôi chỉ là... họ bảo nhà vua bảo vệ dân lành, và tôi cứ nghĩ...” Trong nỗi tuyệt vọng cùng cực, cô chạy đi, chiếc áo choàng của Sam bay phần phật đằng sau như đôi cánh đen khổng lồ."
+    },
+    {
+      "id": "c029_p0153",
+      "en": "Jon watched her go, his joy in the morning’s brittle beauty gone. *Damn her,* he thought resentfully, *and damn Sam twice for sending her to me. What did he think I could do for her? We’re here to fight wildlings, not save them.*",
+      "vi": "Jon đứng nhìn theo bóng cô, niềm vui về vẻ đẹp mong manh buổi sớm đã bay biến đâu mất. *Mẹ kiếp cô ta,* cậu thầm bực bội nghĩ, *và mẹ kiếp Sam gấp đôi vì đã đẩy cô ta tới chỗ ta. Anh ta nghĩ ta có thể làm gì cho cô ta chứ? Chúng ta đến đây để chiến đấu với man tộc, chứ không phải để cứu rỗi họ.*"
+    },
+    {
+      "id": "c029_p0154",
+      "en": "Other men were crawling from their shelters, yawning and stretching. The magic was already faded, icy brightness turning back to common dew in the light of the rising sun. Someone had gotten a fire started; he could smell woodsmoke drifting through the trees, and the smoky scent of bacon. Jon took down his cloak and snapped it against the rock, shattering the thin crust of ice that had formed in the night, then gathered up Longclaw and shrugged an arm through a shoulder strap. A few yards away he made water into a frozen bush, his piss steaming in the cold air and melting the ice wherever it fell. Afterward he laced up his black wool breeches and followed the smells.",
+      "vi": "Những người khác đang bò ra khỏi chỗ trú ẩn, ngáp ngắn ngáp dài và vươn vai. Phép thuật đã phai nhạt từ lâu, ánh sáng băng giá nhường chỗ cho lớp sương mù thông thường dưới ánh mặt trời đang lên. Ai đó đã nhóm lửa; cậu có thể ngửi thấy mùi khói củi thoang thoảng qua những tán cây, cùng hương thơm ngào ngạt của thịt xông khói. Jon gỡ áo choàng xuống và vạt mạnh vào vách đá, làm vỡ tung lớp băng mỏng đóng vòi từ đêm qua, sau đó nhặt Longclaw lên và luồn một cánh tay qua dây đeo vai. Cách đó vài bước chân, cậu tiểu vào một bụi cây đóng băng, bãi nước tiểu bốc hơi nghi ngút trong không khí lạnh giá và làm tan băng ở bất cứ nơi nào nó rơi xuống. Sau đó, cậu thắt chặt chiếc quần len đen và bước theo mùi hương."
+    },
+    {
+      "id": "c029_p0155",
+      "en": "Grenn and Dywen were among the brothers who had gathered round the fire. Hake handed Jon a hollow heel of bread filled with burnt bacon and chunks of salt fish warmed in bacon grease. He wolfed it down while listening to Dywen boast of having three of Craster’s women during the night.",
+      "vi": "Grenn và Dywen nằm trong số những người anh em đang quây quần bên đống lửa. Hake đưa cho Jon một mẩu bánh mì rỗng ruột kẹp thịt xông khói cháy xém cùng những miếng cá muối được làm ấm trong mỡ thịt xông khói. Cậu ngấu nghiến nuốt lấy nuốt để trong khi lắng nghe Dywen khoác lác về việc đã chiếm đoạt ba người phụ nữ của Craster trong đêm qua."
+    },
+    {
+      "id": "c029_p0156",
+      "en": "“You did not,” Grenn said, scowling. “I would have seen.”",
+      "vi": "“Ông làm gì có chuyện đó,” Grenn nhíu mày nói. “Tôi thể nào chẳng thấy.”"
+    },
+    {
+      "id": "c029_p0157",
+      "en": "Dywen whapped him up alongside his ear with the back of his hand. “You? Seen? You’re blind as Maester Aemon. You never even saw that bear.”",
+      "vi": "Dywen vả cho hắn một cú lệch cả tai bằng mu bàn tay. “Mày á? Thấy á? Mày mù như Học sĩ Aemon ấy. Mày còn chưa từng nhìn thấy con gấu đó cơ mà.”"
+    },
+    {
+      "id": "c029_p0158",
+      "en": "“What bear? Was there a bear?”",
+      "vi": "“Con gấu nào? Có con gấu nào cơ à?”"
+    },
+    {
+      "id": "c029_p0159",
+      "en": "“There’s always a bear,” declared Dolorous Edd in his usual tone of gloomy resignation. “One killed my brother when I was young. Afterward it wore his teeth around its neck on a leather thong. And they were good teeth too, better than mine. I’ve had nothing but trouble with my teeth.”",
+      "vi": "“Lúc nào mà chẳng có gấu,” Sầu thảm Edd tuyên bố với giọng điệu cam chịu ảm đạm quen thuộc của hắn. “Một con đã giết anh trai ta hồi ta còn nhỏ. Sau đó nó xỏ răng anh ta làm dây đeo cổ bằng da. Mà răng anh ta cũng đẹp chán, còn đẹp hơn răng ta nữa chứ. Ta toàn gặp rắc rối với đám răng cỏ của mình thôi.”"
+    },
+    {
+      "id": "c029_p0160",
+      "en": "“Did Sam sleep in the hall last night?” Jon asked him.",
+      "vi": "“Tối qua Sam có ngủ trong đại sảnh không?” Jon hỏi hắn."
+    },
+    {
+      "id": "c029_p0161",
+      "en": "“I’d not call it sleeping. The ground was hard, the rushes ill-smelling, and my brothers snore frightfully. Speak of bears if you will, none ever growled so fierce as Brown Bernarr. I was warm, though. Some dogs crawled atop me during the night. My cloak was almost dry when one of them pissed in it. Or perhaps it was Brown Bernarr. Have you noticed that the rain stopped the instant I had a roof above me? It will start again now that I’m back out. Gods and dogs alike delight to piss on me.”",
+      "vi": "“Ta không gọi đó là ngủ. Đất thì cứng, cỏ lót thì hôi hám, còn các anh em của ta thì ngáy như sấm. Cứ nói về gấu đi nếu ngươi muốn, nhưng chẳng con nào gầm ghè dữ dội như Brown Bernarr cả. Dù vậy, ta cũng thấy ấm. Vài con chó bò lên người ta suốt đêm. Áo choàng của ta gần khô thì một con trong số đó tè vào. Hoặc có lẽ là Brown Bernarr. Ngươi có để ý rằng mưa tạnh ngay khoảnh khắc ta có mái che trên đầu không? Giờ ta ra ngoài rồi, chắc nó lại bắt đầu thôi. Cả thần linh lẫn lũ chó đều thích tè lên người ta.”"
+    },
+    {
+      "id": "c029_p0162",
+      "en": "“I’d best go see to Lord Mormont,” said Jon.",
+      "vi": "“Tốt nhất ta nên đi gặp Lãnh chúa Mormont,” Jon nói."
+    },
+    {
+      "id": "c029_p0163",
+      "en": "The rain might have stopped, but the compound was still a morass of shallow lakes and slippery mud. Black brothers were folding their tents, feeding their horses, and chewing on strips of salt beef. Jarman Buckwell’s scouts were tightening the girths on their saddles before setting out. “Jon,” Buckwell greeted him from horseback. “Keep a good edge on that bastard sword of yours. We’ll be needing it soon enough.”",
+      "vi": "Mưa có thể đã tạnh, nhưng khu trại vẫn là một bãi lầy với những vũng nước nông và bùn trơn trượt. Các anh em áo đen đang gấp lều, cho ngựa ăn và nhai những dải thịt bò muối. Đội trinh sát của Jarman Buckwell đang thắt chặt đai yên ngựa trước khi lên đường. “Jon,” Buckwell chào cậu từ trên lưng ngựa. “Hãy giữ cho thanh kiếm con hoang của ngươi thật sắc bén. Chúng ta sẽ sớm cần đến nó thôi.”"
+    },
+    {
+      "id": "c029_p0164",
+      "en": "Craster’s hall was dim after daylight. Inside, the night’s torches had burned low, and it was hard to know that the sun had risen. Lord Mormont’s raven was the first to spy him enter. Three lazy flaps of its great black wings, and it perched atop Longclaw’s hilt. *“Corn?”* It nipped at a strand of Jon’s hair.",
+      "vi": "Đại sảnh của Craster tối tăm sau ánh sáng ban ngày. Bên trong, những ngọn đuốc đêm đã cháy cạn, khó mà biết được mặt trời đã mọc. Con quạ của Lãnh chúa Mormont là kẻ đầu tiên phát hiện cậu bước vào. Ba cái đập cánh lười biếng của đôi cánh đen to lớn, nó đậu trên chuôi kiếm Longclaw. *“Ngô?”* Nó mổ nhẹ vào một lọn tóc của Jon."
+    },
+    {
+      "id": "c029_p0165",
+      "en": "“Ignore that wretched beggar bird, Jon, it’s just had half my bacon.” The Old Bear sat at Craster’s board, breaking his fast with the other officers on fried bread, bacon, and sheepgut sausage. Craster’s new axe was on the table, its gold inlay gleaming faintly in the torchlight. Its owner was sprawled unconscious in the sleeping loft above, but the women were all up, moving about and serving. “What sort of day do we have?”",
+      "vi": "“Đừng để ý đến con chim ăn mày khốn khổ đó, Jon, nó vừa xơi mất nửa phần thịt xông khói của ta đấy.” Lão Gấu ngồi tại bàn của Craster, dùng bữa sáng cùng các sĩ quan khác với bánh mì chiên, thịt xông khói và xúc xích ruột cừu. Chiếc rìu mới của Craster nằm trên bàn, những đường khảm vàng lấp lánh mờ nhạt dưới ánh đuốc. Chủ nhân của nó đang nằm bất tỉnh trong gác xép phía trên, nhưng tất cả phụ nữ đều đã dậy, đi lại và phục vụ. “Thời tiết hôm nay thế nào?”"
+    },
+    {
+      "id": "c029_p0166",
+      "en": "“Cold, but the rain has stopped.”",
+      "vi": "“Trời lạnh, nhưng mưa đã tạnh rồi.”"
+    },
+    {
+      "id": "c029_p0167",
+      "en": "“Very good. See that my horse is saddled and ready. I mean for us to ride within the hour. Have you eaten? Craster serves plain fare, but filling.”",
+      "vi": "“Rất tốt. Hãy lo việc đóng yên ngựa cho ta. Ta định chúng ta sẽ khởi hành trong vòng một giờ nữa. Ngươi đã ăn gì chưa? Craster phục vụ món ăn đạm bạc, nhưng cũng đủ no.”"
+    },
+    {
+      "id": "c029_p0168",
+      "en": "*I will not eat Craster’s food,* he decided suddenly. “I broke my fast with the men, my lord.” Jon shooed the raven off Longclaw. The bird hopped back to Mormont’s shoulder, where it promptly shat. “You might have done that on Snow instead of saving it for me,” the Old Bear grumbled. The raven *quorked*.",
+      "vi": "*Ta sẽ không ăn đồ của Craster,* cậu đột nhiên quyết định. “Con đã ăn sáng cùng các anh em rồi, thưa lãnh chúa.” Jon xua con quạ khỏi thanh Longclaw. Con chim nhảy trở lại vai Mormont, nơi nó lập tức phóng uế. “Đáng lẽ ngươi nên làm thế trên người Snow thay vì để dành cho ta,” Lão Gấu càu nhàu. Con quạ kêu *quác*."
+    },
+    {
+      "id": "c029_p0169",
+      "en": "He found Sam behind the hall, standing with Gilly at the broken rabbit hutch. She was helping him back into his cloak, but when she saw Jon she stole away. Sam gave him a look of wounded reproach. “I thought you would help her.”",
+      "vi": "Cậu tìm thấy Sam phía sau đại sảnh, đang đứng cùng Gilly bên chuồng thỏ đổ nát. Cô đang giúp anh mặc lại áo choàng, nhưng khi thấy Jon, cô lén lút bỏ đi. Sam nhìn cậu với vẻ trách móc đầy tổn thương. “Ta cứ tưởng ngươi sẽ giúp cô ấy.”"
+    },
+    {
+      "id": "c029_p0170",
+      "en": "“And how was I to do that?” Jon said sharply. “Take her with us, wrapped up in your cloak? We were commanded not to—”",
+      "vi": "“Và ta phải làm thế bằng cách nào?” Jon gắt gỏng. “Mang cô ấy theo cùng chúng ta, bọc trong áo choàng của ngươi à? Chúng ta đã được lệnh là không được—”"
+    },
+    {
+      "id": "c029_p0171",
+      "en": "“I know,” said Sam guiltily, “but she was afraid. I know what it is to be afraid. I told her . . .” He swallowed.",
+      "vi": "“Ta biết,” Sam nói đầy tội lỗi, “nhưng cô ấy sợ hãi. Ta hiểu cảm giác sợ hãi là thế nào. Ta đã nói với cô ấy . . .” Anh nuốt khan."
+    },
+    {
+      "id": "c029_p0172",
+      "en": "“*What?* That we’d take her with us?”",
+      "vi": "“*Cái gì?* Rằng chúng ta sẽ mang cô ấy đi cùng?”"
+    },
+    {
+      "id": "c029_p0173",
+      "en": "Sam’s fat face blushed a deep red. “On the way home.” He could not meet Jon’s eyes. “She’s going to have a baby.”",
+      "vi": "Khuôn mặt béo mập của Sam đỏ bừng. “Trên đường trở về.” Anh không dám nhìn vào mắt Jon. “Cô ấy sắp có con.”"
+    },
+    {
+      "id": "c029_p0174",
+      "en": "“Sam, have you taken leave of all your sense? We may not even return this way. And if we do, do you think the Old Bear is going to let you pack off one of Craster’s wives?”",
+      "vi": "“Sam, ngươi mất trí rồi sao? Chúng ta thậm chí có thể không quay lại đường này. Và nếu có, ngươi nghĩ Lão Gấu sẽ để ngươi mang đi một trong những người vợ của Craster à?”"
+    },
+    {
+      "id": "c029_p0175",
+      "en": "“I thought . . . maybe by then I could think of a way . . .”",
+      "vi": "“Ta nghĩ . . . có lẽ đến lúc đó ta có thể nghĩ ra cách . . .”"
+    },
+    {
+      "id": "c029_p0176",
+      "en": "“I have no time for this, I have horses to groom and saddle.” Jon walked away as confused as he was angry. Sam’s heart was as big as the rest of him, but for all his reading he could be as thick as Grenn at times. It was impossible, and dishonorable besides. *So why do I feel so ashamed?*",
+      "vi": "“Ta không có thời gian cho việc này, ta còn phải chải lông và đóng yên cho ngựa.” Jon bỏ đi, vừa bối rối vừa giận dữ. Trái tim của Sam cũng to lớn như thân hình của anh, nhưng dù đọc nhiều sách, đôi khi anh vẫn ngốc nghếch như Grenn. Điều đó là không thể, và hơn nữa còn là vô liêm sỉ. *Vậy tại sao mình lại cảm thấy xấu hổ thế này?*"
+    },
+    {
+      "id": "c029_p0177",
+      "en": "Jon took his accustomed position at Mormont’s side as the Night’s Watch streamed out past the skulls on Craster’s gate. They struck off north and west along a crooked game trail. Melting ice dripped down all about them, a slower sort of rain with its own soft music. North of the compound, the brook was in full spate, choked with leaves and bits of wood, but the scouts had found where the ford lay and the column was able to splash across. The water ran as high as a horse’s belly. Ghost swam, emerging on the bank with his white fur dripping brown. When he shook, spraying mud and water in all directions, Mormont said nothing, but on his shoulder the raven screeched.",
+      "vi": "Jon trở lại vị trí quen thuộc bên cạnh Mormont khi Đội Tuần Đêm nối đuôi nhau đi qua những chiếc đầu lâu trên cổng của Craster. Họ tiến về phía bắc và tây dọc theo một lối mòn thú chạy ngoằn ngoèo. Băng tan nhỏ giọt xung quanh họ, một kiểu mưa chậm rãi với thứ âm nhạc êm dịu riêng. Phía bắc khu trại, con suối đang dâng cao, nghẽn đầy lá và cành cây, nhưng đội trinh sát đã tìm thấy chỗ cạn và đoàn quân có thể lội qua. Nước dâng cao đến tận bụng ngựa. Ghost bơi qua, trồi lên bờ với bộ lông trắng đẫm bùn nâu. Khi nó rũ mình, bắn bùn và nước tung tóe khắp nơi, Mormont không nói gì, nhưng con quạ trên vai ông kêu lên chói tai."
+    },
+    {
+      "id": "c029_p0178",
+      "en": "“My lord,” Jon said quietly as the wood closed in around them once more. “Craster has no sheep. Nor any sons.”",
+      "vi": "“Thưa lãnh chúa,” Jon khẽ nói khi những cánh rừng bao bọc lấy họ một lần nữa. “Craster không có cừu. Cũng chẳng có con trai.”"
+    },
+    {
+      "id": "c029_p0179",
+      "en": "Mormont made no answer.",
+      "vi": "Mormont không trả lời."
+    },
+    {
+      "id": "c029_p0180",
+      "en": "“At Winterfell one of the serving women told us stories,” Jon went on. “She used to say that there were wildlings who would lay with the Others to birth half-human children.”",
+      "vi": "“Tại Winterfell, một trong những người hầu gái đã kể cho chúng con nghe những câu chuyện,” Jon tiếp tục. “Bà ấy thường nói rằng có những người Man Tộc đã giao phối với Bóng Trắng để sinh ra những đứa trẻ nửa người.”"
+    },
+    {
+      "id": "c029_p0181",
+      "en": "“Hearth tales. Does Craster seem less than human to you?”",
+      "vi": "“Chuyện kể bên lò sưởi. Ngươi thấy Craster có điểm nào không giống con người ư?”"
+    },
+    {
+      "id": "c029_p0182",
+      "en": "*In half a hundred ways.* “He gives his sons to the wood.”",
+      "vi": "*Hàng vạn điểm không giống.* “Lão dâng con trai mình cho rừng sâu.”"
+    },
+    {
+      "id": "c029_p0183",
+      "en": "A long silence. Then: “Yes.” And *“Yes,”* the raven muttered, strutting. *“Yes, yes, yes.”*",
+      "vi": "Một khoảng lặng kéo dài. Rồi: “Phải.” Và *“Phải,”* con quạ cất giọng khàn khàn, bước điệu đà. *“Phải, phải, phải.”*"
+    },
+    {
+      "id": "c029_p0184",
+      "en": "“You knew?”",
+      "vi": "“Ngài đã biết từ trước?”"
+    },
+    {
+      "id": "c029_p0185",
+      "en": "“Smallwood told me. Long ago. All the rangers know, though few will talk of it.”",
+      "vi": "“Smallwood đã nói cho ta biết. Từ rất lâu rồi. Tất cả các kiểm lâm đều biết, dù ít ai dám bàn đến.”"
+    },
+    {
+      "id": "c029_p0186",
+      "en": "“Did my uncle know?”",
+      "vi": "“Chú cháu có biết không?”"
+    },
+    {
+      "id": "c029_p0187",
+      "en": "“All the rangers,” Mormont repeated. “You think I ought to stop him. Kill him if need be.” The Old Bear sighed. “Were it only that he wished to rid himself of some mouths, I’d gladly send Yoren or Conwys to collect the boys. We could raise them to the black and the Watch would be that much the stronger. But the wildlings serve crueler gods than you or I. These boys are Craster’s offerings. His prayers, if you will.”",
+      "vi": "“Tất cả các kiểm lâm,” Mormont lặp lại. “Ngươi nghĩ ta nên ngăn hắn lại ư. Giết hắn nếu cần thiết.” Con Gấu Già thở dài. “Nếu chỉ là lão muốn tus bớt mấy miệng ăn, ta đã sẵn lòng sai Yoren hay Conwys đến đón mấy đứa trẻ rồi. Chúng ta có thể rèn giũa chúng khoác áo đen và Đội Tuần Đêm sẽ càng thêm vững mạnh. Nhưng Man Tộc phụng sự những vị thần tàn nhẫn hơn ngươi hay ta. Những đứa trẻ này là lễ vật của Craster. Những lời cầu nguyện của lão, nếu ngươi muốn gọi thế.”"
+    },
+    {
+      "id": "c029_p0188",
+      "en": "*His wives must offer different prayers,* Jon thought.",
+      "vi": "*Những người vợ của lão chắc hẳn phải dâng những lời cầu nguyện khác,* Jon thầm nghĩ."
+    },
+    {
+      "id": "c029_p0189",
+      "en": "“How is it you came to know this?” the Old Bear asked him. “From one of Craster’s wives?”",
+      "vi": "“Sao ngươi lại biết được chuyện này?” Cón Gấu Già hỏi cậu. “Từ một trong những người vợ của Craster ư?”"
+    },
+    {
+      "id": "c029_p0190",
+      "en": "“Yes, my lord,” Jon confessed. “I would sooner not tell you which. She was frightened and wanted help.”",
+      "vi": "“Vâng, thưa lãnh chúa,” Jon thành khẩn thú nhận. “Con xin phép không nói đó là ai. Cô ấy hoảng sợ và muốn được giúp đỡ.”"
+    },
+    {
+      "id": "c029_p0191",
+      "en": "“The wide world is full of people wanting help, Jon. Would that some could find the courage to help themselves. Craster sprawls in his loft even now, stinking of wine and lost to sense. On his board below lies a sharp new axe. Were it me, I’d name it “Answered Prayer’ and make an end.”",
+      "vi": "“Thế giới rộng lớn này có rất nhiều kẻ muốn được giúp đỡ, Jon. Ước gì một vài người trong số họ tìm được dũng khí để tự giúp chính mình. Craster lúc này vẫn đang nằm khèo trên gác xép, nồng nặc mùi rượu và bất tỉnh nhân sự. Ngay trên tấm ván bên dưới của lão có một chiếc rìu mới bén ngót. Nếu là ta, ta sẽ đặt tên cho nó là ‘Lời Cầu Nguyện Được Đáp Lời’ và chấm dứt mọi chuyện.”"
+    },
+    {
+      "id": "c029_p0192",
+      "en": "*Yes.* Jon thought of Gilly. She and her sisters. They were nineteen, and Craster was one, but . . .",
+      "vi": "*Vâng.* Jon nghĩ đến Gilly. Cô ấy và các chị em của mình. Họ mới mười chín tuổi, còn Craster đã già, nhưng..."
+    },
+    {
+      "id": "c029_p0193",
+      "en": "“Yet it would be an ill day for us if Craster died. Your uncle could tell you of the times Craster’s Keep made the difference between life and death for our rangers.”",
+      "vi": "“Tuy nhiên, nếu Craster chết thì đó sẽ là một ngày tồi tệ cho chúng ta. Chú của ngươi có thể kể cho ngươi nghe về những lần Thành Trì của Craster là ranh giới giữa sự sống và cái chết cho các kiểm lâm của chúng ta.”"
+    },
+    {
+      "id": "c029_p0194",
+      "en": "“My father . . .” He hesitated.",
+      "vi": "“Cha con . . .” Cậu ngập ngừng."
+    },
+    {
+      "id": "c029_p0195",
+      "en": "“Go on, Jon. Say what you would say.”",
+      "vi": "“Nói tiếp đi, Jon. Cứ nói những gì con định nói đi.”"
+    },
+    {
+      "id": "c029_p0196",
+      "en": "“My father once told me that some men are not worth having,” Jon finished. “A bannerman who is brutal or unjust dishonors his liege lord as well as himself.”",
+      "vi": "“Cha con từng bảo với con rằng có những kẻ không đáng được cứu,” Jon dứt khoát. “Một chư hầu tàn bạo hay bất công sẽ làm nhục cả lãnh chúa của hắn lẫn chính bản thân hắn.”"
+    },
+    {
+      "id": "c029_p0197",
+      "en": "“Craster is his own man. He has sworn us no vows. Nor is he subject to our laws. Your heart is noble, Jon, but learn a lesson here. We cannot set the world to rights. That is not our purpose. The Night’s Watch has other wars to fight.”",
+      "vi": "“Craster là kẻ độc lập. Lão chưa từng tuyên thệ với chúng ta. Lão cũng không phải tuân theo luật pháp của chúng ta. Trái tim ngươi rất cao thượng, Jon, nhưng hãy rút ra bài học ở đây đi. Chúng ta không thể sửa chữa tất cả mọi bất công trên đời. Đó không phải mục đích của chúng ta. Đội Tuần Đêm còn những cuộc chiến khác phải đương đầu.”"
+    },
+    {
+      "id": "c029_p0198",
+      "en": "*Other wars. Yes. I must remember.* “Jarman Buckwell said I might have need of my sword soon.”",
+      "vi": "*Những cuộc chiến khác. Vâng. Con phải ghi nhớ điều đó.* “Jarman Buckwell nói rằng chẳng mấy chốc con sẽ phải cần đến thanh kiếm của mình.”"
+    },
+    {
+      "id": "c029_p0199",
+      "en": "“Did he?” Mormont did not seem pleased. “Craster said much and more last night, and confirmed enough of my fears to condemn me to a sleepless night on his floor. Mance Rayder is gathering his people together in the Frostfangs. That’s why the villages are empty. It is the same tale that Ser Denys Mallister had from the wildling his men captured in the Gorge, but Craster has added the *where,* and that makes all the difference.”",
+      "vi": "“Hắn nói thế ư?” Mormont có vẻ không hài lòng. “Craster đã nói rất nhiều điều vào đêm qua, và xác nhận đủ những nỗi sợ của ta để khiến ta mất ngủ suốt một đêm trên sàn nhà của lão. Mance Rayder đang tập hợp người dân của hắn lại tại Răng Nanh Sương Giá. Đó là lý do tại sao các ngôi làng đều trống không. Câu chuyện cũng y hệt những gì Thường Hiệp sĩ Denys Mallister nghe được từ tên Man Tộc mà người của ông ấy bắt được ở Hẻm Núi, nhưng Craster đã bổ sung thêm *địa điểm*, và điều đó tạo nên sự khác biệt lớn.”"
+    },
+    {
+      "id": "c029_p0200",
+      "en": "“Is he making a city, or an army?”",
+      "vi": "“Hắn đang xây dựng một thành phố, hay một đội quân?”"
+    },
+    {
+      "id": "c029_p0201",
+      "en": "“Now, that is the question. How many wildlings are there? How many men of fighting age? No one knows with certainty. The Frostfangs are cruel, inhospitable, a wilderness of stone and ice. They will not long sustain any great number of people. I can see only one purpose in this gathering. Mance Rayder means to strike south, into the Seven Kingdoms.”",
+      "vi": "“Đó chính là câu hỏi. Có bao nhiêu Man Tộc ở đó? Bao nhiêu kẻ đủ sức cầm vũ khí? Không ai biết chắc chắn cả. Răng Nanh Sương Giá là nơi tàn khốc, không thể dung thân, một vùng hoang dã của đá và băng. Chúng sẽ không thể duy trì một lượng người lớn ở đó lâu được. Ta chỉ thấy một mục đích duy nhất trong cuộc tập hợp này. Mance Rayder định đánh xuống phía nam, tiến vào Bảy Vương Quốc.”"
+    },
+    {
+      "id": "c029_p0202",
+      "en": "“Wildlings have invaded the realm before.” Jon had heard the tales from Old Nan and Maester Luwin both, back at Winterfell. “Raymun Redbeard led them south in the time of my grandfather’s grandfather, and before him there was a king named Bael the Bard.”",
+      "vi": "“Man Tộc đã từng xâm lược vương quốc trước đây rồi.” Jon đã nghe những câu chuyện đó từ cả bà già Nan lẫn Học sĩ (Maester) Luwin, khi còn ở Winterfell. “Raymun Râu Đỏ đã dẫn chúng xuống phía nam vào thời của ông cố của ông nội ta, và trước hắn còn có một vị vua tên là Bael Nhạc Sĩ.”"
+    },
+    {
+      "id": "c029_p0203",
+      "en": "“Aye, and long before them came the Horned Lord and the brother kings Gendel and Gorne, and in ancient days Joramun, who blew the Horn of Winter and woke giants from the earth. Each man of them broke his strength on the Wall, or was broken by the power of Winterfell on the far side . . . but the Night’s Watch is only a shadow of what we were, and who remains to oppose the wildlings besides us? The Lord of Winterfell is dead, and his heir has marched his strength south to fight the Lannisters. The wildlings may never again have such a chance as this. I knew Mance Rayder, Jon. He is an oathbreaker, yes . . . but he has eyes to see, and no man has ever dared to name him faintheart.”",
+      "vi": "“Phải, và từ rất lâu trước họ còn có Lãnh chúa Sừng và hai anh em vua Gendel và Gorne, và trong những ngày cổ xưa là Joramun, kẻ đã thổi chiếc Tù và Mùa Đông để đánh thức những gã khổng lồ từ lòng đất. Mỗi kẻ trong số chúng đều đã tan vỡ sức mạnh trước Bức Tường, hoặc bị sức mạnh của Winterfell nghiền nát ở phía bên kia... nhưng Đội Tuần Đêm giờ chỉ còn là cái bóng của chính mình, và ngoài chúng ta ra thì còn ai chống lại Man Tộc nữa? Lãnh chúa thành Winterfell đã chết, và người thừa kế của ngài đã dẫn quân xuống phía nam để chiến đấu với nhà Lannister. Man Tộc có lẽ sẽ không bao giờ có cơ hội nào tốt hơn thế này. Ta từng biết Mance Rayder, Jon. Hắn là kẻ phản bội lời thề, đúng vậy... nhưng hắn có đôi mắt để nhìn thấu sự việc, và chưa từng có ai dám gọi hắn là kẻ nhát gan.”"
+    },
+    {
+      "id": "c029_p0204",
+      "en": "“What will we do?” asked Jon.",
+      "vi": "“Chúng ta sẽ làm gì đây?” Jon hỏi."
+    },
+    {
+      "id": "c029_p0205",
+      "en": "“Find him,” said Mormont. “Fight him. Stop him.”",
+      "vi": "“Tìm hắn,” Mormont nói. “Chiến đấu với hắn. Ngăn chặn hắn.”"
+    },
+    {
+      "id": "c029_p0206",
+      "en": "*Three hundred,* thought Jon, *against the fury of the wild.* His fingers opened and closed.",
+      "vi": "*Ba trăm người,* Jon nghĩ, *chống lại sự cuồng nộ của vùng đất hoang dã.* Những ngón tay cậu nắm lại rồi buông ra."
+    }
+  ]
+}

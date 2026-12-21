@@ -1,0 +1,136 @@
+[
+  {
+    "id": "book1",
+    "shortLabel": "GoT 1",
+    "title": "A Game of Thrones",
+    "titleVi": "Tập 1: Trò Chơi Vương Quyền",
+    "author": "George R. R. Martin",
+    "dataDir": "../data/bilingual",
+    "audioDir": "audio/vi",
+    "cover": "assets/images/cover.jpeg",
+    "defaultChapter": "chapter_004",
+    "hasStaticVi": true,
+    "staticViDir": "vi"
+  },
+  {
+    "id": "book2",
+    "shortLabel": "GoT 2",
+    "title": "A Clash of Kings",
+    "titleVi": "Tập 2: Cuộc Chiến Của Các Vị Vua",
+    "author": "George R. R. Martin",
+    "dataDir": "../data/books/book2/bilingual",
+    "audioDir": "audio/book2/vi",
+    "cover": "assets/images/book2/cover.jpeg",
+    "defaultChapter": "chapter_006",
+    "hasStaticVi": false
+  },
+  {
+    "id": "dune1",
+    "shortLabel": "Dune 1",
+    "title": "Dune",
+    "titleVi": "Dune — Xứ Cát (Tập 1)",
+    "author": "Frank Herbert",
+    "dataDir": "../data/books/dune1/bilingual",
+    "audioDir": "audio/dune1/vi",
+    "cover": "assets/images/dune1/9781101658055_cover.jpg",
+    "defaultChapter": "chapter_009",
+    "hasStaticVi": true,
+    "staticViDir": "vi_dune1",
+    "galleryMain": [
+      ["assets/images/dune1/9781101658055_cover.jpg", "Bìa sách — Dune (Tập 1)"],
+      ["assets/images/dune1/9781101658055_title_page.jpg", "Trang nhan đề gốc"],
+      ["assets/images/dune1/866-1.png", "Bản đồ hành tinh Arrakis (Dune)"]
+    ],
+    "galleryCrests": []
+  },
+  {
+    "id": "dune2",
+    "shortLabel": "Dune 2",
+    "title": "Dune Messiah",
+    "titleVi": "Dune 2 — Đấng Cứu Thế Xứ Cát",
+    "author": "Frank Herbert",
+    "dataDir": "../data/books/dune2/bilingual",
+    "audioDir": "audio/dune2/vi",
+    "cover": "assets/images/dune2/9781101157879_cover.jpg",
+    "defaultChapter": "chapter_009",
+    "hasStaticVi": true,
+    "staticViDir": "vi_dune2",
+    "galleryMain": [
+      ["assets/images/dune2/9781101157879_cover.jpg", "Bìa sách — Dune Messiah (Tập 2)"],
+      ["assets/images/dune2/9781101157879_title_page.jpg", "Trang nhan đề gốc"]
+    ],
+    "galleryCrests": []
+  },
+  {
+    "id": "dune3",
+    "shortLabel": "Dune 3",
+    "title": "Children of Dune",
+    "titleVi": "Dune 3 — Những Đứa Con Của Xứ Cát",
+    "author": "Frank Herbert",
+    "dataDir": "../data/books/dune3/bilingual",
+    "audioDir": "audio/dune3/vi",
+    "cover": "assets/images/dune3/9781440630514_cover.jpg",
+    "defaultChapter": "chapter_009",
+    "hasStaticVi": true,
+    "staticViDir": "vi_dune3",
+    "galleryMain": [
+      ["assets/images/dune3/9781440630514_cover.jpg", "Bìa sách — Children of Dune (Tập 3)"],
+      ["assets/images/dune3/9781440630514_title_page.jpg", "Trang nhan đề gốc"]
+    ],
+    "galleryCrests": []
+  },
+  {
+    "id": "dune4",
+    "shortLabel": "Dune 4",
+    "title": "God Emperor of Dune",
+    "titleVi": "Dune 4 — Hoàng Đế Thần Thánh Xứ Cát",
+    "author": "Frank Herbert",
+    "dataDir": "../data/books/dune4/bilingual",
+    "audioDir": "audio/dune4/vi",
+    "cover": "assets/images/dune4/9781440631979_cover.jpg",
+    "defaultChapter": "chapter_010",
+    "hasStaticVi": true,
+    "staticViDir": "vi_dune4",
+    "galleryMain": [
+      ["assets/images/dune4/9781440631979_cover.jpg", "Bìa sách — God Emperor of Dune (Tập 4)"],
+      ["assets/images/dune4/9781440631979_title_page.jpg", "Trang nhan đề gốc"]
+    ],
+    "galleryCrests": []
+  },
+  {
+    "id": "dune5",
+    "shortLabel": "Dune 5",
+    "title": "Heretics of Dune",
+    "titleVi": "Dune 5 — Những Kẻ Dị Giáo Xứ Cát",
+    "author": "Frank Herbert",
+    "dataDir": "../data/books/dune5/bilingual",
+    "audioDir": "audio/dune5/vi",
+    "cover": "assets/images/dune5/9781440619649_cover.jpg",
+    "defaultChapter": "chapter_008",
+    "hasStaticVi": true,
+    "staticViDir": "vi_dune5",
+    "galleryMain": [
+      ["assets/images/dune5/9781440619649_cover.jpg", "Bìa sách — Heretics of Dune (Tập 5)"],
+      ["assets/images/dune5/9781440619649_title_page.jpg", "Trang nhan đề gốc"]
+    ],
+    "galleryCrests": []
+  },
+  {
+    "id": "dune6",
+    "shortLabel": "Dune 6",
+    "title": "Chapterhouse: Dune",
+    "titleVi": "Dune 6 — Thánh Đường Xứ Cát",
+    "author": "Frank Herbert",
+    "dataDir": "../data/books/dune6/bilingual",
+    "audioDir": "audio/dune6/vi",
+    "cover": "assets/images/dune6/9781440619236_cover.jpg",
+    "defaultChapter": "chapter_008",
+    "hasStaticVi": true,
+    "staticViDir": "vi_dune6",
+    "galleryMain": [
+      ["assets/images/dune6/9781440619236_cover.jpg", "Bìa sách — Chapterhouse: Dune (Tập 6)"],
+      ["assets/images/dune6/9781440619236_title_page.jpg", "Trang nhan đề gốc"]
+    ],
+    "galleryCrests": []
+  }
+]
