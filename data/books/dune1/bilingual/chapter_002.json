@@ -1,0 +1,214 @@
+{
+  "chapter_id": "chapter_002",
+  "source_file": "xhtml/frontmatter001.xhtml",
+  "title_en": "FRONTMATTER001",
+  "title_vi": "Mở đầu",
+  "section_type": "front_matter",
+  "paragraphs": [
+    {
+      "id": "c002_p0001",
+      "en": "PRAISE FOR THE DUNE CHRONICLES",
+      "vi": "LỜI CA NGỢI BỘ BIÊN NIÊN SỬ DUNE"
+    },
+    {
+      "id": "c002_p0002",
+      "en": "*DUNE*",
+      "vi": "*DUNE (XỨ CÁT)*"
+    },
+    {
+      "id": "c002_p0003",
+      "en": "“An astonishing science fiction phenomenon.”",
+      "vi": "“Một hiện tượng khoa học viễn tưởng đáng kinh ngạc.”"
+    },
+    {
+      "id": "c002_p0004",
+      "en": "*—*The Washington Post**",
+      "vi": "*—*The Washington Post**"
+    },
+    {
+      "id": "c002_p0005",
+      "en": "“Powerful, convincing, and most ingenious.”",
+      "vi": "“Đầy sức mạnh, vô cùng thuyết phục và cực kỳ tinh tế.”"
+    },
+    {
+      "id": "c002_p0006",
+      "en": "—Robert A. Heinlein",
+      "vi": "—Robert A. Heinlein"
+    },
+    {
+      "id": "c002_p0007",
+      "en": "“Herbert’s creation of this universe, with its intricate development and analysis of ecology, religion, politics, and philosophy, remains one of the supreme and seminal achievements in science fiction.”",
+      "vi": "“Việc Herbert kiến tạo nên vũ trụ này, với sự phát triển phức tạp và phân tích sâu sắc về sinh thái, tôn giáo, chính trị và triết học, vẫn là một trong những thành tựu tối cao và mang tính nền tảng của thể loại khoa học viễn tưởng.”"
+    },
+    {
+      "id": "c002_p0008",
+      "en": "*—The Louisville Times*",
+      "vi": "*—The Louisville Times*"
+    },
+    {
+      "id": "c002_p0009",
+      "en": "“One of the landmarks of modern science fiction…an amazing feat of creation.”",
+      "vi": "“Một trong những cột mốc của khoa học viễn tưởng hiện đại… một kỳ công sáng tạo đáng kinh ngạc.”"
+    },
+    {
+      "id": "c002_p0010",
+      "en": "—P. Schuyler Miller",
+      "vi": "—P. Schuyler Miller"
+    },
+    {
+      "id": "c002_p0011",
+      "en": "*DUNE MESSIAH*",
+      "vi": "*DUNE MESSIAH (ĐẤNG CỨU THẾ CỦA DUNE)*"
+    },
+    {
+      "id": "c002_p0012",
+      "en": "“Brilliant…It is all that *Dune* was, and maybe a little more.”",
+      "vi": "“Rực rỡ… Tác phẩm mang tất cả những gì mà *Dune* từng có, và thậm chí còn tuyệt vời hơn thế.”"
+    },
+    {
+      "id": "c002_p0013",
+      "en": "*—Galaxy Magazine*",
+      "vi": "*—Galaxy Magazine*"
+    },
+    {
+      "id": "c002_p0014",
+      "en": "“The perfect companion piece to *Dune*…fascinating.”",
+      "vi": "“Mảnh ghép hoàn hảo song hành cùng *Dune*… vô cùng hấp dẫn.”"
+    },
+    {
+      "id": "c002_p0015",
+      "en": "—*Challenging Destiny*",
+      "vi": "—*Challenging Destiny*"
+    },
+    {
+      "id": "c002_p0016",
+      "en": "*CHILDREN OF DUNE*",
+      "vi": "*CHILDREN OF DUNE (NHỮNG ĐỨA CON CỦA DUNE)*"
+    },
+    {
+      "id": "c002_p0017",
+      "en": "“A major event.”",
+      "vi": "“Một sự kiện lớn.”"
+    },
+    {
+      "id": "c002_p0018",
+      "en": "*—Los Angeles Times*",
+      "vi": "*—Los Angeles Times*"
+    },
+    {
+      "id": "c002_p0019",
+      "en": "“Ranging from palace intrigue and desert chases to religious speculation and confrontations with the supreme intelligence of the universe, there is something here for all science fiction fans.”",
+      "vi": "“Trải dài từ những âm mưu chốn cung đình và những cuộc rượt đuổi trên sa mạc cho đến những chiêm nghiệm tôn giáo và sự đối đầu với trí tuệ tối cao của vũ trụ, tác phẩm này có tất cả những gì mà mọi người hâm mộ khoa học viễn tưởng tìm kiếm.”"
+    },
+    {
+      "id": "c002_p0020",
+      "en": "*—Publishers Weekly*",
+      "vi": "*—Publishers Weekly*"
+    },
+    {
+      "id": "c002_p0021",
+      "en": "“Herbert adds enough new twists and turns to the ongoing saga that familiarity with the recurring elements brings pleasure.”",
+      "vi": "“Herbert mang đến thêm vô số bước ngoặt và nút thắt mới cho sử thi đang tiếp diễn, khiến việc quen thuộc với các yếu tố lặp lại lại mang đến một niềm thích thú riêng.”"
+    },
+    {
+      "id": "c002_p0022",
+      "en": "*—Challenging Destiny*",
+      "vi": "*—Challenging Destiny*"
+    },
+    {
+      "id": "c002_p0023",
+      "en": "*GOD EMPEROR OF DUNE*",
+      "vi": "*GOD EMPEROR OF DUNE*"
+    },
+    {
+      "id": "c002_p0024",
+      "en": "“Rich fare…heady stuff.”",
+      "vi": "“Một bữa tiệc thịnh soạn... đầy chất men say.”"
+    },
+    {
+      "id": "c002_p0025",
+      "en": "*—Los Angeles Times*",
+      "vi": "*—Los Angeles Times*"
+    },
+    {
+      "id": "c002_p0026",
+      "en": "“A fourth visit to distant Arrakis that is every bit as fascinating as the other three—every bit as timely.”",
+      "vi": "“Lần ghé thăm thứ tư đến hành tinh Arrakis xa xôi vẫn hấp dẫn chẳng kém gì ba lần trước—và thời sự chẳng kém gì.”"
+    },
+    {
+      "id": "c002_p0027",
+      "en": "*—Time*",
+      "vi": "*—Time*"
+    },
+    {
+      "id": "c002_p0028",
+      "en": "“Book four of the Dune series has many of the same strengths as the previous three, and I was indeed kept up late at night.”",
+      "vi": "“Cuốn sách thứ tư trong series Dune mang nhiều thế mạnh tương tự ba phần trước, và quả thật nó đã khiến tôi phải thức khuya.”"
+    },
+    {
+      "id": "c002_p0029",
+      "en": "*—Challenging Destiny*",
+      "vi": "*—Challenging Destiny*"
+    },
+    {
+      "id": "c002_p0030",
+      "en": "*HERETICS OF DUNE*",
+      "vi": "*HERETICS OF DUNE*"
+    },
+    {
+      "id": "c002_p0031",
+      "en": "“A monumental piece of imaginative architecture…indisputably magical.”",
+      "vi": "“Một tác phẩm kiến trúc tưởng tượng vĩ đại... mang sức hút kỳ diệu không thể chối cãi.”"
+    },
+    {
+      "id": "c002_p0032",
+      "en": "*—Los Angeles Herald Examiner*",
+      "vi": "*—Los Angeles Herald Examiner*"
+    },
+    {
+      "id": "c002_p0033",
+      "en": "“Appealing and gripping…fascinating detail, yet cloaked in mystery and mysticism.”",
+      "vi": "“Hấp dẫn và lôi cuốn... những chi tiết đầy mê hoặc, lại được bao bọc trong màn sương huyền bí và thần bí.”"
+    },
+    {
+      "id": "c002_p0034",
+      "en": "*—The Milwaukee Journal*",
+      "vi": "*—The Milwaukee Journal*"
+    },
+    {
+      "id": "c002_p0035",
+      "en": "“Herbert works wonders with some new speculation and an entirely new batch of characters. He weaves together several fascinating story lines with almost the same mastery as informed *Dune*, and keeps the reader intent on the next revelation or twist.”",
+      "vi": "“Herbert tạo nên những điều kỳ diệu với những suy đoán mới mẻ và một dàn nhân vật hoàn toàn mới. Ông đan xen nhiều tuyến truyện hấp dẫn với sự thành thạo gần như tương đương tập *Dune* nguyên bản, đồng thời giữ cho người đọc luôn hướng sự chú ý về những hé lộ hay cú twist tiếp theo.”"
+    },
+    {
+      "id": "c002_p0036",
+      "en": "*—Challenging Destiny*",
+      "vi": "*—Challenging Destiny*"
+    },
+    {
+      "id": "c002_p0037",
+      "en": "*CHAPTERHOUSE: DUNE*",
+      "vi": "*CHAPTERHOUSE: DUNE*"
+    },
+    {
+      "id": "c002_p0038",
+      "en": "“Compelling…a worthy addition to this durable and deservedly popular series.”",
+      "vi": "“Thuyết phục... một sự bổ sung xứng đáng cho series bền bỉ và nổi tiếng một cách hoàn toàn xứng đáng này.”"
+    },
+    {
+      "id": "c002_p0039",
+      "en": "*—The New York Times*",
+      "vi": "*—The New York Times*"
+    },
+    {
+      "id": "c002_p0040",
+      "en": "“The vast and fascinating Dune saga sweeps on—as exciting and gripping as ever.”",
+      "vi": "“Sử thi Dune bao la và đầy mê hoặc vẫn đang tiếp diễn—hồi hộp và lôi cuốn hơn bao giờ hết.”"
+    },
+    {
+      "id": "c002_p0041",
+      "en": "*—Kirkus Reviews*",
+      "vi": "*—Kirkus Reviews*"
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "chapter_id": "chapter_012",
+  "source_file": "xhtml/12_Chapter_4.xhtml",
+  "title_en": "Chapter 4",
+  "title_vi": "Chapter 4",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c012_p0001",
+      "en": "The advent of the Field Process shield and the lasgun with their explosive interaction, deadly to attacker and attacked, placed the current determinatives on weapons technology. We need not go into the special role of atomics. The fact that any Family in my Empire could so deploy its atomics as to destroy the planetary bases of fifty or more other Families causes some nervousness, true. But all of us possess precautionary plans for devastating retaliation. Guild and Landsraad contain the keys which hold this force in check. No, my concern goes to the development of humans as special weapons. Here is a virtually unlimited field which a few powers are developing.",
+      "vi": "Sự ra đời của khiên năng lượng theo Quy trình Trường lực và súng laser (lasgun) với tương tác nổ chết người của chúng, gây nguy hiểm cho cả kẻ tấn công lẫn người bị tấn công, đã đặt ra những yếu tố quyết định hiện nay đối với công nghệ vũ khí. Chúng ta không cần đi sâu vào vai trò đặc biệt của vũ khí nguyên tử. Sự thật là bất kỳ Gia tộc nào trong Đế Quốc của ta cũng có thể triển khai vũ khí nguyên tử để tiêu diệt các căn cứ hành tinh của năm mươi Gia tộc khác hoặc hơn thế nữa, điều đó quả thực gây ra chút bất an. Nhưng tất cả chúng ta đều sở hữu những kế hoạch phòng ngừa cho một cuộc trả đũa tàn khốc. Hiệp hội Không gian (Spacing Guild) và Hội đồng Landsraad nắm giữ những chiếc chìa khóa để kiểm soát lực lượng này. Không, mối bận tâm của ta hướng về sự phát triển của con người như những loại vũ khí đặc biệt. Đây là một lĩnh vực gần như vô hạn mà một vài thế lực đang khai thác."
+    },
+    {
+      "id": "c012_p0002",
+      "en": "—MUAD’DIB: LECTURE TO THE WAR COLLEGE",
+      "vi": "—MUAD’DIB: BÀI GIẢNG TẠI HỌC VIỆN CHIẾN TRANH"
+    },
+    {
+      "id": "c012_p0003",
+      "en": "FROM THE STILGAR CHRONICLE",
+      "vi": "TRÍCH TỪ BIÊN NIÊN SỬ STILGAR"
+    },
+    {
+      "id": "c012_p0004",
+      "en": "The old man stood in his doorway peering out with blue-in-blue eyes. The eyes were veiled by that native suspicion all desert folk held for strangers. Bitter lines tortured the edges of his mouth where it could be seen through a fringe of white beard. He wore no stillsuit and it said much that he ignored this fact in the full knowledge of the moisture pouring from his house through the open door.",
+      "vi": "Ông lão đứng nơi ngưỡng cửa, nhìn ra ngoài bằng đôi mắt xanh thẳm. Đôi mắt ấy bị che khuất bởi sự nghi kỵ bản năng mà mọi cư dân sa mạc đều dành cho người lạ. Những nếp nhăn cay đắng hằn sâu nơi khóe miệng, nơi có thể nhìn thấy qua lớp râu trắng. Ông không mặc bộ đồ lọc nước (stillsuit), và việc ông phớt lờ điều này khi biết rõ hơi ẩm đang thoát ra từ ngôi nhà qua cánh cửa mở cho thấy rất nhiều điều."
+    },
+    {
+      "id": "c012_p0005",
+      "en": "Scytale bowed, gave the greeting signal of the conspiracy.",
+      "vi": "Scytale cúi đầu, thực hiện tín hiệu chào của âm mưu."
+    },
+    {
+      "id": "c012_p0006",
+      "en": "From somewhere behind the old man came the sound of a rebec wailing through the atonal dissonance of *semuta* music. The old man’s manner carried no drug dullness, an indication that semuta was the weakness of another. It seemed strange to Scytale, though, to find that sophisticated vice in this place.",
+      "vi": "Từ đâu đó phía sau ông lão vọng lại tiếng đàn rebec nức nở xuyên qua sự bất hòa phi âm điệu của âm nhạc *semuta*. Thái độ của ông lão không hề có vẻ đờ đẫn do thuốc, một dấu hiệu cho thấy semuta là điểm yếu của kẻ khác. Tuy nhiên, Scytale cảm thấy lạ lùng khi bắt gặp thói hư tật xấu tinh vi đó ở nơi này."
+    },
+    {
+      "id": "c012_p0007",
+      "en": "“Greetings from afar,” Scytale said, smiling through the flat-featured face he had chosen for this encounter. It occurred to him, then, that this old man might recognize the chosen face. Some of the older Fremen here on Dune had known Duncan Idaho.",
+      "vi": "“Lời chào từ phương xa,” Scytale nói, mỉm cười qua khuôn mặt phẳng lì mà hắn đã chọn cho cuộc gặp gỡ này. Khi đó, hắn chợt nghĩ rằng ông lão này có thể nhận ra khuôn mặt mình đã chọn. Một vài người Fremen lớn tuổi ở đây trên Dune từng biết Duncan Idaho."
+    },
+    {
+      "id": "c012_p0008",
+      "en": "The choice of features, which he had thought amusing, might have been a mistake, Scytale decided. But he dared not change the face out here. He cast nervous glances up and down the street. Would the old man never invite him inside?",
+      "vi": "Việc lựa chọn những đường nét mà hắn từng cho là thú vị, giờ đây Scytale quyết định, có lẽ là một sai lầm. Nhưng hắn không dám thay đổi khuôn mặt khi đang ở ngoài này. Hắn liếc nhìn đầy lo âu dọc theo con phố. Liệu ông lão có bao giờ mời hắn vào trong?"
+    },
+    {
+      "id": "c012_p0009",
+      "en": "“Did you know my son?” the old man asked.",
+      "vi": "“Ngươi có biết con trai ta không?” ông lão hỏi."
+    },
+    {
+      "id": "c012_p0010",
+      "en": "That, at least, was one of the countersigns. Scytale made the proper response, all the time keeping his eyes alert for any suspicious circumstance in his surroundings. He did not like his position here. The street was a cul-de-sac ending in this house. The houses all around had been built for veterans of the Jihad. They formed a suburb of Arrakeen which stretched into the Imperial Basin past Tiemag. The walls which hemmed in this street presented blank faces of dun plasmeld broken by dark shadows of sealed doorways and, here and there, scrawled obscenities. Beside this very door someone had chalked a pronouncement that one Beris had brought back to Arrakis a loathsome disease which deprived him of his manhood.",
+      "vi": "Ít nhất đó cũng là một trong những ám hiệu. Scytale đưa ra phản hồi phù hợp, trong khi vẫn giữ đôi mắt cảnh giác với bất kỳ tình huống đáng ngờ nào xung quanh. Hắn không thích vị trí của mình ở đây. Con phố là một ngõ cụt kết thúc tại ngôi nhà này. Tất cả những ngôi nhà xung quanh đều được xây dựng cho các cựu binh của Cuộc Thánh chiến. Chúng tạo thành một vùng ngoại ô của Arrakeen trải dài vào Lưu vực Đế Quốc qua Tiemag. Những bức tường bao quanh con phố này hiện ra với vẻ trống rỗng của chất plasmeld màu nâu, bị phá vỡ bởi những bóng tối của các khung cửa bị bịt kín và, đây đó, những lời tục tĩu được viết nguệch ngoạc. Ngay bên cạnh cánh cửa này, ai đó đã viết bằng phấn một tuyên bố rằng một người tên Beris đã mang về Arrakis một căn bệnh gớm ghiếc khiến anh ta mất đi khả năng đàn ông."
+    },
+    {
+      "id": "c012_p0011",
+      "en": "“Do you come in partnership?” the old man asked.",
+      "vi": "“Ngươi đến với tư cách đối tác sao?” ông lão hỏi."
+    },
+    {
+      "id": "c012_p0012",
+      "en": "“Alone,” Scytale said.",
+      "vi": "“Một mình,” Scytale nói."
+    },
+    {
+      "id": "c012_p0013",
+      "en": "The old man cleared his throat, still hesitating in that maddening way.",
+      "vi": "Ông lão hắng giọng, vẫn do dự theo cái cách gây bực bội đó."
+    },
+    {
+      "id": "c012_p0014",
+      "en": "Scytale cautioned himself to patience. Contact in this fashion carried its own dangers. Perhaps the old man knew some reason for carrying on this way. It was the proper hour, though. The pale sun stood almost directly overhead. People of this quarter remained sealed in their houses to sleep through the hot part of the day.",
+      "vi": "Scytale tự nhắc mình phải kiên nhẫn. Việc liên lạc theo cách này mang theo những nguy hiểm riêng. Có lẽ ông lão biết lý do nào đó để hành xử như vậy. Tuy nhiên, đây là thời điểm thích hợp. Mặt trời nhạt màu đang đứng gần như ngay trên đỉnh đầu. Mọi người trong khu vực này vẫn đóng kín cửa trong nhà để ngủ qua phần nóng nhất trong ngày."
+    },
+    {
+      "id": "c012_p0015",
+      "en": "Was it the new neighbor who bothered the old man? Scytale wondered. The adjoining house, he knew, had been assigned to Otheym, once a member of Muad’Dib’s dreaded Fedaykin death commandos. And Bijaz, the catalyst-dwarf, waited with Otheym.",
+      "vi": "Liệu có phải người hàng xóm mới đã làm phiền ông lão? Scytale tự hỏi. Ngôi nhà liền kề, hắn biết, đã được giao cho Otheym, một thành viên của đội đặc nhiệm tử thần Fedaykin đáng sợ của Muad'Dib. Và Bijaz, gã lùn xúc tác, đang đợi cùng với Otheym."
+    },
+    {
+      "id": "c012_p0016",
+      "en": "Scytale returned his gaze to the old man, noted the empty sleeve dangling from the left shoulder and the lack of a stillsuit. An air of command hung about this old man. He’d been no foot slogger in the Jihad.",
+      "vi": "Scytale hướng ánh nhìn trở lại ông lão, chú ý đến ống tay áo trống không buông thõng từ vai trái và việc thiếu bộ đồ lọc nước. Một khí chất chỉ huy toát ra từ ông lão này. Ông ta không phải là một gã lính bộ binh tầm thường trong Cuộc Thánh chiến."
+    },
+    {
+      "id": "c012_p0017",
+      "en": "“May I know the visitor’s name?” the old man asked.",
+      "vi": "“Ta có thể biết tên của vị khách không?” ông lão hỏi."
+    },
+    {
+      "id": "c012_p0018",
+      "en": "Scytale suppressed a sigh of relief. He was to be accepted, after all. “I am Zaal,” he said, giving the name assigned him for this mission.",
+      "vi": "Scytale nén một tiếng thở phào nhẹ nhõm. Rốt cuộc thì hắn cũng được chấp nhận. “Tôi là Zaal,” hắn nói, đưa ra cái tên được chỉ định cho nhiệm vụ này."
+    },
+    {
+      "id": "c012_p0019",
+      "en": "“I am Farok,” the old man said, “once Bashar of the Ninth Legion in the Jihad. Does this mean anything to you?”",
+      "vi": "“Ta là Farok,” ông lão nói, “từng là Bashar của Quân đoàn Chín trong Cuộc Thánh chiến. Điều này có ý nghĩa gì với ngươi không?”"
+    },
+    {
+      "id": "c012_p0020",
+      "en": "Scytale read menace in the words, said: “You were born in Sietch Tabr with allegiance to Stilgar.”",
+      "vi": "Scytale đọc được sự đe dọa trong những lời đó, đáp: “Ông sinh ra ở Sietch Tabr và trung thành với Stilgar.”"
+    },
+    {
+      "id": "c012_p0021",
+      "en": "Farok relaxed, stepped aside. “You are welcome in my house.”",
+      "vi": "Farok thả lỏng người, bước sang một bên. “Mời ngài vào nhà tôi.”"
+    },
+    {
+      "id": "c012_p0022",
+      "en": "Scytale slipped past him into a shadowy atrium—blue tile floor, glittering designs worked in crystal on the walls. Beyond the atrium was a covered courtyard. Light admitted by translucent filters spread an opalescence as silvery as the white-night of First Moon. The street door grated into its moisture seals behind him.",
+      "vi": "Scytale lách qua người ông ta vào một tiền sảnh đầy bóng tối—sàn lát gạch xanh, những họa tiết lấp lánh bằng pha lê trên tường. Phía sau tiền sảnh là một sân trong có mái che. Ánh sáng lọt qua những tấm lọc mờ tỏa ra sắc ngũ sắc bạc tựa như đêm trắng của Vệ tinh Thứ nhất. Cánh cửa đường phố rít lên khi khớp vào các đệm kín giữ ẩm phía sau lưng hắn."
+    },
+    {
+      "id": "c012_p0023",
+      "en": "“We were a noble people,” Farok said, leading the way toward the courtyard. “We were not of the cast-out. We lived in no *graben* village . . . such as this! We had a proper sietch in the Shield Wall above Habbanya Ridge. One worm could carry us into Kedem, the inner desert.”",
+      "vi": "“Chúng ta từng là một dân tộc cao quý,” Farok nói, dẫn đường về phía sân trong. “Chúng ta không thuộc về những kẻ bị ruồng bỏ. Chúng ta không sống trong những ngôi làng *graben*... như thế này! Chúng ta từng có một sietch thực thụ trong Bức tường Khiên phía trên Rặng Habbanya. Một con giun cát có thể đưa chúng ta vào Kedem, vùng sa mạc nội địa.”"
+    },
+    {
+      "id": "c012_p0024",
+      "en": "“Not like this,” Scytale agreed, realizing now what had brought Farok into the conspiracy. The Fremen longed for the old days and the old ways.",
+      "vi": "“Không giống như nơi này,” Scytale đồng tình, giờ đây đã nhận ra điều gì đã đẩy Farok vào âm mưu này. Người Fremen khao khát những ngày xưa cũ và những tập tục xưa cũ."
+    },
+    {
+      "id": "c012_p0025",
+      "en": "They entered the courtyard.",
+      "vi": "Họ bước vào sân trong."
+    },
+    {
+      "id": "c012_p0026",
+      "en": "Farok struggled with an intense dislike for his visitor, Scytale realized. Fremen distrusted eyes that were not the total blue of the Ibad. Offworlders, Fremen said, had unfocused eyes which saw things they were not supposed to see.",
+      "vi": "Scytale nhận ra Farok đang phải đấu tranh với sự ác cảm mãnh liệt dành cho vị khách của mình. Người Fremen không tin tưởng những đôi mắt không có màu xanh thẫm hoàn toàn của Ibad. Người Fremen cho rằng, những kẻ ngoại lai có đôi mắt thiếu tập trung, nhìn thấy những thứ mà lẽ ra họ không nên thấy."
+    },
+    {
+      "id": "c012_p0027",
+      "en": "The semuta music had stopped at their entrance. It was replaced now by the strum of a baliset, first a nine-scale chord, then the clear notes of a song which was popular on the Naraj worlds.",
+      "vi": "Nhạc semuta đã ngừng khi họ bước vào. Giờ đây nó được thay thế bằng tiếng đàn baliset, bắt đầu bằng một hợp âm chín nốt, rồi đến những nốt nhạc trong trẻo của một bài hát vốn phổ biến trên các thế giới Naraj."
+    },
+    {
+      "id": "c012_p0028",
+      "en": "As his eyes adjusted to the light, Scytale saw a youth sitting cross-legged on a low divan beneath arches to his right. The youth’s eyes were empty sockets. With that uncanny facility of the blind, he began singing the moment Scytale focused on him. The voice was high and sweet:",
+      "vi": "Khi mắt đã quen với ánh sáng, Scytale nhìn thấy một thanh niên đang ngồi khoanh chân trên chiếc ghế dài thấp dưới những vòm cung bên tay phải. Đôi mắt của chàng trai là những hốc trống rỗng. Với khả năng kỳ lạ của người mù, cậu bắt đầu hát ngay khi Scytale tập trung nhìn vào mình. Giọng hát cao vút và ngọt ngào:"
+    },
+    {
+      "id": "c012_p0029",
+      "en": "A wind has blown the land away",
+      "vi": "Một cơn gió đã thổi bay vùng đất"
+    },
+    {
+      "id": "c012_p0030",
+      "en": "And blown the sky away",
+      "vi": "Và thổi bay cả bầu trời"
+    },
+    {
+      "id": "c012_p0031",
+      "en": "And all the men!",
+      "vi": "Và tất cả con người!"
+    },
+    {
+      "id": "c012_p0032",
+      "en": "Who is this wind?",
+      "vi": "Ai là cơn gió này?"
+    },
+    {
+      "id": "c012_p0033",
+      "en": "The trees stand unbent,",
+      "vi": "Những cái cây đứng thẳng không lay,"
+    },
+    {
+      "id": "c012_p0034",
+      "en": "Drinking where men drank.",
+      "vi": "Uống nơi con người từng uống."
+    },
+    {
+      "id": "c012_p0035",
+      "en": "I’ve known too many worlds,",
+      "vi": "Ta đã biết quá nhiều thế giới,"
+    },
+    {
+      "id": "c012_p0036",
+      "en": "Too many men,",
+      "vi": "Quá nhiều con người,"
+    },
+    {
+      "id": "c012_p0037",
+      "en": "Too many trees,",
+      "vi": "Quá nhiều cái cây,"
+    },
+    {
+      "id": "c012_p0038",
+      "en": "Too many winds.",
+      "vi": "Quá nhiều cơn gió."
+    },
+    {
+      "id": "c012_p0039",
+      "en": "Those were not the original words of the song, Scytale noted. Farok led him away from the youth and under the arches on the opposite side, indicated cushions scattered over the tile floor. The tile was worked into designs of sea creatures.",
+      "vi": "Scytale ghi nhận rằng đó không phải là lời gốc của bài hát. Farok dẫn hắn rời xa chàng trai trẻ và đi dưới những vòm cung ở phía đối diện, chỉ vào những chiếc đệm rải rác trên sàn gạch. Những viên gạch được chạm trổ thành hình các sinh vật biển."
+    },
+    {
+      "id": "c012_p0040",
+      "en": "“There is a cushion once occupied in sietch by Muad’Dib,” Farok said, indicating a round, black mound: “It is yours now.”",
+      "vi": "“Đây là chiếc đệm từng được Muad’Dib sử dụng trong sietch,” Farok nói, chỉ vào một khối đệm tròn màu đen: “Giờ nó là của ngài.”"
+    },
+    {
+      "id": "c012_p0041",
+      "en": "“I am in your debt,” Scytale said, sinking to the black mound. He smiled. Farok displayed wisdom. A sage spoke of loyalty even while listening to songs of hidden meaning and words with secret messages. Who could deny the terrifying powers of the tyrant Emperor?",
+      "vi": "“Tôi mang ơn ngài,” Scytale nói, thả mình xuống khối đệm đen. Hắn mỉm cười. Farok quả là người khôn ngoan. Một bậc hiền triết nói về lòng trung thành ngay cả khi đang lắng nghe những bài hát mang ý nghĩa ẩn giấu và những lời lẽ chứa đựng thông điệp bí mật. Ai có thể phủ nhận quyền năng đáng sợ của vị Hoàng đế bạo chúa chứ?"
+    },
+    {
+      "id": "c012_p0042",
+      "en": "Inserting his words across the song without breaking the meter, Farok said: “Does my son’s music disturb you?”",
+      "vi": "Chèn những lời của mình vào bài hát mà không làm vỡ nhịp điệu, Farok nói: “Âm nhạc của con trai ta làm ngài phiền lòng sao?”"
+    },
+    {
+      "id": "c012_p0043",
+      "en": "Scytale gestured to a cushion facing him, put his back against a cool pillar. “I enjoy music.”",
+      "vi": "Scytale ra hiệu về phía chiếc đệm đối diện mình, tựa lưng vào một cây cột mát lạnh. “Tôi rất thích âm nhạc.”"
+    },
+    {
+      "id": "c012_p0044",
+      "en": "“My son lost his eyes in the conquest of Naraj,” Farok said. “He was nursed there and should have stayed. No woman of the People will have him thus. I find it curious, though, to know I have grandchildren on Naraj that I may never see. Do you know the Naraj worlds, Zaal?”",
+      "vi": "“Con trai ta đã mất đôi mắt trong cuộc chinh phạt Naraj,” Farok nói. “Nó được cứu chữa ở đó và đáng lẽ nên ở lại. Không người phụ nữ nào của tộc người chúng ta muốn lấy một kẻ như thế. Tuy nhiên, ta thấy thật lạ lùng khi biết mình có những đứa cháu trên Naraj mà có lẽ ta sẽ chẳng bao giờ được gặp. Ngài có biết các thế giới Naraj không, Zaal?”"
+    },
+    {
+      "id": "c012_p0045",
+      "en": "“In my youth, I toured there with a troupe of my fellow Face Dancers,” Scytale said.",
+      "vi": "“Thời trẻ, tôi từng lưu diễn ở đó cùng một đoàn kịch gồm những người Face Dancer đồng môn,” Scytale nói."
+    },
+    {
+      "id": "c012_p0046",
+      "en": "“You are a Face Dancer, then,” Farok said. “I had wondered at your features. They reminded me of a man I knew here once.”",
+      "vi": "“Vậy ra ngài là một Face Dancer,” Farok nói. “Ta đã tự hỏi về những đường nét trên khuôn mặt ngài. Chúng làm ta nhớ đến một người mà ta từng biết ở đây.”"
+    },
+    {
+      "id": "c012_p0047",
+      "en": "“Duncan Idaho?”",
+      "vi": "“Duncan Idaho sao?”"
+    },
+    {
+      "id": "c012_p0048",
+      "en": "“That one, yes. A swordmaster in the Emperor’s pay.”",
+      "vi": "“Đúng là người đó. Một bậc thầy kiếm thuật làm việc cho Hoàng đế.”"
+    },
+    {
+      "id": "c012_p0049",
+      "en": "“He was killed, so it is said.”",
+      "vi": "“Nghe nói ông ta đã chết rồi.”"
+    },
+    {
+      "id": "c012_p0050",
+      "en": "“So it is said,” Farok agreed. “Are you truly a man, then? I’ve heard stories about Face Dancers that . . .” He shrugged.",
+      "vi": "“Người ta nói thế,” Farok đồng tình. “Vậy ngài thực sự là đàn ông sao? Ta đã nghe những câu chuyện về người Face Dancer rằng...” Ông nhún vai."
+    },
+    {
+      "id": "c012_p0051",
+      "en": "“We are Jadacha hermaphrodites,” Scytale said, “either sex at will. For the present, I am a man.”",
+      "vi": "“Chúng tôi là những kẻ lưỡng tính Jadacha,” Scytale nói, “có thể tùy ý chọn giới tính. Hiện tại, tôi là đàn ông.”"
+    },
+    {
+      "id": "c012_p0052",
+      "en": "Farok pursed his lips in thought, then: “May I call for refreshments? Do you desire water? Iced fruit?”",
+      "vi": "Farok mím môi suy nghĩ, rồi nói: “Ta có thể gọi chút đồ giải khát không? Ngài có muốn dùng nước? Hay trái cây ướp lạnh?”"
+    },
+    {
+      "id": "c012_p0053",
+      "en": "“Talk will suffice,” Scytale said.",
+      "vi": "“Chỉ cần trò chuyện là đủ,” Scytale nói."
+    },
+    {
+      "id": "c012_p0054",
+      "en": "“The guest’s wish is a command,” Farok said, settling to the cushion which faced Scytale.",
+      "vi": "“Mong muốn của khách là mệnh lệnh,” Farok nói, ngồi xuống chiếc đệm đối diện Scytale."
+    },
+    {
+      "id": "c012_p0055",
+      "en": "“Blessed is Abu d’ Dhur, Father of the Indefinite Roads of Time,” Scytale said. And he thought: *There! I’ve told him straight out that I come from a Guild Steersman and wear the Steersman’s concealment.*",
+      "vi": "“Phúc thay Abu d’ Dhur, Cha đẻ của những Con đường Thời gian Vô định,” Scytale nói. Và hắn thầm nghĩ: *Được rồi! Ta đã nói thẳng với ông ta rằng ta đến từ một Hoa tiêu Hiệp hội và đang khoác lên mình lớp ngụy trang của Hoa tiêu.*"
+    },
+    {
+      "id": "c012_p0056",
+      "en": "“Thrice blessed,” Farok said, folding his hands into his lap in the ritual clasp. They were old, heavily veined hands.",
+      "vi": "“Phúc thay ba lần,” Farok nói, chắp tay vào lòng theo nghi thức. Đó là đôi bàn tay già nua, nổi đầy gân guốc."
+    },
+    {
+      "id": "c012_p0057",
+      "en": "“An object seen from a distance betrays only its principle,” Scytale said, revealing that he wished to discuss the Emperor’s fortress Keep.",
+      "vi": "“Một vật nhìn từ xa chỉ làm lộ ra nguyên lý của nó,” Scytale nói, tiết lộ rằng hắn muốn thảo luận về pháo đài của Hoàng đế."
+    },
+    {
+      "id": "c012_p0058",
+      "en": "“That which is dark and evil may be seen for evil at any distance,” Farok said, advising delay.",
+      "vi": "“Thứ gì đen tối và xấu xa thì dù ở khoảng cách nào cũng có thể nhìn ra sự xấu xa đó,” Farok nói, khuyên nên trì hoãn."
+    },
+    {
+      "id": "c012_p0059",
+      "en": "*Why?* Scytale wondered. But he said: “How did your son lose his eyes?”",
+      "vi": "*Tại sao?* Scytale tự hỏi. Nhưng hắn nói: “Con trai ngài đã mất đôi mắt như thế nào?”"
+    },
+    {
+      "id": "c012_p0060",
+      "en": "“The Naraj defenders used a stone burner,” Farok said. “My son was too close. Cursed atomics! Even the stone burner should be outlawed.”",
+      "vi": "“Những kẻ phòng thủ Naraj đã sử dụng thiết bị đốt đá (stone burner),” Farok nói. “Con trai ta đã ở quá gần. Đáng nguyền rủa thay vũ khí nguyên tử! Ngay cả thiết bị đốt đá cũng nên bị cấm.”"
+    },
+    {
+      "id": "c012_p0061",
+      "en": "“It skirts the intent of the law,” Scytale agreed. And he thought: *A stone burner on Naraj! We weren’t told of that. Why does this old man speak of stone burners here?*",
+      "vi": "“Nó lách luật một cách tinh vi,” Scytale đồng tình. Và hắn thầm nghĩ: *Một thiết bị đốt đá trên Naraj! Chúng ta không hề được thông báo về điều đó. Tại sao lão già này lại nhắc đến thiết bị đốt đá ở đây?*"
+    },
+    {
+      "id": "c012_p0062",
+      "en": "“I offered to buy Tleilaxu eyes for him from your masters,” Farok said. “But there’s a story in the legions that Tleilaxu eyes enslave their users. My son told me that such eyes are metal and he is flesh, that such a union must be sinful.”",
+      "vi": "“Ta đã đề nghị mua đôi mắt Tleilaxu cho nó từ các chủ nhân của ngươi,” Farok nói. “Nhưng trong quân đoàn có lời đồn rằng đôi mắt Tleilaxu sẽ nô dịch người sử dụng. Con trai ta bảo rằng đôi mắt đó là kim loại còn nó là xương thịt, sự kết hợp như vậy hẳn là tội lỗi.”"
+    },
+    {
+      "id": "c012_p0063",
+      "en": "“The principle of an object must fit its original intent,” Scytale said, trying to turn the conversation back to the information he sought.",
+      "vi": "“Nguyên lý của một vật thể phải phù hợp với mục đích ban đầu của nó,” Scytale nói, cố gắng lái câu chuyện trở lại thông tin mà hắn đang tìm kiếm."
+    },
+    {
+      "id": "c012_p0064",
+      "en": "Farok’s lips went thin, but he nodded. “Speak openly of what you wish,” he said. “We must put our trust in your Steersman.”",
+      "vi": "Môi Farok mím lại, nhưng lão gật đầu. “Ngươi cứ nói thẳng những gì ngươi muốn,” lão nói. “Chúng ta phải đặt niềm tin vào Hoa tiêu của ngươi.”"
+    },
+    {
+      "id": "c012_p0065",
+      "en": "“Have you ever entered the Imperial Keep?” Scytale asked.",
+      "vi": "“Ngài đã từng vào bên trong Pháo đài Đế quốc chưa?” Scytale hỏi."
+    },
+    {
+      "id": "c012_p0066",
+      "en": "“I was there for the feast celebrating the Molitor victory. It was cold in all that stone despite the best Ixian space heaters. We slept on the terrace of Alia’s Fane the night before. He has trees in there, you know—trees from many worlds. We Bashars were dressed in our finest green robes and had our tables set apart. We ate and drank too much. I was disgusted with some of the things I saw. The walking wounded came, dragging themselves along on their crutches. I do not think our Muad’Dib knows how many men he has maimed.”",
+      "vi": "“Ta đã ở đó trong bữa tiệc mừng chiến thắng Molitor. Dù đã có những máy sưởi không gian tốt nhất của người Ix, nơi đó vẫn lạnh lẽo giữa đống đá tảng. Đêm trước đó, chúng ta ngủ trên sân thượng của Đền thờ Alia. Ngươi biết đấy, ngài ấy có trồng cây ở đó—những loài cây từ nhiều thế giới khác nhau. Chúng ta, những Bashar, mặc những bộ lễ phục màu xanh đẹp nhất và ngồi ở những bàn riêng biệt. Chúng ta ăn uống quá độ. Ta cảm thấy ghê tởm với vài thứ mình đã chứng kiến. Những thương binh lê bước đến, kéo lê thân mình trên những chiếc nạng. Ta không nghĩ Muad’Dib của chúng ta biết ngài ấy đã làm bao nhiêu người tàn phế.”"
+    },
+    {
+      "id": "c012_p0067",
+      "en": "“You objected to the feast?” Scytale asked, speaking from a knowledge of the Fremen orgies which were ignited by spice-beer.",
+      "vi": "“Ngài phản đối bữa tiệc đó sao?” Scytale hỏi, dựa trên hiểu biết về những buổi tiệc tùng của người Fremen vốn được kích thích bởi bia hương liệu."
+    },
+    {
+      "id": "c012_p0068",
+      "en": "“It was not like the mingling of our souls in the sietch,” Farok said. “There was no tau. For entertainment, the troups had slave girls, and the men shared the stories of their battles and their wounds.”",
+      "vi": "“Nó không giống như sự hòa quyện tâm hồn của chúng ta trong sietch,” Farok nói. “Ở đó không có tau. Để giải trí, quân lính có những nữ nô lệ, và đàn ông chia sẻ những câu chuyện về các trận chiến và vết thương của họ.”"
+    },
+    {
+      "id": "c012_p0069",
+      "en": "“So you were inside that great pile of stone,” Scytale said.",
+      "vi": "“Vậy là ngài đã ở bên trong khối đá khổng lồ đó,” Scytale nói."
+    },
+    {
+      "id": "c012_p0070",
+      "en": "“Muad’Dib came out to us on the terrace,” Farok said. “‘Good fortune to us all,’ he said. The greeting drill of the desert in that place!”",
+      "vi": "“Muad’Dib đã ra gặp chúng ta trên sân thượng,” Farok nói. “‘Chúc tất cả chúng ta gặp may mắn,’ ngài ấy nói. Lời chào của sa mạc lại được dùng ở nơi đó!”"
+    },
+    {
+      "id": "c012_p0071",
+      "en": "“Do you know the location of his private apartments?” Scytale asked.",
+      "vi": "“Ngài có biết vị trí các căn hộ riêng của ngài ấy không?” Scytale hỏi."
+    },
+    {
+      "id": "c012_p0072",
+      "en": "“Deep inside,” Farok said. “Somewhere deep inside. I am told he and Chani live a nomadic life and that all within the walls of their Keep. Out to the Great Hall he comes for the public audiences. He has reception halls and formal meeting places, a whole wing for his personal guard, places for the ceremonies and an inner section for communications. There is a room far beneath his fortress, I am told, where he keeps a stunted worm surrounded by a water moat with which to poison it. Here is where he reads the future.”",
+      "vi": "“Sâu bên trong,” Farok nói. “Nơi nào đó sâu bên trong. Ta được bảo rằng ngài ấy và Chani sống một cuộc đời du mục ngay cả khi ở trong những bức tường của Pháo đài. Ngài ấy ra Đại Sảnh để tiếp kiến công chúng. Ngài ấy có những phòng tiếp khách và nơi họp hành chính thức, cả một cánh dành cho đội cận vệ, những nơi dành cho nghi lễ và một khu vực bên trong để liên lạc. Ta nghe nói có một căn phòng nằm sâu dưới pháo đài, nơi ngài ấy nuôi một con giun còi cọc được bao quanh bởi một hào nước để đầu độc nó. Đó là nơi ngài ấy đọc tương lai.”"
+    },
+    {
+      "id": "c012_p0073",
+      "en": "*Myth all tangled up with facts,* Scytale thought.",
+      "vi": "*Thần thoại đan xen với sự thật,* Scytale nghĩ."
+    },
+    {
+      "id": "c012_p0074",
+      "en": "“The apparatus of government accompanies him everywhere,” Farok grumbled. “Clerks and attendants and attendants for the attendants. He trusts only the ones such as Stilgar who were very close to him in the old days.”",
+      "vi": "“Bộ máy chính quyền theo chân ngài ấy đi khắp nơi,” Farok càu nhàu. “Thư lại, tùy tùng và cả những kẻ phục vụ cho tùy tùng. Ngài ấy chỉ tin tưởng những người như Stilgar, những kẻ đã rất thân cận với ngài ấy từ những ngày xưa cũ.”"
+    },
+    {
+      "id": "c012_p0075",
+      "en": "“Not you,” Scytale said.",
+      "vi": "“Không phải ngài,” Scytale nói."
+    },
+    {
+      "id": "c012_p0076",
+      "en": "“I think he has forgotten my existence,” Farok said.",
+      "vi": "“Ta nghĩ ngài ấy đã quên mất sự tồn tại của ta rồi,” Farok nói."
+    },
+    {
+      "id": "c012_p0077",
+      "en": "“How does he come and go when he leaves that building?” Scytale asked.",
+      "vi": "“Khi rời khỏi tòa nhà đó, ngài ấy đi lại bằng cách nào?” Scytale hỏi."
+    },
+    {
+      "id": "c012_p0078",
+      "en": "“He has a tiny ’thopter landing which juts from an inner wall,” Farok said. “I am told Muad’Dib will not permit another to handle the controls for a landing there. It requires an approach, so it is said, where the slightest miscalculation would plunge him down a sheer cliff of wall into one of his accursed gardens.”",
+      "vi": "“Ngài ấy có một bãi đáp phi cơ chuồn chuồn nhỏ nhô ra từ một bức tường bên trong,” Farok nói. “Ta nghe nói Muad’Dib không cho phép bất kỳ ai khác cầm lái để hạ cánh ở đó. Người ta đồn rằng cách tiếp cận đòi hỏi sự chính xác đến mức chỉ cần một sai sót nhỏ nhất cũng đủ khiến ngài ấy lao thẳng xuống vách đá dựng đứng vào một trong những khu vườn đáng nguyền rủa của mình.”"
+    },
+    {
+      "id": "c012_p0079",
+      "en": "Scytale nodded. This, most likely, was true. Such an aerial entry to the Emperor’s quarters would carry a certain measure of security. The Atreides were superb pilots all.",
+      "vi": "Scytale gật đầu. Điều này, rất có khả năng, là sự thật. Một lối vào trên không như vậy dẫn đến nơi ở của Hoàng đế sẽ mang lại một mức độ an ninh nhất định. Tất cả người nhà Atreides đều là những phi công thượng thừa."
+    },
+    {
+      "id": "c012_p0080",
+      "en": "“He uses men to carry his *distrans* messages,” Farok said. “It demeans men to implant wave translators in them. A man’s voice should be his own to command. It should not carry another man’s message hidden within its sounds.”",
+      "vi": "“Ngài ấy dùng người để truyền tin *distrans*,” Farok nói. “Việc cấy bộ dịch sóng vào người là hạ thấp nhân phẩm. Giọng nói của một người đàn ông nên là thứ để chính anh ta điều khiển. Nó không nên mang theo thông điệp của kẻ khác ẩn giấu bên trong những âm thanh đó.”"
+    },
+    {
+      "id": "c012_p0081",
+      "en": "Scytale shrugged. All great powers used the distrans in this age. One could never tell what obstacle might be placed between sender and addressee. The distrans defied political cryptology because it relied on subtle distortions of natural sound patterns which could be scrambled with enormous intricacy.",
+      "vi": "Scytale nhún vai. Thời đại này, mọi thế lực lớn đều sử dụng *distrans*. Không ai có thể lường trước được chướng ngại vật nào sẽ bị đặt vào giữa người gửi và người nhận. Distrans bất chấp các quy tắc mật mã chính trị bởi nó dựa trên những biến đổi tinh tế của các mẫu âm thanh tự nhiên vốn có thể được xáo trộn với độ phức tạp vô cùng lớn."
+    },
+    {
+      "id": "c012_p0082",
+      "en": "“Even his tax officials use this method,” Farok complained. “In my day, the distrans was implanted only in the lower animals.”",
+      "vi": "“Ngay cả các quan chức thuế vụ của ngài ấy cũng dùng phương thức này,” Farok phàn nàn. “Vào thời của ta, distrans chỉ được cấy vào các loài động vật bậc thấp.”"
+    },
+    {
+      "id": "c012_p0083",
+      "en": "*But revenue information must be kept secret,* Scytale thought. *More than one government has fallen because people discovered the real extent of official wealth.*",
+      "vi": "*Nhưng thông tin về doanh thu buộc phải được giữ bí mật,* Scytale thầm nghĩ. *Đã có không ít chính phủ sụp đổ vì người ta phát hiện ra quy mô thực sự của của cải quan chức.*"
+    },
+    {
+      "id": "c012_p0084",
+      "en": "“How do the Fremen cohorts feel now about Muad’Dib’s Jihad?” Scytale asked. “Do they object to making a god out of their Emperor?”",
+      "vi": "“Các đạo quân Fremen giờ nghĩ thế nào về Cuộc Thánh chiến của Muad’Dib?” Scytale hỏi. “Họ có phản đối việc biến Hoàng đế của mình thành một vị thần không?”"
+    },
+    {
+      "id": "c012_p0085",
+      "en": "“Most of them don’t even consider this,” Farok said. “They think of the Jihad the way I thought of it—most of them. It is a source of strange experiences, adventure, wealth. This graben hovel in which I live”—Farok gestured at the courtyard—“it cost sixty lidas of spice. Ninety kontars! There was a time when I could not even imagine such riches.” He shook his head.",
+      "vi": "“Hầu hết bọn họ thậm chí còn không màng đến điều đó,” Farok nói. “Họ nghĩ về Cuộc Thánh chiến theo cách ta từng nghĩ — phần lớn là vậy. Đó là nguồn cội của những trải nghiệm kỳ lạ, của phiêu lưu và sự giàu sang. Cái hố rãnh mà ta đang sống đây” — Farok ra hiệu về phía khoảng sân — “nó trị giá sáu mươi lida hương liệu. Chín mươi kontar! Đã từng có lúc ta thậm chí không thể tưởng tượng nổi sự giàu có nhường ấy.” Ông lắc đầu."
+    },
+    {
+      "id": "c012_p0086",
+      "en": "Across the courtyard, the blind youth took up the notes of a love ballad on his baliset.",
+      "vi": "Bên kia sân, người thanh niên mù cất lên những nốt nhạc của một bản tình ca trên chiếc đàn baliset."
+    },
+    {
+      "id": "c012_p0087",
+      "en": "*Ninety kontars,* Scytale thought*. How strange*. *Great riches, certainly. Farok’s hovel would be a palace on many another world, but all things were relative—even the kontar. Did Farok, for example, know whence came his measure for this weight of spice? Did he ever think to himself that one and a half kontar once limited a camel load? Not likely. Farok might never even have heard of a camel or of the Golden Age of Earth.*",
+      "vi": "*Chín mươi kontar,* Scytale thầm nghĩ. *Thật kỳ lạ.* *Đúng là của cải khổng lồ. Căn lều của Farok chắc hẳn sẽ là một cung điện trên vô số thế giới khác, nhưng vạn vật đều mang tính tương đối — ngay cả kontar. Ví dụ, liệu Farok có biết đơn vị đo lường trọng lượng hương liệu này bắt nguồn từ đâu không? Anh ta có bao giờ tự nghĩ rằng một kontar rưỡi từng chỉ giới hạn cho trọng lượng tải của một con lạc đà? Chắc là không. Farok thậm chí có lẽ chưa từng nghe nói đến lạc đà hay Thời kỳ Hoàng kim của Trái Đất.*"
+    },
+    {
+      "id": "c012_p0088",
+      "en": "His words oddly in rhythm to the melody of his son’s baliset, Farok said: “I owned a crysknife, water rings to ten liters, my own lance which had been my father’s, a coffee service, a bottle made of red glass older than any memory in my sietch. I had my own share of our spice, but no money. I was rich and did not know it. Two wives I had: one plain and dear to me, the other stupid and obstinate, but with form and face of an angel. I was a Fremen Naib, a rider of worms, master of the leviathan and of the sand.”",
+      "vi": "Với lời nói nhịp nhàng một cách kỳ lạ theo giai điệu chiếc đàn baliset của con trai mình, Farok cất lời: “Ta từng sở hữu một con dao răng giun, các vòng nước trị giá tới mười lít, ngọn giáo của riêng ta vốn là của cha ta, một bộ dụng cụ pha cà phê, một chiếc bình làm bằng thủy tinh đỏ có tuổi đời cổ xưa hơn bất kỳ ký ức nào trong sietch. Ta có phần hương liệu của riêng mình, nhưng chẳng có tiền bạc. Ta giàu có mà lại chẳng hay biết. Ta có hai người vợ: một người giản dị và đáng yêu đối với ta, người kia thì ngốc nghếch và cứng đầu, nhưng lại sở hữu vóc dáng và khuôn mặt của một thiên thần. Ta từng là một Naib người Fremen, kẻ cưỡi giun cát, chúa tể của loài thủy quái và của sa mạc.”"
+    },
+    {
+      "id": "c012_p0089",
+      "en": "The youth across the courtyard picked up the beat of his melody.",
+      "vi": "Người thanh niên bên kia sân bắt nhịp giai điệu của mình."
+    },
+    {
+      "id": "c012_p0090",
+      "en": "“I knew many things without the need to think about them,” Farok said. “I knew there was water far beneath our sand, held there in bondage by the Little Makers. I knew that my ancestors sacrificed virgins to Shai-hulud . . . before Liet-Kynes made us stop. It was wrong of us to stop. I had seen the jewels in the mouth of a worm. My soul had four gates and I knew them all.”",
+      "vi": "“Ta biết rất nhiều điều mà chẳng cần phải bận tâm suy nghĩ,” Farok nói. “Ta biết có nguồn nước ở sâu bên dưới lớp cát của chúng ta, bị giam cầm ở đó bởi Đấng Tạo Hóa Nhỏ. Ta biết tổ tiên chúng ta từng hiến tế những thiếu nữ trinh nguyên cho Shai-Hulud... trước khi Liet-Kynes bắt chúng ta phải dừng lại. Việc chúng ta dừng lại là sai lầm. Ta đã từng nhìn thấy những viên ngọc báu trong miệng một con giun. Tâm hồn ta có bốn cánh cổng và ta đều rõ mặt tất cả.”"
+    },
+    {
+      "id": "c012_p0091",
+      "en": "He fell silent, musing.",
+      "vi": "Ông chìm vào im lặng, trầm ngâm."
+    },
+    {
+      "id": "c012_p0092",
+      "en": "“Then the Atreides came with his witch mother,” Scytale said.",
+      "vi": "“Rồi gã nhà Atreides đến cùng người mẹ phù thủy của hắn,” Scytale nói."
+    },
+    {
+      "id": "c012_p0093",
+      "en": "“The Atreides came,” Farok agreed. “The one we named *Usul* in our sietch, his private name among us. Our Muad’Dib, our Mahdi! And when he called for the Jihad, I was one of those who asked: ‘Why should I go to fight there? I have no relatives there.’ But other men went—young men, friends, companions of my childhood. When they returned, they spoke of wizardry, of the power in this Atreides *savior.* He fought our enemy, the Harkonnen. Liet-Kynes, who had promised us a paradise upon our planet, blessed him. It was said this Atreides came to change our world and our universe, that he was the man to make the golden flower blossom in the night.”",
+      "vi": "“Người nhà Atreides đã đến,” Farok đồng tình. “Kẻ mà chúng ta gọi là *Usul* trong sietch của mình, cái tên riêng tư của ngài ấy giữa chúng ta. Muad’Dib của chúng ta, Mahdi của chúng ta! Và khi ngài ấy hiệu triệu cho Cuộc Thánh chiến, ta là một trong những kẻ đã hỏi: ‘Tại sao ta phải đến đó chiến đấu? Ta chẳng có họ hàng gì ở trển.’ Nhưng những người khác vẫn đi — những thanh niên trai tráng, bạn bè, những người đồng hành từ thuở thiếu thời của ta. Khi trở về, họ kể về thuật phù thủy, về sức mạnh ẩn chứa trong vị *cứu tinh* nhà Atreides này. Ngài ấy đã chiến đấu chống lại kẻ thù của chúng ta, gia tộc Harkonnen. Liet-Kynes, người từng hứa hẹn với chúng ta một thiên đường trên hành tinh này, đã ban phúc cho ngài ấy. Người ta đồn rằng vị công tử nhà Atreides này đến để thay đổi thế giới và vũ trụ của chúng ta, rằng ngài ấy chính là người làm cho bông hoa vàng nở rộ trong đêm tối.”"
+    },
+    {
+      "id": "c012_p0094",
+      "en": "Farok held up his hands, examined the palms. “Men pointed to First Moon and said: ‘His soul is there.’ Thus, he was called Muad’Dib. I did not understand all this.”",
+      "vi": "Farok giơ hai bàn tay lên, ngắm nghía lòng bàn tay. “Người ta chỉ tay về phía Vầng Trăng Cả và nói: ‘Linh hồn ngài ấy ngự ở đó.’ Cứ thế, ngài ấy được gọi là Muad’Dib. Ta chẳng hiểu hết những điều này.”"
+    },
+    {
+      "id": "c012_p0095",
+      "en": "He lowered his hands, stared across the courtyard at his son. “I had no thoughts in my head. There were thoughts only in my heart and my belly and my loins.”",
+      "vi": "Ông hạ tay xuống, đăm đăm nhìn sang người con trai ở phía bên kia sân. “Trong đầu ta chẳng có suy nghĩ gì sất. Mọi suy nghĩ chỉ tồn tại trong tim, trong bụng và trong phần hạ bộ của ta.”"
+    },
+    {
+      "id": "c012_p0096",
+      "en": "Again, the tempo of the background music increased.",
+      "vi": "Một lần nữa, nhịp điệu của bản nhạc nền lại dồn dập hơn."
+    },
+    {
+      "id": "c012_p0097",
+      "en": "“Do you know why I enlisted in the Jihad?” The old eyes stared hard at Scytale. “I heard there was a thing called a sea. It is very hard to believe in a sea when you have lived only here among our dunes. We have no seas. Men of Dune had never known a sea. We had our windtraps. We collected water for the great change Liet-Kynes promised us . . . this great change Muad’Dib is bringing with a wave of his hand. I could imagine a *qanat*, water flowing across the land in a canal. From this, my mind could picture a river. But a sea?”",
+      "vi": "“Ngươi có biết tại sao ta lại tòng quân trong Cuộc Thánh chiến không?” Đôi mắt già nua trừng trừng nhìn Scytale. “Ta nghe nói có một thứ gọi là biển cả. Thật khó lòng mà tin vào một vùng biển khi ngươi chỉ sống ở chốn này giữa những cồn cát của chúng ta. Chúng ta không có biển. Người dân Dune chưa bao giờ biết đến biển. Chúng ta có những cỗ máy ngưng tụ gió. Chúng ta tích trữ nước cho sự biến đổi vĩ đại mà Liet-Kynes đã hứa hẹn với chúng ta... sự biến đổi vĩ đại mà Muad’Dib đang mang lại chỉ bằng một cái phất tay. Ta có thể hình dung ra một con *qanat*, nước chảy qua vùng đất trong một mương dẫn. Từ đó, tâm trí ta có thể tưởng tượng ra một con sông. Nhưng còn biển cả ư?”"
+    },
+    {
+      "id": "c012_p0098",
+      "en": "Farok gazed at the translucent cover of his courtyard as though trying to probe into the universe beyond. “A sea,” he said, voice low. “It was too much for my mind to picture. Yet, men I knew said they had seen this marvel. I thought they lied, but I had to know for myself. It was for this reason that I enlisted.”",
+      "vi": "Farok đăm đăm nhìn lớp màng trong suốt che phủ khoảng sân của mình như thể đang cố dò thấu vào vũ trụ bên ngoài. “Biển cả,” ông nói, giọng trầm xuống. “Nó quá sức tưởng tượng của tâm trí ta. Thế nhưng, những người ta quen biết lại bảo họ đã tận mắt thấy kỳ quan này. Ta tưởng họ nói dối, nhưng ta buộc phải tự mình tìm hiểu cho rõ. Chính vì lý do đó mà ta đã tòng quân.”"
+    },
+    {
+      "id": "c012_p0099",
+      "en": "The youth struck a loud final chord on the baliset, took up a new song with an oddly undulating rhythm.",
+      "vi": "Người thanh niên gảy một hợp âm kết thúc thật mạnh mẽ trên chiếc đàn baliset, rồi bắt nhịp vào một bài hát mới mang tiết tấu dập dềnh kỳ lạ."
+    },
+    {
+      "id": "c012_p0100",
+      "en": "“Did you find your sea?” Scytale asked.",
+      "vi": "“Ngươi đã tìm thấy biển của mình chứ?” Scytale hỏi."
+    },
+    {
+      "id": "c012_p0101",
+      "en": "Farok remained silent and Scytale thought the old man had not heard. The baliset music rose around them and fell like a tidal movement. Farok breathed to its rhythm.",
+      "vi": "Farok vẫn im lặng và Scytale tưởng rằng lão già không nghe thấy. Tiếng đàn baliset dâng lên quanh họ rồi lại hạ xuống như nhịp triều dâng. Farok thở theo nhịp điệu ấy."
+    },
+    {
+      "id": "c012_p0102",
+      "en": "“There was a sunset,” Farok said presently. “One of the elder artists might have painted such a sunset. It had red in it the color of the glass in my bottle. There was gold . . . blue. It was on the world they call Enfeil, the one where I led my legion to victory. We came out of a mountain pass where the air was sick with water. I could scarcely breathe it. And there below me was the thing my friends had told me about: water as far as I could see and farther. We marched down to it. I waded out into it and drank. It was bitter and made me ill. But the wonder of it has never left me.”",
+      "vi": "“Có một buổi hoàng hôn,” một lát sau, Farok cất lời. “Một họa sĩ bậc thầy có lẽ cũng vẽ được khung cảnh hoàng hôn ấy. Nó mang sắc đỏ hệt như màu của chiếc bình thủy tinh trong tay ta. Lại có cả màu vàng... sắc xanh. Nó xuất hiện trên hành tinh mà họ gọi là Enfeil, nơi ta từng dẫn dắt đạo quân của mình đi đến chiến thắng. Chúng ta bước ra từ một ngọn đèo mà không khí đặc quánh mùi nước. Ta suýt không thể thở nổi. Và kìa, ngay bên dưới ta là thứ mà những người bạn ta từng kể: nước ngập tràn tầm mắt và còn vươn xa hơn thế nữa. Chúng ta tiến xuống đó. Ta lội ra giữa làn nước và uống. Nó đắng nghét và làm ta ngả bệnh. Nhưng sự kỳ diệu của nó thì chưa bao giờ phai mờ trong tâm trí ta.”"
+    },
+    {
+      "id": "c012_p0103",
+      "en": "Scytale found himself sharing the old Fremen’s awe.",
+      "vi": "Scytale nhận ra bản thân mình cũng đang đồng điệu với sự kinh ngạc của lão người Fremen."
+    },
+    {
+      "id": "c012_p0104",
+      "en": "“I immersed myself in that sea,” Farok said, looking down at the water creatures worked into the tiles of his floor. “One man sank beneath that water . . . another man arose from it. I felt that I could remember a past which had never been. I stared around me with eyes which could accept anything . . . anything at all. I saw a body in the water—one of the defenders we had slain. There was a log nearby supported on that water, a piece of a great tree. I can close my eyes now and see that log. It was black on one end from a fire. And there was a piece of cloth in that water—no more than a yellow rag . . . torn, dirty. I looked at all these things and I understood why they had come to this place. It was for me to see them.”",
+      "vi": "“Ta đã đắm mình vào biển cả đó,” Farok nói, cúi nhìn những sinh vật dưới nước được chạm khắc trên các viên gạch lát sàn. “Một con người chìm xuống làn nước ấy... và một con người khác trỗi dậy từ đó. Ta cảm thấy như thể mình có thể nhớ lại một quá khứ chưa từng tồn tại. Ta nhìn quanh bằng đôi mắt có thể chấp nhận bất cứ điều gì... bất cứ điều gì trên đời. Ta thấy một cái xác trôi nổi trong nước—một trong số những kẻ bảo vệ mà chúng ta đã hạ sát. Gần đó có một khúc gỗ nổi bồng bềnh trên mặt nước, một mảnh của thân cây cổ thụ. Bây giờ ta chỉ cần nhắm mắt lại là có thể nhìn thấy khúc gỗ đó. Một đầu của nó bị cháy đen vì lửa. Và có cả một mảnh vải trong dòng nước ấy—chẳng hơn gì một giẻ rách màu vàng... rách rưới, bẩn thỉu. Ta nhìn tất cả những thứ đó và hiểu vì sao chúng lại đến nơi này. Đó là để cho ta được chứng kiến chúng.”"
+    },
+    {
+      "id": "c012_p0105",
+      "en": "Farok turned slowly, stared into Scytale’s eyes. “The universe is unfinished, you know,” he said.",
+      "vi": "Farok từ từ quay đầu lại, đăm đăm nhìn vào mắt Scytale. “Ngươi biết đấy, vũ trụ vẫn chưa hoàn thiện,” lão nói."
+    },
+    {
+      "id": "c012_p0106",
+      "en": "*This one is garrulous, but deep,* Scytale thought. And he said: “I can see it made a profound impression on you.”",
+      "vi": "*Lão này nhiều lời, nhưng thâm sâu,* Scytale thầm nghĩ. Và hắn cất lời: “Ta có thể thấy nó đã để lại một ấn tượng sâu sắc trong lòng ngươi.”"
+    },
+    {
+      "id": "c012_p0107",
+      "en": "“You are a Tleilaxu,” Farok said. “You have seen many seas. I have seen only this one, yet I know a thing about seas which you do not.”",
+      "vi": "“Ngươi là một người Tleilaxu,” Farok nói. “Ngươi đã thấy qua nhiều vùng biển. Ta chỉ thấy mỗi vùng biển này, thế nhưng ta lại biết một điều về biển cả mà ngươi không hề hay biết.”"
+    },
+    {
+      "id": "c012_p0108",
+      "en": "Scytale found himself in the grip of an odd feeling of disquiet.",
+      "vi": "Scytale bất giác cảm thấy dâng lên một mối bận tâm kỳ lạ."
+    },
+    {
+      "id": "c012_p0109",
+      "en": "“The Mother of Chaos was born in a sea,” Farok said. “A Qizara Tafwid stood nearby when I came dripping from that water. He had not entered the sea. He stood on the sand . . . it was wet sand . . . with some of my men who shared his fear. He watched me with eyes that knew I had learned something which was denied to him. I had become a sea creature and I frightened him. The sea healed me of the Jihad and I think he saw this.”",
+      "vi": "“Mẹ của sự Hỗn Mang được sinh ra trong lòng biển,” Farok nói. “Một Qizara Tafwid đã đứng gần đó khi ta bước lên từ làn nước với những giọt nước còn nhỏ giọt. Hắn không bước xuống biển. Hắn đứng trên cát... đó là bãi cát ẩm ướt... cùng vài binh lính của ta cũng mang nỗi sợ hãi như hắn. Hắn nhìn ta bằng đôi mắt thấu hiểu rằng ta đã lĩnh hội được một điều mà hắn vĩnh viễn không thể chạm tới. Ta đã hóa thành một sinh vật biển và điều đó khiến hắn khiếp sợ. Biển cả đã chữa lành cho ta khỏi Cuộc Thánh chiến và ta nghĩ hắn đã nhìn ra điều đó.”"
+    },
+    {
+      "id": "c012_p0110",
+      "en": "Scytale realized that somewhere in this recital the music had stopped. He found it disturbing that he could not place the instant when the baliset had fallen silent.",
+      "vi": "Scytale nhận ra rằng khúc nhạc đã ngừng từ lúc nào trong suốt cuộc trò chuyện này. Hắn cảm thấy phiền muộn vì không thể xác định được khoảnh khắc chính xác khi tiếng đàn baliset im bặt."
+    },
+    {
+      "id": "c012_p0111",
+      "en": "As though it were relevant to what he’d been recounting, Farok said: “Every gate is guarded. There’s no way into the Emperor’s fortress.”",
+      "vi": "Như thể điều đó có liên quan đến những gì lão vừa kể, Farok nói: “Mọi cánh cổng đều được canh phòng cẩn mật. Không có lối nào lọt vào pháo đài của Hoàng đế đâu.”"
+    },
+    {
+      "id": "c012_p0112",
+      "en": "“That’s its weakness,” Scytale said.",
+      "vi": "“Đó chính là điểm yếu của nó,” Scytale nói."
+    },
+    {
+      "id": "c012_p0113",
+      "en": "Farok stretched his neck upward, peering.",
+      "vi": "Farok vươn cao cổ, ngước mắt dò xét."
+    },
+    {
+      "id": "c012_p0114",
+      "en": "“There’s a way in,” Scytale explained. “The fact that most men—including, we may hope, the Emperor—believe otherwise . . . that’s to our advantage.” He rubbed his lips, feeling the strangeness of the visage he’d chosen. The musician’s silence bothered him. Did it mean Farok’s son was through transmitting? That had been the way of it, naturally: The message condensed and transmitted within the music. It had been impressed upon Scytale’s own neural system, there to be triggered at the proper moment by the distrans embedded in his adrenal cortex. If it was ended, he had become a container of unknown words. He was a vessel sloshing with data: every cell of the conspiracy here on Arrakis, every name, every contact phrase—all the vital information.",
+      "vi": "“Có một lối vào,” Scytale giải thích. “Việc phần lớn mọi người—bao gồm cả Hoàng đế, như chúng ta vẫn hy vọng—tin điều ngược lại... đó lại là lợi thế của chúng ta.” Hắn xoa đôi môi, cảm nhận sự lạ lẫm của lớp khuôn mặt mà hắn đã chọn. Sự im lặng của người nhạc công khiến hắn thấy bận tâm. Phải chăng điều đó có nghĩa là con trai của Farok đã truyền xong tin tức? Dĩ nhiên là theo cách đó rồi: Thông điệp được cô đọng và truyền đi bên trong âm nhạc. Nó đã được khắc sâu vào hệ thần kinh của chính Scytale, chờ được kích hoạt đúng lúc bởi thiết bị distrans cấy trong lớp vỏ thượng thận của hắn. Nếu nó đã kết thúc, hắn đã trở thành một chiếc bình chứa đựng những từ ngữ vô danh. Hắn chẳng khác nào một cái khoang sóng sánh dữ liệu: mọi tế bào của âm mưu ở đây trên Arrakis, mọi cái tên, mọi mật khẩu liên lạc—tất cả những thông tin tối quan trọng."
+    },
+    {
+      "id": "c012_p0115",
+      "en": "With this information, they could brave Arrakis, capture a sandworm, begin the culture of melange somewhere beyond Muad’Dib’s writ. They could break the monopoly as they broke Muad’Dib. They could do many things with this information.",
+      "vi": "Với những thông tin này, họ có thể đương đầu với Arrakis, bắt giữ một con giun cát, bắt đầu gây nuôi hương liệu ở một nơi nào đó ngoài tầm kiểm soát của Muad'Dib. Họ có thể phá vỡ thế độc quyền giống như cách họ đập tan Muad'Dib. Họ có thể làm rất nhiều điều với những thông tin này."
+    },
+    {
+      "id": "c012_p0116",
+      "en": "“We have the woman here,” Farok said. “Do you wish to see her now?”",
+      "vi": "“Chúng ta đang giữ người phụ nữ ở đây,” Farok nói. “Ngươi có muốn gặp ả ta lúc này không?”"
+    },
+    {
+      "id": "c012_p0117",
+      "en": "“I’ve seen her,” Scytale said. “I’ve studied her with care. Where is she?”",
+      "vi": "“Ta đã gặp ả rồi,” Scytale nói. “Ta đã quan sát ả rất kỹ lưỡng. Ả đang ở đâu?”"
+    },
+    {
+      "id": "c012_p0118",
+      "en": "Farok snapped his fingers.",
+      "vi": "Farok búng tay."
+    },
+    {
+      "id": "c012_p0119",
+      "en": "The youth took up his rebec, drew the bow across it. Semuta music wailed from the strings. As though drawn by the sound, a young woman in a blue robe emerged from a doorway behind the musician. Narcotic dullness filled her eyes which were the total blue of the Ibad. She was a Fremen, addicted to the spice, and now caught by an offworld vice. Her awareness lay deep within the semuta, lost somewhere and riding the ecstasy of the music.",
+      "vi": "Người thanh niên cầm lấy cây đàn rebec, kéo vĩ trên dây đàn. Tiếng nhạc semuta cất lên ai oán từ những thớ dây. Như bị tiếng đàn lôi cuốn, một phụ nữ trẻ mặc áo choàng xanh bước ra từ khung cửa phía sau người nhạc công. Sự đờ đẫn do ma túy ngự trị trong đôi mắt mang sắc xanh tuyệt đối của người Ibad. Ả là một người Fremen, nghiện hương liệu, và giờ đây đang mắc kẹt trong một thói hư tật xấu của thế giới ngoài hành tinh. Nhận thức của ả chìm sâu trong tiếng semuta, lạc lối đâu đó và cưỡi trên cơn ngất ngây của âm nhạc."
+    },
+    {
+      "id": "c012_p0120",
+      "en": "“Otheym’s daughter,” Farok said. “My son gave her the narcotic in the hope of winning a woman of the People for himself despite his blindness. As you can see, his victory is empty. Semuta has taken what he hoped to gain.”",
+      "vi": "“Con gái của Otheym,” Farok nói. “Con trai ta đã cho ả dùng chất ma túy với hy vọng chiếm được trái tim một người phụ nữ thuộc về Xứ Cát dẫu cho nó bị mù lòa. Như ngươi thấy đấy, chiến thắng của nó thật trống rỗng. Semuta đã cướp đi thứ mà nó hằng mong mỏi.”"
+    },
+    {
+      "id": "c012_p0121",
+      "en": "“Her father doesn’t know?” Scytale asked.",
+      "vi": "“Cha của ả không biết gì sao?” Scytale hỏi."
+    },
+    {
+      "id": "c012_p0122",
+      "en": "“She doesn’t even know,” Farok said. “My son supplies false memories with which she accounts to herself for her visits. She thinks herself in love with him. This is what her family believes. They are outraged because he is not a complete man, but they won’t interfere, of course.”",
+      "vi": "“Đến cả ả cũng chẳng hay biết gì,” Farok nói. “Con trai ta tạo ra những ký ức giả để ả tự lý giải cho những lần ghé thăm của mình. Con bé nghĩ rằng nó đang yêu thằng bé. Đó cũng là điều mà gia đình ả tin tưởng. Họ phẫn nộ vì nó không phải là một người đàn ông toàn vẹn, nhưng tất nhiên, họ sẽ không nhúng tay vào.”"
+    },
+    {
+      "id": "c012_p0123",
+      "en": "The music trailed away to silence.",
+      "vi": "Tiếng nhạc thưa dần rồi chìm vào tĩnh lặng."
+    },
+    {
+      "id": "c012_p0124",
+      "en": "At a gesture from the musician, the young woman seated herself beside him, bent close to listen as he murmured to her.",
+      "vi": "Theo một cử chỉ của người nhạc công, người phụ nữ trẻ ngồi xuống cạnh hắn, rướn người lắng nghe khi hắn thì thầm với nàng."
+    },
+    {
+      "id": "c012_p0125",
+      "en": "“What will you do with her?” Farok asked.",
+      "vi": "“Ngươi sẽ làm gì với con bé?” Farok hỏi."
+    },
+    {
+      "id": "c012_p0126",
+      "en": "Once more, Scytale studied the courtyard. “Who else is in this house?” he asked.",
+      "vi": "Một lần nữa, Scytale đảo mắt quan sát khoảng sân. “Còn những ai trong ngôi nhà này nữa?” hắn hỏi."
+    },
+    {
+      "id": "c012_p0127",
+      "en": "“We are all here now,” Farok said. “You’ve not told me what you’ll do with the woman. It is my son who wishes to know.”",
+      "vi": "“Tất cả chúng ta đều ở đây rồi,” Farok nói. “Ngươi vẫn chưa nói cho ta biết ngươi sẽ làm gì với người phụ nữ đó. Con trai ta là kẻ muốn biết điều này.”"
+    },
+    {
+      "id": "c012_p0128",
+      "en": "As though about to answer, Scytale extended his right arm. From the sleeve of his robe, a glistening needle darted, embedded itself in Farok’s neck. There was no outcry, no change of posture. Farok would be dead in a minute, but he sat unmoving, frozen by the dart’s poison.",
+      "vi": "Như thể sắp sửa đáp lời, Scytale giơ cánh tay phải ra. Từ ống tay áo choàng của hắn, một mũi kim lấp lánh phóng vụt ra, cắm sâu vào cổ Farok. Không một tiếng la hét, không một sự thay đổi tư thế nào. Farok sẽ chết chỉ trong một phút nữa, nhưng hắn vẫn ngồi bất động, bị đóng băng bởi chất độc từ mũi kim."
+    },
+    {
+      "id": "c012_p0129",
+      "en": "Slowly, Scytale climbed to his feet, crossed to the blind musician. The youth was still murmuring to the young woman when the dart whipped into him.",
+      "vi": "Từ từ, Scytale đứng dậy, bước sang chỗ người nhạc công mù. Cậu thanh niên vẫn đang thì thầm với người phụ nữ trẻ thì mũi kim lao tới cắm phập vào người."
+    },
+    {
+      "id": "c012_p0130",
+      "en": "Scytale took the young woman’s arm, urged her gently to her feet, shifted his own appearance before she looked at him. She came erect, focused on him.",
+      "vi": "Scytale nắm lấy cánh tay người phụ nữ trẻ, nhẹ nhàng giục nàng đứng lên, đồng thời thay đổi diện mạo của chính mình trước khi nàng kịp nhìn vào hắn. Nàng đứng thẳng người dậy, ánh mắt dán vào hắn."
+    },
+    {
+      "id": "c012_p0131",
+      "en": "“What is it, Farok?” she asked.",
+      "vi": "“Có chuyện gì thế, Farok?” nàng hỏi."
+    },
+    {
+      "id": "c012_p0132",
+      "en": "“My son is tired and must rest,” Scytale said. “Come. We’ll go out the back way.”",
+      "vi": "“Con trai ta mệt rồi và cần phải nghỉ ngơi,” Scytale nói. “Nào. Chúng ta sẽ đi ra bằng lối cửa sau.”"
+    },
+    {
+      "id": "c012_p0133",
+      "en": "“We had such a nice talk,” she said. “I think I’ve convinced him to get Tleilaxu eyes. It’d make a man of him again.”",
+      "vi": "“Chúng tôi vừa có một cuộc trò chuyện rất thú vị,” nàng nói. “Em nghĩ mình đã thuyết phục được anh ấy lắp đôi mắt của người Tleilaxu. Như thế anh ấy sẽ lại trở thành một người đàn ông thực thụ.”"
+    },
+    {
+      "id": "c012_p0134",
+      "en": "“Haven’t I said it many times?” Scytale asked, urging her into a rear chamber.",
+      "vi": "“Chẳng phải ta đã nói điều đó rất nhiều lần rồi sao?” Scytale nói, vừa giục nàng bước vào một căn phòng phía sau."
+    },
+    {
+      "id": "c012_p0135",
+      "en": "His voice, he noted with pride, matched his features precisely. It unmistakably was the voice of the old Fremen, who certainly was dead by this time.",
+      "vi": "Hắn nhận thấy với một chút tự hào rằng giọng nói của mình hoàn toàn khớp với diện mạo. Đó chính xác là giọng của lão người Fremen — kẻ chắc chắn đã chết vào thời điểm này."
+    },
+    {
+      "id": "c012_p0136",
+      "en": "Scytale sighed. It had been done with sympathy, he told himself, and the victims certainly had known their peril. Now, the young woman would have to be given her chance.",
+      "vi": "Scytale thở dài. Hắn tự nhủ việc này được thực hiện với lòng trắc ẩn, và các nạn nhân chắc chắn đã biết rõ hiểm họa của họ. Giờ đây, người phụ nữ trẻ sẽ phải được trao cho cơ hội của chính mình."
+    }
+  ]
+}

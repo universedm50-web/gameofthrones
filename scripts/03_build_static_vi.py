@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import html
 import json
 import re
@@ -10,6 +11,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 BILINGUAL_DIR = PROJECT_ROOT / "data" / "bilingual"
 OUT_DIR = PROJECT_ROOT / "web" / "vi"
+BOOK_TITLE = "A Game of Thrones"
 
 SHARED_CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap');
@@ -75,7 +77,7 @@ def build_chapter_html(
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{html.escape(title_vi)} — A Game of Thrones (Tiếng Việt)</title>
+  <title>{html.escape(title_vi)} — {html.escape(BOOK_TITLE)} (Tiếng Việt)</title>
   <link rel="stylesheet" href="reader.css?v=2" />
 </head>
 <body>
@@ -119,18 +121,18 @@ def build_index_html(chapters: list[dict]) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>A Game of Thrones — Bản Tiếng Việt (Tối ưu Đọc to trên Điện thoại)</title>
+  <title>{html.escape(BOOK_TITLE)} — Bản Tiếng Việt (Tối ưu Đọc to trên Điện thoại)</title>
   <link rel="stylesheet" href="reader.css?v=2" />
 </head>
 <body>
   <nav aria-label="Điều hướng">
-    <strong>A Game of Thrones (Tiếng Việt)</strong>
+    <strong>{html.escape(BOOK_TITLE)} (Tiếng Việt)</strong>
     <a href="../index.html">🌐 Bản song ngữ</a>
   </nav>
 
   <main>
     <article lang="vi">
-      <h1>A Game of Thrones — Bản Tiếng Việt</h1>
+      <h1>{html.escape(BOOK_TITLE)} — Bản Tiếng Việt</h1>
       <div class="subtitle">Trang tĩnh tối ưu cho Chế độ đọc (Reading Mode) &amp; Đọc to (Read Aloud / Speak) trên điện thoại</div>
       <ul class="toc-list">
 {list_html}
@@ -143,10 +145,21 @@ def build_index_html(chapters: list[dict]) -> str:
 
 
 def main() -> None:
+    global BILINGUAL_DIR, OUT_DIR, BOOK_TITLE
+    parser = argparse.ArgumentParser(description="Build static Vietnamese HTML pages for mobile Reader Mode / Read Aloud.")
+    parser.add_argument("--bilingual-dir", type=Path, default=BILINGUAL_DIR, help="Source bilingual JSON directory")
+    parser.add_argument("--out-dir", type=Path, default=OUT_DIR, help="Output static HTML directory")
+    parser.add_argument("--book-title", default=None, help="Book title displayed in HTML pages")
+    args = parser.parse_args()
+
+    BILINGUAL_DIR = args.bilingual_dir
+    OUT_DIR = args.out_dir
+
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     (OUT_DIR / "reader.css").write_text(SHARED_CSS + "\n", encoding="utf-8")
 
     toc = json.loads((BILINGUAL_DIR / "toc.json").read_text(encoding="utf-8"))
+    BOOK_TITLE = args.book_title or toc.get("book_title") or BOOK_TITLE
     chapters = toc.get("chapters", [])
 
     # Only link non-empty chapters for seamless prev/next

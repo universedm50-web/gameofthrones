@@ -1,0 +1,519 @@
+{
+  "chapter_id": "chapter_014",
+  "source_file": "xhtml/13_Chapter_7.xhtml",
+  "title_en": "Chapter 7",
+  "title_vi": "Chương 7",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c014_p0001",
+      "en": "The trouble with some kinds of warfare (and be certain the Tyrant knew this, because it is implicit in his lesson) is that they destroy all moral decency in susceptible types. Warfare of these kinds will dump the destroyed survivors back into an innocent population that is incapable of even imagining what such returned soldiers might do.",
+      "vi": "Vấn đề với một số loại hình chiến tranh (và hãy chắc chắn rằng Bạo Chúa biết điều này, bởi nó tiềm ẩn trong bài học của ngài) là chúng phá hủy toàn bộ phẩm giá đạo đức ở những kẻ dễ bị ảnh hưởng. Những cuộc chiến tranh như thế sẽ ném những kẻ sống sót bị tàn phá trở lại một cộng đồng vô tội, nơi thậm chí không thể tưởng tượng nổi những người lính trở về từ chiến trận đó có thể gây ra những gì."
+    },
+    {
+      "id": "c014_p0002",
+      "en": "—TEACHINGS OF THE GOLDEN PATH, BENE GESSERIT ARCHIVES",
+      "vi": "—LỜI DẠY CỦA CON ĐƯỜNG VÀNG, LƯU TRỮ BENE GESSERIT"
+    },
+    {
+      "id": "c014_p0003",
+      "en": "One of Miles Teg’s early memories was of sitting at dinner with his parents and his younger brother, Sabine. Teg had been only seven at the time, but the events lay indelibly in his memory: the dining room on Lernaeus colorful with freshly cut flowers, the low light of the yellow sun diffused by antique shades. Bright blue dinnerware and glistening silver graced the table. Acolyte servants stood ready at hand, because his mother might be permanently detached on special duty but her function as a Bene Gesserit teacher was not to be wasted.",
+      "vi": "Một trong những ký ức tuổi thơ của Miles Teg là buổi quây quần bên bàn ăn cùng cha mẹ và cậu em trai Sabine. Lúc đó Teg mới lên bảy, nhưng những sự kiện ấy vẫn khắc sâu trong ký ức cậu: phòng ăn trên Lernaeus rực rỡ những đóa hoa tươi mới cắt, ánh sáng dịu nhẹ của mặt trời vàng được khuếch tán qua những chiếc chao đèn cổ kính. Bộ đồ ăn màu xanh lam rực rỡ và những chiếc thìa dĩa bạc lấp lánh tô điểm cho chiếc bàn. Những người hầu tập sự đứng sẵn sàng xung quanh, bởi dù mẹ cậu có thể đã được định đoạt vĩnh viễn cho một nhiệm vụ đặc biệt, sứ mệnh của một giáo viên Bene Gesserit ở bà thì không thể bị lãng phí."
+    },
+    {
+      "id": "c014_p0004",
+      "en": "Janet Roxbrough-Teg, a large-boned woman who appeared cast for the part of grande dame, looked down her nose from one end of the table, watching that the dinner service not be impaired by the slightest misplacement. Loschy Teg, Miles’ father, always observed this with a faint air of amusement. He was a thin man with high forehead, a face so narrow his dark eyes appeared to bulge at the sides. His black hair was a perfect counterpoint for his wife’s fairness.",
+      "vi": "Janet Roxbrough-Teg, một người phụ nữ khung xương lớn, trông như được sinh ra để đóng vai một quý bà quyền quý, nhìn xuống từ đầu bàn, quan sát để chắc chắn bộ đồ ăn không bị sai lệch dù chỉ một chút. Loschy Teg, cha của Miles, luôn quan sát điều này với một vẻ thích thú thoảng qua. Ông là một người đàn ông gầy gò với vầng trán cao, khuôn mặt hẹp đến mức đôi mắt sẫm màu có vẻ như lồi ra ở hai bên. Mái tóc đen của ông là sự đối trọng hoàn hảo cho vẻ ngoài sáng sủa của vợ mình."
+    },
+    {
+      "id": "c014_p0005",
+      "en": "Above the subdued sounds at the table and the rich smell of spiced edu soup, his mother instructed his father on how to deal with an importunate Free Trader. When she said “Tleilaxu,” she had Miles’ entire attention. His education had just recently touched on the Bene Tleilax.",
+      "vi": "Vượt lên trên những âm thanh trầm lắng bên bàn ăn và mùi hương nồng nàn của súp edu tẩm gia vị, mẹ cậu đang hướng dẫn cha cậu cách đối phó với một Thương nhân Tự do phiền phức. Khi bà thốt lên từ “Tleilaxu,” bà đã thu hút toàn bộ sự chú ý của Miles. Việc học của cậu gần đây vừa mới chạm đến phần về Bene Tleilax."
+    },
+    {
+      "id": "c014_p0006",
+      "en": "Even Sabine, who succumbed many years later to a poisoner on Romo, listened with as much of his four-year-old awareness as he could muster. Sabine hero-worshiped his brother. Anything that caught the attention of Miles was of interest to Sabine. Both boys listened silently.",
+      "vi": "Ngay cả Sabine, kẻ nhiều năm sau đó đã ngã gục dưới tay một kẻ đầu độc trên Romo, cũng lắng nghe bằng toàn bộ sự nhận thức của một đứa trẻ bốn tuổi có thể tập trung. Sabine thần tượng anh trai mình vô điều kiện. Bất cứ điều gì thu hút sự chú ý của Miles đều khiến Sabine quan tâm. Cả hai đứa trẻ đều lắng nghe trong im lặng."
+    },
+    {
+      "id": "c014_p0007",
+      "en": "“The man is fronting for the Tleilaxu,” Lady Janet said. “I can hear it in his voice.”",
+      "vi": "“Gã đàn ông đó đang đứng tên làm bình phong cho bọn Tleilaxu,” Phu nhân Janet nói. “Ta nghe ra điều đó trong giọng nói của hắn.”"
+    },
+    {
+      "id": "c014_p0008",
+      "en": "“I do not doubt your ability to detect such things, my dear,” Loschy Teg said. “But what am I to do? He has the proper tokens of credit and he wishes to buy the—”",
+      "vi": "“Anh không nghi ngờ khả năng phát hiện những chuyện thế này của em, mình ạ,” Loschy Teg nói. “Nhưng anh phải làm gì đây? Hắn có đầy đủ tín phiếu hợp lệ và hắn muốn mua—”"
+    },
+    {
+      "id": "c014_p0009",
+      "en": "“The order for the rice is unimportant at the moment. Never assume that what a Face Dancer appears to seek is actually what it seeks.”",
+      "vi": "“Đơn hàng mua gạo chẳng có gì quan trọng vào lúc này cả. Đừng bao giờ cho rằng thứ mà một Kẻ Mạo Hình (Face Dancer) có vẻ đang tìm kiếm thực sự lại là thứ hắn muốn.”"
+    },
+    {
+      "id": "c014_p0010",
+      "en": "“I’m sure he’s not a Face Dancer. He—”",
+      "vi": "“Anh chắc chắn hắn không phải là Kẻ Mạo Hình. Hắn—”"
+    },
+    {
+      "id": "c014_p0011",
+      "en": "“Loschy! I know you have learned this well at my instruction and can detect a Face Dancer. I agree that the Free Trader is not one of them. The Face Dancers remain on his ship. They know I am here.”",
+      "vi": "“Loschy! Em biết anh đã học điều này rất kỹ theo sự chỉ dạy của em và có thể nhận ra một Kẻ Mạo Hình. Em đồng ý rằng Thương nhân Tự do đó không phải là bọn chúng. Mối đe dọa từ Kẻ Mạo Hình vẫn còn ở trên tàu của hắn. Bọn chúng biết em đang ở đây.”"
+    },
+    {
+      "id": "c014_p0012",
+      "en": "“They know they could not fool you. Yes, but—”",
+      "vi": "“Bọn chúng biết mình không thể đánh lừa em. Phải, nhưng—”"
+    },
+    {
+      "id": "c014_p0013",
+      "en": "“Tleilaxu strategy is always woven within a web of strategies, any one of which may be the real strategy. They learned that from us.”",
+      "vi": "“Chiến thuật của Tleilaxu luôn được đan cài trong một mạng lưới chiến thuật, mà bất kỳ chiến thuật nào trong số đó cũng có thể là chiến thuật thực sự. Bọn chúng đã học được điều đó từ chúng ta.”"
+    },
+    {
+      "id": "c014_p0014",
+      "en": "“My dear, if we are dealing with Tleilaxu, and I do not question your judgment, then it immediately becomes a question of melange.”",
+      "vi": "“Mình ạ, nếu chúng ta đang đối phó với người Tleilaxu, và anh không nghi ngờ phán đoán của em, thì vấn đề ngay lập tức xoay quanh hương liệu.”"
+    },
+    {
+      "id": "c014_p0015",
+      "en": "Lady Janet nodded her head gently. Indeed, even Miles knew about the Tleilaxu connection with the spice. It was one of the things that fascinated him about the Tleilaxu. For every milligram of melange produced on Rakis, the Bene Tleilax tanks produced long tons. Use of melange had grown to fit the new supply and even the Spacing Guild bent its knee before this power.",
+      "vi": "Phu nhân Janet khẽ gật đầu. Quả thực, ngay cả Miles cũng biết về mối liên hệ giữa người Tleilaxu và hương liệu. Đó là một trong những điều khiến cậu mê mẩn về Bene Tleilax. Với mỗi miligram melange được sản xuất trên Rakis, các bể chứa của Bene Tleilax lại sản xuất ra hàng tấn dài. Việc sử dụng melange đã gia tăng để phù hợp với nguồn cung mới và thậm chí Hiệp hội Không gian cũng phải cúi đầu trước sức mạnh này."
+    },
+    {
+      "id": "c014_p0016",
+      "en": "“But the rice . . .” Loschy Teg ventured.",
+      "vi": "“Nhưng còn số gạo đó...” Loschy Teg ngập ngừng."
+    },
+    {
+      "id": "c014_p0017",
+      "en": "“My dear husband, the Bene Tleilax have no need of that much pongi rice in our sector. They require it for trade. We must find out who really needs the rice.”",
+      "vi": "“Người chồng thân yêu của em, Bene Tleilax không có nhu cầu về ngần ấy gạo pongi trong khu vực của chúng ta. Bọn chúng cần nó để buôn bán. Chúng ta phải tìm ra ai mới thực sự cần số gạo đó.”"
+    },
+    {
+      "id": "c014_p0018",
+      "en": "“You want me to delay,” he said.",
+      "vi": "“Em muốn anh trì hoãn,” ông nói."
+    },
+    {
+      "id": "c014_p0019",
+      "en": "“Precisely. You are superb at what we now require. Don’t give that Free Trader the chance to say yes or no. Someone trained by the Face Dancers will appreciate such subtlety.”",
+      "vi": "“Chính xác. Anh rất xuất sắc trong những việc chúng ta cần lúc này. Đừng cho Thương nhân Tự do đó cơ hội nói đồng ý hay từ chối. Một kẻ được đào tạo bởi Kẻ Mạo Hình sẽ trân trọng sự tinh tế đó.”"
+    },
+    {
+      "id": "c014_p0020",
+      "en": "“We lure the Face Dancers out of the ship while you initiate inquiries elsewhere.”",
+      "vi": "“Chúng ta nhử Kẻ Mạo Hình ra khỏi con tàu trong khi em bắt đầu tiến hành điều tra ở nơi khác.”"
+    },
+    {
+      "id": "c014_p0021",
+      "en": "Lady Janet smiled. “You are lovely when you leap ahead of me that way.”",
+      "vi": "Phu nhân Janet mỉm cười. “Em rất thích khi anh đi trước đón đầu em như vậy.”"
+    },
+    {
+      "id": "c014_p0022",
+      "en": "A look of understanding passed between them.",
+      "vi": "Một cái nhìn thấu hiểu lướt qua giữa họ."
+    },
+    {
+      "id": "c014_p0023",
+      "en": "“He cannot go to another supplier in this sector,” Loschy Teg said.",
+      "vi": "“Lão ta không thể tìm đến nhà cung cấp nào khác trong khu vực này,” Loschy Teg nói."
+    },
+    {
+      "id": "c014_p0024",
+      "en": "“He will wish to avoid a go, no-go confrontation,” Lady Janet said, patting the table. “Delay, delay, and more delay. You must draw the Face Dancers out of the ship.”",
+      "vi": "“Lão ta sẽ muốn tránh một cuộc đối đầu một mất một còn,” Phu nhân Janet nói, vỗ nhẹ lên bàn. “Trì hoãn, trì hoãn, và tiếp tục trì hoãn. Anh phải nhử Kẻ Mạo Hình ra khỏi con tàu.”"
+    },
+    {
+      "id": "c014_p0025",
+      "en": "“They will realize, of course.”",
+      "vi": "“Dĩ nhiên là họ sẽ nhận ra.”"
+    },
+    {
+      "id": "c014_p0026",
+      "en": "“Yes, my dear, and it is dangerous. You must always meet on your own ground and with our own guards nearby.”",
+      "vi": "“Đúng vậy, anh yêu, và điều đó rất nguy hiểm. Anh phải luôn gặp chúng trên sân nhà của chúng ta và có lính canh của chúng ta ở gần.”"
+    },
+    {
+      "id": "c014_p0027",
+      "en": "Miles Teg recalled that his father had, indeed, drawn the Face Dancers out of their ship. His mother had taken Miles to the viewer where he watched the copper-walled room in which his father drove the bargain that won CHOAM’s highest commendation and a rich bonus.",
+      "vi": "Miles Teg hồi tưởng lại việc cha mình đã thực sự nhử Kẻ Mạo Hình ra khỏi con tàu của chúng. Mẹ anh đã dẫn Miles đến trước màn hình quan sát, nơi cậu dõi theo căn phòng vách đồng, nơi cha cậu tiến hành cuộc ngả giá mang về lời khen ngợi cao nhất của CHOAM cùng một khoản tiền thưởng kếch xù."
+    },
+    {
+      "id": "c014_p0028",
+      "en": "The first Face Dancers Miles Teg ever saw: Two small men as alike as twins. Almost chinless round faces, pug noses, tiny mouths, black button eyes, and short-cropped white hair that stood up from their heads like the bristles on a brush. The two were dressed as the Free Trader had been—black tunics and trousers.",
+      "vi": "Những Kẻ Mạo Hình đầu tiên mà Miles Teg từng nhìn thấy: Hai người đàn ông nhỏ thó giống nhau như đúc. Gần như không có cằm, khuôn mặt tròn, mũi hếch, miệng nhỏ xíu, đôi mắt đen láy như hạt cúc áo, và mái tóc trắng cắt ngắn dựng ngược trên đầu giống như lông bàn chải. Cả hai mặc trang phục y hệt Thương nhân Tự do—áo tunic và quần dài màu đen."
+    },
+    {
+      "id": "c014_p0029",
+      "en": "“Illusion, Miles,” his mother said. “Illusion is their way. The fashioning of illusion to achieve real goals, that is how the Tleilaxu work.”",
+      "vi": "“Sự ảo ảnh, hỡi Miles,” mẹ anh nói. “Ảo ảnh chính là cách thức của họ. Tạo dựng ảo ảnh để đạt được mục tiêu thực tế, đó là cách người Tleilaxu hành động.”"
+    },
+    {
+      "id": "c014_p0030",
+      "en": "“Like the magician at the Winter Show?” Miles asked, his gaze intent on the viewer and its toy-figure scene.",
+      "vi": "“Giống như nhà ảo thuật trong Hội chợ Mùa đông ạ?” Miles hỏi, ánh mắt dán chặt vào màn hình quan sát với khung cảnh những nhân vật nhỏ như đồ chơi."
+    },
+    {
+      "id": "c014_p0031",
+      "en": "“Quite similar,” his mother agreed. She too watched the viewer as she spoke but one arm went protectively around her son’s shoulders.",
+      "vi": "“Khá giống đấy,” mẹ anh đồng tình. Bà cũng nhìn vào màn hình khi nói chuyện, nhưng một cánh tay vòng qua ôm lấy vai con trai đầy bảo bọc."
+    },
+    {
+      "id": "c014_p0032",
+      "en": "“You are looking at evil, Miles. Study it carefully. The faces you see can be changed in an instant. They can grow taller, appear heavier. They could mimic your father so that only I would recognize the substitution.”",
+      "vi": "“Con đang nhìn vào cái ác, hỡi Miles. Hãy nghiên cứu nó thật kỹ. Gương mặt con đang thấy có thể thay đổi trong tích tắc. Chúng có thể cao lên, trông nặng nề hơn. Chúng có thể giả dạng cha con đến mức chỉ có mẹ mới nhận ra kẻ đóng thế.”"
+    },
+    {
+      "id": "c014_p0033",
+      "en": "Miles Teg’s mouth formed a soundless “O.” He stared at the viewer, listening to his father explain that the price of CHOAM’s pongi rice once more had gone up alarmingly.",
+      "vi": "Miệng Miles Teg mím thành hình chữ “O” không tiếng động. Cậu trân trân nhìn màn hình, lắng nghe cha mình giải thích rằng giá gạo pongi của CHOAM một lần nữa lại tăng lên đến mức đáng báo động."
+    },
+    {
+      "id": "c014_p0034",
+      "en": "“And the most terrible thing of all,” his mother said. “Some of the newer Face Dancers can, by touching the flesh of a victim, absorb some of the victim’s memories.”",
+      "vi": "“Và điều khủng khiếp nhất trong tất cả,” mẹ anh nói. “Một số Kẻ Mạo Hình đời mới có thể, bằng cách chạm vào thể xác của nạn nhân, hấp thụ một phần ký ức của kẻ đó.”"
+    },
+    {
+      "id": "c014_p0035",
+      "en": "“They read minds?” Miles looked up at his mother.",
+      "vi": "“Họ đọc được suy nghĩ sao?” Miles ngước lên nhìn mẹ."
+    },
+    {
+      "id": "c014_p0036",
+      "en": "“Not exactly. We think they take a print of the memories, almost a holophoto process. They do not yet know that we are aware of this.”",
+      "vi": "“Không hẳn vậy. Ta nghĩ chúng lấy một bản in ký ức, gần giống như quá trình chụp ảnh ba chiều. Chúng vẫn chưa biết rằng chúng ta đã ý thức được điều này.”"
+    },
+    {
+      "id": "c014_p0037",
+      "en": "Miles understood. He was not to speak of this to anyone, not even to his father or his mother. She had taught him the Bene Gesserit way of secrecy. He watched the figures in the screen with care.",
+      "vi": "Miles hiểu rõ. Cậu không được phép nói về chuyện này với bất kỳ ai, thậm chí cả cha hay mẹ. Bà đã dạy cậu phương thức giữ bí mật của Bene Gesserit. Cậu cẩn thận quan sát những hình nhân trên màn hình."
+    },
+    {
+      "id": "c014_p0038",
+      "en": "At his father’s words, the Face Dancers betrayed no emotion, but their eyes appeared to glitter more brightly.",
+      "vi": "Trước lời của cha cậu, Kẻ Mạo Hình không hề bộc lộ cảm xúc, nhưng đôi mắt chúng dường như lấp lánh sắc bén hơn."
+    },
+    {
+      "id": "c014_p0039",
+      "en": "“How did they get so evil?” Miles asked.",
+      "vi": "“Làm sao mà chúng trở nên tàn độc như vậy ạ?” Miles hỏi."
+    },
+    {
+      "id": "c014_p0040",
+      "en": "“They are communal beings, bred not to identify with any shape or face. The appearance they present now is for my benefit. They know I am watching. They have relaxed into their natural communal shape. Mark it closely.”",
+      "vi": "“Chúng là những sinh thể cộng đồng, được nuôi dưỡng để không gắn kết với bất kỳ hình dáng hay khuôn mặt nào. Diện mạo chúng đang thể hiện lúc này là vì lợi ích của ta. Chúng biết ta đang quan sát. Chúng đã thả lỏng để trở về hình hài cộng đồng nguyên thủy. Hãy ghi nhớ thật kỹ điều đó.”"
+    },
+    {
+      "id": "c014_p0041",
+      "en": "Miles tipped his head to one side and studied the Face Dancers. They looked so bland and ineffectual.",
+      "vi": "Miles nghiêng đầu sang một bên và chăm chú quan sát Kẻ Mạo Hình. Trông chúng thật nhạt nhòa và vô hại."
+    },
+    {
+      "id": "c014_p0042",
+      "en": "“They have no sense of self,” his mother said. “They have only the instinct to preserve their own lives unless ordered to die for their masters.”",
+      "vi": "“Chúng không có ý thức về bản ngã,” mẹ cậu nói. “Chúng chỉ có bản năng bảo toàn mạng sống của chính mình trừ khi nhận lệnh phải hy sinh vì chủ nhân.”"
+    },
+    {
+      "id": "c014_p0043",
+      "en": "“Would they do that?”",
+      "vi": "“Liệu chúng có làm vậy không ạ?”"
+    },
+    {
+      "id": "c014_p0044",
+      "en": "“They have done it many times.”",
+      "vi": "“Chúng đã làm điều đó rất nhiều lần.”"
+    },
+    {
+      "id": "c014_p0045",
+      "en": "“Who are their masters?”",
+      "vi": "“Chủ nhân của chúng là ai vậy mẹ?”"
+    },
+    {
+      "id": "c014_p0046",
+      "en": "“Men who seldom leave the planets of the Bene Tleilax.”",
+      "vi": "“Những kẻ hiếm khi rời khỏi các hành tinh của người Bene Tleilax.”"
+    },
+    {
+      "id": "c014_p0047",
+      "en": "“Do they have children?”",
+      "vi": "“Chúng có con cái không ạ?”"
+    },
+    {
+      "id": "c014_p0048",
+      "en": "“Not Face Dancers. They are mules, sterile. But their masters can breed. We have taken a few of them but the offspring are strange. Few female births and even then we cannot probe their Other Memories.”",
+      "vi": "“Kẻ Mạo Hình thì không. Chúng là loài lai, vô sinh. Nhưng chủ nhân của chúng thì có thể sinh sản. Chúng ta đã bắt giữ một số kẻ trong số chúng nhưng hậu duệ sinh ra lại vô cùng kỳ lạ. Rất ít đứa trẻ sinh ra là nữ và ngay cả khi thế, chúng ta cũng không thể thăm dò Ký Ức Khác của chúng.”"
+    },
+    {
+      "id": "c014_p0049",
+      "en": "Miles frowned. He knew his mother was a Bene Gesserit. He knew the Reverend Mothers carried a marvelous reservoir of Other Memories going back through all the millennia of the Sisterhood. He even knew something of the Bene Gesserit breeding design. Reverend Mothers chose particular men and had children by those men.",
+      "vi": "Miles cau mày. Cậu biết mẹ mình là một Bene Gesserit. Cậu biết các Thánh Mẫu mang trong mình một kho tàng kỳ diệu về Ký Ức Khác kéo dài qua suốt hàng thiên niên kỷ của Hội Chị Em. Cậu thậm chí còn biết đôi chút về kế hoạch phối giống của Bene Gesserit. Các Thánh Mẫu lựa chọn những người đàn ông cụ thể và sinh con với những người đàn ông đó."
+    },
+    {
+      "id": "c014_p0050",
+      "en": "“What are the Tleilaxu women like?” Miles asked.",
+      "vi": "“Phụ nữ Tleilaxu trông như thế nào ạ?” Miles hỏi."
+    },
+    {
+      "id": "c014_p0051",
+      "en": "It was a perceptive question that sent a surge of pride through the Lady Janet. Yes, it was almost a certainty that she had a potential Mentat here. The breeding mistresses had been right about the gene potential of Loschy Teg.",
+      "vi": "Đó là một câu hỏi sắc sảo khiến một niềm tự hào dâng trào trong lòng Phu nhân Janet. Phải, gần như chắc chắn rằng bà đang có sẵn một tiềm năng Mentat ở đây. Các nữ sư mẫu phụ trách việc phối giống đã đúng về tiềm năng gen của Loschy Teg."
+    },
+    {
+      "id": "c014_p0052",
+      "en": "“No one outside of their planets has ever reported seeing a Tleilaxu female,” the Lady Janet said.",
+      "vi": "“Chưa từng có ai bên ngoài các hành tinh của họ báo cáo rằng đã nhìn thấy một người phụ nữ Tleilaxu,” Phu nhân Janet đáp."
+    },
+    {
+      "id": "c014_p0053",
+      "en": "“Do they exist or is it just the tanks?”",
+      "vi": "“Họ thực sự tồn tại hay đó chỉ là những cái vồng nuôi cấy?”"
+    },
+    {
+      "id": "c014_p0054",
+      "en": "“They exist.”",
+      "vi": "“Họ có tồn tại.”"
+    },
+    {
+      "id": "c014_p0055",
+      "en": "“Are any of the Face Dancers women?”",
+      "vi": "“Có Kẻ Mạo Hình nào là nữ không ạ?”"
+    },
+    {
+      "id": "c014_p0056",
+      "en": "“At their own choice, they can be male or female. Observe them carefully. They know what your father is doing and it angers them.”",
+      "vi": "“Theo ý muốn của riêng mình, chúng có thể là nam hoặc nữ. Hãy quan sát chúng thật kỹ. Chúng biết cha con đang làm gì và điều đó khiến chúng nổi giận.”"
+    },
+    {
+      "id": "c014_p0057",
+      "en": "“Will they try to hurt my father?”",
+      "vi": "“Liệu chúng có tìm cách làm hại cha con không ạ?”"
+    },
+    {
+      "id": "c014_p0058",
+      "en": "“They don’t dare. We have taken precautions and they know it. See how the one on the left works his jaws. That is one of their anger signs.”",
+      "vi": "“Chúng không dám đâu. Chúng ta đã thực hiện các biện pháp phòng ngừa và chúng biết điều đó. Hãy nhìn cách kẻ ở bên trái đang cử động hàm kìa. Đó là một trong những dấu hiệu cho thấy chúng đang tức giận.”"
+    },
+    {
+      "id": "c014_p0059",
+      "en": "“You said they were com . . . communal beings.”",
+      "vi": "“Mẹ vừa nói chúng là nhữ... những sinh thể cộng đồng.”"
+    },
+    {
+      "id": "c014_p0060",
+      "en": "“Like hive insects, Miles. They have no self-image. Without a sense of self, they go beyond amorality. Nothing they say or do can be trusted.”",
+      "vi": "“Giống như côn trùng trong tổ vậy, Miles ạ. Chúng không có ý thức về bản ngã. Khi không có ý thức về bản ngã, chúng vượt ra ngoài cả khái niệm vô luân. Không thể tin tưởng bất cứ điều gì chúng nói hay làm.”"
+    },
+    {
+      "id": "c014_p0061",
+      "en": "Miles shuddered.",
+      "vi": "Miles rùng mình."
+    },
+    {
+      "id": "c014_p0062",
+      "en": "“We have never been able to detect an ethical code in them,” the Lady Janet said. “They are flesh made into automata. Without self, they have nothing to esteem or even doubt. They are bred only to obey their masters.”",
+      "vi": "“Chúng ta chưa bao giờ phát hiện ra một bộ quy tắc đạo đức nào ở chúng,” Phu nhân Janet nói. “Chúng chỉ là da thịt được biến thành cỗ máy tự động. Không có bản ngã, chúng chẳng có gì để kính trọng hay thậm chí là nghi ngờ. Chúng được sinh ra chỉ để tuân lệnh các chủ nhân.”"
+    },
+    {
+      "id": "c014_p0063",
+      "en": "“And they were told to come here and buy the rice.”",
+      "vi": "“Và chúng được bảo đến đây để mua gạo.”"
+    },
+    {
+      "id": "c014_p0064",
+      "en": "“Exactly. They were told to get it and there’s no other place in this sector where they can do that.”",
+      "vi": "“Chính xác. Chúng được lệnh phải lấy cho bằng được và không còn nơi nào khác trong khu vực này mà chúng có thể làm điều đó.”"
+    },
+    {
+      "id": "c014_p0065",
+      "en": "“They must buy it from father?”",
+      "vi": "“Chúng buộc phải mua từ cha sao ạ?”"
+    },
+    {
+      "id": "c014_p0066",
+      "en": "“He’s their only source. At this very moment, son, they are paying in melange. You see?”",
+      "vi": "“Ngài ấy là nguồn cung duy nhất của chúng. Ngay lúc này đây, con trai ta, chúng đang thanh toán bằng hương liệu (melange). Con thấy chứ?”"
+    },
+    {
+      "id": "c014_p0067",
+      "en": "Miles saw the orange-brown spice markers change hands, a tall stack of them, which one of the Face Dancers removed from a case on the floor.",
+      "vi": "Miles nhìn thấy những thẻ đánh dấu hương liệu màu cam sẫm chuyển sang tay người khác, một chồng thẻ cao ngất ngưởng, được một trong những Vũ công Mặt (Face Dancer) lấy ra từ chiếc hộp trên sàn nhà."
+    },
+    {
+      "id": "c014_p0068",
+      "en": "“The price is far, far higher than they ever anticipated,” the Lady Janet said. “This will be an easy trail to follow.”",
+      "vi": "“Cái giá phải trả cao hơn rất nhiều, rất nhiều so với những gì chúng từng lường trước,” Phu nhân Janet nói. “Đây sẽ là một dấu vết rất dễ lần theo.”"
+    },
+    {
+      "id": "c014_p0069",
+      "en": "“Why?”",
+      "vi": "“Tại sao ạ?”"
+    },
+    {
+      "id": "c014_p0070",
+      "en": "“Someone will be bankrupted acquiring that shipment. We think we know who the buyer is. Whoever it is, we will learn of it. Then we will know what was really being traded here.”",
+      "vi": "“Sẽ có kẻ khánh kiệt khi mua được lô hàng đó. Ta nghĩ chúng ta biết kẻ mua là ai. Bất kể kẻ đó là ai, chúng ta rồi cũng sẽ tìm ra. Khi ấy, chúng ta sẽ biết thứ thực sự được giao dịch ở đây là gì.”"
+    },
+    {
+      "id": "c014_p0071",
+      "en": "Lady Janet then began to point out the identifiable incongruities that betrayed a Face Dancer to trained eyes and ears. They were subtle signs but Miles picked up on them immediately. His mother told him then that she thought he might become a Mentat . . . perhaps even more.",
+      "vi": "Phu nhân Janet sau đó bắt đầu chỉ ra những điểm bất hợp lý có thể nhận diện được, thứ đã làm lộ tẩy một Vũ công Mặt trước đôi mắt và đôi tai được huấn luyện. Đó là những dấu hiệu tinh vi nhưng Miles đã nắm bắt được ngay lập tức. Mẹ cậu khi ấy đã nói rằng bà nghĩ cậu có thể trở thành một Mentat... thậm chí còn hơn thế nữa."
+    },
+    {
+      "id": "c014_p0072",
+      "en": "Shortly before his thirteenth birthday, Miles Teg was sent away to advanced schooling at the Bene Gesserit stronghold on Lampadas, where his mother’s assessment of him was confirmed. Word went back to her:",
+      "vi": "Chẳng bao lâu trước sinh nhật lần thứ mười ba của mình, Miles Teg được cử đi học nâng cao tại thành trì của Bene Gesserit trên Lampadas, nơi đánh giá của mẹ cậu về cậu đã được xác nhận. Lời nhắn đã được gửi về cho bà:"
+    },
+    {
+      "id": "c014_p0073",
+      "en": "“You have given us the Warrior Mentat we had hoped for.”",
+      "vi": "“Chị đã giao cho chúng ta Chiến binh Mentat mà chúng ta từng hy vọng.”"
+    },
+    {
+      "id": "c014_p0074",
+      "en": "Teg did not see this note until sorting through his mother’s effects after her death. The words inscribed on a small sheet of ridulian crystal with the Chapter House imprint below them filled him with an odd sense of displacement in time. His memory put him suddenly back on Lampadas where the love-awe he had felt for his mother was deftly transferred to the Sisterhood itself, as originally intended. He had come to understand this only during his later Mentat training but the understanding changed little. If anything, it bound him even more strongly to the Bene Gesserit. It confirmed that the Sisterhood must be one of his strengths. He already knew that the Bene Gesserit Sisterhood was one of the most powerful forces in his universe—equal at least to the Spacing Guild, superior to the Fish Speaker Council that had inherited the core of the old Atreides Empire, superior by far to CHOAM, and balanced somehow with the Fabricators of Ix and with the Bene Tleilax. A small measure of the Sisterhood’s far-reaching authority could be deduced from the fact that they held this authority despite Tleilaxu tank-grown melange, which had broken the Rakian monopoly on the spice, just as Ixian navigation machines had broken the Guild monopoly on space travel.",
+      "vi": "Teg đã không nhìn thấy mẩu ghi chú này cho đến khi lục lọi trong số di vật của mẹ sau khi bà qua đời. Những từ được khắc trên một phiến tinh thể ridulian nhỏ với dấu ấn của Trụ sở Chương hội (Chapter House) bên dưới đã tràn ngập trong cậu một cảm giác xa lạ kỳ lạ về thời gian. Ký ức đưa cậu trở lại Lampadas ngay lập tức, nơi tình yêu thương và sự kính sợ mà cậu dành cho mẹ mình đã được chuyển giao một cách khéo léo sang chính Tổ Chức Chị Em, đúng như dự định ban đầu. Cậu chỉ hiểu điều này trong quá trình huấn luyện Mentat sau đó của mình nhưng sự hiểu biết ấy chẳng thay đổi được bao nhiêu. Nếu có gì thay đổi, nó còn trói buộc cậu chặt chẽ hơn nữa với Bene Gesserit. Nó xác nhận rằng Tổ Chức Chị Em Bene Gesserit phải là một trong những điểm tựa sức mạnh của cậu. Cậu vốn đã biết rằng Tổ Chức Chị Em Bene Gesserit là một trong những thế lực hùng mạnh nhất trong vũ trụ của cậu — ít nhất là ngang bằng với Hiệp hội Không gian (Spacing Guild), vượt trội hơn Hội đồng Nữ chiến binh (Fish Speaker Council) vốn đã thừa kế cốt lõi của Đế chế Atreides cũ, vượt xa CHOAM, và cân bằng bằng cách nào đó với những Thợ chế tạo của Ix và với Bene Tleilax. Một phần nhỏ quyền lực vươn xa của Tổ Chức Chị Em có thể được suy ra từ thực tế là họ nắm giữ quyền lực này bất chấp hương liệu được nuôi cấy trong bình của người Tleilaxu — thứ đã phá vỡ độc quyền về hương liệu trên hành tinh Rakis, cũng giống như các cỗ máy điều hướng của người Ix đã phá vỡ độc quyền của Hiệp hội trong việc du hành không gian."
+    },
+    {
+      "id": "c014_p0075",
+      "en": "Miles Teg knew his history well by then. Guild Navigators no longer were the only ones who could thread a ship through the folds of space—in this galaxy one instant, in a faraway galaxy the very next heartbeat.",
+      "vi": "Lúc đó Miles Teg đã nắm rất rõ lịch sử của mình. Các Hoa tiêu Hiệp hội không còn là những kẻ duy nhất có thể lách một con tàu qua các nếp gấp không gian — ở thiên hà này trong khoảnh khắc, ở một thiên hà xa xôi ngay nhịp đập tim tiếp theo."
+    },
+    {
+      "id": "c014_p0076",
+      "en": "The School Sisters held back little from him, revealing there for the first time the fact of his Atreides ancestry. That revelation was necessary because of the tests they gave him. They obviously were testing for prescience. Could he, like a Guild Navigator, detect fatal obstructions? He failed. They tried him next on no-chambers and no-ships. He was as blind to such devices as the rest of humankind. For this test, though, they fed him increased doses of the spice and he sensed the awakening of his True Self.",
+      "vi": "Các Nữ tu của Trường phái không giấu giếm cậu điều gì, lần đầu tiên tiết lộ ở đó sự thật về dòng máu Atreides của cậu. Tiết lộ đó là cần thiết vì những bài kiểm tra mà họ dành cho cậu. Rõ ràng họ đang kiểm tra khả năng tiên tri. Liệu cậu, giống như một Hoa tiêu Hiệp hội, có thể phát hiện ra những chướng ngại tử vong không? Cậu đã thất bại. Tiếp theo họ thử thách cậu với các phòng không gian (no-chamber) và tàu không gian (no-ship). Cậu mù tịt trước những thiết bị đó cũng như phần còn lại của nhân loại. Tuy nhiên, cho bài kiểm tra này, họ đã cho cậu dùng liều lượng hương liệu tăng lên và cậu cảm nhận được sự thức tỉnh của Bản Ngã Đích Thực (True Self)."
+    },
+    {
+      "id": "c014_p0077",
+      "en": "“The Mind at Its Beginning,” a teaching Sister called it when he asked for an explanation of this odd sensation.",
+      "vi": "“Tâm Trí Lúc Khởi Nguyên,” một Nữ tu giảng dạy đã gọi nó như vậy khi cậu yêu cầu giải thích về cảm giác kỳ lạ này."
+    },
+    {
+      "id": "c014_p0078",
+      "en": "For a time, the universe was magical as he looked at it through this new awareness. His awareness was a circle, then a globe. Arbitrary forms became transient. He fell into trance state without warning until the Sisters taught him how to control this. They provided him with accounts of saints and mystics and forced him to draw a freehand circle with either hand, following the line with his awareness.",
+      "vi": "Trong một khoảng thời gian, vũ trụ mang màu sắc huyền diệu khi cậu nhìn ngắm nó qua nhận thức mới mẻ này. Nhận thức của cậu là một vòng tròn, rồi thành một khối cầu. Những hình thái tùy ý trở nên phù du. Cậu rơi vào trạng thái xuất thần mà không hề báo trước cho đến khi các Nữ tu dạy cậu cách kiểm soát điều này. Họ cung cấp cho cậu những câu chuyện về các vị thánh và nhà huyền bí, đồng thời buộc cậu phải vẽ một vòng tròn tay không bằng bất kỳ tay nào, theo sát đường nét bằng nhận thức của mình."
+    },
+    {
+      "id": "c014_p0079",
+      "en": "By the end of the term, his awareness resumed its touch with conventional labels, but the memory of the magic never left him. He found that memory a source of strength at the most difficult moments.",
+      "vi": "Đến cuối học kỳ, nhận thức của cậu đã kết nối lại với các nhãn dán thông thường, nhưng ký ức về sự kỳ diệu đó chưa bao giờ rời bỏ cậu. Cậu nhận thấy ký ức ấy là một nguồn sức mạnh trong những khoảnh khắc khó khăn nhất."
+    },
+    {
+      "id": "c014_p0080",
+      "en": "After accepting the assignment as Weapons Master to the ghola, Teg found his magical memory increasingly with him. It was especially useful during his first interview with Schwangyu at the Keep on Gammu. They met in the Reverend Mother’s study, a place of shiny metal walls and numerous instruments, most of them with the stamp of Ix on them. Even the chair in which she sat, the morning sun coming through a window behind her and making her face difficult to see, even that chair was one of the Ixian self-molders. He was forced to sit in a chairdog, though he realized she must know he detested the use of any life form for such a demeaning task.",
+      "vi": "Sau khi nhận nhiệm vụ làm Bậc thầy Vũ khí cho goulah, Teg nhận thấy ký ức kỳ diệu của mình ngày càng gắn bó với cậu. Nó đặc biệt hữu ích trong buổi phỏng vấn đầu tiên của cậu với Schwangyu tại Pháo đài trên Gammu. Họ gặp nhau trong phòng làm việc của Thánh Mẫu, một nơi có những bức tường kim loại sáng bóng và vô số dụng cụ, hầu hết đều mang dấu ấn của người Ix. Ngay cả chiếc ghế bà ngồi, với ánh nắng ban mai chiếu qua khung cửa sổ phía sau khiến người ta khó nhìn rõ mặt, thậm chí chiếc ghế đó cũng là một trong những chiếc ghế tự tạo hình của người Ix. Cậu buộc phải ngồi trên một chiếc ghế chó (chairdog), dù cậu nhận thức được rằng bà hẳn phải biết cậu rất ghét việc sử dụng bất kỳ hình thái sự sống nào cho một công việc hạ thấp phẩm giá như vậy."
+    },
+    {
+      "id": "c014_p0081",
+      "en": "“You were chosen because you actually are a grandfatherly figure,” Schwangyu said. The bright sunlight formed a corona around her hooded head. *Deliberate!* “Your wisdom will earn the child’s love and respect.”",
+      "vi": "“Ngươi được chọn vì ngươi thực sự là một hình mẫu người ông,” Schwangyu nói. Ánh nắng rực rỡ tạo thành một vầng hào quang quanh cái đầu trùm khăn của bà. *Cố tình đây mà!* “Sự khôn ngoan của ngươi sẽ chiếm được tình yêu và sự tôn trọng của đứa trẻ.”"
+    },
+    {
+      "id": "c014_p0082",
+      "en": "“There’s no way I could be a father figure.”",
+      "vi": "“Tôi chẳng có cách nào làm hình mẫu người cha được cả.”"
+    },
+    {
+      "id": "c014_p0083",
+      "en": "“According to Taraza, you have the precise characteristics she requires. I know of your honorable scars and their value to us.”",
+      "vi": "“Theo Taraza, ngươi có đúng những đặc điểm mà bà ấy yêu cầu. Ta biết về những vết sẹo vinh quang của ngươi và giá trị của chúng đối với chúng ta.”"
+    },
+    {
+      "id": "c014_p0084",
+      "en": "This only reconfirmed his previous Mentat summation: *They have been planning this for a long time. They have bred for it. I was bred for it. I am part of their larger plan.*",
+      "vi": "Điều này chỉ củng cố thêm suy luận Mentat trước đó của cậu: *Họ đã lên kế hoạch cho việc này từ lâu. Họ đã phối giống vì mục đích đó. Ta được sinh ra vì mục đích đó. Ta là một phần trong kế hoạch lớn lao của họ.*"
+    },
+    {
+      "id": "c014_p0085",
+      "en": "All he said was: “Taraza expects this child to become a redoubtable warrior when restored to his true self.”",
+      "vi": "Tất cả những gì cậu nói chỉ là: “Taraza kỳ vọng đứa trẻ này sẽ trở thành một chiến binh đáng gờm khi được khôi phục lại bản ngã thực sự của mình.”"
+    },
+    {
+      "id": "c014_p0086",
+      "en": "Schwangyu merely stared at him for a moment, then: “You must not answer any of his questions about gholas, should he encounter the subject. Do not even use the word until I give you permission. We will supply you with all of the ghola data your duties require.”",
+      "vi": "Schwangyu chỉ trân trân nhìn cậu một lúc, rồi nói: “Ngươi không được trả lời bất kỳ câu hỏi nào của nó về các ghola, nếu nó chạm trán với chủ đề đó. Thậm chí không được dùng từ đó cho đến khi ta cho phép. Chúng ta sẽ cung cấp cho ngươi mọi dữ liệu ghola mà nhiệm vụ của ngươi yêu cầu.”"
+    },
+    {
+      "id": "c014_p0087",
+      "en": "Coldly parceling out his words for emphasis, Teg said: “Perhaps the Reverend Mother was not informed that I am well versed in the lore of Tleilaxu gholas. I have met Tleilaxu in battle.”",
+      "vi": "Lạnh lùng phân phối từng từ để nhấn mạnh, Teg nói: “Có lẽ Thánh Mẫu không được thông báo rằng tôi rất thông thạo kiến thức về các ghola của Tleilaxu. Tôi từng đối đầu với người Tleilaxu trong chiến trận.”"
+    },
+    {
+      "id": "c014_p0088",
+      "en": "“You think you know enough about the Idaho series?”",
+      "vi": "“Ngươi nghĩ mình biết đủ về dòng ghola Idaho rồi sao?”"
+    },
+    {
+      "id": "c014_p0089",
+      "en": "“The Idahos are reputed to have been brilliant military strategists,” Teg said.",
+      "vi": "“Dòng họ Idaho nổi tiếng là những chiến lược gia quân sự lỗi lạc,” Teg nói."
+    },
+    {
+      "id": "c014_p0090",
+      "en": "“Then perhaps the great Bashar was not informed about the other characteristics of our ghola.”",
+      "vi": "“Vậy thì có lẽ Đại Bashar chưa được thông báo về những đặc điểm khác của ghola chúng ta.”"
+    },
+    {
+      "id": "c014_p0091",
+      "en": "No doubt of the mockery in her voice. Something else as well: jealousy and great anger poorly concealed. Teg’s mother had taught him ways of reading through her own masks, a forbidden teaching, which he had always concealed. He feigned chagrin and shrugged.",
+      "vi": "Không còn nghi ngờ gì về sự chế giễu trong giọng nói của bà. Và còn một điều nữa: sự ghen tị và cơn giận dữ lớn lao được che giấu tồi tệ. Mẹ của Teg đã dạy cậu cách đọc vị những chiếc mặt nạ của chính bà, một thứ kiến thức bị cấm đoán mà cậu vẫn luôn giấu kín. Cậu giả vờ bực bội và nhún vai."
+    },
+    {
+      "id": "c014_p0092",
+      "en": "It was obvious, though, that Schwangyu knew he was Taraza’s Bashar. The lines had been drawn.",
+      "vi": "Tuy nhiên, hiển nhiên là Schwangyu biết cậu là Bashar của Taraza. Ranh giới đã được vạch rõ."
+    },
+    {
+      "id": "c014_p0093",
+      "en": "“At Bene Gesserit behest,” Schwangyu said, “the Tleilaxu have made a significant alteration in the present Idaho series. His nerve-muscle system has been modernized.”",
+      "vi": "“Theo lệnh của Bene Gesserit,” Schwangyu nói, “người Tleilaxu đã thực hiện một sự thay đổi đáng kể trong dòng Idaho hiện tại. Hệ thống thần kinh - cơ của y đã được hiện đại hóa.”"
+    },
+    {
+      "id": "c014_p0094",
+      "en": "“Without changing the original persona?” Teg fed the question to her blandly, wondering how far she would go in revelation.",
+      "vi": "“Mà không làm thay đổi nhân cách nguyên bản ư?” Teg thản nhiên tung ra câu hỏi, tự hỏi bà sẽ tiết lộ đến mức nào."
+    },
+    {
+      "id": "c014_p0095",
+      "en": "“He is a ghola, not a clone!”",
+      "vi": "“Y là một ghola, chứ không phải một bản sao vô tính!”"
+    },
+    {
+      "id": "c014_p0096",
+      "en": "“I see.”",
+      "vi": "“Tôi hiểu rồi.”"
+    },
+    {
+      "id": "c014_p0097",
+      "en": "“Do you really? He requires the most careful prana-bindu training at all stages.”",
+      "vi": "“Ngươi thực sự hiểu chứ? Y đòi hỏi quá trình huấn luyện prana-bindu cẩn trọng nhất ở mọi giai đoạn.”"
+    },
+    {
+      "id": "c014_p0098",
+      "en": "“Taraza’s orders exactly,” Teg said. “And we will all obey those orders.”",
+      "vi": "“Đúng y lệnh của Taraza,” Teg nói. “Và tất cả chúng tôi sẽ tuân thủ những mệnh lệnh đó.”"
+    },
+    {
+      "id": "c014_p0099",
+      "en": "Schwangyu leaned forward, not concealing her anger. “You have been asked to train a ghola whose role in certain plans is most dangerous to us all. I don’t think you even remotely understand what you will train!”",
+      "vi": "Schwangyu chồm người về phía trước, không giấu giếm sự tức giận. “Ngươi được yêu cầu huấn luyện một ghola mà vai trò của y trong một số kế hoạch là vô cùng nguy hiểm đối với tất cả chúng ta. Ta không nghĩ ngươi có thể mường tượng nổi mình sẽ huấn luyện cái gì đâu!”"
+    },
+    {
+      "id": "c014_p0100",
+      "en": "*What* you will train, Teg thought. Not *whom.* This ghola-child would never be a *whom* for Schwangyu or any of the others who opposed Taraza. Perhaps the ghola would not be a *whom* to anyone until restored to his original self, firmly seated in that original Duncan Idaho identity.",
+      "vi": "*Cái gì* mà ngươi sẽ huấn luyện, Teg thầm nghĩ. Không phải là *ai*. Đứa trẻ ghola này sẽ không bao giờ là một *con người* đối với Schwangyu hay bất kỳ ai khác phản đối Taraza. Có lẽ đứa ghola đó sẽ chẳng là ai đối với bất kỳ ai cho đến khi được khôi phục về bản ngã nguyên thủy, vững chãi ngự trị trong bản sắc Duncan Idaho thuở ban đầu ấy."
+    },
+    {
+      "id": "c014_p0101",
+      "en": "Teg saw clearly now that Schwangyu harbored more than hidden reservations about the ghola project. She was in active opposition just as Taraza had warned. Schwangyu was the enemy and Taraza’s orders had been explicit.",
+      "vi": "Teg giờ đây nhìn thấu rõ ràng rằng Schwangyu không chỉ mang những nỗi hoài nghi ngấm ngầm về dự án ghola. Mụ ta đang thực sự chống đối đúng như Taraza đã cảnh báo. Schwangyu chính là kẻ thù và những mệnh lệnh của Taraza đã vô cùng rõ ràng."
+    },
+    {
+      "id": "c014_p0102",
+      "en": "“You will protect that child against any threat.”",
+      "vi": "“Ngươi sẽ bảo vệ đứa trẻ đó trước mọi mối đe dọa.”"
+    }
+  ]
+}

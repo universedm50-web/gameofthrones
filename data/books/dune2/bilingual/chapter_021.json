@@ -1,0 +1,404 @@
+{
+  "chapter_id": "chapter_021",
+  "source_file": "xhtml/21_Chapter_13.xhtml",
+  "title_en": "Chapter 13",
+  "title_vi": "Chương 13",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c021_p0001",
+      "en": "I’ve had a bellyful of the god and priest business! You think I don’t see my own mythos? Consult your data once more, Hayt. I’ve insinuated my rites into the most elementary human acts. The people eat in the name of Muad’Dib! They make love in my name, are born in my name—cross the street in my name. A roof beam cannot be raised in the lowliest hovel of far Gangishree without invoking the blessing of Muad’Dib!",
+      "vi": "Ta đã phát ngấy cái trò thần thánh với linh mục này rồi! Ngươi nghĩ ta không thấy được thần thoại của chính mình sao? Hãy kiểm tra lại dữ liệu của ngươi đi, Hayt. Ta đã len lỏi các nghi lễ của mình vào cả những hành động nguyên thủy nhất của con người. Người ta ăn uống nhân danh Muad’Dib! Họ ân ái nhân danh ta, được sinh ra nhân danh ta — băng qua đường nhân danh ta. Một thanh xà nhà cũng chẳng thể được dựng lên ở cái túp lều tồi tàn nhất xứ Gangishree xa xôi nếu không cầu xin sự ban phước từ Muad'Dib!"
+    },
+    {
+      "id": "c021_p0002",
+      "en": "—BOOK OF DIATRIBES",
+      "vi": "— SÁCH NHỮNG LỜI KỊCH TỘC"
+    },
+    {
+      "id": "c021_p0003",
+      "en": "FROM THE HAYT CHRONICLE",
+      "vi": "TRÍCH TỪ KỶ TỪ HAYT"
+    },
+    {
+      "id": "c021_p0004",
+      "en": "“You risk much leaving your post and coming to me here at this time,” Edric said, glaring through the walls of his tank at the Face Dancer.",
+      "vi": "Edric trừng trừng nhìn Vũ Công Biến Hình qua những bức tường của chiếc bình dung dịch, nói: “Ngươi đang gặp rủi ro lớn khi rời bỏ vị trí và đến gặp ta ở đây vào lúc này.”"
+    },
+    {
+      "id": "c021_p0005",
+      "en": "“How weak and narrow is your thinking,” Scytale said. “Who is it who comes to visit you?”",
+      "vi": "“Tư duy của ngươi mới yếu đuối và chật hẹp làm sao,” Scytale nói. “Kẻ đến thăm ngươi là ai chứ?”"
+    },
+    {
+      "id": "c021_p0006",
+      "en": "Edric hesitated, observing the hulk shape, heavy eyelids, blunt face. It was early in the day and Edric’s metabolism had not yet cycled from night repose into full melange consumption.",
+      "vi": "Edric do dự, quan sát thân hình cồng kềnh, mí mắt nặng trĩu và khuôn mặt cùn mụt. Lúc này vẫn còn sớm và quá trình trao đổi chất của Edric vẫn chưa chuyển từ trạng thái nghỉ ngơi ban đêm sang việc tiêu thụ hoàn toàn hương liệu."
+    },
+    {
+      "id": "c021_p0007",
+      "en": "“This is not the shape which walked the streets?” Edric asked.",
+      "vi": "“Đây không phải là dáng vẻ đã đi trên đường phố phải không?” Edric hỏi."
+    },
+    {
+      "id": "c021_p0008",
+      "en": "“One would not look twice at some of the figures I have been today,” Scytale said.",
+      "vi": "“Sẽ chẳng ai thèm liếc nhìn lần thứ hai vào một số hình hài mà ta từng mang trong ngày hôm nay đâu,” Scytale nói."
+    },
+    {
+      "id": "c021_p0009",
+      "en": "*The chameleon thinks a change of shape will hide him from anything*, Edric thought with rare insight. And he wondered if his presence in the conspiracy truly hid them from all oracular powers. The Emperor’s sister, now . . .",
+      "vi": "*Kẻ tắc kè hoa nghĩ rằng việc thay đổi hình dạng sẽ che giấu được hắn khỏi mọi thứ*, Edric suy ngẫm với một sự thấu thị hiếm hoi. Và hắn tự hỏi liệu sự hiện diện của mình trong âm mưu này có thực sự che giấu họ khỏi mọi năng lực tiên tri hay không. Em gái của Hoàng đế, bây giờ thì..."
+    },
+    {
+      "id": "c021_p0010",
+      "en": "Edric shook his head, stirring the orange gas of his tank, said: “Why are you here?”",
+      "vi": "Edric lắc đầu, làm khuấy động làn khí màu cam trong bình của hắn, rồi nói: “Ngươi đến đây vì chuyện gì?”"
+    },
+    {
+      "id": "c021_p0011",
+      "en": "“The gift must be prodded to swifter action,” Scytale said.",
+      "vi": "“Món quà đó phải được thúc giục để hành động nhanh hơn,” Scytale nói."
+    },
+    {
+      "id": "c021_p0012",
+      "en": "“That cannot be done.”",
+      "vi": "“Điều đó không thể làm được.”"
+    },
+    {
+      "id": "c021_p0013",
+      "en": "“A way must be found,” Scytale insisted.",
+      "vi": "“Phải tìm ra cách chứ,” Scytale nài nỉ."
+    },
+    {
+      "id": "c021_p0014",
+      "en": "“Why?”",
+      "vi": "“Tại sao?”"
+    },
+    {
+      "id": "c021_p0015",
+      "en": "“Things are not to my liking. The Emperor is trying to split us. Already he has made his bid to the Bene Gesserit.”",
+      "vi": "“Mọi chuyện đang không vừa ý ta. Hoàng đế đang cố gắng chia rẽ chúng ta. Ngài ấy đã đưa ra lời đề nghị với Bene Gesserit rồi.”"
+    },
+    {
+      "id": "c021_p0016",
+      "en": "“Oh, *that.*”",
+      "vi": "“Ồ, *chuyện đó* à.”"
+    },
+    {
+      "id": "c021_p0017",
+      "en": "“That! You must prod the ghola to . . .”",
+      "vi": "“Chuyện đó đấy! Ngươi phải thúc giục tên ghola đó...”"
+    },
+    {
+      "id": "c021_p0018",
+      "en": "“You fashioned him, Tleilaxu,” Edric said. “You know better than to ask this.” He paused, moved closer to the transparent wall of his tank. “Or did you lie to us about this gift?”",
+      "vi": "“Chính các người đã tạo ra hắn, đồ Tleilaxu,” Edric nói. “Ngươi thừa biết không nên yêu cầu điều này.” Hắn dừng lại, dịch chuyển lại gần bức tường trong suốt của chiếc bình. “Hay là các người đã dối gạt chúng ta về món quà này?”"
+    },
+    {
+      "id": "c021_p0019",
+      "en": "“Lie?”",
+      "vi": "“Nói dối?”"
+    },
+    {
+      "id": "c021_p0020",
+      "en": "“You said the weapon was to be aimed and released, nothing more. Once the ghola was given we could not tamper.”",
+      "vi": "“Ngươi bảo rằng vũ khí đó chỉ cần nhắm mục tiêu rồi thả ra, không gì khác nữa. Một khi đã trao ghola cho chúng ta thì chúng ta không thể can thiệp.”"
+    },
+    {
+      "id": "c021_p0021",
+      "en": "“Any ghola can be disturbed,” Scytale said. “You need do nothing more than question him about his original being.”",
+      "vi": "“Bất kỳ ghola nào cũng có thể bị làm cho dao động,” Scytale nói. “Ngươi chẳng cần làm gì nhiều hơn ngoài việc chất vấn hắn về con người nguyên bản của mình.”"
+    },
+    {
+      "id": "c021_p0022",
+      "en": "“What will this do?”",
+      "vi": "“Việc đó sẽ mang lại kết quả gì?”"
+    },
+    {
+      "id": "c021_p0023",
+      "en": "“It will stir him to actions which will serve our purposes.”",
+      "vi": "“Nó sẽ kích động hắn thực hiện những hành động phục vụ cho mục đích của chúng ta.”"
+    },
+    {
+      "id": "c021_p0024",
+      "en": "“He is a mentat with powers of logic and reason,” Edric objected. “He may guess what I’m doing . . . or the sister. If her attention is focused upon—”",
+      "vi": "“Hắn là một mentat có năng lực logic và lý trí,” Edric phản đối. “Hắn có thể đoán ra ta đang làm gì... hoặc cô ta. Nếu sự chú ý của cô ta đổ dồn vào—”"
+    },
+    {
+      "id": "c021_p0025",
+      "en": "“Do you hide us from the sibyl or don’t you?” Scytale asked.",
+      "vi": "“Ngươi có che giấu chúng ta khỏi nhà tiên tri hay không?” Scytale hỏi."
+    },
+    {
+      "id": "c021_p0026",
+      "en": "“I’m not afraid of oracles,” Edric said. “I’m concerned with logic, with real spies, with the physical powers of the Imperium, with the control of the spice, with—”",
+      "vi": "“Ta không sợ các nhà tiên tri,” Edric nói. “Ta bận tâm đến logic, đến những gián điệp thực thụ, đến sức mạnh thể chất của Đế Quốc, đến việc kiểm soát hương liệu, đến—”"
+    },
+    {
+      "id": "c021_p0027",
+      "en": "“One can contemplate the Emperor and his powers comfortably if one remembers that all things are finite,” Scytale said.",
+      "vi": "“Người ta có thể ngẫm nghĩ về Hoàng đế và quyền lực của ngài ấy một cách thoải mái nếu nhớ rằng vạn vật đều có giới hạn,” Scytale nói."
+    },
+    {
+      "id": "c021_p0028",
+      "en": "Oddly, the Steersman recoiled in agitation, threshing his limbs like some weird newt. Scytale fought a sense of loathing at the sight. The Guild Navigator wore his usual dark leotard bulging at the belt with various containers. Yet . . . he gave the impression of nakedness when he moved. It was the swimming, reaching movements, Scytale decided, and he was struck once more by the delicate linkages of their conspiracy. They were not a compatible group. That was weakness.",
+      "vi": "Thật kỳ lạ, Hoa tiêu lùi lại trong sự bấn loạn, khua khoắng các chi như một con kỳ giông dị biệt. Scytale phải kìm nén cảm giác ghê tởm trước cảnh đó. Hoa tiêu Hiệp hội vẫn mặc bộ áo liền quần sẫm màu quen thuộc với phần thắt lưng phình ra chứa đầy các bình chứa khác nhau. Thế nhưng... hắn vẫn tạo ấn tượng về sự trần trụi mỗi khi chuyển động. Scytale tự nhủ, đó là do những cử động bơi lội, vươn với của hắn, và cậu lại một lần nữa ngạc nhiên trước mối liên kết lỏng lẻo của âm mưu này. Họ không phải là một nhóm có sự tương hợp. Đó chính là điểm yếu."
+    },
+    {
+      "id": "c021_p0029",
+      "en": "Edric’s agitation subsided. He stared out at Scytale, vision colored by the orange gas which sustained him. What plot did the Face Dancer hold in reserve to save himself? Edric wondered. The Tleilaxu was not acting in a predictable fashion. Evil omen.",
+      "vi": "Sự bấn loạn của Edric đã lắng xuống. Hắn đăm đăm nhìn Scytale, tầm nhìn bị nhuốm màu bởi thứ khí màu cam duy trì sự sống cho hắn. Kẻ Biểu Tướng đang ấp ủ mưu kế gì để tự cứu lấy mình? Edric tự hỏi. Tên Tleilaxu này không hành động theo một cách thức có thể đoán trước được. Điềm gở."
+    },
+    {
+      "id": "c021_p0030",
+      "en": "Something in the Navigator’s voice and actions told Scytale that the Guildsman feared the sister more than the Emperor. This was an abrupt thought flashed on the screen of awareness. Disturbing. Had they overlooked something important about Alia? Would the ghola be sufficient weapon to destroy both?",
+      "vi": "Một điều gì đó trong giọng nói và hành động của Hoa tiêu cho Scytale thấy rằng thành viên Hiệp hội này sợ người em gái hơn cả Hoàng đế. Đây là một suy nghĩ vụt hiện lên trên màn hình nhận thức. Thật đáng lo ngại. Liệu họ có bỏ sót điều gì quan trọng về Alia không? Liệu con ghola có đủ làm thứ vũ khí để tiêu diệt cả hai?"
+    },
+    {
+      "id": "c021_p0031",
+      "en": "“You know what is said of Alia?” Scytale asked, probing.",
+      "vi": "“Ngươi có biết người ta đồn gì về Alia không?” Scytale hỏi dò."
+    },
+    {
+      "id": "c021_p0032",
+      "en": "“What do you mean?” Again, the fish-man was agitated.",
+      "vi": "“Ý ngươi là gì?” Lại một lần nữa, gã người cá tỏ ra bấn loạn."
+    },
+    {
+      "id": "c021_p0033",
+      "en": "“Never have philosophy and culture had such a patroness,” Scytale said. “Pleasure and beauty unite in—”",
+      "vi": "“Chưa từng có triết học và văn hóa nào lại có được một nữ bảo trợ như vậy,” Scytale nói. “Lạc thú và sắc đẹp hòa quyện vào trong—”"
+    },
+    {
+      "id": "c021_p0034",
+      "en": "“What is enduring about beauty and pleasure?” Edric demanded. “We will destroy both Atreides. Culture! They dispense culture the better to rule. Beauty! They promote the beauty which enslaves. They create a literate ignorance—easiest thing of all. They leave nothing to chance. Chains! Everything they do forges chains, enslaves. But slaves always revolt.”",
+      "vi": "“Sắc đẹp và lạc thú thì có gì bền vững?” Edric gặng hỏi. “Chúng ta sẽ tiêu diệt cả hai kẻ nhà Atreides. Văn hóa! Chúng ban phát văn hóa cốt để cai trị tốt hơn. Sắc đẹp! Chúng tôn vinh thứ sắc đẹp mang tính nô dịch. Chúng tạo ra một sự dốt nát có chữ nghĩa—điều dễ dàng nhất trên đời. Chúng không phó mặc điều gì cho may rủi. Xiềng xích! Mọi việc chúng làm đều rèn nên xiềng xích, đều trói buộc con người. Nhưng nô lệ thì luôn nổi dậy.”"
+    },
+    {
+      "id": "c021_p0035",
+      "en": "“The sister may wed and produce offspring,” Scytale said.",
+      "vi": "“Người em gái có thể kết hôn và sinh con đẻ cái,” Scytale nói."
+    },
+    {
+      "id": "c021_p0036",
+      "en": "“Why do you speak of the sister?” Edric asked.",
+      "vi": "“Sao ngươi lại nhắc đến người em gái?” Edric hỏi."
+    },
+    {
+      "id": "c021_p0037",
+      "en": "“The Emperor may choose a mate for her,” Scytale said.",
+      "vi": "“Hoàng đế có thể chọn phu quân cho nàng ta,” Scytale nói."
+    },
+    {
+      "id": "c021_p0038",
+      "en": "“Let him choose. Already, it is too late.”",
+      "vi": "“Cứ để ngài ấy chọn. Mọi chuyện đã quá muộn rồi.”"
+    },
+    {
+      "id": "c021_p0039",
+      "en": "“Even you cannot invent the next moment,” Scytale warned. “You are not a creator . . . any more than are the Atreides.” He nodded. “We must not presume too much.”",
+      "vi": "“Ngay cả ngươi cũng không thể tự sáng tạo ra khoảnh khắc tiếp theo,” Scytale cảnh báo. “Ngươi chẳng phải là đấng sáng tạo... cũng chẳng hơn gì nhà Atreides.” Cậu gật đầu. “Chúng ta không được quá kiêu ngạo.”"
+    },
+    {
+      "id": "c021_p0040",
+      "en": "“We aren’t the ones to flap our tongues about creation,” Edric protested. “We aren’t the rabble trying to make a messiah out of Muad’Dib. What is this nonsense? Why are you raising such questions?”",
+      "vi": "“Chúng ta đâu phải là lũ chuyên khoác lác về chuyện sáng tạo,” Edric phản đối. “Chúng ta không phải đám dân đen đang cố biến Muad’Dib thành một đấng cứu thế. Trò vô nghĩa gì thế này? Sao ngươi lại nêu lên những câu hỏi như vậy?”"
+    },
+    {
+      "id": "c021_p0041",
+      "en": "“It’s this planet,” Scytale said. “*It* raises questions.”",
+      "vi": "“Chính hành tinh này,” Scytale nói. “Chính nó đặt ra những câu hỏi.”"
+    },
+    {
+      "id": "c021_p0042",
+      "en": "“Planets don’t speak!”",
+      "vi": "“Hành tinh thì biết nói năng gì chứ!”"
+    },
+    {
+      "id": "c021_p0043",
+      "en": "“This one does.”",
+      "vi": "“Nơi này thì có.”"
+    },
+    {
+      "id": "c021_p0044",
+      "en": "“Oh?”",
+      "vi": "“Ồ thế à?”"
+    },
+    {
+      "id": "c021_p0045",
+      "en": "“It speaks of creation. Sand blowing in the night, that is creation.”",
+      "vi": "“Nó nói về sự kiến tạo. Cát bay trong đêm, đó chính là sự kiến tạo.”"
+    },
+    {
+      "id": "c021_p0046",
+      "en": "“Sand blowing . . .”",
+      "vi": "“Cát bay...”"
+    },
+    {
+      "id": "c021_p0047",
+      "en": "“When you awaken, the first light shows you the new world—all fresh and ready for your tracks.”",
+      "vi": "“Khi ngươi thức giấc, ánh sáng đầu tiên bày ra trước mắt ngươi một thế giới mới — hoàn toàn tươi mới và sẵn sàng để ghi dấu chân ngươi.”"
+    },
+    {
+      "id": "c021_p0048",
+      "en": "*Untracked sand?* Edric thought. *Creation?* He felt knotted with sudden anxiety. The confinement of his tank, the surrounding room, everything closed in upon him, constricted him.",
+      "vi": "*Cát chưa từng in dấu?* Edric nghĩ. *Sự kiến tạo?* Hắn cảm thấy thắt lại vì nỗi lo âu bất chợt. Sự giam hãm trong bể chứa của hắn, căn phòng xung quanh, mọi thứ như khép lại, bóp nghẹt lấy hắn."
+    },
+    {
+      "id": "c021_p0049",
+      "en": "*Tracks in sand.*",
+      "vi": "*Những vết chân trên cát.*"
+    },
+    {
+      "id": "c021_p0050",
+      "en": "“You talk like a Fremen,” Edric said.",
+      "vi": "“Ngươi ăn nói y như một kẻ Fremen,” Edric nói."
+    },
+    {
+      "id": "c021_p0051",
+      "en": "“This is a Fremen thought and it’s instructive,” Scytale agreed. “They speak of Muad’Dib’s Jihad as leaving tracks in the universe in the same way that a Fremen tracks new sand. They’ve marked out a trail in men’s lives.”",
+      "vi": "“Đó là một suy nghĩ kiểu Fremen và nó rất mang tính giáo huấn,” Scytale đồng tình. “Họ coi Thánh chiến của Muad’Dib như thể đang để lại những dấu vết trong vũ trụ, giống hệt cách một người Fremen vạch đường trên những cồn cát mới. Họ đã vạch ra một lối mòn trong cuộc đời của biết bao con người.”"
+    },
+    {
+      "id": "c021_p0052",
+      "en": "“So?”",
+      "vi": "“Thì sao chứ?”"
+    },
+    {
+      "id": "c021_p0053",
+      "en": "“Another night comes,” Scytale said. “Winds blow.”",
+      "vi": "“Rồi một đêm khác lại đến,” Scytale nói. “Những cơn gió thổi qua.”"
+    },
+    {
+      "id": "c021_p0054",
+      "en": "“Yes,” Edric said, “the Jihad is finite. Muad’Dib has used his Jihad and—”",
+      "vi": "“Phải,” Edric nói, “cuộc Thánh chiến có hồi kết của nó. Muad’Dib đã lợi dụng cuộc Thánh chiến của mình và—”"
+    },
+    {
+      "id": "c021_p0055",
+      "en": "“He didn’t use the Jihad,” Scytale said. “The Jihad used him. I think he would’ve stopped it if he could.”",
+      "vi": "“Cậu ta không hề lợi dụng cuộc Thánh chiến,” Scytale nói. “Chính cuộc Thánh chiến đã lợi dụng cậu ta. Ta nghĩ cậu ta đã có thể chặn nó lại nếu có thể.”"
+    },
+    {
+      "id": "c021_p0056",
+      "en": "“If he could? All he had to do was—”",
+      "vi": "“Nếu có thể? Tất cả những gì cậu ta cần làm là—”"
+    },
+    {
+      "id": "c021_p0057",
+      "en": "“Oh, be still!” Scytale barked. “You can’t stop a mental epidemic. It leaps from person to person across parsecs. It’s overwhelmingly contagious. It strikes at the unprotected side, in the place where we lodge the fragments of other such plagues. Who can stop such a thing? Muad’Dib hasn’t the antidote. The thing has roots in chaos. Can orders reach there?”",
+      "vi": "“Ôi, im đi!” Scytale gắt lên. “Ngươi không thể ngăn chặn một dịch bệnh tâm thần. Nó nhảy từ người này sang người khác qua những parsec. Nó có khả năng lây lan áp đảo. Nó tấn công vào phần sơ hở, tại nơi chúng ta dung chứa những mảnh vụn của những thảm họa tương tự. Ai có thể ngăn chặn một thứ như thế? Muad’Dib không có thuốc giải. Thứ đó có cõi nguồn bén rễ trong hỗn mang. Liệu mệnh lệnh có với tới được nơi đó không?”"
+    },
+    {
+      "id": "c021_p0058",
+      "en": "“Have you been infected, then?” Edric asked. He turned slowly in the orange gas, wondering why Scytale’s words carried such a tone of fear. Had the Face Dancer broken from the conspiracy? There was no way to peer into the future and examine this now. The future had become a muddy stream, clogged with prophets.",
+      "vi": "“Vậy ra ngươi đã bị nhiễm bệnh rồi sao?” Edric hỏi. Hắn xoay người chậm chạp trong lớp khí màu cam, tự hỏi tại sao lời nói của Scytale lại mang theo sắc thái sợ hãi đến vậy. Liệu Vũ Giả có đã phản bội lại âm mưu này? Chẳng có cách nào để nhìn thấu tương lai và kiểm chứng điều đó vào lúc này nữa. Tương lai đã trở thành một dòng sông đục ngầu, bị tắc nghẽn bởi những nhà tiên tri."
+    },
+    {
+      "id": "c021_p0059",
+      "en": "“We’re all contaminated,” Scytale said, and he reminded himself that Edric’s intelligence had severe limits. How could this point be made that the Guildsman would understand it?",
+      "vi": "“Tất cả chúng ta đều đã bị vấy bẩn,” Scytale nói, và hắn tự nhắc nhở bản thân rằng trí tuệ của Edric có những giới hạn nghiêm ngặt. Làm sao để diễn giải điểm này cho Hoa tiêu hiểu được đây?"
+    },
+    {
+      "id": "c021_p0060",
+      "en": "“But when we destroy him,” Edric said, “the contag—”",
+      "vi": "“Nhưng khi chúng ta tiêu diệt hắn,” Edric nói, “mầm bện—”"
+    },
+    {
+      "id": "c021_p0061",
+      "en": "“I should leave you in this ignorance,” Scytale said. “But my duties will not permit it. Besides, it’s dangerous to all of us.”",
+      "vi": "“Ta đáng lẽ nên để ngươi trong sự u muội đó,” Scytale nói. “Nhưng nhiệm vụ của ta không cho phép điều này. Hơn nữa, nó nguy hiểm cho tất cả chúng ta.”"
+    },
+    {
+      "id": "c021_p0062",
+      "en": "Edric recoiled, steadied himself with a kick of one webbed foot which sent the orange gas whipping around his legs. “You speak strangely,” he said.",
+      "vi": "Edric lùi lại, tự vững vàng thân mình bằng một cái đạp của bàn chân có màng khiến lớp khí màu cam quất roi quanh đôi chân hắn. “Ngươi nói chuyện thật kỳ lạ,” hắn nói."
+    },
+    {
+      "id": "c021_p0063",
+      "en": "“This whole thing is explosive,” Scytale said in a calmer voice. “It’s ready to shatter. When it goes, it will send bits of itself out through the centuries. Don’t you see this?”",
+      "vi": "“Toàn bộ chuyện này là một quả bom nổ chậm,” Scytale nói với giọng bình tĩnh hơn. “Nó đã sẵn sàng vỡ vụn. Khi nó phát nổ, nó sẽ văng những mảnh vỡ của chính mình xuyên qua các thế kỷ. Ngươi không nhìn thấy điều này sao?”"
+    },
+    {
+      "id": "c021_p0064",
+      "en": "“We’ve dealt with religions before,” Edric protested. “If this new—”",
+      "vi": "“Chúng ta đã từng đối phó với tôn giáo rồi,” Edric phản đối. “Nếu thứ tôn giáo mới này—”"
+    },
+    {
+      "id": "c021_p0065",
+      "en": "“It is *not* just a religion!” Scytale said, wondering what the Reverend Mother would say to this harsh education of their fellow conspirator. “Religious government is something else. Muad’Dib has crowded his Qizarate in everywhere, displaced the old functions of government. But he has no permanent civil service, no interlocking embassies. He has bishoprics, islands of authority. At the center of each island is a man. Men learn how to gain and hold personal power. Men are jealous.”",
+      "vi": "“Đây *không* chỉ là một tôn giáo!” Scytale nói, tự hỏi Thánh Mẫu sẽ nghĩ gì về màn giáo huấn gay gắt này dành cho đồng minh trong âm mưu của họ. “Chính quyền tôn giáo là một thứ khác. Muad’Dib đã nhồi nhét Qizarate của hắn vào khắp mọi nơi, thay thế các chức năng cũ của chính phủ. Nhưng hắn không có một bộ máy công chức thường trực, không có mạng lưới đại sứ đan xen. Hắn có các giáo phận, những ốc đảo quyền lực. Ở trung tâm của mỗi ốc đảo là một con người. Con người học cách giành lấy và nắm giữ quyền lực cá nhân. Con người luôn đố kỵ.”"
+    },
+    {
+      "id": "c021_p0066",
+      "en": "“When they’re divided, we’ll absorb them one by one,” Edric said with a complacent smile. “Cut off the head and the body will fall to—”",
+      "vi": "“Khi chúng bị chia rẽ, chúng ta sẽ nuốt chửng từng kẻ một,” Edric nói với nụ cười tự mãn. “Cắt đứt cái đầu và cơ thể sẽ ngã quỵ xuống—”"
+    },
+    {
+      "id": "c021_p0067",
+      "en": "“This body has two heads,” Scytale said.",
+      "vi": "“Cơ thể này có hai cái đầu,” Scytale nói."
+    },
+    {
+      "id": "c021_p0068",
+      "en": "“The sister—who may wed.”",
+      "vi": "“Người em gái—kẻ có thể kết hôn.”"
+    },
+    {
+      "id": "c021_p0069",
+      "en": "“Who will certainly wed.”",
+      "vi": "“Kẻ chắc chắn sẽ kết hôn.”"
+    },
+    {
+      "id": "c021_p0070",
+      "en": "“I don’t like your tone, Scytale.”",
+      "vi": "“Ta không thích giọng điệu của ngươi, Scytale.”"
+    },
+    {
+      "id": "c021_p0071",
+      "en": "“And I don’t like your ignorance.”",
+      "vi": "“Và ta không thích sự u muội của ngươi.”"
+    },
+    {
+      "id": "c021_p0072",
+      "en": "“What if she does wed? Will that shake our plans?”",
+      "vi": "“Lỡ như ả kết hôn thì sao? Điều đó sẽ làm rung chuyển kế hoạch của chúng ta chứ?”"
+    },
+    {
+      "id": "c021_p0073",
+      "en": "“It will shake the universe.”",
+      "vi": "“Nó sẽ làm rung chuyển cả vũ trụ.”"
+    },
+    {
+      "id": "c021_p0074",
+      "en": "“But they’re not unique. I, myself, possess powers which—”",
+      "vi": "“Nhưng họ không phải là duy nhất. Bản thân ta đây cũng sở hữu những năng lực mà—”"
+    },
+    {
+      "id": "c021_p0075",
+      "en": "“You’re an infant. You toddle where they stride.”",
+      "vi": "“Ngươi chỉ là một đứa trẻ tập đi. Ngươi lững thững trong khi họ sải những bước dài.”"
+    },
+    {
+      "id": "c021_p0076",
+      "en": "“They are *not* unique!”",
+      "vi": "“Họ *không* phải là duy nhất!”"
+    },
+    {
+      "id": "c021_p0077",
+      "en": "“You forget, Guildsman, that we once made a kwisatz haderach. This is a being filled by the spectacle of Time. It is a form of existence which cannot be threatened without enclosing yourself in the identical threat. Muad’Dib knows we would attack his Chani. We must move faster than we have. You must get to the ghola, prod him as I have instructed.”",
+      "vi": "“Ngươi quên mất rồi, Hoa tiêu, rằng chúng ta đã từng tạo ra một kwisatz haderach. Đó là một sinh thể ngập tràn trước cảnh tượng của Thời Gian. Đó là một dạng tồn tại mà ngươi không thể đe dọa nếu không tự nhốt mình vào chính mối đe dọa tương tự. Muad’Dib biết rằng chúng ta sẽ tấn công Chani của hắn. Chúng ta phải hành động nhanh hơn nữa. Ngươi phải tiếp cận gã ghola, chọc tức hắn theo như ta đã hướng dẫn.”"
+    },
+    {
+      "id": "c021_p0078",
+      "en": "“And if I do not?”",
+      "vi": "“Và nếu ta không làm thì sao?”"
+    },
+    {
+      "id": "c021_p0079",
+      "en": "“We will feel the thunderbolt.”",
+      "vi": "“Chúng ta sẽ phải nếm mùi sét đánh.”"
+    }
+  ]
+}

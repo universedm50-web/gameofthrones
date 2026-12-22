@@ -1,0 +1,534 @@
+{
+  "chapter_id": "chapter_092",
+  "source_file": "Text/Mart_9780553897876_epub_app3_r1.htm",
+  "title_en": "REBELS, ROGUES, AND SWORN BROTHERS",
+  "title_vi": "NHỮNG KẺ PHẢN LOẠN, NHỮNG KẺ VÔ LẠI VÀ NHỮNG NGƯỜI ANH EM CÙNG LỜI THỀ",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c092_p0001",
+      "en": "REBELS, ROGUES, AND\nSWORN BROTHERS",
+      "vi": "NHỮNG KẺ PHẢN LOẠN, NHỮNG GÃ LANG THANG VÀ NHỮNG NGƯỜI ANH EM TUYÊN THỆ"
+    },
+    {
+      "id": "c092_p0002",
+      "en": "THE SWORN BROTHERS OF THE\nNIGHT’S WATCH",
+      "vi": "NHỮNG NGƯỜI ANH EM TUYÊN THỆ CỦA ĐỘI TUẦN ĐÊM"
+    },
+    {
+      "id": "c092_p0003",
+      "en": "(ranging Beyond the Wall)",
+      "vi": "(đang tuần tra bên ngoài Bức Tường)"
+    },
+    {
+      "id": "c092_p0004",
+      "en": "JEOR MORMONT, called THE OLD BEAR, Lord Commander of the Night’s Watch,",
+      "vi": "JEOR MORMONT, được gọi là LÃO GẤU, Tổng Chỉ Huy của Đội Tuần Đêm,"
+    },
+    {
+      "id": "c092_p0005",
+      "en": "—JON SNOW, the Bastard of Winterfell, his steward and squire, lost while scouting the Skirling Pass,",
+      "vi": "—JON SNOW, con hoang thành Winterfell, người hầu cận và tùy tùng của ông, đã mất tích khi đang trinh sát tại đèo Skirling,"
+    },
+    {
+      "id": "c092_p0006",
+      "en": "—GHOST, his direwolf, white and silent,",
+      "vi": "—GHOST, con Sói Tuyết của cậu, trắng muốt và lặng lẽ,"
+    },
+    {
+      "id": "c092_p0007",
+      "en": "—EDDISON TOLLETT, called DOLOROUS EDD, his squire,",
+      "vi": "—EDDISON TOLLETT, được gọi là ED U SẦU, người hầu cận của ông,"
+    },
+    {
+      "id": "c092_p0008",
+      "en": "—THOREN SMALLWOOD, commanding the rangers,",
+      "vi": "—THOREN SMALLWOOD, chỉ huy đội tuần tra,"
+    },
+    {
+      "id": "c092_p0009",
+      "en": "—DYWEN, DIRK, SOFTFOOT, GRENN, BEDWYCK called GIANT, OLLO LOPHAND, GRUBBS, BERNARR called BROWN BERNARR, another BERNARR called BLACK BERNARR, TIM STONE, ULMER OF KINGSWOOD, GARTH called GREYFEATHER, GARTH OF GREENAWAY, GARTH OF OLDTOWN, ALAN OF ROSBY, RONNEL HARCLAY, AETHAN, RYLES, MAWNEY, rangers,",
+      "vi": "—DYWEN, DIRK, SOFTFOOT, GRENN, BEDWYCK được gọi là GÃ KHỔNG LỒ, OLLO LOPHAND, GRUBBS, BERNARR được gọi là BERNARR NÂU, một BERNARR khác được gọi là BERNARR ĐEN, TIM STONE, ULMER xứ KINGSWOOD, GARTH được gọi là LÔNG XÁM, GARTH xứ GREENAWAY, GARTH xứ OLDTOWN, ALAN xứ ROSBY, RONNEL HARCLAY, AETHAN, RYLES, MAWNEY, các thành viên đội tuần tra,"
+    },
+    {
+      "id": "c092_p0010",
+      "en": "—JARMEN BUCKWELL, commanding the scouts,",
+      "vi": "—JARMEN BUCKWELL, chỉ huy đội trinh sát,"
+    },
+    {
+      "id": "c092_p0011",
+      "en": "—BANNEN, KEDGE WHITEYE, TUMBERJON, FORNIO, GOADY, rangers and scouts,",
+      "vi": "—BANNEN, KEDGE MẮT TRẮNG, TUMBERJON, FORNIO, GOADY, các thành viên đội tuần tra và trinh sát,"
+    },
+    {
+      "id": "c092_p0012",
+      "en": "—SER OTTYN WYTHERS, commanding the rearguard,",
+      "vi": "—HIỆP SĨ OTTYN WYTHERS, chỉ huy đội hậu quân,"
+    },
+    {
+      "id": "c092_p0013",
+      "en": "—SER MALADOR LOCKE, commanding the baggage,",
+      "vi": "—HIỆP SĨ MALADOR LOCKE, chỉ huy đội vận tải,"
+    },
+    {
+      "id": "c092_p0014",
+      "en": "—DONNEL HILL, called SWEET DONNEL, his squire and steward,",
+      "vi": "—DONNEL HILL, được gọi là DONNEL NGỌT NGÀO, người hầu cận và tùy tùng của ông,"
+    },
+    {
+      "id": "c092_p0015",
+      "en": "—HAKE, a steward and cook,",
+      "vi": "—HAKE, một tùy tùng kiêm đầu bếp,"
+    },
+    {
+      "id": "c092_p0016",
+      "en": "—CHETT, an ugly steward, keeper of hounds,",
+      "vi": "—CHETT, một tùy tùng xấu xí, người trông coi đàn chó săn,"
+    },
+    {
+      "id": "c092_p0017",
+      "en": "—SAMWELL TARLY, a fat steward, keeper of ravens, mocked as SER PIGGY,",
+      "vi": "—SAMWELL TARLY, một tùy tùng béo mập, người trông coi đàn quạ, bị chế giễu là HIỆP SĨ LỢN,"
+    },
+    {
+      "id": "c092_p0018",
+      "en": "—LARK called THE SISTERMAN, his cousin ROLLEY OF SISTERTON, CLUBFOOT KARL, MASLYN, SMALL PAUL, SAWWOOD, LEFT HAND LEW, ORPHAN OSS, MUTTERING BILL, stewards,",
+      "vi": "—LARK được gọi là GÃ ĐẾN TỪ SISTERTON, anh họ ROLLEY xứ SISTERTON, KARL CHÂN KHOÈO, MASLYN, PAUL NHỎ, SAWWOOD, LEW TAY TRÁI, OSS MỒ CÔI, BILL LẦM BẦM, các tùy tùng,"
+    },
+    {
+      "id": "c092_p0019",
+      "en": "—{QHORIN HALFHAND}, commanding the rangers from the Shadow Tower, slain in the Skirling Pass,",
+      "vi": "—{QHORIN BÀN TAY BẠC}, chỉ huy đội tuần tra từ Tháp Bóng Tối, đã tử trận tại đèo Skirling,"
+    },
+    {
+      "id": "c092_p0020",
+      "en": "—{SQUIRE DALBRIDGE, EGGEN}, rangers, slain in the Skirling Pass,",
+      "vi": "—{NGƯỜI HẦU CẬN DALBRIDGE, EGGEN}, các thành viên đội tuần tra, đã tử trận tại đèo Skirling,"
+    },
+    {
+      "id": "c092_p0021",
+      "en": "—STONESNAKE, a ranger and mountaineer, lost afoot in Skirling Pass,",
+      "vi": "—STONESNAKE, thành viên đội tuần tra và chuyên gia leo núi, đã mất tích khi đi bộ tại đèo Skirling,"
+    },
+    {
+      "id": "c092_p0022",
+      "en": "—BLANE, Qhorin Halfhand’s second, commanding the Shadow Tower men on the Fist of the First Men,",
+      "vi": "—BLANE, phó chỉ huy của Qhorin Bàn Tay Bạc, người chỉ huy đội quân từ Tháp Bóng Tối tại Nắm Đấm Của Các Tiên Nhân,"
+    },
+    {
+      "id": "c092_p0023",
+      "en": "—SER BYAM FLINT,",
+      "vi": "—HIỆP SĨ BYAM FLINT,"
+    },
+    {
+      "id": "c092_p0024",
+      "en": "(at Castle Black)",
+      "vi": "(tại Lâu đài Đen)"
+    },
+    {
+      "id": "c092_p0025",
+      "en": "BOWEN MARSH, Lord Steward and castellan,",
+      "vi": "BOWEN MARSH, Tổng Quản lý và cai quản lâu đài,"
+    },
+    {
+      "id": "c092_p0026",
+      "en": "—MAESTER AEMON (TARGARYEN), healer and counselor, a blind man, one hundred years old,",
+      "vi": "—HỌC SĨ AEMON (TARGARYEN), người chữa bệnh và cố vấn, một người mù đã trăm tuổi,"
+    },
+    {
+      "id": "c092_p0027",
+      "en": "—his steward, CLYDAS,",
+      "vi": "—tùy tùng của ông, CLYDAS,"
+    },
+    {
+      "id": "c092_p0028",
+      "en": "—BENJEN STARK, First Ranger, missing, feared dead;",
+      "vi": "—BENJEN STARK, Đội trưởng Đội Tuần tra, mất tích, được cho là đã chết;"
+    },
+    {
+      "id": "c092_p0029",
+      "en": "—SER WYNTON STOUT, eighty years a ranger,",
+      "vi": "—HIỆP SĨ WYNTON STOUT, tám mươi năm phục vụ trong đội tuần tra,"
+    },
+    {
+      "id": "c092_p0030",
+      "en": "—SER ALADALE WYNCH, PYPAR, DEAF DICK FOLLARD, HAIRY HAL, BLACK JACK BULWER, ELRON, MATTHAR, rangers,",
+      "vi": "—HIỆP SĨ ALADALE WYNCH, PYPAR, DICK ĐIẾC FOLLARD, HAL NHIỀU LÔNG, JACK ĐEN BULWER, ELRON, MATTHAR, các thành viên đội tuần tra,"
+    },
+    {
+      "id": "c092_p0031",
+      "en": "—OTHELL YARWYCK, First Builder,",
+      "vi": "—OTHELL YARWYCK, Tổng Xây dựng,"
+    },
+    {
+      "id": "c092_p0032",
+      "en": "—SPARE BOOT, YOUNG HENLY, HALDER, ALBETT, KEGS, SPOTTED PATE OF MAIDENPOOL, builders,",
+      "vi": "—SPARE BOOT, HENLY TRẺ, HALDER, ALBETT, KEGS, PATE ĐỐM ĐẾN TỪ MAIDENPOOL, các thợ xây,"
+    },
+    {
+      "id": "c092_p0033",
+      "en": "—DONAL NOYE, armorer, smith, and steward, one-armed,",
+      "vi": "—DONAL NOYE, thợ rèn, thợ thủ công và người quản lý, bị cụt một tay,"
+    },
+    {
+      "id": "c092_p0034",
+      "en": "—THREE-FINGER HOBB, steward and chief cook,",
+      "vi": "—HOBB BA NGÓN, người quản lý và bếp trưởng,"
+    },
+    {
+      "id": "c092_p0035",
+      "en": "—TIM TANGLETONGUE, EASY, MULLY, OLD HENLY, CUGEN, RED ALYN OF THE ROSEWOOD, JEREN, stewards,",
+      "vi": "—TIM LƯỠI RỐI, EASY, MULLY, HENLY GIÀ, CUGEN, ALYN ĐỎ ĐẾN TỪ RỪNG HỒNG, JEREN, các tùy tùng,"
+    },
+    {
+      "id": "c092_p0036",
+      "en": "—SEPTON CELLADOR, a drunken devout,",
+      "vi": "—TU SĨ CELLADOR, một kẻ sùng đạo nghiện rượu,"
+    },
+    {
+      "id": "c092_p0037",
+      "en": "—SER ENDREW TARTH, master-at-arms,",
+      "vi": "—HIỆP SĨ ENDREW TARTH, huấn luyện viên võ thuật,"
+    },
+    {
+      "id": "c092_p0038",
+      "en": "—RAST, ARRON, EMRICK, SATIN, HOP-ROBIN, recruits in training,",
+      "vi": "—RAST, ARRON, EMRICK, SATIN, ROBIN NHẢY NHÓT, các tân binh đang trong quá trình huấn luyện,"
+    },
+    {
+      "id": "c092_p0039",
+      "en": "—CONWY, GUEREN, recruiters and collectors,",
+      "vi": "—CONWY, GUEREN, những người đi chiêu mộ và thu gom,"
+    },
+    {
+      "id": "c092_p0040",
+      "en": "(at Eastwatch-by-the-Sea)",
+      "vi": "(tại Eastwatch-by-the-Sea)"
+    },
+    {
+      "id": "c092_p0041",
+      "en": "—COTTER PYKE, Commander Eastwatch,",
+      "vi": "—COTTER PYKE, Chỉ huy tại Eastwatch,"
+    },
+    {
+      "id": "c092_p0042",
+      "en": "—MAESTER HARMUNE, healer and counselor,",
+      "vi": "—Học sĩ (Maester) HARMUNE, người chữa trị và cố vấn,"
+    },
+    {
+      "id": "c092_p0043",
+      "en": "—SER ALLISER THORNE, master-at-arms,",
+      "vi": "—Hiệp sĩ ALLISER THORNE, võ sư,"
+    },
+    {
+      "id": "c092_p0044",
+      "en": "—JANOS SLYNT, former commander of the City Watch of King’s Landing, briefly Lord of Harrenhal,",
+      "vi": "—JANOS SLYNT, cựu chỉ huy Đội Tuần Đêm tại Vương Đô (King's Landing), từng giữ tước hiệu Lãnh chúa thành Harrenhal trong thời gian ngắn,"
+    },
+    {
+      "id": "c092_p0045",
+      "en": "—SER GLENDON HEWETT,",
+      "vi": "—Hiệp sĩ GLENDON HEWETT,"
+    },
+    {
+      "id": "c092_p0046",
+      "en": "—DAREON, steward and singer,",
+      "vi": "—DAREON, người quản gia kiêm ca sĩ,"
+    },
+    {
+      "id": "c092_p0047",
+      "en": "—IRON EMMETT, a ranger famed for his strength,",
+      "vi": "—IRON EMMETT, một kiểm lâm nổi tiếng với sức mạnh phi thường,"
+    },
+    {
+      "id": "c092_p0048",
+      "en": "(at Shadow Tower)",
+      "vi": "(tại Shadow Tower)"
+    },
+    {
+      "id": "c092_p0049",
+      "en": "SER DENYS MALLISTER, Commander, Shadow Tower",
+      "vi": "Hiệp sĩ DENYS MALLISTER, Chỉ huy, Shadow Tower"
+    },
+    {
+      "id": "c092_p0050",
+      "en": "—his steward and squire, WALLACE MASSEY,",
+      "vi": "—quản gia và tùy tùng của ngài, WALLACE MASSEY,"
+    },
+    {
+      "id": "c092_p0051",
+      "en": "—MAESTER MULLIN, healer and counselor.",
+      "vi": "—Học sĩ (Maester) MULLIN, người chữa trị và cố vấn."
+    },
+    {
+      "id": "c092_p0052",
+      "en": "THE BROTHERHOOD WITHOUT\nBANNERS\nAN OUTLAW FELLOWSHIP",
+      "vi": "HỘI HUYNH ĐỆ KHÔNG CỜ HIỆU, MỘT TỔ CHỨC NGOÀI VÒNG PHÁP LUẬT"
+    },
+    {
+      "id": "c092_p0053",
+      "en": "BERIC DONDARRION, Lord of Blackhaven, called THE LIGHTNING LORD, oft reported dead,",
+      "vi": "BERIC DONDARRION, Lãnh chúa thành Blackhaven, được gọi là LÃNH CHÚA SÉT, nhiều lần được cho là đã tử trận,"
+    },
+    {
+      "id": "c092_p0054",
+      "en": "—his right hand, THOROS OF MYR, a red priest,",
+      "vi": "—cánh tay phải của ngài, THOROS XỨ MYR, một tư tế đỏ,"
+    },
+    {
+      "id": "c092_p0055",
+      "en": "—his squire, EDRIC DAYNE, Lord of Starfall, twelve,",
+      "vi": "—tùy tùng của ngài, EDRIC DAYNE, Lãnh chúa thành Starfall, mười hai tuổi,"
+    },
+    {
+      "id": "c092_p0056",
+      "en": "—his followers:",
+      "vi": "—những người theo phò tá ngài:"
+    },
+    {
+      "id": "c092_p0057",
+      "en": "—LEM, called LEM LEMONCLOAK, a one-time soldier,",
+      "vi": "—LEM, được gọi là LEM ÁO CHOÀNG CHANH, một cựu binh,"
+    },
+    {
+      "id": "c092_p0058",
+      "en": "—HARWIN, son of Hullen, formerly in service to Lord Eddard Stark at Winterfell,",
+      "vi": "—HARWIN, con trai của Hullen, từng phục vụ cho Lãnh chúa Eddard Stark tại Winterfell,"
+    },
+    {
+      "id": "c092_p0059",
+      "en": "—GREENBEARD, a Tyroshi sellsword,",
+      "vi": "—GREENBEARD, một lính đánh thuê người Tyrosh,"
+    },
+    {
+      "id": "c092_p0060",
+      "en": "—TOM OF SEVENSTREAMS, a singer of dubious report, called TOM SEVENSTRINGS and TOM O’ SEVENS,",
+      "vi": "—TOM XỨ SEVENSTREAMS, một ca sĩ với danh tiếng không mấy tốt đẹp, được gọi là TOM BẢY DÂY và TOM O' SEVENS,"
+    },
+    {
+      "id": "c092_p0061",
+      "en": "—ANGUY THE ARCHER, a bowman from the Dornish Marches,",
+      "vi": "—ANGUY XẠ THỦ, một cung thủ đến từ vùng Dornish Marches,"
+    },
+    {
+      "id": "c092_p0062",
+      "en": "—JACK-BE-LUCKY, a wanted man, short an eye,",
+      "vi": "—JACK-BE-LUCKY, một kẻ bị truy nã, đã mất một bên mắt,"
+    },
+    {
+      "id": "c092_p0063",
+      "en": "—THE MAD HUNTSMAN, of Stoney Sept,",
+      "vi": "—THỢ SĂN ĐIÊN, người vùng Stoney Sept,"
+    },
+    {
+      "id": "c092_p0064",
+      "en": "—KYLE, NOTCH, DENNETT, longbowmen,",
+      "vi": "—KYLE, NOTCH, DENNETT, những cung thủ trường cung,"
+    },
+    {
+      "id": "c092_p0065",
+      "en": "—MERRIT O’ MOONTOWN, WATTY THE MILLER, LIKELY LUKE, MUDGE, BEARDLESS DICK, outlaws in his band,",
+      "vi": "—MERRIT XỨ MOONTOWN, WATTY THỢ XAY, LUKE CÓ KHẢ NĂNG, MUDGE, DICK KHÔNG RÂU, những kẻ ngoài vòng pháp luật trong băng nhóm của hắn,"
+    },
+    {
+      "id": "c092_p0066",
+      "en": "—at the Inn of the Kneeling Man:",
+      "vi": "—tại quán trọ Người Quỳ Gối:"
+    },
+    {
+      "id": "c092_p0067",
+      "en": "—SHARNA, the innkeep, a cook and midwife,",
+      "vi": "—SHARNA, chủ quán trọ, một đầu bếp kiêm bà đỡ,"
+    },
+    {
+      "id": "c092_p0068",
+      "en": "—her husband, called HUSBAND,",
+      "vi": "—chồng bà, được gọi là CHỒNG,"
+    },
+    {
+      "id": "c092_p0069",
+      "en": "—BOY, an orphan of the war,",
+      "vi": "—CẬU BÉ, một đứa trẻ mồ côi vì chiến tranh,"
+    },
+    {
+      "id": "c092_p0070",
+      "en": "—at the Peach, a brothel in Stoney Sept:",
+      "vi": "—tại The Peach, một nhà thổ ở Stoney Sept:"
+    },
+    {
+      "id": "c092_p0071",
+      "en": "—TANSY, the red-haired proprietor,",
+      "vi": "—TANSY, người chủ quán tóc đỏ,"
+    },
+    {
+      "id": "c092_p0072",
+      "en": "—ALYCE, CASS, LANNA, JYZENE, HELLY, BELLA, some of her peaches,",
+      "vi": "—ALYCE, CASS, LANNA, JYZENE, HELLY, BELLA, vài cô đào của bà,"
+    },
+    {
+      "id": "c092_p0073",
+      "en": "—at Acorn Hall, the seat of House Smallwood:",
+      "vi": "—tại Acorn Hall, lãnh địa của Nhà Smallwood:"
+    },
+    {
+      "id": "c092_p0074",
+      "en": "—LADY RAVELLA, formerly of House Swann, wife to Lord Theomar Smallwood,",
+      "vi": "—PHU NHÂN RAVELLA, xuất thân từ Nhà Swann, vợ của Lãnh chúa Theomar Smallwood,"
+    },
+    {
+      "id": "c092_p0075",
+      "en": "—here and there and elsewhere:",
+      "vi": "—ở nơi này, nơi kia và những nơi khác:"
+    },
+    {
+      "id": "c092_p0076",
+      "en": "—LORD LYMOND LYCHESTER, an old man of wandering wit, who once held Ser Maynard at the bridge,",
+      "vi": "—LÃNH CHÚA LYMOND LYCHESTER, một ông lão với trí tuệ mơ hồ, người từng chặn Hiệp sĩ Maynard tại cây cầu,"
+    },
+    {
+      "id": "c092_p0077",
+      "en": "—his young caretaker, MAESTER ROONE,",
+      "vi": "—người chăm sóc trẻ tuổi của ông, HỌC SĨ ROONE,"
+    },
+    {
+      "id": "c092_p0078",
+      "en": "—the ghost of High Heart,",
+      "vi": "—bóng ma ở High Heart,"
+    },
+    {
+      "id": "c092_p0079",
+      "en": "—the Lady of the Leaves,",
+      "vi": "—Phu nhân của Những Chiếc Lá,"
+    },
+    {
+      "id": "c092_p0080",
+      "en": "—the septon at Sallydance.",
+      "vi": "—vị tu sĩ tại Sallydance."
+    },
+    {
+      "id": "c092_p0081",
+      "en": "the WILDLINGS, or\nthe FREE FOLK",
+      "vi": "MAN TỘC, hay còn gọi là DÂN TỰ DO"
+    },
+    {
+      "id": "c092_p0082",
+      "en": "MANCE RAYDER, King-beyond-the-Wall,",
+      "vi": "MANCE RAYDER, Vua-bên-ngoài-Bức-Tường,"
+    },
+    {
+      "id": "c092_p0083",
+      "en": "—DALLA, his pregnant wife,",
+      "vi": "—DALLA, người vợ đang mang thai của hắn,"
+    },
+    {
+      "id": "c092_p0084",
+      "en": "—VAL, her younger sister,",
+      "vi": "—VAL, em gái của nàng,"
+    },
+    {
+      "id": "c092_p0085",
+      "en": "—his chiefs and captains:",
+      "vi": "—những thủ lĩnh và đội trưởng của hắn:"
+    },
+    {
+      "id": "c092_p0086",
+      "en": "—HARMA, called DOGSHEAD, commanding his van,",
+      "vi": "—HARMA, biệt danh ĐẦU CHÓ, chỉ huy đội tiên phong,"
+    },
+    {
+      "id": "c092_p0087",
+      "en": "—THE LORD OF BONES, mocked as RATTLESHIRT, leader of a war band,",
+      "vi": "—LÃNH CHÚA XƯƠNG, bị chế giễu là KẺ MẶC ÁO XƯƠNG, thủ lĩnh một toán quân,"
+    },
+    {
+      "id": "c092_p0088",
+      "en": "—YGRITTE, a young spearwife, a member of his band,",
+      "vi": "—YGRITTE, một nữ chiến binh trẻ tuổi, thành viên trong toán quân của hắn,"
+    },
+    {
+      "id": "c092_p0089",
+      "en": "—RYK, called LONGSPEAR, a member of his band,",
+      "vi": "—RYK, biệt danh GIÁO DÀI, thành viên trong toán quân của hắn,"
+    },
+    {
+      "id": "c092_p0090",
+      "en": "—RAGWYLE, LENYL, members of his band,",
+      "vi": "—RAGWYLE, LENYL, các thành viên trong toán quân của hắn,"
+    },
+    {
+      "id": "c092_p0091",
+      "en": "—his captive, JON SNOW, the crow-come-over,",
+      "vi": "—tù binh của hắn, JON SNOW, con quạ đào tẩu,"
+    },
+    {
+      "id": "c092_p0092",
+      "en": "—GHOST, Jon’s direwolf, white and silent,",
+      "vi": "—GHOST, sói tuyết của Jon, trắng muốt và lặng lẽ,"
+    },
+    {
+      "id": "c092_p0093",
+      "en": "—STYR, Magnar of Thenn,",
+      "vi": "—STYR, Magnar của tộc Thenn,"
+    },
+    {
+      "id": "c092_p0094",
+      "en": "—JARL, a young raider, Val’s lover,",
+      "vi": "—JARL, một kẻ đột kích trẻ tuổi, người tình của Val,"
+    },
+    {
+      "id": "c092_p0095",
+      "en": "—GRIGG THE GOAT, ERROK, QUORT, BODGER, DEL, BIG BOIL, HEMPEN DAN, HENK THE HELM, LENN, TOEFINGER, STONE THUMBS, raiders,",
+      "vi": "—GRIGG DÊ, ERROK, QUORT, BODGER, DEL, MỤN CÓC LỚN, DAN GAI GÓC, HENK MŨ SẮT, LENN, NGÓN CHÂN, NGÓN CÁI ĐÁ, những kẻ đột kích,"
+    },
+    {
+      "id": "c092_p0096",
+      "en": "—TORMUND, Mead-King of Ruddy Hall, called GIANTS-BANE, TALL-TALKER, HORN-BLOWER, and BREAKER OF ICE, also THUNDERFIST, HUSBAND TO BEARS, SPEAKER TO GODS, and FATHER OF HOSTS, leader of a war band,",
+      "vi": "—TORMUND, Vua Mật Ong vùng Ruddy Hall, còn được gọi là KẺ DIỆT KHỔNG LỒ, KẺ KHOÁC LÁC, KẺ THỔI TÙ VÀ, và KẺ PHÁ BĂNG, cũng là NẮM ĐẤM SẤM SÉT, CHỒNG CỦA GẤU, NGƯỜI TRÒ CHUYỆN VỚI THẦN LINH, và CHA CỦA CÁC ĐẠO QUÂN, thủ lĩnh một toán quân,"
+    },
+    {
+      "id": "c092_p0097",
+      "en": "—his sons, TOREGG THE TALL, TORWYRD THE TAME, DORMUND, and DRYN, his daughter MUNDA,",
+      "vi": "—các con trai của ông, TOREGG CAO LỚN, TORWYRD HIỀN LÀNH, DORMUND, và DRYN, con gái MUNDA,"
+    },
+    {
+      "id": "c092_p0098",
+      "en": "—{ORELL, called ORELL THE EAGLE}, a skinchanger slain by Jon Snow in the Skirling Pass,",
+      "vi": "—{ORELL, biệt danh ORELL ĐẠI BÀNG}, một kẻ biến hình đã bị Jon Snow giết tại đèo Skirling,"
+    },
+    {
+      "id": "c092_p0099",
+      "en": "—MAG MAR TUN DOH WEG, called MAG THE MIGHTY, of the giants,",
+      "vi": "—MAG MAR TUN DOH WEG, biệt danh MAG HÙNG MẠNH, thuộc tộc người khổng lồ,"
+    },
+    {
+      "id": "c092_p0100",
+      "en": "—VARMYR called SIXSKINS, a skinchanger, master of three wolves, a shadowcat, and a snow bear,",
+      "vi": "—VARMYR biệt danh SÁU LỚP DA, một kẻ biến hình, chủ nhân của ba con sói, một con mèo bóng đêm, và một con gấu tuyết."
+    },
+    {
+      "id": "c092_p0101",
+      "en": "—THE WEEPER, a raider and leader of a war band,",
+      "vi": "—KẺ KHÓC, một tên cướp và là thủ lĩnh của một toán quân,"
+    },
+    {
+      "id": "c092_p0102",
+      "en": "—{ALFYN CROWKILLER}, a raider, slain by Qhorin Halfhand of the Night’s Watch,",
+      "vi": "—{ALFYN KẺ GIẾT QUẠ}, một tên cướp, đã bị Qhorin Nửa Bàn Tay thuộc Đội Tuần Đêm giết chết,"
+    },
+    {
+      "id": "c092_p0103",
+      "en": "CRASTER, of Craster’s Keep, who kneels to none,",
+      "vi": "CRASTER, chủ nhân thành Craster’s Keep, kẻ không quỳ gối trước bất kỳ ai,"
+    },
+    {
+      "id": "c092_p0104",
+      "en": "—GILLY, his daughter and wife, great with child,",
+      "vi": "—GILLY, con gái kiêm vợ của hắn, đang mang thai lớn,"
+    },
+    {
+      "id": "c092_p0105",
+      "en": "—DYAH, FERNY, NELLA, three of his nineteen wives.",
+      "vi": "—DYAH, FERNY, NELLA, ba trong số mười chín người vợ của hắn."
+    }
+  ]
+}

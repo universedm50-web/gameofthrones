@@ -1,0 +1,724 @@
+{
+  "chapter_id": "chapter_012",
+  "source_file": "xhtml/chapter004.xhtml",
+  "title_en": "Chapter 04",
+  "title_vi": "Chương 4",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c012_p0001",
+      "en": "You have read that Muad’Dib had no playmates his own age on Caladan. The dangers were too great. But Muad’Dib did have wonderful companion-teachers. There was Gurney Halleck, the troubadour-warrior. You will sing some of Gurney’s songs as you read along in this book. There was Thufir Hawat, the old Mentat Master of Assassins, who struck fear even into the heart of the Padishah Emperor. There were Duncan Idaho, the Swordmaster of the Ginaz; Dr. Wellington Yueh, a name black in treachery but bright in knowledge; the Lady Jessica, who guided her son in the Bene Gesserit Way, and—of course—the Duke Leto, whose qualities as a father have long been overlooked.",
+      "vi": "Bạn từng đọc rằng Muad’Dib không có bạn chơi cùng trang lứa trên Caladan. Những hiểm họa quá lớn. Nhưng Muad’Dib có những người thầy kiêm bạn đồng hành tuyệt vời. Đó là Gurney Halleck, chiến binh kiêm thi sĩ. Bạn sẽ được hát một số khúc ca của Gurney khi đọc dọc theo những trang sách này. Đó là Thufir Hawat, Bậc thầy Sát thủ Mentat già nua, kẻ từng gieo rắc nỗi sợ hãi ngay cả vào tận tâm can của Hoàng đế Padishah. Đó là Duncan Idaho, Bậc thầy Kiếm thuật xứ Ginaz; Bác sĩ Wellington Yueh, cái tên nhuốm màu phản bội nhưng sáng ngời tri thức; Phu nhân Jessica, người dìu dắt con trai theo Con đường Bene Gesserit, và—tất nhiên—Công tước Leto, người có những phẩm chất của một người cha từ lâu đã bị lãng quên."
+    },
+    {
+      "id": "c012_p0002",
+      "en": "—FROM “A CHILD’S HISTORY OF MUAD’DIB”\nBY THE PRINCESS IRULAN",
+      "vi": "—TRÍCH TỪ “LỊCH SỬ TUỔI THƠ CỦA MUAD’DIB”\nBỞI CÔNG CHÚA IRULAN"
+    },
+    {
+      "id": "c012_p0003",
+      "en": "Thufir Hawat slipped into the training room of Castle Caladan, closed the door softly. He stood there a moment, feeling old and tired and storm-leathered. His left leg ached where it had been slashed once in the service of the Old Duke.",
+      "vi": "Thufir Hawat bước vào phòng tập của Lâu đài Caladan, nhẹ nhàng khép cửa lại. Ông đứng lặng ở đó một phút, cảm thấy già nua, mệt mỏi và từng trải như tấm da thuộc phơi sương gió. Cơn đau nhói lên ở chân trái, nơi ông từng bị một nhát chém khi phục vụ vị Công tước Tiền bối."
+    },
+    {
+      "id": "c012_p0004",
+      "en": "*Three generations of them now*, he thought.",
+      "vi": "*Đến thế hệ thứ ba của họ rồi sao*, ông nghĩ."
+    },
+    {
+      "id": "c012_p0005",
+      "en": "He stared across the big room bright with the light of noon pouring through the skylights, saw the boy seated with back to the door, intent on papers and charts spread across an ell table.",
+      "vi": "Ông nhìn đăm đăm qua căn phòng rộng ngập tràn ánh sáng ban trưa đổ xuống từ các khung cửa sổ trên mái, thấy cậu thiếu niên đang ngồi quay lưng về phía cửa, mải mê với những tờ tài liệu và biểu đồ trải rộng trên chiếc bàn góc."
+    },
+    {
+      "id": "c012_p0006",
+      "en": "*How many times must I tell that lad never to settle himself with his back to a door?* Hawat cleared his throat.",
+      "vi": "*Không biết mình phải nhắc cậu ấm đó bao nhiêu lần là không bao giờ được ngồi quay lưng ra cửa?* Hawat hắng giọng."
+    },
+    {
+      "id": "c012_p0007",
+      "en": "Paul remained bent over his studies.",
+      "vi": "Paul vẫn cắm cúi vào đám tài liệu."
+    },
+    {
+      "id": "c012_p0008",
+      "en": "A cloud shadow passed over the skylights. Again, Hawat cleared his throat.",
+      "vi": "Một bóng mây lướt qua cửa sổ trên mái. Hawat lại hắng giọng lần nữa."
+    },
+    {
+      "id": "c012_p0009",
+      "en": "Paul straightened, spoke without turning: “I know. I’m sitting with my back to a door.”",
+      "vi": "Paul thẳng người dậy, cất tiếng mà không quay đầu lại: “Con biết rồi. Con đang ngồi quay lưng ra cửa.”"
+    },
+    {
+      "id": "c012_p0010",
+      "en": "Hawat suppressed a smile, strode across the room.",
+      "vi": "Hawat nén một nụ cười, sải bước băng qua phòng."
+    },
+    {
+      "id": "c012_p0011",
+      "en": "Paul looked up at the grizzled old man who stopped at a corner of the table. Hawat’s eyes were two pools of alertness in a dark and deeply seamed face.",
+      "vi": "Paul ngước nhìn lão già tóc hoa râm đang dừng lại ở góc bàn. Đôi mắt Hawat tựa như hai hồ nước đầy cảnh giác trên gương mặt sậm màu và hằn sâu những nếp nhăn."
+    },
+    {
+      "id": "c012_p0012",
+      "en": "“I heard you coming down the hall,” Paul said. “And I heard you open the door.”",
+      "vi": "“Con nghe thấy tiếng ngài đi dọc hành lang,” Paul nói. “Và con nghe thấy tiếng ngài mở cửa.”"
+    },
+    {
+      "id": "c012_p0013",
+      "en": "“The sounds I make could be imitated.”",
+      "vi": "“Những âm thanh ta tạo ra hoàn toàn có thể bị bắt chước.”"
+    },
+    {
+      "id": "c012_p0014",
+      "en": "“I’d know the difference.”",
+      "vi": "“Con vẫn nhận ra sự khác biệt.”"
+    },
+    {
+      "id": "c012_p0015",
+      "en": "*He might at that*, Hawat thought. *That witch mother of his is giving him the deep training, certainly. I wonder what her precious school thinks of that? Maybe that’s why they sent the old Proctor here—to whip our dear Lady Jessica into line.*",
+      "vi": "*Cậu nhóc có lẽ làm được thật đấy*, Hawat nghĩ. *Mụ phù thủy là mẹ nó chắc chắn đang huấn luyện nó theo tầng sâu rồi. Ta tự hỏi hội trường quý giá của mụ nghĩ sao về chuyện đó nhỉ? Có lẽ đó là lý do họ phái vị Giám thị già đến đây—để uốn nắn Phu nhân Jessica thân yêu của chúng ta vào khuôn phép.*"
+    },
+    {
+      "id": "c012_p0016",
+      "en": "Hawat pulled up a chair across from Paul, sat down facing the door. He did it pointedly, leaned back and studied the room. It struck him as an odd place suddenly, a stranger-place with most of its hardware already gone off to Arrakis. A training table remained, and a fencing mirror with its crystal prisms quiescent, the target dummy beside it patched and padded, looking like an ancient foot soldier maimed and battered in the wars.",
+      "vi": "Hawat kéo một chiếc ghế đối diện với Paul, ngồi xuống hướng mặt ra cửa. Ông làm điều đó một cách có chủ đích, ngả người ra sau và quan sát căn phòng. Đột nhiên ông thấy nơi này thật kỳ lạ, một nơi chốn xa lạ khi phần lớn các thiết bị rèn luyện đã được chuyển đi trước sang Arrakis. Chỉ còn lại chiếc bàn tập, một tấm gương đấu kiếm với những lăng kính thạch anh đang tĩnh lặng, bên cạnh là hình nê nộm luyện tập chắp vá và độn bông, trông hệt như một người lính bộ binh cổ đại mang đầy thương tích và tơi tả trong khói lửa chiến tranh."
+    },
+    {
+      "id": "c012_p0017",
+      "en": "*There stand I*, Hawat thought.",
+      "vi": "*Ta đây chứ ai*, Hawat thầm nghĩ."
+    },
+    {
+      "id": "c012_p0018",
+      "en": "“Thufir, what’re you thinking?” Paul asked.",
+      "vi": "“Thufir, ngài đang nghĩ gì thế?” Paul hỏi."
+    },
+    {
+      "id": "c012_p0019",
+      "en": "Hawat looked at the boy. “I was thinking we’ll all be out of here soon and likely never see the place again.”",
+      "vi": "Hawat nhìn cậu thiếu niên. “Ta đang nghĩ rằng chẳng mấy chốc tất cả chúng ta sẽ rời khỏi nơi này và có lẽ sẽ chẳng bao giờ còn nhìn thấy nó nữa.”"
+    },
+    {
+      "id": "c012_p0020",
+      "en": "“Does that make you sad?”",
+      "vi": "“Điều đó làm ngài buồn ư?”"
+    },
+    {
+      "id": "c012_p0021",
+      "en": "“Sad? Nonsense! Parting with friends is a sadness. A place is only a place.” He glanced at the charts on the table. “And Arrakis is just another place.”",
+      "vi": "“Buồn ư? Nhảm nhí! Chia tay bạn bè mới là nỗi buồn. Một nơi chốn chỉ là nơi chốn mà thôi.” Ông liếc nhìn các bản đồ trên bàn. “Và Arrakis cũng chỉ là một nơi chốn khác mà thôi.”"
+    },
+    {
+      "id": "c012_p0022",
+      "en": "“Did my father send you up to test me?”",
+      "vi": "“Có phải cha đã cử ngài lên đây để thử thách con không?”"
+    },
+    {
+      "id": "c012_p0023",
+      "en": "Hawat scowled—the boy had such observing ways about him. He nodded. “You’re thinking it’d have been nicer if he’d come up himself, but you must know how busy he is. He’ll be along later.”",
+      "vi": "Hawat cau mày — cậu thiếu niên này có khả năng quan sát thật tinh tường. Ông gật đầu. “Cậu đang nghĩ rằng sẽ tuyệt hơn nếu chính ngài ấy tự lên đây, nhưng cậu phải hiểu cha bận rộn thế nào chứ. Ngài ấy sẽ lên sau.”"
+    },
+    {
+      "id": "c012_p0024",
+      "en": "“I’ve been studying about the storms on Arrakis.”",
+      "vi": "“Con đã tìm hiểu về những trận bão trên Arrakis.”"
+    },
+    {
+      "id": "c012_p0025",
+      "en": "“The storms. I see.”",
+      "vi": "“Những cơn bão. Ta hiểu.”"
+    },
+    {
+      "id": "c012_p0026",
+      "en": "“They sound pretty bad.”",
+      "vi": "“Nghe có vẻ vô cùng tồi tệ.”"
+    },
+    {
+      "id": "c012_p0027",
+      "en": "“That’s too cautious a word: *bad*. Those storms build up across six or seven thousand kilometers of flatlands, feed on anything that can give them a push—coriolis force, other storms, anything that has an ounce of energy in it. They can blow up to seven hundred kilometers an hour, loaded with everything loose that’s in their way—sand, dust, everything. They can eat flesh off bones and etch the bones to slivers.”",
+      "vi": "“*Tồi tệ* là một từ quá nhẹ nhàng. Những cơn bão đó hình thành dọc theo sáu hoặc bảy ngàn kilômét vùng đất bằng phẳng, chúng hấp thụ bất cứ thứ gì có thể tiếp thêm lực cho mình — hiệu ứng Coriolis, những cơn bão khác, bất cứ thứ gì mang theo dù chỉ một chút năng lượng. Chúng có thể thổi với tốc độ lên đến bảy trăm kilômét một giờ, cuốn theo mọi vật lỏng lẻo trên đường đi — cát, bụi, tất cả mọi thứ. Chúng có thể lột sạch thịt khỏi xương và bào mòn những khúc xương thành từng mảnh vụn.”"
+    },
+    {
+      "id": "c012_p0028",
+      "en": "“Why don’t they have weather control?”",
+      "vi": "“Tại sao họ không kiểm soát thời tiết?”"
+    },
+    {
+      "id": "c012_p0029",
+      "en": "“Arrakis has special problems, costs are higher, and there’d be maintenance and the like. The Guild wants a dreadful high price for satellite control and your father’s House isn’t one of the big rich ones, lad. You know that.”",
+      "vi": "“Arrakis có những vấn đề đặc thù, chi phí tốn kém hơn, chưa kể chi phí bảo trì và những thứ tương tự. Hiệp hội đòi một mức giá cắt cổ cho việc kiểm soát vệ tinh và Gia tộc của cha cậu không phải là một trong những nhà giàu có lớn, thưa cậu chủ. Cậu biết điều đó mà.”"
+    },
+    {
+      "id": "c012_p0030",
+      "en": "“Have you ever seen the Fremen?”",
+      "vi": "“Ngài đã từng thấy người Fremen bao giờ chưa?”"
+    },
+    {
+      "id": "c012_p0031",
+      "en": "*The lad’s mind is darting all over today*, Hawat thought.",
+      "vi": "*Đầu óc cậu chủ hôm nay nhảy cóc khắp nơi*, Hawat nghĩ."
+    },
+    {
+      "id": "c012_p0032",
+      "en": "“Like as not I have seen them,” he said. “There’s little to tell them from the folk of the graben and sink. They all wear those great flowing robes. And they stink to heaven in any closed space. It’s from those suits they wear—call them ‘stillsuits’—that reclaim the body’s own water.”",
+      "vi": "“Chắc là ta đã từng thấy họ,” ông đáp. “Hầu như chẳng có điểm gì để phân biệt họ với cư dân vùng rãnh và bồn địa. Tất cả bọn họ đều mặc những chiếc áo choàng rộng thùng thình. Và họ bốc mùi nồng nặc trong bất kỳ không gian kín nào. Đó là vì những bộ đồ họ mặc — gọi là ‘bộ đồ lọc nước’ — có tác dụng tái chế lượng nước của cơ thể.”"
+    },
+    {
+      "id": "c012_p0033",
+      "en": "Paul swallowed, suddenly aware of the moisture in his mouth, remembering a dream of thirst. That people could want so for water they had to recycle their body moisture struck him with a feeling of desolation. “Water’s precious there,” he said.",
+      "vi": "Paul nuốt nước bọt, đột nhiên ý thức được độ ẩm trong khoang miệng, nhớ lại một giấc mơ về cơn khát. Việc con người ta phải khao khát nước đến mức phải tái chế cả độ ẩm cơ thể khiến cậu chìm ngập trong một cảm giác hoang vắng, tiêu điều. “Nước ở đó thật quý giá,” cậu nói."
+    },
+    {
+      "id": "c012_p0034",
+      "en": "Hawat nodded, thinking: *Perhaps I’m doing it, getting across to him the importance of this planet as an enemy. It’s madness to go in there without that caution in our minds.*",
+      "vi": "Hawat gật đầu, thầm nghĩ: *Có lẽ ta đang làm được, đang khắc sâu vào tâm trí cậu ấy tầm quan trọng của hành tinh này như một kẻ thù. Thật điên rồ nếu bước chân vào đó mà không mang sự cảnh giác ấy trong đầu.*"
+    },
+    {
+      "id": "c012_p0035",
+      "en": "Paul looked up at the skylight, aware that it had begun to rain. He saw the spreading wetness on the gray meta-glass. “Water,” he said.",
+      "vi": "Paul ngẩng nhìn tấm kính trần, nhận ra trời đã bắt đầu mưa. Cậu thấy lớp nước đang lan rộng trên lớp kính hợp kim màu xám. “Nước,” cậu lẩm bẩm."
+    },
+    {
+      "id": "c012_p0036",
+      "en": "“You’ll learn a great concern for water,” Hawat said. “As the Duke’s son you’ll never want for it, but you’ll see the pressures of thirst all around you.”",
+      "vi": "“Cậu sẽ học cách vô cùng trân trọng nước,” Hawat nói. “Là con trai của Công tước, cậu sẽ không bao giờ phải thiếu thốn nó, nhưng cậu sẽ thấy áp lực của cơn khát bao trùm khắp xung quanh mình.”"
+    },
+    {
+      "id": "c012_p0037",
+      "en": "Paul wet his lips with his tongue, thinking back to the day a week ago and the ordeal with the Reverend Mother. She, too, had said something about water starvation.",
+      "vi": "Paul dùng lưỡi liếm đôi môi khô, nhớ lại ngày hôm đó của một tuần trước và cuộc khảo hạch với Thánh Mẫu. Bà ấy cũng đã nói điều gì đó về sự thiếu hụt nước."
+    },
+    {
+      "id": "c012_p0038",
+      "en": "“You’ll learn about the funeral plains,” she’d said, “about the wilderness that is empty, the wasteland where nothing lives except the spice and the sandworms. You’ll stain your eyepits to reduce the sun glare. Shelter will mean a hollow out of the wind and hidden from view. You’ll ride upon your own two feet without ’thopter or groundcar or mount.”",
+      "vi": "“Cậu sẽ học về những đồng bằng tang tóc,” bà từng nói, “về vùng hoang mạc cô độc, vùng đất hoang vu chẳng có gì sinh sống ngoài hương liệu và những con giun cát. Cậu sẽ nhuộm đen vùng hốc mắt để giảm bớt ánh chói chang của mặt trời. Nơi trú ẩn sẽ là một hốc đá tránh gió và khuất tầm mắt. Cậu sẽ phải tự bước đi trên đôi chân của mình mà không có phi cơ chuồn chuồn, xe địa hình hay thú cưỡi.”"
+    },
+    {
+      "id": "c012_p0039",
+      "en": "And Paul had been caught more by her tone—singsong and wavering—than by her words.",
+      "vi": "Và Paul bị cuốn hút bởi giọng điệu của bà — đều đều như hát và luyến láy — nhiều hơn là bởi những lời bà nói."
+    },
+    {
+      "id": "c012_p0040",
+      "en": "“When you live upon Arrakis,” she had said, “khala, the land is empty. The moons will be your friends, the sun your enemy.”",
+      "vi": "“Khi cậu sống trên Arrakis,” bà từng nói, “khala, vùng đất đó trống rỗng. Những mặt trăng sẽ là bạn của cậu, mặt trời sẽ là kẻ thù.”"
+    },
+    {
+      "id": "c012_p0041",
+      "en": "Paul had sensed his mother come up beside him away from her post guarding the door. She had looked at the Reverend Mother and asked: “Do you see no hope, Your Reverence?”",
+      "vi": "Paul cảm nhận được mẹ mình đã rời khỏi vị trí canh gác cửa để tiến lại gần cậu. Bà nhìn vị Thánh Mẫu và hỏi: “Ngài không thấy chút hy vọng nào sao, thưa Thánh Mẫu?”"
+    },
+    {
+      "id": "c012_p0042",
+      "en": "“Not for the father.” And the old woman had waved Jessica to silence, looked down at Paul. “Grave this on your memory, lad: A world is supported by four things….” She held up four big-knuckled fingers. “…the learning of the wise, the justice of the great, the prayers of the righteous and the valor of the brave. But all of these are as nothing….” She closed her fingers into a fist. “…without a ruler who knows the art of ruling. Make *that* the science of your tradition!”",
+      "vi": "“Không dành cho người cha.” Và bà lão phất tay ra hiệu cho Jessica im lặng, cúi xuống nhìn Paul. “Hãy khắc ghi điều này vào tâm trí, cậu nhóc: Một thế giới được duy trì bởi bốn yếu tố…” Bà giơ lên bốn ngón tay với những khớp xương lớn. “…sự uyên bác của người hiền, công lý của bậc vĩ nhân, lời cầu nguyện của kẻ chính trực và lòng can đảm của người dũng cảm. Nhưng tất cả những điều đó đều vô nghĩa…” Bà nắm các ngón tay lại thành một chiếc nắm đấm. “…nếu thiếu đi một vị quân vương am hiểu nghệ thuật trị quốc. Hãy biến *đó* thành khoa học trong truyền thống của cậu!”"
+    },
+    {
+      "id": "c012_p0043",
+      "en": "A week had passed since that day with the Reverend Mother. Her words were only now beginning to come into full register. Now, sitting in the training room with Thufir Hawat, Paul felt a sharp pang of fear. He looked across at the Mentat’s puzzled frown.",
+      "vi": "Một tuần đã trôi qua kể từ ngày hôm đó với vị Thánh Mẫu. Mãi đến tận bây giờ, những lời của bà mới bắt đầu ngấm sâu vào tâm trí cậu. Lúc này, khi đang ngồi trong phòng luyện tập cùng Thufir Hawat, Paul cảm thấy một nỗi sợ hãi nhói buốt. Cậu ngước nhìn vẻ cau mày khó hiểu của vị Mentat."
+    },
+    {
+      "id": "c012_p0044",
+      "en": "“Where were you woolgathering that time?” Hawat asked.",
+      "vi": "“Cậu đã thả hồn đi đâu trong lúc đó vậy?” Hawat hỏi."
+    },
+    {
+      "id": "c012_p0045",
+      "en": "“Did you meet the Reverend Mother?”",
+      "vi": "“Ngài có gặp Thánh Mẫu không?”"
+    },
+    {
+      "id": "c012_p0046",
+      "en": "“That Truthsayer witch from the Imperium?” Hawat’s eyes quickened with interest. “I met her.”",
+      "vi": "“Mụ phù thủy Người Phân Định Sự Thật đến từ Đế Quốc ấy á?” Đôi mắt Hawat ánh lên vẻ tò mò. “Ta có gặp.”"
+    },
+    {
+      "id": "c012_p0047",
+      "en": "“She….” Paul hesitated, found that he couldn’t tell Hawat about the ordeal. The inhibitions went deep.",
+      "vi": "“Bà ấy…” Paul ngập ngừng, nhận ra rằng mình không thể kể cho Hawat nghe về thử thách vừa qua. Sự cấm đoán đã bám rễ quá sâu."
+    },
+    {
+      "id": "c012_p0048",
+      "en": "“Yes? What did she?”",
+      "vi": "“Sao? Mụ ấy làm gì?”"
+    },
+    {
+      "id": "c012_p0049",
+      "en": "Paul took two deep breaths. “She said a thing.” He closed his eyes, calling up the words, and when he spoke his voice unconsciously took on some of the old woman’s tone: “‘You, Paul Atreides, descendant of kings, son of a Duke, you must learn to rule. It’s something none of your ancestors learned.’” Paul opened his eyes, said: “That made me angry and I said my father rules an entire planet. And she said, ‘He’s losing it.’ And I said my father was getting a richer planet. And she said, ‘He’ll lose that one, too.’ And I wanted to run and warn my father, but she said he’d already been warned—by you, by Mother, by many people.”",
+      "vi": "Paul hít sâu hai hơi. “Bà ấy nói một điều.” Cậu nhắm mắt lại, gợi nhớ lại từng lời, và khi cất tiếng, giọng cậu vô thức mang theo âm điệu của bà lão: *“Cậu, Paul Atreides, hậu duệ của những vị vua, con trai của một Công tước, cậu phải học cách cai trị. Đó là điều mà chưa tổ tiên nào của cậu học được.”* Paul mở mắt, nói tiếp: “Điều đó làm cháu tức giận và cháu bảo cha cháu cai trị cả một hành tinh. Và bà ấy nói, ‘Ông ấy sắp mất nó rồi.’ Và cháu bảo cha cháu sắp có một hành tinh giàu có hơn. Và bà ấy nói, ‘Ông ấy cũng sẽ mất hành tinh đó thôi.’ Và cháu muốn chạy đi cảnh báo cha mình, nhưng bà ấy nói cha đã được cảnh báo rồi — bởi ngài, bởi Mẹ, bởi rất nhiều người.”"
+    },
+    {
+      "id": "c012_p0050",
+      "en": "“True enough,” Hawat muttered.",
+      "vi": "“Đúng thế,” Hawat lẩm bẩm."
+    },
+    {
+      "id": "c012_p0051",
+      "en": "“Then why’re we going?” Paul demanded.",
+      "vi": "“Vậy tại sao chúng ta vẫn đi?” Paul gặng hỏi."
+    },
+    {
+      "id": "c012_p0052",
+      "en": "“Because the Emperor ordered it. And because there’s hope in spite of what that witch-spy said. What else spouted from this ancient fountain of wisdom?”",
+      "vi": "“Vì Hoàng đế đã ra lệnh. Và vì vẫn còn hy vọng bất chấp những gì mụ phù thủy kiêm gián điệu đó đã nói. Còn điều gì thốt ra từ dòng suối trí tuệ cổ xưa này nữa không?”"
+    },
+    {
+      "id": "c012_p0053",
+      "en": "Paul looked down at his right hand clenched into a fist beneath the table. Slowly, he willed the muscles to relax. *She put some kind of hold on me*, he thought. *How?*",
+      "vi": "Paul cúi nhìn bàn tay phải đang siết chặt thành nắm đấm bên dưới chiếc bàn. Từ từ, cậu dùng ý chí thả lỏng các cơ. *Bà ta đã bỏ bùa gì lên mình thế này*, cậu nghĩ. *Bằng cách nào?*"
+    },
+    {
+      "id": "c012_p0054",
+      "en": "“She asked me to tell her what it is to rule,” Paul said. “And I said that one commands. And she said I had some unlearning to do.”",
+      "vi": "“Bà ấy bảo cháu nói cho bà nghe thế nào là cai trị,” Paul nói. “Và cháu đáp rằng kẻ cai trị là kẻ ra lệnh. Rồi bà ấy bảo cháu vẫn còn nhiều điều phải học cách lãng quên.”"
+    },
+    {
+      "id": "c012_p0055",
+      "en": "*She hit a mark there right enough*, Hawat thought. He nodded for Paul to continue.",
+      "vi": "*Mụ ta đã đánh trúng hồng tâm ở điểm đó*, Hawat thầm nghĩ. Ông gật đầu ra hiệu cho Paul tiếp tục."
+    },
+    {
+      "id": "c012_p0056",
+      "en": "“She said a ruler must learn to persuade and not to compel. She said he must lay the best coffee hearth to attract the finest men.”",
+      "vi": "“Bà ấy nói một nhà cai trị phải học cách thuyết phục chứ không phải ép buộc. Bà ấy nói ngài ấy phải nhóm lên đống lửa pha cà phê tuyệt hảo nhất để thu hút những con người kiệt xuất nhất.”"
+    },
+    {
+      "id": "c012_p0057",
+      "en": "“How’d she figure your father attracted men like Duncan and Gurney?” Hawat asked.",
+      "vi": "“Mụ ta nghĩ thế nào về cách cha cậu thu hút những người như Duncan và Gurney?” Hawat hỏi."
+    },
+    {
+      "id": "c012_p0058",
+      "en": "Paul shrugged. “Then she said a good ruler has to learn his world’s language, that it’s different for every world. And I thought she meant they didn’t speak Galach on Arrakis, but she said that wasn’t it at all. She said she meant the language of the rocks and growing things, the language you don’t hear just with your ears. And I said that’s what Dr. Yueh calls the Mystery of Life.”",
+      "vi": "Paul nhún vai. “Rồi bà ấy nói một nhà cai trị giỏi phải học ngôn ngữ thế giới của mình, rằng mỗi thế giới lại có một ngôn ngữ khác nhau. Và cháu cứ tưởng ý bà ấy là trên Arrakis họ không nói tiếng Galach, nhưng bà ấy bảo không phải thế tẹo nào. Bà ấy nói ý bà là ngôn ngữ của đá sỏi và sinh vật đâm chồi nảy lộc, thứ ngôn ngữ mà cậu không thể chỉ nghe bằng đôi tai. Và cháu bảo đó là điều mà Tiến sĩ Yueh gọi là Bí ẩn của Sự Sống.”"
+    },
+    {
+      "id": "c012_p0059",
+      "en": "Hawat chuckled. “How’d that sit with her?”",
+      "vi": "Hawat khúc khích cười. “Mụ ta đón nhận điều đó thế nào?”"
+    },
+    {
+      "id": "c012_p0060",
+      "en": "“I think she got mad. She said the mystery of life isn’t a problem to solve, but a reality to experience. So I quoted the First Law of Mentat at her: ‘A process cannot be understood by stopping it. Understanding must move with the flow of the process, must join it and flow with it.’ That seemed to satisfy her.”",
+      "vi": "“Cháu nghĩ bà ấy nổi giận. Bà ấy nói bí ẩn của sự sống không phải là một vấn đề cần giải quyết, mà là một thực tại cần trải nghiệm. Thế là cháu liền trích dẫn Định luật thứ nhất của Mentat cho bà ấy nghe: ‘Một quá trình không thể được thấu hiểu bằng cách chặn đứng nó. Sự thấu hiểu phải chuyển động theo dòng chảy của quá trình, phải hòa nhập và chảy cùng với nó.’ Điều đó có vẻ đã làm bà ấy hài lòng.”"
+    },
+    {
+      "id": "c012_p0061",
+      "en": "*He seems to be getting over it*, Hawat thought, *but that old witch frightened him. Why did she do it?*",
+      "vi": "*Thằng bé có vẻ đã vượt qua chuyện đó*, Hawat thầm nghĩ, *nhưng mụ phù thủy già ấy đã làm nó sợ hãi. Tại sao mụ lại làm thế?*"
+    },
+    {
+      "id": "c012_p0062",
+      "en": "“Thufir,” Paul said, “will Arrakis be as bad as she said?”",
+      "vi": "“Thufir,” Paul nói, “Arrakis có tệ như những gì bà ta nói không?”"
+    },
+    {
+      "id": "c012_p0063",
+      "en": "“Nothing could be that bad,” Hawat said and forced a smile. “Take those Fremen, for example, the renegade people of the desert. By first-approximation analysis, I can tell you there’re many, many more of them than the Imperium suspects. People live there, lad: a great many people, and….” Hawat put a sinewy finger beside his eye. “…they hate Harkonnens with a bloody passion. You must not breathe a word of this, lad. I tell you only as your father’s helper.”",
+      "vi": "“Không có nơi nào tệ đến thế đâu,” Hawat nói và cố nặn ra một nụ cười. “Lấy những người Fremen làm ví dụ đi, những kẻ nổi loạn của vùng sa mạc ấy. Bằng phân tích xấp xỉ bậc nhất, ta có thể nói với cậu rằng số lượng của họ đông hơn rất nhiều, rất nhiều so với những gì Đế Quốc nghi ngờ. Con người sống ở đó, thưa cậu: rất nhiều người, và…” Hawat đặt một ngón tay gân guốc cạnh mắt mình. “…họ căm ghét bọn Harkonnen bằng một mối thù sục sôi xương máu. Cậu không được để lộ dù chỉ một lời về chuyện này, thưa cậu. Ta chỉ nói với cậu với tư cách là trợ lý của cha cậu thôi.”"
+    },
+    {
+      "id": "c012_p0064",
+      "en": "“My father has told me of Salusa Secundus,” Paul said. “Do you know, Thufir, it sounds much like Arrakis…perhaps not quite as bad, but much like it.”",
+      "vi": "“Cha tôi đã kể cho tôi nghe về Salusa Secundus,” Paul nói. “Ngài có biết không, Thufir, nơi đó nghe rất giống Arrakis… có lẽ không tệ bằng, nhưng rất giống.”"
+    },
+    {
+      "id": "c012_p0065",
+      "en": "“We do not really know of Salusa Secundus today,” Hawat said. “Only what it was like long ago…mostly. But what is known—you’re right on that score.”",
+      "vi": "“Ngày nay chúng ta thực sự không biết gì nhiều về Salusa Secundus,” Hawat nói. “Chỉ là những gì nó từng có từ rất lâu trước kia… hầu như là vậy. Nhưng những gì đã được biết đến—cậu đã đúng ở điểm đó.”"
+    },
+    {
+      "id": "c012_p0066",
+      "en": "“Will the Fremen help us?”",
+      "vi": "“Liệu người Fremen có giúp chúng ta không?”"
+    },
+    {
+      "id": "c012_p0067",
+      "en": "“It’s a possibility.” Hawat stood up. “I leave today for Arrakis. Meanwhile, you take care of yourself for an old man who’s fond of you, heh? Come around here like the good lad and sit facing the door. It’s not that I think there’s any danger in the castle; it’s just a habit I want you to form.”",
+      "vi": "“Đó là một khả năng.” Hawat đứng dậy. “Ta rời đi đến Arrakis ngày hôm nay. Trong lúc đó, hãy tự chăm sóc bản thân vì một ông lão quý mến cậu, được chứ? Hãy ghé qua đây như một đứa trẻ ngoan và ngồi quay mặt ra cửa. Không phải vì ta nghĩ có bất kỳ nguy hiểm nào trong lâu đài; đó chỉ là một thói quen ta muốn cậu hình thành.”"
+    },
+    {
+      "id": "c012_p0068",
+      "en": "Paul got to his feet, moved around the table. “You’re going today?”",
+      "vi": "Paul đứng dậy, bước vòng qua chiếc bàn. “Ngài đi ngày hôm nay ư?”"
+    },
+    {
+      "id": "c012_p0069",
+      "en": "“Today it is, and you’ll be following tomorrow. Next time we meet it’ll be on the soil of your new world.” He gripped Paul’s right arm at the bicep. “Keep your knife arm free, heh? And your shield at full charge.” He released the arm, patted Paul’s shoulder, whirled and strode quickly to the door.",
+      "vi": "“Chính là hôm nay, và cậu sẽ lên đường vào ngày mai. Lần tới chúng ta gặp nhau sẽ là trên mảnh đất của thế giới mới.” Ông nắm lấy bắp tay phải của Paul. “Hãy giữ cho cánh tay cầm dao của cậu được linh hoạt, được chứ? Và bật khiên năng lượng ở mức tối đa.” Ông buông cánh tay ra, vỗ nhẹ vào vai Paul, quay gắt người và bước nhanh ra cửa."
+    },
+    {
+      "id": "c012_p0070",
+      "en": "“Thufir!” Paul called.",
+      "vi": "“Thufir!” Paul gọi với theo."
+    },
+    {
+      "id": "c012_p0071",
+      "en": "Hawat turned, standing in the open doorway.",
+      "vi": "Hawat quay lại, đứng ngay ở ô cửa đang mở."
+    },
+    {
+      "id": "c012_p0072",
+      "en": "“Don’t sit with your back to any doors,” Paul said.",
+      "vi": "“Đừng ngồi quay lưng về phía bất kỳ cánh cửa nào,” Paul nói."
+    },
+    {
+      "id": "c012_p0073",
+      "en": "A grin spread across the seamed old face. “That I won’t, lad. Depend on it.” And he was gone, shutting the door softly behind.",
+      "vi": "Một nụ cười lan rộng trên khuôn mặt già nua nhăn nheo. “Ta sẽ không thế đâu, thưa cậu. Cứ tin ở ta.” Và ông đi mất, khép nhẹ cánh cửa phía sau."
+    },
+    {
+      "id": "c012_p0074",
+      "en": "Paul sat down where Hawat had been, straightened the papers. *One more day here*, he thought. He looked around the room. *We’re leaving.* The idea of departure was suddenly more real to him than it had ever been before. He recalled another thing the old woman had said about a world being the sum of many things—the people, the dirt, the growing things, the moons, the tides, the suns—the unknown sum called *nature*, a vague summation without any sense of the *now*. And he wondered: *What is the now?*",
+      "vi": "Paul ngồi xuống chỗ Hawat vừa ngồi, sửa lại ngay ngắn các tập tài liệu. *Thêm một ngày ở đây*, cậu nghĩ. Cậu nhìn xung quanh căn phòng. *Chúng ta sắp rời đi.* Ý nghĩ về cuộc khởi hành bỗng trở nên chân thực hơn đối với cậu gấp nhiều lần so với trước đây. Cậu nhớ lại một điều khác mà người đàn bà lớn tuổi đã nói về việc một thế giới là tổng hòa của rất nhiều thứ—con người, bụi đất, những mầm cây, các mặt trăng, các thủy triều, những mặt trời—tổng số chưa biết được gọi là *tự nhiên*, một tổng kết mơ hồ không có chút cảm thức nào về *hiện tại*. Và cậu tự hỏi: *Hiện tại là gì?*"
+    },
+    {
+      "id": "c012_p0075",
+      "en": "The door across from Paul banged open and an ugly lump of a man lurched through it preceded by a handful of weapons.",
+      "vi": "Cánh cửa đối diện chỗ Paul bỗng bật mở và một gã đàn ông thô kệch lững thững bước vào, đi trước hắn là một đống vũ khí."
+    },
+    {
+      "id": "c012_p0076",
+      "en": "“Well, Gurney Halleck,” Paul called, “are you the new weapons master?”",
+      "vi": "“Chà, Gurney Halleck,” Paul gọi lớn, “anh là bậc thầy vũ khí mới sao?”"
+    },
+    {
+      "id": "c012_p0077",
+      "en": "Halleck kicked the door shut with one heel. “You’d rather I came to play games, I know,” he said. He glanced around the room, noting that Hawat’s men already had been over it, checking, making it safe for a duke’s heir. The subtle code signs were all around.",
+      "vi": "Halleck dùng một gót chân đá đóng sầm cửa lại. “Tôi biết cậu thà muốn tôi đến để chơi trò chơi hơn,” hắn nói. Hắn liếc nhìn quanh căn phòng, nhận thấy những người của Hawat đã kiểm tra qua một lượt, rà soát và đảm bảo an toàn cho người thừa kế công tước. Những dấu hiệu mã hóa tinh vi xuất hiện khắp nơi."
+    },
+    {
+      "id": "c012_p0078",
+      "en": "Paul watched the rolling, ugly man set himself back in motion, veer toward the training table with the load of weapons, saw the nine-string baliset slung over Gurney’s shoulder with the multipick woven through the strings near the head of the fingerboard.",
+      "vi": "Paul nhìn gã đàn ông lực lưỡng với dáng đi lững thững lại bắt đầu di chuyển, hướng về phía chiếc bàn tập luyện cùng đống vũ khí trên tay, nhìn thấy cây đàn baliset chín dây vắt vẻo trên vai Gurney với chiếc lược gảy đa năng được giắt đan xen qua các dây đàn gần phần đầu cần đàn."
+    },
+    {
+      "id": "c012_p0079",
+      "en": "Halleck dropped the weapons on the exercise table, lined them up—the rapiers, the bodkins, the kindjals, the slow-pellet stunners, the shield belts. The inkvine scar along his jawline writhed as he turned, casting a smile across the room.",
+      "vi": "Halleck ném đống vũ khí lên bàn tập, xếp chúng thành hàng—những thanh kiếm rapier, dao nhọn găm, dao găm kindjal, súng gây tê đạn chậm, thắt lưng khiên. Vết sẹo dây leo mực dọc theo đường hàm của hắn co giật khi hắn quay người, ném một nụ cười khắp căn phòng."
+    },
+    {
+      "id": "c012_p0080",
+      "en": "“So you don’t even have a good morning for me, you young imp,” Halleck said. “And what barb did you sink in old Hawat? He passed me in the hall like a man running to his enemy’s funeral.”",
+      "vi": "“Thế mà cậu thậm chí chẳng có nổi một lời chào buổi sáng cho tôi, đồ quỷ sứ trẻ tuổi,” Halleck nói. “Và cậu đã phóng mũi lao sắc nhọn nào vào lão Hawat thế? Lão đi ngang qua tôi ở hành lãng hệt như một kẻ đang chạy đến đám tang kẻ thù vậy.”"
+    },
+    {
+      "id": "c012_p0081",
+      "en": "Paul grinned. Of all his father’s men, he liked Gurney Halleck best, knew the man’s moods and deviltry, his *humors*, and thought of him more as a friend than as a hired sword.",
+      "vi": "Paul cười toe to toe. Trong số những cận vệ của cha mình, cậu quý Gurney Halleck nhất, hiểu rõ tính khí và trò quỷ quái, những *nét tâm trạng* của hắn, và coi hắn như một người bạn nhiều hơn là một tay kiếm đánh thuê."
+    },
+    {
+      "id": "c012_p0082",
+      "en": "Halleck swung the baliset off his shoulder, began tuning it. “If y’ won’t talk, y’ won’t,” he said.",
+      "vi": "Halleck vung cây baliset khỏi vai, bắt đầu lên dây. “Nếu cậu đã không muốn nói thì thôi vậy,” hắn nói."
+    },
+    {
+      "id": "c012_p0083",
+      "en": "Paul stood, advanced across the room, calling out: “Well, Gurney, do we come prepared for music when it’s fighting time?”",
+      "vi": "Paul đứng dậy, bước tới giữa phòng, cất giọng gọi: “Nào, Gurney, chúng ta lại mang cả âm nhạc ra khi đến giờ chiến đấu đấy phỏng?”"
+    },
+    {
+      "id": "c012_p0084",
+      "en": "“So it’s sass for our elders today,” Halleck said. He tried a chord on the instrument, nodded.",
+      "vi": "“Hôm nay cậu dám hỗn hào với bề trên cơ đấy,” Halleck nói. Hắn thử một hợp âm trên nhạc cụ rồi gật đầu."
+    },
+    {
+      "id": "c012_p0085",
+      "en": "“Where’s Duncan Idaho?” Paul asked. “Isn’t he supposed to be teaching me weaponry?”",
+      "vi": "“Duncan Idaho đâu rồi?” Paul hỏi. “Chẳng phải anh ấy phải là người dạy tôi võ nghệ sao?”"
+    },
+    {
+      "id": "c012_p0086",
+      "en": "“Duncan’s gone to lead the second wave onto Arrakis,” Halleck said. “All you have left is poor Gurney who’s fresh out of fight and spoiling for music.” He struck another chord, listened to it, smiled. “And it was decided in council that you being such a poor fighter we’d best teach you the music trade so’s you won’t waste your life entire.”",
+      "vi": "“Duncan đã đi dẫn đầu đợt đổ bộ thứ hai lên Arrakis rồi,” Halleck nói. “Cậu chỉ còn lại mỗi lão Gurney tội nghiệp này vừa hết hứng đánh đấm và đang thèm thuồng âm nhạc thôi.” Hắn gảy thêm một hợp âm nữa, lắng nghe âm thanh của nó rồi mỉm cười. “Và hội đồng đã quyết định rằng vì cậu là một kẻ đánh kém cỏi, tốt nhất chúng ta nên dạy cậu nghề ca hát để cậu không phí hoài cả cuộc đời mình.”"
+    },
+    {
+      "id": "c012_p0087",
+      "en": "“Maybe you’d better sing me a lay then,” Paul said. “I want to be sure how *not* to do it.”",
+      "vi": "“Có lẽ ông nên hát cho tôi nghe một khúc ngâm thì hơn,” Paul nói. “Tôi muốn chắc chắn xem phải làm thế nào cho *đúng*.”"
+    },
+    {
+      "id": "c012_p0088",
+      "en": "“Ah-h-h, hah!” Gurney laughed, and he swung into “Galacian Girls,” his multipick a blur over the strings as he sang:",
+      "vi": "“À-h-h, hah!” Gurney cười lớn, rồi chuyển sang bài “Những cô gái Galacian”, chiếc lược gảy đa năng lướt nhanh như chớp trên các dây đàn khi hắn cất giọng:"
+    },
+    {
+      "id": "c012_p0089",
+      "en": "“Oh-h-h, the Galacian girls",
+      "vi": "“Ố-h-h, những cô gái Galacian"
+    },
+    {
+      "id": "c012_p0090",
+      "en": "Will do it for pearls,",
+      "vi": "Sẽ trao thân vì ngọc ngà châu báu,"
+    },
+    {
+      "id": "c012_p0091",
+      "en": "And the Arrakeen for water!",
+      "vi": "Còn thiếu nữ Arrakeen vì giọt nước!"
+    },
+    {
+      "id": "c012_p0092",
+      "en": "But if you desire dames",
+      "vi": "Nhưng nếu ngươi khao khát những đóa hồng"
+    },
+    {
+      "id": "c012_p0093",
+      "en": "Like consuming flames,",
+      "vi": "Nóng bỏng như ngọn lửa thiêu đốt,"
+    },
+    {
+      "id": "c012_p0094",
+      "en": "Try a Caladanin daughter!”",
+      "vi": "Hãy thử một nàng công chúa Caladan!”"
+    },
+    {
+      "id": "c012_p0095",
+      "en": "“Not bad for such a poor hand with the pick,” Paul said, “but if my mother heard you singing a bawdy like that in the castle, she’d have your ears on the outer wall for decoration.”",
+      "vi": "“Không tệ cho một kẻ gảy đàn kém tay,” Paul nói, “nhưng nếu mẹ tôi nghe thấy ông hát một bài tục tĩu thế này trong lâu đài, bà ấy sẽ treo đôi tai của ông lên tường thành ngoài làm vật trang trí đấy.”"
+    },
+    {
+      "id": "c012_p0096",
+      "en": "Gurney pulled at his left ear. “Poor decoration, too, they having been bruised so much listening at keyholes while a young lad I know practiced some strange ditties on his baliset.”",
+      "vi": "Gurney giật giật tai trái. “Cũng là một vật trang trí tồi thôi, vì chúng đã bị bầm dập quá nhiều khi áp tai vào lỗ khóa để nghe một cậu nhóc nào đó mà tôi biết tập tành mấy khúc điệu kỳ lạ trên cây baliset.”"
+    },
+    {
+      "id": "c012_p0097",
+      "en": "“So you’ve forgotten what it’s like to find sand in your bed,” Paul said. He pulled a shield belt from the table, buckled it fast around his waist. “Then, let’s fight!”",
+      "vi": "“Thế thì ông đã quên cảm giác tìm thấy cát trong giường của mình rồi,” Paul nói. Cậu với lấy chiếc thắt lưng khiên trên bàn, siết chặt quanh eo. “Vậy thì, chiến đấu thôi!”"
+    },
+    {
+      "id": "c012_p0098",
+      "en": "Halleck’s eyes went wide in mock surprise. “So! It was your wicked hand did that deed! Guard yourself today, young master—guard yourself.” He grabbed up a rapier, laced the air with it. “I’m a hellfiend out for revenge!”",
+      "vi": "Đôi mắt Halleck mở lớn vẻ ngạc nhiên giả vờ. “Thế à! Hóa ra cái tay ác độc của cậu đã làm chuyện đó! Hãy tự vệ cho kỹ vào ngày hôm nay, thiếu chủ—hãy tự vệ cho thật kỹ.” Hắn với lấy một thanh rapier, quất mạnh vào không trung. “Ta là một ác ma địa ngục đến để trả thù đây!”"
+    },
+    {
+      "id": "c012_p0099",
+      "en": "Paul lifted the companion rapier, bent it in his hands, stood in the *aguile*, one foot forward. He let his manner go solemn in a comic imitation of Dr. Yueh.",
+      "vi": "Paul nhấc thanh rapier đồng hành lên, uốn cong nó trong tay, đứng ở tư thế *aguile*, một chân bước lên trước. Cậu cố giữ vẻ mặt nghiêm nghị để bắt chước một cách hài hước phong thái của Bác sĩ Yueh."
+    },
+    {
+      "id": "c012_p0100",
+      "en": "“What a dolt my father sends me for weaponry,” Paul intoned. “This doltish Gurney Halleck has forgotten the first lesson for a fighting man armed and shielded.” Paul snapped the force button at his waist, felt the crinkled-skin tingling of the defensive field at his forehead and down his back, heard external sounds take on characteristic shield-filtered flatness. “In shield fighting, one moves fast on defense, slow on attack,” Paul said. “Attack has the sole purpose of tricking the opponent into a misstep, setting him up for the attack sinister. The shield turns the fast blow, admits the slow kindjal!” Paul snapped up the rapier, feinted fast and whipped it back for a slow thrust timed to enter a shield’s mindless defenses.",
+      "vi": "“Đúng là một kẻ ngốc nghếch mà cha tôi phái đến để dạy võ nghệ cho tôi,” Paul cất giọng trầm ngâm. “Tên ngốc Gurney Halleck này đã quên mất bài học đầu tiên dành cho một chiến binh mang vũ khí và khiên năng lượng.” Paul bấm mạnh nút kích hoạt nguồn ở eo, cảm nhận làn da râm ran tê dại của trường lực phòng thủ ở trán và dọc sống lưng, nghe thấy những âm thanh bên ngoài mang sự phẳng lặng đặc trưng bị lọc qua khiên. “Trong chiến đấu có khiên, người ta di chuyển nhanh khi phòng thủ, chậm khi tấn công,” Paul nói. “Đòn tấn công chỉ có duy nhất một mục đích là lừa đối thủ sẩy chân, tạo thế để ra đòn tấn công hiểm hóc. Khiên sẽ cản đòn đánh nhanh, nhưng lại cho phép nhát đâm chậm bằng dao kindjal xuyên qua!” Paul bỗng vung thốc thanh rapier, nhử đòn chớp nhoáng rồi quật ngược lại để thực hiện cú đâm chậm được tính toán chuẩn xác nhằm lọt qua lớp phòng thủ vô tri của khiên."
+    },
+    {
+      "id": "c012_p0101",
+      "en": "Halleck watched the action, turned at the last minute to let the blunted blade pass his chest. “Speed, excellent,” he said. “But you were wide open for an underhanded counter with a slip-tip.”",
+      "vi": "Halleck dõi theo động tác, xoay người vào phút chót để lưỡi kiếm cùn sượt qua ngực. “Tốc độ, tuyệt vời,” hắn nói. “Nhưng cậu đã hở sườn hoàn toàn trước một đòn phản công thấp tay bằng mũi kiếm lướt.”"
+    },
+    {
+      "id": "c012_p0102",
+      "en": "Paul stepped back, chagrined.",
+      "vi": "Paul bước lùi lại, đầy vẻ hối hận."
+    },
+    {
+      "id": "c012_p0103",
+      "en": "“I should whap your backside for such carelessness,” Halleck said. He lifted a naked kindjal from the table and held it up. “This in the hand of an enemy can let out your life’s blood! You’re an apt pupil, none better, but I’ve warned you that not even in play do you let a man inside your guard with death in his hand.”",
+      "vi": "“Tôi nên quất vào mông cậu vì sự cẩu thả đó,” Halleck nói. Hắn nhấc một con dao kindjal không vỏ từ trên bàn lên và giơ cao. “Thứ này mà nằm trong tay kẻ thù thì có thể rút cạn máu mạng của cậu đấy! Cậu là một học trò sáng dạ, không ai hơn được, nhưng ta đã cảnh báo cậu rồi, ngay cả khi chơi đùa cũng không được để ai lọt vào vòng bảo vệ của cậu khi trong tay kẻ đó mang theo cái chết.”"
+    },
+    {
+      "id": "c012_p0104",
+      "en": "“I guess I’m not in the mood for it today,” Paul said.",
+      "vi": "“Tôi đoán hôm nay mình không có tâm trạng cho việc đó,” Paul nói."
+    },
+    {
+      "id": "c012_p0105",
+      "en": "“Mood?” Halleck’s voice betrayed his outrage even through the shield’s filtering. “What has *mood* to do with it? You fight when the necessity arises—no matter the mood! Mood’s a thing for cattle or making love or playing the baliset. It’s not for fighting.”",
+      "vi": "“Tâm trạng ư?” Giọng Halleck bộc lộ sự phẫn nộ ngay cả qua lớp màng lọc của khiên. *“Tâm trạng* thì dính líu gì đến chuyện này chứ? Cậu chiến đấu khi tình thế bức thiết đòi hỏi—chẳng màng đến tâm trạng! Tâm trạng là thứ dành cho gia súc, để yêu đương, hay để gảy đàn baliset. Nó không dành cho việc chiến đấu.”"
+    },
+    {
+      "id": "c012_p0106",
+      "en": "“I’m sorry, Gurney.”",
+      "vi": "“Tôi xin lỗi, Gurney.”"
+    },
+    {
+      "id": "c012_p0107",
+      "en": "“You’re not sorry enough!”",
+      "vi": "“Cậu xin lỗi hãy còn chưa đủ đâu!”"
+    },
+    {
+      "id": "c012_p0108",
+      "en": "Halleck activated his own shield, crouched with kindjal outthrust in left hand, the rapier poised high in his right. “Now I say guard yourself for true!” He leaped high to one side, then forward, pressing a furious attack.",
+      "vi": "Halleck kích hoạt khiên của chính mình, khom người với con dao kindjal chĩa về phía trước ở tay trái, tay phải giơ cao thanh rapier sẵn sàng. “Bây giờ thì ta bảo cậu hãy tự vệ cho thật đàng hoàng đấy!” Hắn nhảy vọt sang một bên, rồi lao về phía trước, dồn dập tung ra một đợt tấn công cuồng nộ."
+    },
+    {
+      "id": "c012_p0109",
+      "en": "Paul fell back, parrying. He felt the field crackling as shield edges touched and repelled each other, sensed the electric tingling of the contact along his skin. *What’s gotten into Gurney?* he asked himself. *He’s not faking this!* Paul moved his left hand, dropped his bodkin into his palm from its wrist sheath.",
+      "vi": "Paul lùi lại, vừa đỡ đòn vừa chống trả. Cậu cảm thấy trường lực nổ lách tách khi các rìa khiên chạm và đẩy lùi nhau, cảm nhận được cảm giác châm chích như điện giật của sự tiếp xúc dọc theo da thịt. *Chuyện gì đã ám ảnh Gurney thế này?* cậu tự hỏi. *Hắn không hề nương tay đâu!* Paul cử động tay trái, rút nhanh con dao nhọn bodkin từ bao cổ tay rơi gọn vào lòng bàn tay."
+    },
+    {
+      "id": "c012_p0110",
+      "en": "“You see a need for an extra blade, eh?” Halleck grunted.",
+      "vi": "“Cậu thấy cần thêm một lưỡi dao nữa hả?” Halleck gầm gừ."
+    },
+    {
+      "id": "c012_p0111",
+      "en": "*Is this betrayal?* Paul wondered. *Surely not Gurney!*",
+      "vi": "*Đây là sự phản bội sao?* Paul tự hỏi. *Chắc chắn không thể là Gurney được!*"
+    },
+    {
+      "id": "c012_p0112",
+      "en": "Around the room they fought—thrust and parry, feint and counter-feint. The air within their shield bubbles grew stale from the demands on it that the slow interchange along barrier edges could not replenish. With each new shield contact, the smell of ozone grew stronger.",
+      "vi": "Họ giao chiến khắp căn phòng—đâm rồi đỡ, nhử đòn rồi phản đòn. Không khí bên trong những chiếc bóng bóng khiên của họ dần trở nên ngột ngạt bởi nhu cầu dưỡng khí quá lớn trong khi sự trao đổi chậm chạp dọc theo các rìa rào chắn không thể bù đắp nổi. Sau mỗi lần khiên chạm nhau, mùi ozone lại càng nồng nặc hơn."
+    },
+    {
+      "id": "c012_p0113",
+      "en": "Paul continued to back, but now he directed his retreat toward the exercise table. *If I can turn him beside the table, I’ll show him a trick*, Paul thought. *One more step, Gurney.*",
+      "vi": "Paul tiếp tục lùi bước, nhưng giờ đây cậu điều hướng nhịp lùi về phía chiếc bàn tập. *Nếu mình có thể ép hắn đứng cạnh chiếc bàn, mình sẽ cho hắn xem một chiêu*, Paul thầm nghĩ. *Thêm một bước nữa đi, Gurney.*"
+    },
+    {
+      "id": "c012_p0114",
+      "en": "Halleck took the step.",
+      "vi": "Halleck bước thêm một bước."
+    },
+    {
+      "id": "c012_p0115",
+      "en": "Paul directed a parry downward, turned, saw Halleck’s rapier catch against the table’s edge. Paul flung himself aside, thrust high with rapier and came in across Halleck’s neckline with the bodkin. He stopped the blade an inch from the jugular.",
+      "vi": "Paul hất cú đỡ xuống dưới, xoay người, thấy thanh rapier của Halleck vướng vào cạnh bàn. Paul lao người sang một bên, đâm thốc thanh rapier lên cao và vung con dao bodkin áp sát cổ Halleck. Cậu dừng lưỡi dao lại chỉ cách tĩnh mạch cảnh đúng một inch."
+    },
+    {
+      "id": "c012_p0116",
+      "en": "“Is this what you seek?” Paul whispered.",
+      "vi": "“Thứ này có phải là điều ngài tìm kiếm không?” Paul thì thầm."
+    },
+    {
+      "id": "c012_p0117",
+      "en": "“Look down, lad,” Gurney panted.",
+      "vi": "“Nhìn xuống đi, cậu nhóc,” Gurney thở hồng hộc."
+    },
+    {
+      "id": "c012_p0118",
+      "en": "Paul obeyed, saw Halleck’s kindjal thrust under the table’s edge, the tip almost touching Paul’s groin.",
+      "vi": "Paul vâng lời, nhìn thấy con dao kindjal của Halleck đang thọc dưới mép bàn, mũi dao suýt chạm vào vùng hạ bộ của cậu."
+    },
+    {
+      "id": "c012_p0119",
+      "en": "“We’d have joined each other in death,” Halleck said. “But I’ll admit you fought some better when pressed to it. You seemed to get the *mood.*” And he grinned wolfishly, the inkvine scar rippling along his jaw.",
+      "vi": "“Chúng ta suýt dắt tay nhau xuống âm phủ rồi đấy,” Halleck nói. “Nhưng ta phải thừa nhận là khi bị dồn ép, cậu chiến đấu khá hơn hẳn. Có vẻ như cậu đã bắt được *tâm trạng* rồi đấy.” Và hắn nhe răng cười nhăn nhở, vết sẹo hình dây nho mực co giật dọc theo quai hàm."
+    },
+    {
+      "id": "c012_p0120",
+      "en": "“The way you came at me,” Paul said. “Would you really have drawn my blood?”",
+      "vi": "“Cách ngài lao vào tôi ấy,” Paul nói. “Ngài thực sự định đổ máu tôi sao?”"
+    },
+    {
+      "id": "c012_p0121",
+      "en": "Halleck withdrew the kindjal, straightened. “If you’d fought one whit beneath your abilities, I’d have scratched you a good one, a scar you’d remember. I’ll not have my favorite pupil fall to the first Harkonnen tramp who happens along.”",
+      "vi": "Halleck rút con dao kindjal lại, đứng thẳng người. “Nếu cậu chiến đấu kém đi dù chỉ một chút so với khả năng thực sự của mình, ta đã để lại cho cậu một vết thương sâu, một vết sẹo để cậu nhớ đời. Ta không đời nào để học trò cưng của mình ngã gục dưới tay tên vô lại Harkonnen đầu tiên chạm mặt đâu.”"
+    },
+    {
+      "id": "c012_p0122",
+      "en": "Paul deactivated his shield, leaned on the table to catch his breath. “I deserved that, Gurney. But it would’ve angered my father if you’d hurt me. I’ll not have you punished for my failing.”",
+      "vi": "Paul tắt khiên năng lượng, tì tay lên bàn để lấy lại hơi thở. “Em đáng bị như vậy, Gurney. Nhưng cha em sẽ nổi giận nếu ngài làm em bị thương. Em không muốn ngài phải chịu phạt vì lỗi lầm của em.”"
+    },
+    {
+      "id": "c012_p0123",
+      "en": "“As to that,” Halleck said, “it was my failing, too. And you needn’t worry about a training scar or two. You’re lucky you have so few. As to your father—the Duke’d punish me only if I failed to make a first-class fighting man out of you. And I’d have been failing there if I hadn’t explained the fallacy in this *mood* thing you’ve suddenly developed.”",
+      "vi": "“Nói về chuyện đó,” Halleck đáp, “đó cũng là lỗi của ta. Và cậu chẳng cần phải lo lắng về một hay hai vết sẹo luyện tập đâu. Cậu thật may mắn khi có ít vết sẹo đến vậy. Còn về cha cậu—Công tước sẽ chỉ phạt ta nếu ta không thể nhào nặn cậu thành một chiến binh hạng nhất. Và ta sẽ thất bại trong việc đó nếu ta không chỉ ra cái sai trong cái *tâm trạng* mà cậu đột nhiên phát triển này.”"
+    },
+    {
+      "id": "c012_p0124",
+      "en": "Paul straightened, slipped his bodkin back into its wrist sheath.",
+      "vi": "Paul đứng thẳng người, đút con dao găm trở lại bao dắt ở cổ tay."
+    },
+    {
+      "id": "c012_p0125",
+      "en": "“It’s not exactly play we do here,” Halleck said.",
+      "vi": "“Những gì chúng ta làm ở đây không hẳn là trò đùa đâu,” Halleck nói."
+    },
+    {
+      "id": "c012_p0126",
+      "en": "Paul nodded. He felt a sense of wonder at the uncharacteristic seriousness in Halleck’s manner, the sobering intensity. He looked at the beet-colored inkvine scar on the man’s jaw, remembering the story of how it had been put there by Beast Rabban in a Harkonnen slave pit on Giedi Prime. And Paul felt a sudden shame that he had doubted Halleck even for an instant. It occurred to Paul, then, that the making of Halleck’s scar had been accompanied by pain—a pain as intense, perhaps, as that inflicted by a Reverend Mother. He thrust this thought aside; it chilled their world.",
+      "vi": "Paul gật đầu. Cậu cảm thấy kinh ngạc trước sự nghiêm túc khác thường trong thái độ của Halleck, một sự mãnh liệt đến tỉnh người. Cậu nhìn vết sẹo hình dây nho mực đỏ như củ dền trên quai hàm người đàn ông, nhớ lại câu chuyện vết sẹo đó đã hằn lên như thế nào bởi bàn tay của Quái thú Rabban trong một hố nô lệ của nhà Harkonnen trên Giedi Prime. Và Paul chợt cảm thấy hổ thẹn vì đã nghi ngờ Halleck dẫu chỉ trong một khoảnh khắc. Lúc đó, Paul chợt nhận ra rằng việc tạo ra vết sẹo của Halleck đã đi kèm với nỗi đau—một nỗi đau có lẽ cũng mãnh liệt chẳng kém gì nỗi đau do một Thánh Mẫu gây ra. Cậu xua ý nghĩ đó đi; nó làm lạnh ngắt thế giới của họ."
+    },
+    {
+      "id": "c012_p0127",
+      "en": "“I guess I did hope for some play today,” Paul said. “Things are so serious around here lately.”",
+      "vi": "“Em đoán là mình đã mong chờ chút giải trí ngày hôm nay,” Paul nói. “Dạo này mọi thứ quanh đây thật nghiêm trọng.”"
+    },
+    {
+      "id": "c012_p0128",
+      "en": "Halleck turned away to hide his emotions. Something burned in his eyes. There was pain in him—like a blister, all that was left of some lost yesterday that Time had pruned off him.",
+      "vi": "Halleck quay đi để giấu đi cảm xúc của mình. Có cái gì đó đang bùng cháy trong đôi mắt hắn. Trong lòng hắn có nỗi đau—như một vết phồng rộp, tất cả những gì còn sót lại từ một ngày hôm qua đã phai tàn mà Thời gian đã cắt bỏ khỏi cuộc đời hắn."
+    },
+    {
+      "id": "c012_p0129",
+      "en": "*How soon this child must assume his manhood*, Halleck thought. *How soon he must read that form within his mind, that contract of brutal caution, to enter the necessary fact on the necessary line: “Please list your next of kin.”*",
+      "vi": "*Đứa trẻ này phải gánh vác trọng trách nam nhi sớm làm sao*, Halleck nghĩ. *Cậu bé sẽ phải đọc cái biểu mẫu trong tâm trí mình sớm làm sao, cái khế ước về sự thận trọng tàn nhẫn ấy, để điền một sự thật tất yếu vào dòng tất yếu: “Xin vui lòng ghi tên họ hàng thân cận nhất của cậu.”*"
+    },
+    {
+      "id": "c012_p0130",
+      "en": "Halleck spoke without turning: “I sensed the play in you, lad, and I’d like nothing better than to join in it. But this no longer can be play. Tomorrow we go to Arrakis. Arrakis is real. The Harkonnens are real.”",
+      "vi": "Halleck cất lời mà không quay đầu lại: “Ta cảm nhận được sự vui đùa trong cậu, nhóc ạ, và không gì ta thích hơn là hùa theo nó. Nhưng điều này không còn có thể là trò đùa nữa. Ngày mai chúng ta sẽ đến Arrakis. Arrakis là thật. Nhà Harkonnen là thật.”"
+    },
+    {
+      "id": "c012_p0131",
+      "en": "Paul touched his forehead with his rapier blade held vertical.",
+      "vi": "Paul chạm lưỡi kiếm uyển chuyển lên trán trong một động tác chào giữ thẳng đứng."
+    },
+    {
+      "id": "c012_p0132",
+      "en": "Halleck turned, saw the salute and acknowledged it with a nod. He gestured to the practice dummy. “Now, we’ll work on your timing. Let me see you catch that thing sinister. I’ll control it from over here where I can have a full view of the action. And I warn you I’ll be trying new counters today. There’s a warning you’d not get from a real enemy.”",
+      "vi": "Halleck quay lại, nhìn thấy màn chào hỏi và gật đầu đáp lễ. Hắn ra hiệu về phía hình nhân luyện tập. “Bây giờ, chúng ta sẽ rèn giũa nhịp độ của cậu. Hãy cho ta thấy cậu tóm lấy mục tiêu bằng tay trái như thế nào đi. Ta sẽ điều khiển nó từ phía bên này, nơi ta có thể quan sát toàn bộ trận đấu. Và ta cảnh báo trước là hôm nay ta sẽ thử các thế đỡ mới đấy. Đó là lời cảnh báo mà cậu sẽ chẳng bao giờ nhận được từ một kẻ thù thực sự đâu.”"
+    },
+    {
+      "id": "c012_p0133",
+      "en": "Paul stretched up on his toes to relieve his muscles. He felt solemn with the sudden realization that his life had become filled with swift changes. He crossed to the dummy, slapped the switch on its chest with his rapier tip and felt the defensive field forcing his blade away.",
+      "vi": "Paul nhón chân để thả lỏng các cơ. Cậu cảm thấy trang nghiêm với nhận thức đột ngột rằng cuộc đời mình đã ngập tràn những đổi thay chớp nhoáng. Cậu bước về phía hình nhân, dùng mũi kiếm đập vào công tắc trên ngực nó và cảm thấy trường năng lượng phòng thủ đẩy lưỡi kiếm của mình văng ra."
+    },
+    {
+      "id": "c012_p0134",
+      "en": "“En garde!” Halleck called, and the dummy pressed the attack.",
+      "vi": "“En garde!” Halleck hô lớn, và hình nhân lập tức lao vào tấn công."
+    },
+    {
+      "id": "c012_p0135",
+      "en": "Paul activated his shield, parried and countered.",
+      "vi": "Paul kích hoạt khiên năng lượng, gạt đỡ và phản công."
+    },
+    {
+      "id": "c012_p0136",
+      "en": "Halleck watched as he manipulated the controls. His mind seemed to be in two parts: one alert to the needs of the training fight, and the other wandering in fly-buzz.",
+      "vi": "Halleck quan sát trong lúc điều khiển các nút bấm. Tâm trí hắn dường như chia làm hai nửa: một nửa cảnh giác với nhu cầu của trận đấu tập, nửa còn lại lơ lửng như tiếng vo ve của ruồi."
+    },
+    {
+      "id": "c012_p0137",
+      "en": "*I’m the well-trained fruit tree*, he thought. *Full of well-trained feelings and abilities and all of them grafted onto me—all bearing for someone else to pick.*",
+      "vi": "*Ta là cái cây ăn quả được chăm sóc kỹ lưỡng*, hắn nghĩ. *Đầy ắp những cảm xúc và kỹ năng được huấn luyện bài bản và tất cả đều được ghép vào người ta—tất cả đơm hoa kết trái để cho kẻ khác hái.*"
+    },
+    {
+      "id": "c012_p0138",
+      "en": "For some reason, he recalled his younger sister, her elfin face so clear in his mind. But she was dead now—in a pleasure house for Harkonnen troops. She had loved pansies…or was it daisies? He couldn’t remember. It bothered him that he couldn’t remember.",
+      "vi": "Vì lý do nào đó, hắn nhớ lại người em gái nhỏ của mình, gương mặt tinh nghịch của con bé hiện lên thật rõ ràng trong tâm trí hắn. Nhưng con bé giờ đã chết—trong một nhà nghỉ dưỡng của lính Harkonnen. Con bé từng rất thích hoa păng-xê… hay là hoa cúc dại nhỉ? Hắn không thể nhớ nổi. Việc không thể nhớ được điều đó khiến hắn bứt rứt."
+    },
+    {
+      "id": "c012_p0139",
+      "en": "Paul countered a slow swing of the dummy, brought up his left hand *entretisser*.",
+      "vi": "Paul gạt một cú vung chậm của hình nhân, vung bàn tay trái lên theo đòn *entretisser*."
+    },
+    {
+      "id": "c012_p0140",
+      "en": "*The clever little devil!* Halleck thought, intent now on Paul’s interweaving hand motions. *He’s been practicing and studying on his own. That’s not Duncan style, and it’s certainly nothing I’ve taught him.*",
+      "vi": "*Quỷ sứ thông minh thật!* Halleck nghĩ, lúc này đang tập trung vào các chuyển động đan xen của tay Paul. *Cậu ta đã tự luyện tập và nghiên cứu một mình. Đó không phải phong cách của Duncan, và chắc chắn đó không phải là những gì ta đã dạy cậu ta.*"
+    },
+    {
+      "id": "c012_p0141",
+      "en": "This thought only added to Halleck’s sadness. *I’m infected by mood*, he thought. And he began to wonder about Paul, if the boy ever listened fearfully to his pillow throbbing in the night.",
+      "vi": "Ý nghĩ này càng làm tăng thêm nỗi buồn của Halleck. *Ta đang bị lây nhiễm bởi tâm trạng rồi*, ông thầm nghĩ. Và ông bắt đầu tự hỏi về Paul, không biết cậu thiếu niên có bao giờ lắng nghe trong sợ hãi tiếng nhịp đập của chiếc gối trong đêm tối hay không."
+    },
+    {
+      "id": "c012_p0142",
+      "en": "“If wishes were fishes we’d all cast nets,” he murmured.",
+      "vi": "“Nếu ước mơ mà là cá thì tất cả chúng ta đã giăng lưới bắt rồi,” ông lầm bầm."
+    },
+    {
+      "id": "c012_p0143",
+      "en": "It was his mother’s expression and he always used it when he felt the blackness of tomorrow on him. Then he thought what an odd expression that was to be taking to a planet that had never known seas or fishes.",
+      "vi": "Đó là câu cửa miệng của mẹ ông và ông vẫn thường dùng nó mỗi khi cảm thấy bóng tối của ngày mai đè nặng lên mình. Rồi ông chợt nghĩ đó quả là một cách nói kỳ lạ khi đem đến một hành tinh chưa từng biết đến biển hay cá."
+    }
+  ]
+}

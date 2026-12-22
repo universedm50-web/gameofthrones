@@ -2,7 +2,11 @@
   "use strict";
 
   const KEYS = { SET: "got_reader_settings_v1", PROG: "got_reader_progress_v1" };
-  const DEF_SET = { mode: "interleaved", theme: "sepia", font: "Lora", fontSize: 18, lineHeight: 1.75, audioRate: 1.0, audioFollow: true, audioAutoNext: true };
+  const DEF_SET = { mode: "interleaved", theme: "sepia", font: "Lora", fontSize: 18, lineHeight: 1.75, audioRate: 1.0, audioFollow: true, audioAutoNext: true, tocPinned: false };
+  const SERIES_META = {
+    got: { id: "got", icon: "⚔️", badge: "⚔️ GoT", name: "Game of Thrones", author: "G. R. R. Martin" },
+    dune: { id: "dune", icon: "🏜️", badge: "🏜️ Dune", name: "Dune — Xứ Cát", author: "Frank Herbert" },
+  };
   const AUDIO_SPEEDS = [0.85, 1.0, 1.15, 1.25, 1.5, 1.75, 2.0];
   const FONTS = { Lora: '"Lora",Georgia,serif', Merriweather: '"Merriweather",Georgia,serif', Georgia: 'Georgia,"Times New Roman",serif' };
   const GALLERY_MAIN = [
@@ -22,10 +26,13 @@
 
   const el = {
     html: document.documentElement,
-    progressBar: $("readingProgressBar"), toolbarBookTitle: $("toolbarBookTitle"), toolbarChapter: $("toolbarChapterLabel"),
+    progressBar: $("readingProgressBar"), toolbarSeriesBadge: $("toolbarSeriesBadge"),
+    toolbarBookTitle: $("toolbarBookTitle"), toolbarChapter: $("toolbarChapterLabel"),
     tocDrawer: $("tocDrawer"), drawerBackdrop: $("drawerBackdrop"), drawerCoverImg: $("drawerCoverImg"),
-    drawerBookTitle: $("drawerBookTitle"), drawerAuthor: $("drawerAuthor"), bookSwitcher: $("bookSwitcher"), tocProgress: $("tocProgressText"),
-    tocFilter: $("tocFilterInput"), tocList: $("tocList"),
+    drawerBookTitle: $("drawerBookTitle"), drawerBookSubtitle: $("drawerBookSubtitle"), drawerAuthor: $("drawerAuthor"),
+    btnPinDrawer: $("btnPinDrawer"), seriesSwitcher: $("seriesSwitcher"), bookSwitcher: $("bookSwitcher"),
+    tocProgress: $("tocProgressText"), tocFilter: $("tocFilterInput"), btnJumpActiveToc: $("btnJumpActiveToc"),
+    tocSectionTabs: $("tocSectionTabs"), tocList: $("tocList"),
     searchBar: $("searchBar"), searchInput: $("chapterSearchInput"), searchInfo: $("searchMatchInfo"),
     settingsPanel: $("settingsPanel"), fontSizeSlider: $("fontSizeSlider"), fontSizeVal: $("fontSizeValue"),
     lhSlider: $("lineHeightSlider"), lhVal: $("lineHeightValue"),
@@ -47,11 +54,13 @@
   const state = {
     set: { ...DEF_SET },
     books: [],
+    series: "got",
     book: null,
     chapters: [],
     cache: new Map(),
     chId: null,
     tocText: "",
+    tocSection: "chapter",
     matches: [],
     matchIdx: -1,
     observer: null,
@@ -71,7 +80,13 @@
   const md = (s) => esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>");
   const readStore = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || "{}") }; } catch { return { ...d }; } };
   const writeStore = (k, v) => localStorage.setItem(k, JSON.stringify(v));
-  const fetchJson = async (url) => { try { const r = await fetch(url); return r.ok ? await r.json() : null; } catch { return null; } };
+  const fetchJson = async (url) => { try { const r = await fetch(url, { cache: "no-cache" }); return r.ok ? await r.json() : null; } catch { return null; } };
+  const getBookSeries = (b) => {
+    if (b?.series) return b.series;
+    const id = String(b?.id || "").toLowerCase();
+    const title = String(b?.title || "").toLowerCase();
+    return id.startsWith("dune") || title.includes("dune") ? "dune" : "got";
+  };
   const fmtTime = (sec) => {
     const s = Math.max(0, Math.floor(sec || 0));
     const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;
@@ -102,6 +117,9 @@
     if (el.btnAudioFollow) el.btnAudioFollow.classList.toggle("active", !!state.set.audioFollow);
     if (el.btnAudioAutoNext) el.btnAudioAutoNext.classList.toggle("active", !!state.set.audioAutoNext);
     if (el.audio) el.audio.playbackRate = state.set.audioRate || 1.0;
+    const pinned = !!state.set.tocPinned;
+    document.body.classList.toggle("toc-pinned", pinned);
+    if (el.btnPinDrawer) el.btnPinDrawer.classList.toggle("active", pinned);
   }
 
   function saveProgress(chId, pid) {
@@ -134,28 +152,79 @@
     return data;
   }
 
+  function renderSeriesSwitcher() {
+    if (!el.seriesSwitcher) return;
+    const counts = { got: 0, dune: 0 };
+    for (const b of state.books) {
+      const s = getBookSeries(b);
+      counts[s] = (counts[s] || 0) + 1;
+    }
+    el.seriesSwitcher.innerHTML = Object.values(SERIES_META).map((s) => {
+      const active = s.id === state.series;
+      return (
+        `<button class="series-card-btn${active ? " active" : ""}" data-series="${s.id}" role="tab" aria-selected="${active}">` +
+        `<span class="series-card-title">${s.icon} ${esc(s.name)}</span>` +
+        `<span class="series-card-sub">${counts[s.id] || 0} tập · ${esc(s.author)}</span></button>`
+      );
+    }).join("");
+  }
+
   function renderBookSwitcher() {
-    if (!el.bookSwitcher || state.books.length <= 1) return;
-    el.bookSwitcher.innerHTML = state.books.map((b) =>
-      `<button class="book-tab-btn${b.id === state.book?.id ? " active" : ""}" data-book="${b.id}" role="tab" aria-selected="${b.id === state.book?.id}">${esc(b.shortLabel)} · ${esc(b.title)}</button>`
-    ).join("");
+    if (!el.bookSwitcher) return;
+    const list = state.books.filter((b) => getBookSeries(b) === state.series);
+    el.bookSwitcher.innerHTML = list.map((b) => {
+      const active = b.id === state.book?.id;
+      const label = b.titleVi || b.title;
+      return (
+        `<button class="book-tab-btn${active ? " active" : ""}" data-book="${b.id}" role="tab" aria-selected="${active}" title="${esc(b.title)}">` +
+        `<span class="book-tab-num">${esc(b.shortLabel)}</span>` +
+        `<span class="book-tab-name">${esc(label)}</span></button>`
+      );
+    }).join("");
+  }
+
+  function selectSeries(seriesId) {
+    if (!SERIES_META[seriesId]) return;
+    state.series = seriesId;
+    renderSeriesSwitcher();
+    renderBookSwitcher();
+    if (getBookSeries(state.book) !== seriesId) {
+      const saved = readStore(KEYS.PROG, {});
+      const seriesBooks = state.books.filter((b) => getBookSeries(b) === seriesId);
+      const lastInSeries = saved.lastBookBySeries?.[seriesId];
+      const target = seriesBooks.find((b) => b.id === lastInSeries) || seriesBooks[0];
+      if (target) selectBook(target.id, true);
+    }
   }
 
   async function selectBook(bookId, openSaved = true) {
     const bk = state.books.find((b) => b.id === bookId) || state.books[0];
     if (!bk) return;
     state.book = bk;
+    state.series = getBookSeries(bk);
     state.chId = null;
+    state.tocText = "";
+    if (el.tocFilter) el.tocFilter.value = "";
     resetAudio();
     setAudioBarVisible(false);
 
-    if (el.toolbarBookTitle) el.toolbarBookTitle.textContent = bk.title;
+    const sMeta = SERIES_META[state.series] || SERIES_META.got;
+    el.html.dataset.series = state.series;
+    if (el.toolbarSeriesBadge) el.toolbarSeriesBadge.textContent = sMeta.badge;
+    if (el.toolbarBookTitle) el.toolbarBookTitle.textContent = `${bk.shortLabel} · ${bk.title}`;
     if (el.drawerBookTitle) el.drawerBookTitle.textContent = bk.title;
-    if (el.drawerAuthor) el.drawerAuthor.textContent = bk.author || "George R. R. Martin";
+    if (el.drawerBookSubtitle) el.drawerBookSubtitle.textContent = `${bk.shortLabel}: ${bk.titleVi || bk.title}`;
+    if (el.drawerAuthor) el.drawerAuthor.textContent = bk.author || sMeta.author;
     if (el.drawerCoverImg && bk.cover) el.drawerCoverImg.src = bk.cover;
     if (el.staticViLink) el.staticViLink.classList.toggle("hidden", !bk.hasStaticVi);
+    renderSeriesSwitcher();
     renderBookSwitcher();
     renderGallery();
+
+    const p = readStore(KEYS.PROG, {});
+    p.lastBookBySeries = p.lastBookBySeries || {};
+    p.lastBookBySeries[state.series] = bk.id;
+    writeStore(KEYS.PROG, p);
 
     const [toc, audioIdx] = await Promise.all([
       fetchJson(`${bk.dataDir}/toc.json`),
@@ -163,13 +232,16 @@
     ]);
     state.audioChapters = new Set(audioIdx?.chapters || []);
     state.chapters = toc?.chapters || [];
+    const mainCount = state.chapters.filter((c) => c.section_type === "chapter" && (c.paragraph_count || 0) > 0).length;
     el.tocProgress.textContent = state.chapters.length
-      ? `${bk.shortLabel} · ${state.chapters.length} mục song ngữ`
-      : `${bk.shortLabel} · Đang dịch...`;
+      ? `${mainCount} chương chính · ${state.chapters.length} mục`
+      : `Chưa dịch`;
+    state.tocSection = mainCount > 0 ? "chapter" : "all";
+    updateTocSectionTabs();
     renderToc();
 
     if (!state.chapters.length) {
-      el.content.innerHTML = `<div class="loading-state">${esc(bk.title)} đang được dịch, vui lòng quay lại sau ít phút...</div>`;
+      el.content.innerHTML = `<div class="loading-state">${esc(bk.title)} đang chờ dịch — vui lòng chọn tập khác hoặc quay lại sau.</div>`;
       return;
     }
 
@@ -182,7 +254,7 @@
   }
 
   async function initData() {
-    const books = await fetchJson("books.json");
+    const books = await fetchJson("books.json?v=23");
     state.books = Array.isArray(books) && books.length ? books : [{
       id: "book1", shortLabel: "Tập 1", title: "A Game of Thrones",
       dataDir: "../data/bilingual", audioDir: "audio/vi",
@@ -193,33 +265,106 @@
     await selectBook(startBook, true);
   }
 
+  function updateTocSectionTabs() {
+    if (!el.tocSectionTabs) return;
+    const chCount = state.chapters.filter((c) => c.section_type === "chapter" && (c.paragraph_count || 0) > 0).length;
+    const exCount = state.chapters.filter((c) => c.section_type !== "chapter").length;
+    el.tocSectionTabs.querySelectorAll(".toc-sec-btn").forEach((btn) => {
+      const sec = btn.dataset.sec;
+      const active = sec === state.tocSection;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-selected", String(active));
+      if (sec === "chapter") btn.textContent = `Chương chính (${chCount})`;
+      else if (sec === "extras") btn.textContent = `Mở đầu & Phụ lục (${exCount})`;
+      else btn.textContent = `Tất cả (${state.chapters.length})`;
+    });
+  }
+
+  function scrollActiveTocIntoView(smooth = false) {
+    if (!el.tocList) return;
+    const activeItem = el.tocList.querySelector(".toc-item.active");
+    if (activeItem) {
+      activeItem.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "center" });
+    }
+  }
+
   function renderToc() {
     const q = state.tocText.trim().toLowerCase();
-    const groups = {
-      front_matter: ["Phần mở đầu", []],
-      chapter: ["Các chương truyện chính", []],
-      appendix: ["Phụ lục & Gia phả", []],
-    };
-    for (const c of state.chapters) {
-      if (q && !`${c.chapter_id} ${c.title_en} ${c.title_vi || ""}`.toLowerCase().includes(q)) continue;
-      (groups[c.section_type] || groups.chapter)[1].push(c);
-    }
-
+    const sec = q ? "all" : state.tocSection;
     const html = [];
-    for (const [label, items] of Object.values(groups)) {
-      if (!items.length) continue;
-      html.push(`<div class="toc-group-label">${label}</div>`);
-      for (const c of items) {
-        const num = c.chapter_id.slice(8);
-        const hasAudio = state.audioChapters.has(c.chapter_id);
-        html.push(
-          `<button class="toc-item${c.chapter_id === state.chId ? " active" : ""}" data-ch="${c.chapter_id}">` +
-          `<div class="toc-item-main"><span class="toc-item-title">${esc(`${num}. ${c.title_vi || c.title_en}`)}</span>` +
-          `<span class="toc-item-sub">${esc(`${c.title_en} · ${c.paragraph_count} đoạn`)}</span></div>` +
-          `<span class="toc-badge${hasAudio ? " has-audio" : ""}">${hasAudio ? "🔊 Audio" : "Song ngữ"}</span></button>`
-        );
+    let chapterSeq = 0;
+
+    const renderRow = (c, badgeText) => {
+      const hasAudio = state.audioChapters.has(c.chapter_id);
+      const isActive = c.chapter_id === state.chId;
+      const viTitle = c.title_vi || c.title_en;
+      const showEn = c.title_en && c.title_en.toLowerCase() !== viTitle.toLowerCase();
+      const subParts = [];
+      if (showEn) subParts.push(c.title_en);
+      subParts.push(`${c.paragraph_count || 0} đoạn`);
+      return (
+        `<button class="toc-item${isActive ? " active" : ""}" data-ch="${c.chapter_id}">` +
+        `<span class="toc-num-pill">${esc(badgeText)}</span>` +
+        `<div class="toc-item-main"><span class="toc-item-title">${esc(viTitle)}</span>` +
+        `<span class="toc-item-sub">${esc(subParts.join(" · "))}</span></div>` +
+        `<span class="toc-badge${hasAudio ? " has-audio" : ""}">${hasAudio ? "🔊 Audio" : "Song ngữ"}</span></button>`
+      );
+    };
+
+    const matchQuery = (c) => !q || `${c.chapter_id} ${c.title_en} ${c.title_vi || ""}`.toLowerCase().includes(q);
+
+    if (sec === "chapter") {
+      for (const c of state.chapters) {
+        if (c.section_type !== "chapter") continue;
+        if ((c.paragraph_count || 0) === 0) {
+          html.push(`<div class="toc-part-divider">${esc(c.title_vi || c.title_en)}</div>`);
+          continue;
+        }
+        chapterSeq += 1;
+        if (!matchQuery(c)) continue;
+        html.push(renderRow(c, String(chapterSeq).padStart(2, "0")));
+      }
+    } else if (sec === "extras") {
+      const fm = state.chapters.filter((c) => c.section_type === "front_matter" && matchQuery(c));
+      const ap = state.chapters.filter((c) => c.section_type === "appendix" && matchQuery(c));
+      if (fm.length) {
+        html.push('<div class="toc-group-label">Phần mở đầu</div>');
+        fm.forEach((c, idx) => html.push(renderRow(c, `M${idx + 1}`)));
+      }
+      if (ap.length) {
+        html.push('<div class="toc-group-label">Phụ lục &amp; Tra cứu</div>');
+        ap.forEach((c, idx) => html.push(renderRow(c, `P${idx + 1}`)));
+      }
+    } else {
+      const groups = {
+        chapter: ["Các chương truyện chính", []],
+        front_matter: ["Phần mở đầu", []],
+        appendix: ["Phụ lục & Gia phả", []],
+      };
+      for (const c of state.chapters) {
+        if (c.section_type === "chapter" && (c.paragraph_count || 0) === 0) {
+          if (!q) groups.chapter[1].push({ _divider: true, ...c });
+          continue;
+        }
+        if (!matchQuery(c)) continue;
+        (groups[c.section_type] || groups.chapter)[1].push(c);
+      }
+      for (const [key, [label, items]] of Object.entries(groups)) {
+        if (!items.length) continue;
+        html.push(`<div class="toc-group-label">${label}</div>`);
+        let seq = 0;
+        for (const c of items) {
+          if (c._divider) {
+            html.push(`<div class="toc-part-divider">${esc(c.title_vi || c.title_en)}</div>`);
+            continue;
+          }
+          seq += 1;
+          const num = key === "chapter" ? String(seq).padStart(2, "0") : c.chapter_id.slice(8);
+          html.push(renderRow(c, num));
+        }
       }
     }
+
     el.tocList.innerHTML = html.length ? html.join("") : '<div class="loading-state">Không tìm thấy chương phù hợp.</div>';
   }
 
@@ -263,6 +408,7 @@
 
     if (next) loadChapter(next.chapter_id);
     renderToc();
+    if (document.body.classList.contains("toc-pinned")) requestAnimationFrame(() => scrollActiveTocIntoView(true));
     setupObserver();
 
     if (scrollPid) {
@@ -544,11 +690,29 @@
   }
 
   function bindEvents() {
-    const toggleDrawer = (o) => { el.tocDrawer.classList.toggle("open", o); el.drawerBackdrop.classList.toggle("hidden", !o); };
+    const toggleDrawer = (o) => {
+      if (document.body.classList.contains("toc-pinned") && !o) return;
+      el.tocDrawer.classList.toggle("open", o);
+      el.drawerBackdrop.classList.toggle("hidden", !o);
+      if (o) requestAnimationFrame(() => scrollActiveTocIntoView(false));
+    };
     const toggleGallery = (o) => { toggleDrawer(false); el.galleryModal.classList.toggle("hidden", !o); };
     const closeLightbox = () => el.lightbox.classList.add("hidden");
 
     $("btnOpenDrawer").onclick = () => toggleDrawer(true);
+    if (el.toolbarSeriesBadge) el.toolbarSeriesBadge.onclick = () => toggleDrawer(true);
+    if (el.btnPinDrawer) {
+      el.btnPinDrawer.onclick = () => {
+        state.set.tocPinned = !state.set.tocPinned;
+        applySettings();
+        writeStore(KEYS.SET, state.set);
+        if (state.set.tocPinned) {
+          el.tocDrawer.classList.remove("open");
+          el.drawerBackdrop.classList.add("hidden");
+          requestAnimationFrame(() => scrollActiveTocIntoView(false));
+        }
+      };
+    }
     $("btnCloseDrawer").onclick = el.drawerBackdrop.onclick = () => toggleDrawer(false);
     $("btnOpenGallery").onclick = $("btnDrawerGallery").onclick = () => toggleGallery(true);
     $("btnCloseGallery").onclick = $("galleryBackdrop").onclick = () => toggleGallery(false);
@@ -562,8 +726,43 @@
     };
     el.galleryMain.onclick = el.galleryCrests.onclick = onGalleryClick;
 
+    if (el.seriesSwitcher) {
+      el.seriesSwitcher.onclick = (e) => {
+        const btn = e.target.closest(".series-card-btn");
+        if (btn) selectSeries(btn.dataset.series);
+      };
+    }
+    if (el.bookSwitcher) {
+      el.bookSwitcher.onclick = (e) => {
+        const b = e.target.closest(".book-tab-btn");
+        if (b && b.dataset.book !== state.book?.id) selectBook(b.dataset.book, true);
+      };
+    }
+    if (el.tocSectionTabs) {
+      el.tocSectionTabs.onclick = (e) => {
+        const btn = e.target.closest(".toc-sec-btn");
+        if (!btn) return;
+        state.tocSection = btn.dataset.sec;
+        updateTocSectionTabs();
+        renderToc();
+        requestAnimationFrame(() => scrollActiveTocIntoView(false));
+      };
+    }
+    if (el.btnJumpActiveToc) {
+      el.btnJumpActiveToc.onclick = () => {
+        const cur = state.chapters.find((c) => c.chapter_id === state.chId);
+        if (cur && state.tocSection !== "all") {
+          const targetSec = cur.section_type === "chapter" ? "chapter" : "extras";
+          if (state.tocSection !== targetSec) {
+            state.tocSection = targetSec;
+            updateTocSectionTabs();
+            renderToc();
+          }
+        }
+        scrollActiveTocIntoView(true);
+      };
+    }
     el.tocList.onclick = (e) => { const item = e.target.closest(".toc-item"); if (item) { toggleDrawer(false); openChapter(item.dataset.ch); } };
-    if (el.bookSwitcher) el.bookSwitcher.onclick = (e) => { const b = e.target.closest(".book-tab-btn"); if (b && b.dataset.book !== state.book?.id) selectBook(b.dataset.book, true); };
     el.tocFilter.oninput = (e) => { state.tocText = e.target.value; renderToc(); };
 
     el.content.onclick = (e) => {

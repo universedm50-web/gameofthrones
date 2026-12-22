@@ -1,0 +1,784 @@
+{
+  "chapter_id": "chapter_038",
+  "source_file": "xhtml/chapter029.xhtml",
+  "title_en": "Chapter 29",
+  "title_vi": "Chương 29",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c038_p0001",
+      "en": "Family life of the Royal Creche is difficult for many people to understand, but I shall try to give you a capsule view of it. My father had only one real friend, I think. That was Count Hasimir Fenring, the genetic-eunuch and one of the deadliest fighters in the Imperium. The Count, a dapper and ugly little man, brought a new slave-concubine to my father one day and I was dispatched by my mother to spy on the proceedings. All of us spied on my father as a matter of self-protection. One of the slave-concubines permitted my father under the Bene Gesserit-Guild agreement could not, of course, bear a Royal Successor, but the intrigues were constant and oppressive in their similarity. We became adept, my mother and sisters and I, at avoiding subtle instruments of death. It may seem a dreadful thing to say, but I’m not at all sure my father was innocent in all these attempts. A Royal Family is not like other families. Here was a new slave-concubine, then, red-haired like my father, willowy and graceful. She had a dancer’s muscles, and her training obviously had included neuro-enticement. My father looked at her for a long time as she postured unclothed before him. Finally he said: “She is too beautiful. We will save her as a gift.” You have no idea how much consternation this restraint created in the Royal Creche. Subtlety and self-control were, after all, the most deadly threats to us all.",
+      "vi": "Đời sống gia đình trong Hoàng cung là điều khó mà thấu hiểu đối với nhiều người, nhưng tôi sẽ cố gắng phác họa lại cho các bạn một cái nhìn khái quát. Cha tôi, tôi nghĩ, chỉ có một người bạn thực sự. Đó là Bá tước Hasimir Fenring, một thái giám di truyền và là một trong những chiến binh đáng gờm nhất Đế Quốc. Bá tước, một gã đàn ông nhỏ thó, bảnh bao và xấu xí, một ngày nọ mang đến cho cha tôi một nô lệ kiêm thiếp mới, và tôi bị mẹ phái đi theo dõi sự việc. Tất cả chúng tôi đều theo dõi cha mình như một cách để tự bảo vệ. Tất nhiên, một trong những nô lệ kiêm thiếp được phép dâng lên cha tôi theo thỏa thuận giữa Bene Gesserit và Hiệp hội Không gian không thể sinh ra người kế vị Hoàng gia, nhưng những âm mưu thì luôn thường trực và ngột ngạt trong sự tương đồng của chúng. Mẹ, các chị em tôi và tôi đã trở nên lão luyện trong việc tránh né những công cụ giết người tinh vi. Có lẽ thật kinh khủng khi nói ra điều này, nhưng tôi không chắc cha tôi hoàn toàn vô tội trong tất cả những âm mưu đó. Một gia đình Hoàng gia không giống như những gia đình khác. Khi đó, một nô lệ kiêm thiếp mới xuất hiện, tóc đỏ giống cha tôi, dáng người mảnh khảnh và duyên dáng. Cô ta có những thớ cơ của một vũ công, và quá trình huấn luyện của cô ta rõ ràng đã bao gồm cả kỹ năng quyến rũ thần kinh. Cha tôi nhìn cô ta rất lâu khi cô ta đứng tạo dáng trong tình trạng không mảnh vải che thân trước mặt ngài. Cuối cùng, ngài nói: “Cô ta quá đẹp. Chúng ta sẽ giữ lại cô ta như một món quà.” Các bạn không thể hình dung được sự kiềm chế đó đã gây ra bao nhiêu kinh ngạc trong Hoàng cung. Suy cho cùng, sự tinh tế và tự chủ chính là những mối đe dọa chết người nhất đối với tất cả chúng ta."
+    },
+    {
+      "id": "c038_p0002",
+      "en": "—FROM “IN MY FATHER’S HOUSE”\nBY THE PRINCESS IRULAN",
+      "vi": "—TRÍCH TỪ “TRONG GIA ĐÌNH CHA TÔI”\nCỦA CÔNG CHÚA IRULAN"
+    },
+    {
+      "id": "c038_p0003",
+      "en": "Paul stood outside the stilltent in the late afternoon. The crevasse where he had pitched their camp lay in deep shadow. He stared out across the open sand at the distant cliff, wondering if he should waken his mother, who lay asleep in the tent.",
+      "vi": "Paul đứng bên ngoài chiếc lều lọc nước vào buổi chiều muộn. Khe núi nơi cậu dựng trại nằm trong bóng râm sâu thẳm. Cậu nhìn ra bãi cát trống trải về phía vách đá xa xăm, tự hỏi liệu có nên đánh thức mẹ mình, người đang nằm ngủ trong lều hay không."
+    },
+    {
+      "id": "c038_p0004",
+      "en": "Folds upon folds of dunes spread beyond their shelter. Away from the setting sun, the dunes exposed greased shadows so black they were like bits of night.",
+      "vi": "Những lớp cồn cát nối tiếp nhau trải dài bên ngoài nơi trú ẩn của họ. Xa khỏi ánh mặt trời đang lặn, các cồn cát phơi bày những bóng râm đặc quánh, đen kịt như những mảnh đêm."
+    },
+    {
+      "id": "c038_p0005",
+      "en": "And the flatness.",
+      "vi": "Và sự phẳng lặng."
+    },
+    {
+      "id": "c038_p0006",
+      "en": "His mind searched for something tall in that landscape. But there was no persuading tallness out of heat-addled air and that horizon—no bloom or gently shaken thing to mark the passage of a breeze…only dunes and that distant cliff beneath a sky of burnished silver-blue.",
+      "vi": "Tâm trí cậu tìm kiếm một thứ gì đó cao lớn trong cảnh quan ấy. Nhưng không thể tìm thấy bất kỳ sự cao lớn nào trong bầu không khí nóng bức và đường chân trời kia—không có một nhành hoa hay một vật gì rung rinh nhẹ nhàng để đánh dấu sự chuyển động của làn gió… chỉ có những cồn cát và vách đá xa xăm đó dưới bầu trời bạc xanh rực rỡ."
+    },
+    {
+      "id": "c038_p0007",
+      "en": "*What if there isn’t one of the abandoned testing stations across there?* he wondered. *What if there are no Fremen, either, and the plants we see are only an accident?*",
+      "vi": "*Nếu không có trạm thử nghiệm bỏ hoang nào ở phía bên kia thì sao?* cậu tự hỏi. *Nếu không có người Fremen nào cả, và những loài thực vật chúng ta thấy chỉ là sự tình cờ thì sao?*"
+    },
+    {
+      "id": "c038_p0008",
+      "en": "Within the tent, Jessica awakened, turned onto her back and peered sidelong out the transparent end at Paul. He stood with his back to her and something about his stance reminded her of his father. She sensed the well of grief rising within her and turned away.",
+      "vi": "Bên trong lều, Jessica tỉnh giấc, xoay người nằm ngửa và liếc nhìn qua phần cuối trong suốt của chiếc lều về phía Paul. Cậu đứng quay lưng lại với bà và dáng đứng của cậu gợi bà nhớ đến cha mình. Bà cảm nhận được nỗi đau buồn dâng trào trong lòng và quay mặt đi."
+    },
+    {
+      "id": "c038_p0009",
+      "en": "Presently she adjusted her stillsuit, refreshed herself with water from the tent’s catchpocket, and slipped out to stand and stretch the sleep from her muscles.",
+      "vi": "Một lát sau, bà chỉnh lại bộ đồ lọc nước, làm mới mình bằng nước từ túi chứa của lều, rồi lẻn ra ngoài để đứng dậy và xua tan cơn buồn ngủ khỏi các cơ bắp."
+    },
+    {
+      "id": "c038_p0010",
+      "en": "Paul spoke without turning: “I find myself enjoying the quiet here.”",
+      "vi": "Paul nói mà không quay đầu lại: “Con thấy mình đang tận hưởng sự tĩnh lặng ở nơi này.”"
+    },
+    {
+      "id": "c038_p0011",
+      "en": "*How the mind gears itself for its environment*, she thought. And she recalled a Bene Gesserit axiom: *“The mind can go either direction under stress—toward positive or toward negative: on or off. Think of it as a spectrum whose extremes are unconsciousness at the negative end and hyperconsciousness at the positive end. The way the mind will lean under stress is strongly influenced by training.”*",
+      "vi": "*Tâm trí con người tự điều chỉnh theo môi trường như thế nào*, bà nghĩ. Và bà nhớ lại một tiên đề của Bene Gesserit: *“Tâm trí có thể đi theo hai hướng dưới áp lực—hướng tích cực hoặc hướng tiêu cực: bật hoặc tắt. Hãy coi đó là một quang phổ mà các cực của nó là vô thức ở đầu tiêu cực và siêu ý thức ở đầu tích cực. Cách tâm trí nghiêng về phía nào dưới áp lực bị ảnh hưởng mạnh mẽ bởi sự huấn luyện.”*"
+    },
+    {
+      "id": "c038_p0012",
+      "en": "“It could be a good life here,” Paul said.",
+      "vi": "“Đây có thể là một cuộc sống tốt đẹp,” Paul nói."
+    },
+    {
+      "id": "c038_p0013",
+      "en": "She tried to see the desert through his eyes, seeking to encompass all the rigors this planet accepted as commonplace, wondering at the possible futures Paul had glimpsed. *One could be alone out here, she thought, without fear of someone behind you, without fear of the hunter.*",
+      "vi": "Bà cố gắng nhìn sa mạc qua đôi mắt của cậu, tìm cách bao quát tất cả những khắc nghiệt mà hành tinh này coi là chuyện thường tình, tự hỏi về những tương lai khả dĩ mà Paul đã thoáng thấy. *Người ta có thể ở một mình ngoài này, bà nghĩ, mà không sợ hãi ai đó ở phía sau, không sợ hãi kẻ săn đuổi.*"
+    },
+    {
+      "id": "c038_p0014",
+      "en": "She stepped past Paul, lifted her binoculars, adjusted the oil lenses and studied the escarpment across from them. Yes, saguaro in the arroyos and other spiny growth…and a matting of low grasses, yellow-green in the shadows.",
+      "vi": "Bà bước qua Paul, nâng ống nhòm lên, điều chỉnh thấu kính dầu và quan sát vách đá đối diện họ. Đúng rồi, những cây xương rồng saguaro trong các khe suối và những loài cây có gai khác… và một thảm cỏ thấp, màu vàng xanh trong bóng râm."
+    },
+    {
+      "id": "c038_p0015",
+      "en": "“I’ll strike camp,” Paul said.",
+      "vi": "“Con sẽ dỡ trại,” Paul nói."
+    },
+    {
+      "id": "c038_p0016",
+      "en": "Jessica nodded, walked to the fissure’s mouth where she could get a sweep of the desert, and swung her binoculars to the left. A salt pan glared white there with a blending of dirty tan at its edges—a field of white out here where white was death. But the pan said another thing: *water*. At some time water had flowed across that glaring white. She lowered her binoculars, adjusted her burnoose, listened for a moment to the sound of Paul’s movements.",
+      "vi": "Jessica gật đầu, đi đến miệng khe núi nơi bà có thể quan sát bao quát sa mạc, và xoay ống nhòm sang trái. Một lòng chảo muối trắng xóa hiện ra ở đó với những mảng màu nâu bẩn ở rìa—một cánh đồng trắng xóa ở nơi mà màu trắng đồng nghĩa với cái chết. Nhưng lòng chảo đó lại nói một điều khác: *nước*. Đã có lúc nước chảy qua cái màu trắng chói lòa đó. Bà hạ ống nhòm xuống, chỉnh lại khăn trùm đầu, lắng nghe một lúc những âm thanh từ các cử động của Paul."
+    },
+    {
+      "id": "c038_p0017",
+      "en": "The sun dipped lower. Shadows stretched across the salt pan. Lines of wild color spread over the sunset horizon. Color streamed into a toe of darkness testing the sand. Coal-colored shadows spread, and the thick collapse of night blotted the desert.",
+      "vi": "Mặt trời lặn thấp hơn. Những cái bóng trải dài trên lòng chảo muối. Những dải màu hoang dại lan tỏa trên đường chân trời lúc hoàng hôn. Màu sắc tuôn chảy vào một góc tối đang thăm dò bãi cát. Những cái bóng màu than lan rộng, và màn đêm dày đặc bao trùm lấy sa mạc."
+    },
+    {
+      "id": "c038_p0018",
+      "en": "Stars!",
+      "vi": "Những vì sao!"
+    },
+    {
+      "id": "c038_p0019",
+      "en": "She stared up at them, sensing Paul’s movements as he came up beside her. The desert night focused upward with a feeling of lift toward the stars. The weight of the day receded. There came a brief flurry of breeze across her face.",
+      "vi": "Bà ngước nhìn chúng, cảm nhận những cử động của Paul khi cậu tiến lại gần bên cạnh bà. Đêm sa mạc tập trung hướng lên trên với cảm giác vươn tới những vì sao. Sức nặng của ngày dài lùi xa. Một cơn gió thoảng qua khuôn mặt bà."
+    },
+    {
+      "id": "c038_p0020",
+      "en": "“The first moon will be up soon,” Paul said. “The pack’s ready. I’ve planted the thumper.”",
+      "vi": "“Mặt trăng đầu tiên sẽ sớm mọc thôi,” Paul nói. “Hành lý đã sẵn sàng. Con đã đặt máy đập cát rồi.”"
+    },
+    {
+      "id": "c038_p0021",
+      "en": "*We could be lost forever in this hellplace*, she thought. *And no one to know*.",
+      "vi": "*Chúng ta có thể lạc lối mãi mãi ở nơi địa ngục này*, bà nghĩ. *Và chẳng một ai hay biết*."
+    },
+    {
+      "id": "c038_p0022",
+      "en": "The night wind spread sand runnels that grated across her face, bringing the smell of cinnamon: a shower of odors in the dark.",
+      "vi": "Cơn gió đêm cuốn theo những dải cát lạo xạo trên khuôn mặt bà, mang theo mùi quế: một cơn mưa hương thơm trong bóng tối."
+    },
+    {
+      "id": "c038_p0023",
+      "en": "“Smell that,” Paul said.",
+      "vi": "“Mẹ ngửi thấy không,” Paul nói."
+    },
+    {
+      "id": "c038_p0024",
+      "en": "“I can smell it even through the filter,” she said. “Riches. But will it buy water?” She pointed across the basin. “There are no artificial lights across there.”",
+      "vi": "“Mẹ có thể ngửi thấy ngay cả qua bộ lọc,” bà đáp. “Sự giàu sang. Nhưng liệu nó có mua được nước không?” Bà chỉ tay về phía lòng chảo. “Bên kia chẳng có ánh đèn nhân tạo nào cả.”"
+    },
+    {
+      "id": "c038_p0025",
+      "en": "“Fremen would be hidden in a sietch behind those rocks,” he said.",
+      "vi": "“Người Fremen hẳn đang ẩn náu trong một sietch phía sau những tảng đá kia,” cậu nói."
+    },
+    {
+      "id": "c038_p0026",
+      "en": "A sill of silver pushed above the horizon to their right: the first moon. It lifted into view, the hand pattern plain on its face. Jessica studied the white-silver of sand exposed in the light.",
+      "vi": "Một vệt bạc nhô lên phía trên đường chân trời bên phải họ: mặt trăng đầu tiên. Nó dần hiện ra, hình dáng bàn tay in rõ trên bề mặt. Jessica quan sát sắc trắng bạc của cát dưới ánh trăng."
+    },
+    {
+      "id": "c038_p0027",
+      "en": "“I planted the thumper in the deepest part of the crevasse,” Paul said. “Whenever I light its candle it’ll give us about thirty minutes.”",
+      "vi": "“Con đã đặt máy đập cát ở phần sâu nhất của khe nứt,” Paul nói. “Bất cứ khi nào con thắp ngọn nến của nó, chúng ta sẽ có khoảng ba mươi phút.”"
+    },
+    {
+      "id": "c038_p0028",
+      "en": "“Thirty minutes?”",
+      "vi": "“Ba mươi phút?”"
+    },
+    {
+      "id": "c038_p0029",
+      "en": "“Before it starts calling…a…worm.”",
+      "vi": "“Trước khi nó bắt đầu gọi…một…con giun.”"
+    },
+    {
+      "id": "c038_p0030",
+      "en": "“Oh. I’m ready to go.”",
+      "vi": "“Ồ. Mẹ đã sẵn sàng rồi.”"
+    },
+    {
+      "id": "c038_p0031",
+      "en": "He slipped away from her side and she heard his progress back up their fissure.",
+      "vi": "Cậu rời khỏi bên cạnh bà và bà nghe thấy tiếng bước chân cậu di chuyển ngược lên khe nứt của họ."
+    },
+    {
+      "id": "c038_p0032",
+      "en": "*The night is a tunnel*, she thought, *a hole into tomorrow…if we’re to have a tomorrow*. She shook her head. *Why must I be so morbid? I was trained better than that!*",
+      "vi": "*Đêm là một đường hầm*, bà nghĩ, *một lỗ hổng dẫn tới ngày mai…nếu chúng ta còn có ngày mai*. Bà lắc đầu. *Tại sao mình lại bi quan đến thế? Mình đã được huấn luyện tốt hơn thế này mà!*"
+    },
+    {
+      "id": "c038_p0033",
+      "en": "Paul returned, took up the pack, led the way down to the first spreading dune where he stopped and listened as his mother came up behind him. He heard her soft progress and the cold single-grain dribbles of sound—the desert’s own code spelling out its measure of safety.",
+      "vi": "Paul quay lại, nhấc hành lý lên, dẫn đường xuống cồn cát trải dài đầu tiên, nơi cậu dừng lại và lắng nghe khi mẹ mình theo kịp phía sau. Cậu nghe thấy những bước chân nhẹ nhàng của bà và những âm thanh lạo xạo của từng hạt cát—mật mã của sa mạc đang tự đo lường sự an toàn của nó."
+    },
+    {
+      "id": "c038_p0034",
+      "en": "“We must walk without rhythm,” Paul said and he called up memory of men walking the sand…both prescient memory and real memory.",
+      "vi": "“Chúng ta phải bước đi không theo nhịp điệu,” Paul nói và cậu triệu hồi ký ức về những người bước đi trên cát…cả ký ức tiên tri lẫn ký ức thực tại."
+    },
+    {
+      "id": "c038_p0035",
+      "en": "“Watch how I do it,” he said. “This is how Fremen walk the sand.”",
+      "vi": "“Hãy nhìn con làm này,” cậu nói. “Đây là cách người Fremen bước đi trên cát.”"
+    },
+    {
+      "id": "c038_p0036",
+      "en": "He stepped out onto the windward face of the dune, following the curve of it, moved with a dragging pace.",
+      "vi": "Cậu bước ra mặt cồn cát đón gió, men theo đường cong của nó, di chuyển với những bước chân lê dài."
+    },
+    {
+      "id": "c038_p0037",
+      "en": "Jessica studied his progress for ten steps, followed, imitating him. She saw the sense of it: they must sound like the natural shifting of sand…like the wind. But muscles protested this unnatural, broken pattern: Step…drag…drag…step…step…wait…drag…step….",
+      "vi": "Jessica quan sát cách cậu di chuyển mười bước, rồi theo sau, bắt chước theo cậu. Bà hiểu ra ý nghĩa của nó: họ phải tạo ra âm thanh giống như sự dịch chuyển tự nhiên của cát…giống như gió. Nhưng các cơ bắp phản đối kiểu nhịp điệu không tự nhiên và đứt quãng này: Bước…lê…lê…bước…bước…đợi…lê…bước…."
+    },
+    {
+      "id": "c038_p0038",
+      "en": "Time stretched out around them. The rock face ahead seemed to grow no nearer. The one behind still towered high.",
+      "vi": "Thời gian kéo dài xung quanh họ. Vách đá phía trước dường như chẳng hề gần hơn. Vách đá phía sau vẫn sừng sững cao vút."
+    },
+    {
+      "id": "c038_p0039",
+      "en": "“Lump! Lump! Lump! Lump!”",
+      "vi": "“Thình! Thình! Thình! Thình!”"
+    },
+    {
+      "id": "c038_p0040",
+      "en": "It was a drumming from the cliff behind.",
+      "vi": "Đó là tiếng đập vang lên từ vách đá phía sau."
+    },
+    {
+      "id": "c038_p0041",
+      "en": "“The thumper,” Paul hissed.",
+      "vi": "“Máy đập cát,” Paul thì thầm."
+    },
+    {
+      "id": "c038_p0042",
+      "en": "Its pounding continued and they found difficulty avoiding the rhythm of it in their stride.",
+      "vi": "Tiếng đập vẫn tiếp tục và họ thấy khó lòng tránh việc bước đi theo nhịp điệu của nó."
+    },
+    {
+      "id": "c038_p0043",
+      "en": "“Lump…lump…lump…lump….”",
+      "vi": "“Thình…thình…thình…thình….”"
+    },
+    {
+      "id": "c038_p0044",
+      "en": "They moved in a moonlit bowl punctured by that hollowed thumping. Down and up through spilling dunes: step…drag…wait…step…. Across pea sand that rolled under their feet: drag…wait…step….",
+      "vi": "Họ di chuyển trong một lòng chảo dưới ánh trăng, nơi bị xé toạc bởi tiếng đập rỗng tuếch đó. Lên rồi xuống qua những đụn cát tràn: bước…kéo…chờ…bước…. Băng qua lớp cát hạt mịn lăn dưới chân: kéo…chờ…bước…."
+    },
+    {
+      "id": "c038_p0045",
+      "en": "And all the while their ears searched for a special hissing.",
+      "vi": "Và suốt thời gian đó, đôi tai họ luôn tìm kiếm một tiếng rít đặc biệt."
+    },
+    {
+      "id": "c038_p0046",
+      "en": "The sound, when it came, started so low that their own dragging passage masked it. But it grew…louder and louder…out of the west.",
+      "vi": "Âm thanh đó, khi xuất hiện, bắt đầu rất khẽ đến mức tiếng bước chân kéo lê của chính họ đã che lấp nó. Nhưng nó lớn dần…lớn dần…từ phía tây vọng lại."
+    },
+    {
+      "id": "c038_p0047",
+      "en": "“Lump…lump…lump…lump….” drummed the thumper.",
+      "vi": "“Thình…thình…thình…thình….” tiếng máy đập cát vang lên."
+    },
+    {
+      "id": "c038_p0048",
+      "en": "The hissing approach spread across the night behind them. They turned their heads as they walked, saw the mound of the coursing worm.",
+      "vi": "Tiếng rít đang đến gần lan tỏa khắp màn đêm phía sau họ. Họ quay đầu lại khi bước đi, nhìn thấy gò đất do con giun đang lao tới tạo ra."
+    },
+    {
+      "id": "c038_p0049",
+      "en": "“Keep moving,” Paul whispered. “Don’t look back.”",
+      "vi": "“Tiếp tục di chuyển,” Paul thì thầm. “Đừng nhìn lại.”"
+    },
+    {
+      "id": "c038_p0050",
+      "en": "A grating sound of fury exploded from the rock shadows they had left. It was a flailing avalanche of noise.",
+      "vi": "Một âm thanh nghiền nát đầy giận dữ bùng nổ từ những bóng đá mà họ vừa rời khỏi. Đó là một trận lở âm thanh dữ dội."
+    },
+    {
+      "id": "c038_p0051",
+      "en": "“Keep moving,” Paul repeating.",
+      "vi": "“Tiếp tục di chuyển,” Paul lặp lại."
+    },
+    {
+      "id": "c038_p0052",
+      "en": "He saw that they had reached an unmarked point where the two rock faces—the one ahead and the one behind—appeared equally remote.",
+      "vi": "Cậu nhận thấy họ đã đến một điểm không tên, nơi hai vách đá—vách phía trước và vách phía sau—trông có vẻ xa xôi ngang nhau."
+    },
+    {
+      "id": "c038_p0053",
+      "en": "And still behind them, that whipping, frenzied tearing of rocks dominated the night.",
+      "vi": "Và phía sau họ, âm thanh xé toạc đá tảng đầy cuồng loạn đó vẫn thống trị màn đêm."
+    },
+    {
+      "id": "c038_p0054",
+      "en": "They moved on and on and on…. Muscles reached a stage of mechanical aching that seemed to stretch out indefinitely, but Paul saw that the beckoning escarpment ahead of them had climbed higher.",
+      "vi": "Họ cứ đi mãi, đi mãi…. Các cơ bắp đã đạt đến trạng thái đau nhức cơ học tưởng chừng như kéo dài vô tận, nhưng Paul thấy vách đá đang vẫy gọi phía trước đã cao hơn."
+    },
+    {
+      "id": "c038_p0055",
+      "en": "Jessica moved in a void of concentration, aware that the pressure of her will alone kept her walking. Dryness ached in her mouth, but the sounds behind drove away all hope of stopping for a sip from her stillsuit’s catchpockets.",
+      "vi": "Jessica di chuyển trong một trạng thái tập trung trống rỗng, nhận thức được rằng chỉ có áp lực từ ý chí mới giữ cho bà tiếp tục bước đi. Cổ họng bà khô khốc đau đớn, nhưng những âm thanh phía sau đã xua tan mọi hy vọng dừng lại để nhấp một ngụm nước từ túi lọc của bộ đồ lọc nước."
+    },
+    {
+      "id": "c038_p0056",
+      "en": "“Lump…lump….”",
+      "vi": "“Thình…thình….”"
+    },
+    {
+      "id": "c038_p0057",
+      "en": "Renewed frenzy erupted from the distant cliff, drowning out the thumper.",
+      "vi": "Sự cuồng loạn mới lại bùng lên từ vách đá xa xăm, át cả tiếng máy đập cát."
+    },
+    {
+      "id": "c038_p0058",
+      "en": "Silence!",
+      "vi": "Im lặng!"
+    },
+    {
+      "id": "c038_p0059",
+      "en": "“Faster,” Paul whispered.",
+      "vi": "“Nhanh hơn,” Paul thì thầm."
+    },
+    {
+      "id": "c038_p0060",
+      "en": "She nodded, knowing he did not see the gesture, but needing the action to tell herself that it was necessary to demand even more from muscles that already were being taxed to their limits—the unnatural movement….",
+      "vi": "Bà gật đầu, biết rằng cậu không nhìn thấy cử chỉ đó, nhưng bà cần hành động này để tự nhủ rằng việc bắt ép các cơ bắp vốn đã bị vắt kiệt đến giới hạn phải làm việc nhiều hơn nữa là điều cần thiết—kiểu di chuyển phi tự nhiên đó…."
+    },
+    {
+      "id": "c038_p0061",
+      "en": "The rock face of safety ahead of them climbed into the stars, and Paul saw a plane of flat sand stretching out at the base. He stepped onto it, stumbled in his fatigue, righted himself with an involuntary outthrusting of a foot.",
+      "vi": "Vách đá an toàn phía trước vươn cao lên tận những vì sao, và Paul nhìn thấy một mặt cát phẳng trải dài dưới chân. Cậu bước lên đó, loạng choạng vì kiệt sức, rồi lấy lại thăng bằng bằng một cú bước chân vô thức."
+    },
+    {
+      "id": "c038_p0062",
+      "en": "Resonant booming shook the sand around them.",
+      "vi": "Tiếng ầm ầm vang dội làm rung chuyển lớp cát xung quanh họ."
+    },
+    {
+      "id": "c038_p0063",
+      "en": "Paul lurched sideways two steps.",
+      "vi": "Paul lảo đảo sang bên hai bước."
+    },
+    {
+      "id": "c038_p0064",
+      "en": "“Boom! Boom!”",
+      "vi": "“Ầm! Ầm!”"
+    },
+    {
+      "id": "c038_p0065",
+      "en": "“Drum sand!” Jessica hissed.",
+      "vi": "“Cát trống!” Jessica rít lên."
+    },
+    {
+      "id": "c038_p0066",
+      "en": "Paul recovered his balance. A sweeping glance took in the sand around them, the rock escarpment perhaps two hundred meters away.",
+      "vi": "Paul lấy lại thăng bằng. Một cái nhìn quét qua bao quát lớp cát xung quanh họ, vách đá dựng đứng cách đó chừng hai trăm mét."
+    },
+    {
+      "id": "c038_p0067",
+      "en": "Behind them, he heard a hissing—like the wind, like a riptide where there was no water.",
+      "vi": "Phía sau họ, cậu nghe thấy tiếng rít—giống như tiếng gió, giống như dòng nước xiết ở nơi chẳng hề có nước."
+    },
+    {
+      "id": "c038_p0068",
+      "en": "“Run!” Jessica screamed. “Paul, run!”",
+      "vi": "“Chạy đi!” Jessica hét lên. “Paul, chạy đi!”"
+    },
+    {
+      "id": "c038_p0069",
+      "en": "They ran.",
+      "vi": "Họ cắm đầu chạy."
+    },
+    {
+      "id": "c038_p0070",
+      "en": "Drum sound boomed beneath their feet. Then they were out of it and into pea gravel. For a time, the running was a relief to muscles that ached from unfamiliar, rhythmless use. Here was action that could be understood. Here was rhythm. But sand and gravel dragged at their feet. And the hissing approach of the worm was storm sound that grew around them.",
+      "vi": "Tiếng trống vang dội dưới chân họ. Rồi họ thoát ra khỏi vùng đó và tiến vào khu vực sỏi vụn. Trong chốc lát, việc chạy bộ mang lại sự nhẹ nhõm cho những cơ bắp đang đau nhức vì phải vận động theo cách không nhịp điệu và lạ lẫm. Đây là hành động mà họ có thể hiểu được. Đây là nhịp điệu. Nhưng cát và sỏi cứ níu lấy chân họ. Và tiếng rít của con giun đang tiến lại gần tựa như âm thanh của một cơn bão đang bao trùm lấy họ."
+    },
+    {
+      "id": "c038_p0071",
+      "en": "Jessica stumbled to her knees. All she could think of was the fatigue and the sound and the terror.",
+      "vi": "Jessica vấp ngã quỳ xuống. Tất cả những gì bà có thể nghĩ đến lúc này là sự mệt mỏi, âm thanh đó và nỗi kinh hoàng."
+    },
+    {
+      "id": "c038_p0072",
+      "en": "Paul dragged her up.",
+      "vi": "Paul kéo bà đứng dậy."
+    },
+    {
+      "id": "c038_p0073",
+      "en": "They ran on, hand in hand.",
+      "vi": "Họ tiếp tục chạy, tay nắm chặt tay."
+    },
+    {
+      "id": "c038_p0074",
+      "en": "A thin pole jutted from the sand ahead of them. They passed it, saw another.",
+      "vi": "Một chiếc cọc mảnh nhô lên từ lớp cát phía trước họ. Họ chạy qua nó, rồi lại thấy một chiếc nữa."
+    },
+    {
+      "id": "c038_p0075",
+      "en": "Jessica’s mind failed to register on the poles until they were past.",
+      "vi": "Tâm trí Jessica không kịp ghi nhận những chiếc cọc cho đến khi họ đã chạy qua."
+    },
+    {
+      "id": "c038_p0076",
+      "en": "There was another—wind-etched surface thrust up from a crack in rock.",
+      "vi": "Lại một chiếc nữa—bề mặt bị gió bào mòn nhô ra từ một khe nứt trên đá."
+    },
+    {
+      "id": "c038_p0077",
+      "en": "Another.",
+      "vi": "Thêm một chiếc nữa."
+    },
+    {
+      "id": "c038_p0078",
+      "en": "*Rock!*",
+      "vi": "*Đá!*"
+    },
+    {
+      "id": "c038_p0079",
+      "en": "She felt it through her feet, the shock of unresisting surface, gained new strength from the firmer footing.",
+      "vi": "Bà cảm nhận được điều đó qua lòng bàn chân, cú sốc của bề mặt rắn chắc không hề lún xuống, và bà có thêm sức mạnh mới từ chỗ đứng vững chãi hơn."
+    },
+    {
+      "id": "c038_p0080",
+      "en": "A deep crack stretched its vertical shadow upward into the cliff ahead of them. They sprinted for it, crowded into the narrow hole.",
+      "vi": "Một khe nứt sâu đổ bóng dọc lên vách đá phía trước họ. Họ lao nhanh về phía đó, chen chúc chui vào cái lỗ hẹp."
+    },
+    {
+      "id": "c038_p0081",
+      "en": "Behind them, the sound of the worm’s passage stopped.",
+      "vi": "Phía sau họ, âm thanh của con giun đang di chuyển đã ngừng lại."
+    },
+    {
+      "id": "c038_p0082",
+      "en": "Jessica and Paul turned, peered out onto the desert.",
+      "vi": "Jessica và Paul quay người, nhìn ra ngoài sa mạc."
+    },
+    {
+      "id": "c038_p0083",
+      "en": "Where the dunes began, perhaps fifty meters away at the foot of a rock beach, a silver-gray curve broached from the desert, sending rivers of sand and dust cascading all around. It lifted higher, resolved into a giant, questing mouth. It was a round, black hole with edges glistening in the moonlight.",
+      "vi": "Nơi những đụn cát bắt đầu, cách đó chừng năm mươi mét dưới chân một bãi đá, một đường cong màu xám bạc trồi lên từ sa mạc, cuốn theo những dòng cát bụi đổ ập xuống xung quanh. Nó nhô cao hơn, hiện rõ hình hài một cái miệng khổng lồ đang thăm dò. Đó là một hố đen tròn trịa với những rìa miệng lấp lánh dưới ánh trăng."
+    },
+    {
+      "id": "c038_p0084",
+      "en": "The mouth snaked toward the narrow crack where Paul and Jessica huddled. Cinnamon yelled in their nostrils. Moonlight flashed from crystal teeth.",
+      "vi": "Cái miệng trườn tới khe nứt hẹp nơi Paul và Jessica đang co rúm. Mùi quế xộc vào mũi họ. Ánh trăng lóe lên từ những chiếc răng pha lê."
+    },
+    {
+      "id": "c038_p0085",
+      "en": "Back and forth the great mouth wove.",
+      "vi": "Cái miệng khổng lồ vặn vẹo qua lại."
+    },
+    {
+      "id": "c038_p0086",
+      "en": "Paul stilled his breathing.",
+      "vi": "Paul nín thở."
+    },
+    {
+      "id": "c038_p0087",
+      "en": "Jessica crouched staring.",
+      "vi": "Jessica co người, trân trân nhìn."
+    },
+    {
+      "id": "c038_p0088",
+      "en": "It took intense concentration of her Bene Gesserit training to put down the primal terrors, subduing a race-memory fear that threatened to fill her mind.",
+      "vi": "Bà phải dồn hết sự tập trung từ quá trình huấn luyện Bene Gesserit để trấn áp nỗi kinh hoàng nguyên thủy, chế ngự nỗi sợ hãi từ ký ức chủng tộc đang đe dọa xâm chiếm tâm trí bà."
+    },
+    {
+      "id": "c038_p0089",
+      "en": "Paul felt a kind of elation. In some recent instant, he had crossed a time barrier into more unknown territory. He could sense the darkness ahead, nothing revealed to his inner eye. It was as though some step he had taken had plunged him into a well…or into the trough of a wave where the future was invisible. The landscape had undergone a profound shifting.",
+      "vi": "Paul cảm thấy một niềm hân hoan kỳ lạ. Trong một khoảnh khắc vừa qua, cậu đã vượt qua một rào cản thời gian để bước vào một vùng lãnh thổ xa lạ hơn. Cậu có thể cảm nhận được bóng tối phía trước, không có gì được hé lộ với con mắt nội tâm của cậu. Cứ như thể một bước đi nào đó đã đẩy cậu xuống một cái giếng… hoặc vào lòng một con sóng nơi tương lai trở nên vô hình. Cảnh quan đã trải qua một sự thay đổi sâu sắc."
+    },
+    {
+      "id": "c038_p0090",
+      "en": "Instead of frightening him, the sensation of time-darkness forced a hyper-acceleration of his other senses. He found himself registering every available aspect of the thing that lifted from the sand there seeking him. Its mouth was some eighty meters in diameter…crystal teeth with the curved shape of crysknives glinting around the rim…the bellows breath of cinnamon, subtle aldehydes…Acids….",
+      "vi": "Thay vì khiến cậu sợ hãi, cảm giác về bóng tối thời gian đã buộc các giác quan khác của cậu tăng tốc cực độ. Cậu thấy mình ghi nhận mọi khía cạnh có thể của thứ đang trồi lên từ cát để tìm kiếm mình. Cái miệng của nó có đường kính khoảng tám mươi mét… những chiếc răng pha lê với hình dáng cong vút như dao răng giun đang lấp lánh quanh rìa… hơi thở nồng nặc mùi quế, những aldehyde tinh tế… Axit…."
+    },
+    {
+      "id": "c038_p0091",
+      "en": "The worm blotted out the moonlight as it brushed the rocks above them. A shower of small stones and sand cascaded into the narrow hiding place.",
+      "vi": "Con giun che khuất ánh trăng khi nó lướt qua những tảng đá phía trên họ. Một trận mưa đá nhỏ và cát đổ ập xuống nơi ẩn náu hẹp."
+    },
+    {
+      "id": "c038_p0092",
+      "en": "Paul crowded his mother farther back.",
+      "vi": "Paul đẩy mẹ lùi sâu hơn vào trong."
+    },
+    {
+      "id": "c038_p0093",
+      "en": "Cinnamon!",
+      "vi": "Mùi quế!"
+    },
+    {
+      "id": "c038_p0094",
+      "en": "The smell of it flooded across him.",
+      "vi": "Mùi hương đó tràn ngập xung quanh cậu."
+    },
+    {
+      "id": "c038_p0095",
+      "en": "*What has the worm to do with the spice, melange?* he asked himself. And he remembered Liet-Kynes betraying a veiled reference to some association between worm and spice.",
+      "vi": "*Con giun có liên quan gì đến hương liệu, melange?* cậu tự hỏi. Và cậu nhớ lại Liet-Kynes đã từng vô tình ám chỉ về mối liên hệ nào đó giữa giun cát và hương liệu."
+    },
+    {
+      "id": "c038_p0096",
+      "en": "“Barrrroooom!”",
+      "vi": "“Barrrroooom!”"
+    },
+    {
+      "id": "c038_p0097",
+      "en": "It was like a peal of dry thunder coming from far off to their right.",
+      "vi": "Nó giống như một tiếng sấm khô khốc vang lên từ phía xa bên phải họ."
+    },
+    {
+      "id": "c038_p0098",
+      "en": "Again: “Barrrroooom!”",
+      "vi": "Lại một lần nữa: “Barrrroooom!”"
+    },
+    {
+      "id": "c038_p0099",
+      "en": "The worm drew back onto the sand, lay there momentarily, its crystal teeth weaving moonflashes.",
+      "vi": "Con giun rút lui trở lại trên cát, nằm đó trong chốc lát, những chiếc răng pha lê của nó đan xen những tia sáng trăng."
+    },
+    {
+      "id": "c038_p0100",
+      "en": "“Lump! Lump! Lump! Lump!”",
+      "vi": "“Lump! Lump! Lump! Lump!”"
+    },
+    {
+      "id": "c038_p0101",
+      "en": "*Another thumper!* Paul thought.",
+      "vi": "*Lại một chiếc máy đập cát nữa!* Paul thầm nghĩ."
+    },
+    {
+      "id": "c038_p0102",
+      "en": "Again it sounded off to their right.",
+      "vi": "Âm thanh lại vang lên phía bên phải họ."
+    },
+    {
+      "id": "c038_p0103",
+      "en": "A shudder passed through the worm. It drew farther away into the sand. Only a mounded upper curve remained like half a bell mouth, the curve of a tunnel rearing above the dunes.",
+      "vi": "Một cơn chấn động chạy dọc thân con giun. Nó lùi xa hơn vào trong cát. Chỉ còn lại một đường cong nhô cao như miệng chuông, tựa hồ một đường hầm đang trồi lên trên những cồn cát."
+    },
+    {
+      "id": "c038_p0104",
+      "en": "Sand rasped.",
+      "vi": "Cát rào rào chuyển động."
+    },
+    {
+      "id": "c038_p0105",
+      "en": "The creature sank farther, retreating, turning. It became a mound of cresting sand that curved away through a saddle in the dunes.",
+      "vi": "Sinh vật đó chìm sâu hơn, rút lui và xoay mình. Nó trở thành một gò cát nhấp nhô, uốn lượn xuyên qua một yên ngựa giữa những cồn cát rồi biến mất."
+    },
+    {
+      "id": "c038_p0106",
+      "en": "Paul stepped out of the crack, watched the sand wave recede across the waste toward the new thumper summons.",
+      "vi": "Paul bước ra khỏi khe nứt, dõi theo làn sóng cát đang rút dần qua vùng hoang mạc về phía nơi phát ra tiếng gọi của chiếc máy đập cát mới."
+    },
+    {
+      "id": "c038_p0107",
+      "en": "Jessica followed, listening: “Lump…lump…lump…lump…lump….”",
+      "vi": "Jessica đi theo sau, lắng nghe: “Lump…lump…lump…lump…lump….”"
+    },
+    {
+      "id": "c038_p0108",
+      "en": "Presently the sound stopped.",
+      "vi": "Chẳng bao lâu sau, âm thanh đó ngừng hẳn."
+    },
+    {
+      "id": "c038_p0109",
+      "en": "Paul found the tube into his stillsuit, sipped at the reclaimed water.",
+      "vi": "Paul tìm ống dẫn nước trong bộ đồ lọc nước (stillsuit) của mình, nhấp một ngụm nước đã được tái chế."
+    },
+    {
+      "id": "c038_p0110",
+      "en": "Jessica focused on his action, but her mind felt blank with fatigue and the aftermath of terror. “Has it gone for sure?” she whispered.",
+      "vi": "Jessica tập trung nhìn hành động của con trai, nhưng tâm trí bà cảm thấy trống rỗng vì kiệt sức và dư chấn của nỗi kinh hoàng. “Nó đã đi hẳn chưa?” bà thì thầm."
+    },
+    {
+      "id": "c038_p0111",
+      "en": "“Somebody called it,” Paul said. “Fremen.”",
+      "vi": "“Có ai đó đã gọi nó,” Paul nói. “Người Fremen.”"
+    },
+    {
+      "id": "c038_p0112",
+      "en": "She felt herself recovering. “It was so big!”",
+      "vi": "Bà cảm thấy mình dần bình tâm lại. “Nó lớn quá!”"
+    },
+    {
+      "id": "c038_p0113",
+      "en": "“Not as as big as the one that got our ’thopter.”",
+      "vi": "“Chưa lớn bằng con đã nuốt chửng phi cơ của chúng ta.”"
+    },
+    {
+      "id": "c038_p0114",
+      "en": "“Are you sure it was Fremen?”",
+      "vi": "“Con có chắc đó là người Fremen không?”"
+    },
+    {
+      "id": "c038_p0115",
+      "en": "“They used a thumper.”",
+      "vi": "“Họ đã dùng máy đập cát.”"
+    },
+    {
+      "id": "c038_p0116",
+      "en": "“Why would they help us?”",
+      "vi": "“Tại sao họ lại giúp chúng ta?”"
+    },
+    {
+      "id": "c038_p0117",
+      "en": "“Maybe they weren’t helping us. Maybe they were just calling a worm.”",
+      "vi": "“Có lẽ họ không giúp chúng ta. Có lẽ họ chỉ đang gọi một con giun.”"
+    },
+    {
+      "id": "c038_p0118",
+      "en": "“Why?”",
+      "vi": "“Tại sao?”"
+    },
+    {
+      "id": "c038_p0119",
+      "en": "An answer lay poised at the edge of his awareness, but refused to come. He had a vision in his mind of something to do with the telescoping barbed sticks in their packs—the “maker hooks.”",
+      "vi": "Một câu trả lời chực chờ nơi ngưỡng nhận thức của cậu, nhưng lại từ chối hiện ra. Trong tâm trí cậu hiện lên viễn cảnh về thứ gì đó liên quan đến những chiếc móc có ngạnh có thể thu gọn trong túi đồ của họ—những chiếc “móc Đấng Tạo Hóa” (maker hooks)."
+    },
+    {
+      "id": "c038_p0120",
+      "en": "“Why would they call a worm?” Jessica asked.",
+      "vi": "“Tại sao họ lại gọi một con giun?” Jessica hỏi."
+    },
+    {
+      "id": "c038_p0121",
+      "en": "A breath of fear touched his mind, and he forced himself to turn away from his mother, to look up the cliff. “We’d better find a way up there before daylight.” He pointed. “Those poles we passed—there are more of them.”",
+      "vi": "Một hơi thở sợ hãi chạm vào tâm trí cậu, và cậu buộc mình phải quay đi khỏi mẹ, nhìn lên vách đá. “Chúng ta nên tìm đường lên đó trước khi trời sáng.” Cậu chỉ tay. “Những cây cột chúng ta đã đi qua—còn nhiều cột nữa ở phía trên.”"
+    },
+    {
+      "id": "c038_p0122",
+      "en": "She looked, following the line of his hand, saw the poles—wind-scratched markers—made out the shadow of a narrow ledge that twisted into a crevasse high above them.",
+      "vi": "Bà nhìn theo hướng tay cậu, thấy những cây cột—những dấu hiệu bị gió bào mòn—và nhận ra bóng của một gờ đá hẹp uốn lượn vào một khe nứt cao phía trên họ."
+    },
+    {
+      "id": "c038_p0123",
+      "en": "“They mark a way up the cliff,” Paul said. He settled his shoulders into the pack, crossed to the foot of the ledge and began the climb upward.",
+      "vi": "“Chúng đánh dấu con đường lên vách đá,” Paul nói. Cậu xốc lại ba lô trên vai, bước tới chân gờ đá và bắt đầu leo lên."
+    },
+    {
+      "id": "c038_p0124",
+      "en": "Jessica waited a moment, resting, restoring her strength; then she followed.",
+      "vi": "Jessica đợi một lát, nghỉ ngơi để hồi phục sức lực; rồi bà đi theo."
+    },
+    {
+      "id": "c038_p0125",
+      "en": "Up they climbed, following the guide poles until the ledge dwindled to a narrow lip at the mouth of a dark crevasse.",
+      "vi": "Họ leo lên, men theo những cây cột chỉ dẫn cho đến khi gờ đá thu hẹp lại thành một rìa nhỏ nơi cửa một khe nứt tối tăm."
+    },
+    {
+      "id": "c038_p0126",
+      "en": "Paul tipped his head to peer into the shadowed place. He could feel the precarious hold his feet had on the slender ledge, but forced himself to slow caution. He saw only darkness within the crevasse. It stretched away upward, open to the stars at the top. His ears searched, found only sounds he could expect—a tiny spill of sand, an insect *brrr*, the patter of a small running creature. He tested the darkness in the crevasse with one foot, found rock beneath a gritting surface. Slowly, he inched around the corner, signaled for his mother to follow. He grasped a loose edge of her robe, helped her around.",
+      "vi": "Paul nghiêng đầu nhìn vào nơi bóng tối bao trùm. Cậu cảm nhận được chỗ đứng chông chênh của đôi chân trên gờ đá mảnh mai, nhưng buộc mình phải thận trọng di chuyển chậm rãi. Cậu chỉ thấy một màu đen kịt bên trong khe nứt. Nó trải dài lên trên, mở ra phía những vì sao ở đỉnh. Đôi tai cậu lắng nghe, chỉ tìm thấy những âm thanh quen thuộc—tiếng cát đổ nhỏ xíu, tiếng côn trùng kêu *brrr*, tiếng lạo xạo của một sinh vật nhỏ đang chạy. Cậu dùng một chân thử dò dẫm bóng tối trong khe nứt, cảm nhận được đá cứng dưới lớp bề mặt đầy sạn. Chậm rãi, cậu nhích người qua góc khuất, ra hiệu cho mẹ đi theo. Cậu nắm lấy mép áo choàng của bà, giúp bà vượt qua."
+    },
+    {
+      "id": "c038_p0127",
+      "en": "They looked upward at starlight framed by two rock lips. Paul saw his mother beside him as a cloudy gray movement. “If we could only risk a light,” he whispered.",
+      "vi": "Họ nhìn lên phía trên, nơi ánh sao bị khung lại bởi hai vách đá. Paul thấy mẹ bên cạnh mình như một bóng mờ màu xám. “Giá mà chúng ta có thể mạo hiểm dùng đèn,” cậu thì thầm."
+    },
+    {
+      "id": "c038_p0128",
+      "en": "“We have other senses than eyes,” she said.",
+      "vi": "“Chúng ta có những giác quan khác ngoài đôi mắt,” bà nói."
+    },
+    {
+      "id": "c038_p0129",
+      "en": "Paul slid a foot forward, shifted his weight, and probed with the other foot, met an obstruction. He lifted his foot, found a step, pulled himself up onto it. He reached back, felt his mother’s arm, tugged at her robe for her to follow.",
+      "vi": "Paul trượt một chân về phía trước, dồn trọng lượng cơ thể, rồi dò dẫm bằng chân kia, chạm phải một vật cản. Cậu nhấc chân lên, tìm thấy một bậc thang, rồi tự kéo mình lên. Cậu đưa tay ra sau, chạm vào cánh tay mẹ, kéo nhẹ áo choàng để bà đi theo."
+    },
+    {
+      "id": "c038_p0130",
+      "en": "Another step.",
+      "vi": "Thêm một bậc nữa."
+    },
+    {
+      "id": "c038_p0131",
+      "en": "“It goes on up to the top, I think,” he whispered.",
+      "vi": "“Con nghĩ nó dẫn thẳng lên đỉnh,” cậu thì thầm."
+    },
+    {
+      "id": "c038_p0132",
+      "en": "*Shallow and even steps*, Jessica thought. *Man-carved beyond a doubt*.",
+      "vi": "*Những bậc thang nông và đều đặn*, Jessica nghĩ. *Chắc chắn là do con người đẽo gọt*."
+    },
+    {
+      "id": "c038_p0133",
+      "en": "She followed the shadowy movement of Paul’s progress, feeling out the steps. Rock walls narrowed until her shoulders almost brushed them. The steps ended in a slitted defile about twenty meters long, its floor level, and this opened onto a shallow, moonlit basin.",
+      "vi": "Bà đi theo bóng hình của Paul, cảm nhận những bậc thang. Các bức tường đá thu hẹp lại cho đến khi vai bà gần như chạm vào chúng. Những bậc thang kết thúc tại một khe hẹp dài khoảng hai mươi mét, sàn bằng phẳng, và nơi này mở ra một lòng chảo nông ngập ánh trăng."
+    },
+    {
+      "id": "c038_p0134",
+      "en": "Paul stepped out into the rim of the basin, whispered: “What a beautiful place.”",
+      "vi": "Paul bước ra rìa lòng chảo, thì thầm: “Một nơi thật đẹp.”"
+    },
+    {
+      "id": "c038_p0135",
+      "en": "Jessica could only stare in silent agreement from her position a step behind him.",
+      "vi": "Jessica chỉ có thể lặng lẽ nhìn theo, đồng tình từ vị trí phía sau cậu một bước."
+    },
+    {
+      "id": "c038_p0136",
+      "en": "In spite of weariness, the irritation of recaths and nose plugs and the confinement of the stillsuit, in spite of fear and the aching desire for rest, this basin’s beauty filled her senses, forcing her to stop and admire it.",
+      "vi": "Bất chấp sự mệt mỏi, sự khó chịu của miếng lọc mũi và sự gò bó của bộ đồ lọc nước (stillsuit), bất chấp nỗi sợ hãi và khao khát được nghỉ ngơi, vẻ đẹp của lòng chảo này đã lấp đầy các giác quan của bà, buộc bà phải dừng lại để chiêm ngưỡng."
+    },
+    {
+      "id": "c038_p0137",
+      "en": "“Like a fairyland,” Paul whispered.",
+      "vi": "“Như một xứ sở thần tiên vậy,” Paul thì thầm."
+    },
+    {
+      "id": "c038_p0138",
+      "en": "Jessica nodded.",
+      "vi": "Jessica gật đầu."
+    },
+    {
+      "id": "c038_p0139",
+      "en": "Spreading away in front of her stretched desert growth—bushes, cacti, tiny clumps of leaves—all trembling in the moonlight. The ringwalls were dark to her left, moon-frosted on her right.",
+      "vi": "Trải dài trước mắt bà là những loài thực vật sa mạc—bụi cây, xương rồng, những khóm lá nhỏ bé—tất cả đều run rẩy dưới ánh trăng. Những bức tường bao quanh tối sẫm ở bên trái, và phủ đầy ánh trăng ở bên phải."
+    },
+    {
+      "id": "c038_p0140",
+      "en": "“This must be a Fremen place,” Paul said.",
+      "vi": "“Đây chắc chắn là một nơi của người Fremen,” Paul nói."
+    },
+    {
+      "id": "c038_p0141",
+      "en": "“There would have to be people for this many plants to survive,” she agreed. She uncapped the tube to her stillsuit’s catchpockets, sipped at it. Warm, faintly acrid wetness slipped down her throat. She marked how it refreshed her. The tube’s cap grated against flakes of sand as she replaced it.",
+      "vi": "“Phải có người ở đây thì chừng này cây cối mới sống nổi,” bà đồng tình. Bà mở nắp ống dẫn nước của bộ đồ lọc nước (stillsuit), nhấp một ngụm. Thứ chất lỏng ấm nóng, hơi chát trôi xuống cổ họng bà. Bà nhận thấy nó làm mình tỉnh táo hẳn. Bà vặn nắp ống lại, tiếng ma sát của nắp ống với những hạt cát nghe lạo xạo."
+    },
+    {
+      "id": "c038_p0142",
+      "en": "Movement caught Paul’s attention—to his right and down on the basin floor curving out beneath them. He stared down through smoke bushes and weeds into a wedged slab sand-surface of moonlight inhabited by an *up-hop, jump, pop-hop* of tiny motion.",
+      "vi": "Một chuyển động thu hút sự chú ý của Paul—ở phía bên phải và thấp hơn, trên lòng chảo đang uốn lượn bên dưới họ. Cậu nhìn xuống qua những bụi cây khói và cỏ dại, hướng về phía bề mặt cát phẳng lì dưới ánh trăng, nơi đang có những chuyển động nhỏ bé *nhảy lên, bật tung, rồi lại nhảy*."
+    },
+    {
+      "id": "c038_p0143",
+      "en": "“Mice!” he hissed.",
+      "vi": "“Chuột!” cậu rít lên."
+    },
+    {
+      "id": "c038_p0144",
+      "en": "*Pop-hop-hop!* they went, into shadows and out.",
+      "vi": "*Phụp-nhảy-nhảy!* chúng lao vào rồi lại lao ra khỏi những bóng tối."
+    },
+    {
+      "id": "c038_p0145",
+      "en": "Something fell soundlessly past their eyes into the mice. There came a thin screech, a flapping of wings, and a ghostly gray bird lifted away across the basin with a small, dark shadow in its talons.",
+      "vi": "Một thứ gì đó rơi xuống không tiếng động ngay trước mắt họ, lao vào bầy chuột. Một tiếng rít mỏng vang lên, tiếng vỗ cánh, và một con chim màu xám ma quái vút bay ngang qua lòng chảo, trong móng vuốt nó là một cái bóng nhỏ, tối màu."
+    },
+    {
+      "id": "c038_p0146",
+      "en": "*We needed that reminder*, Jessica thought.",
+      "vi": "*Chúng ta cần lời nhắc nhở đó*, Jessica nghĩ."
+    },
+    {
+      "id": "c038_p0147",
+      "en": "Paul continued to stare across the basin. He inhaled, sensed the softly cutting contralto smell of sage climbing the night. The predatory bird—he thought of it as the way of this desert. It had brought a stillness to the basin so unuttered that the blue-milk moonlight could almost be heard flowing across sentinel saguaro and spiked paintbush. There was a low humming of light here more basic in its harmony than any other music in his universe.",
+      "vi": "Paul tiếp tục nhìn chằm chằm qua lòng chảo. Cậu hít một hơi, cảm nhận mùi hương nồng nàn của cây xô thơm đang lan tỏa trong đêm. Con chim săn mồi—cậu nghĩ về nó như một phần tất yếu của sa mạc này. Nó mang đến một sự tĩnh lặng cho lòng chảo, tĩnh lặng đến mức ánh trăng màu sữa xanh dường như có thể nghe thấy tiếng chảy tràn trên những cây xương rồng khổng lồ và những bụi cây gai. Ở đây có một âm thanh rì rầm của ánh sáng, hài hòa và nguyên sơ hơn bất kỳ bản nhạc nào trong vũ trụ của cậu."
+    },
+    {
+      "id": "c038_p0148",
+      "en": "“We’d better find a place to pitch the tent,” he said. “Tomorrow we can try to find the Fremen who—”",
+      "vi": "“Chúng ta nên tìm chỗ dựng lều thôi,” cậu nói. “Ngày mai chúng ta có thể thử tìm những người Fremen mà—”"
+    },
+    {
+      "id": "c038_p0149",
+      "en": "“Most intruders here regret finding the Fremen!”",
+      "vi": "“Hầu hết những kẻ xâm nhập ở đây đều hối hận khi tìm thấy người Fremen!”"
+    },
+    {
+      "id": "c038_p0150",
+      "en": "It was a heavy masculine voice chopping across his words, shattering the moment. The voice came from above them and to their right.",
+      "vi": "Đó là một giọng nam trầm, cắt ngang lời cậu, phá vỡ khoảnh khắc tĩnh lặng. Giọng nói phát ra từ phía trên và bên phải họ."
+    },
+    {
+      "id": "c038_p0151",
+      "en": "“Please do not run, intruders,” the voice said as Paul made to withdraw into the defile. “If you run you’ll only waste your body’s water.”",
+      "vi": "“Đừng chạy, những kẻ xâm nhập,” giọng nói vang lên khi Paul định lùi vào khe núi. “Nếu chạy, các người chỉ làm phí phạm lượng nước trong cơ thể mình mà thôi.”"
+    },
+    {
+      "id": "c038_p0152",
+      "en": "*They want us for the water of our flesh!* Jessica thought. Her muscles overrode all fatigue, flowed into maximum readiness without external betrayal. She pinpointed the location of the voice, thinking: *Such stealth! I didn’t hear him*. And she realized that the owner of that voice had permitted himself only the small sounds, the natural sounds of the desert.",
+      "vi": "*Họ muốn chúng ta vì lượng nước trong cơ thể!* Jessica nghĩ. Các cơ bắp của bà vượt qua mọi mệt mỏi, chuyển sang trạng thái sẵn sàng cao độ mà không để lộ ra ngoài. Bà xác định vị trí của giọng nói, thầm nghĩ: *Thật lén lút! Mình đã không nghe thấy hắn*. Và bà nhận ra rằng chủ nhân của giọng nói đó chỉ cho phép mình tạo ra những âm thanh nhỏ, những âm thanh tự nhiên của sa mạc."
+    },
+    {
+      "id": "c038_p0153",
+      "en": "Another voice called from the basin’s rim to their left. “Make it quick, Stil. Get their water and let’s be on our way. We’ve little enough time before dawn.”",
+      "vi": "Một giọng nói khác vang lên từ vành lòng chảo bên trái họ. “Làm nhanh lên, Stil. Lấy nước của chúng rồi đi thôi. Chúng ta chẳng còn nhiều thời gian trước khi bình minh lên đâu.”"
+    },
+    {
+      "id": "c038_p0154",
+      "en": "Paul, less conditioned to emergency response than his mother, felt chagrin that he had stiffened and tried to withdraw, that he had clouded his abilities by a momentary panic. He forced himself now to obey her teachings: relax, then fall into the semblance of relaxation, then into the arrested whipsnap of muscles that can slash in any direction.",
+      "vi": "Paul, người ít được tôi luyện cho các tình huống khẩn cấp hơn mẹ mình, cảm thấy xấu hổ vì đã cứng đờ người và định lùi lại, vì cậu đã làm lu mờ khả năng của mình bởi một cơn hoảng loạn nhất thời. Giờ đây, cậu ép mình phải tuân theo những bài học của mẹ: thả lỏng, rồi giả vờ như đang thả lỏng, rồi chuyển sang trạng thái cơ bắp căng như dây cung, sẵn sàng vung ra bất cứ hướng nào."
+    },
+    {
+      "id": "c038_p0155",
+      "en": "Still, he felt the edge of fear within him and knew its source. This was blind time, no future he had seen…and they were caught between wild Fremen whose only interest was the water carried in the flesh of two unshielded bodies.",
+      "vi": "Dẫu vậy, cậu vẫn cảm nhận được nỗi sợ đang len lỏi và biết rõ nguồn cơn của nó. Đây là khoảng thời gian mù mịt, không có tương lai nào mà cậu từng thấy… và họ đang bị mắc kẹt giữa những người Fremen hoang dã, những kẻ chỉ quan tâm đến lượng nước trong cơ thể của hai kẻ không mang khiên năng lượng."
+    }
+  ]
+}

@@ -1,0 +1,804 @@
+{
+  "chapter_id": "chapter_013",
+  "source_file": "xhtml/12_Chapter_2.xhtml",
+  "title_en": "Chapter 2",
+  "title_vi": "Chương 2",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c013_p0001",
+      "en": "I am the most ardent people-watcher who ever lived. I watch them inside me and outside. Past and present can mingle with odd impositions in me. And as the metamorphosis continues in my flesh wonderful things happen to my senses. It’s as though I sensed everything in close-up. I have extremely acute hearing and vision, plus a sense of smell extraordinarily discriminating. I can detect and identify pheromones at three parts per million. I know. I have tested it. You cannot hide very much from my senses. I think it would horrify you what I can detect by smell alone. Your pheromones tell me what you are doing or are prepared to do. And gesture and posture! I stared for half a day once at an old man sitting on a bench in Arrakeen. He was a fifth-generation descendant of Stilgar the Naib and did not even know it. I studied the angle of his neck, the skin flaps below his chin, the cracked lips and moistness about his nostrils, the pores behind his ears, the wisps of gray hair which crept from beneath the hood of his antique stillsuit. Not once did he detect that he was being watched. Hah! Stilgar would have known it in a second or two. But this old man was just waiting for someone who never came. He got up finally and tottered off. He was very stiff after all of that sitting. I knew I would never see him in the flesh again. He was that near death and his water was sure to be wasted. Well, that no longer mattered.",
+      "vi": "Ta là kẻ quan sát nhân loại nhiệt thành nhất từng tồn tại. Ta quan sát họ từ bên trong và cả bên ngoài. Quá khứ và hiện tại có thể hòa quyện vào nhau trong ta với những sự chồng lấn kỳ lạ. Và khi quá trình biến đổi tiếp diễn trong cơ thể ta, những điều tuyệt diệu xảy ra với các giác quan của ta. Cứ như thể ta cảm nhận được mọi thứ ở cự ly gần vậy. Ta có thính giác và thị giác cực kỳ nhạy bén, cùng với khứu giác vô cùng tinh tường. Ta có thể phát hiện và nhận diện các pheromone ở nồng độ ba phần triệu. Ta biết rõ. Ta đã kiểm chứng điều đó. Ngươi không thể che giấu được nhiều điều trước các giác quan của ta. Ta nghĩ ngươi sẽ kinh hãi nếu biết ta có thể phát hiện những gì chỉ qua mùi hương. Pheromone của ngươi cho ta biết ngươi đang làm gì hoặc chuẩn bị làm gì. Cả cử chỉ và dáng điệu nữa! Có lần ta đã nhìn chằm chằm suốt nửa ngày vào một ông lão ngồi trên băng ghế ở Arrakeen. Ông ta là hậu duệ đời thứ năm của Naib Stilgar mà chính ông ta còn chẳng hay biết. Ta nghiên cứu góc cổ của ông ta, những nếp da dưới cằm, đôi môi nứt nẻ và độ ẩm quanh lỗ mũi, các lỗ chân lông sau tai, những sợi tóc xám lưa thưa lấp ló dưới chiếc mũ trùm của bộ đồ lọc nước cổ lỗ sĩ. Ông ta không hề hay biết mình đang bị theo dõi. Hah! Stilgar hẳn đã nhận ra chỉ trong một hoặc hai giây. Nhưng ông lão này chỉ đang đợi một người chẳng bao giờ đến. Cuối cùng ông ta đứng dậy và lảo đảo bước đi. Ông ta rất cứng đờ sau khi ngồi lâu như vậy. Ta biết mình sẽ không bao giờ còn nhìn thấy ông ta bằng xương bằng thịt nữa. Ông ta đã cận kề cái chết và nước trong cơ thể ông ta chắc chắn sẽ bị lãng phí. Chà, điều đó chẳng còn quan trọng nữa."
+    },
+    {
+      "id": "c013_p0002",
+      "en": "—THE STOLEN JOURNALS",
+      "vi": "—NHỮNG NHẬT KÝ BỊ ĐÁNH CẮP"
+    },
+    {
+      "id": "c013_p0003",
+      "en": "Leto thought it the most interesting place in the universe, this place where he awaited the arrival of his current Duncan Idaho. By most human standards, it was a gigantic space, the core of an elaborate series of catacombs beneath his Citadel. Radiating chambers thirty meters high and twenty meters wide ran like spokes from the hub where he waited. His cart had been positioned at the center of the hub in a domed and circular chamber four hundred meters in diameter and one hundred meters high at its tallest point above him.",
+      "vi": "Leto nghĩ đây là nơi thú vị nhất trong vũ trụ, nơi hắn chờ đợi sự xuất hiện của Duncan Idaho hiện tại. Theo hầu hết các tiêu chuẩn của con người, đây là một không gian khổng lồ, lõi của một hệ thống hầm mộ phức tạp bên dưới Thành trì của hắn. Những căn phòng tỏa ra cao ba mươi mét và rộng hai mươi mét chạy như những nan hoa từ trung tâm nơi hắn đang chờ đợi. Cỗ xe của hắn đã được đặt ở chính giữa trung tâm trong một căn phòng hình tròn có mái vòm, đường kính bốn trăm mét và cao một trăm mét tại điểm cao nhất phía trên hắn."
+    },
+    {
+      "id": "c013_p0004",
+      "en": "He found these dimensions reassuring.",
+      "vi": "Hắn thấy những kích thước này thật an tâm."
+    },
+    {
+      "id": "c013_p0005",
+      "en": "It was early afternoon at the Citadel, but the only light in his chamber came from the random drifting of a few suspensor-borne glowglobes tuned into low orange. The light did not penetrate far into the spokes, but Leto’s memories told him the exact position of everything there—the water, the bones, the dust of his ancestors and of the Atreides who had lived and died since the Dune times. All of them were here, plus a few containers of melange to create the illusion that this was all of his hoard should it ever come to such an extreme.",
+      "vi": "Đã là đầu giờ chiều tại Thành trì, nhưng ánh sáng duy nhất trong căn phòng của hắn đến từ sự trôi dạt ngẫu nhiên của vài quả cầu sáng treo bằng thiết bị phản trọng lực được điều chỉnh ở tông màu cam nhạt. Ánh sáng không xuyên sâu vào các lối đi, nhưng ký ức của Leto cho hắn biết vị trí chính xác của mọi thứ ở đó—nước, xương cốt, bụi của tổ tiên hắn và của những người Atreides đã sống và chết kể từ thời Dune. Tất cả họ đều ở đây, cùng với vài thùng hương liệu (Melange) để tạo ra ảo giác rằng đây là toàn bộ kho báu của hắn nếu tình thế buộc phải như vậy."
+    },
+    {
+      "id": "c013_p0006",
+      "en": "Leto knew why the Duncan was coming. Idaho had learned that the Tleilaxu were making another Duncan, another ghola created to the specifications demanded by the God Emperor. This Duncan feared that he was being replaced after almost sixty years of service. It was always something of that nature which began the subversion of the Duncans. A Guild envoy had waited upon Leto earlier to warn that the Ixians had delivered a lasgun to this Duncan.",
+      "vi": "Leto biết tại sao Duncan lại đến. Idaho đã biết rằng người Tleilaxu đang tạo ra một Duncan khác, một ghola khác được tạo ra theo các thông số kỹ thuật mà Hoàng đế Thần yêu cầu. Duncan này sợ rằng mình đang bị thay thế sau gần sáu mươi năm phục vụ. Luôn luôn là điều gì đó tương tự như vậy đã bắt đầu sự phản trắc của các Duncan. Một đặc phái viên của Hiệp hội Không gian đã chờ đợi Leto trước đó để cảnh báo rằng người Ix đã chuyển một khẩu súng laser (lasgun) cho Duncan này."
+    },
+    {
+      "id": "c013_p0007",
+      "en": "Leto chuckled. The Guild remained extremely sensitive to anything which might threaten their slender supply of spice. They were terrified at the thought that Leto was the last link with the sandworms which had produced the original stockpiles of melange.",
+      "vi": "Leto cười khúc khích. Hiệp hội Không gian vẫn cực kỳ nhạy cảm với bất cứ thứ gì có thể đe dọa nguồn cung hương liệu ít ỏi của họ. Họ khiếp sợ khi nghĩ rằng Leto là mối liên kết cuối cùng với những con giun cát đã tạo ra các kho dự trữ hương liệu (Melange) ban đầu."
+    },
+    {
+      "id": "c013_p0008",
+      "en": "*If I die away from water, there will be no more spice—not ever.*",
+      "vi": "*Nếu ta chết xa nguồn nước, sẽ không còn hương liệu nữa—không bao giờ nữa.*"
+    },
+    {
+      "id": "c013_p0009",
+      "en": "That was the Guild’s fear. And their historian-accountants assured them Leto sat on the largest store of melange in the universe. This knowledge made the Guild almost reliable as allies.",
+      "vi": "Đó là nỗi sợ của Hiệp hội. Và các kế toán viên kiêm sử gia của họ đảm bảo với họ rằng Leto đang ngồi trên kho hương liệu (Melange) lớn nhất vũ trụ. Kiến thức này khiến Hiệp hội trở thành những đồng minh gần như đáng tin cậy."
+    },
+    {
+      "id": "c013_p0010",
+      "en": "While he waited, Leto did the hand and finger exercises of his Bene Gesserit inheritance. The hands were his pride. Beneath a gray membrane of sandtrout skin, their long digits and opposable thumbs could be used much as any human hands. The almost useless flippers which once had been his feet and legs were more inconvenience than shame. He could crawl, roll and toss his body with astonishing speed, but he sometimes fell on the flippers and there was pain.",
+      "vi": "Trong khi chờ đợi, Leto thực hiện các bài tập tay và ngón tay theo di sản Bene Gesserit của mình. Bàn tay là niềm tự hào của hắn. Bên dưới lớp màng xám của da ấu trùng giun cát, những ngón tay dài và ngón cái đối diện của chúng có thể được sử dụng giống như bất kỳ bàn tay con người nào. Những chiếc vây gần như vô dụng từng là bàn chân và đôi chân của hắn là sự bất tiện hơn là nỗi nhục nhã. Hắn có thể bò, lăn và xoay cơ thể với tốc độ đáng kinh ngạc, nhưng đôi khi hắn ngã vào những chiếc vây đó và cảm thấy đau đớn."
+    },
+    {
+      "id": "c013_p0011",
+      "en": "What was delaying the Duncan?",
+      "vi": "Điều gì đang trì hoãn Duncan?"
+    },
+    {
+      "id": "c013_p0012",
+      "en": "Leto imagined the man vacillating, staring out a window across the fluid horizon of the Sareer. The air was alive with heat today. Before descending to the crypt, Leto had seen a mirage in the southwest. The heat-mirror tipped and flashed an image across the sand, showing him a band of Museum Fremen trudging past a Display Sietch for the edification of tourists.",
+      "vi": "Leto tưởng tượng người đàn ông đó đang do dự, nhìn ra ngoài cửa sổ qua đường chân trời đầy biến động của Sareer. Không khí hôm nay tràn đầy hơi nóng. Trước khi xuống hầm mộ, Leto đã nhìn thấy một ảo ảnh ở phía tây nam. Tấm gương nhiệt nghiêng đi và lóe lên một hình ảnh trên cát, cho hắn thấy một nhóm người Fremen Bảo tàng đang lầm lũi đi ngang qua một Sietch Trưng bày để giáo hóa khách du lịch."
+    },
+    {
+      "id": "c013_p0013",
+      "en": "It was cool in the crypt, always cool, the illumination always low. Tunnel spokes were dark holes sloping upward and downward in gentle gradients to accommodate the Royal Cart. Some tunnels extended beyond false walls for many kilometers, passages Leto had created for himself with Ixian tools—feeding tunnels and secret ways.",
+      "vi": "Trong hầm mộ thật mát mẻ, luôn luôn mát mẻ, ánh sáng luôn ở mức thấp. Các lối đi hình nan hoa là những hố đen dốc lên và dốc xuống theo độ nghiêng nhẹ để phù hợp với Cỗ xe Hoàng gia. Một số lối đi kéo dài qua những bức tường giả hàng chục km, những lối đi mà Leto đã tạo ra cho chính mình bằng các công cụ của người Ix—những lối đi tiếp tế và những con đường bí mật."
+    },
+    {
+      "id": "c013_p0014",
+      "en": "As he contemplated the coming interview, a sense of nervousness began to grow in Leto. He found this an interesting emotion, one he had been known to enjoy. Leto knew that he had grown reasonably fond of the current Duncan. There was a reservoir of hope in Leto that the man would survive the coming interview. Sometimes they did. There was little likelihood the Duncan posed a mortal threat, although this had to be left to such chance as existed. Leto had tried to explain this to one of the earlier Duncans . . . right here in this room.",
+      "vi": "Khi hắn suy ngẫm về cuộc phỏng vấn sắp tới, một cảm giác lo lắng bắt đầu lớn dần trong Leto. Hắn thấy đây là một cảm xúc thú vị, một cảm xúc mà hắn từng tận hưởng. Leto biết rằng hắn đã trở nên khá yêu quý Duncan hiện tại. Có một nguồn hy vọng trong Leto rằng người đàn ông này sẽ sống sót sau cuộc phỏng vấn sắp tới. Đôi khi họ làm được. Ít có khả năng Duncan gây ra mối đe dọa chết người, mặc dù điều này phải để cho sự may rủi tồn tại. Leto đã cố gắng giải thích điều này với một trong những Duncan trước đây... ngay tại căn phòng này."
+    },
+    {
+      "id": "c013_p0015",
+      "en": "“You will think it strange that I, with my powers, can speak of luck and chance,” Leto had said.",
+      "vi": "“Ngươi sẽ thấy lạ khi ta, với sức mạnh của mình, lại có thể nói về vận may và sự tình cờ,” Leto đã nói."
+    },
+    {
+      "id": "c013_p0016",
+      "en": "The Duncan had been angry. “You leave nothing to chance! I know you!”",
+      "vi": "Duncan đã rất tức giận. “Ngài không để lại bất cứ điều gì cho sự tình cờ! Tôi biết ngài!”"
+    },
+    {
+      "id": "c013_p0017",
+      "en": "“How naive. Chance is the nature of our universe.”",
+      "vi": "“Thật ngây thơ. Sự tình cờ là bản chất của vũ trụ chúng ta.”"
+    },
+    {
+      "id": "c013_p0018",
+      "en": "“Not chance! Mischief. And you’re the author of mischief!”",
+      "vi": "“Không phải sự tình cờ! Đó là sự tinh quái. Và ngài chính là tác giả của sự tinh quái đó!”"
+    },
+    {
+      "id": "c013_p0019",
+      "en": "“Excellent, Duncan! Mischief is a most profound pleasure. It’s in the ways we deal with mischief that we sharpen creativity.”",
+      "vi": "“Tuyệt vời, Duncan! Sự tinh quái là một niềm vui sâu sắc nhất. Chính trong cách chúng ta đối mặt với sự tinh quái mà chúng ta rèn giũa khả năng sáng tạo.”"
+    },
+    {
+      "id": "c013_p0020",
+      "en": "“You’re not even human anymore!” Oh, how angry the Duncan had been.",
+      "vi": "“Ngài thậm chí không còn là con người nữa!” Ồ, Duncan đã giận dữ đến nhường nào."
+    },
+    {
+      "id": "c013_p0021",
+      "en": "Leto had found his accusation irritating, like a grain of sand in an eye. He held onto the remnants of his once-human self with a grimness which could not be denied, although irritation was the closest he could come to anger.",
+      "vi": "Leto cảm thấy lời buộc tội của hắn thật khó chịu, tựa như một hạt cát rơi vào mắt. Ngài bám víu lấy những tàn dư của bản thể con người thuở trước với một sự kiên định không thể chối cãi, mặc dù sự khó chịu là cảm giác gần nhất với cơn giận mà ngài có thể chạm tới."
+    },
+    {
+      "id": "c013_p0022",
+      "en": "“Your life is becoming a cliché,” Leto had accused.",
+      "vi": "“Cuộc đời ngươi đang trở nên thật sáo rỗng,” Leto đã buộc tội như vậy."
+    },
+    {
+      "id": "c013_p0023",
+      "en": "Whereupon the Duncan had produced a small explosive from the folds of his uniform robe. What a surprise!",
+      "vi": "Ngay lúc đó, Duncan đã rút ra một thiết bị nổ nhỏ từ trong nếp gấp áo choàng đồng phục. Thật bất ngờ làm sao!"
+    },
+    {
+      "id": "c013_p0024",
+      "en": "Leto loved surprises, even nasty ones.",
+      "vi": "Leto yêu những điều bất ngờ, kể cả những thứ tồi tệ nhất."
+    },
+    {
+      "id": "c013_p0025",
+      "en": "*It is something I did not predict!* And he said as much to Duncan, who had stood there oddly undecided now that decision was absolutely demanded of him.",
+      "vi": "*Đó là điều ta không hề dự đoán trước!* Và ngài đã nói điều đó với Duncan, kẻ đang đứng đó với vẻ lưỡng lự kỳ lạ ngay khi hắn buộc phải đưa ra quyết định."
+    },
+    {
+      "id": "c013_p0026",
+      "en": "“This could kill you,” the Duncan said.",
+      "vi": "“Thứ này có thể giết chết ngài,” Duncan nói."
+    },
+    {
+      "id": "c013_p0027",
+      "en": "“I’m sorry, Duncan. It will do a small amount of injury, no more.”",
+      "vi": "“Ta rất tiếc, Duncan. Nó chỉ gây ra một chút tổn thương nhỏ, không hơn.”"
+    },
+    {
+      "id": "c013_p0028",
+      "en": "“But you said you didn’t predict this!” The Duncan’s voice had grown shrill.",
+      "vi": "“Nhưng ngài đã nói ngài không dự đoán được điều này!” Giọng của Duncan trở nên chói tai."
+    },
+    {
+      "id": "c013_p0029",
+      "en": "“Duncan, Duncan, it is absolute prediction which equals death to me. How unutterably boring death is.”",
+      "vi": "“Duncan, Duncan, chính sự dự đoán tuyệt đối mới là cái chết đối với ta. Cái chết mới tẻ nhạt làm sao.”"
+    },
+    {
+      "id": "c013_p0030",
+      "en": "At the last instant, the Duncan had tried to throw the explosive to one side, but the material in it had been unstable and it had gone off too soon. The Duncan had died. Ahh, well—the Tleilaxu always had another in their axlotl tanks.",
+      "vi": "Vào khoảnh khắc cuối cùng, Duncan đã cố ném thiết bị nổ sang một bên, nhưng vật liệu bên trong đó không ổn định và nó đã phát nổ quá sớm. Duncan đã chết. À, thôi nào—người Tleilaxu lúc nào chẳng có kẻ thay thế trong những bể axlotl của họ."
+    },
+    {
+      "id": "c013_p0031",
+      "en": "One of the drifting glowglobes above Leto began to blink. Excitement gripped him. Moneo’s signal! Faithful Moneo had alerted his God Emperor that the Duncan was descending to the crypt.",
+      "vi": "Một trong những cầu sáng trôi nổi phía trên Leto bắt đầu nhấp nháy. Sự phấn khích bao trùm lấy ngài. Tín hiệu của Moneo! Moneo trung thành đã báo cho Hoàng đế của mình biết rằng Duncan đang đi xuống hầm mộ."
+    },
+    {
+      "id": "c013_p0032",
+      "en": "The door to the human lift between two spoked passages in the northwest arc of the hub swung open. The Duncan strode forth, a small figure at that distance, but Leto’s eyes discerned even tiny details—a wrinkle on the uniform elbow which said the man had been leaning somewhere, chin in hand. Yes, there were still the marks of his hand on the chin. The Duncan’s odor preceded him: the man was high on his own adrenalin.",
+      "vi": "Cánh cửa thang máy dành cho người giữa hai lối đi hình nan hoa ở cung phía tây bắc của trung tâm mở ra. Duncan bước tới, một hình bóng nhỏ bé từ khoảng cách đó, nhưng đôi mắt của Leto nhìn thấu cả những chi tiết nhỏ nhất—một nếp nhăn trên khuỷu tay áo đồng phục cho thấy người đàn ông này đã tựa vào đâu đó, cằm chống lên tay. Phải, vẫn còn đó những dấu vết của bàn tay hắn trên cằm. Mùi hương của Duncan đi trước hắn: người đàn ông này đang hưng phấn vì chính lượng adrenaline của mình."
+    },
+    {
+      "id": "c013_p0033",
+      "en": "Leto remained silent while the Duncan approached, observing details. The Duncan still walked with the spring of youth despite all of his long service. He could thank a minimal ingestion of melange for that. The man wore the old Atreides uniform, black with a golden hawk at the left breast. An interesting statement, that: “I serve the honor of the *old* Atreides!” His hair was still the black cap of *karakul*, the features fixed in stony sharpness with high cheekbones.",
+      "vi": "Leto giữ im lặng trong khi Duncan tiến lại gần, quan sát từng chi tiết. Duncan vẫn bước đi với sự dẻo dai của tuổi trẻ bất chấp quãng thời gian phục vụ dài đằng đẵng. Hắn có thể cảm ơn việc tiêu thụ một lượng nhỏ hương liệu (Melange) vì điều đó. Hắn mặc bộ đồng phục Atreides cũ, màu đen với hình chim ưng vàng ở ngực trái. Một tuyên ngôn thú vị: “Ta phục vụ danh dự của gia tộc Atreides *cũ*!” Mái tóc hắn vẫn là lớp mũ đen bằng lông *karakul*, các đường nét cố định trong sự sắc sảo cứng nhắc với gò má cao."
+    },
+    {
+      "id": "c013_p0034",
+      "en": "*The Tleilaxu make their gholas well*, Leto thought.",
+      "vi": "*Người Tleilaxu tạo ra những ghola của họ thật tốt*, Leto nghĩ."
+    },
+    {
+      "id": "c013_p0035",
+      "en": "The Duncan carried a thin briefcase woven of dark brown fibers, one he had carried for many years. It usually contained the material upon which he based his reports, but today it bulged with some heavier weight.",
+      "vi": "Duncan mang theo một chiếc cặp mỏng đan bằng sợi màu nâu sẫm, thứ mà hắn đã mang theo suốt nhiều năm. Nó thường chứa những tài liệu làm cơ sở cho các báo cáo của hắn, nhưng hôm nay nó phồng lên với một trọng lượng nặng hơn."
+    },
+    {
+      "id": "c013_p0036",
+      "en": "*The Ixian lasgun.*",
+      "vi": "*Súng laser (Lasgun) của người Ix.*"
+    },
+    {
+      "id": "c013_p0037",
+      "en": "Idaho kept his attention on Leto’s face as he walked. The face remained disconcertingly Atreides, lean features with eyes of total blue which the nervous felt as a physical intrusion. It lurked deep within a gray cowl of sandtrout skin which, Idaho knew, could roll forward protectively in a flickering reflex—a faceblink rather than an eyeblink. The skin was pink within its gray frame. It was difficult avoiding the thought that Leto’s face was an obscenity, a lost bit of humanity trapped in something alien.",
+      "vi": "Idaho giữ sự chú ý vào khuôn mặt của Leto khi hắn bước đi. Khuôn mặt đó vẫn mang dáng dấp Atreides đến khó chịu, những đường nét thanh mảnh với đôi mắt xanh thẳm mà những kẻ yếu bóng vía cảm thấy như một sự xâm nhập vật lý. Nó ẩn sâu trong lớp áo choàng xám bằng da ấu trùng cát, thứ mà Idaho biết, có thể cuộn tới trước để bảo vệ trong một phản xạ chớp nhoáng—một cái chớp mặt thay vì chớp mắt. Làn da hồng hào bên trong khung viền màu xám. Thật khó để tránh khỏi ý nghĩ rằng khuôn mặt của Leto là một sự tục tĩu, một mảnh nhân tính đã mất bị mắc kẹt trong thứ gì đó xa lạ."
+    },
+    {
+      "id": "c013_p0038",
+      "en": "Stopping only six paces from the Royal Cart, Idaho did not attempt to conceal his angry determination. He did not even think about whether Leto knew of the lasgun. This Imperium had wandered too far from the old Atreides morality, had become an impersonal juggernaut which crushed the innocent in its path. It had to be ended!",
+      "vi": "Dừng lại chỉ cách cỗ xe Hoàng gia sáu bước chân, Idaho không cố che giấu quyết tâm giận dữ của mình. Hắn thậm chí không nghĩ đến việc liệu Leto có biết về khẩu súng laser hay không. Đế Quốc này đã đi quá xa khỏi đạo đức Atreides cũ, đã trở thành một cỗ máy vô hồn nghiền nát những kẻ vô tội trên đường đi của nó. Nó phải bị chấm dứt!"
+    },
+    {
+      "id": "c013_p0039",
+      "en": "“I have come to talk to you about Siona and other matters,” Idaho said. He brought the case into position where he could withdraw the lasgun easily.",
+      "vi": "“Tôi đến để nói chuyện với ngài về Siona và những vấn đề khác,” Idaho nói. Hắn đưa chiếc cặp vào vị trí mà hắn có thể rút khẩu súng laser ra một cách dễ dàng."
+    },
+    {
+      "id": "c013_p0040",
+      "en": "“Very well.” Leto’s voice was full of boredom.",
+      "vi": "“Được thôi.” Giọng của Leto tràn đầy vẻ chán chường."
+    },
+    {
+      "id": "c013_p0041",
+      "en": "“Siona was the only one who escaped, but she still has a base of rebel companions.”",
+      "vi": "“Siona là kẻ duy nhất trốn thoát, nhưng ả vẫn còn một căn cứ với những kẻ đồng đảng nổi loạn.”"
+    },
+    {
+      "id": "c013_p0042",
+      "en": "“You think I don’t know this!”",
+      "vi": "“Ngươi nghĩ ta không biết điều đó sao!”"
+    },
+    {
+      "id": "c013_p0043",
+      "en": "“I know your dangerous tolerance for rebels! What I don’t know is the contents of that package she stole.”",
+      "vi": "“Tôi biết ngài có sự khoan dung nguy hiểm dành cho những kẻ nổi loạn! Điều tôi không biết là nội dung của gói tài liệu mà ả đã đánh cắp.”"
+    },
+    {
+      "id": "c013_p0044",
+      "en": "“Oh, that. She has the complete plans for the Citadel.”",
+      "vi": "“Ồ, chuyện đó à. Ả đang giữ toàn bộ bản thiết kế của Thành trì.”"
+    },
+    {
+      "id": "c013_p0045",
+      "en": "For just a moment, Idaho was Leto’s Guard Commander, deeply shocked at such a breach of security.",
+      "vi": "Trong một khoảnh khắc, Idaho trở lại là Chỉ huy Cận vệ của Leto, vô cùng bàng hoàng trước một lỗ hổng an ninh lớn như vậy."
+    },
+    {
+      "id": "c013_p0046",
+      "en": "“You let her escape with that?”",
+      "vi": "“Ngài để ả trốn thoát cùng với thứ đó sao?”"
+    },
+    {
+      "id": "c013_p0047",
+      "en": "“No, you did.”",
+      "vi": "“Không, chính ngươi đã làm thế.”"
+    },
+    {
+      "id": "c013_p0048",
+      "en": "Idaho recoiled from this accusation. Slowly, the newly resolved assassin in him regained ascendancy.",
+      "vi": "Idaho lùi lại trước lời buộc tội này. Chầm chậm, sát thủ với quyết tâm mới trỗi dậy trong hắn lại giành quyền kiểm soát."
+    },
+    {
+      "id": "c013_p0049",
+      "en": "“Is that all she got?” Idaho asked.",
+      "vi": "“Đó có phải là tất cả những gì ả lấy được không?” Idaho hỏi."
+    },
+    {
+      "id": "c013_p0050",
+      "en": "“I had two volumes, copies of my journal, in with the charts. She stole the copies.”",
+      "vi": "“Ta có hai tập, bản sao nhật ký của ta, nằm cùng với các biểu đồ. Ả đã đánh cắp những bản sao đó.”"
+    },
+    {
+      "id": "c013_p0051",
+      "en": "Idaho studied Leto’s immobile face. “What is in these journals? Sometimes you say it’s a diary, sometimes a history.”",
+      "vi": "Idaho quan sát gương mặt bất động của Leto. “Trong những cuốn nhật ký đó có gì? Đôi khi ngài bảo đó là nhật ký cá nhân, đôi khi lại là lịch sử.”"
+    },
+    {
+      "id": "c013_p0052",
+      "en": "“A bit of both. You might even call it a textbook.”",
+      "vi": "“Cả hai thứ đó cộng lại. Ngươi thậm chí có thể gọi nó là một cuốn sách giáo khoa.”"
+    },
+    {
+      "id": "c013_p0053",
+      "en": "“Does it bother you that she took these volumes?”",
+      "vi": "“Ngài có bận tâm khi ả lấy đi những tập tài liệu đó không?”"
+    },
+    {
+      "id": "c013_p0054",
+      "en": "Leto allowed himself a soft smile which Idaho accepted as a negative answer. A momentary tension rippled through Leto’s body then as Idaho reached into the slim case. Would it be the weapon or the reports? Although the core of his body possessed a powerful resistance to heat, Leto knew that some of his flesh was vulnerable to lasguns, especially the face.",
+      "vi": "Leto cho phép mình nở một nụ cười nhẹ mà Idaho hiểu là câu trả lời phủ định. Một sự căng thẳng thoáng qua gợn lên trong cơ thể Leto khi Idaho đưa tay vào chiếc cặp mỏng. Liệu đó sẽ là vũ khí hay các bản báo cáo? Mặc dù cốt lõi cơ thể ngài sở hữu khả năng chịu nhiệt mạnh mẽ, Leto biết rằng một vài phần da thịt của mình vẫn dễ bị tổn thương trước súng laser, đặc biệt là khuôn mặt."
+    },
+    {
+      "id": "c013_p0055",
+      "en": "Idaho brought a report from his case and, even before he began reading from it, the signals were obvious to Leto. Idaho was seeking answers, not providing information. Idaho wanted justification for a course of action already chosen.",
+      "vi": "Idaho lấy ra một bản báo cáo từ chiếc cặp và, ngay cả trước khi hắn bắt đầu đọc, những tín hiệu đã quá rõ ràng đối với Leto. Idaho đang tìm kiếm câu trả lời, chứ không phải cung cấp thông tin. Idaho muốn sự biện minh cho một hướng hành động đã được chọn sẵn."
+    },
+    {
+      "id": "c013_p0056",
+      "en": "“We have discovered a Cult of Alia on Giedi Prime,” Idaho said.",
+      "vi": "“Chúng tôi đã phát hiện ra một Giáo phái Alia trên Giedi Prime,” Idaho nói."
+    },
+    {
+      "id": "c013_p0057",
+      "en": "Leto remained silent while Idaho recounted the details. *How boring.* Leto let his thoughts wander. The worshippers of his father’s long-dead sister served these days only to provide occasional amusement. The Duncans predictably saw such activity as a kind of underground threat.",
+      "vi": "Leto vẫn im lặng trong khi Idaho kể lại chi tiết. *Thật nhàm chán.* Leto để tâm trí mình lang thang. Những kẻ thờ phụng người chị đã khuất từ lâu của cha ngài ngày nay chỉ phục vụ mục đích giải trí nhất thời. Những Duncan, theo dự đoán, luôn coi hoạt động đó như một loại mối đe dọa ngầm."
+    },
+    {
+      "id": "c013_p0058",
+      "en": "Idaho finished reading. His agents were thorough, no denying it. Boringly thorough.",
+      "vi": "Idaho đọc xong. Các đặc vụ của hắn rất kỹ lưỡng, không thể phủ nhận điều đó. Kỹ lưỡng một cách nhàm chán."
+    },
+    {
+      "id": "c013_p0059",
+      "en": "“This is nothing more than a revival of Isis,” Leto said. “My priests and priestesses will have some sport suppressing this cult and its followers.”",
+      "vi": "“Đây chẳng qua chỉ là sự hồi sinh của giáo phái Isis,” Leto nói. “Các linh mục và nữ tư tế của ta sẽ có chút trò tiêu khiển khi trấn áp giáo phái này cùng những kẻ đi theo nó.”"
+    },
+    {
+      "id": "c013_p0060",
+      "en": "Idaho shook his head as though responding to a voice within it.",
+      "vi": "Idaho lắc đầu như thể đang đáp lại một giọng nói bên trong tâm trí mình."
+    },
+    {
+      "id": "c013_p0061",
+      "en": "“The Bene Gesserit knew about the cult,” he said.",
+      "vi": "“Hội Bene Gesserit đã biết về giáo phái này,” hắn nói."
+    },
+    {
+      "id": "c013_p0062",
+      "en": "Now *that* interested Leto.",
+      "vi": "Điều đó mới thực sự thu hút sự chú ý của Leto."
+    },
+    {
+      "id": "c013_p0063",
+      "en": "“The Sisterhood has never forgiven me for taking their breeding program away from them,” he said.",
+      "vi": "“Hội Chị em chưa bao giờ tha thứ cho ta vì đã tước đoạt chương trình nhân giống của họ,” ngài nói."
+    },
+    {
+      "id": "c013_p0064",
+      "en": "“This has nothing to do with breeding.”",
+      "vi": "“Việc này chẳng liên quan gì đến chuyện nhân giống cả.”"
+    },
+    {
+      "id": "c013_p0065",
+      "en": "Leto concealed mild amusement. The Duncans were always so sensitive on the subject of breeding, although some of them occasionally stood at stud.",
+      "vi": "Leto giấu đi vẻ thích thú nhẹ nhàng. Những Duncan luôn quá nhạy cảm về chủ đề nhân giống, mặc dù đôi khi chính họ cũng đứng vào hàng ngũ những kẻ được chọn để duy trì nòi giống."
+    },
+    {
+      "id": "c013_p0066",
+      "en": "“I see,” Leto said. “Well, the Bene Gesserit are all more than a little insane, but madness represents a chaotic reservoir of surprises. Some surprises can be valuable.”",
+      "vi": "“Ta hiểu rồi,” Leto nói. “Chà, hội Bene Gesserit ai cũng điên rồ hơn mức bình thường một chút, nhưng sự điên rồ lại là một kho chứa hỗn loạn đầy những bất ngờ. Và đôi khi, vài bất ngờ lại rất có giá trị.”"
+    },
+    {
+      "id": "c013_p0067",
+      "en": "“I fail to see any value in this.”",
+      "vi": "“Tôi không thấy bất kỳ giá trị nào trong chuyện này.”"
+    },
+    {
+      "id": "c013_p0068",
+      "en": "“Do you think the Sisterhood was behind this cult?” Leto asked.",
+      "vi": "“Ngươi có nghĩ rằng Hội Chị em đứng sau giáo phái này không?” Leto hỏi."
+    },
+    {
+      "id": "c013_p0069",
+      "en": "“I do.”",
+      "vi": "“Tôi nghĩ là có.”"
+    },
+    {
+      "id": "c013_p0070",
+      "en": "“Explain.”",
+      "vi": "“Giải thích đi.”"
+    },
+    {
+      "id": "c013_p0071",
+      "en": "“They had a shrine. They called it ‘The Shrine of the Crysknife.’”",
+      "vi": "“Họ có một ngôi đền. Họ gọi nó là ‘Đền thờ Dao răng giun.’”"
+    },
+    {
+      "id": "c013_p0072",
+      "en": "“Did they now?”",
+      "vi": "“Vậy sao?”"
+    },
+    {
+      "id": "c013_p0073",
+      "en": "“And their chief priestess was called ‘The Keeper of Jessica’s Light.’ Does that suggest anything?”",
+      "vi": "“Và nữ tư tế đứng đầu của họ được gọi là ‘Người Giữ Ánh sáng của Jessica.’ Ngài có thấy điều đó gợi lên điều gì không?”"
+    },
+    {
+      "id": "c013_p0074",
+      "en": "“It’s lovely!” Leto did not try to conceal his amusement.",
+      "vi": "“Thật thú vị!” Leto không cố che giấu vẻ thích thú của mình."
+    },
+    {
+      "id": "c013_p0075",
+      "en": "“What is lovely about it?”",
+      "vi": "“Có gì thú vị ở đó chứ?”"
+    },
+    {
+      "id": "c013_p0076",
+      "en": "“They unite my grandmother and my aunt into a single goddess.”",
+      "vi": "“Họ đã hợp nhất bà nội và cô của ta thành một vị nữ thần duy nhất.”"
+    },
+    {
+      "id": "c013_p0077",
+      "en": "Idaho shook his head slowly from side to side, not understanding.",
+      "vi": "Idaho chậm rãi lắc đầu, không hiểu ý ngài."
+    },
+    {
+      "id": "c013_p0078",
+      "en": "Leto permitted himself a small internal pause, less than a blink. The grandmother-within did not particularly care for this Giedi Prime cult. He was required to wall off her memories and her identity.",
+      "vi": "Leto cho phép bản thân một khoảng lặng nội tâm ngắn ngủi, chưa đầy một cái chớp mắt. Người bà nội đang trú ngụ bên trong tâm trí ngài không mấy thiện cảm với giáo phái trên hành tinh Giedi Prime này. Ngài buộc phải phong tỏa những ký ức và nhân dạng của bà."
+    },
+    {
+      "id": "c013_p0079",
+      "en": "“What do you suppose was the purpose of this cult?” Leto asked.",
+      "vi": "“Ngươi cho rằng mục đích của giáo phái này là gì?” Leto hỏi."
+    },
+    {
+      "id": "c013_p0080",
+      "en": "“Obvious. A competing religion to undermine your authority.”",
+      "vi": "“Rõ ràng là để tạo ra một tôn giáo đối lập nhằm lung lay quyền lực của ngài.”"
+    },
+    {
+      "id": "c013_p0081",
+      "en": "“That’s too simple. Whatever else they may be, the Bene Gesserit are not simpletons.”",
+      "vi": "“Điều đó quá đơn giản. Dù họ là ai đi chăng nữa, Bene Gesserit không phải là những kẻ khờ khạo.”"
+    },
+    {
+      "id": "c013_p0082",
+      "en": "Idaho waited for an explanation.",
+      "vi": "Idaho chờ đợi một lời giải thích."
+    },
+    {
+      "id": "c013_p0083",
+      "en": "“They want more spice!” Leto said. “More Reverend Mothers.”",
+      "vi": "“Họ muốn nhiều hương liệu hơn!” Leto nói. “Nhiều Thánh Mẫu (Reverend Mother) hơn.”"
+    },
+    {
+      "id": "c013_p0084",
+      "en": "“So they annoy you until you buy them off?”",
+      "vi": "“Vậy là họ làm phiền ngài cho đến khi ngài phải trả tiền để họ rút lui sao?”"
+    },
+    {
+      "id": "c013_p0085",
+      "en": "“I am disappointed in you, Duncan.”",
+      "vi": "“Ta thất vọng về ngươi đấy, Duncan.”"
+    },
+    {
+      "id": "c013_p0086",
+      "en": "Idaho merely stared up at Leto, who contrived a sigh, a complicated gesture no longer intrinsic to his new form. The Duncans usually were brighter, but Leto supposed that this one’s plot had clouded his alertness.",
+      "vi": "Idaho chỉ biết nhìn lên Leto, người vừa cố tình thở dài, một cử chỉ phức tạp không còn tự nhiên với hình hài mới của ngài. Những Duncan trước đây thường nhạy bén hơn, nhưng Leto cho rằng âm mưu của kẻ này đã làm lu mờ đi sự tỉnh táo của hắn."
+    },
+    {
+      "id": "c013_p0087",
+      "en": "“They chose Giedi Prime as their home,” Leto said. “What does that suggest?”",
+      "vi": "“Họ chọn Giedi Prime làm nơi trú ngụ,” Leto nói. “Điều đó gợi ý điều gì?”"
+    },
+    {
+      "id": "c013_p0088",
+      "en": "“It was a Harkonnen stronghold, but that’s ancient history.”",
+      "vi": "“Đó từng là thành trì của nhà Harkonnen, nhưng chuyện đó đã là quá khứ xa xưa rồi.”"
+    },
+    {
+      "id": "c013_p0089",
+      "en": "“Your sister died there, a victim of the Harkonnens. It is right that the Harkonnens and Giedi Prime be united in your thoughts. Why did you not mention this earlier?”",
+      "vi": "“Em gái ngươi đã chết ở đó, một nạn nhân của nhà Harkonnen. Việc ngươi liên tưởng nhà Harkonnen và Giedi Prime với nhau là đúng. Tại sao ngươi không nhắc đến điều này sớm hơn?”"
+    },
+    {
+      "id": "c013_p0090",
+      "en": "“I didn’t think it was important.”",
+      "vi": "“Tôi không nghĩ nó quan trọng.”"
+    },
+    {
+      "id": "c013_p0091",
+      "en": "Leto drew his mouth into a tight line. The reference to his sister had troubled the Duncan. The man knew *intellectually* that he was only the latest in a long line of fleshly revivals, all products of the Tleilaxu axlotl tanks and taken from the original cells at that. The Duncan could not escape his revived memories. He knew that the Atreides had rescued him from Harkonnen bondage.",
+      "vi": "Leto mím chặt môi. Việc nhắc đến người em gái đã khiến Duncan bối rối. Người đàn ông này biết rõ về mặt *trí tuệ* rằng hắn chỉ là kẻ mới nhất trong một dòng dài những bản thể được hồi sinh, tất cả đều là sản phẩm từ các bể axlotl của người Tleilaxu và được lấy từ những tế bào gốc ban đầu. Duncan không thể thoát khỏi những ký ức đã được khơi dậy của mình. Hắn biết rằng nhà Atreides đã giải cứu hắn khỏi ách nô lệ của nhà Harkonnen."
+    },
+    {
+      "id": "c013_p0092",
+      "en": "*And whatever* *else I may be*, Leto thought, *I am still Atreides.*",
+      "vi": "*Và dù ta có là ai đi nữa*, Leto nghĩ, *ta vẫn là người nhà Atreides.*"
+    },
+    {
+      "id": "c013_p0093",
+      "en": "“What’re you trying to say?” Idaho demanded.",
+      "vi": "“Ngài đang cố nói điều gì vậy?” Idaho gặng hỏi."
+    },
+    {
+      "id": "c013_p0094",
+      "en": "Leto decided that a shout was required. He let it be a loud one: “The Harkonnens were spice hoarders!”",
+      "vi": "Leto quyết định rằng cần phải quát lên. Ngài để tiếng quát vang dội: “Nhà Harkonnen là những kẻ tích trữ hương liệu!”"
+    },
+    {
+      "id": "c013_p0095",
+      "en": "Idaho recoiled a full step.",
+      "vi": "Idaho lùi lại một bước dài."
+    },
+    {
+      "id": "c013_p0096",
+      "en": "Leto continued in a lower voice: “There’s an undiscovered melange hoard on Giedi Prime. The Sisterhood was trying to winkle it out with their religious tricks as a cover.”",
+      "vi": "Leto tiếp tục với giọng trầm hơn: “Có một kho hương liệu (Melange) chưa được khám phá trên Giedi Prime. Hội Chị em đã cố gắng tìm cách moi móc nó ra dưới vỏ bọc của những trò bịp bợm tôn giáo.”"
+    },
+    {
+      "id": "c013_p0097",
+      "en": "Idaho was abashed. Once it was spoken, the answer appeared obvious.",
+      "vi": "Idaho cảm thấy xấu hổ. Một khi đã được nói ra, câu trả lời dường như trở nên quá hiển nhiên."
+    },
+    {
+      "id": "c013_p0098",
+      "en": "*And I missed it*, he thought.",
+      "vi": "*Vậy mà mình lại bỏ lỡ nó*, hắn nghĩ."
+    },
+    {
+      "id": "c013_p0099",
+      "en": "Leto’s shout had shaken him back into his role as Commander of the Royal Guard. Idaho knew about the economics of the Empire, simplified in the extreme: no interest charges permitted; cash on the barrelhead. The only coinage bore a likeness of Leto’s cowled face: the God Emperor. But it was all based on the spice, a substance whose value, though enormous, kept increasing. A man could carry the price of an entire planet in his hand luggage.",
+      "vi": "Tiếng quát của Leto đã kéo hắn trở lại với vai trò Chỉ huy Đội Cận vệ Hoàng gia. Idaho hiểu về nền kinh tế của Đế Quốc, vốn được đơn giản hóa đến mức cực đoan: không cho phép tính lãi; tiền trao cháo múc. Đồng tiền duy nhất mang hình ảnh khuôn mặt đội mũ trùm của Leto: Hoàng đế Thần thánh. Nhưng tất cả đều dựa trên hương liệu, một loại vật chất mà giá trị của nó, dù vô cùng lớn, vẫn không ngừng tăng lên. Một người có thể mang theo giá trị của cả một hành tinh trong hành lý xách tay của mình."
+    },
+    {
+      "id": "c013_p0100",
+      "en": "*“Control the coinage and the courts. Let the rabble have the rest,”* Leto thought. Old Jacob Broom said it and Leto could hear the old man chortling within. *“Things* *haven’t changed all that much, Jacob.”*",
+      "vi": "*“Kiểm soát tiền tệ và tòa án. Hãy để đám đông có phần còn lại,”* Leto nghĩ. Lão Jacob Broom đã nói vậy và Leto có thể nghe thấy tiếng cười khúc khích của lão trong tâm trí. *“Mọi thứ chẳng thay đổi nhiều lắm đâu, Jacob.”*"
+    },
+    {
+      "id": "c013_p0101",
+      "en": "Idaho took a deep breath. “The Bureau of the Faith should be notified immediately.”",
+      "vi": "Idaho hít một hơi thật sâu. “Cần phải thông báo ngay cho Cục Đức tin.”"
+    },
+    {
+      "id": "c013_p0102",
+      "en": "Leto remained silent.",
+      "vi": "Leto vẫn im lặng."
+    },
+    {
+      "id": "c013_p0103",
+      "en": "Taking this as a cue to continue, Idaho went on with his reports, but Leto listened with only a fraction of his awareness. It was like a monitoring circuit which only recorded Idaho’s words and actions with but an occasional intensification for an internal comment:",
+      "vi": "Coi đó là tín hiệu để tiếp tục, Idaho trình bày các báo cáo của mình, nhưng Leto chỉ lắng nghe bằng một phần nhỏ sự chú ý. Nó giống như một mạch giám sát chỉ ghi lại lời nói và hành động của Idaho, thỉnh thoảng mới tăng cường độ để đưa ra một bình luận nội tâm:"
+    },
+    {
+      "id": "c013_p0104",
+      "en": "And *now* he wants to talk about the Tleilaxu.",
+      "vi": "Và *giờ* thì hắn lại muốn nói về người Tleilaxu."
+    },
+    {
+      "id": "c013_p0105",
+      "en": "*That is dangerous ground for you, Duncan.*",
+      "vi": "*Đó là một vùng đất nguy hiểm đối với ngươi, Duncan.*"
+    },
+    {
+      "id": "c013_p0106",
+      "en": "But this opened up a new avenue for Leto’s reflection.",
+      "vi": "Nhưng điều này đã mở ra một hướng suy ngẫm mới cho Leto."
+    },
+    {
+      "id": "c013_p0107",
+      "en": "*The wily Tleilaxu still produce my Duncans from the original cells. They do a religiously forbidden thing and we both know it. I do not permit the artificial manipulation of human genetics. But the Tleilaxu have learned how I treasure the Duncans as the Commanders of my Guard. I do not think they suspect the amusement value in this. It amuses me that a river now bears the Idaho name where once it was a mountain. That mountain no longer exists. We brought it down to get material for the high walls which girdle my Sareer.*",
+      "vi": "*Những kẻ Tleilaxu xảo quyệt vẫn tạo ra các Duncan của ta từ những tế bào nguyên bản. Chúng làm một việc bị tôn giáo cấm đoán và cả hai chúng ta đều biết điều đó. Ta không cho phép sự can thiệp nhân tạo vào di truyền học của con người. Nhưng người Tleilaxu đã học được cách ta trân trọng các Duncan với tư cách là Chỉ huy Đội Cận vệ của mình. Ta không nghĩ chúng nghi ngờ giá trị giải trí trong việc này. Thật buồn cười khi một dòng sông giờ đây mang tên Idaho, nơi mà trước kia từng là một ngọn núi. Ngọn núi đó không còn tồn tại nữa. Chúng ta đã san bằng nó để lấy vật liệu xây những bức tường cao bao quanh Sareer của ta.*"
+    },
+    {
+      "id": "c013_p0108",
+      "en": "*Of course, the Tleilaxu know that I occasionally breed the Duncans back into my own program. The Duncans represent mongrel strength . . .* *and much more. Every fire must have its damper.*",
+      "vi": "*Tất nhiên, người Tleilaxu biết rằng thỉnh thoảng ta lại lai tạo các Duncan vào chương trình của riêng mình. Các Duncan đại diện cho sức mạnh của giống loài tạp chủng... và còn nhiều hơn thế nữa. Mọi ngọn lửa đều cần có thiết bị dập lửa.*"
+    },
+    {
+      "id": "c013_p0109",
+      "en": "*It was my intent to breed this one with Siona, but that may not be possible now.*",
+      "vi": "*Ta đã định lai tạo người này với Siona, nhưng giờ điều đó có lẽ không còn khả thi nữa.*"
+    },
+    {
+      "id": "c013_p0110",
+      "en": "*Hah! He says he wants me to “crack down” on the Tleilaxu. Why will he not ask it straight out? “Are you preparing to replace me?”*",
+      "vi": "*Hah! Hắn nói hắn muốn ta “trấn áp” người Tleilaxu. Tại sao hắn không hỏi thẳng ra nhỉ? “Ngài đang chuẩn bị thay thế tôi sao?”*"
+    },
+    {
+      "id": "c013_p0111",
+      "en": "*I am tempted to tell him.*",
+      "vi": "*Ta đang bị cám dỗ để nói cho hắn biết.*"
+    },
+    {
+      "id": "c013_p0112",
+      "en": "Once more, Idaho’s hand went into the slender pouch. Leto’s introspective monitoring did not miss a beat.",
+      "vi": "Một lần nữa, tay Idaho lại đưa vào chiếc túi mỏng. Sự giám sát nội tâm của Leto không bỏ sót một nhịp nào."
+    },
+    {
+      "id": "c013_p0113",
+      "en": "*The lasgun or more reports? It is more reports.*",
+      "vi": "*Súng laser hay thêm báo cáo? Lại là báo cáo thôi.*"
+    },
+    {
+      "id": "c013_p0114",
+      "en": "*The Duncan remains wary. He wants not only the assurance that I am ignorant of his intent but more “proofs” that I am unworthy of his loyalty. He hesitates in a prolonged fashion. He always has. I have told him enough times that I will not use my prescience to predict the moment of my exit from this ancient form. But he doubts. He always was a doubter.*",
+      "vi": "*Duncan vẫn giữ vẻ cảnh giác. Hắn không chỉ muốn sự đảm bảo rằng ta không biết về ý định của hắn mà còn muốn thêm những “bằng chứng” rằng ta không xứng đáng với lòng trung thành của hắn. Hắn do dự một cách kéo dài. Hắn luôn như vậy. Ta đã nói với hắn đủ nhiều lần rằng ta sẽ không dùng khả năng tiên tri của mình để dự đoán khoảnh khắc ta rời bỏ hình hài cổ xưa này. Nhưng hắn nghi ngờ. Hắn luôn là một kẻ hay nghi ngờ.*"
+    },
+    {
+      "id": "c013_p0115",
+      "en": "*This cavernous chamber drinks up his voice and, were it not for my sensitivity, the dankness here would mask the chemical evidence of his fears. I fade his voice out of immediate awareness. What a bore this Duncan has become. He is recounting the history, the* history *of Siona’s rebellion, no doubt leading up to personal admonitions about her latest escapade.*",
+      "vi": "*Căn phòng hang động này nuốt chửng giọng nói của hắn, và nếu không nhờ sự nhạy bén của ta, bầu không khí ẩm thấp ở đây đã che giấu những bằng chứng hóa học về nỗi sợ hãi của hắn rồi. Ta gạt giọng nói của hắn ra khỏi sự chú ý tức thời. Duncan này đã trở nên thật nhàm chán. Hắn đang kể lại lịch sử, *lịch sử* về cuộc nổi loạn của Siona, chắc chắn là dẫn đến những lời khiển trách cá nhân về vụ việc mới nhất của cô ta.*"
+    },
+    {
+      "id": "c013_p0116",
+      "en": "*“It**’s not an ordinary rebellion,” he says.*",
+      "vi": "*“Đây không phải là một cuộc nổi loạn bình thường,” hắn nói.*"
+    },
+    {
+      "id": "c013_p0117",
+      "en": "*That brings me back! Fool. All rebellions are ordinary and an ultimate bore. They are copied out of the same pattern, one much like another. The driving force is adrenalin addiction and the desire to gain personal power. All rebels are closet aristocrats. That’s why I can convert them so easily.*",
+      "vi": "*Điều đó làm ta nhớ lại! Kẻ khờ khạo. Mọi cuộc nổi loạn đều bình thường và cuối cùng đều là sự nhàm chán tột cùng. Chúng được sao chép từ cùng một khuôn mẫu, cái này giống hệt cái kia. Động lực thúc đẩy là sự nghiện adrenaline và mong muốn đạt được quyền lực cá nhân. Tất cả những kẻ nổi loạn đều là những quý tộc tiềm ẩn. Đó là lý do tại sao ta có thể cải hóa chúng dễ dàng đến thế.*"
+    },
+    {
+      "id": "c013_p0118",
+      "en": "*Why do the Duncans never really hear me when I tell them about this? I have had the argument with this very Duncan. It was one of our earliest confrontations and right here in the crypt.*",
+      "vi": "*Tại sao các Duncan không bao giờ thực sự lắng nghe ta khi ta nói với họ về điều này? Ta đã từng tranh luận với chính Duncan này. Đó là một trong những cuộc đối đầu sớm nhất của chúng ta và ngay tại hầm mộ này.*"
+    },
+    {
+      "id": "c013_p0119",
+      "en": "*“The art of government requires that you never give up the initiative to radical elements,” he said.*",
+      "vi": "*“Nghệ thuật cai trị đòi hỏi ngài không bao giờ được từ bỏ thế chủ động trước các phần tử cực đoan,” hắn đã nói vậy.*"
+    },
+    {
+      "id": "c013_p0120",
+      "en": "*How pedantic. Radicals crop up in every generation and you must not try to prevent this. That’**s what he means by “give up the initiative.” He wants to crush them, suppress them, control them, prevent them. He is living proof that there is little difference between the police mind and the military mind.*",
+      "vi": "*Thật là giáo điều. Những kẻ cực đoan xuất hiện trong mọi thế hệ và ngươi không được cố ngăn chặn điều này. Đó là điều hắn muốn nói bằng cụm từ “từ bỏ thế chủ động”. Hắn muốn nghiền nát chúng, đàn áp chúng, kiểm soát chúng, ngăn chặn chúng. Hắn là bằng chứng sống cho thấy chẳng có mấy khác biệt giữa tư duy cảnh sát và tư duy quân sự.*"
+    },
+    {
+      "id": "c013_p0121",
+      "en": "*I told him, “Radicals are only to be feared when you try to suppress them. You must demonstrate that you will use the best of what they offer.”*",
+      "vi": "*Ta đã bảo hắn: “Những kẻ cực đoan chỉ đáng sợ khi ngươi cố đàn áp chúng. Ngươi phải chứng minh rằng ngươi sẽ sử dụng những gì tốt nhất mà chúng mang lại.”*"
+    },
+    {
+      "id": "c013_p0122",
+      "en": "*“They are dangerous. They are dangerous!” He thinks that by repeating he creates some kind of truth.*",
+      "vi": "*“Chúng rất nguy hiểm. Chúng rất nguy hiểm!” Hắn nghĩ rằng bằng cách lặp đi lặp lại, hắn sẽ tạo ra một kiểu chân lý nào đó.*"
+    },
+    {
+      "id": "c013_p0123",
+      "en": "*Slowly, step by step, I lead him through my method and he even gives the appearance of listening.*",
+      "vi": "*Chậm rãi, từng bước một, ta dẫn dắt hắn qua phương pháp của ta và hắn thậm chí còn tỏ ra như đang lắng nghe.*"
+    },
+    {
+      "id": "c013_p0124",
+      "en": "*“This is their weakness, Duncan. Radicals always see matters in terms which are too* *simple—black and white, good and evil, them and us. By addressing complex matters in that way, they rip open a passage for chaos. The art of government as you call it, is the mastery of chaos.”*",
+      "vi": "*“Đây chính là điểm yếu của chúng, Duncan. Những kẻ cực đoan luôn nhìn nhận vấn đề theo cách quá đơn giản—trắng và đen, thiện và ác, chúng và ta. Bằng cách giải quyết các vấn đề phức tạp theo lối đó, chúng xé toạc một lối đi cho sự hỗn loạn. Nghệ thuật cai trị, như ngươi gọi, chính là sự làm chủ sự hỗn loạn.”*"
+    },
+    {
+      "id": "c013_p0125",
+      "en": "*“No one can deal with every surprise.”*",
+      "vi": "*“Không ai có thể đối phó với mọi bất ngờ.”*"
+    },
+    {
+      "id": "c013_p0126",
+      "en": "*“Surprise? Who’s talking about surprise? Chaos is no surprise. It has predictable characteristics. For one thing, it carries away order and strengthens the forces at the extremes.”*",
+      "vi": "*“Bất ngờ ư? Ai đang nói về bất ngờ chứ? Sự hỗn loạn không phải là bất ngờ. Nó có những đặc tính có thể dự đoán được. Một trong số đó là nó cuốn trôi trật tự và củng cố các thế lực ở những thái cực.”*"
+    },
+    {
+      "id": "c013_p0127",
+      "en": "*“Isn’t that what radicals are trying to do? Aren’t they trying to shake things up so they can grab control?**”*",
+      "vi": "*“Chẳng phải đó là điều những kẻ cực đoan đang cố làm sao? Chẳng phải chúng đang cố làm đảo lộn mọi thứ để giành quyền kiểm soát hay sao?”*"
+    },
+    {
+      "id": "c013_p0128",
+      "en": "*“That’s what they think they’re doing. Actually, they’re creating new extremists, new radicals and they are continuing the old process.”*",
+      "vi": "*“Đó là điều chúng nghĩ mình đang làm. Thực tế, chúng đang tạo ra những kẻ cực đoan mới, những phần tử quá khích mới và chúng đang tiếp tục cái quy trình cũ kỹ đó.”*"
+    },
+    {
+      "id": "c013_p0129",
+      "en": "*“What about a radical who sees the complexities and comes at you that way?”*",
+      "vi": "*“Còn một kẻ cực đoan nhìn thấy sự phức tạp và tiếp cận ngài theo cách đó thì sao?”*"
+    },
+    {
+      "id": "c013_p0130",
+      "en": "*“That**’s no radical. That’s a rival for leadership.”*",
+      "vi": "*“Đó không phải là kẻ cực đoan. Đó là một đối thủ tranh giành quyền lãnh đạo.”*"
+    },
+    {
+      "id": "c013_p0131",
+      "en": "*“But what do you do?”*",
+      "vi": "*“Nhưng ngài sẽ làm gì?”*"
+    },
+    {
+      "id": "c013_p0132",
+      "en": "*“You co-opt them or kill them. That’s how the struggle for leadership originated, at the grunt level.”*",
+      "vi": "*“Ngươi thu phục chúng hoặc tiêu diệt chúng. Đó là cách cuộc đấu tranh giành quyền lãnh đạo đã bắt đầu, ở cấp độ thấp nhất.”*"
+    },
+    {
+      "id": "c013_p0133",
+      "en": "*“Yes, but what about messiahs?”*",
+      "vi": "*“Vâng, nhưng còn các đấng cứu thế thì sao?”*"
+    },
+    {
+      "id": "c013_p0134",
+      "en": "*“Like my father?”*",
+      "vi": "*“Giống như cha ta ư?”*"
+    },
+    {
+      "id": "c013_p0135",
+      "en": "*The Duncan does not like this question. He knows that in a very special way I am my father. He knows I can speak with my father’s voice and persona, that the memories are precise, never edited and inescapable.*",
+      "vi": "*Duncan không thích câu hỏi này. Hắn biết rằng theo một cách rất đặc biệt, ta chính là cha ta. Hắn biết ta có thể nói bằng giọng nói và nhân cách của cha ta, rằng những ký ức đó thật chính xác, không bao giờ bị chỉnh sửa và không thể trốn tránh.*"
+    },
+    {
+      "id": "c013_p0136",
+      "en": "*Reluctantly, he says: “Well . .* *. if you want.”*",
+      "vi": "*Một cách miễn cưỡng, hắn nói: “Chà... nếu ngài muốn.”*"
+    },
+    {
+      "id": "c013_p0137",
+      "en": "*“Duncan, I am all of them and I know. There has never been a truly selfless rebel, just hypocrites—conscious hypocrites or unconscious hypocrites, it’s all the same.”*",
+      "vi": "*“Duncan, ta là tất cả bọn họ và ta biết rõ. Chưa bao giờ có một kẻ nổi loạn thực sự vô tư, chỉ có những kẻ đạo đức giả—những kẻ đạo đức giả có ý thức hoặc vô ý thức, tất cả đều như nhau cả thôi.”*"
+    },
+    {
+      "id": "c013_p0138",
+      "en": "*That stirs up a small hornet’s nest among my ancestral memories. Some of them have never given up the belief that they and they alone held the key to all of humankind’s problems. Well, in that, they are like me. I can sympathize even while I tell them that failure is its own demonstration.*",
+      "vi": "*Điều đó khuấy động một tổ ong bắp cày nhỏ trong những ký ức tổ tiên của ta. Một vài người trong số họ chưa bao giờ từ bỏ niềm tin rằng họ và chỉ mình họ nắm giữ chìa khóa cho mọi vấn đề của nhân loại. Chà, về điểm đó, họ giống ta. Ta có thể thông cảm ngay cả khi ta nói với họ rằng thất bại chính là minh chứng rõ ràng nhất.*"
+    },
+    {
+      "id": "c013_p0139",
+      "en": "*I am forced to block them off, though. There**’s no sense dwelling on them. They now are little more than poignant reminders . . . as is this Duncan who stands in front of me with his lasgun. . . .*",
+      "vi": "*Tuy nhiên, ta buộc phải ngăn chặn chúng lại. Chẳng có ý nghĩa gì khi cứ mãi đắm chìm vào chúng. Giờ đây chúng chẳng khác gì những lời nhắc nhở đau lòng... cũng giống như Duncan này đang đứng trước mặt ta với khẩu súng laser...*"
+    },
+    {
+      "id": "c013_p0140",
+      "en": "*Great Gods below! He has caught me napping. He has the lasgun in his hand and it is pointed at my face.*",
+      "vi": "*Lạy các vị thần linh thiêng! Hắn đã bắt quả tang ta đang lơ đễnh. Hắn đang cầm khẩu súng laser trên tay và nó đang chĩa thẳng vào mặt ta.*"
+    },
+    {
+      "id": "c013_p0141",
+      "en": "“You, Duncan? Have you betrayed me, too?”",
+      "vi": "“Ngươi sao, Duncan? Ngươi cũng phản bội ta rồi ư?”"
+    },
+    {
+      "id": "c013_p0142",
+      "en": "*Et tu, Brute?*",
+      "vi": "*Cả ngươi nữa sao, Brutus?*"
+    },
+    {
+      "id": "c013_p0143",
+      "en": "Every fiber of Leto’s awareness came to full alert. He could feel his body twitching. The worm-flesh had a will of its own.",
+      "vi": "Mọi sợi dây nhận thức của Leto đều chuyển sang trạng thái cảnh giác cao độ. Ngài có thể cảm thấy cơ thể mình đang co giật. Phần xác thịt giun cát có ý chí riêng của nó."
+    },
+    {
+      "id": "c013_p0144",
+      "en": "Idaho spoke with derision: “Tell me, Leto: How many times must I pay the debt of loyalty?”",
+      "vi": "Idaho lên tiếng với vẻ chế giễu: “Hãy nói cho ta biết, Leto: Ta phải trả món nợ lòng trung thành này bao nhiêu lần nữa đây?”"
+    },
+    {
+      "id": "c013_p0145",
+      "en": "Leto recognized the inner question: *“**How many of me have there been?”* The Duncans always wanted to know this. Every Duncan asked it and no answer satisfied. They doubted.",
+      "vi": "Leto nhận ra câu hỏi ẩn sâu bên trong: *“Đã có bao nhiêu phiên bản của ta tồn tại?”* Những Duncan luôn muốn biết điều đó. Duncan nào cũng hỏi và chẳng câu trả lời nào làm họ thỏa mãn. Họ luôn nghi ngờ."
+    },
+    {
+      "id": "c013_p0146",
+      "en": "In his saddest Muad’Dib voice, Leto asked: “Do you take no pride in my admiration, Duncan? Haven’t you ever wondered what it is about you that makes me desire you as my constant companion through the centuries?”",
+      "vi": "Bằng giọng nói buồn bã nhất của Muad’Dib, Leto hỏi: “Ngươi không lấy làm tự hào vì sự ngưỡng mộ của ta sao, Duncan? Ngươi chưa bao giờ tự hỏi điều gì ở ngươi khiến ta khao khát có ngươi làm người bạn đồng hành không đổi suốt nhiều thế kỷ qua ư?”"
+    },
+    {
+      "id": "c013_p0147",
+      "en": "“You know me to be the ultimate fool!”",
+      "vi": "“Ngài biết ta là kẻ khờ khạo tột cùng!”"
+    },
+    {
+      "id": "c013_p0148",
+      "en": "“Duncan!”",
+      "vi": "“Duncan!”"
+    },
+    {
+      "id": "c013_p0149",
+      "en": "The voice of an angry Muad’Dib could always be counted on to shatter Idaho. Despite the fact that Idaho knew no Bene Gesserit had ever mastered the powers of Voice as Leto had mastered them, it was predictable that he would dance to this one voice. The lasgun wavered in his hand.",
+      "vi": "Giọng nói của một Muad’Dib đang giận dữ luôn có thể khiến Idaho tan vỡ. Mặc dù Idaho biết không một Bene Gesserit nào từng làm chủ được sức mạnh của Giọng Nói như Leto, nhưng việc hắn nhảy múa theo giọng nói này là điều đã được tiên liệu. Khẩu súng laser trên tay hắn chao đảo."
+    },
+    {
+      "id": "c013_p0150",
+      "en": "That was enough. Leto was off the cart in a hurtling roll. Idaho had never seen him leave the cart this way, had not even suspected it could happen. For Leto, there were only two requirements—a real threat which the worm-body could sense and the release of that body. The rest was automatic and the speed of it always astonished even Leto.",
+      "vi": "Thế là đủ. Leto lao ra khỏi xe lăn trong một cú cuộn mình thần tốc. Idaho chưa bao giờ thấy ngài rời khỏi xe theo cách này, thậm chí còn không nghi ngờ rằng điều đó có thể xảy ra. Đối với Leto, chỉ cần hai điều kiện—một mối đe dọa thực sự mà cơ thể giun cát có thể cảm nhận được và sự giải phóng cơ thể đó. Phần còn lại là tự động, và tốc độ của nó luôn khiến ngay cả Leto cũng phải kinh ngạc."
+    },
+    {
+      "id": "c013_p0151",
+      "en": "The lasgun was his major concern. It could scratch him badly, but few understood the abilities of the pre-worm body to deal with heat.",
+      "vi": "Khẩu súng laser là mối bận tâm lớn nhất của ngài. Nó có thể gây ra những vết thương nghiêm trọng, nhưng ít ai hiểu được khả năng chịu nhiệt của cơ thể tiền-giun cát."
+    },
+    {
+      "id": "c013_p0152",
+      "en": "Leto struck Idaho while rolling and the lasgun was deflected as it was fired. One of the useless flippers which had been Leto’s legs and feet sent a shocking burst of sensations crashing into his awareness. For an instant, there was only pain. But the worm-body was free to act and reflexes ignited a violent paroxysm of flopping. Leto heard bones cracking. The lasgun was thrown far across the floor of the crypt by a spasmodic jerk of Idaho’s hand.",
+      "vi": "Leto tấn công Idaho khi đang cuộn mình và khẩu súng laser bị chệch hướng ngay khi khai hỏa. Một trong những chiếc vây vô dụng vốn là chân và bàn chân của Leto đã gửi một luồng cảm giác chấn động vào nhận thức của ngài. Trong một khoảnh khắc, chỉ còn lại nỗi đau. Nhưng cơ thể giun cát đã được tự do hành động và các phản xạ kích hoạt một cơn co thắt dữ dội. Leto nghe thấy tiếng xương gãy. Khẩu súng laser bị văng xa trên sàn hầm mộ bởi một cái giật mạnh co thắt từ tay Idaho."
+    },
+    {
+      "id": "c013_p0153",
+      "en": "Rolling off of Idaho, Leto poised himself for a renewed attack but there was no need. The injured flipper still sent pain signals and he sensed that the tip of the flipper had been burned away. The sandtrout skin already had sealed the wound. The pain had eased to an ugly throbbing.",
+      "vi": "Lăn khỏi người Idaho, Leto thủ thế cho một đợt tấn công mới nhưng không cần thiết nữa. Chiếc vây bị thương vẫn gửi tín hiệu đau đớn và ngài cảm nhận được đầu vây đã bị thiêu rụi. Lớp da ấu trùng cát đã kịp thời bịt kín vết thương. Cơn đau dịu đi thành một cảm giác nhức nhối khó chịu."
+    },
+    {
+      "id": "c013_p0154",
+      "en": "Idaho stirred. There could be little doubt that he had been mortally injured. His chest was visibly crushed. There was obvious agony when he tried to breathe, but he opened his eyes and stared up at Leto.",
+      "vi": "Idaho cựa quậy. Không còn nghi ngờ gì nữa, hắn đã bị thương chí mạng. Lồng ngực hắn bị nghiền nát rõ rệt. Hắn đau đớn tột cùng khi cố gắng thở, nhưng hắn vẫn mở mắt và nhìn lên Leto."
+    },
+    {
+      "id": "c013_p0155",
+      "en": "*The persistence of these mortal possessions!* Leto thought.",
+      "vi": "*Sự dai dẳng của những thực thể hữu tử này!* Leto nghĩ."
+    },
+    {
+      "id": "c013_p0156",
+      "en": "“Siona,” Idaho gasped.",
+      "vi": "“Siona,” Idaho thều thào."
+    },
+    {
+      "id": "c013_p0157",
+      "en": "Leto saw the life leave him then.",
+      "vi": "Leto nhìn thấy sự sống rời bỏ hắn ngay lúc đó."
+    },
+    {
+      "id": "c013_p0158",
+      "en": "*Interesting*, Leto thought. *Is it possible that this Duncan and Siona . . . No! This Duncan always displayed a true sneering disdain for Siona’s foolishness.*",
+      "vi": "*Thú vị thật*, Leto nghĩ. *Liệu có khả năng Duncan này và Siona... Không! Duncan này luôn thể hiện sự khinh miệt rõ rệt đối với sự ngu ngốc của Siona.*"
+    },
+    {
+      "id": "c013_p0159",
+      "en": "Leto climbed back onto the Royal Cart. That had been a close one. There could be little doubt that the Duncan had been aiming for the *brain.* Leto was always aware that his hands and feet were vulnerable, but he had allowed no one to learn that what had once been his brain was no longer directly associated with his face. It was not even a brain of human dimensions anymore, but had spread in nodal congeries throughout his body. He had told this to no one but his journals.",
+      "vi": "Leto leo trở lại Xe Hoàng gia. Một tình huống suýt soát. Không còn nghi ngờ gì nữa, Duncan đó đã nhắm vào não bộ. Leto luôn ý thức được rằng tay chân mình là điểm yếu, nhưng ngài không cho phép bất cứ ai biết rằng thứ từng là não bộ của ngài không còn liên kết trực tiếp với khuôn mặt nữa. Nó thậm chí không còn là bộ não với kích thước con người, mà đã lan tỏa thành những nút thắt khắp cơ thể ngài. Ngài chưa từng nói điều này với ai ngoại trừ những cuốn nhật ký của mình."
+    }
+  ]
+}

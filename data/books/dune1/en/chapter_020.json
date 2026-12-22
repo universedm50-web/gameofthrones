@@ -1,0 +1,932 @@
+{
+  "chapter_id": "chapter_020",
+  "source_file": "xhtml/chapter012.xhtml",
+  "title_en": "Chapter 12",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c020_p0001",
+      "en": "Over the exit of the Arrakeen landing field, crudely carved as though with a poor instrument, there was an inscription that Muad’Dib was to repeat many times. He saw it that first night on Arrakis, having been brought to the ducal command post to participate in his father’s first full staff conference. The words of the inscription were a plea to those leaving Arrakis, but they fell with dark import on the eyes of a boy who had just escaped a close brush with death. They said: “O you who know what we suffer here, do not forget us in your prayers.”"
+    },
+    {
+      "id": "c020_p0002",
+      "en": "—FROM “MANUAL OF MUAD’DIB”\nBY THE PRINCESS IRULAN"
+    },
+    {
+      "id": "c020_p0003",
+      "en": "“The whole theory of warfare is calculated risk,” the Duke said, “but when it comes to risking your own family, the element of *calculation* gets submerged in…other things.”"
+    },
+    {
+      "id": "c020_p0004",
+      "en": "He knew he wasn’t holding in his anger as well as he should, and he turned, strode down the length of the long table and back."
+    },
+    {
+      "id": "c020_p0005",
+      "en": "The Duke and Paul were alone in the conference room at the landing field. It was an empty-sounding room, furnished only with the long table, old-fashioned three-legged chairs around it, and a map board and projector at one end. Paul sat at the table near the map board. He had told his father the experience with the hunter-seeker and given the reports that a traitor threatened him."
+    },
+    {
+      "id": "c020_p0006",
+      "en": "The Duke stopped across from Paul, pounded the table: “Hawat told me that house was secure!”"
+    },
+    {
+      "id": "c020_p0007",
+      "en": "Paul spoke hesitantly: “I was angry, too—at first. And I blamed Hawat. But the threat came from outside the house. It was simple, clever, and direct. And it would’ve succeeded were it not for the training given me by you and many others—including Hawat.”"
+    },
+    {
+      "id": "c020_p0008",
+      "en": "“Are you defending him?” the Duke demanded."
+    },
+    {
+      "id": "c020_p0009",
+      "en": "“Yes.”"
+    },
+    {
+      "id": "c020_p0010",
+      "en": "“He’s getting old. That’s it. He should be—”"
+    },
+    {
+      "id": "c020_p0011",
+      "en": "“He’s wise with much experience,” Paul said. “How many of Hawat’s mistakes can you recall?”"
+    },
+    {
+      "id": "c020_p0012",
+      "en": "“I should be the one defending him,” the Duke said. “Not you.”"
+    },
+    {
+      "id": "c020_p0013",
+      "en": "Paul smiled."
+    },
+    {
+      "id": "c020_p0014",
+      "en": "Leto sat down at the head of the table, put a hand over his son’s. “You’ve…matured lately, Son.” He lifted his hand. “It gladdens me.” He matched his son’s smile. “Hawat will punish himself. He’ll direct more anger against himself over this than both of us together could pour on him.”"
+    },
+    {
+      "id": "c020_p0015",
+      "en": "Paul glanced toward the darkened windows beyond the map board, looked at the night’s blackness. Room lights reflected from a balcony railing out there. He saw movement and recognized the shape of a guard in Atreides uniform. Paul looked back at the white wall behind his father, then down to the shiny surface of the table, seeing his own hands clenched into fists there."
+    },
+    {
+      "id": "c020_p0016",
+      "en": "The door opposite the Duke banged open. Thufir Hawat strode through it looking older and more leathery than ever. He paced down the length of the table, stopped at attention facing Leto."
+    },
+    {
+      "id": "c020_p0017",
+      "en": "“My Lord,” he said, speaking to a point over Leto’s head, “I have just learned how I failed you. It becomes necessary that I tender my resig—”"
+    },
+    {
+      "id": "c020_p0018",
+      "en": "“Oh, sit down and stop acting the fool,” the Duke said. He waved to the chair across from Paul. “If you made a mistake, it was in *over*estimating the Harkonnens. Their simple minds came up with a simple trick. We didn’t count on simple tricks. And my son has been at great pains to point out to me that he came through this largely because of your training. You didn’t fail there!” He tapped the back of the empty chair. “Sit down, I say!”"
+    },
+    {
+      "id": "c020_p0019",
+      "en": "Hawat sank into the chair. “But—”"
+    },
+    {
+      "id": "c020_p0020",
+      "en": "“I’ll hear no more of it,” the Duke said. “The incident is past. We have more pressing business. Where are the others?”"
+    },
+    {
+      "id": "c020_p0021",
+      "en": "“I asked them to wait outside while I—”"
+    },
+    {
+      "id": "c020_p0022",
+      "en": "“Call them in.”"
+    },
+    {
+      "id": "c020_p0023",
+      "en": "Hawat looked into Leto’s eyes. “Sire, I—”"
+    },
+    {
+      "id": "c020_p0024",
+      "en": "“I know who my true friends are, Thufir,” the Duke said. “Call in the men.”"
+    },
+    {
+      "id": "c020_p0025",
+      "en": "Hawat swallowed. “At once, my Lord.” He swiveled in the chair, called to the open door: “Gurney, bring them in.”"
+    },
+    {
+      "id": "c020_p0026",
+      "en": "Halleck led the file of men into the room, the staff officers looking grimly serious followed by the younger aides and specialists, an air of eagerness among them. Brief scuffing sounds echoed around the room as the men took seats. A faint smell of rachag stimulant wafted down the table."
+    },
+    {
+      "id": "c020_p0027",
+      "en": "“There’s coffee for those who want it,” the Duke said."
+    },
+    {
+      "id": "c020_p0028",
+      "en": "He looked over his men, thinking: *They’re a good crew. A man could do far worse for this kind of war.* He waited while coffee was brought in from the adjoining room and served, noting the tiredness in some of the faces."
+    },
+    {
+      "id": "c020_p0029",
+      "en": "Presently, he put on his mask of quiet efficiency, stood up and commanded their attention with a knuckle rap against the table."
+    },
+    {
+      "id": "c020_p0030",
+      "en": "“Well, gentlemen,” he said, “our civilization appears to’ve fallen so deeply into the habit of invasion that we cannot even obey a simple order of the Imperium without the old ways cropping up.”"
+    },
+    {
+      "id": "c020_p0031",
+      "en": "Dry chuckles sounded around the table, and Paul realized that his father had said the precisely correct thing in precisely the correct tone to lift the mood here. Even the hint of fatigue in his voice was right."
+    },
+    {
+      "id": "c020_p0032",
+      "en": "“I think first we’d better learn if Thufir has anything to add to his report on the Fremen,” the Duke said. “Thufir?”"
+    },
+    {
+      "id": "c020_p0033",
+      "en": "Hawat glanced up. “I’ve some economic matters to go into after my general report, Sire, but I can say now that the Fremen appear more and more to be the allies we need. They’re waiting now to see if they can trust us, but they appear to be dealing openly. They’ve sent us a gift—stillsuits of their own manufacture…maps of certain desert areas surrounding strongpoints the Harkonnens left behind….” He glanced down at the table. “Their intelligence reports have proved completely reliable and have helped us considerably in our dealings with the Judge of the Change. They’ve also sent some incidental things—jewelry for the Lady Jessica, spice liquor, candy, medicinals. My men are processing the lot right now. There appears to be no trickery.”"
+    },
+    {
+      "id": "c020_p0034",
+      "en": "“You like these people, Thufir?” asked a man down the table."
+    },
+    {
+      "id": "c020_p0035",
+      "en": "Hawat turned to face his questioner. “Duncan Idaho says they’re to be admired.”"
+    },
+    {
+      "id": "c020_p0036",
+      "en": "Paul glanced at his father, back to Hawat, ventured a question: “Have you any new information on how many Fremen there are?”"
+    },
+    {
+      "id": "c020_p0037",
+      "en": "Hawat looked at Paul. “From food processing and other evidence, Idaho estimates the cave complex he visited consisted of some ten thousand people, all told. Their leader said he ruled a sietch of two thousand hearths. We’ve reason to believe there are a great many such sietch communities. All seem to give their allegiance to someone called Liet.”"
+    },
+    {
+      "id": "c020_p0038",
+      "en": "“That’s something new,” Leto said."
+    },
+    {
+      "id": "c020_p0039",
+      "en": "“It could be an error on my part, Sire. There are things to suggest this Liet may be a local deity.”"
+    },
+    {
+      "id": "c020_p0040",
+      "en": "Another man down the table cleared his throat, asked: “Is it certain they deal with the smugglers?”"
+    },
+    {
+      "id": "c020_p0041",
+      "en": "“A smuggler caravan left this sietch while Idaho was there, carrying a heavy load of spice. They used pack beasts and indicated they faced an eighteen-day journey.”"
+    },
+    {
+      "id": "c020_p0042",
+      "en": "“It appears,” the Duke said, “that the smugglers have redoubled their operations during this period of unrest. This deserves some careful thought. We shouldn’t worry too much about unlicensed frigates working off our planet—it’s always done. But to have them completely outside our observation—that’s not good.”"
+    },
+    {
+      "id": "c020_p0043",
+      "en": "“You have a plan, Sire,” Hawat asked."
+    },
+    {
+      "id": "c020_p0044",
+      "en": "The Duke looked at Halleck. “Gurney, I want you to head a delegation, an embassy if you will, to contact these romantic businessmen. Tell them I’ll ignore their operations as long as they give me a ducal tithe. Hawat here estimates that graft and extra fighting men heretofore required in their operations have been costing them four times that amount.”"
+    },
+    {
+      "id": "c020_p0045",
+      "en": "“What if the Emperor gets wind of this?” Halleck asked. “He’s very jealous of his CHOAM profits, m’Lord.”"
+    },
+    {
+      "id": "c020_p0046",
+      "en": "Leto smiled. “We’ll bank the entire tithe openly in the name of Shaddam IV and deduct it legally from our levy support costs. Let the Harkonnens fight that! And we’ll be ruining a few more of the locals who grew fat under the Harkonnen system. No more graft!”"
+    },
+    {
+      "id": "c020_p0047",
+      "en": "A grin twisted Halleck’s face. “Ahh, m’Lord, a beautiful low blow. Would that I could see the Baron’s face when he learns of this.”"
+    },
+    {
+      "id": "c020_p0048",
+      "en": "The Duke turned to Hawat. “Thufir, did you get those account books you said you could buy?”"
+    },
+    {
+      "id": "c020_p0049",
+      "en": "“Yes, my Lord. They’re being examined in detail even now. I’ve skimmed them, though, and can give a first approximation.”"
+    },
+    {
+      "id": "c020_p0050",
+      "en": "“Give it, then.”"
+    },
+    {
+      "id": "c020_p0051",
+      "en": "“The Harkonnens took ten billion solaris out of here every three hundred and thirty Standard days.”"
+    },
+    {
+      "id": "c020_p0052",
+      "en": "A muted gasp ran around the table. Even the younger aides, who had been betraying some boredom, sat up straighter and exchanged wide-eyed looks."
+    },
+    {
+      "id": "c020_p0053",
+      "en": "Halleck murmured: “‘For they shall suck of the abundance of the seas and of the treasure hid in the sand.’”"
+    },
+    {
+      "id": "c020_p0054",
+      "en": "“You see, gentlemen,” Leto said. “Is there anyone here so naive he believes the Harkonnens have quietly packed up and walked away from all this merely because the Emperor ordered it?”"
+    },
+    {
+      "id": "c020_p0055",
+      "en": "There was a general shaking of heads, murmurous agreement."
+    },
+    {
+      "id": "c020_p0056",
+      "en": "“We will have to take it at the point of the sword,” Leto said. He turned to Hawat. “This’d be a good point to report on equipment. How many sandcrawlers, harvesters, spice factories, and supporting equipment have they left us?”"
+    },
+    {
+      "id": "c020_p0057",
+      "en": "“A full complement, as it says in the Imperial inventory audited by the Judge of the Change, my Lord,” Hawat said. He gestured for an aide to pass him a folder, opened the folder on the table in front of him. “They neglect to mention that less than half the crawlers are operable, that only about a third have carryalls to fly them to spice sands—that everything the Harkonnens left us is ready to break down and fall apart. We’ll be lucky to get half the equipment into operation and luckier yet if a fourth of it’s still working six months from now.”"
+    },
+    {
+      "id": "c020_p0058",
+      "en": "“Pretty much as we expected,” Leto said. “What’s the firm estimate on basic equipment?”"
+    },
+    {
+      "id": "c020_p0059",
+      "en": "Hawat glanced at his folder. “About nine hundred and thirty harvester factories that can be sent out in a few days. About sixty-two hundred and fifty ornithopters for survey, scouting, and weather observation…carryalls, a little under a thousand.”"
+    },
+    {
+      "id": "c020_p0060",
+      "en": "Halleck said: “Wouldn’t it be cheaper to reopen negotiations with the Guild for permission to orbit a frigate as a weather satellite?”"
+    },
+    {
+      "id": "c020_p0061",
+      "en": "The Duke looked at Hawat. “Nothing new there, eh, Thufir?”"
+    },
+    {
+      "id": "c020_p0062",
+      "en": "“We must pursue other avenues for now,” Hawat said. “The Guild agent wasn’t really negotiating with us. He was merely making it plain—one Mentat to another—that the price was out of our reach and would remain so no matter how long a reach we develop. Our task is to find out why before we approach him again.”"
+    },
+    {
+      "id": "c020_p0063",
+      "en": "One of Halleck’s aides down the table swiveled in his chair, snapped: “There’s no justice in this!”"
+    },
+    {
+      "id": "c020_p0064",
+      "en": "“Justice?” The Duke looked at the man. “Who asks for justice? We make our own justice. We make it here on Arrakis—win or die. Do you regret casting your lot with us, sir?”"
+    },
+    {
+      "id": "c020_p0065",
+      "en": "The man stared at the Duke, then: “No, Sire. You couldn’t turn and I could do nought but follow you. Forgive the outburst, but….” He shrugged. “…we must all feel bitter at times.”"
+    },
+    {
+      "id": "c020_p0066",
+      "en": "“Bitterness I understand,” the Duke said. “But let us not rail about justice as long as we have arms and the freedom to use them. Do any of the rest of you harbor bitterness? If so, let it out. This is friendly council where any man may speak his mind.”"
+    },
+    {
+      "id": "c020_p0067",
+      "en": "Halleck stirred, said: “I think what rankles, Sire, is that we’ve had no volunteers from the other Great Houses. They address you as ‘Leto the Just’ and promise eternal friendship, but only as long as it doesn’t cost them anything.”"
+    },
+    {
+      "id": "c020_p0068",
+      "en": "“They don’t know yet who’s going to win this exchange,” the Duke said. “Most of the Houses have grown fat by taking few risks. One cannot truly blame them for this; one can only despise them.” He looked at Hawat. “We were discussing equipment. Would you care to project a few examples to familiarize the men with this machinery?”"
+    },
+    {
+      "id": "c020_p0069",
+      "en": "Hawat nodded, gestured to an aide at the projector."
+    },
+    {
+      "id": "c020_p0070",
+      "en": "A solido tri-D projection appeared on the table surface about a third of the way down from the Duke. Some of the men farther along the table stood up to get a better look at it."
+    },
+    {
+      "id": "c020_p0071",
+      "en": "Paul leaned forward, staring at the machine."
+    },
+    {
+      "id": "c020_p0072",
+      "en": "Scaled against the tiny projected human figures around it, the thing was about one hundred and twenty meters long and about forty meters wide. It was basically a long, buglike body moving on independent sets of wide tracks."
+    },
+    {
+      "id": "c020_p0073",
+      "en": "“This is a harvester factory,” Hawat said. “We chose one in good repair for this projection. There’s one dragline outfit that came in with the first team of Imperial ecologists, though, and it’s still running…although I don’t know how…or why.”"
+    },
+    {
+      "id": "c020_p0074",
+      "en": "“If that’s the one they call ‘Old Maria,’ it belongs in a museum,” an aide said. “I think the Harkonnens kept it as a punishment job, a threat hanging over their workers’ heads. Be good or you’ll be assigned to Old Maria.”"
+    },
+    {
+      "id": "c020_p0075",
+      "en": "Chuckles sounded around the table."
+    },
+    {
+      "id": "c020_p0076",
+      "en": "Paul held himself apart from the humor, his attention focused on the projection and the question that filled his mind. He pointed to the image on the table, said: “Thufir, are there sandworms big enough to swallow that whole?”"
+    },
+    {
+      "id": "c020_p0077",
+      "en": "Quick silence settled on the table. The Duke cursed under his breath, then thought: *No—they have to face the realities here.*"
+    },
+    {
+      "id": "c020_p0078",
+      "en": "“There’re worms in the deep desert could take this entire factory in one gulp,” Hawat said. “Up here closer to the Shield Wall where most of the spicing’s done there are plenty of worms that could cripple this factory and devour it at their leisure.”"
+    },
+    {
+      "id": "c020_p0079",
+      "en": "“Why don’t we shield them?” Paul asked."
+    },
+    {
+      "id": "c020_p0080",
+      "en": "“According to Idaho’s report,” Hawat said, “shields are dangerous in the desert. A body-size shield will call every worm for hundreds of meters around. It appears to drive them into a killing frenzy. We’ve the Fremen word on this and no reason to doubt it. Idaho saw no evidence of shield equipment at the sietch.”"
+    },
+    {
+      "id": "c020_p0081",
+      "en": "“None at all?” Paul asked."
+    },
+    {
+      "id": "c020_p0082",
+      "en": "“It’d be pretty hard to conceal that kind of thing among several thousand people,” Hawat said. “Idaho had free access to every part of the sietch. He saw no shields or any indication of their use.”"
+    },
+    {
+      "id": "c020_p0083",
+      "en": "“It’s a puzzle,” the Duke said."
+    },
+    {
+      "id": "c020_p0084",
+      "en": "“The Harkonnens certainly used plenty of shields here,” Hawat said. “They had repair depots in every garrison village, and their accounts show a heavy expenditure for shield replacements and parts.”"
+    },
+    {
+      "id": "c020_p0085",
+      "en": "“Could the Fremen have a way of nullifying shields?” Paul asked."
+    },
+    {
+      "id": "c020_p0086",
+      "en": "“It doesn’t seem likely,” Hawat said. “It’s theoretically possible, of course—a shire-sized static counter charge is supposed to do the trick, but no one’s ever been able to put it to the test.”"
+    },
+    {
+      "id": "c020_p0087",
+      "en": "“We’d have heard about it before now,” Halleck said. “The smugglers have close contact with the Fremen and would’ve acquired such a device if it were available. And they’d have had no inhibitions against marketing it off planet.”"
+    },
+    {
+      "id": "c020_p0088",
+      "en": "“I don’t like an unanswered question of this importance,” Leto said. “Thufir, I want you to give top priority to solution of this problem.”"
+    },
+    {
+      "id": "c020_p0089",
+      "en": "“We’re already working on it, my Lord.” He cleared his throat. “Ah-h, Idaho did say one thing: he said you couldn’t mistake the Fremen attitude toward shields. He said they were mostly amused by them.”"
+    },
+    {
+      "id": "c020_p0090",
+      "en": "The Duke frowned, then: “The subject under discussion is spicing equipment.”"
+    },
+    {
+      "id": "c020_p0091",
+      "en": "Hawat gestured to his aide at the projector."
+    },
+    {
+      "id": "c020_p0092",
+      "en": "The solido-image of the harvester factory was replaced by a projection of a winged device that dwarfed the images of human figures around it. “This is a carryall,” Hawat said. “It’s essentially a large ’thopter, whose sole function is to deliver a factory to spice-rich sands, then to rescue the factory when a sandworm appears. They always appear. Harvesting the spice is a process of getting in and getting out with as much as possible.”"
+    },
+    {
+      "id": "c020_p0093",
+      "en": "“Admirably suited to Harkonnen morality,” the Duke said."
+    },
+    {
+      "id": "c020_p0094",
+      "en": "Laughter was abrupt and too loud."
+    },
+    {
+      "id": "c020_p0095",
+      "en": "An ornithopter replaced the carryall in the projection focus."
+    },
+    {
+      "id": "c020_p0096",
+      "en": "“These ’thopters are fairly conventional,” Hawat said. “Major modifications give them extended range. Extra care has been used in sealing essential areas against sand and dust. Only about one in thirty is shielded—possibly discarding the shield generator’s weight for greater range.”"
+    },
+    {
+      "id": "c020_p0097",
+      "en": "“I don’t like this de-emphasis on shields,” the Duke muttered. And he thought: *Is this the Harkonnen secret? Does it mean we won’t even be able to escape on shielded frigates if all goes against us?* He shook his head sharply to drive out such thoughts, said: “Let’s get to the working estimate. What’ll our profit figure be?”"
+    },
+    {
+      "id": "c020_p0098",
+      "en": "Hawat turned two pages in his notebook. “After assessing the repairs and operable equipment, we’ve worked out a first estimate on operating costs. It’s based naturally on a depreciated figure for a clear safety margin.” He closed his eyes in Mentat semitrance, said: “Under the Harkonnens, maintenance and salaries were held to fourteen per cent. We’ll be lucky to make it at thirty per cent at first. With reinvestment and growth factors accounted for, including the CHOAM percentage and military costs, our profit margin will be reduced to a very narrow six or seven per cent until we can replace worn-out equipment. We then should be able to boost it up to twelve or fifteen per cent where it belongs.” He opened his eyes. “Unless my Lord wishes to adopt Harkonnen methods.”"
+    },
+    {
+      "id": "c020_p0099",
+      "en": "“We’re working for a solid and permanent planetary base,” the Duke said. “We have to keep a large percentage of the people happy—especially the Fremen.”"
+    },
+    {
+      "id": "c020_p0100",
+      "en": "“Most especially the Fremen,” Hawat agreed."
+    },
+    {
+      "id": "c020_p0101",
+      "en": "“Our supremacy on Caladan,” the Duke said, “depended on sea and air power. Here, we must develop something I choose to call *desert* power. This may include air power, but it’s possible it may not. I call your attention to the lack of ’thopter shields.” He shook his head. “The Harkonnens relied on turnover from off planet for some of their key personnel. We don’t dare. Each new lot would have its quota of provocateurs.”"
+    },
+    {
+      "id": "c020_p0102",
+      "en": "“Then we’ll have to be content with far less profit and a reduced harvest,” Hawat said. “Our output the first two seasons should be down a third from the Harkonnen average.”"
+    },
+    {
+      "id": "c020_p0103",
+      "en": "“There it is,” the Duke said, “exactly as we expected. We’ll have to move fast with the Fremen. I’d like five full battalions of Fremen troops before the first CHOAM audit.”"
+    },
+    {
+      "id": "c020_p0104",
+      "en": "“That’s not much time, Sire,” Hawat said."
+    },
+    {
+      "id": "c020_p0105",
+      "en": "“We don’t have much time, as you well know. They’ll be here with Sardaukar disguised as Harkonnens at the first opportunity. How many do you think they’ll ship in, Thufir?”"
+    },
+    {
+      "id": "c020_p0106",
+      "en": "“Four or five battalions all told, Sire. No more, Guild troop-transport costs being what they are.”"
+    },
+    {
+      "id": "c020_p0107",
+      "en": "“Then five battalions of Fremen plus our own forces ought to do it. Let us have a few captive Sardaukar to parade in front of the Landsraad Council and matters will be much different—profits or no profits.”"
+    },
+    {
+      "id": "c020_p0108",
+      "en": "“We’ll do our best, Sire.”"
+    },
+    {
+      "id": "c020_p0109",
+      "en": "Paul looked at his father, back to Hawat, suddenly conscious of the Mentat’s great age, aware that the old man had served three generations of Atreides. *Aged.* It showed in the rheumy shine of the brown eyes, in the cheeks cracked and burned by exotic weathers, in the rounded curve of the shoulders and the thin set of his lips with the cranberry-colored stain of sapho juice."
+    },
+    {
+      "id": "c020_p0110",
+      "en": "*So much depends on one aged man*, Paul thought."
+    },
+    {
+      "id": "c020_p0111",
+      "en": "“We’re presently in a war of assassins,” the Duke said, “but it has not achieved full scale. Thufir, what’s the condition of the Harkonnen machine here?”"
+    },
+    {
+      "id": "c020_p0112",
+      "en": "“We’ve eliminated two hundred and fifty-nine of their key people, my Lord. No more than three Harkonnen cells remain—perhaps a hundred people in all.”"
+    },
+    {
+      "id": "c020_p0113",
+      "en": "“These Harkonnen creatures you eliminated,” the Duke said, “were they propertied?”"
+    },
+    {
+      "id": "c020_p0114",
+      "en": "“Most were well situated, my Lord—in the entrepreneur class.”"
+    },
+    {
+      "id": "c020_p0115",
+      "en": "“I want you to forge certificates of allegiance over the signatures of each of them,” the Duke said. “File copies with the Judge of the Change. We’ll take the legal position that they stayed under false allegiance. Confiscate their property, take everything, turn out their families, strip them. And make sure the Crown gets its ten per cent. It must be entirely legal.”"
+    },
+    {
+      "id": "c020_p0116",
+      "en": "Thufir smiled, revealing red-stained teeth beneath the carmine lips. “A move worthy of your grandsire, my Lord. It shames me I didn’t think of it first.”"
+    },
+    {
+      "id": "c020_p0117",
+      "en": "Halleck frowned across the table, noticing a deep scowl on Paul’s face. The others were smiling and nodding."
+    },
+    {
+      "id": "c020_p0118",
+      "en": "*It’s wrong*, Paul thought. *This’ll only make the others fight all the harder. They’ve nothing to gain by surrendering.*"
+    },
+    {
+      "id": "c020_p0119",
+      "en": "He knew the actual no-holds-barred convention that ruled in kanly, but this was the sort of move that could destroy them even as it gave them victory."
+    },
+    {
+      "id": "c020_p0120",
+      "en": "“‘I have been a stranger in a strange land,’” Halleck quoted."
+    },
+    {
+      "id": "c020_p0121",
+      "en": "Paul stared at him, recognizing the quotation from the O.C. Bible, wondering: *Does Gurney, too, wish an end to devious plots?*"
+    },
+    {
+      "id": "c020_p0122",
+      "en": "The Duke glanced at the darkness out the windows, looked back at Halleck. “Gurney, how many of those sandworkers did you persuade to stay with us?”"
+    },
+    {
+      "id": "c020_p0123",
+      "en": "“Two hundred eighty-six in all, Sire. I think we should take them and consider ourselves lucky. They’re all in useful categories.”"
+    },
+    {
+      "id": "c020_p0124",
+      "en": "“No more?” The Duke pursed his lips, then: “Well, pass the word along to—”"
+    },
+    {
+      "id": "c020_p0125",
+      "en": "A disturbance at the door interrupted him. Duncan Idaho came through the guard there, hurried down the length of the table and bent over the Duke’s ear."
+    },
+    {
+      "id": "c020_p0126",
+      "en": "Leto waved him back, said: “Speak out, Duncan. You can see this is strategy staff.”"
+    },
+    {
+      "id": "c020_p0127",
+      "en": "Paul studied Idaho, marking the feline movements, the swiftness of reflex that made him such a difficult weapons teacher to emulate. Idaho’s dark round face turned toward Paul, the cave-sitter eyes giving no hint of recognition, but Paul recognized the mask of serenity over excitement."
+    },
+    {
+      "id": "c020_p0128",
+      "en": "Idaho looked down the length of the table, said: “We’ve taken a force of Harkonnen mercenaries disguised as Fremen. The Fremen themselves sent us a courier to warn of the false band. In the attack, however, we found the Harkonnens had waylaid the Fremen courier—badly wounded him. We were bringing him here for treatment by our medics when he died. I’d seen how badly off the man was and stopped to do what I could. I surprised him in the attempt to throw something away.” Idaho glanced down at Leto. “A knife, m’Lord, a knife the like of which you’ve never seen.”"
+    },
+    {
+      "id": "c020_p0129",
+      "en": "“Crysknife?” someone asked."
+    },
+    {
+      "id": "c020_p0130",
+      "en": "“No doubt of it,” Idaho said. “Milky white and glowing with a light of its own like.” He reached into his tunic, brought out a sheath with a black-ridged handle protruding from it."
+    },
+    {
+      "id": "c020_p0131",
+      "en": "“Keep that blade in its sheath!”"
+    },
+    {
+      "id": "c020_p0132",
+      "en": "The voice came from the open door at the end of the room, a vibrant and penetrating voice that brought them all up, staring."
+    },
+    {
+      "id": "c020_p0133",
+      "en": "A tall, robed figure stood in the door, barred by the crossed swords of the guard. A light tan robe completely enveloped the man except for a gap in the hood and black veil that exposed eyes of total blue—no white in them at all."
+    },
+    {
+      "id": "c020_p0134",
+      "en": "“Let him enter,” Idaho whispered."
+    },
+    {
+      "id": "c020_p0135",
+      "en": "“Pass that man,” the Duke said."
+    },
+    {
+      "id": "c020_p0136",
+      "en": "The guards hesitated, then lowered their swords."
+    },
+    {
+      "id": "c020_p0137",
+      "en": "The man swept into the room, stood across from the Duke."
+    },
+    {
+      "id": "c020_p0138",
+      "en": "“This is Stilgar, chief of the sietch I visited, leader of those who warned us of the false band,” Idaho said."
+    },
+    {
+      "id": "c020_p0139",
+      "en": "“Welcome, sir,” Leto said. “And why shouldn’t we unsheath this blade?”"
+    },
+    {
+      "id": "c020_p0140",
+      "en": "Stilgar glanced at Idaho, said: “You observed the customs of cleanliness and honor among us. I would permit you to see the blade of the man you befriended.” His gaze swept the others in the room. “But I do not know these others. Would you have them defile an honorable weapon?”"
+    },
+    {
+      "id": "c020_p0141",
+      "en": "“I am the Duke Leto,” the Duke said. “Would you permit me to see this blade?”"
+    },
+    {
+      "id": "c020_p0142",
+      "en": "“I’ll permit you to earn the right to unsheath it,” Stilgar said, and, as a mutter of protest sounded around the table, he raised a thin, darkly veined hand. “I remind you this is the blade of one who befriended you.”"
+    },
+    {
+      "id": "c020_p0143",
+      "en": "In the waiting silence, Paul studied the man, sensing the aura of power that radiated from him. He was a leader—a *Fremen* leader."
+    },
+    {
+      "id": "c020_p0144",
+      "en": "A man near the center of the table across from Paul muttered: “Who’s he to tell us what rights we have on Arrakis?”"
+    },
+    {
+      "id": "c020_p0145",
+      "en": "“It is said that the Duke Leto Atreides rules with the consent of the governed,” the Fremen said. “Thus I must tell you the way it is with us: a certain responsibility falls on those who have seen a crysknife.” He passed a dark glance across Idaho. “They are ours. They may never leave Arrakis without our consent.”"
+    },
+    {
+      "id": "c020_p0146",
+      "en": "Halleck and several of the others started to rise, angry expressions on their faces. Halleck said: “The Duke Leto determines whether—”"
+    },
+    {
+      "id": "c020_p0147",
+      "en": "“One moment, please,” Leto said, and the very mildness of his voice held them. *This must not get out of hand*, he thought. He addressed himself to the Fremen: “Sir, I honor and respect the personal dignity of any man who respects my dignity. I am indeed indebted to you. And I *always* pay my debts. If it is your custom that this knife remain sheathed here, then it is so ordered—by *me*. And if there is any other way we may honor the man who died in our service, you have but to name it.”"
+    },
+    {
+      "id": "c020_p0148",
+      "en": "The Fremen stared at the Duke, then slowly pulled aside his veil, revealing a thin nose and full-lipped mouth in a glistening black beard. Deliberately he bent over the end of the table, spat on its polished surface."
+    },
+    {
+      "id": "c020_p0149",
+      "en": "As the men around the table started to surge to their feet, Idaho’s voice boomed across the room: “Hold!”"
+    },
+    {
+      "id": "c020_p0150",
+      "en": "Into the sudden charged stillness, Idaho said: “We thank you, Stilgar, for the gift of your body’s moisture. We accept it in the spirit with which it is given.” And Idaho spat on the table in front of the Duke."
+    },
+    {
+      "id": "c020_p0151",
+      "en": "Aside to the Duke, he said: “Remember how precious water is here, Sire. That was a token of respect.”"
+    },
+    {
+      "id": "c020_p0152",
+      "en": "Leto sank back into his own chair, caught Paul’s eye, a rueful grin on his son’s face, sensed the slow relaxation of tension around the table as understanding came to his men."
+    },
+    {
+      "id": "c020_p0153",
+      "en": "The Fremen looked at Idaho, said: “You measured well in my sietch, Duncan Idaho. Is there a bond on your allegiance to your Duke?”"
+    },
+    {
+      "id": "c020_p0154",
+      "en": "“He’s asking me to enlist with him, Sire,” Idaho said."
+    },
+    {
+      "id": "c020_p0155",
+      "en": "“Would he accept a dual allegiance?” Leto asked."
+    },
+    {
+      "id": "c020_p0156",
+      "en": "“You wish me to go with him, Sire?”"
+    },
+    {
+      "id": "c020_p0157",
+      "en": "“I wish you to make your own decision in the matter,” Leto said, and he could not keep the urgency out of his voice."
+    },
+    {
+      "id": "c020_p0158",
+      "en": "Idaho studied the Fremen. “Would you have me under these conditions, Stilgar? There’d be times when I’d have to return to serve my Duke.”"
+    },
+    {
+      "id": "c020_p0159",
+      "en": "“You fight well and you did your best for our friend,” Stilgar said. He looked at Leto. “Let it be thus: the man Idaho keeps the crysknife he holds as a mark of his allegiance to us. He must be cleansed, of course, and the rites observed, but this can be done. He will be Fremen and soldier of the Atreides. There is precedent for this: Liet serves two masters.”"
+    },
+    {
+      "id": "c020_p0160",
+      "en": "“Duncan?” Leto asked."
+    },
+    {
+      "id": "c020_p0161",
+      "en": "“I understand, Sire,” Idaho said."
+    },
+    {
+      "id": "c020_p0162",
+      "en": "“It is agreed, then,” Leto said."
+    },
+    {
+      "id": "c020_p0163",
+      "en": "“Your water is ours, Duncan Idaho,” Stilgar said. “The body of our friend remains with your Duke. His water is Atreides water. It is a bond between us.”"
+    },
+    {
+      "id": "c020_p0164",
+      "en": "Leto sighed, glanced at Hawat, catching the old Mentat’s eye. Hawat nodded, his expression pleased."
+    },
+    {
+      "id": "c020_p0165",
+      "en": "“I will await below,” Stilgar said, “while Idaho makes farewell with his friends. Turok was the name of our dead friend. Remember that when it comes time to release his spirit. You are friends of Turok.”"
+    },
+    {
+      "id": "c020_p0166",
+      "en": "Stilgar started to turn away."
+    },
+    {
+      "id": "c020_p0167",
+      "en": "“Will you not stay a while?” Leto asked."
+    },
+    {
+      "id": "c020_p0168",
+      "en": "The Fremen turned back, whipping his veil into place with a casual gesture, adjusting something beneath it. Paul glimpsed what looked like a thin tube before the veil settled into place."
+    },
+    {
+      "id": "c020_p0169",
+      "en": "“Is there reason to stay?” the Fremen asked."
+    },
+    {
+      "id": "c020_p0170",
+      "en": "“We would honor you,” the Duke said."
+    },
+    {
+      "id": "c020_p0171",
+      "en": "“Honor requires that I be elsewhere soon,” the Fremen said. He shot another glance at Idaho, whirled, and strode out past the door guards."
+    },
+    {
+      "id": "c020_p0172",
+      "en": "“If the other Fremen match him, we’ll serve each other well,” Leto said."
+    },
+    {
+      "id": "c020_p0173",
+      "en": "Idaho spoke in a dry voice: “He’s a fair sample, Sire.”"
+    },
+    {
+      "id": "c020_p0174",
+      "en": "“You understand what you’re to do, Duncan?”"
+    },
+    {
+      "id": "c020_p0175",
+      "en": "“I’m your ambassador to the Fremen, Sire.”"
+    },
+    {
+      "id": "c020_p0176",
+      "en": "“Much depends on you, Duncan. We’re going to need at least five battalions of those people before the Sardaukar descend on us.”"
+    },
+    {
+      "id": "c020_p0177",
+      "en": "“This is going to take some doing, Sire. The Fremen are a pretty independent bunch.” Idaho hesitated, then: “And, Sire, there’s one other thing. One of the mercenaries we knocked over was trying to get this blade from our dead Fremen friend. The mercenary says there’s a Harkonnen reward of a million solaris for anyone who’ll bring in a single crysknife.”"
+    },
+    {
+      "id": "c020_p0178",
+      "en": "Leto’s chin came up in a movement of obvious surprise. “Why do they want one of those blades so badly?”"
+    },
+    {
+      "id": "c020_p0179",
+      "en": "“The knife is ground from a sandworm’s tooth; it’s the mark of the Fremen, Sire. With it, a blue-eyed man could penetrate any sietch in the land. They’d question me unless I were known. I don’t look Fremen. But….”"
+    },
+    {
+      "id": "c020_p0180",
+      "en": "“Piter de Vries,” the Duke said."
+    },
+    {
+      "id": "c020_p0181",
+      "en": "“A man of devilish cunning, my Lord,” Hawat said."
+    },
+    {
+      "id": "c020_p0182",
+      "en": "Idaho slipped the sheathed knife beneath his tunic."
+    },
+    {
+      "id": "c020_p0183",
+      "en": "“Guard that knife,” the Duke said."
+    },
+    {
+      "id": "c020_p0184",
+      "en": "“I understand, m’Lord.” He patted the transceiver on his belt kit. “I’ll report soon as possible. Thufir has my call code. Use battle language.” He saluted, spun about, and hurried after the Fremen."
+    },
+    {
+      "id": "c020_p0185",
+      "en": "They heard his footsteps drumming down the corridor."
+    },
+    {
+      "id": "c020_p0186",
+      "en": "A look of understanding passed between Leto and Hawat. They smiled."
+    },
+    {
+      "id": "c020_p0187",
+      "en": "“We’ve much to do, Sire,” Halleck said."
+    },
+    {
+      "id": "c020_p0188",
+      "en": "“And I keep you from your work,” Leto said."
+    },
+    {
+      "id": "c020_p0189",
+      "en": "“I have the report on the advance bases,” Hawat said. “Shall I give it another time, Sire?”"
+    },
+    {
+      "id": "c020_p0190",
+      "en": "“Will it take long?”"
+    },
+    {
+      "id": "c020_p0191",
+      "en": "“Not for a briefing. It’s said among the Fremen that there were more than two hundred of these advance bases built here on Arrakis during the Desert Botanical Testing Station period. All supposedly have been abandoned, but there are reports they were sealed off before being abandoned.”"
+    },
+    {
+      "id": "c020_p0192",
+      "en": "“Equipment in them?” the Duke asked."
+    },
+    {
+      "id": "c020_p0193",
+      "en": "“According to the reports I have from Duncan.”"
+    },
+    {
+      "id": "c020_p0194",
+      "en": "“Where are they located?” Halleck asked."
+    },
+    {
+      "id": "c020_p0195",
+      "en": "“The answer to that question,” Hawat said, “is invariably: ‘Liet knows.’”"
+    },
+    {
+      "id": "c020_p0196",
+      "en": "“God knows,” Leto muttered."
+    },
+    {
+      "id": "c020_p0197",
+      "en": "“Perhaps not, Sire,” Hawat said. “You heard this Stilgar use the name. Could he have been referring to a real person?”"
+    },
+    {
+      "id": "c020_p0198",
+      "en": "“Serving two masters,” Halleck said. “It sounds like a religious quotation.”"
+    },
+    {
+      "id": "c020_p0199",
+      "en": "“And you should know,” the Duke said. Halleck smiled."
+    },
+    {
+      "id": "c020_p0200",
+      "en": "“This Judge of the Change,” Leto said, “the Imperial ecologist—Kynes…. Wouldn’t he know where those bases are?”"
+    },
+    {
+      "id": "c020_p0201",
+      "en": "“Sire,” Hawat cautioned, “this Kynes is an Imperial servant.”"
+    },
+    {
+      "id": "c020_p0202",
+      "en": "“And he’s a long way from the Emperor,” Leto said. “I want those bases. They’d be loaded with materials we could salvage and use for repair of our working equipment.”"
+    },
+    {
+      "id": "c020_p0203",
+      "en": "“Sire!” Hawat said. “Those bases are still legally His Majesty’s fief.”"
+    },
+    {
+      "id": "c020_p0204",
+      "en": "“The weather here’s savage enough to destroy anything,” the Duke said. “We can always blame the weather. Get this Kynes and at least find out if the bases exist.”"
+    },
+    {
+      "id": "c020_p0205",
+      "en": "“’Twere dangerous to commandeer them,” Hawat said. “Duncan was clear on one thing: those bases or the idea of them hold some deep significance for the Fremen. We might alienate the Fremen if we took those bases.”"
+    },
+    {
+      "id": "c020_p0206",
+      "en": "Paul looked at the faces of the men around them, saw the intensity of the way they followed every word. They appeared deeply disturbed by his father’s attitude."
+    },
+    {
+      "id": "c020_p0207",
+      "en": "“Listen to him, Father,” Paul said in a low voice. “He speaks truth.”"
+    },
+    {
+      "id": "c020_p0208",
+      "en": "“Sire,” Hawat said, “those bases could give us material to repair every piece of equipment left us, yet be beyond reach for strategic reasons. It’d be rash to move without greater knowledge. This Kynes has arbiter authority from the Imperium. We mustn’t forget that. And the Fremen defer to him.”"
+    },
+    {
+      "id": "c020_p0209",
+      "en": "“Do it gently, then,” the Duke said. “I wish to know only if those bases exist.”"
+    },
+    {
+      "id": "c020_p0210",
+      "en": "“As you will, Sire.” Hawat sat back, lowered his eyes."
+    },
+    {
+      "id": "c020_p0211",
+      "en": "“All right, then,” the Duke said. “We know what we have ahead of us—work. We’ve been trained for it. We’ve some experience in it. We know what the rewards are and the alternatives are clear enough. You all have your assignments.” He looked at Halleck. “Gurney, take care of that smuggler situation first.”"
+    },
+    {
+      "id": "c020_p0212",
+      "en": "“‘I shall go unto the rebellious that dwell in the dry land,’” Halleck intoned."
+    },
+    {
+      "id": "c020_p0213",
+      "en": "“Someday I’ll catch that man without a quotation and he’ll look undressed,” the Duke said."
+    },
+    {
+      "id": "c020_p0214",
+      "en": "Chuckles echoed around the table, but Paul heard the effort in them."
+    },
+    {
+      "id": "c020_p0215",
+      "en": "The Duke turned to Hawat. “Set up another command post for intelligence and communications on this floor, Thufir. When you have them ready, I’ll want to see you.”"
+    },
+    {
+      "id": "c020_p0216",
+      "en": "Hawat arose, glancing around the room as though seeking support. He turned away, led the procession out of the room. The others moved hurriedly, scraping their chairs on the floor, balling up in little knots of confusion."
+    },
+    {
+      "id": "c020_p0217",
+      "en": "*It ended up in confusion*, Paul thought, staring at the backs of the last men to leave. Always before, Staff had ended on an incisive air. This meeting had just seemed to trickle out, worn down by its own inadequacies, and with an argument to top it off."
+    },
+    {
+      "id": "c020_p0218",
+      "en": "For the first time, Paul allowed himself to think about the real possibility of defeat—not thinking about it out of fear or because of warnings such as that of the old Reverend Mother, but facing up to it because of his own assessment of the situation."
+    },
+    {
+      "id": "c020_p0219",
+      "en": "*My father is desperate*, he thought. *Things aren’t going well for us at all.*"
+    },
+    {
+      "id": "c020_p0220",
+      "en": "And Hawat—Paul recalled how the old Mentat had acted during the conference—subtle hesitations, signs of unrest."
+    },
+    {
+      "id": "c020_p0221",
+      "en": "Hawat was deeply troubled by something."
+    },
+    {
+      "id": "c020_p0222",
+      "en": "“Best you remain here the rest of the night, Son,” the Duke said. “It’ll be dawn soon, anyway. I’ll inform your mother.” He got to his feet, slowly, stiffly. “Why don’t you pull a few of these chairs together and stretch out on them for some rest.”"
+    },
+    {
+      "id": "c020_p0223",
+      "en": "“I’m not very tired, sir.”"
+    },
+    {
+      "id": "c020_p0224",
+      "en": "“As you will.”"
+    },
+    {
+      "id": "c020_p0225",
+      "en": "The Duke folded his hands behind him, began pacing up and down the length of the table."
+    },
+    {
+      "id": "c020_p0226",
+      "en": "*Like a caged animal*, Paul thought."
+    },
+    {
+      "id": "c020_p0227",
+      "en": "“Are you going to discuss the traitor possibility with Hawat?” Paul asked."
+    },
+    {
+      "id": "c020_p0228",
+      "en": "The Duke stopped across from his son, spoke to the dark windows. “We’ve discussed the possibility many times.”"
+    },
+    {
+      "id": "c020_p0229",
+      "en": "“The old woman seemed so sure of herself,” Paul said. “And the message Mother—”"
+    },
+    {
+      "id": "c020_p0230",
+      "en": "“Precautions have been taken,” the Duke said. He looked around the room, and Paul marked the hunted wildness in his father’s eyes. “Remain here. There are some things about the command posts I want to discuss with Thufir.” He turned, strode out of the room, nodding shortly to the door guards."
+    },
+    {
+      "id": "c020_p0231",
+      "en": "Paul stared at the place where his father had stood. The space had been empty even before the Duke left the room. And he recalled the old woman’s warning: “…for the father, nothing.”"
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "book_title": "Dune",
+  "translated_chapters": 68,
+  "translated_paragraphs": 8515,
+  "chapters": [
+    {
+      "chapter_id": "chapter_001",
+      "source_file": "xhtml/cover.xhtml",
+      "title_en": "Cover",
+      "title_vi": "Bìa sách",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_002",
+      "source_file": "xhtml/frontmatter001.xhtml",
+      "title_en": "FRONTMATTER001",
+      "title_vi": "Mở đầu",
+      "section_type": "front_matter",
+      "paragraph_count": 41
+    },
+    {
+      "chapter_id": "chapter_003",
+      "source_file": "xhtml/alsobyauthor.xhtml",
+      "title_en": "ALSOBYAUTHOR",
+      "title_vi": "CÁC TÁC PHẨM CÙNG TÁC GIẢ",
+      "section_type": "front_matter",
+      "paragraph_count": 56
+    },
+    {
+      "chapter_id": "chapter_004",
+      "source_file": "xhtml/title.xhtml",
+      "title_en": "Title Page",
+      "title_vi": "Trang tựa",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_005",
+      "source_file": "xhtml/copyright.xhtml",
+      "title_en": "Copyright",
+      "title_vi": "Bản quyền",
+      "section_type": "front_matter",
+      "paragraph_count": 17
+    },
+    {
+      "chapter_id": "chapter_006",
+      "source_file": "xhtml/dedication.xhtml",
+      "title_en": "Dedication",
+      "title_vi": "Lời đề tặng",
+      "section_type": "front_matter",
+      "paragraph_count": 1
+    },
+    {
+      "chapter_id": "chapter_007",
+      "source_file": "xhtml/toc.xhtml",
+      "title_en": "Contents",
+      "title_vi": "Mục lục",
+      "section_type": "front_matter",
+      "paragraph_count": 8
+    },
+    {
+      "chapter_id": "chapter_008",
+      "source_file": "xhtml/part001.xhtml",
+      "title_en": "Book One: Dune",
+      "title_vi": "Quyển Một: Dune",
+      "section_type": "chapter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_009",
+      "source_file": "xhtml/chapter001.xhtml",
+      "title_en": "Chapter 01",
+      "title_vi": "Chương 1",
+      "section_type": "chapter",
+      "paragraph_count": 169
+    },
+    {
+      "chapter_id": "chapter_010",
+      "source_file": "xhtml/chapter002.xhtml",
+      "title_en": "Chapter 02",
+      "title_vi": "Chương 2",
+      "section_type": "chapter",
+      "paragraph_count": 122
+    },
+    {
+      "chapter_id": "chapter_011",
+      "source_file": "xhtml/chapter003.xhtml",
+      "title_en": "Chapter 03",
+      "title_vi": "Chương 3",
+      "section_type": "chapter",
+      "paragraph_count": 106
+    },
+    {
+      "chapter_id": "chapter_012",
+      "source_file": "xhtml/chapter004.xhtml",
+      "title_en": "Chapter 04",
+      "title_vi": "Chương 4",
+      "section_type": "chapter",
+      "paragraph_count": 143
+    },
+    {
+      "chapter_id": "chapter_013",
+      "source_file": "xhtml/chapter005.xhtml",
+      "title_en": "Chapter 05",
+      "title_vi": "Chương 5",
+      "section_type": "chapter",
+      "paragraph_count": 60
+    },
+    {
+      "chapter_id": "chapter_014",
+      "source_file": "xhtml/chapter006.xhtml",
+      "title_en": "Chapter 06",
+      "title_vi": "Chương 6",
+      "section_type": "chapter",
+      "paragraph_count": 90
+    },
+    {
+      "chapter_id": "chapter_015",
+      "source_file": "xhtml/chapter007.xhtml",
+      "title_en": "Chapter 07",
+      "title_vi": "Chương 7",
+      "section_type": "chapter",
+      "paragraph_count": 155
+    },
+    {
+      "chapter_id": "chapter_016",
+      "source_file": "xhtml/chapter008.xhtml",
+      "title_en": "Chapter 08",
+      "title_vi": "Chương 8",
+      "section_type": "chapter",
+      "paragraph_count": 118
+    },
+    {
+      "chapter_id": "chapter_017",
+      "source_file": "xhtml/chapter009.xhtml",
+      "title_en": "Chapter 09",
+      "title_vi": "Chương 9",
+      "section_type": "chapter",
+      "paragraph_count": 51
+    },
+    {
+      "chapter_id": "chapter_018",
+      "source_file": "xhtml/chapter010.xhtml",
+      "title_en": "Chapter 10",
+      "title_vi": "Chương 10",
+      "section_type": "chapter",
+      "paragraph_count": 130
+    },
+    {
+      "chapter_id": "chapter_019",
+      "source_file": "xhtml/chapter011.xhtml",
+      "title_en": "Chapter 11",
+      "title_vi": "Chương 11",
+      "section_type": "chapter",
+      "paragraph_count": 70
+    },
+    {
+      "chapter_id": "chapter_020",
+      "source_file": "xhtml/chapter012.xhtml",
+      "title_en": "Chapter 12",
+      "title_vi": "Chương 12",
+      "section_type": "chapter",
+      "paragraph_count": 231
+    },
+    {
+      "chapter_id": "chapter_021",
+      "source_file": "xhtml/chapter013.xhtml",
+      "title_en": "Chapter 13",
+      "title_vi": "Chương 13",
+      "section_type": "chapter",
+      "paragraph_count": 83
+    },
+    {
+      "chapter_id": "chapter_022",
+      "source_file": "xhtml/chapter014.xhtml",
+      "title_en": "Chapter 14",
+      "title_vi": "Chương 14",
+      "section_type": "chapter",
+      "paragraph_count": 46
+    },
+    {
+      "chapter_id": "chapter_023",
+      "source_file": "xhtml/chapter015.xhtml",
+      "title_en": "Chapter 15",
+      "title_vi": "Chương 15",
+      "section_type": "chapter",
+      "paragraph_count": 370
+    },
+    {
+      "chapter_id": "chapter_024",
+      "source_file": "xhtml/chapter016.xhtml",
+      "title_en": "Chapter 16",
+      "title_vi": "Chương 16",
+      "section_type": "chapter",
+      "paragraph_count": 286
+    },
+    {
+      "chapter_id": "chapter_025",
+      "source_file": "xhtml/chapter017.xhtml",
+      "title_en": "Chapter 17",
+      "title_vi": "Chương 17",
+      "section_type": "chapter",
+      "paragraph_count": 212
+    },
+    {
+      "chapter_id": "chapter_026",
+      "source_file": "xhtml/chapter018.xhtml",
+      "title_en": "Chapter 18",
+      "title_vi": "Chương 18",
+      "section_type": "chapter",
+      "paragraph_count": 62
+    },
+    {
+      "chapter_id": "chapter_027",
+      "source_file": "xhtml/chapter019.xhtml",
+      "title_en": "Chapter 19",
+      "title_vi": "Chương 19",
+      "section_type": "chapter",
+      "paragraph_count": 172
+    },
+    {
+      "chapter_id": "chapter_028",
+      "source_file": "xhtml/chapter020.xhtml",
+      "title_en": "Chapter 20",
+      "title_vi": "Chương 20",
+      "section_type": "chapter",
+      "paragraph_count": 49
+    },
+    {
+      "chapter_id": "chapter_029",
+      "source_file": "xhtml/chapter021.xhtml",
+      "title_en": "Chapter 21",
+      "title_vi": "Chương 21",
+      "section_type": "chapter",
+      "paragraph_count": 207
+    },
+    {
+      "chapter_id": "chapter_030",
+      "source_file": "xhtml/chapter022.xhtml",
+      "title_en": "Chapter 22",
+      "title_vi": "Chương 22",
+      "section_type": "chapter",
+      "paragraph_count": 208
+    },
+    {
+      "chapter_id": "chapter_031",
+      "source_file": "xhtml/part002.xhtml",
+      "title_en": "Book Two: Muad’dib",
+      "title_vi": "Quyển Hai: Muad’Dib",
+      "section_type": "chapter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_032",
+      "source_file": "xhtml/chapter023.xhtml",
+      "title_en": "Chapter 23",
+      "title_vi": "Chương 23",
+      "section_type": "chapter",
+      "paragraph_count": 70
+    },
+    {
+      "chapter_id": "chapter_033",
+      "source_file": "xhtml/chapter024.xhtml",
+      "title_en": "Chapter 24",
+      "title_vi": "Chương 24",
+      "section_type": "chapter",
+      "paragraph_count": 201
+    },
+    {
+      "chapter_id": "chapter_034",
+      "source_file": "xhtml/chapter025.xhtml",
+      "title_en": "Chapter 25",
+      "title_vi": "Chương 25",
+      "section_type": "chapter",
+      "paragraph_count": 219
+    },
+    {
+      "chapter_id": "chapter_035",
+      "source_file": "xhtml/chapter026.xhtml",
+      "title_en": "Chapter 26",
+      "title_vi": "Chương 26",
+      "section_type": "chapter",
+      "paragraph_count": 210
+    },
+    {
+      "chapter_id": "chapter_036",
+      "source_file": "xhtml/chapter027.xhtml",
+      "title_en": "Chapter 27",
+      "title_vi": "Chương 27",
+      "section_type": "chapter",
+      "paragraph_count": 246
+    },
+    {
+      "chapter_id": "chapter_037",
+      "source_file": "xhtml/chapter028.xhtml",
+      "title_en": "Chapter 28",
+      "title_vi": "Chương 28",
+      "section_type": "chapter",
+      "paragraph_count": 119
+    },
+    {
+      "chapter_id": "chapter_038",
+      "source_file": "xhtml/chapter029.xhtml",
+      "title_en": "Chapter 29",
+      "title_vi": "Chương 29",
+      "section_type": "chapter",
+      "paragraph_count": 155
+    },
+    {
+      "chapter_id": "chapter_039",
+      "source_file": "xhtml/chapter030.xhtml",
+      "title_en": "Chapter 30",
+      "title_vi": "Chương 30",
+      "section_type": "chapter",
+      "paragraph_count": 92
+    },
+    {
+      "chapter_id": "chapter_040",
+      "source_file": "xhtml/chapter031.xhtml",
+      "title_en": "Chapter 31",
+      "title_vi": "Chương 31",
+      "section_type": "chapter",
+      "paragraph_count": 173
+    },
+    {
+      "chapter_id": "chapter_041",
+      "source_file": "xhtml/chapter032.xhtml",
+      "title_en": "Chapter 32",
+      "title_vi": "Chương 32",
+      "section_type": "chapter",
+      "paragraph_count": 117
+    },
+    {
+      "chapter_id": "chapter_042",
+      "source_file": "xhtml/chapter033.xhtml",
+      "title_en": "Chapter 33",
+      "title_vi": "Chương 33",
+      "section_type": "chapter",
+      "paragraph_count": 189
+    },
+    {
+      "chapter_id": "chapter_043",
+      "source_file": "xhtml/chapter034.xhtml",
+      "title_en": "Chapter 34",
+      "title_vi": "Chương 34",
+      "section_type": "chapter",
+      "paragraph_count": 203
+    },
+    {
+      "chapter_id": "chapter_044",
+      "source_file": "xhtml/chapter035.xhtml",
+      "title_en": "Chapter 35",
+      "title_vi": "Chương 35",
+      "section_type": "chapter",
+      "paragraph_count": 294
+    },
+    {
+      "chapter_id": "chapter_045",
+      "source_file": "xhtml/chapter036.xhtml",
+      "title_en": "Chapter 36",
+      "title_vi": "Chương 36",
+      "section_type": "chapter",
+      "paragraph_count": 145
+    },
+    {
+      "chapter_id": "chapter_046",
+      "source_file": "xhtml/chapter037.xhtml",
+      "title_en": "Chapter 37",
+      "title_vi": "Chương 37",
+      "section_type": "chapter",
+      "paragraph_count": 244
+    },
+    {
+      "chapter_id": "chapter_047",
+      "source_file": "xhtml/part003.xhtml",
+      "title_en": "Book Three: The Prophet",
+      "title_vi": "Quyển Ba: Nhà Tiên Tri",
+      "section_type": "chapter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_048",
+      "source_file": "xhtml/chapter038.xhtml",
+      "title_en": "Chapter 38",
+      "title_vi": "Chương 38",
+      "section_type": "chapter",
+      "paragraph_count": 140
+    },
+    {
+      "chapter_id": "chapter_049",
+      "source_file": "xhtml/chapter039.xhtml",
+      "title_en": "Chapter 39",
+      "title_vi": "Chương 39",
+      "section_type": "chapter",
+      "paragraph_count": 114
+    },
+    {
+      "chapter_id": "chapter_050",
+      "source_file": "xhtml/chapter040.xhtml",
+      "title_en": "Chapter 40",
+      "title_vi": "Chương 40",
+      "section_type": "chapter",
+      "paragraph_count": 173
+    },
+    {
+      "chapter_id": "chapter_051",
+      "source_file": "xhtml/chapter041.xhtml",
+      "title_en": "Chapter 41",
+      "title_vi": "Chương 41",
+      "section_type": "chapter",
+      "paragraph_count": 157
+    },
+    {
+      "chapter_id": "chapter_052",
+      "source_file": "xhtml/chapter042.xhtml",
+      "title_en": "Chapter 42",
+      "title_vi": "Chương 42",
+      "section_type": "chapter",
+      "paragraph_count": 118
+    },
+    {
+      "chapter_id": "chapter_053",
+      "source_file": "xhtml/chapter043.xhtml",
+      "title_en": "Chapter 43",
+      "title_vi": "Chương 43",
+      "section_type": "chapter",
+      "paragraph_count": 274
+    },
+    {
+      "chapter_id": "chapter_054",
+      "source_file": "xhtml/chapter044.xhtml",
+      "title_en": "Chapter 44",
+      "title_vi": "Chương 44",
+      "section_type": "chapter",
+      "paragraph_count": 208
+    },
+    {
+      "chapter_id": "chapter_055",
+      "source_file": "xhtml/chapter045.xhtml",
+      "title_en": "Chapter 45",
+      "title_vi": "Chương 45",
+      "section_type": "chapter",
+      "paragraph_count": 157
+    },
+    {
+      "chapter_id": "chapter_056",
+      "source_file": "xhtml/chapter046.xhtml",
+      "title_en": "Chapter 46",
+      "title_vi": "Chương 46",
+      "section_type": "chapter",
+      "paragraph_count": 150
+    },
+    {
+      "chapter_id": "chapter_057",
+      "source_file": "xhtml/chapter047.xhtml",
+      "title_en": "Chapter 47",
+      "title_vi": "Chương 47",
+      "section_type": "chapter",
+      "paragraph_count": 133
+    },
+    {
+      "chapter_id": "chapter_058",
+      "source_file": "xhtml/chapter048.xhtml",
+      "title_en": "Chapter 48",
+      "title_vi": "Chương 48",
+      "section_type": "chapter",
+      "paragraph_count": 366
+    },
+    {
+      "chapter_id": "chapter_059",
+      "source_file": "xhtml/appendixI.xhtml",
+      "title_en": "Appendix I: The Ecology of Dune",
+      "title_vi": "Phụ lục I: Hệ sinh thái của Dune",
+      "section_type": "appendix",
+      "paragraph_count": 71
+    },
+    {
+      "chapter_id": "chapter_060",
+      "source_file": "xhtml/appendixII.xhtml",
+      "title_en": "Appendix II: The Religion of Dune",
+      "title_vi": "Phụ lục II: Tôn giáo của Dune",
+      "section_type": "appendix",
+      "paragraph_count": 92
+    },
+    {
+      "chapter_id": "chapter_061",
+      "source_file": "xhtml/appendixIII.xhtml",
+      "title_en": "Appendix III: Report on Bene Gesserit Motives and Purposes",
+      "title_vi": "Phụ lục III: Báo cáo về Động cơ và Mục đích của Bene Gesserit",
+      "section_type": "appendix",
+      "paragraph_count": 16
+    },
+    {
+      "chapter_id": "chapter_062",
+      "source_file": "xhtml/appendixIV.xhtml",
+      "title_en": "Appendix IV: The Almanak en-Ashraf (Selected Excerpts of the Noble Houses)",
+      "title_vi": "Phụ lục IV: Almanak en-Ashraf (Những trích đoạn chọn lọc về các Gia tộc Quý tộc)",
+      "section_type": "appendix",
+      "paragraph_count": 14
+    },
+    {
+      "chapter_id": "chapter_063",
+      "source_file": "xhtml/terminology.xhtml",
+      "title_en": "Terminology of the Imperium",
+      "title_vi": "Terminology of the Imperium",
+      "section_type": "appendix",
+      "paragraph_count": 327
+    },
+    {
+      "chapter_id": "chapter_064",
+      "source_file": "xhtml/notes.xhtml",
+      "title_en": "Cartographic Notes",
+      "title_vi": "Phụ lục: Ghi chú về bản đồ",
+      "section_type": "appendix",
+      "paragraph_count": 15
+    },
+    {
+      "chapter_id": "chapter_065",
+      "source_file": "xhtml/map.xhtml",
+      "title_en": "Map",
+      "title_vi": "Phụ lục: Bản đồ",
+      "section_type": "appendix",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_066",
+      "source_file": "xhtml/afterword.xhtml",
+      "title_en": "Afterword by Brian Herbert",
+      "title_vi": "Lời bạt của Brian Herbert",
+      "section_type": "appendix",
+      "paragraph_count": 45
+    },
+    {
+      "chapter_id": "chapter_067",
+      "source_file": "xhtml/About_the_Author.xhtml",
+      "title_en": "About the Author",
+      "title_vi": "Về tác giả",
+      "section_type": "appendix",
+      "paragraph_count": 2
+    },
+    {
+      "chapter_id": "chapter_068",
+      "source_file": "xhtml/next-reads.xhtml",
+      "title_en": "NEXT-READS",
+      "title_vi": "Phụ lục: Những tài liệu đọc thêm",
+      "section_type": "appendix",
+      "paragraph_count": 3
+    }
+  ]
+}

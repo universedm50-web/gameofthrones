@@ -1,0 +1,1859 @@
+{
+  "chapter_id": "chapter_023",
+  "source_file": "xhtml/chapter015.xhtml",
+  "title_en": "Chapter 15",
+  "title_vi": "Chương 15",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c023_p0001",
+      "en": "My father, the Padishah Emperor, took me by the hand one day and I sensed in the ways my mother had taught me that he was disturbed. He led me down the Hall of Portraits to the ego-likeness of the Duke Leto Atreides. I marked the strong resemblance between them—my father and this man in the portrait—both with thin, elegant faces and sharp features dominated by cold eyes. “Princess-daughter,” my father said, “I would that you’d been older when it came time for this man to choose a woman.” My father was 71 at the time and looking no older than the man in the portrait, and I was but 14, yet I remember deducing in that instant that my father secretly wished the Duke had been his son, and disliked the political necessities that made them enemies.",
+      "vi": "Cha ta, Hoàng đế Padishah, có lần đã cầm tay ta và theo những cách mà mẹ ta đã dạy, ta cảm nhận được rằng ngài đang bận lòng. Ngài dẫn ta dọc theo Sảnh Chân dung đến bức tượng chân dung sinh động của Công tước Leto Atreides. Ta nhận thấy sự giống nhau kỳ lạ giữa họ—cha ta và người đàn ông trong bức họa—cả hai đều có khuôn mặt thanh tú, gầy gò và những đường nét sắc sảo bị thống trị bởi đôi mắt lạnh lùng. \"Công chúa-con gái của ta,\" cha ta nói, \"ta ước gì con đã lớn hơn khi người đàn ông này đến lúc chọn vợ.\" Lúc đó cha ta đã 71 tuổi mà trông không già hơn người đàn ông trong bức chân dung, còn ta mới 14 tuổi, nhưng ta nhớ rằng mình đã suy luận ngay trong khoảnh khắc đó rằng cha ta thầm ước Công tước là con trai mình, và không thích những ràng buộc chính trị đã biến họ thành kẻ thù."
+    },
+    {
+      "id": "c023_p0002",
+      "en": "—FROM “IN MY FATHER’S HOUSE”\nBY THE PRINCESS IRULAN",
+      "vi": "—TRÍCH TỪ “TRONG NHÀ CỦA CHA TA”\nBỞI CÔNG CHÚA IRULAN"
+    },
+    {
+      "id": "c023_p0003",
+      "en": "His first encounter with the people he had been ordered to betray left Dr. Kynes shaken. He prided himself on being a scientist to whom legends were merely interesting clues, pointing toward cultural roots. Yet the boy fitted the ancient prophecy so precisely. He had “the questing eyes,” and the air of “reserved candor.”",
+      "vi": "Cuộc chạm trán đầu tiên của ông với những kẻ mà ông đã được lệnh phản bội khiến Tiến sĩ Kynes chấn động. Ông vẫn tự hào mình là một nhà khoa học, đối với ông các truyền thuyết chỉ đơn thuần là những manh mối thú vị, dẫn dắt đến cội nguồn văn hóa. Thế nhưng cậu thiếu niên ấy lại ứng khớp với lời tiên tri cổ xưa một cách chính xác đến vậy. Cậu có \"đôi mắt đi tìm kiếm\", và phong thái của một sự \"bộc trực điềm tĩnh\"."
+    },
+    {
+      "id": "c023_p0004",
+      "en": "Of course, the prophecy left certain latitude as to whether the Mother Goddess would bring the Messiah with her or produce Him on the scene. Still, there was this odd correspondence between prediction and persons.",
+      "vi": "Tất nhiên, lời tiên tri vẫn để lại một khoảng trống nhất định về việc liệu Nữ thần Mẹ sẽ mang Đấng Cứu Thế theo cùng hay sẽ sinh ra Ngài ngay tại hiện trường. Dẫu vậy, sự trùng hợp kỳ lạ giữa dự ngôn và con người này vẫn tồn tại."
+    },
+    {
+      "id": "c023_p0005",
+      "en": "They met in midmorning outside the Arrakeen landing field’s administration building. An unmarked ornithopter squatted nearby, humming softly on standby like a somnolent insect. An Atreides guard stood beside it with bared sword and the faint air-distortion of a shield around him.",
+      "vi": "Họ gặp nhau vào giữa buổi sáng bên ngoài tòa nhà hành chính của bãi đáp Arrakeen. Một chiếc phi cơ chuồn chuồn không mang phù hiệu đang đậu gần đó, khẽ vo ve ở chế độ chờ như một con côn trùng đang ngủ gật. Một lính gác của Gia tộc Atreides đứng cạnh chiếc phi cơ với thanh kiếm trần và lớp không khí méo mó mờ ảo của một chiếc khiên năng lượng bao quanh."
+    },
+    {
+      "id": "c023_p0006",
+      "en": "Kynes sneered at the shield pattern, thinking: *Arrakis has a surprise for them there!*",
+      "vi": "Kynes nhếch mép khinh bỉ trước kiểu mẫu khiên năng lượng đó, thầm nghĩ: *Arrakis có một bất ngờ dành cho bọn chúng ở đó đấy!*"
+    },
+    {
+      "id": "c023_p0007",
+      "en": "The planetologist raised a hand, signaled for his Fremen guard to fall back. He strode on ahead toward the building’s entrance—the dark hole in plastic-coated rock. So exposed, that monolithic building, he thought. So much less suitable than a cave.",
+      "vi": "Nhà sinh thái học giơ một tay lên, ra hiệu cho toán lính gác người Fremen lùi lại. Ông sải bước tiến thẳng về phía lối vào tòa nhà—cái lỗ tối tăm trên khối đá được phủ lớp nhựa. Trông thật trống trải làm sao, tòa nhà nguyên khối đó, ông nghĩ. Không hề thích hợp bằng một hang động."
+    },
+    {
+      "id": "c023_p0008",
+      "en": "Movement within the entrance caught his attention. He stopped, taking the moment to adjust his robe and the set of his stillsuit at the left shoulder.",
+      "vi": "Sự chuyển động ở lối vào thu hút sự chú ý của ông. Ông dừng lại, tranh thủ chỉnh lại chiếc áo choàng và vị trí của bộ đồ lọc nước ở vai trái."
+    },
+    {
+      "id": "c023_p0009",
+      "en": "The entrance doors swung wide. Atreides guards emerged swiftly, all of them heavily armed—slow-pellet stunners, swords and shields. Behind them came a tall man, hawk-faced, dark of skin and hair. He wore a jubba cloak with Atreides crest at the breast, and wore it in a way that betrayed his unfamiliarity with the garment. It clung to the legs of his stillsuit on one side. It lacked a free-swinging, striding rhythm.",
+      "vi": "Cánh cửa lối vào bật mở rộng. Lính gác Atreides nhanh chóng xuất hiện, tất cả đều vũ trang tận răng—súng làm tê đạn chậm, kiếm và khiên. Đi phía sau họ là một người đàn ông cao lớn, khuôn mặt diều hâu, da và tóc sẫm màu. Ông khoác một chiếc áo choàng jubba có huy hiệu Atreides trước ngực, và mặc nó theo cách bộc lộ sự không quen thuộc với trang phục này. Nó dính sát vào chân bộ đồ lọc nước ở một bên. Nó thiếu đi nhịp điệu đung đưa tự do, phóng khoáng của những sải bước."
+    },
+    {
+      "id": "c023_p0010",
+      "en": "Beside the man walked a youth with the same dark hair, but rounder in the face. The youth seemed small for the fifteen years Kynes knew him to have. But the young body carried a sense of command, a poised assurance, as though he saw and knew things all around him that were not visible to others. And he wore the same style cloak as his father, yet with casual ease that made one think the boy had always worn such clothing.",
+      "vi": "Đi cạnh người đàn ông là một thiếu niên có mái tóc sẫm màu tương tự, nhưng khuôn mặt tròn trịa hơn. Cậu thiếu niên có vẻ nhỏ thó so với tuổi mười lăm mà Kynes được biết. Nhưng thân hình trẻ tuổi ấy lại mang theo một cảm giác quyền uy, một sự tự tin điềm tĩnh, như thể cậu nhìn thấy và thấu hiểu mọi thứ xung quanh mà người khác không thể nhìn thấy. Và cậu khoác kiểu áo choàng giống hệt cha mình, nhưng lại với một vẻ thoải mái tự nhiên khiến người ta nghĩ rằng cậu bé từ trước đến nay vẫn luôn mặc trang phục như vậy."
+    },
+    {
+      "id": "c023_p0011",
+      "en": "*“The Mahdi will be aware of things others cannot see,”* went the prophecy.",
+      "vi": "*“Mahdi sẽ nhận thức được những điều mà người khác không thể nhìn thấy,”* lời tiên tri đã nói vậy."
+    },
+    {
+      "id": "c023_p0012",
+      "en": "Kynes shook his head, telling himself: *They’re just people.*",
+      "vi": "Kynes lắc đầu, tự nhủ: *Họ cũng chỉ là con người thôi.*"
+    },
+    {
+      "id": "c023_p0013",
+      "en": "With the two, garbed like them for the desert, came a man Kynes recognized—Gurney Halleck. Kynes took a deep breath to still his resentment against Halleck, who had briefed him on how to *behave* with the Duke and ducal heir.",
+      "vi": "Đi cùng hai người, y phục cũng giống họ để thích nghi với sa mạc, là một người mà Kynes nhận ra—Gurney Halleck. Kynes hít một hơi thật sâu để kìm nén sự bực bội đối với Halleck, kẻ đã hướng dẫn ông ta cách *cư xử* với Công tước và người thừa kế công quốc."
+    },
+    {
+      "id": "c023_p0014",
+      "en": "*“You may call the Duke ‘my Lord’ or ‘Sire.’ ‘Noble Born’ also is correct, but usually reserved for more formal occasions. The son may be addressed as ‘young Master’ or ‘my Lord.’ The Duke is a man of much leniency, but brooks little familiarity.*",
+      "vi": "*“Ngươi có thể gọi Công tước là ‘thưa Ngài’ hoặc ‘Bệ hạ’. ‘Bậc Quyền Quý’ cũng đúng, nhưng thường chỉ dùng cho những dịp trang trọng hơn. Người con trai có thể được gọi là ‘Thiếu gia’ hoặc ‘thưa Ngài’. Công tước là một người rất khoan dung, nhưng không dung thứ cho sự suồng sã.”*"
+    },
+    {
+      "id": "c023_p0015",
+      "en": "And Kynes thought as he watched the group approach: *They’ll learn soon enough who’s master on Arrakis. Order me questioned half the night by that Mentat, will they? Expect me to guide them on an inspection of spice mining, do they?*",
+      "vi": "Và Kynes thầm nghĩ khi nhìn nhóm người đang đến gần: *Rồi chúng sẽ sớm nhận ra ai mới là chủ nhân trên Arrakis. Định sai tên Mentat đó thẩm vấn ta suốt nửa đêm sao? Trông đợi ta dẫn chúng đi thanh tra việc khai thác hương liệu chắc?*"
+    },
+    {
+      "id": "c023_p0016",
+      "en": "The import of Hawat’s questions had not escaped Kynes. They wanted the Imperial bases. And it was obvious they’d learned of the bases from Idaho.",
+      "vi": "Ý đồ trong các câu hỏi của Hawat đã không lọt khỏi tầm mắt của Kynes. Bọn chúng muốn tìm các căn cứ của Đế Quốc. Và hiển nhiên là chúng đã biết về các căn cứ đó từ Idaho."
+    },
+    {
+      "id": "c023_p0017",
+      "en": "*I will have Stilgar send Idaho’s head to this Duke*, Kynes told himself.",
+      "vi": "*Ta sẽ bảo Stilgar gửi thủ cấp của Idaho đến cho vị Công tước này*, Kynes tự nhủ."
+    },
+    {
+      "id": "c023_p0018",
+      "en": "The ducal party was only a few paces away now, their feet in desert boots crunching the sand.",
+      "vi": "Đoàn tùy tùng của Công tước giờ chỉ còn cách vài bước chân, đôi bốt sa mạc của họ giẫm lên cát kêu lạo xạo."
+    },
+    {
+      "id": "c023_p0019",
+      "en": "Kynes bowed. “My Lord, Duke.”",
+      "vi": "Kynes cúi đầu. “Thưa Ngài, thưa Công tước.”"
+    },
+    {
+      "id": "c023_p0020",
+      "en": "As he had approached the solitary figure standing near the ornithopter, Leto had studied him: tall, thin, dressed for the desert in loose robe, stillsuit, and low boots. The man’s hood was thrown back, its veil hanging to one side, revealing long sandy hair, a sparse beard. The eyes were that fathomless blue-within-blue under thick brows. Remains of dark stains smudged his eye sockets.",
+      "vi": "Khi tiến đến gần nhân vật cô độc đang đứng cạnh chiếc phi cơ chuồn chuồn, Leto đã quan sát ông ta: cao, gầy, ăn vận đồ sa mạc gồm áo choàng rộng thùng thình, bộ đồ lọc nước và đôi bốt cổ thấp. Mũ trùm đầu của người đàn ông được hất ra sau, tấm mạng che mặt buông thõng sang một bên, để lộ mái tóc màu cát dài và bộ râu thưa thớt. Đôi mắt mang sắc xanh thẳm trong xanh thẳm ấy nằm sâu dưới hàng mày rậm. Dấu vết của những vết bẩn sẫm màu vẫn còn lem luốc quanh hốc mắt ông ta."
+    },
+    {
+      "id": "c023_p0021",
+      "en": "“You’re the ecologist,” the Duke said.",
+      "vi": "“Anh là nhà sinh thái học,” Công tước nói."
+    },
+    {
+      "id": "c023_p0022",
+      "en": "“We prefer the old title here, my Lord,” Kynes said. “Planetologist.”",
+      "vi": "“Chúng tôi thích danh hiệu cũ ở đây hơn, thưa Ngài,” Kynes nói. “Nhà sinh vật học hành tinh.”"
+    },
+    {
+      "id": "c023_p0023",
+      "en": "“As you wish,” the Duke said. He glanced down at Paul. “Son, this is the Judge of the Change, the arbiter of dispute, the man set here to see that the forms are obeyed in our assumption of power over this fief.” He glanced at Kynes. “And this is my son.”",
+      "vi": "“Tùy anh,” Công tước đáp. Ngài liếc nhìn xuống Paul. “Con trai, đây là Quan tòa của Sự Thay Đổi, trọng tài tranh chấp, người được cử đến đây để đảm bảo các thủ tục được tuân thủ khi chúng ta tiếp quản quyền lực đối với thái ấp này.” Ngài nhìn sang Kynes. “Và đây là con trai ta.”"
+    },
+    {
+      "id": "c023_p0024",
+      "en": "“My Lord,” Kynes said.",
+      "vi": "“Thưa Ngài,” Kynes nói."
+    },
+    {
+      "id": "c023_p0025",
+      "en": "“Are you a Fremen?” Paul asked.",
+      "vi": "“Ông có phải là người Fremen không?” Paul hỏi."
+    },
+    {
+      "id": "c023_p0026",
+      "en": "Kynes smiled. “I am accepted in both sietch and village, young Master. But I am in His Majesty’s service, the Imperial Planetologist.”",
+      "vi": "Kynes mỉm cười. “Ta được chào đón ở cả sietch lẫn làng mạc, Cậu chủ trẻ. Nhưng ta phục vụ cho Hoàng thượng, với tư cách là Nhà sinh vật học hành tinh của Đế Quốc.”"
+    },
+    {
+      "id": "c023_p0027",
+      "en": "Paul nodded, impressed by the man’s air of strength. Halleck had pointed Kynes out to Paul from an upper window of the administration building: “The man standing there with the Fremen escort—the one moving now toward the ornithopter.”",
+      "vi": "Paul gật đầu, ấn tượng trước phong thái mạnh mẽ của người đàn ông này. Halleck từng chỉ Kynes cho Paul xem từ cửa sổ tầng trên của tòa nhà hành chính: “Người đang đứng đó cùng đoàn hộ tống người Fremen — kẻ lúc này đang tiến về phía chiếc phi cơ chuồn chuồn.”"
+    },
+    {
+      "id": "c023_p0028",
+      "en": "Paul had inspected Kynes briefly with binoculars, noting the prim, straight mouth, the high forehead. Halleck had spoken in Paul’s ear: “Odd sort of fellow. Has a precise way of speaking—clipped off, no fuzzy edges—razor-apt.”",
+      "vi": "Paul đã quan sát Kynes qua ống nhòm trong chốc lát, ghi nhận cái miệng mím chặt thẳng thớm, vầng trán cao. Halleck đã thì thầm bên tai Paul: “Một kẻ có vẻ kỳ lạ. Cách nói chuyện rất chuẩn xác — ngắn gọn, sắc bén, không chút lan man — sắc như dao cạo.”"
+    },
+    {
+      "id": "c023_p0029",
+      "en": "And the Duke, behind them, had said: “Scientist type.”",
+      "vi": "Và Công tước, đứng phía sau họ, đã nhận xét: “Kiểu người của khoa học.”"
+    },
+    {
+      "id": "c023_p0030",
+      "en": "Now, only a few feet from the man, Paul sensed the power in Kynes, the impact of personality, as though he were blood royal, born to command.",
+      "vi": "Giờ đây, chỉ cách người đàn ông đó vài bước chân, Paul cảm nhận được sức mạnh tỏa ra từ Kynes, sức hút từ cá tính của ông ta, tựa như thể ông mang dòng máu hoàng gia, sinh ra để thống lĩnh."
+    },
+    {
+      "id": "c023_p0031",
+      "en": "“I understand we have you to thank for our stillsuits and these cloaks,” the Duke said.",
+      "vi": "“Ta hiểu rằng chúng ta phải cảm ơn anh vì những bộ đồ lọc nước và những chiếc áo choàng này,” Công tước nói."
+    },
+    {
+      "id": "c023_p0032",
+      "en": "“I hope they fit well, my Lord,” Kynes said. “They’re of Fremen make and as near as possible the dimensions given me by your man Halleck here.”",
+      "vi": "“Tôi hy vọng chúng vừa vặn, thưa Ngài,” Kynes nói. “Chúng được may theo kiểu của người Fremen và có kích thước sát nhất có thể với số đo do thuộc cấp Halleck của ngài cung cấp.”"
+    },
+    {
+      "id": "c023_p0033",
+      "en": "“I was concerned that you said you couldn’t take us into the desert unless we wore these garments,” the Duke said. “We can carry plenty of water. We don’t intend to be out long and we’ll have air cover—the escort you see overhead right now. It isn’t likely we’d be forced down.”",
+      "vi": "“Ta có chút băn khoăn khi anh nói rằng chúng ta không thể đi vào sa mạc trừ khi mặc những trang phục này,” Công tước nói. “Chúng ta có thể mang theo rất nhiều nước. Chúng ta không có ý định ra ngoài lâu và sẽ có lực lượng yểm trợ trên không — đội hộ tống mà anh đang thấy bay ở phía trên kìa. Khả năng chúng ta bị ép hạ cánh là rất khó xảy ra.”"
+    },
+    {
+      "id": "c023_p0034",
+      "en": "Kynes stared at him, seeing the water-fat flesh. He spoke coldly: “You never talk of likelihoods on Arrakis. You speak only of possibilities.”",
+      "vi": "Kynes trân trân nhìn ngài, nhận ra lớp thịt đầy nước quen thuộc của kẻ chưa quen đói khát. Ông lạnh lùng đáp: “Trên Arrakis, người ta không bao giờ nói về những điều có khả năng xảy ra. Anh chỉ nói về những khả năng mà thôi.”"
+    },
+    {
+      "id": "c023_p0035",
+      "en": "Halleck stiffened. “The Duke is to be addressed as my Lord or Sire!”",
+      "vi": "Halleck cứng người. “Phải gọi Công tước là thưa Ngài hoặc Tâu Bệ hạ!”"
+    },
+    {
+      "id": "c023_p0036",
+      "en": "Leto gave Halleck their private hand signal to desist, said: “Our ways are new here, Gurney. We must make allowances.”",
+      "vi": "Leto ra hiệu tay riêng bảo Halleck dừng lại, rồi nói: “Cách xưng hô của chúng ta ở đây còn mới mẻ, Gurney. Chúng ta phải biết châm chước.”"
+    },
+    {
+      "id": "c023_p0037",
+      "en": "“As you wish, Sire.”",
+      "vi": "“Tùy ngài, thưa Bệ hạ.”"
+    },
+    {
+      "id": "c023_p0038",
+      "en": "“We are indebted to you, Dr. Kynes,” Leto said. “These suits and the consideration for our welfare will be remembered.”",
+      "vi": "“Chúng ta rất mang ơn anh, Tiến sĩ Kynes,” Leto nói. “Những bộ đồ này cùng sự chu đáo của anh đối với sự an nguy của chúng ta sẽ được ghi nhớ.”"
+    },
+    {
+      "id": "c023_p0039",
+      "en": "On impulse, Paul called to mind a quotation from the O.C. Bible, said: “‘The gift is the blessing of the giver.’”",
+      "vi": "Do bất chợt nhớ đến một câu trích dẫn từ Kinh Thánh Công giáo Cam, Paul cất lời: “‘Món quà chính là phước lành của người trao.’”"
+    },
+    {
+      "id": "c023_p0040",
+      "en": "The words rang out overloud in the still air. The Fremen escort Kynes had left in the shade of the administration building leaped up from their squatting repose, muttering in open agitation. One cried out: “Lisan al-Gaib!”",
+      "vi": "Những lời đó vang lên quá lớn trong bầu không khí tĩnh lặng. Đoàn hộ tống người Fremen mà Kynes để lại dưới bóng râm của tòa nhà hành chính liền chồm dậy từ tư thế ngồi xổm, lẩm bẩm trong sự xôn xao công khai. Một người thốt lên: “Lisan al-Gaib!”"
+    },
+    {
+      "id": "c023_p0041",
+      "en": "Kynes whirled, gave a curt, chopping signal with a hand, waved the guard away. They fell back, grumbling among themselves, trailed away around the building.",
+      "vi": "Kynes quay phắt lại, đưa tay ra hiệu ngắn gọn, dứt khoát rồi xua đám lính canh đi. Họ lùi lại, lầm bầm với nhau, rồi tản đi vòng qua tòa nhà."
+    },
+    {
+      "id": "c023_p0042",
+      "en": "“Most interesting,” Leto said.",
+      "vi": "“Thật thú vị,” Leto nói."
+    },
+    {
+      "id": "c023_p0043",
+      "en": "Kynes passed a hard glare over the Duke and Paul, said: “Most of the desert natives here are a superstitious lot. Pay no attention to them. They mean no harm.” But he thought of the words of the legend: *“They will greet you with Holy Words and your gifts will be a blessing.”*",
+      "vi": "Kynes liếc nhìn Công tước và Paul một cách sắc lạnh, rồi nói: “Hầu hết người bản địa sa mạc ở đây đều rất mê tín. Xin ngài đừng để tâm. Họ không có ý ác đâu.” Nhưng trong thâm tâm, hắn nghĩ đến những lời của câu chuyện truyền thuyết: *“Họ sẽ chào đón ngài bằng Những Lời Thánh Thiện và những món quà của ngài sẽ là một phước lành.”*"
+    },
+    {
+      "id": "c023_p0044",
+      "en": "Leto’s assessment of Kynes—based partly on Hawat’s brief verbal report (guarded and full of suspicions)—suddenly crystallized: the man was Fremen. Kynes had come with a Fremen escort, which could mean simply that the Fremen were testing their new freedom to enter urban areas—but it had seemed an honor guard. And by his manner, Kynes was a proud man, accustomed to freedom, his tongue and his manner guarded only by his own suspicions. Paul’s question had been direct and pertinent.",
+      "vi": "Sự đánh giá của Leto về Kynes — một phần dựa trên bản báo cáo miệng vắn tắt của Hawat (mang tính dè chừng và đầy ngờ vực) — bỗng chốc trở nên rõ ràng: con người này chính là người Fremen. Kynes đã đến cùng một đoàn hộ tống người Fremen, điều đó thoạt đầu có thể chỉ đơn giản là người Fremen đang thử nghiệm sự tự do mới được phép bước vào các khu vực đô thị — nhưng trông họ giống như một đội danh dự hơn. Và qua phong thái của mình, Kynes là một người kiêu hãnh, quen với sự tự do, lời nói và cử chỉ của hắn chỉ bị kìm hãm bởi sự hoài nghi của chính hắn. Câu hỏi của Paul rất trực diện và sát sườn."
+    },
+    {
+      "id": "c023_p0045",
+      "en": "Kynes had gone native.",
+      "vi": "Kynes đã hòa nhập hoàn toàn với bản địa."
+    },
+    {
+      "id": "c023_p0046",
+      "en": "“Shouldn’t we be going, Sire?” Halleck asked.",
+      "vi": "“Chúng ta không nên đi ngay sao, thưa Ngài?” Halleck hỏi."
+    },
+    {
+      "id": "c023_p0047",
+      "en": "The Duke nodded. “I’ll fly my own ’thopter. Kynes can sit up front with me to direct me. You and Paul take the rear seats.”",
+      "vi": "Công tước gật đầu. “Ta sẽ tự lái phi cơ chuồn chuồn của mình. Kynes có thể ngồi ở ghế trước cùng ta để chỉ đường. Anh và Paul ngồi ở hàng ghế sau.”"
+    },
+    {
+      "id": "c023_p0048",
+      "en": "“One moment, please,” Kynes said. “With your permission, Sire, I must check the security of your suits.”",
+      "vi": "“Xin đợi một lát,” Kynes nói. “Được sự cho phép của ngài, thưa Ngài, tôi phải kiểm tra độ an toàn của những bộ đồ.”"
+    },
+    {
+      "id": "c023_p0049",
+      "en": "The Duke started to speak, but Kynes pressed on: “I have concern for my own flesh as well as yours…my Lord. I’m well aware of whose throat would be slit should harm befall you two while you’re in my care.”",
+      "vi": "Công tước định lên tiếng, nhưng Kynes nói tiếp: “Tôi lo cho tính mạng của chính mình cũng như của các ngài... thưa Chúa công. Tôi thừa biết cổ họng ai sẽ bị cắt nếu hai người gặp bất trắc gì khi đang trong sự chăm sóc của tôi.”"
+    },
+    {
+      "id": "c023_p0050",
+      "en": "The Duke frowned, thinking: *How delicate this moment! If I refuse, it may offend him. And this could be a man whose value to me is beyond measure. Yet…to let him inside my shield, touching my person when I know so little about him?*",
+      "vi": "Công tước cau mày, thầm nghĩ: *Khoảnh khắc này thật tế nhị làm sao! Nếu ta từ chối, hắn có thể thấy bị xúc phạm. Và đây lại có thể là một người có giá trị vô lượng đối với ta. Thế nhưng... lại để hắn lọt vào trong lớp khiên năng lượng của ta, chạm vào người ta khi ta biết quá ít về hắn?*"
+    },
+    {
+      "id": "c023_p0051",
+      "en": "The thoughts flicked through his mind with decision hard on their heels. “We’re in your hands,” the Duke said. He stepped forward, opening his robe, saw Halleck come up on the balls of his feet, poised and alert, but remaining where he was. “And, if you’d be so kind,” the Duke said, “I’d appreciate an explanation of the suit from one who lives so intimately with it.”",
+      "vi": "Những ý nghĩ xẹt qua tâm trí ông với quyết định được đưa ra ngay sau đó. “Chúng tôi phó mặc vào tay anh vậy,” Công tước nói. Ông bước lên một bước, mở rộng vạt áo choàng, thấy Halleck nhón gót chân lên, sẵn sàng và cảnh giác nhưng vẫn đứng yên tại chỗ. “Và, nếu anh không phiền,” Công tước nói thêm, “tôi rất sẵn lòng nghe một người sống gắn bó mật thiết với nó giải thích về bộ đồ này.”"
+    },
+    {
+      "id": "c023_p0052",
+      "en": "“Certainly,” Kynes said. He felt up under the robe for the shoulder seals, speaking as he examined the suit. “It’s basically a micro-sandwich—a high-efficiency filter and heat-exchange system.” He adjusted the shoulder seals. “The skin-contact layer’s porous. Perspiration passes through it, having cooled the body…near-normal evaporation process. The next two layers…” Kynes tightened the chest fit. “…include heat-exchange filaments and salt precipitators. Salt’s reclaimed.”",
+      "vi": "“Chắc chắn rồi,” Kynes nói. Hắn rà tay tìm các đường nối ở vai bên dưới áo choàng, vừa nói vừa kiểm tra bộ đồ. “Về cơ bản, nó là một cấu trúc vi mô nhiều lớp — một hệ thống lọc hiệu suất cao và trao đổi nhiệt.” Hắn chỉnh lại các đường nối ở vai. “Lớp tiếp xúc với da có độ xốp. Mồ hôi thấm qua đó, sau khi làm mát cơ thể... quá trình bay hơi diễn ra gần như bình thường. Hai lớp tiếp theo...” Kynes siết chặt phần ngực áo. “...bao gồm các sợi trao đổi nhiệt và các thiết bị kết tủa muối. Muối được tái thu hồi.”"
+    },
+    {
+      "id": "c023_p0053",
+      "en": "The Duke lifted his arms at a gesture, said: “Most interesting.”",
+      "vi": "Công tước giơ hai tay lên theo một cử chỉ, nói: “Thật vô cùng thú vị.”"
+    },
+    {
+      "id": "c023_p0054",
+      "en": "“Breathe deeply,” Kynes said.",
+      "vi": "“Hãy thở sâu,” Kynes nói."
+    },
+    {
+      "id": "c023_p0055",
+      "en": "The Duke obeyed.",
+      "vi": "Công tước làm theo."
+    },
+    {
+      "id": "c023_p0056",
+      "en": "Kynes studied the underarm seals, adjusted one. “Motions of the body, especially breathing,” he said, “and some osmotic action provide the pumping force.” He loosened the chest fit slightly. “Reclaimed water circulates to catchpockets from which you draw it through this tube in the clip at your neck.”",
+      "vi": "Kynes săm soi các đường nối ở nách, chỉnh lại một chỗ. “Các chuyển động của cơ thể, đặc biệt là nhịp thở,” hắn nói, “và một phần hoạt động thẩm thấu tạo ra lực bơm.” Hắn nới lỏng phần ngực áo ra một chút. “Nước tái thu hồi được lưu thông đến các túi chứa, từ đó ngài có thể hút lên qua chiếc ống này ở cái kẹp trên cổ áo.”"
+    },
+    {
+      "id": "c023_p0057",
+      "en": "The Duke twisted his chin in and down to look at the end of the tube. “Efficient and convenient,” he said. “Good engineering.”",
+      "vi": "Công tước cúi cằm xuống để nhìn phần đầu ống. “Vừa hiệu quả vừa tiện lợi,” ông nói. “Kỹ thuật thật tuyệt vời.”"
+    },
+    {
+      "id": "c023_p0058",
+      "en": "Kynes knelt, examined the leg seals. “Urine and feces are processed in the thigh pads,” he said, and stood up, felt the neck fitting, lifted a sectioned flap there. “In the open desert, you wear this filter across your face, this tube in the nostrils with these plugs to insure a tight fit. Breathe in through the mouth filter, out through the nose tube. With a Fremen suit in good working order, you won’t lose more than a thimbleful of moisture a day—even if you’re caught in the Great Erg.”",
+      "vi": "Kynes quỳ xuống, kiểm tra các đường nối ở chân. “Nước tiểu và phân được xử lý ở các tấm đệm đùi,” hắn nói rồi đứng dậy, rà soát phần cổ áo, nhấc một lớp vải có nếp gấp ở đó lên. “Khi ở ngoài sa mạc trống trải, ngài đeo tấm lọc này qua mặt, nhét ống này vào lỗ mũi cùng với các nút chặn này để đảm bảo kín khít. Hít vào qua màng lọc miệng, thở ra qua ống mũi. Với một bộ đồ Fremen hoạt động tốt, ngài sẽ không bị mất quá một dúm nước trong một ngày — ngay cả khi ngài bị kẹt giữa Đại Erg.”"
+    },
+    {
+      "id": "c023_p0059",
+      "en": "“A thimbleful a day,” the Duke said.",
+      "vi": "“Một dúm nước một ngày,” Công tước lặp lại."
+    },
+    {
+      "id": "c023_p0060",
+      "en": "Kynes pressed a finger against the suit’s forehead pad, said: “This may rub a little. If it irritates you, please tell me. I could slit-patch it a bit tighter.”",
+      "vi": "Kynes ấn một ngón tay vào phần đệm trán của bộ đồ, nói: “Chỗ này có thể hơi cọ xát. Nếu nó làm ngài khó chịu, xin hãy nói cho tôi biết. Tôi có thể vá lại một chút cho khít hơn.”"
+    },
+    {
+      "id": "c023_p0061",
+      "en": "“My thanks,” the Duke said. He moved his shoulders in the suit as Kynes stepped back, realizing that it did feel better now—tighter and less irritating.",
+      "vi": "“Đa tạ ngài,” Công tước đáp. Ông cử động hai bả vai bên trong bộ đồ khi Kynes lùi lại, nhận ra rằng bây giờ mặc dễ chịu hơn hẳn — ôm sát hơn và ít gây ngứa ngáy hơn."
+    },
+    {
+      "id": "c023_p0062",
+      "en": "Kynes turned to Paul. “Now, let’s have a look at you, lad.”",
+      "vi": "Kynes quay sang Paul. “Bây giờ, hãy để ta xem xét cậu xem nào, chàng trai.”"
+    },
+    {
+      "id": "c023_p0063",
+      "en": "*A good man but he’ll have to learn to address us properly*, the Duke thought.",
+      "vi": "*Một người tài năng nhưng hắn sẽ phải học cách xưng hô cho đúng mực với ta*, Công tước thầm nghĩ."
+    },
+    {
+      "id": "c023_p0064",
+      "en": "Paul stood passively as Kynes inspected the suit. It had been an odd sensation putting on the crinkling, slick-surfaced garment. In his foreconsciousness had been the absolute knowledge that he had never before worn a stillsuit. Yet, each motion of adjusting the adhesion tabs under Gurney’s inexpert guidance had seemed natural, instinctive. When he had tightened the chest to gain maximum pumping action from the motion of breathing, he had known what he did and why. When he had fitted the neck and forehead tabs tightly, he had known it was to prevent friction blisters.",
+      "vi": "Paul đứng ngoan ngoãn để Kynes kiểm tra bộ đồ. Cảm giác khi mặc thứ trang phục sần sùi, bề mặt trơn láng này thật kỳ lạ. Trong tiềm thức, cậu mang một nhận thức tuyệt đối rằng mình chưa từng mặc bộ đồ lọc nước nào trước đây. Thế nhưng, từng cử động điều chỉnh các miếng dán kết dính dưới sự hướng dẫn vụng về của Gurney lại có vẻ rất tự nhiên, như một bản năng. Khi cậu thắt chặt phần ngực để đạt hiệu suất bơm tối đa từ chuyển động thở, cậu biết chính xác mình đang làm gì và vì sao. Khi cậu chỉnh khít các miếng dán ở cổ và trán, cậu biết điều đó là để ngăn ngừa những vết phồng rộp do ma sát."
+    },
+    {
+      "id": "c023_p0065",
+      "en": "Kynes straightened, stepped back with a puzzled expression. “You’ve worn a stillsuit before?” he asked.",
+      "vi": "Kynes đứng thẳng người dậy, lùi lại với vẻ mặt đầy khó hiểu. “Cậu từng mặc bộ đồ lọc nước rồi à?” hắn hỏi."
+    },
+    {
+      "id": "c023_p0066",
+      "en": "“This is the first time.”",
+      "vi": "“Đây là lần đầu tiên.”"
+    },
+    {
+      "id": "c023_p0067",
+      "en": "“Then someone adjusted it for you?”",
+      "vi": "“Thế thì có ai đã căn chỉnh nó cho cậu sao?”"
+    },
+    {
+      "id": "c023_p0068",
+      "en": "“No.”",
+      "vi": "“Không.”"
+    },
+    {
+      "id": "c023_p0069",
+      "en": "“Your desert boots are fitted slip-fashion at the ankles. Who told you to do that?”",
+      "vi": "“Ủng sa mạc của cậu được kẹp vừa vặn theo kiểu thắt cổ chân. Ai đã bảo cậu làm thế?”"
+    },
+    {
+      "id": "c023_p0070",
+      "en": "“It…seemed the right way.”",
+      "vi": "“Nó… có vẻ là cách đúng đắn.”"
+    },
+    {
+      "id": "c023_p0071",
+      "en": "“That it most certainly is.”",
+      "vi": "“Quả thực nó là như vậy.”"
+    },
+    {
+      "id": "c023_p0072",
+      "en": "And Kynes rubbed his cheek, thinking of the legend: *“He shall know your ways as though born to them.”*",
+      "vi": "Và Kynes đưa tay xoa cằm, nghĩ đến lời tiên tri: *“Hắn sẽ thấu hiểu những lề lối của các ngươi như thể sinh ra đã thuộc về chúng.”*"
+    },
+    {
+      "id": "c023_p0073",
+      "en": "“We waste time,” the Duke said. He gestured to the waiting ’thopter, led the way, accepting the guard’s salute with a nod. He climbed in, fastened his safety harness, checked controls and instruments. The craft creaked as the others clambered aboard.",
+      "vi": "“Chúng ta đang lãng phí thời gian,” Công tước nói. Ông ra hiệu về phía chiếc phi cơ chuồn chuồn đang chờ sẵn, bước dẫn đầu và đáp lại cái gật đầu chào của người lính gác. Ông trèo lên buồng lái, thắt đai an toàn, kiểm tra các bảng điều khiển và thiết bị. Chiếc phi cơ kêu cót cét khi những người khác leo lên theo."
+    },
+    {
+      "id": "c023_p0074",
+      "en": "Kynes fastened his harness, focused on the padded comfort of the aircraft—soft luxury of gray-green upholstery, gleaming instruments, the sensation of filtered and washed air in his lungs as doors slammed and vent fans whirred alive.",
+      "vi": "Kynes thắt đai an toàn, tập trung cảm nhận sự thoải mái ngập tràn đệm mút của chiếc phi cơ — sự xa hoa mềm mại của lớp bọc nội thất màu xám lục, các mặt đồng hồ sáng bóng, cảm giác không khí đã được lọc sạch tràn vào lồng ngực khi những cánh cửa sập xuống và quạt thông gió vù vù khởi động."
+    },
+    {
+      "id": "c023_p0075",
+      "en": "*So soft!* he thought.",
+      "vi": "*Thật êm ái làm sao!* hắn thầm nghĩ."
+    },
+    {
+      "id": "c023_p0076",
+      "en": "“All secure, Sire,” Halleck said.",
+      "vi": "“Đã bảo đảm an toàn, thưa Bệ hạ,” Halleck báo cáo."
+    },
+    {
+      "id": "c023_p0077",
+      "en": "Leto fed power to the wings, felt them cup and dip—once, twice. They were airborne in ten meters, wings feathered tightly and afterjets thrusting them upward in a steep, hissing climb.",
+      "vi": "Leto truyền năng lượng cho đôi cánh, cảm nhận chúng khum lại và chao liệng — một, hai lần. Họ đã cất cánh trong khoảng cách mười mét, đôi cánh cụp chặt và các động cơ phản lực phụ đẩy họ vút lên theo một đường dốc đứng, rít lên gió."
+    },
+    {
+      "id": "c023_p0078",
+      "en": "“Southeast over the Shield Wall,” Kynes said. “That’s where I told your sandmaster to concentrate his equipment.”",
+      "vi": "“Hướng Đông Nam qua Bức tường Khiên,” Kynes nói. “Đó là nơi tôi đã bảo chuyên gia quản lý cát của ngài tập trung thiết bị.”"
+    },
+    {
+      "id": "c023_p0079",
+      "en": "“Right.”",
+      "vi": "“Được rồi.”"
+    },
+    {
+      "id": "c023_p0080",
+      "en": "The Duke banked into his air cover, the other craft taking up their guard positions as they headed southeast.",
+      "vi": "Công tước nghiêng người điều khiển chiếc phi cơ hòa vào đội hình hộ tống, các phi cơ khác vào vị trí bảo vệ khi họ hướng thẳng về phía Đông Nam."
+    },
+    {
+      "id": "c023_p0081",
+      "en": "“The design and manufacture of these stillsuits bespeaks a high degree of sophistication,” the Duke said.",
+      "vi": "“Thiết kế và chế tạo những bộ đồ lọc nước này cho thấy mức độ tinh xảo rất cao,” Công tước nói."
+    },
+    {
+      "id": "c023_p0082",
+      "en": "“Someday I may show you a sietch factory,” Kynes said.",
+      "vi": "“Có ngày tôi sẽ cho ngài thấy một xưởng sản xuất trong sietch,” Kynes nói."
+    },
+    {
+      "id": "c023_p0083",
+      "en": "“I would find that interesting,” the Duke said. “I note that suits are manufactured also in some of the garrison cities.”",
+      "vi": "“Ta thấy điều đó khá thú vị,” Công tước nói. “Ta lưu ý rằng những bộ đồ này cũng được sản xuất tại một số thành phố đồn trú.”"
+    },
+    {
+      "id": "c023_p0084",
+      "en": "“Inferior copies,” Kynes said. “Any Dune man who values his skin wears a Fremen suit.”",
+      "vi": "“Những bản sao kém chất lượng,” Kynes nói. “Bất kỳ người Dune nào coi trọng mạng sống của mình đều mặc đồ của người Fremen.”"
+    },
+    {
+      "id": "c023_p0085",
+      "en": "“And it’ll hold your water loss to a thimbleful a day?”",
+      "vi": "“Và nó sẽ giữ lượng nước hao hụt của cơ thể ngài xuống mức chỉ bằng một nhúm ngón tay mỗi ngày ư?”"
+    },
+    {
+      "id": "c023_p0086",
+      "en": "“Properly suited, your forehead cap tight, all seals in order, your major water loss is through the palms of your hands,” Kynes said. “You can wear suit gloves if you’re not using your hands for critical work, but most Fremen in the open desert rub their hands with juice from the leaves of the creosote bush. It inhibits perspiration.”",
+      "vi": "“Được mặc đúng cách, mũ trùm trán siết chặt, mọi mối nối đều kín kẽ, thì lượng nước thất thoát lớn nhất của ngài là qua lòng bàn tay,” Kynes nói. “Ngài có thể đeo găng tay của bộ đồ nếu không phải dùng tay làm việc quan trọng, nhưng hầu hết người Fremen ở sa mạc trống trải đều xoa lòng bàn tay bằng nhựa từ lá cây creosote. Nó giúp ức chế mồ hôi.”"
+    },
+    {
+      "id": "c023_p0087",
+      "en": "The Duke glanced down to the left at the broken landscape of the Shield Wall—chasms of tortured rock, patches of yellow-brown crossed by black lines of fault shattering. It was as though someone had dropped this ground from space and left it where it smashed.",
+      "vi": "Công tước liếc xuống phía bên trái nhìn quang cảnh gồ ghề của Bức tường Khiên — những khe núi đá bị xói mòn, những khoảng đất màu vàng nâu bị cắt ngang bởi các đường đứt gãy đen kịt. Trông như thể có ai đó đã thả vùng đất này từ ngoài không gian xuống và bỏ mặc nó ở nơi nó vỡ vụn."
+    },
+    {
+      "id": "c023_p0088",
+      "en": "They crossed a shallow basin with the clear outline of gray sand spreading across it from a canyon opening to the south. The sand fingers ran out into the basin—a dry delta outlined against darker rock.",
+      "vi": "Họ bay qua một bồn địa nông với đường nét rõ ràng của lớp cát xám trải dài từ một khe núi mở ra ở phía nam. Những dải cát tràn vào bồn địa — một châu thổ khô cằn nổi bật trên nền đá sẫm màu hơn."
+    },
+    {
+      "id": "c023_p0089",
+      "en": "Kynes sat back, thinking about the water-fat flesh he had felt beneath the stillsuits. They wore shield belts over their robes, slow pellet stunners at the waist, coin-sized emergency transmitters on cords around their necks. Both the Duke and his son carried knives in wrist sheaths and the sheaths appeared well worn. The people struck Kynes as a strange combination of softness and armed strength. There was a poise to them totally unlike the Harkonnens.",
+      "vi": "Kynes ngồi ngả người ra sau, ngẫm nghĩ về lớp thịt mỡ màng no nước mà ông đã cảm nhận được dưới lớp đồ lọc nước. Họ mặc đai khiên bên ngoài áo choàng, mang súng phóng đạn chậm ở thắt lưng, và các thiết bị phát tín hiệu khẩn cấp nhỏ bằng đồng xu đeo trên dây quanh cổ. Cả Công tước lẫn con trai ngài đều mang dao trong bao giắt cổ tay và những chiếc bao có vẻ đã mòn. Những con người này khiến Kynes có cảm giác họ là sự kết hợp kỳ lạ giữa sự mềm mỏng và sức mạnh vũ trang. Ở họ có một phong thái hoàn toàn khác biệt với nhà Harkonnen."
+    },
+    {
+      "id": "c023_p0090",
+      "en": "“When you report to the Emperor on the change of government here, will you say we observed the rules?” Leto asked. He glanced at Kynes, back to their course.",
+      "vi": "“Khi ngài báo cáo với Hoàng đế về sự thay đổi chính quyền ở đây, ngài sẽ nói rằng chúng ta đã tuân thủ các quy tắc chứ?” Leto hỏi. Ngài liếc nhìn Kynes, rồi quay lại với hướng bay của họ."
+    },
+    {
+      "id": "c023_p0091",
+      "en": "“The Harkonnens left; you came,” Kynes said.",
+      "vi": "“Nhà Harkonnen đã rời đi; các ngài đã đến,” Kynes nói."
+    },
+    {
+      "id": "c023_p0092",
+      "en": "“And is everything as it should be?” Leto asked.",
+      "vi": "“Và mọi thứ đều ổn thỏa như lẽ ra phải thế chứ?” Leto hỏi."
+    },
+    {
+      "id": "c023_p0093",
+      "en": "Momentary tension showed in the tightening of a muscle along Kynes’ jaw. “As Planetologist and Judge of the Change, I am a direct subject of the Imperium…my Lord.”",
+      "vi": "Sự căng thẳng thoáng hiện qua cơ hàm đang siết chặt của Kynes. “Với tư cách là Nhà hành tinh học và Thẩm phán của Cuộc Chuyển giao, tôi là thần dân trực thuộc Đế Quốc... thưa Chúa ngài.”"
+    },
+    {
+      "id": "c023_p0094",
+      "en": "The Duke smiled grimly. “But we both know the realities.”",
+      "vi": "Công tước mỉm cười nghiêm nghị. “Nhưng cả hai chúng ta đều biết thực tế ra sao.”"
+    },
+    {
+      "id": "c023_p0095",
+      "en": "“I remind you that His Majesty supports my work.”",
+      "vi": "“Tôi xin nhắc ngài rằng Bệ hạ ủng hộ công việc của tôi.”"
+    },
+    {
+      "id": "c023_p0096",
+      "en": "“Indeed? And what is your work?”",
+      "vi": "“Thật vậy sao? Và công việc của ngài là gì?”"
+    },
+    {
+      "id": "c023_p0097",
+      "en": "In the brief silence, Paul thought: *He’s pushing this Kynes too hard.* Paul glanced at Halleck, but the minstrel-warrior was staring out at the barren landscape.",
+      "vi": "Trong khoảng lặng ngắn ngủi, Paul nghĩ: *Cha đang ép kẻ tên Kynes này quá mức.* Paul liếc nhìn Halleck, nhưng vị chiến binh kiêm thi sĩ vẫn đang đăm đăm nhìn ra khung cảnh cằn cỗi bên ngoài."
+    },
+    {
+      "id": "c023_p0098",
+      "en": "Kynes spoke stiffly: “You, of course, refer to my duties as planetologist.”",
+      "vi": "Kynes đáp lại một cách cứng nhắc: “Tất nhiên là ngài đang nhắc đến các nhiệm vụ nhà hành tinh học của tôi.”"
+    },
+    {
+      "id": "c023_p0099",
+      "en": "“Of course.”",
+      "vi": "“Tất nhiên rồi.”"
+    },
+    {
+      "id": "c023_p0100",
+      "en": "“It is mostly dry land biology and botany…some geological work—core drilling and testing. You never really exhaust the possibilities of an entire planet.”",
+      "vi": "“Đó phần lớn là sinh học vùng đất khô hạn và thực vật học... một số công việc địa chất — khoan lõi và thử nghiệm. Ngài không bao giờ có thể khai thác hết những khả năng của toàn bộ một hành tinh.”"
+    },
+    {
+      "id": "c023_p0101",
+      "en": "“Do you also investigate the spice?”",
+      "vi": "“Ngài cũng nghiên cứu về hương liệu chứ?”"
+    },
+    {
+      "id": "c023_p0102",
+      "en": "Kynes turned, and Paul noted the hard line of the man’s cheek. “A curious question, my Lord.”",
+      "vi": "Kynes quay đầu lại, và Paul chú ý đến đường nét cứng cỏi trên gò má người đàn ông. “Một câu hỏi tò mò đấy, thưa Công tước.”"
+    },
+    {
+      "id": "c023_p0103",
+      "en": "“Bear in mind, Kynes, that this is now my fief. My methods differ from those of the Harkonnens. I don’t care if you study the spice as long as I share what you discover.” He glanced at the planetologist. “The Harkonnens discouraged investigation of the spice, didn’t they?”",
+      "vi": "“Hãy nhớ rằng, Kynes, đây giờ là thái ấp của ta. Phương pháp của ta khác với bọn Harkonnen. Ta không bận tâm nếu anh nghiên cứu về hương liệu, miễn là ta được chia sẻ những gì anh khám phá ra.” Ngài liếc nhìn nhà hành tinh học. “Bọn Harkonnen đã ngăn cản việc điều tra về hương liệu, đúng không?”"
+    },
+    {
+      "id": "c023_p0104",
+      "en": "Kynes stared back without answering.",
+      "vi": "Kynes trân trối nhìn lại mà không trả lời."
+    },
+    {
+      "id": "c023_p0105",
+      "en": "“You may speak plainly,” the Duke said, “without fear for your skin.”",
+      "vi": "“Anh có thể nói thẳng,” Công tước bảo, “mà không phải sợ hãi cho tính mạng của mình.”"
+    },
+    {
+      "id": "c023_p0106",
+      "en": "“The Imperial Court is, indeed, a long way off,” Kynes muttered. And he thought: *What does this water-soft invader expect? Does he think me fool enough to enlist with him?*",
+      "vi": "“Triều đình Đế Quốc quả thực ở rất xa,” Kynes lầm bầm. Và hắn thầm nghĩ: *Tên kẻ xâm lược đẫm nước này mong đợi điều gì chứ? Hắn nghĩ ta đủ ngu ngốc để gia nhập hàng ngũ với hắn sao?*"
+    },
+    {
+      "id": "c023_p0107",
+      "en": "The Duke chuckled, keeping his attention on their course. “I detect a sour note in your voice, sir. We’ve waded in here with our mob of tame killers, eh? And we expect you to realize immediately that we’re different from the Harkonnens?”",
+      "vi": "Công tước khúc khích cười, vẫn tập trung vào hướng bay của họ. “Ta nhận thấy một giọng điệu cay đắng trong lời nói của anh, thưa ngài. Chúng ta đã xông vào đây với đám sát thủ thuần hóa của mình, phải không? Và chúng ta mong anh lập tức nhận ra rằng chúng ta khác với bọn Harkonnen?”"
+    },
+    {
+      "id": "c023_p0108",
+      "en": "“I’ve seen the propaganda you’ve flooded into sietch and village,” Kynes said. “‘Love the good Duke!’ Your corps of—”",
+      "vi": "Kynes nói: “Tôi đã thấy những lời tuyên truyền mà các người tràn ngập vào các sietch và làng mạc. ‘Hãy yêu mến vị Công tước nhân từ!’ Binh đoàn của các ngươi—”"
+    },
+    {
+      "id": "c023_p0109",
+      "en": "“Here now!” Halleck barked. He snapped his attention away from the window, leaned forward.",
+      "vi": "“Đủ rồi đấy!” Halleck gắt lên. Lão rời mắt khỏi khung cửa sổ, chồm người về phía trước."
+    },
+    {
+      "id": "c023_p0110",
+      "en": "Paul put a hand on Halleck’s arm.",
+      "vi": "Paul đặt một tay lên cánh tay Halleck."
+    },
+    {
+      "id": "c023_p0111",
+      "en": "“Gurney!” the Duke said. He glanced back. “This man’s been long under the Harkonnens.”",
+      "vi": "“Gurney!” Công tước cất tiếng. Ngài quay lại nhìn. “Con người này đã sống dưới ách của bọn Harkonnen quá lâu rồi.”"
+    },
+    {
+      "id": "c023_p0112",
+      "en": "Halleck sat back. “Ayah.”",
+      "vi": "Halleck ngả người ra sau. “Ayah.”"
+    },
+    {
+      "id": "c023_p0113",
+      "en": "“Your man Hawat’s subtle,” Kynes said, “but his object’s plain enough.”",
+      "vi": "Kynes nói: “Tên Hawat của ngài rất tinh vi, nhưng mục đích của hắn thì quá rõ ràng.”"
+    },
+    {
+      "id": "c023_p0114",
+      "en": "“Will you open those bases to us, then?” the Duke asked.",
+      "vi": "“Vậy anh sẽ mở những căn cứ đó cho chúng ta chứ?” Công tước hỏi."
+    },
+    {
+      "id": "c023_p0115",
+      "en": "Kynes spoke curtly: “They’re His Majesty’s property.”",
+      "vi": "Kynes cộc lốc đáp: “Đó là tài sản của Hoàng thượng.”"
+    },
+    {
+      "id": "c023_p0116",
+      "en": "“They’re not being used.”",
+      "vi": "“Chúng có được sử dụng đâu.”"
+    },
+    {
+      "id": "c023_p0117",
+      "en": "“They could be used.”",
+      "vi": "“Chúng có thể được sử dụng.”"
+    },
+    {
+      "id": "c023_p0118",
+      "en": "“Does His Majesty concur?”",
+      "vi": "“Hoàng thượng có đồng ý thế không?”"
+    },
+    {
+      "id": "c023_p0119",
+      "en": "Kynes darted a hard stare at the Duke. “Arrakis could be an Eden if its rulers would look up from grubbing for spice!”",
+      "vi": "Kynes sắc sảo trừng mắt nhìn Công tước. “Arrakis có thể trở thành một cõi Địa đàng nếu những kẻ thống trị của nó chịu ngẩng đầu lên khỏi việc bới móc tìm hương liệu!”"
+    },
+    {
+      "id": "c023_p0120",
+      "en": "*He didn’t answer my question*, the Duke thought. And he said: “How is a planet to become an Eden without money?”",
+      "vi": "*Hắn không trả lời câu hỏi của ta*, Công tước thầm nghĩ. Và ngài nói: “Làm thế nào một hành tinh có thể trở thành Địa đàng mà không có tiền bạc?”"
+    },
+    {
+      "id": "c023_p0121",
+      "en": "“What is money,” Kynes asked, “if it won’t buy the services you need?”",
+      "vi": "“Tiền là gì,” Kynes hỏi, “nếu nó không mua được những dịch vụ mà ngài cần?”"
+    },
+    {
+      "id": "c023_p0122",
+      "en": "*Ah, now!* the Duke thought. And he said: “We’ll discuss this another time. Right now, I believe we’re coming to the edge of the Shield Wall. Do I hold the same course?”",
+      "vi": "*A, hay quá nhỉ!* Công tước thầm nghĩ. Và ngài nói: “Chúng ta sẽ thảo luận chuyện này vào lúc khác. Ngay lúc này, ta tin rằng chúng ta đang tiến đến rìa của Bức tường Khiên. Ta có nên giữ nguyên hướng bay không?”"
+    },
+    {
+      "id": "c023_p0123",
+      "en": "“The same course,” Kynes muttered.",
+      "vi": "“Cứ giữ nguyên hướng đó,” Kynes lầm bầm."
+    },
+    {
+      "id": "c023_p0124",
+      "en": "Paul looked out his window. Beneath them, the broken ground began to drop away in tumbled creases toward a barren rock plain and a knife-edged shelf. Beyond the shelf, fingernail crescents of dunes marched toward the horizon with here and there in the distance a dull smudge, a darker blotch to tell of something not sand. Rock outcroppings, perhaps. In the heat-addled air, Paul couldn’t be sure.",
+      "vi": "Paul nhìn ra cửa sổ. Bên dưới họ, địa hình đứt gãy bắt đầu sụt xuống theo những nếp gấp ngổn ngang hướng về một vùng đồng bằng đá cằn cỗi và một mỏm đá sắc như dao. Phía bên kia mỏm đá, những vành trăng lưỡi liềm của cồn cát tiến về phía chân trời, với đâu đó ở đằng xa là một vết nhòe xám xịt, một đốm đen hơn để báo hiệu một thứ không phải cát. Có lẽ là những mỏm đá lộ thiên. Trong bầu không khí oi bức, Paul không thể chắc chắn được."
+    },
+    {
+      "id": "c023_p0125",
+      "en": "“Are there any plants down there?” Paul asked.",
+      "vi": "“Dưới đó có thực vật nào không?” Paul hỏi."
+    },
+    {
+      "id": "c023_p0126",
+      "en": "“Some,” Kynes said. “This latitude’s life-zone has mostly what we call minor water stealers—adapted to raiding each other for moisture, gobbling up the trace-dew. Some parts of the desert teem with life. But all of it has learned how to survive under these rigors. If *you* get caught down there, you imitate that life or you die.”",
+      "vi": "“Có chứ,” Kynes đáp. “Vùng sinh trưởng ở vĩ độ này hầu hết là những thứ chúng tôi gọi là loài hút nước phụ — thích nghi với việc cướp bóc độ ẩm lẫn nhau, nuốt chửng lớp sương đọng sót lại. Một số nơi trong sa mạc tràn trề sự sống. Nhưng tất cả chúng đều đã học được cách sinh tồn dưới những điều kiện khắc nghiệt này. Nếu *cậu* bị kẹt lại dưới đó, hoặc là cậu bắt chước lối sống ấy, hoặc là chết.”"
+    },
+    {
+      "id": "c023_p0127",
+      "en": "“You mean steal water from each other?” Paul asked. The idea outraged him, and his voice betrayed his emotion.",
+      "vi": "“Ý ông là cướp nước của nhau ư?” Paul hỏi. Ý nghĩ đó khiến cậu phẫn nộ, và giọng nói đã tố cáo cảm xúc của cậu."
+    },
+    {
+      "id": "c023_p0128",
+      "en": "“It’s done,” Kynes said, “but that wasn’t precisely my meaning. You see, my climate demands a special attitude toward water. You are aware of water at all times. You waste nothing that contains moisture.”",
+      "vi": "“Chuyện đó có xảy ra,” Kynes nói, “nhưng đó không hẳn là ý của tôi. Thấy đấy, khí hậu của tôi đòi hỏi một thái độ đặc biệt đối với nước. Cậu phải luôn ý thức về nước mọi lúc mọi nơi. Cậu không được lãng phí bất cứ thứ gì có chứa độ ẩm.”"
+    },
+    {
+      "id": "c023_p0129",
+      "en": "And the Duke thought: *“…my climate!”*",
+      "vi": "Và Công tước thầm nghĩ: *“…khí hậu của tôi!”*"
+    },
+    {
+      "id": "c023_p0130",
+      "en": "“Come around two degrees more southerly, my Lord,” Kynes said. “There’s a blow coming up from the west.”",
+      "vi": "“Hãy lái lệch về phía nam thêm hai độ nữa đi, thưa Ngài,” Kynes nói. “Có một trận bão đang kéo đến từ phía tây.”"
+    },
+    {
+      "id": "c023_p0131",
+      "en": "The Duke nodded. He had seen the billowing of tan dust there. He banked the ’thopter around, noting the way the escort’s wings reflected milky orange from the dust-refracted light as they turned to keep pace with him.",
+      "vi": "Công tước gật đầu. Ngài đã nhìn thấy cuồn cuộn bụi màu nâu vàng ở đằng đó. Ngài nghiêng chiếc phi cơ chuồn chuồn vòng lại, nhận thấy những chiếc cánh của tốp hộ tống phản chiếu ánh sáng trắng đục ngả cam từ lớp bụi khúc xạ khi chúng quẹo theo để giữ nhịp cùng ngài."
+    },
+    {
+      "id": "c023_p0132",
+      "en": "“This should clear the storm’s edge,” Kynes said.",
+      "vi": "“Thế này thì chúng ta sẽ tránh được rìa cơn bão,” Kynes nói."
+    },
+    {
+      "id": "c023_p0133",
+      "en": "“That sand must be dangerous if you fly into it,” Paul said. “Will it really cut the strongest metals?”",
+      "vi": "“Cát đó chắc chắn là rất nguy hiểm nếu bay vào phải không,” Paul hỏi. “Nó thực sự cắt đứt được cả những kim loại cứng nhất sao?”"
+    },
+    {
+      "id": "c023_p0134",
+      "en": "“At this altitude, it’s not sand but dust,” Kynes said. “The danger is lack of visibility, turbulence, clogged intakes.”",
+      "vi": "“Ở cao độ này, đó không phải là cát mà là bụi,” Kynes nói. “Mối nguy hiểm là tầm nhìn bị hạn chế, dòng không khí hỗn loạn, và các ống nạp bị nghẽn.”"
+    },
+    {
+      "id": "c023_p0135",
+      "en": "“We’ll see actual spice mining today?” Paul asked.",
+      "vi": "“Hôm nay chúng ta sẽ được tận mắt thấy việc khai thác hương liệu chứ?” Paul hỏi."
+    },
+    {
+      "id": "c023_p0136",
+      "en": "“Very likely,” Kynes said.",
+      "vi": "“Rất có thể,” Kynes đáp."
+    },
+    {
+      "id": "c023_p0137",
+      "en": "Paul sat back. He had used the questions and hyperawareness to do what his mother called “registering” the person. He had Kynes now—tone of voice, each detail of face and gesture. An unnatural folding of the left sleeve on the man’s robe told of a knife in an arm sheath. The waist bulged strangely. It was said that desert men wore a belted sash into which they tucked small necessities. Perhaps the bulges came from such a sash—certainly not from a concealed shield belt. A copper pin engraved with the likeness of a hare clasped the neck of Kynes’ robe. Another smaller pin with similar likeness hung at the corner of the hood which was thrown back over his shoulders.",
+      "vi": "Paul ngả người ra sau. Cậu đã dùng những câu hỏi và sự nhạy bén cực độ để làm cái điều mà mẹ cậu gọi là “ghi nhận” đối tượng. Bây giờ cậu đã nắm bắt được Kynes — từ ngữ điệu giọng nói, từng chi tiết trên khuôn mặt đến cử chỉ. Nếp gấp kỳ lạ ở tay áo bên trái của chiếc áo choàng người đàn ông hé lộ sự hiện diện của một con dao trong bao giắt ở tay. Vùng eo phình lên một cách bất thường. Người ta nói rằng cư dân sa mạc thường đeo một chiếc thắt lưng có bóp để nhét những vật dụng nhỏ thiết yếu. Có lẽ những chỗ phình ra là từ chiếc thắt lưng đó — chắc chắn không phải từ một đai khiên năng lượng được giấu kín. Một chiếc trâm cài bằng đồng chạm khắc hình dáng một con thỏ đính ở cổ áo choàng của Kynes. Một chiếc trâm nhỏ hơn với hình dáng tương tự treo ở góc chiếc mũ trùm đầu đang buông thõng ra sau vai."
+    },
+    {
+      "id": "c023_p0138",
+      "en": "Halleck twisted in the seat beside Paul, reached back into the rear compartment and brought out his baliset. Kynes looked around as Halleck tuned the instrument, then returned his attention to their course.",
+      "vi": "Halleck xoay người trên ghế cạnh Paul, với tay ra sau ngăn đựng đồ phía sau và lấy cây đàn baliset của anh ra. Kynes quay lại nhìn khi Halleck lên dây đàn, rồi sau đó lại hướng sự chú ý trở lại lộ trình của họ."
+    },
+    {
+      "id": "c023_p0139",
+      "en": "“What would you like to hear, young Master?” Halleck asked.",
+      "vi": "“Cậu chủ nhỏ muốn nghe bản gì nào?” Halleck hỏi."
+    },
+    {
+      "id": "c023_p0140",
+      "en": "“You choose, Gurney,” Paul said.",
+      "vi": "“Tùy anh chọn đấy, Gurney,” Paul nói."
+    },
+    {
+      "id": "c023_p0141",
+      "en": "Halleck bent his ear close to the sounding board, strummed a chord and sang softly:",
+      "vi": "Halleck áp sát tai vào mặt đàn, gảy một hợp âm rồi khẽ hát:"
+    },
+    {
+      "id": "c023_p0142",
+      "en": "“Our fathers ate manna in the desert,",
+      "vi": "“Cha ông chúng ta từng ăn bánh manna trong sa mạc,"
+    },
+    {
+      "id": "c023_p0143",
+      "en": "In the burning places where whirlwinds came.",
+      "vi": "Nơi vùng đất bỏng cháy, nơi bão cát cuồn cuộn thổi qua."
+    },
+    {
+      "id": "c023_p0144",
+      "en": "Lord, save us from that horrible land!",
+      "vi": "Lạy Chúa, xin cứu chúng con khỏi vùng đất kinh hoàng ấy!"
+    },
+    {
+      "id": "c023_p0145",
+      "en": "Save us…oh-h-h-h, save us",
+      "vi": "Xin hãy cứu... ồ-h-h-h, xin cứu chúng con"
+    },
+    {
+      "id": "c023_p0146",
+      "en": "From the dry and thirsty land.”",
+      "vi": "Khỏi vùng đất khô cằn và khát khô này.”"
+    },
+    {
+      "id": "c023_p0147",
+      "en": "Kynes glanced at the Duke, said: “You *do* travel with a light complement of guards, my Lord. Are all of them such men of many talents?”",
+      "vi": "Kynes liếc nhìn Công tước, cất lời: “Ngài *thực sự* mang theo một đội cận vệ rất mỏng nhẹ, thưa Ngài. Tất cả bọn họ đều là những người đa tài như vậy sao?”"
+    },
+    {
+      "id": "c023_p0148",
+      "en": "“Gurney?” The Duke chuckled. “Gurney’s one of a kind. I like him with me for his eyes. His eyes miss very little.”",
+      "vi": "“Gurney ư?” Công tước bật cười khúc khích. “Gurney là một người độc nhất vô nhị. Ta giữ anh ấy bên mình vì đôi mắt của anh ấy. Đôi mắt ấy rất hiếm khi bỏ sót điều gì.”"
+    },
+    {
+      "id": "c023_p0149",
+      "en": "The planetologist frowned.",
+      "vi": "Nhà sinh thái học cau mày."
+    },
+    {
+      "id": "c023_p0150",
+      "en": "Without missing a beat in his tune, Halleck interposed:",
+      "vi": "Không lỡ một nhịp điệu nào, Halleck chêm vào:"
+    },
+    {
+      "id": "c023_p0151",
+      "en": "“For I am like an owl of the desert, o!",
+      "vi": "“Vì ta giống như con cú của sa mạc, ồ!"
+    },
+    {
+      "id": "c023_p0152",
+      "en": "Aiyah! am like an owl of the des-ert!”",
+      "vi": "Aiyah! ta giống như con cú của sa-mạc!”"
+    },
+    {
+      "id": "c023_p0153",
+      "en": "The Duke reached down, brought up a microphone from the instrument panel, thumbed it to life, said: “Leader to Escort Gemma. Flying object at nine o’clock, Sector B. Do you identify it?”",
+      "vi": "Công tước với tay xuống, nhấc micro lên từ bảng điều khiển, bấm nút kích hoạt rồi nói: “Đội trưởng gọi Đội hộ tống Gemma. Vật thể bay ở hướng chín giờ, Khu vực B. Các anh có nhận diện được nó không?”"
+    },
+    {
+      "id": "c023_p0154",
+      "en": "“It’s merely a bird,” Kynes said, and added: “You have sharp eyes.”",
+      "vi": "“Đó chỉ là một con chim,” Kynes nói, rồi nói thêm: “Ngài có đôi mắt tinh tường thật đấy.”"
+    },
+    {
+      "id": "c023_p0155",
+      "en": "The panel speaker crackled, then: “Escort Gemma. Object examined under full amplification. It’s a large bird.”",
+      "vi": "Loa trên bảng điều khiển kêu rè rè, rồi vang lên: “Đội hộ tống Gemma. Vật thể đã được kiểm tra dưới độ phóng đại tối đa. Đó là một con chim lớn.”"
+    },
+    {
+      "id": "c023_p0156",
+      "en": "Paul looked in the indicated direction, saw the distant speck: a dot of intermittent motion, and realized how keyed up his father must be. Every sense was at full alert.",
+      "vi": "Paul nhìn theo hướng được chỉ, thấy đốm nhỏ ở phía xa: một chấm chuyển động ngắt quãng, và chợt nhận ra cha mình đang ở trạng thái căng thẳng tột độ như thế nào. Mọi giác quan đều đang ở mức cảnh giác cao nhất."
+    },
+    {
+      "id": "c023_p0157",
+      "en": "“I’d not realized there were birds that large this far into the desert,” the Duke said.",
+      "vi": "“Ta không hề nhận ra lại có những loài chim lớn đến vậy ở sâu trong sa mạc,” Công tước nói."
+    },
+    {
+      "id": "c023_p0158",
+      "en": "“That’s likely an eagle,” Kynes said. “Many creatures have adapted to this place.”",
+      "vi": "“Đó có lẽ là một con đại bàng,” Kynes nói. “Nhiều sinh vật đã thích nghi với nơi này.”"
+    },
+    {
+      "id": "c023_p0159",
+      "en": "The ornithopter swept over a bare rock plain. Paul looked down from their two thousand meters’ altitude, saw the wrinkled shadow of their craft and escort. The land beneath seemed flat, but shadow wrinkles said otherwise.",
+      "vi": "Phi cơ chuồn chuồn lướt qua một vùng bình nguyên đá trọc. Paul nhìn xuống từ độ cao hai nghìn mét, thấy cái bóng nhăn nheo của phi cơ họ và đội hộ tống bên dưới. Vùng đất bên dưới tưởng chừng phẳng lì, nhưng những nếp gấp của bóng râm lại cho thấy điều ngược lại."
+    },
+    {
+      "id": "c023_p0160",
+      "en": "“Has anyone ever walked out of the desert?” the Duke asked.",
+      "vi": "“Đã có ai từng đi bộ thoát ra khỏi sa mạc chưa?” Công tước hỏi."
+    },
+    {
+      "id": "c023_p0161",
+      "en": "Halleck’s music stopped. He leaned forward to catch the answer.",
+      "vi": "Tiếng đàn của Halleck ngưng bặt. Ông rướn người về phía trước để chờ câu trả lời."
+    },
+    {
+      "id": "c023_p0162",
+      "en": "“Not from the deep desert,” Kynes said. “Men have walked out of the second zone several times. They’ve survived by crossing the rock areas where worms seldom go.”",
+      "vi": "“Không phải từ sâu trong sa mạc,” Kynes nói. “Người ta đã đi bộ thoát khỏi vùng thứ hai vài lần. Họ sống sót bằng cách băng qua những vùng đá nơi giun hiếm khi lui tới.”"
+    },
+    {
+      "id": "c023_p0163",
+      "en": "The timbre of Kynes’ voice held Paul’s attention. He felt his sense come alert the way they were trained to do.",
+      "vi": "Âm sắc trong giọng nói của Kynes đã thu hút sự chú ý của Paul. Cậu cảm thấy các giác quan của mình bừng tỉnh theo đúng cách mà cậu đã được huấn luyện."
+    },
+    {
+      "id": "c023_p0164",
+      "en": "“Ah-h, the worms,” the Duke said. “I must see one sometime.”",
+      "vi": "“À-hư, loài giun,” Công tước nói. “Ta rất muốn tận mắt thấy một con vào lúc nào đó.”"
+    },
+    {
+      "id": "c023_p0165",
+      "en": "“You may see one today,” Kynes said. “Wherever there is spice, there are worms.”",
+      "vi": "“Ngài có thể thấy một con ngay hôm nay,” Kynes nói. “Bất cứ nơi nào có hương liệu, nơi đó có giun.”"
+    },
+    {
+      "id": "c023_p0166",
+      "en": "“Always?” Halleck asked.",
+      "vi": "“Lúc nào cũng vậy sao?” Halleck hỏi."
+    },
+    {
+      "id": "c023_p0167",
+      "en": "“Always.”",
+      "vi": "“Lúc nào cũng vậy.”"
+    },
+    {
+      "id": "c023_p0168",
+      "en": "“Is there a relationship between worm and spice?” the Duke asked.",
+      "vi": "“Có mối quan hệ nào giữa giun và hương liệu không?” Công tước hỏi."
+    },
+    {
+      "id": "c023_p0169",
+      "en": "Kynes turned and Paul saw the pursed lips as the man spoke. “They defend spice *sands*. Each worm has a—territory. As to the spice…who knows? Worm specimens we’ve examined lead us to suspect complicated chemical interchanges within them. We find traces of hydrochloric acid in the ducts, more complicated acid forms elsewhere. I’ll give you my monograph on the subject.”",
+      "vi": "Kynes quay người lại và Paul thấy đôi môi mím lại của ông ta khi cất lời. “Chúng bảo vệ những *bãi cát* hương liệu. Mỗi con giun có một—lãnh thổ riêng. Còn về hương liệu… ai mà biết được? Những mẫu vật giun mà chúng tôi từng kiểm tra khiến chúng tôi nghi ngờ có sự trao đổi chất phức tạp diễn ra bên trong cơ thể chúng. Chúng tôi tìm thấy dấu vết của axit clohydric trong các ống dẫn, cùng những dạng axit phức tạp hơn ở những nơi khác. Tôi sẽ đưa cho ngài chuyên khảo của tôi về vấn đề này.”"
+    },
+    {
+      "id": "c023_p0170",
+      "en": "“And a shield’s no defense?” the Duke asked.",
+      "vi": "“Và khiên năng lượng không có tác dụng phòng thủ sao?” Công tước hỏi."
+    },
+    {
+      "id": "c023_p0171",
+      "en": "“Shields!” Kynes sneered. “Activate a shield within the worm zone and you seal your fate. Worms ignore territory lines, come from far around to attack a shield. No man wearing a shield has ever survived such attack.”",
+      "vi": "“Khiên năng lượng!” Kynes khinh bỉ nói. “Khởi động khiên năng lượng trong vùng giun thì ngài tự ký vào án tử hình của mình đấy. Giun không màng đến ranh giới lãnh thổ, chúng từ rất xa kéo đến để tấn công khiên năng lượng. Chưa từng có ai đeo khiên mà sống sót sau một cuộc tấn công như vậy.”"
+    },
+    {
+      "id": "c023_p0172",
+      "en": "“How are worms taken, then?”",
+      "vi": "“Vậy người ta bắt giun bằng cách nào?”"
+    },
+    {
+      "id": "c023_p0173",
+      "en": "“High voltage electrical shock applied separately to each ring segment is the only known way of killing and preserving an entire worm,” Kynes said. “They can be stunned and shattered by explosives, but each ring segment has a life of its own. Barring atomics, I know of no explosive powerful enough to destroy a large worm entirely. They’re incredibly tough.”",
+      "vi": "“Dòng điện cao thế phóng riêng vào từng phân khúc đốt là cách duy nhất được biết đến để vừa tiêu diệt vừa bảo quản nguyên vẹn một con giun,” Kynes nói. “Chúng có thể bị làm choáng và xé nát bởi chất nổ, nhưng mỗi phân khúc đốt lại có một sự sống riêng. Trừ vũ khí nguyên tử ra, tôi không biết loại chất nổ nào đủ mạnh để tiêu diệt hoàn toàn một con giun lớn. Chúng cực kỳ dai sức.”"
+    },
+    {
+      "id": "c023_p0174",
+      "en": "“Why hasn’t an effort been made to wipe them out?” Paul asked.",
+      "vi": "“Tại sao người ta chưa từng cố gắng quét sạch chúng đi?” Paul hỏi."
+    },
+    {
+      "id": "c023_p0175",
+      "en": "“Too expensive,” Kynes said. “Too much area to cover.”",
+      "vi": "“Quá tốn kém,” Kynes nói. “Diện tích quá rộng để bao quát.”"
+    },
+    {
+      "id": "c023_p0176",
+      "en": "Paul leaned back in his corner. His truthsense, awareness of tone shadings, told him that Kynes was lying and telling half-truths. And he thought: *If there’s a relationship between spice and worms, killing the worms would destroy the spice.*",
+      "vi": "Paul ngả người ra sau góc ghế. Giác quan phán định sự thật của cậu, sự nhạy bén với sắc thái giọng điệu, mách bảo cậu rằng Kynes đang nói dối và nói nửa vời. Và cậu nghĩ: *Nếu có mối quan hệ giữa hương liệu và loài giun, thì việc tiêu diệt loài giun sẽ hủy hoại cả hương liệu.*"
+    },
+    {
+      "id": "c023_p0177",
+      "en": "“No one will have to walk out of the desert soon,” the Duke said. “Trip these little transmitters at our necks and rescue is on its way. All our workers will be wearing them before long. We’re setting up a special rescue service.”",
+      "vi": "“Sẽ chẳng mấy ai phải đi bộ thoát khỏi sa mạc nữa đâu,” Công tước nói. “Bấm vào những thiết bị phát tín hiệu nhỏ ở cổ áo này là đội cứu hộ sẽ lên đường. Chẳng bao lâu nữa tất cả công nhân của chúng ta sẽ đều đeo chúng. Chúng ta đang thiết lập một dịch vụ cứu hộ đặc biệt.”"
+    },
+    {
+      "id": "c023_p0178",
+      "en": "“Very commendable,” Kynes said.",
+      "vi": "“Thật đáng biểu dương,” Kynes nói."
+    },
+    {
+      "id": "c023_p0179",
+      "en": "“Your tone says you don’t agree,” the Duke said.",
+      "vi": "“Giọng điệu của ông cho thấy ông không đồng tình,” Công tước nói."
+    },
+    {
+      "id": "c023_p0180",
+      "en": "“Agree? Of course I agree, but it won’t be much use. Static electricity from sandstorms masks out many signals. Transmitters short out. They’ve been tried here before, you know. Arrakis is tough on equipment. And if a worm’s hunting you there’s not much time. Frequently, you have no more than fifteen or twenty minutes.”",
+      "vi": "“Đồng tình chứ? Tất nhiên là tôi đồng tình, nhưng nó sẽ chẳng mang lại mấy tác dụng đâu. Điện tĩnh từ các trận bão cát che lấp đi rất nhiều tín hiệu. Các thiết bị phát tín hiệu sẽ bị đoản mạch. Ngài biết đấy, người ta đã thử nghiệm chúng ở đây trước đây rồi. Arrakis rất khắc nghiệt với thiết bị máy móc. Và nếu một con giun đang săn đuổi ngài thì thời gian chẳng còn bao nhiêu. Thường thì ngài chỉ có tối đa mười lăm đến hai mươi phút mà thôi.”"
+    },
+    {
+      "id": "c023_p0181",
+      "en": "“What would you advise?” the Duke asked.",
+      "vi": "“Ông sẽ khuyên thế nào?” Công tước hỏi."
+    },
+    {
+      "id": "c023_p0182",
+      "en": "“You ask my advice?”",
+      "vi": "“Ngài xin lời khuyên của tôi sao?”"
+    },
+    {
+      "id": "c023_p0183",
+      "en": "“As planetologist, yes.”",
+      "vi": "“Với tư cách là chuyên gia sinh thái hành tinh, phải.”"
+    },
+    {
+      "id": "c023_p0184",
+      "en": "“You’d follow my advice?”",
+      "vi": "“Ngài sẽ làm theo lời khuyên của tôi chứ?”"
+    },
+    {
+      "id": "c023_p0185",
+      "en": "“If I found it sensible.”",
+      "vi": "“Nếu ta thấy điều đó hợp lý.”"
+    },
+    {
+      "id": "c023_p0186",
+      "en": "“Very well, my Lord. Never travel alone.”",
+      "vi": "“Rất tốt, thưa Công tước. Đừng bao giờ di chuyển một mình.”"
+    },
+    {
+      "id": "c023_p0187",
+      "en": "The Duke turned his attention from the controls. “That’s all?”",
+      "vi": "Công tước rời mắt khỏi các nút điều khiển. “Chỉ vậy thôi sao?”"
+    },
+    {
+      "id": "c023_p0188",
+      "en": "“That’s all. Never travel alone.”",
+      "vi": "“Chỉ vậy thôi. Đừng bao giờ di chuyển một mình.”"
+    },
+    {
+      "id": "c023_p0189",
+      "en": "“What if you’re separated by a storm and forced down?” Halleck asked. “Isn’t there anything you could do?”",
+      "vi": "“Chuyện gì xảy ra nếu anh bị bão chia cắt và buộc phải hạ cánh khẩn cấp?” Halleck hỏi. “Chẳng lẽ không có việc gì khác anh có thể làm sao?”"
+    },
+    {
+      "id": "c023_p0190",
+      "en": "“*Anything* covers much territory,” Kynes said.",
+      "vi": "“*Việc gì khác* thì có rất nhiều khả năng,” Kynes đáp."
+    },
+    {
+      "id": "c023_p0191",
+      "en": "“What would *you* do?” Paul asked.",
+      "vi": "“Nếu là *ông*, ông sẽ làm gì?” Paul hỏi."
+    },
+    {
+      "id": "c023_p0192",
+      "en": "Kynes turned a hard stare at the boy, brought his attention back to the Duke. “I’d remember to protect the integrity of my stillsuit. If I were outside the worm zone or in rock, I’d stay with the ship. If I were down in open sand, I’d get away from the ship as fast as I could. About a thousand meters would be far enough. Then I’d hide beneath my robe. A worm would get the ship, but it might miss me.”",
+      "vi": "Kynes liếc nhìn cậu thiếu niên đầy dò xét, rồi quay lại nhìn Công tước. “Tôi sẽ nhớ bảo vệ tính toàn vẹn của bộ đồ lọc nước. Nếu tôi ở ngoài vùng của giun hoặc ở trên đá, tôi sẽ ở lại phi cơ. Nếu tôi rơi xuống vùng cát trống trải, tôi sẽ rời khỏi phi cơ nhanh nhất có thể. Khoảng một nghìn mét là đủ xa. Sau đó tôi sẽ ẩn nấp dưới tấm áo choàng. Con giun sẽ nuốt chửng chiếc phi cơ, nhưng có lẽ nó sẽ bỏ sót tôi.”"
+    },
+    {
+      "id": "c023_p0193",
+      "en": "“Then what?” Halleck asked.",
+      "vi": "“Rồi sao nữa?” Halleck hỏi."
+    },
+    {
+      "id": "c023_p0194",
+      "en": "Kynes shrugged. “Wait for the worm to leave.”",
+      "vi": "Kynes nhún vai. “Chờ cho con giun bò đi.”"
+    },
+    {
+      "id": "c023_p0195",
+      "en": "“That’s all?” Paul asked.",
+      "vi": "“Chỉ thế thôi sao?” Paul hỏi."
+    },
+    {
+      "id": "c023_p0196",
+      "en": "“When the worm has gone, one may try to walk out,” Kynes said. “You must walk softly, avoid drum sands, tidal dust basins—head for the nearest rock zone. There are many such zones. You might make it.”",
+      "vi": "“Khi con giun đã đi mất, người ta có thể thử tìm đường đi bộ thoát thân,” Kynes nói. “Cậu phải bước đi thật nhẹ nhàng, tránh những vùng cát trống có tiếng trống, những bồn trũng bụi triều cường—và hướng thẳng đến vùng đá gần nhất. Có rất nhiều vùng như vậy. Biết đâu cậu sẽ sống sót.”"
+    },
+    {
+      "id": "c023_p0197",
+      "en": "“Drum sand?” Halleck asked.",
+      "vi": "“Cát trống có tiếng trống là gì?” Halleck hỏi."
+    },
+    {
+      "id": "c023_p0198",
+      "en": "“A condition of sand compaction,” Kynes said. “The slightest step sets it drumming. Worms always come to that.”",
+      "vi": "“Đó là một trạng thái nén chặt của cát,” Kynes nói. “Chỉ một bước chân nhỏ nhất cũng khiến nó vang lên tiếng trống. Lũ giun luôn bị thu hút bởi thứ đó.”"
+    },
+    {
+      "id": "c023_p0199",
+      "en": "“And a tidal dust basin?” the Duke asked.",
+      "vi": "“Còn bồn trũng bụi triều cường là gì?” Công tước hỏi."
+    },
+    {
+      "id": "c023_p0200",
+      "en": "“Certain depressions in the desert have filled with dust over the centuries. Some are so vast they have currents and tides. All will swallow the unwary who step into them.”",
+      "vi": "“Những hõm sâu nhất định trong sa mạc đã tích tụ đầy bụi qua hàng thế kỷ. Vài nơi rộng lớn đến mức có cả dòng chảy và thủy triều. Tất cả chúng đều sẽ nuốt chửng những kẻ vô ý bước vào.”"
+    },
+    {
+      "id": "c023_p0201",
+      "en": "Halleck sat back, resumed strumming the baliset. Presently, he sang:",
+      "vi": "Halleck ngả người ra sau, tiếp tục gảy đàn baliset. Chẳng mấy chốc, hắn cất giọng hát:"
+    },
+    {
+      "id": "c023_p0202",
+      "en": "“Wild beasts of the desert do hunt there,",
+      "vi": "“Dã thú nơi sa mạc hoang vu rình rập ở đó,"
+    },
+    {
+      "id": "c023_p0203",
+      "en": "Waiting for the innocents to pass.",
+      "vi": "Chờ đợi những kẻ ngây thơ bước qua."
+    },
+    {
+      "id": "c023_p0204",
+      "en": "Oh-h-h, tempt not the gods of the desert,",
+      "vi": "Ồ-h-h, chớ thử thách các vị thần sa mạc,"
+    },
+    {
+      "id": "c023_p0205",
+      "en": "Lest you seek a lonely epitaph.",
+      "vi": "Kẻo ngươi phải tìm một tấm bia mộ cô đơn."
+    },
+    {
+      "id": "c023_p0206",
+      "en": "The perils of the—”",
+      "vi": "Những hiểm nguy của—”"
+    },
+    {
+      "id": "c023_p0207",
+      "en": "He broke off, leaned forward. “Dust cloud ahead, Sire.”",
+      "vi": "Hắn ngưng bặt, chồm người về phía trước. “Đám mây bụi ở phía trước kìa, thưa Ngài.”"
+    },
+    {
+      "id": "c023_p0208",
+      "en": "“I see it, Gurney.”",
+      "vi": "“Ta thấy rồi, Gurney.”"
+    },
+    {
+      "id": "c023_p0209",
+      "en": "“That’s what we seek,” Kynes said.",
+      "vi": "“Đó chính là thứ chúng ta đang tìm,” Kynes nói."
+    },
+    {
+      "id": "c023_p0210",
+      "en": "Paul stretched up in the seat to peer ahead, saw a rolling yellow cloud low on the desert surface some thirty kilometers ahead.",
+      "vi": "Paul với người lên trên ghế để nhìn về phía trước, cậu thấy một đám mây màu vàng đang cuồn cuộn là đà trên mặt sa mạc cách đó khoảng ba mươi cây số."
+    },
+    {
+      "id": "c023_p0211",
+      "en": "“One of your factory crawlers,” Kynes said. “It’s on the surface and that means it’s on spice. The cloud is vented sand being expelled after the spice has been centrifugally removed. There’s no other cloud quite like it.”",
+      "vi": "“Một trong những chiếc máy khai thác của các ngài,” Kynes nói. “Nó đang ở trên mặt đất, và điều đó có nghĩa là nó đang khai thác hương liệu. Đám mây đó là cát thải ra sau khi hương liệu đã được lọc bằng ly tâm. Không có đám mây nào khác trông giống như thế.”"
+    },
+    {
+      "id": "c023_p0212",
+      "en": "“Aircraft over it,” the Duke said.",
+      "vi": "“Có phi cơ bay phía trên nó,” Công tước nói."
+    },
+    {
+      "id": "c023_p0213",
+      "en": "“I see two…three…four spotters,” Kynes said. “They’re watching for wormsign.”",
+      "vi": "“Tôi thấy hai… ba… bốn chiếc trinh sát,” Kynes nói. “Chúng đang canh chừng dấu hiệu của giun.”"
+    },
+    {
+      "id": "c023_p0214",
+      "en": "“Wormsign?” the Duke asked.",
+      "vi": "“Dấu hiệu của giun?” Công tước hỏi."
+    },
+    {
+      "id": "c023_p0215",
+      "en": "“A sandwave moving toward the crawler. They’ll have seismic probes on the surface, too. Worms sometimes travel too deep for the wave to show.” Kynes swung his gaze around the sky. “Should be a carryall wing around, but I don’t see it.”",
+      "vi": "“Một gợn sóng cát đang di chuyển về phía máy khai thác. Họ cũng sẽ đặt các thiết bị thăm dò địa chấn trên mặt đất. Đôi khi giun di chuyển ở độ sâu quá lớn khiến gợn sóng không hiện lên.” Kynes đưa mắt đảo quanh bầu trời. “Lẽ ra phải có một đội phi cơ vận tải ở quanh đây, nhưng tôi không thấy chiếc nào.”"
+    },
+    {
+      "id": "c023_p0216",
+      "en": "“The worm always comes, eh?” Halleck asked.",
+      "vi": "“Con giun thể nào cũng tới, phải không?” Halleck hỏi."
+    },
+    {
+      "id": "c023_p0217",
+      "en": "“Always.”",
+      "vi": "“Chắc chắn.”"
+    },
+    {
+      "id": "c023_p0218",
+      "en": "Paul leaned forward, touched Kynes’ shoulder. “How big an area does each worm stake out?”",
+      "vi": "Paul chồm người tới trước, chạm vào vai Kynes. “Mỗi con giun chiếm cứ một vùng rộng lớn thế nào?”"
+    },
+    {
+      "id": "c023_p0219",
+      "en": "Kynes frowned. The child kept asking adult questions.",
+      "vi": "Kynes nhíu mày. Đứa trẻ cứ hỏi những câu hỏi của người lớn."
+    },
+    {
+      "id": "c023_p0220",
+      "en": "“That depends on the size of the worm.”",
+      "vi": "“Điều đó tùy thuộc vào kích thước của con giun.”"
+    },
+    {
+      "id": "c023_p0221",
+      "en": "“What’s the variation?” the Duke asked.",
+      "vi": "“Biên độ dao động là bao nhiêu?” Công tước hỏi."
+    },
+    {
+      "id": "c023_p0222",
+      "en": "“Big ones may control three or four hundred square kilometers. Small ones—” He broke off as the Duke kicked on the jet brakes. The ship bucked as its tail pods whispered to silence. Stub wings elongated, cupped the air. The craft became a full ’thopter as the Duke banked it, holding the wings to a gentle beat, pointing with his left hand off to the east beyond the factory crawler.",
+      "vi": "“Những con lớn có thể kiểm soát ba hoặc bốn trăm kilômét vuông. Những con nhỏ—” Ông ngắt lời khi Công tước đạp phanh phản lực. Chiếc phi cơ giật nảy lên khi các bầu phản lực phía đuôi im bặt tiếng thì thầm. Đôi cánh phụ vươn dài, hứng lấy luồng không khí. Con tàu biến thành một chiếc phi cơ chuồn chuồn thực thụ khi Công tước nghiêng lái, giữ cho đôi cánh đập nhẹ nhàng, tay trái chỉ hướng đông, vượt qua chiếc máy khai thác hương liệu."
+    },
+    {
+      "id": "c023_p0223",
+      "en": "“Is that wormsign?”",
+      "vi": "“Kia có phải dấu hiệu của giun không?”"
+    },
+    {
+      "id": "c023_p0224",
+      "en": "Kynes leaned across the Duke to peer into the distance.",
+      "vi": "Kynes chồm người qua người Công tước để nhìn đăm đăm vào khoảng xa."
+    },
+    {
+      "id": "c023_p0225",
+      "en": "Paul and Halleck were crowded together, looking in the same direction, and Paul noted that their escort, caught by the sudden maneuver, had surged ahead, but now was curving back. The factory crawler lay ahead of them, still some three kilometers away.",
+      "vi": "Paul và Halleck đứng sát vào nhau, cùng nhìn về một hướng, và Paul nhận thấy chiếc phi cơ hộ tống của họ, vì bị bất ngờ trước động tác đột ngột đó, đã vọt lên trước nhưng giờ đang quay đầu lượn lại. Chiếc máy khai thác hương liệu nằm ngay phía trước họ, hãy còn cách chừng ba kilômét."
+    },
+    {
+      "id": "c023_p0226",
+      "en": "Where the Duke pointed, crescent dune tracks spread shadow ripples toward the horizon and, running through them as a level line stretching into the distance, came an elongated mount-in-motion—a cresting of sand. It reminded Paul of the way a big fish disturbed the water when swimming just under the surface.",
+      "vi": "Nơi Công tước chỉ, những vệt cồn cát hình lưỡi liềm tung những gợn bóng đổ về phía chân trời và, vắt ngang qua chúng như một đường kẻ mức kéo dài tận chân trời, là một gờ đất nhô lên đang di chuyển—một đỉnh cát đang cuồn cuộn. Nó gợi cho Paul nhớ đến cách một con cá lớn làm xao động mặt nước khi bơi sát ngay dưới bề mặt."
+    },
+    {
+      "id": "c023_p0227",
+      "en": "“Worm,” Kynes said. “Big one.” He leaned back, grabbed the microphone from the panel, punched out a new frequency selection. Glancing at the grid chart on rollers over their heads, he spoke into the microphone: “Calling crawler at Delta Ajax niner. Wormsign warning. Crawler at Delta Ajax niner. Wormsign warning. Acknowledge, please.” He waited.",
+      "vi": "“Giun,” Kynes nói. “Con lớn đấy.” Ông ngả người ra sau, chộp lấy chiếc micro trên bảng điều khiển, bấm chọn một tần số mới. Liếc nhìn tấm bản đồ lưới đang cuộn trên đầu họ, ông cất tiếng vào micro: “Gọi máy khai thác ở Delta Ajax chín. Cảnh báo dấu hiệu giun. Máy khai thác ở Delta Ajax chín. Cảnh báo dấu hiệu giun. Xin hãy xác nhận.” Ông chờ đợi."
+    },
+    {
+      "id": "c023_p0228",
+      "en": "The panel speaker emitted static crackles, then a voice: “Who calls Delta Ajax niner? Over.”",
+      "vi": "Loa trên bảng điều khiển phát ra tiếng tĩnh điện lách tách, rồi một giọng nói vang lên: “Ai gọi Delta Ajax chín thế? Hết.”"
+    },
+    {
+      "id": "c023_p0229",
+      "en": "“They seem pretty calm about it,” Halleck said.",
+      "vi": "“Họ có vẻ khá bình tĩnh về chuyện này nhỉ,” Halleck nói."
+    },
+    {
+      "id": "c023_p0230",
+      "en": "Kynes spoke into the microphone: “Unlisted flight—north and east of you about three kilometers. Wormsign is on intercept course, your position, estimated contact twenty-five minutes.”",
+      "vi": "Kynes nói vào micro: “Chuyến bay không đăng ký—về phía bắc và đông của các anh khoảng ba kilômét. Dấu hiệu giun đang trên đường cắt ngang vị trí của các anh, ước tính tiếp xúc trong hai mươi lăm phút.”"
+    },
+    {
+      "id": "c023_p0231",
+      "en": "Another voice rumbled from the speaker: “This is Spotter Control. Sighting confirmed. Stand by for contact fix.” There was a pause, then: “Contact in twenty-six minutes minus. That was a sharp estimate. Who’s on that unlisted flight? Over.”",
+      "vi": "Một giọng nói khác trầm đục phát ra từ chiếc loa: “Đây là Đài kiểm soát Quan sát. Đã xác nhận mục tiêu. Hãy chuẩn bị để xác định vị trí tiếp xúc.” Có một khoảng lặng, rồi: “Tiếp xúc trong hai mươi sáu phút kém. Đó là một ước tính cực kỳ chính xác. Ai đang ở trên chuyến bay không đăng ký đó vậy? Hết.”"
+    },
+    {
+      "id": "c023_p0232",
+      "en": "Halleck had his harness off and surged forward between Kynes and the Duke. “Is this the regular working frequency, Kynes?”",
+      "vi": "Halleck cởi dây đai an toàn và chồm người lên trước chen vào giữa Kynes và Công tước. “Đây có phải là tần số làm việc thường lệ không, Kynes?”"
+    },
+    {
+      "id": "c023_p0233",
+      "en": "“Yes. Why?”",
+      "vi": "“Đúng thế. Sao vậy?”"
+    },
+    {
+      "id": "c023_p0234",
+      "en": "“Who’d be listening?”",
+      "vi": "“Những ai sẽ nghe thấy tần số này?”"
+    },
+    {
+      "id": "c023_p0235",
+      "en": "“Just the work crews in this area. Cuts down interference.”",
+      "vi": "“Chỉ các đội công nhân trong khu vực này thôi. Để giảm bớt nhiễu sóng.”"
+    },
+    {
+      "id": "c023_p0236",
+      "en": "Again, the speaker crackled, then: “This is Delta Ajax niner. Who gets bonus credit for that spot? Over.”",
+      "vi": "Một lần nữa, chiếc loa kêu lách tách, rồi: “Đây là Delta Ajax chín. Ai được tính điểm thưởng vì phát hiện đó thế? Hết.”"
+    },
+    {
+      "id": "c023_p0237",
+      "en": "Halleck glanced at the Duke.",
+      "vi": "Halleck liếc nhìn Công tước."
+    },
+    {
+      "id": "c023_p0238",
+      "en": "Kynes said: “There’s a bonus based on spice load for whoever gives first worm warning. They want to know—”",
+      "vi": "Kynes nói: “Có một khoản tiền thưởng dựa trên sản lượng hương liệu cho bất kỳ ai đưa ra cảnh báo giun đầu tiên. Họ muốn biết—”"
+    },
+    {
+      "id": "c023_p0239",
+      "en": "“Tell them who had first sight of that worm,” Halleck said.",
+      "vi": "“Hãy nói cho họ biết ai là người đầu tiên nhìn thấy con giun đó,” Halleck nói."
+    },
+    {
+      "id": "c023_p0240",
+      "en": "The Duke nodded.",
+      "vi": "Công tước gật đầu."
+    },
+    {
+      "id": "c023_p0241",
+      "en": "Kynes hesitated, then lifted the microphone: “Spotter credit to the Duke Leto Atreides. The Duke Leto Atreides. Over.”",
+      "vi": "Kynes do dự, rồi nhấc micro lên: “Ghi nhận công phát hiện cho Công tước Leto Atreides. Công tước Leto Atreides. Hết.”"
+    },
+    {
+      "id": "c023_p0242",
+      "en": "The voice from the speaker was flat and partly distorted by a burst of static: “We read and thank you.”",
+      "vi": "Giọng nói từ loa phát ra đều đều và bị méo một phần bởi tiếng nhiễu tĩnh điện: “Chúng tôi đã rõ và xin cảm ơn.”"
+    },
+    {
+      "id": "c023_p0243",
+      "en": "“Now, tell them to divide the bonus among themselves,” Halleck ordered. “Tell them it’s the Duke’s wish.”",
+      "vi": "“Bây giờ, hãy bảo họ chia tiền thưởng cho nhau đi,” Halleck ra lệnh. “Hãy nói rằng đó là mong muốn của Công tước.”"
+    },
+    {
+      "id": "c023_p0244",
+      "en": "Kynes took a deep breath, then: “It’s the Duke’s wish that you divide the bonus among your crew. Do you read? Over.”",
+      "vi": "Kynes hít một hơi thật sâu, rồi nói: “Đó là mong muốn của Công tước rằng các anh hãy chia khoản tiền thưởng cho toàn bộ tổ lái. Các anh đã rõ chưa? Hết.”"
+    },
+    {
+      "id": "c023_p0245",
+      "en": "“Acknowledged and thank you,” the speaker said.",
+      "vi": "“Đã rõ và xin cảm ơn,” giọng nói từ loa đáp lại."
+    },
+    {
+      "id": "c023_p0246",
+      "en": "The Duke said: “I forgot to mention that Gurney is also very talented in public relations.”",
+      "vi": "Công tước nói: “Ta quên mất không nhắc rằng Gurney cũng rất có tài trong lĩnh vực quan hệ công chúng.”"
+    },
+    {
+      "id": "c023_p0247",
+      "en": "Kynes turned a puzzled frown on Halleck.",
+      "vi": "Kynes quay sang nhìn Halleck với vẻ mặt đầy bối rối."
+    },
+    {
+      "id": "c023_p0248",
+      "en": "“This lets the men know their Duke is concerned for their safety,” Halleck said. “Word will get around. It was on an area working frequency—not likely Harkonnen agents heard.” He glanced out at their air cover. “And we’re a pretty strong force. It was a good risk.”",
+      "vi": "“Điều này cho người của ta biết rằng Công tước của họ luôn quan tâm đến sự an toàn của họ,” Halleck nói. “Tin tức sẽ lan truyền nhanh chóng. Nó được phát trên tần số hoạt động của khu vực—chắc là gián điệp nhà Harkonnen không nghe thấy đâu.” Ông liếc nhìn đội không yểm bảo vệ xung quanh. “Và chúng ta là một lực lượng khá mạnh. Đó là một canh bạc đáng thử.”"
+    },
+    {
+      "id": "c023_p0249",
+      "en": "The Duke banked their craft toward the sandcloud erupting from the factory crawler. “What happens now?”",
+      "vi": "Công tước nghiêng phi cơ hướng về phía cột bụi cát đang cuồn cuộn bay lên từ cỗ máy khai thác. “Bây giờ chuyện gì sẽ xảy ra?”"
+    },
+    {
+      "id": "c023_p0250",
+      "en": "“There’s a carryall wing somewhere close,” Kynes said. “It’ll come in and lift off the crawler.”",
+      "vi": "“Đâu đó gần đây có một đội phi cơ vận tải,” Kynes nói. “Chúng sẽ bay đến và nhấc bổng cỗ máy khai thác lên.”"
+    },
+    {
+      "id": "c023_p0251",
+      "en": "“What if the carryall’s wrecked?” Halleck asked.",
+      "vi": "“Lỡ phi cơ vận tải bị bắn rơi thì sao?” Halleck hỏi."
+    },
+    {
+      "id": "c023_p0252",
+      "en": "“Some equipment *is* lost,” Kynes said. “Get in close over the crawler, my Lord; you’ll find this interesting.”",
+      "vi": "“Chắc chắn sẽ có một ít thiết bị bị tổn thất,” Kynes nói. “Hãy bay sát vào cỗ máy khai thác đi, thưa Ngài; ngài sẽ thấy việc này rất thú vị.”"
+    },
+    {
+      "id": "c023_p0253",
+      "en": "The Duke scowled, busied himself with the controls as they came into turbulent air over the crawler.",
+      "vi": "Công tước cau mày, tập trung điều khiển khi họ bay vào vùng không khí nhiễu động phía trên cỗ máy khai thác."
+    },
+    {
+      "id": "c023_p0254",
+      "en": "Paul looked down, saw sand still spewing out of the metal and plastic monster beneath them. It looked like a great tan and blue beetle with many wide tracks extending on arms around it. He saw a giant inverted funnel snout poked into dark sand in front of it.",
+      "vi": "Paul nhìn xuống, thấy cát vẫn phun ào ào từ cỗ quái vật bằng kim loại và nhựa bên dưới. Trông nó giống một con bọ khổng lồ màu nâu và xanh lam với rất nhiều dải xích rộng trải dài trên các càng xung quanh. Cậu thấy một chiếc mõm phễu ngược khổng lồ đang chọc vào lớp cát sẫm màu phía trước nó."
+    },
+    {
+      "id": "c023_p0255",
+      "en": "“Rich spice bed by the color,” Kynes said. “They’ll continue working until the last minute.”",
+      "vi": "“Dựa vào màu sắc thì đây là một mỏ hương liệu rất giàu có,” Kynes nói. “Họ sẽ tiếp tục làm việc cho đến phút cuối cùng.”"
+    },
+    {
+      "id": "c023_p0256",
+      "en": "The Duke fed more power to the wings, stiffened them for a steeper descent as he settled lower in a circling glide above the crawler. A glance left and right showed his cover holding altitude and circling overhead.",
+      "vi": "Công tước dồn thêm năng lượng vào đôi cánh, duỗi thẳng chúng để hạ độ cao gấp hơn khi ông lượn vòng bay là đà phía trên cỗ máy khai thác. Một cái liếc nhìn sang trái và phải cho thấy đội bảo vệ của ông vẫn đang giữ vững cao độ và bay tuần tra bên trên."
+    },
+    {
+      "id": "c023_p0257",
+      "en": "Paul studied the yellow cloud belching from the crawler’s pipe vents, looked out over the desert at the approaching worm track.",
+      "vi": "Paul chăm chú quan sát đám mây màu vàng đang phun ra từ các ống xả của cỗ máy, rồi phóng tầm mắt nhìn ra sa mạc nơi vết bánh xích của con giun đang tiến lại gần."
+    },
+    {
+      "id": "c023_p0258",
+      "en": "“Shouldn’t we be hearing them call in the carryall?” Halleck asked.",
+      "vi": "“Chẳng phải lúc này chúng ta nên nghe họ gọi phi cơ vận tải rồi sao?” Halleck hỏi."
+    },
+    {
+      "id": "c023_p0259",
+      "en": "“They usually have the wing on a different frequency,” Kynes said.",
+      "vi": "“Họ thường dùng một tần số khác cho đội phi cơ vận tải,” Kynes đáp."
+    },
+    {
+      "id": "c023_p0260",
+      "en": "“Shouldn’t they have two carryalls standing by for every crawler?” the Duke asked. “There should be twenty-six men on that machine down there, not to mention cost of equipment.”",
+      "vi": "“Lẽ ra họ phải có hai chiếc phi cơ vận tải túc trực cho mỗi cỗ máy khai thác chứ?” Công tước hỏi. “Phải có đến hai mươi sáu người trên cỗ máy dưới kia, chưa kể chi phí thiết bị.”"
+    },
+    {
+      "id": "c023_p0261",
+      "en": "Kynes said: “You don’t have enough ex—”",
+      "vi": "Kynes nói: “Ngài không có đủ kinh—”"
+    },
+    {
+      "id": "c023_p0262",
+      "en": "He broke off as the speaker erupted with an angry voice: “Any of you see the wing? He isn’t answering.”",
+      "vi": "Ông ngắt lời khi thiết bị liên lạc phát ra một giọng nói đầy giận dữ: “Có ai thấy chiếc phi cơ vận tải đâu không? Hắn không trả lời.”"
+    },
+    {
+      "id": "c023_p0263",
+      "en": "A garble of noise crackled from the speaker, drowned in an abrupt override signal, then silence and the first voice: “Report by the numbers! Over.”",
+      "vi": "Một loạt tiếng nhiễu rè rè phát ra từ loa, bị lấn át bởi một tín hiệu cắt ngang đột ngột, rồi đến sự im lặng và giọng nói ban đầu: “Báo cáo theo số thứ tự! Hết.”"
+    },
+    {
+      "id": "c023_p0264",
+      "en": "“This is Spotter Control. Last I saw, the wing was pretty high and circling off northwest. I don’t see him now. Over.”",
+      "vi": "“Đây là Đài kiểm soát trinh sát. Lần cuối tôi thấy, chiếc phi cơ vận tải bay khá cao và đang lượn về hướng tây bắc. Giờ tôi không thấy nó nữa. Hết.”"
+    },
+    {
+      "id": "c023_p0265",
+      "en": "“Spotter one: negative. Over.”",
+      "vi": "“Trinh sát một: không thấy. Hết.”"
+    },
+    {
+      "id": "c023_p0266",
+      "en": "“Spotter two: negative. Over.”",
+      "vi": "“Trinh sát hai: không thấy. Hết.”"
+    },
+    {
+      "id": "c023_p0267",
+      "en": "“Spotter three: negative. Over.”",
+      "vi": "“Trinh sát ba: không thấy. Hết.”"
+    },
+    {
+      "id": "c023_p0268",
+      "en": "Silence.",
+      "vi": "Im lặng."
+    },
+    {
+      "id": "c023_p0269",
+      "en": "The Duke looked down. His own craft’s shadow was just passing over the crawler. “Only four spotters, is that right?”",
+      "vi": "Công tước nhìn xuống dưới. Bóng chiếc phi cơ của họ vừa lướt qua cỗ máy khai thác. “Chỉ có bốn trinh sát thôi sao, đúng thế không?”"
+    },
+    {
+      "id": "c023_p0270",
+      "en": "“Correct,” Kynes said.",
+      "vi": "“Đúng vậy,” Kynes đáp."
+    },
+    {
+      "id": "c023_p0271",
+      "en": "“There are five in our party,” the Duke said. “Our ships are larger. We can crowd in three extra each. Their spotters ought to be able to lift off two each.”",
+      "vi": "“Đội của chúng ta có năm chiếc,” Công tước nói. “Phi thuyền của chúng ta lớn hơn. Mỗi chiếc có thể nhồi nhét thêm ba người. Các trinh sát của họ lẽ ra phải bốc được mỗi chiếc hai người chứ.”"
+    },
+    {
+      "id": "c023_p0272",
+      "en": "Paul did the mental arithmetic, said: “That’s three short.”",
+      "vi": "Paul nhẩm tính trong đầu, rồi nói: “Vẫn còn thiếu ba người.”"
+    },
+    {
+      "id": "c023_p0273",
+      "en": "“Why don’t they have two carryalls to each crawler?” barked the Duke.",
+      "vi": "“Tại sao họ không trang bị hai chiếc phi cơ vận tải cho mỗi cỗ máy khai thác chứ?” Công tước gằng giọng."
+    },
+    {
+      "id": "c023_p0274",
+      "en": "“You don’t have enough extra equipment,” Kynes said.",
+      "vi": "“Ngài không có đủ thiết bị dự phòng,” Kynes nói."
+    },
+    {
+      "id": "c023_p0275",
+      "en": "“All the more reason we should protect what we have!”",
+      "vi": "“Lại càng là lý do để chúng ta phải bảo vệ những gì mình đang có!”"
+    },
+    {
+      "id": "c023_p0276",
+      "en": "“Where could that carryall go?” Halleck asked.",
+      "vi": "“Chiếc phi cơ vận tải đó có thể đi đâu được chứ?” Halleck hỏi."
+    },
+    {
+      "id": "c023_p0277",
+      "en": "“Could’ve been forced down somewhere out of sight,” Kynes said.",
+      "vi": "“Có thể nó bị ép hạ cánh xuống một chỗ nào đó khuất tầm nhìn,” Kynes nói."
+    },
+    {
+      "id": "c023_p0278",
+      "en": "The Duke grabbed the microphone, hesitated with thumb poised over its switch. “How could they lose sight of a carryall?”",
+      "vi": "Công tước chộp lấy ống micro, ngón tay cái ngập ngừng trên công tắc. “Làm sao họ lại để mất dấu một chiếc phi cơ vận tải cơ chứ?”"
+    },
+    {
+      "id": "c023_p0279",
+      "en": "“They keep their attention on the ground looking for wormsign,” Kynes said.",
+      "vi": "“Họ phải dồn sự chú ý xuống mặt đất để tìm dấu vết giun cát,” Kynes nói."
+    },
+    {
+      "id": "c023_p0280",
+      "en": "The Duke thumbed the switch, spoke into the microphone. “This is your Duke. We are coming down to take off Delta Ajax niner’s crew. All spotters are ordered to comply. Spotters will land on the east side. We will take the west. Over.” He reached down, punched out his own command frequency, repeated the order for his own air cover, handed the microphone back to Kynes.",
+      "vi": "Công tước ấn công tắc, cất tiếng vào micro. “Ta là Công tước của các ngươi đây. Chúng ta đang hạ cánh để đón tổ lái của Delta Ajax số chín. Tất cả các trinh sát phải tuân lệnh. Trinh sát sẽ hạ cánh ở phía đông. Chúng ta sẽ đón ở phía tây. Hết.” Ông với tay, chuyển sang tần số chỉ huy của riêng mình, lặp lại mệnh lệnh cho đội không yểm của chính họ, rồi đưa lại ống micro cho Kynes."
+    },
+    {
+      "id": "c023_p0281",
+      "en": "Kynes returned to the working frequency and a voice blasted from the speaker: “…almost a full load of spice! We have almost a full load! We can’t leave that for a damned worm! Over.”",
+      "vi": "Kynes chuyển về tần số làm việc và một giọng nói gầm lên từ loa: “...gần như đầy một tải hương liệu! Chúng ta gần như đã gom đầy một tải! Chúng ta không thể bỏ lại nó cho con giun chết tiệt đó được! Hết.”"
+    },
+    {
+      "id": "c023_p0282",
+      "en": "“Damn the spice!” the Duke barked. He grabbed back the microphone, said: “We can always get more spice. There are seats in our ships for all but three of you. Draw straws or decide any way you like who’s to go. But you’re going, and that’s an order!” He slammed the microphone back into Kynes’ hands, muttered: “Sorry,” as Kynes shook an injured finger.",
+      "vi": "“Mặc kệ cái thứ hương liệu chết tiệt đó!” Công tước quát. Ông chộp lại micro, nói: “Chúng ta lúc nào cũng có thể kiếm thêm hương liệu. Các tàu của chúng ta còn đủ chỗ cho tất cả các ngươi trừ ba người. Hãy rút thăm hoặc tự quyết định bằng bất kỳ cách nào xem ai sẽ phải ở lại. Nhưng các ngươi phải đi, đó là mệnh lệnh!” Ông đập mạnh micro trở lại vào tay Kynes, lầu bầu: “Xin lỗi,” khi Kynes xuýt xoa vì bị đau ngón tay."
+    },
+    {
+      "id": "c023_p0283",
+      "en": "“How much time?” Paul asked.",
+      "vi": "“Còn bao nhiêu thời gian?” Paul hỏi."
+    },
+    {
+      "id": "c023_p0284",
+      "en": "“Nine minutes,” Kynes said.",
+      "vi": "“Chín phút,” Kynes đáp."
+    },
+    {
+      "id": "c023_p0285",
+      "en": "The Duke said: “This ship has more power than the others. If we took off under jet with three-quarter wings, we could crowd in an additional man.”",
+      "vi": "Công tước nói: “Tàu này có công suất lớn hơn các tàu khác. Nếu chúng ta cất cánh bằng động cơ phản lực với đôi cánh mở ba phần tư, ta có thể nhồi nhét thêm một người nữa.”"
+    },
+    {
+      "id": "c023_p0286",
+      "en": "“That sand’s soft,” Kynes said.",
+      "vi": "“Cát ở đó mềm lắm,” Kynes nói."
+    },
+    {
+      "id": "c023_p0287",
+      "en": "“With four extra men aboard on a jet takeoff, we could snap the wings, Sire,” Halleck said.",
+      "vi": "“Nếu chở thêm bốn người trên chuyến cất cánh bằng phản lực, chúng ta có thể làm gãy cánh tàu đấy, thưa Ngài,” Halleck nói."
+    },
+    {
+      "id": "c023_p0288",
+      "en": "“Not on this ship,” the Duke said. He hauled back on the controls as the ’thopter glided in beside the crawler. The wings tipped up, braked the ’thopter to a skidding stop within twenty meters of the factory.",
+      "vi": "“Không phải trên con tàu này,” Công tước nói. Ông kéo giật cần điều khiển khi chiếc phi cơ chuồn chuồn lướt đến đỗ sát bên máy khai thác. Đôi cánh dựng ngược lên, hãm chiếc phi cơ dừng lại với một vết trượt dài trên cát chỉ cách nhà máy khai thác chừng hai mươi mét."
+    },
+    {
+      "id": "c023_p0289",
+      "en": "The crawler was silent now, no sand spouting from its vents. Only a faint mechanical rumble issued from it, becoming more audible as the Duke opened his door.",
+      "vi": "Chiếc máy khai thác giờ đây im lìm, không một luồng cát nào phun ra từ các lỗ thông hơi của nó. Chỉ có một tiếng gầm cơ khí mờ nhạt phát ra từ bên trong, và âm thanh ấy rõ dần khi Công tước đẩy cửa bước ra."
+    },
+    {
+      "id": "c023_p0290",
+      "en": "Immediately, their nostrils were assailed by the odor of cinnamon—heavy and pungent.",
+      "vi": "Ngay lập tức, khoang mũi của họ ngập tràn mùi quế—nồng nặc và cay nồng."
+    },
+    {
+      "id": "c023_p0291",
+      "en": "With a loud flapping, the spotter aircraft glided down to the sand on the other side of the crawler. The Duke’s own escort swooped in to land in line with him.",
+      "vi": "Với một tiếng vỗ cánh lớn, chiếc phi cơ trinh sát lướt xuống bãi cát ở phía bên kia máy khai thác. Phi đội hộ tống của chính Công tước cũng nhào xuống đáp thành hàng cùng ông."
+    },
+    {
+      "id": "c023_p0292",
+      "en": "Paul, looking out at the factory, saw how all the ’thopters were dwarfed by it—gnats beside a warrior beetle.",
+      "vi": "Paul nhìn ra phía nhà máy khai thác và nhận ra tất cả những chiếc phi cơ chuồn chuồn đều trở nên vô cùng nhỏ bé trước nó—giống như những con muỗi bay cạnh một con bọ hung chiến binh."
+    },
+    {
+      "id": "c023_p0293",
+      "en": "“Gurney, you and Paul toss out that rear seat,” the Duke said. He manually cranked the wings out to three-quarters, set their angle, checked the jet pod controls. “Why the devil aren’t they coming out of that machine?”",
+      "vi": "“Gurney, cậu và Paul hãy vứt cái ghế sau đó đi,” Công tước nói. Ông dùng tay quay cánh mở ra mức ba phần tư, chỉnh góc độ của chúng, rồi kiểm tra các nút điều khiển bầu phản lực. “Sao bọn chúng mãi vẫn chưa chịu chui ra khỏi cỗ máy ấy nhỉ?”"
+    },
+    {
+      "id": "c023_p0294",
+      "en": "“They’re hoping the carryall will show up,” Kynes said. “They still have a few minutes.” He glanced off to the east.",
+      "vi": "“Họ đang hy vọng chiếc phi cơ vận tải sẽ xuất hiện,” Kynes nói. “Họ vẫn còn vài phút.” Ông liếc mắt nhìn về phía đông."
+    },
+    {
+      "id": "c023_p0295",
+      "en": "All turned to look the same direction, seeing no sign of the worm, but there was a heavy, charged feeling of anxiety in the air.",
+      "vi": "Tất cả quay đầu nhìn về cùng một hướng, chẳng thấy bóng dáng con giun đâu, nhưng bầu không khí lại đè nặng một cảm giác lo âu căng thẳng."
+    },
+    {
+      "id": "c023_p0296",
+      "en": "The Duke took the microphone, punched for his command frequency, said: “Two of you toss out your shield generators. By the numbers. You can carry one more man that way. We’re not leaving any men for that monster.” He keyed back to the working frequency, barked: “All right, you in Delta Ajax niner! Out! Now! This is a command from your Duke! On the double or I’ll cut that crawler apart with a lasgun!”",
+      "vi": "Công tước cầm lấy micro, bấm chọn tần số chỉ huy, lên tiếng: “Hai người trong số các ngươi hãy vứt bỏ các bộ phát khiên năng lượng đi. Theo thứ tự số hiệu. Làm vậy các ngươi có thể chở thêm một người nữa. Chúng ta sẽ không bỏ lại bất kỳ ai cho con quái vật đó.” Ông chuyển lại tần số làm việc, quát lớn: “Được rồi, đám người trên chiếc Delta Ajax số chín kia! Ra ngoài! Ngay lập tức! Đây là mệnh lệnh từ Công tước của các ngươi! Nhanh chân lên nếu không ta sẽ dùng súng laser cắt vụn cái máy khai thác đó ra đấy!”"
+    },
+    {
+      "id": "c023_p0297",
+      "en": "A hatch snapped open near the front of the factory, another at the rear, another at the top. Men came tumbling out, sliding and scrambling down to the sand. A tall man in a patched working robe was the last to emerge. He jumped down to a track and then to the sand.",
+      "vi": "Một cánh cửa sập bật mở gần phần đầu của nhà máy, một cái khác ở phía đuôi, và một cái nữa trên đỉnh. Đám đông tuôn ra ngoài, trượt và bò nháo nhác xuống bãi cát. Người cuối cùng chui ra là một người đàn ông cao gót mặc chiếc áo choàng làm việc chắp vá. Ông ta nhảy xuống đường ray rồi tiếp đất trên bãi cát."
+    },
+    {
+      "id": "c023_p0298",
+      "en": "The Duke hung the microphone on the panel, swung out onto the wing step, shouted: “Two men each into your spotters.”",
+      "vi": "Công tước treo micro lên bảng điều khiển, bước ra bệ cánh, thét lớn: “Mỗi phi cơ trinh sát nhận hai người.”"
+    },
+    {
+      "id": "c023_p0299",
+      "en": "The man in the patched robe began tolling off pairs of his crew, pushing them toward the craft waiting on the other side.",
+      "vi": "Người đàn ông mặc áo choàng chắp vá bắt đầu điểm danh từng cặp thành viên trong tổ lái của mình, đẩy họ về phía chiếc phi cơ đang đợi ở phía bên kia."
+    },
+    {
+      "id": "c023_p0300",
+      "en": "“Four over here!” the Duke shouted. “Four into that ship back there!” He jabbed a finger at an escort ’thopter directly behind him. The guards were just wrestling the shield generator out of it. “And four into that ship over there!” He pointed to the other escort that had shed its shield generator. “Three each into the others! Run, you sand dogs!”",
+      "vi": "“Bốn người sang đây!” Công tước hét lên. “Bốn người lên chiếc tàu đằng kia!” Ông giơ ngón tay trỏ thẳng vào chiếc phi cơ chuồn chuồn hộ tống ngay phía sau mình. Các lính gác vừa lúc đang hì hục tháo bộ phát khiên năng lượng ra khỏi đó. “Và bốn người lên chiếc tàu bên kia!” Ông chỉ sang chiếc phi cơ hộ tống thứ hai vừa tháo bỏ bộ phát khiên. “Mỗi chiếc còn lại ba người! Chạy mau đi, hỡi những con chó cát!”"
+    },
+    {
+      "id": "c023_p0301",
+      "en": "The tall man finished counting off his crew, came slogging across the sand followed by three of his companions.",
+      "vi": "Gã đàn ông cao kều điểm danh xong tổ lái, lội bì bõm qua vùng cát, theo sau là ba người đồng hành."
+    },
+    {
+      "id": "c023_p0302",
+      "en": "“I hear the worm, but I can’t see it,” Kynes said.",
+      "vi": "“Tôi nghe tiếng con giun, nhưng không thấy nó,” Kynes nói."
+    },
+    {
+      "id": "c023_p0303",
+      "en": "The others heard it then—an abrasive slithering, distant and growing louder.",
+      "vi": "Lúc đó những người khác cũng nghe thấy — tiếng trườn rít sắc cạnh, từ xa vang tới và mỗi lúc một lớn dần."
+    },
+    {
+      "id": "c023_p0304",
+      "en": "“Damn sloppy way to operate,” the Duke muttered.",
+      "vi": "“Một cách hành xử thật cẩu thả chết tiệt,” Công tước lầm bầm."
+    },
+    {
+      "id": "c023_p0305",
+      "en": "Aircraft began flapping off the sand around them. It reminded the Duke of a time in his home planet’s jungles, a sudden emergence into a clearing, and carrion birds lifting away from the carcass of a wild ox.",
+      "vi": "Những chiếc phi cơ bắt đầu vỗ cánh rời khỏi lớp cát xung quanh họ. Nó gợi cho Công tước nhớ đến một thời ở những khu rừng rậm trên hành tinh quê nhà, khi bất ngờ bước ra một khoảng trống và thấy lũ chim ăn thây đang cất cánh bay đi khỏi xác một con bò rừng."
+    },
+    {
+      "id": "c023_p0306",
+      "en": "The spice workers slogged up to the side of the ’thopter, started climbing in behind the Duke. Halleck helped, dragging them into the rear.",
+      "vi": "Những công nhân khai thác hương liệu lội bì bõm đến bên hông chiếc phi cơ chuồn chuồn, bắt đầu leo vào phía sau Công tước. Halleck phụ một tay, lôi họ vào khoang sau."
+    },
+    {
+      "id": "c023_p0307",
+      "en": "“In you go, boys!” he snapped. “On the double!”",
+      "vi": "“Vào đi, các cậu!” ông quát. “Nhanh gấp đôi lên!”"
+    },
+    {
+      "id": "c023_p0308",
+      "en": "Paul, crowded into a corner by sweating men, smelled the perspiration of fear, saw that two of the men had poor neck adjustments on their stillsuits. He filed the information in his memory for future action. His father would have to order tighter stillsuit discipline. Men tended to become sloppy if you didn’t watch such things.",
+      "vi": "Paul, bị chen chúc vào một góc bởi những người đang đầm đìa mồ hôi, ngửi thấy mùi mồ hôi của sự hoảng sợ, nhận thấy có hai người điều chỉnh bộ đồ lọc nước ở cổ không kín. Cậu ghi nhớ thông tin đó để xử lý sau này. Cha cậu sẽ phải ra lệnh siết chặt kỷ luật về bộ đồ lọc nước. Mọi người thường trở nên cẩu thả nếu người ta không để mắt tới những thứ như vậy."
+    },
+    {
+      "id": "c023_p0309",
+      "en": "The last man came gasping into the rear, said, “The worm! It’s almost on us! Blast off!”",
+      "vi": "Người cuối cùng thở hổn hển leo vào khoang sau, thốt lên: “Con giun! Nó sắp đến nơi rồi! Cất cánh mau đi!”"
+    },
+    {
+      "id": "c023_p0310",
+      "en": "The Duke slid into his seat, frowning, said: “We still have almost three minutes on the original contact estimate. Is that right, Kynes?” He shut his door, checked it.",
+      "vi": "Công tước trượt vào ghế lái, nhíu mày nói: “Chúng ta vẫn còn gần ba phút so với mốc thời gian dự kiến ban đầu. Đúng thế không, Kynes?” Ông đóng cửa lại, kiểm tra kỹ lưỡng."
+    },
+    {
+      "id": "c023_p0311",
+      "en": "“Almost exactly, my Lord,” Kynes said, and he thought: *A cool one, this Duke.*",
+      "vi": "“Gần như chính xác, thưa Ngài,” Kynes đáp, và ông thầm nghĩ: *Quả là một kẻ điềm tĩnh, vị Công tước này.*"
+    },
+    {
+      "id": "c023_p0312",
+      "en": "“All secure here, Sire,” Halleck said.",
+      "vi": "“Mọi thứ đã an toàn, thưa Bệ hạ,” Halleck báo cáo."
+    },
+    {
+      "id": "c023_p0313",
+      "en": "The Duke nodded, watched the last of his escort take off. He adjusted the igniter, glanced once more at wings and instruments, punched the jet sequence.",
+      "vi": "Công tước gật đầu, dõi theo chiếc phi cơ hộ tống cuối cùng cất cánh. Ông điều chỉnh bộ đánh lửa, liếc nhìn đôi cánh và các bảng đồng hồ đo đạc thêm lần nữa, rồi kích hoạt chuỗi động cơ phản lực."
+    },
+    {
+      "id": "c023_p0314",
+      "en": "The takeoff pressed the Duke and Kynes deep into their seats, compressed the people in the rear. Kynes watched the way the Duke handled the controls—gently, surely. The ’thopter was fully airborne now, and the Duke studied his instruments, glanced left and right at his wings.",
+      "vi": "Lực cất cánh ép Công tước và Kynes chìm sâu vào ghế ngồi, nén chặt những người ở khoang sau. Kynes quan sát cách Công tước điều khiển — rất nhẹ nhàng, chắc chắn. Chiếc phi cơ chuồn chuồn giờ đã bay hoàn toàn trên không trung, và Công tước chăm chú nghiên cứu các thiết bị đo đạc, liếc nhìn sang bên trái và bên phải để quan sát đôi cánh."
+    },
+    {
+      "id": "c023_p0315",
+      "en": "“She’s very heavy, Sire,” Halleck said.",
+      "vi": "“Nó rất nặng đấy, thưa Bệ hạ,” Halleck nói."
+    },
+    {
+      "id": "c023_p0316",
+      "en": "“Well within the tolerances of this ship,” the Duke said. “You didn’t really think I’d risk this cargo, did you, Gurney?”",
+      "vi": "“Vẫn nằm trong giới hạn chịu tải của con tàu này,” Công tước nói. “Cậu thực sự nghĩ tôi sẽ liều lĩnh với số hàng này sao, Gurney?”"
+    },
+    {
+      "id": "c023_p0317",
+      "en": "Halleck grinned, said: “Not a bit of it, Sire.”",
+      "vi": "Halleck cười toe toét, đáp: “Chẳng có chút nào đâu, thưa Bệ hạ.”"
+    },
+    {
+      "id": "c023_p0318",
+      "en": "The Duke banked his craft in a long easy curve—climbing over the crawler.",
+      "vi": "Công tước điều khiển phi cơ lượn theo một đường cong dài và êm ái — bay vòng lên phía trên chiếc máy khai thác."
+    },
+    {
+      "id": "c023_p0319",
+      "en": "Paul, crushed into a corner beside a window, stared down at the silent machine on the sand. The wormsign had broken off about four hundred meters from the crawler. And now, there appeared to be turbulence in the sand around the factory.",
+      "vi": "Paul, bị ép dẹp lép vào góc sát cửa sổ, nhìn xuống cỗ máy bất động trên nền cát. Dấu vết giun đã dừng lại cách chiếc máy khai thác khoảng bốn trăm mét. Và giờ đây, có vẻ như lớp cát xung quanh khu vực nhà xưởng đang sục sôi hỗn loạn."
+    },
+    {
+      "id": "c023_p0320",
+      "en": "“The worm is now beneath the crawler,” Kynes said. “You are about to witness a thing few have seen.”",
+      "vi": "“Con giun bây giờ đang ở bên dưới chiếc máy khai thác,” Kynes nói. “Ngài sắp sửa được chứng kiến một cảnh tượng mà rất ít người từng thấy.”"
+    },
+    {
+      "id": "c023_p0321",
+      "en": "Flecks of dust shadowed the sand around the crawler now. The big machine began to tip down to the right. A gigantic sand whirlpool began forming there to the right of the crawler. It moved faster and faster. Sand and dust filled the air now for hundreds of meters around.",
+      "vi": "Những hạt bụi mờ bay lơ lửng che khuất lớp cát xung quanh chiếc máy khai thác. Cỗ máy lớn bắt đầu nghiêng hẳn sang bên phải. Một xoáy nước cát khổng lồ bắt đầu hình thành ngay bên phải chiếc máy khai thác. Nó quay ngày một nhanh hơn. Bụi và cát giờ đây ngập tràn bầu không khí trong bán kính hàng trăm mét."
+    },
+    {
+      "id": "c023_p0322",
+      "en": "Then they saw it!",
+      "vi": "Rồi họ nhìn thấy nó!"
+    },
+    {
+      "id": "c023_p0323",
+      "en": "A wide hole emerged from the sand. Sunlight flashed from glistening white spokes within it. The hole’s diameter was at least twice the length of the crawler, Paul estimated. He watched as the machine slid into that opening in a billow of dust and sand. The hole pulled back.",
+      "vi": "Một cái hố rộng lớn trồi lên từ lòng cát. Ánh nắng chói lọi phản chiếu từ những chiếc nan hoa trắng lấp lánh bên trong đó. Paul ước tính đường kính cái hố ít nhất phải gấp đôi chiều dài của chiếc máy khai thác. Cậu dõi theo khi cỗ máy trượt xuống miệng hố giữa một đám mây bụi và cát cuồn cuộn. Cái hố khép lại."
+    },
+    {
+      "id": "c023_p0324",
+      "en": "“Gods, what a monster!” muttered a man beside Paul.",
+      "vi": "“Lạy các vị thần, một con quái vật thật sự!” một người đàn ông đứng cạnh Paul lầm bầm."
+    },
+    {
+      "id": "c023_p0325",
+      "en": "“Got all our floggin’ spice!” growled another.",
+      "vi": "“Mất sạch số hương liệu chết tiệt của chúng ta rồi!” một kẻ khác gầm gừ."
+    },
+    {
+      "id": "c023_p0326",
+      "en": "“Someone is going to pay for this,” the Duke said. “I promise you that.”",
+      "vi": "“Sẽ có kẻ phải trả giá cho chuyện này,” Công tước nói. “Ta hứa với các ngươi điều đó.”"
+    },
+    {
+      "id": "c023_p0327",
+      "en": "By the very flatness of his father’s voice, Paul sensed the deep anger. He found that he shared it. This was criminal waste!",
+      "vi": "Chính qua giọng điệu bình thản đến lạnh lùng của cha mình, Paul cảm nhận được cơn giận dữ sâu thẳm. Cậu nhận ra mình cũng có chung nỗi phẫn nộ ấy. Đây là một sự lãng phí tội ác!"
+    },
+    {
+      "id": "c023_p0328",
+      "en": "In the silence that followed, they heard Kynes.",
+      "vi": "Trong sự im lặng bao trùm sau đó, họ nghe thấy giọng Kynes."
+    },
+    {
+      "id": "c023_p0329",
+      "en": "“Bless the Maker and His water,” Kynes murmured. “Bless the coming and going of Him. May His passage cleanse the world. May He keep the world for His people.”",
+      "vi": "“Nguyện ban phước cho Đấng Tạo Hóa và nguồn nước của Ngài,” Kynes thì thầm. “Nguyện ban phước cho sự đến và đi của Ngài. Nguyện cho bước đi của Ngài thanh tẩy thế gian. Nguyện cho Ngài giữ gìn thế gian cho dân tộc của Ngài.”"
+    },
+    {
+      "id": "c023_p0330",
+      "en": "“What’s that you’re saying?” the Duke asked.",
+      "vi": "“Ngươi đang lẩm bẩm cái gì thế?” Công tước hỏi."
+    },
+    {
+      "id": "c023_p0331",
+      "en": "But Kynes remained silent.",
+      "vi": "Nhưng Kynes vẫn giữ im lặng."
+    },
+    {
+      "id": "c023_p0332",
+      "en": "Paul glanced at the men crowded around him. They were staring fearfully at the back of Kynes’ head. One of them whispered: “Liet.”",
+      "vi": "Paul liếc nhìn những người đàn ông đang chen chúc xung quanh cậu. Họ đang nhìn chằm chằm vào sau gáy Kynes với vẻ sợ hãi. Một người trong số họ thì thầm: “Liet.”"
+    },
+    {
+      "id": "c023_p0333",
+      "en": "Kynes turned, scowling. The man sank back, abashed.",
+      "vi": "Kynes quay người lại, cau mày. Người đàn ông kia lùi lại, tỏ vẻ ngượng ngùng."
+    },
+    {
+      "id": "c023_p0334",
+      "en": "Another of the rescued men began coughing—dry and rasping. Presently, he gasped: “Curse this hell hole!”",
+      "vi": "Một người khác trong số những kẻ vừa được cứu bắt đầu ho khan — tiếng ho khô khốc và rít lên. Ngay sau đó, hắn thều thào: “Mẹ kiếp cái hố địa ngục này!”"
+    },
+    {
+      "id": "c023_p0335",
+      "en": "The tall Dune man who had come last out of the crawler said: “Be you still, Coss. You but worsen your cough.” He stirred among the men until he could look through them at the back of the Duke’s head. “You be the Duke Leto, I warrant,” he said. “It’s to you we give thanks for our lives. We were ready to end it there until you came along.”",
+      "vi": "Gã người Dune cao lớn là kẻ cuối cùng bước ra từ chiếc máy khai thác lên tiếng: “Hãy im lặng đi, Coss. Anh chỉ làm cho cơn ho của mình nặng thêm thôi.” Hắn chen qua đám đông để có thể nhìn qua họ về phía sau gáy của Công tước. “Thưa ngài, chắc hẳn ngài là Công tước Leto,” hắn nói. “Chúng tôi xin tạ ơn ngài vì đã ban cho chúng tôi mạng sống này. Chúng tôi đã chuẩn bị tinh thần chấm hết ở đó cho đến khi ngài xuất hiện.”"
+    },
+    {
+      "id": "c023_p0336",
+      "en": "“Quiet, man, and let the Duke fly his ship,” Halleck muttered.",
+      "vi": "“Im đi, đồ ngốc, và để Công tước lái phi cơ,” Halleck lầm bầm."
+    },
+    {
+      "id": "c023_p0337",
+      "en": "Paul glanced at Halleck. He, too, had seen the tension wrinkles at the corner of his father’s jaw. One walked softly when the Duke was in a rage.",
+      "vi": "Paul liếc nhìn Halleck. Cậu cũng đã nhìn thấy những nếp nhăn vì căng thẳng ở khóe hàm của cha mình. Người ta phải hết sức cẩn trọng khi Công tước đang nổi giận."
+    },
+    {
+      "id": "c023_p0338",
+      "en": "Leto began easing his ’thopter out of its great banking circle, stopped at a new sign of movement on the sand. The worm had withdrawn into the depths and now, near where the crawler had been, two figures could be seen moving north away from the sand depression. They appeared to glide over the surface with hardly a lifting of dust to mark their passage.",
+      "vi": "Leto bắt đầu điều khiển chiếc phi cơ chuồn chuồn thoát khỏi vòng lượn rộng, rồi dừng lại trước một dấu hiệu chuyển động mới trên cát. Con giun đã rút xuống tầng sâu và giờ đây, gần vị trí chiếc máy khai thác từng đứng, người ta có thể thấy hai bóng người đang di chuyển về hướng bắc, rời xa vũng lõm trên cát. Họ dường như lướt đi trên bề mặt mà hầu như không một chút bụi nào bay lên để đánh dấu đường đi của họ."
+    },
+    {
+      "id": "c023_p0339",
+      "en": "“Who’s that down there?” the Duke barked.",
+      "vi": "“Đứa nào dưới kia thế?” Công tước cộc cằn hỏi."
+    },
+    {
+      "id": "c023_p0340",
+      "en": "“Two Johnnies who came along for the ride, Soor,” said the tall Dune man.",
+      "vi": "“Hai gã đi nhờ xe thôi, thưa Ngài,” gã người Dune cao lớn đáp."
+    },
+    {
+      "id": "c023_p0341",
+      "en": "“Why wasn’t something said about them?”",
+      "vi": "“Sao không ai nói gì về bọn họ thế?”"
+    },
+    {
+      "id": "c023_p0342",
+      "en": "“It was the chance they took, Soor,” the Dune man said.",
+      "vi": "“Đó là rủi ro họ phải chịu, thưa Ngài,” gã người Dune nói."
+    },
+    {
+      "id": "c023_p0343",
+      "en": "“My Lord,” said Kynes, “these men know it’s of little use to do anything about men trapped on the desert in worm country.”",
+      "vi": "“Thưa Chúa công,” Kynes nói, “những người này biết rằng việc làm gì đó cho những kẻ bị mắc kẹt trên sa mạc tại vùng giun là vô ích.”"
+    },
+    {
+      "id": "c023_p0344",
+      "en": "“We’ll send a ship from base for them!” the Duke snapped.",
+      "vi": "“Ta sẽ phái một con tàu từ căn cứ đến đón họ!” Công tước cộc cằn đáp."
+    },
+    {
+      "id": "c023_p0345",
+      "en": "“As you wish, my Lord,” Kynes said. “But likely when the ship gets here there’ll be no one to rescue.”",
+      "vi": "“Tùy ý Ngài, thưa Chúa công,” Kynes nói. “Nhưng có lẽ khi tàu đến nơi thì chẳng còn ai để mà cứu nữa.”"
+    },
+    {
+      "id": "c023_p0346",
+      "en": "“We’ll send a ship, anyway,” the Duke said.",
+      "vi": "“Dù sao ta vẫn sẽ phái một con tàu,” Công tước nói."
+    },
+    {
+      "id": "c023_p0347",
+      "en": "“They were right beside where the worm came up,” Paul said. “How’d they escape?”",
+      "vi": "“Họ ở ngay sát chỗ con giun trồi lên,” Paul nói. “Làm sao họ trốn thoát được?”"
+    },
+    {
+      "id": "c023_p0348",
+      "en": "“The sides of the hole cave in and make the distances deceptive,” Kynes said.",
+      "vi": "“Thành hố sạt xuống và khiến khoảng cách trở nên đánh lừa thị giác,” Kynes nói."
+    },
+    {
+      "id": "c023_p0349",
+      "en": "“You waste fuel here, Sire,” Halleck ventured.",
+      "vi": "“Ngài đang lãng phí nhiên liệu ở đây, thưa Bệ hạ,” Halleck mạo muội lên tiếng."
+    },
+    {
+      "id": "c023_p0350",
+      "en": "“Aye, Gurney.”",
+      "vi": "“Phải, Gurney.”"
+    },
+    {
+      "id": "c023_p0351",
+      "en": "The Duke brought his craft around toward the Shield Wall. His escort came down from circling stations, took up positions above and on both sides.",
+      "vi": "Công tước bẻ lái phi cơ hướng về phía Vách Khiên. Đội hộ tống của ông bay sà xuống từ các tầng vòng lượn, vào vị trí phía trên và ở cả hai bên."
+    },
+    {
+      "id": "c023_p0352",
+      "en": "Paul thought about what the Dune man and Kynes had said. He sensed half-truths, outright lies. The men on the sand had glided across the surface so surely, moving in a way obviously calculated to keep from luring the worm back out of its depths.",
+      "vi": "Paul ngẫm nghĩ về những gì gã người Dune và Kynes vừa nói. Cậu cảm nhận được những sự thật nửa vời, những lời dối trá trắng trợn. Những kẻ trên cát đã lướt đi trên bề mặt một cách đầy chắc chắn, di chuyển theo cách rõ ràng được tính toán để không dụ con giun trồi trở lại từ tầng sâu của nó."
+    },
+    {
+      "id": "c023_p0353",
+      "en": "*Fremen!* Paul thought. *Who else would be so sure on the sand? Who else might be left out of your worries as a matter of course—because* they *are in no danger?* They *know how to live here!* They *know how to outwit the worm!*",
+      "vi": "*Người Fremen!* Paul nghĩ. *Còn ai khác có thể vững vàng trên cát đến thế? Còn ai khác có thể bị loại khỏi những mối bận tâm của ngươi một cách dĩ nhiên — bởi vì* họ *chẳng gặp nguy hiểm gì?* Họ *biết cách sống ở đây!* Họ *biết cách qua mặt con giun!*"
+    },
+    {
+      "id": "c023_p0354",
+      "en": "“What were Fremen doing on that crawler?” Paul asked.",
+      "vi": "“Người Fremen làm gì trên chiếc máy khai thác đó vậy?” Paul hỏi."
+    },
+    {
+      "id": "c023_p0355",
+      "en": "Kynes whirled.",
+      "vi": "Kynes quay phắt lại."
+    },
+    {
+      "id": "c023_p0356",
+      "en": "The tall Dune man turned wide eyes on Paul—blue within blue within blue. “Who be this lad?” he asked.",
+      "vi": "Gã người Dune cao lớn trân trân nhìn Paul với đôi mắt ngập tràn sắc xanh thẳm — xanh trong xanh lồng trong xanh. “Cậu nhóc này là ai thế?” gã hỏi."
+    },
+    {
+      "id": "c023_p0357",
+      "en": "Halleck moved to place himself between the man and Paul, said: “This is Paul Atreides, the ducal heir.”",
+      "vi": "Halleck bước tới đứng chen vào giữa gã đàn ông và Paul, rồi nói: “Đây là Paul Atreides, người thừa kế công quốc.”"
+    },
+    {
+      "id": "c023_p0358",
+      "en": "“Why says he there were Fremen on our rumbler?” the man asked.",
+      "vi": "“Sao cậu ta lại bảo có người Fremen trên máy ầm ĩ của chúng ta?” gã đàn ông hỏi."
+    },
+    {
+      "id": "c023_p0359",
+      "en": "“They fit the description,” Paul said.",
+      "vi": "“Họ hoàn toàn khớp với đặc điểm nhận dạng,” Paul nói."
+    },
+    {
+      "id": "c023_p0360",
+      "en": "Kynes snorted. “You can’t tell Fremen just by looking at them!” He looked at the Dune man. “You. Who were those men?”",
+      "vi": "Kynes hừ mũi. “Cậu không thể nhận ra người Fremen chỉ bằng cách nhìn vẻ bề ngoài đâu!” Ông ta nhìn gã người Dune. “Ngươi. Những kẻ đó là ai?”"
+    },
+    {
+      "id": "c023_p0361",
+      "en": "“Friends of one of the others,” the Dune man said. “Just friends from a village who wanted to see the spice sands.”",
+      "vi": "“Bạn bè của một người trong số họ,” gã người Dune nói. “Chỉ là bạn bè từ một ngôi làng muốn ra xem những vùng cát hương liệu thôi.”"
+    },
+    {
+      "id": "c023_p0362",
+      "en": "Kynes turned away. “Fremen!”",
+      "vi": "Kynes quay đi. “Fremen!”"
+    },
+    {
+      "id": "c023_p0363",
+      "en": "But he was remembering the words of the legend: *“The Lisan al-Gaib shall see through all subterfuge.”*",
+      "vi": "Nhưng ông ta đang nhớ đến những lời trong truyền thuyết: *“Lisan al-Gaib sẽ thấu suốt mọi mưu chước.”*"
+    },
+    {
+      "id": "c023_p0364",
+      "en": "“They be dead now, most likely, young Soor,” the Dune man said. “We should not speak unkindly on them.”",
+      "vi": "“Hầu hết bọn họ giờ chắc đã chết rồi, cậu Soor trẻ tuổi,” gã người Dune nói. “Chúng ta không nên nói lời bất kính về họ.”"
+    },
+    {
+      "id": "c023_p0365",
+      "en": "But Paul heard the falsehood in their voices, felt the menace that had brought Halleck instinctively into guarding position.",
+      "vi": "Nhưng Paul nghe thấy sự giả dối trong giọng nói của họ, cảm nhận được mối hiểm họa đã khiến Halleck theo bản năng thủ thế."
+    },
+    {
+      "id": "c023_p0366",
+      "en": "Paul spoke dryly: “A terrible place for them to die.”",
+      "vi": "Paul cất giọng khô khốc: “Thật là một nơi tồi tệ để chết.”"
+    },
+    {
+      "id": "c023_p0367",
+      "en": "Without turning, Kynes said: “When God hath ordained a creature to die in a particular place, He causeth that creature’s wants to direct him to that place.”",
+      "vi": "Không quay đầu lại, Kynes nói: “Khi Thượng đế đã định đoạt cho một sinh linh phải chết ở một nơi chốn nhất định, Ngài sẽ xui khiến mong muốn của sinh linh ấy dẫn dắt nó đến nơi đó.”"
+    },
+    {
+      "id": "c023_p0368",
+      "en": "Leto turned a hard stare at Kynes.",
+      "vi": "Công tước Leto ném một cái nhìn sắc lạnh vào Kynes."
+    },
+    {
+      "id": "c023_p0369",
+      "en": "And Kynes, returning the stare, found himself troubled by a fact he had observed here: *This Duke was concerned more over the men than he was over the spice. He risked his own life and that of his son to save the men. He passed off the loss of a spice crawler with a gesture. The threat to men’s lives had him in a rage. A leader such as that would command fanatic loyalty. He would be difficult to defeat.*",
+      "vi": "Và Kynes, nhìn lại ánh mắt đó, bỗng cảm thấy bối rối trước một thực tế mà ông quan sát được ở đây: *Vị Công tước này quan tâm đến con người nhiều hơn là đến hương liệu. Ông ta đánh đổi cả tính mạng của chính mình lẫn con trai để cứu lấy những người thợ. Ông ta phẩy tay bỏ qua tổn thất của một chiếc máy khai thác hương liệu. Nhưng hiểm họa đối lại sinh mạng con người lại khiến ông nổi giận. Một nhà lãnh đạo như thế sẽ chỉ huy được lòng trung thành cuồng nhiệt. Thật khó mà đánh bại được ông ta.*"
+    },
+    {
+      "id": "c023_p0370",
+      "en": "Against his own will and all previous judgments, Kynes admitted to himself: *I like this Duke.*",
+      "vi": "Trái với ý muốn của bản thân và mọi phán đoán trước đây, Kynes thầm thừa nhận: *Ta thích vị Công tước này.*"
+    }
+  ]
+}

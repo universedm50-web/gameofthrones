@@ -1,0 +1,744 @@
+{
+  "chapter_id": "chapter_019",
+  "source_file": "xhtml/18_Chapter_12.xhtml",
+  "title_en": "Chapter 12",
+  "title_vi": "Chương 12",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c019_p0001",
+      "en": "Education is no substitute for intelligence. That elusive quality is defined only in part by puzzle-solving ability. It is in the creation of new puzzles reflecting what your senses report that you round out the definition.",
+      "vi": "Học vấn không thể thay thế cho trí tuệ. Phẩm chất khó nắm bắt đó chỉ được định nghĩa một phần thông qua khả năng giải đố. Chính việc tạo ra những câu đố mới phản ánh những gì giác quan của ngươi báo cáo mới là thứ hoàn thiện định nghĩa đó."
+    },
+    {
+      "id": "c019_p0002",
+      "en": "—MENTAT TEXT ONE (DECTO)",
+      "vi": "—VĂN BẢN MENTAT THỨ NHẤT (DECTO)"
+    },
+    {
+      "id": "c019_p0003",
+      "en": "They wheeled Lucilla into Great Honored Matre’s presence in a tubular cage—a cage within a cage. Shigawire netting confined her to the center of the thing.",
+      "vi": "Họ đẩy Lucilla vào diện kiến Đại Mẫu (Great Honored Matre) trong một chiếc lồng hình ống—một cái lồng nằm trong một cái lồng khác. Lưới dây shigawire giam hãm bà ở chính giữa."
+    },
+    {
+      "id": "c019_p0004",
+      "en": "“I am Great Honored Matre,” the woman in the heavy black chair greeted her. *Small woman, red-gold leotards.* “The cage is for your protection should you try to use Voice. We are immune. Our immunity takes the form of a reflex. We kill. A number of you have died that way. We know Voice and use it. Remember it when I release you from your cage.” She waved away the servants who had brought the cage. “Go! Go!”",
+      "vi": "“Ta là Đại Mẫu,” người đàn bà ngồi trên chiếc ghế đen uy nghiêm chào bà. *Một người đàn bà nhỏ nhắn, mặc bộ đồ bó màu đỏ ánh vàng.* “Cái lồng này là để bảo vệ ngươi nếu ngươi định dùng Giọng Nói. Chúng ta miễn nhiễm với nó. Sự miễn nhiễm của chúng ta hình thành dưới dạng phản xạ. Chúng ta giết. Đã có không ít kẻ như ngươi chết theo cách đó. Chúng ta biết Giọng Nói và cũng sử dụng nó. Hãy nhớ lấy điều này khi ta thả ngươi ra khỏi lồng.” Bà phẩy tay ra hiệu cho những kẻ hầu đã mang chiếc lồng đến. “Đi đi! Đi đi!”"
+    },
+    {
+      "id": "c019_p0005",
+      "en": "Lucilla looked around the room. Windowless. Almost square. Lighted by a few silvery glowglobes. Acid-green walls. Typical interrogation setting. It was somewhere high. They had brought her cage in a nulltube shortly before dawn.",
+      "vi": "Lucilla nhìn quanh căn phòng. Không cửa sổ. Gần như hình vuông. Được chiếu sáng bởi vài quả cầu sáng bạc. Những bức tường màu xanh axit. Một khung cảnh thẩm vấn điển hình. Căn phòng nằm ở nơi rất cao. Họ đã đưa chiếc lồng của bà vào ống dẫn chân không ngay trước bình minh."
+    },
+    {
+      "id": "c019_p0006",
+      "en": "A panel behind Great Honored Matre snapped aside and a smaller cage came sliding into the room on a hidden mechanism. This cage was square and in it stood what she thought at first was a naked man until he turned and looked at her.",
+      "vi": "Một tấm bảng phía sau Đại Mẫu bật mở và một chiếc lồng nhỏ hơn trượt vào phòng trên một cơ chế ẩn. Chiếc lồng này hình vuông và bên trong đứng một sinh vật mà thoạt đầu bà tưởng là một người đàn ông trần truồng cho đến khi nó quay lại nhìn bà."
+    },
+    {
+      "id": "c019_p0007",
+      "en": "*Futar!* It had a wide face and she saw the canines.",
+      "vi": "*Futar!* Nó có khuôn mặt rộng và bà nhìn thấy những chiếc răng nanh."
+    },
+    {
+      "id": "c019_p0008",
+      "en": "“Want back rub,” the Futar said.",
+      "vi": "“Muốn xoa lưng,” con Futar nói."
+    },
+    {
+      "id": "c019_p0009",
+      "en": "“Yes, darling. I’ll rub your back later.”",
+      "vi": "“Được rồi, cưng à. Lát nữa ta sẽ xoa lưng cho ngươi.”"
+    },
+    {
+      "id": "c019_p0010",
+      "en": "“Want eat,” the Futar said. It glared at Lucilla.",
+      "vi": "“Muốn ăn,” con Futar nói. Nó trừng mắt nhìn Lucilla."
+    },
+    {
+      "id": "c019_p0011",
+      "en": "“Later, darling.”",
+      "vi": "“Lát nữa, cưng à.”"
+    },
+    {
+      "id": "c019_p0012",
+      "en": "The Futar continued to study Lucilla. “You Handler?” it asked.",
+      "vi": "Con Futar tiếp tục quan sát Lucilla. “Ngươi là Người Điều Khiển (Handler) à?” nó hỏi."
+    },
+    {
+      "id": "c019_p0013",
+      "en": "“Of course she’s not a Handler!”",
+      "vi": "“Tất nhiên là nó không phải Người Điều Khiển rồi!”"
+    },
+    {
+      "id": "c019_p0014",
+      "en": "“Want eat,” the Futar insisted.",
+      "vi": "“Muốn ăn,” con Futar khăng khăng."
+    },
+    {
+      "id": "c019_p0015",
+      "en": "“Later, I said! For now, you just sit there and purr for me.”",
+      "vi": "“Ta đã bảo là lát nữa rồi! Bây giờ, ngươi cứ ngồi đó và gừ gừ cho ta nghe đi.”"
+    },
+    {
+      "id": "c019_p0016",
+      "en": "The Futar squatted in its cage and a rumbling sound issued from its throat.",
+      "vi": "Con Futar ngồi xổm trong lồng và một âm thanh ầm ừ phát ra từ cổ họng nó."
+    },
+    {
+      "id": "c019_p0017",
+      "en": "“Aren’t they sweet when they purr?” Great Honored Matre obviously did not expect an answer.",
+      "vi": "“Chúng thật đáng yêu khi gừ gừ, phải không?” Đại Mẫu rõ ràng không mong đợi một câu trả lời."
+    },
+    {
+      "id": "c019_p0018",
+      "en": "The presence of the Futar puzzled Lucilla. Those things were supposed to hunt and kill Honored Matres. It was caged, though.",
+      "vi": "Sự hiện diện của con Futar khiến Lucilla bối rối. Những sinh vật đó được cho là chuyên săn lùng và giết các Honored Matre. Tuy nhiên, nó lại đang bị nhốt trong lồng."
+    },
+    {
+      "id": "c019_p0019",
+      "en": "“Where did you capture it?” Lucilla asked.",
+      "vi": "“Bà bắt được nó ở đâu vậy?” Lucilla hỏi."
+    },
+    {
+      "id": "c019_p0020",
+      "en": "“On Gammu.” She did not see what she had revealed.",
+      "vi": "“Trên Gammu.” Bà ta không nhận ra mình vừa tiết lộ điều gì."
+    },
+    {
+      "id": "c019_p0021",
+      "en": "*And this is Junction*, Lucilla thought. She had recognized it from the lighter the evening before.",
+      "vi": "*Và đây chính là Junction*, Lucilla thầm nghĩ. Bà đã nhận ra nơi này từ chiếc phi thuyền nhỏ vào tối hôm trước."
+    },
+    {
+      "id": "c019_p0022",
+      "en": "The Futar stopped purring. “Eat,” it grumbled.",
+      "vi": "Con Futar ngừng gầm gừ. “Ăn,” nó càu nhàu."
+    },
+    {
+      "id": "c019_p0023",
+      "en": "Lucilla would have liked something to eat. They had not fed her in three days and she was forced to suppress hunger pangs. Small sips of water from a literjon left in the cage helped but that was almost empty. The servants who had brought her had laughed at her request for food. “Futars like lean meat!”",
+      "vi": "Lucilla ước gì mình có thứ gì đó để ăn. Họ đã không cho bà ăn suốt ba ngày nay và bà buộc phải kìm nén những cơn đói cồn cào. Những ngụm nước nhỏ từ bình đựng nước để lại trong lồng đã giúp ích phần nào, nhưng giờ nó cũng gần cạn sạch. Những kẻ hầu cận đã đưa bà đến đây từng cười nhạo khi bà xin thức ăn. “Lũ Futar thích thịt nạc!”"
+    },
+    {
+      "id": "c019_p0024",
+      "en": "It was the absence of melange that plagued her most. She had begun to feel the first withdrawal pains that morning.",
+      "vi": "Sự thiếu vắng hương liệu (Melange) mới là điều khiến bà khổ sở nhất. Bà đã bắt đầu cảm nhận được những cơn đau do thiếu thuốc đầu tiên vào sáng hôm đó."
+    },
+    {
+      "id": "c019_p0025",
+      "en": "*I shall have to kill myself soon.*",
+      "vi": "*Ta sẽ phải tự kết liễu đời mình sớm thôi.*"
+    },
+    {
+      "id": "c019_p0026",
+      "en": "The Lampadas horde pleaded for her to endure. *Be brave. What if that wild Reverend Mother fails us?*",
+      "vi": "Đám đông ký ức từ Lampadas khẩn khoản cầu xin bà hãy kiên trì. *Hãy dũng cảm lên. Nếu vị Thánh Mẫu hoang dã kia thất bại thì sao?*"
+    },
+    {
+      "id": "c019_p0027",
+      "en": "*Spider Queen. That is what Odrade calls this woman.*",
+      "vi": "*Nữ hoàng Nhện. Đó là cách Odrade gọi người đàn bà này.*"
+    },
+    {
+      "id": "c019_p0028",
+      "en": "Great Honored Matre continued to study her, hand to chin. It was a weak chin. In a face without positive features, the negative attracted the gaze.",
+      "vi": "Đại Honored Matre tiếp tục quan sát bà, tay chống cằm. Đó là một cái cằm yếu ớt. Trên một khuôn mặt không có nét gì nổi bật, chính cái nét khiếm khuyết đó lại thu hút ánh nhìn."
+    },
+    {
+      "id": "c019_p0029",
+      "en": "“You will lose in the end, you know,” Great Honored Matre said.",
+      "vi": "“Ngươi biết đấy, cuối cùng ngươi sẽ thua thôi,” Đại Honored Matre nói."
+    },
+    {
+      "id": "c019_p0030",
+      "en": "“Whistling past the graveyard,” Lucilla said and then had to explain the expression.",
+      "vi": "“Giống như kẻ đang huýt sáo khi đi ngang qua nghĩa địa vậy,” Lucilla nói rồi phải giải thích ý nghĩa của câu thành ngữ đó."
+    },
+    {
+      "id": "c019_p0031",
+      "en": "There was a polite show of interest on Great Honored Matre’s face. *How interesting.*",
+      "vi": "Một vẻ quan tâm lịch sự thoáng hiện trên gương mặt Đại Honored Matre. *Thật thú vị.*"
+    },
+    {
+      "id": "c019_p0032",
+      "en": "“Any of my aides would have killed you immediately for saying that. This is one of the reasons we are alone. I am curious why you would say such a thing?”",
+      "vi": "“Bất kỳ phụ tá nào của ta cũng sẽ giết ngươi ngay lập tức vì câu nói đó. Đó là một trong những lý do khiến chúng ta đơn độc. Ta tò mò không biết tại sao ngươi lại nói như vậy?”"
+    },
+    {
+      "id": "c019_p0033",
+      "en": "Lucila glanced at the squatting Futar. “Futars did not occur overnight. They were genetically created from wild animal stock for one purpose.”",
+      "vi": "Lucilla liếc nhìn con Futar đang ngồi xổm. “Lũ Futar không tự nhiên xuất hiện sau một đêm. Chúng được tạo ra bằng kỹ thuật di truyền từ các loài động vật hoang dã vì một mục đích duy nhất.”"
+    },
+    {
+      "id": "c019_p0034",
+      "en": "“Careful!” Orange flamed in Great Honored Matre’s eyes.",
+      "vi": "“Cẩn thận đấy!” Một màu cam rực lên trong đôi mắt Đại Honored Matre."
+    },
+    {
+      "id": "c019_p0035",
+      "en": "“Generations of development went into the creation of the Futars,” Lucilla said.",
+      "vi": "“Phải mất nhiều thế hệ phát triển mới tạo ra được loài Futar,” Lucilla nói."
+    },
+    {
+      "id": "c019_p0036",
+      "en": "“We hunt them for our pleasure!”",
+      "vi": "“Chúng ta săn lùng chúng để giải trí!”"
+    },
+    {
+      "id": "c019_p0037",
+      "en": "“And the hunter becomes the hunted.”",
+      "vi": "“Và kẻ đi săn lại trở thành con mồi.”"
+    },
+    {
+      "id": "c019_p0038",
+      "en": "Great Honored Matre leaped to her feet, eyes completely orange. The Futar became agitated and began whining. This calmed the woman. Slowly, she sank back into her chair. One hand gestured at the caged Futar. “It’s all right, darling. You’ll eat soon and then I’ll rub your back.”",
+      "vi": "Đại Honored Matre bật dậy, đôi mắt chuyển hoàn toàn sang màu cam. Con Futar trở nên kích động và bắt đầu rên rỉ. Điều này làm người đàn bà bình tĩnh lại. Bà ta từ từ ngồi thụp xuống ghế. Một tay chỉ về phía con Futar trong lồng. “Không sao đâu cưng. Ngươi sẽ được ăn sớm thôi, rồi ta sẽ xoa lưng cho ngươi.”"
+    },
+    {
+      "id": "c019_p0039",
+      "en": "The Futar resumed its purring.",
+      "vi": "Con Futar lại tiếp tục tiếng gầm gừ êm ái."
+    },
+    {
+      "id": "c019_p0040",
+      "en": "“So you think we came back here as refugees,” Great Honored Matre said. “Yes! Don’t try to deny it.”",
+      "vi": "“Vậy ra ngươi nghĩ chúng ta quay lại đây như những kẻ tị nạn,” Đại Honored Matre nói. “Phải! Đừng hòng chối cãi.”"
+    },
+    {
+      "id": "c019_p0041",
+      "en": "“Worms often turn,” Lucilla said.",
+      "vi": "“Giun thường hay trở mình,” Lucilla nói."
+    },
+    {
+      "id": "c019_p0042",
+      "en": "“Worms? You mean like those monstrosities we destroyed on Rakis?”",
+      "vi": "“Giun ư? Ý ngươi là những con quái vật mà chúng ta đã tiêu diệt trên Rakis đó sao?”"
+    },
+    {
+      "id": "c019_p0043",
+      "en": "It was tempting to prod this Honored Matre and evoke the dramatic response. Alarm her enough and she would certainly kill.",
+      "vi": "Thật cám dỗ khi kích động mụ Honored Matre này để khơi gợi một phản ứng kịch tính. Chỉ cần làm mụ đủ hoảng sợ, chắc chắn mụ sẽ giết mình."
+    },
+    {
+      "id": "c019_p0044",
+      "en": "*Please, Sister!* the Lampadas horde begged. *Endure.*",
+      "vi": "*Làm ơn đi, Chị em!* đám đông Lampadas van nài. *Hãy chịu đựng.*"
+    },
+    {
+      "id": "c019_p0045",
+      "en": "*You think I can escape from this place?* That silenced them, except for one faint protest. *Remember! We are the ancient doll: seven times down, eight times up.* It came with a rocking image of a small red doll, grinning Buddha face and hands clasped over its fat belly.",
+      "vi": "*Các ngươi nghĩ ta có thể thoát khỏi nơi này sao?* Câu hỏi đó khiến họ im bặt, ngoại trừ một lời phản đối yếu ớt. *Hãy nhớ lấy! Chúng ta là con búp bê cổ xưa: bảy lần ngã, tám lần đứng dậy.* Hình ảnh đó hiện lên cùng với hình ảnh một con búp bê nhỏ màu đỏ, khuôn mặt Phật đang cười và đôi tay chắp lại trên cái bụng phệ."
+    },
+    {
+      "id": "c019_p0046",
+      "en": "“You’re obviously referring to the revenants of the God Emperor,” Lucilla said. “I had something else in mind.”",
+      "vi": "“Rõ ràng là bà đang ám chỉ những tàn dư của God Emperor,” Lucilla nói. “Tôi thì lại nghĩ đến điều khác.”"
+    },
+    {
+      "id": "c019_p0047",
+      "en": "Great Honored Matre took her time considering this. The orange faded from her eyes.",
+      "vi": "Đại Honored Matre dành thời gian suy ngẫm về điều này. Sắc cam trong mắt mụ dần phai nhạt."
+    },
+    {
+      "id": "c019_p0048",
+      "en": "*She’s playing with me,* Lucilla thought. *She intends to kill me and feed me to her pet.*",
+      "vi": "*Mụ ta đang đùa giỡn với mình,* Lucilla nghĩ. *Mụ định giết mình rồi ném cho con thú cưng kia ăn.*"
+    },
+    {
+      "id": "c019_p0049",
+      "en": "*But think of the tactical information you could provide if we did escape!*",
+      "vi": "*Nhưng hãy nghĩ đến những thông tin chiến thuật mà ngươi có thể cung cấp nếu chúng ta trốn thoát!*"
+    },
+    {
+      "id": "c019_p0050",
+      "en": "*We!* But there was no avoiding the accuracy of that protest. They had brought her cage from the lighter while it was still daylight. Approaches to the Spider Queen’s lair were well planned for difficult access but the planning amused Lucilla. Very ancient, out-of-date planning. Narrow places in the approach lanes with observation turrets projecting from the ground like dull gray mushrooms appearing at the proper places on their mycelium. Sharp turns at critical points. No ordinary ground vehicle could negotiate such turns at speed.",
+      "vi": "*Chúng ta!* Nhưng không thể phủ nhận sự chính xác của lời phản đối đó. Họ đã mang cái lồng của cô từ phi cơ xuống khi trời vẫn còn sáng. Những lối tiếp cận hang ổ của Nữ hoàng Nhện được lên kế hoạch kỹ lưỡng để gây khó khăn cho việc xâm nhập, nhưng sự sắp đặt đó lại khiến Lucilla thấy buồn cười. Một kiểu quy hoạch cổ lỗ sĩ, lỗi thời. Những đoạn đường hẹp với các tháp quan sát nhô lên từ mặt đất như những cây nấm xám xịt mọc đúng chỗ trên hệ sợi nấm của chúng. Những khúc cua gắt tại các điểm trọng yếu. Không một phương tiện mặt đất thông thường nào có thể vượt qua những khúc cua đó ở tốc độ cao."
+    },
+    {
+      "id": "c019_p0051",
+      "en": "There was mention of this in Teg’s critique of Junction, she recalled. Nonsense defenses. One had only to bring in heavy equipment or go over such crude installations another way and the things were isolated. Linked underground, naturally, but that could be disrupted by explosives. Ligate them, cut them off from their source, and they would fall piecemeal. *No more precious energy coming down your tube, idiots!* Visible sense of security and Honored Matres kept it. For reassurance! Their defenders must spend a great deal of energy on useless displays to give these women a false sense of security.",
+      "vi": "Cô nhớ lại Teg đã từng đề cập đến điều này trong bài phê bình về Junction. Những hệ thống phòng thủ vô nghĩa. Chỉ cần đưa thiết bị hạng nặng vào hoặc đi đường khác vượt qua những công trình thô sơ đó là mọi thứ sẽ bị cô lập. Tất nhiên chúng được liên kết ngầm, nhưng có thể phá hủy bằng chất nổ. Thắt chặt chúng lại, cắt đứt nguồn cung, chúng sẽ sụp đổ từng mảnh. *Không còn năng lượng quý giá nào truyền xuống đường ống của các ngươi nữa, lũ ngốc!* Một cảm giác an ninh hữu hình và các Honored Matre vẫn duy trì nó. Chỉ để trấn an! Những kẻ bảo vệ của họ chắc hẳn phải tiêu tốn rất nhiều năng lượng cho những màn trình diễn vô ích để mang lại cho những người đàn bà này một cảm giác an toàn giả tạo."
+    },
+    {
+      "id": "c019_p0052",
+      "en": "*The hallways! Remember the hallways.*",
+      "vi": "*Những hành lang! Hãy nhớ lấy những hành lang.*"
+    },
+    {
+      "id": "c019_p0053",
+      "en": "Yes, the hallways in this gigantic building were enormous, the better to accommodate giant tanks in which Guild Navigators were forced to live groundside. Ventilation systems low along the halls to take out and reclaim spilled melange gas. She could imagine hatches thumping open and closed with disturbing reverberations. Guildsmen never seemed to mind loud noises. Energy transmission lines for mobile suspensors were thick black snakes winding across passages and into every room she had glimpsed. Wouldn’t do to keep a Navigator from snooping any place he desired.",
+      "vi": "Phải, những hành lang trong tòa nhà khổng lồ này rất rộng lớn, để chứa vừa những bể chứa khổng lồ nơi các Hoa tiêu Hiệp hội buộc phải sống khi ở trên mặt đất. Hệ thống thông gió đặt thấp dọc theo các hành lang để hút và thu hồi khí hương liệu rò rỉ. Cô có thể hình dung những cái nắp hầm đóng mở với những tiếng vang đáng sợ. Các thành viên Hiệp hội dường như không bao giờ bận tâm đến những tiếng ồn lớn. Các đường dây truyền năng lượng cho thiết bị phản trọng lực di động giống như những con rắn đen dày đặc uốn lượn khắp các lối đi và vào mọi căn phòng mà cô thoáng thấy. Sẽ chẳng hay ho gì nếu ngăn cản một Hoa tiêu lảng vảng bất cứ nơi nào hắn muốn."
+    },
+    {
+      "id": "c019_p0054",
+      "en": "Many of the people she had seen wore guide pulsers. Even Honored Matres. So they got lost here. Everything under the one giant mound of a roof with its phallic towers. The new residents found this attractive. Heavily insulated from the crude outdoors (where none of the important people go anyway except to kill things or watch the slaves at their amusing work and play). Through much of it, she had seen a shabbiness that said minimal expenditure on maintenance. *They are not changing much. Teg’s ground plan is still accurate.*",
+      "vi": "Nhiều người cô thấy đều đeo thiết bị phát xung dẫn đường. Ngay cả các Honored Matre cũng vậy. Vì thế họ mới bị lạc ở đây. Mọi thứ nằm dưới một mái vòm khổng lồ duy nhất với những tòa tháp hình dương vật. Những cư dân mới thấy điều này thật hấp dẫn. Được cách nhiệt kỹ lưỡng khỏi thế giới bên ngoài thô lậu (nơi chẳng ai quan trọng lui tới, ngoại trừ việc giết chóc hoặc xem nô lệ làm những công việc và trò tiêu khiển thú vị). Qua phần lớn những gì đã thấy, cô nhận ra sự tồi tàn cho thấy mức chi phí tối thiểu cho việc bảo trì. *Họ không thay đổi nhiều. Sơ đồ mặt bằng của Teg vẫn còn chính xác.*"
+    },
+    {
+      "id": "c019_p0055",
+      "en": "*See how valuable your observations could be?*",
+      "vi": "*Thấy chưa, những quan sát của ngươi có giá trị đến thế nào?*"
+    },
+    {
+      "id": "c019_p0056",
+      "en": "Great Honored Matre stirred from her reverie. “It is just possible that I could permit you to live. Provided you satisfy some of my curiosity.”",
+      "vi": "Đại Honored Matre thoát khỏi dòng suy nghĩ. “Cũng có khả năng ta sẽ cho phép ngươi sống. Với điều kiện ngươi thỏa mãn được sự tò mò của ta.”"
+    },
+    {
+      "id": "c019_p0057",
+      "en": "“How do you know I won’t respond to your curiosity with a flow of pure shit?”",
+      "vi": "“Làm sao bà biết tôi sẽ không đáp lại sự tò mò của bà bằng một tràng những lời nhảm nhí?”"
+    },
+    {
+      "id": "c019_p0058",
+      "en": "Vulgarity amused Great Honored Matre. She almost laughed. Apparently no one had ever warned her to beware of the Bene Gesserit when they resorted to vulgarity. The motivation for it was sure to be something distressing. *No Voice, eh? She thinks that’s my only resource?* Great Honored Matre had said enough and reacted enough to give any Reverend Mother a sure handle on her. Body and speech signals always carried more information than was necessary for comprehension. There was inevitable extra information to be sampled.",
+      "vi": "Sự thô tục khiến Đại Honored Matre thấy thú vị. Mụ suýt bật cười. Có vẻ như chưa ai từng cảnh báo mụ phải dè chừng Bene Gesserit khi họ dùng đến sự thô tục. Động cơ đằng sau đó chắc chắn là điều gì đó đáng lo ngại. *Không dùng Giọng Nói sao? Mụ ta nghĩ đó là nguồn lực duy nhất của mình ư?* Đại Honored Matre đã nói đủ và phản ứng đủ để bất kỳ Thánh Mẫu nào cũng có thể nắm thóp được mụ. Các tín hiệu cơ thể và lời nói luôn mang nhiều thông tin hơn mức cần thiết để hiểu. Luôn có những thông tin bổ sung không thể tránh khỏi để thu thập."
+    },
+    {
+      "id": "c019_p0059",
+      "en": "“Do you find us attractive?” Great Honored Matre asked.",
+      "vi": "“Ngươi có thấy chúng ta hấp dẫn không?” Đại Honored Matre hỏi."
+    },
+    {
+      "id": "c019_p0060",
+      "en": "*Odd question.* “People from the Scattering all possess a certain attraction.” *Let her think I’ve seen many of them, including her enemies.* “You’re exotic, meaning strange and new.”",
+      "vi": "*Câu hỏi kỳ lạ.* “Những người đến từ Cuộc Phân Tán đều sở hữu một sức hút nhất định.” *Hãy để mụ nghĩ rằng mình đã thấy nhiều người trong số họ, bao gồm cả kẻ thù của mụ.* “Bà thật ngoại lai, nghĩa là lạ lẫm và mới mẻ.”"
+    },
+    {
+      "id": "c019_p0061",
+      "en": "“And our sexual prowess?”",
+      "vi": "“Còn khả năng tình dục của chúng ta thì sao?”"
+    },
+    {
+      "id": "c019_p0062",
+      "en": "“There’s an aura to that, naturally. Exciting and magnetic to some.”",
+      "vi": "“Đương nhiên là có một hào quang tỏa ra từ điều đó. Thật kích thích và đầy sức hút đối với một số người.”"
+    },
+    {
+      "id": "c019_p0063",
+      "en": "“But not to you.”",
+      "vi": "“Nhưng không phải với ngươi.”"
+    },
+    {
+      "id": "c019_p0064",
+      "en": "*Go for the chin!* It was a suggestion from the horde. *Why not?*",
+      "vi": "*Tấn công vào cái cằm!* Đó là một gợi ý từ đám đông trong tâm trí. *Tại sao không chứ?*"
+    },
+    {
+      "id": "c019_p0065",
+      "en": "“I’ve been studying your chin, Great Honored Matre.”",
+      "vi": "“Tôi đã quan sát cái cằm của bà, Đại Honored Matre.”"
+    },
+    {
+      "id": "c019_p0066",
+      "en": "“You have?” Surprised.",
+      "vi": "“Ngươi đã làm vậy ư?” Mụ ngạc nhiên."
+    },
+    {
+      "id": "c019_p0067",
+      "en": "“It’s obviously your childhood chin and you should be proud of that youthful remembrance.”",
+      "vi": "“Đó rõ ràng là cái cằm thời thơ ấu của bà và bà nên tự hào về ký ức trẻ trung đó.”"
+    },
+    {
+      "id": "c019_p0068",
+      "en": "*Not pleased at all but unable to show it. Hit the chin again.*",
+      "vi": "*Không hài lòng chút nào nhưng không thể biểu lộ ra ngoài. Tấn công vào cái cằm lần nữa.*"
+    },
+    {
+      "id": "c019_p0069",
+      "en": "“I’ll bet your lovers often kiss your chin,” Lucilla said.",
+      "vi": "“Tôi cá là những người tình của bà thường hôn lên cằm bà,” Lucilla nói."
+    },
+    {
+      "id": "c019_p0070",
+      "en": "Angry now and still unable to vent it. *Threaten me, will you! Warn me not to use Voice!*",
+      "vi": "Mụ ta giờ đã giận dữ nhưng vẫn không thể trút bỏ. *Đe dọa ta sao! Cảnh báo ta không được dùng Giọng Nói sao!*"
+    },
+    {
+      "id": "c019_p0071",
+      "en": "“Kiss chin,” the Futar said.",
+      "vi": "“Hôn cằm,” con Futar nói."
+    },
+    {
+      "id": "c019_p0072",
+      "en": "“I said later, darling. Now will you shut up!”",
+      "vi": "“Ta đã bảo là lát nữa mà, cưng. Giờ ngươi có im đi không!”"
+    },
+    {
+      "id": "c019_p0073",
+      "en": "*Taking it out on her poor pet.*",
+      "vi": "*Trút giận lên con thú cưng tội nghiệp của mụ.*"
+    },
+    {
+      "id": "c019_p0074",
+      "en": "“But you have questions you want to ask me,” Lucilla said. Sweetness itself. Another warning signal to the knowledgeable. *I’m one of those who pours sugar syrup over everything. “How nice! Such a pleasant time when we’re with you. Isn’t that beautiful! Weren’t you clever to get it so cheaply! Easily. Quickly.” Supply your own adverb.*",
+      "vi": "“Nhưng bà có những câu hỏi muốn hỏi tôi,” Lucilla nói. Ngọt ngào như mật. Một tín hiệu cảnh báo khác cho những ai am hiểu. *Mình là kiểu người thích rót siro đường lên mọi thứ. “Thật tuyệt! Khoảng thời gian thật dễ chịu khi chúng ta ở bên bà. Chẳng phải điều đó thật đẹp sao! Bà thật khôn ngoan khi đạt được nó với cái giá rẻ mạt! Dễ dàng. Nhanh chóng.” Hãy tự chọn trạng từ cho riêng mình.*"
+    },
+    {
+      "id": "c019_p0075",
+      "en": "Great Honored Matre was a moment composing herself. She sensed that she had been placed at a disadvantage but could not say how. She covered the moment with an enigmatic smile, then: “But I said I would release you.” She pressed something on the side of her chair and a section of the tubular cage swung aside, taking the shigawire netting with it. In the same instant, a low chair lifted from a panel in the floor directly in front of her and not a pace away.",
+      "vi": "Đại Honored Matre mất một lúc để trấn tĩnh lại. Mụ cảm thấy mình đã bị đặt vào thế bất lợi nhưng không thể nói rõ là thế nào. Mụ che đậy khoảnh khắc đó bằng một nụ cười bí hiểm, rồi nói: “Nhưng ta đã nói là ta sẽ thả ngươi.” Mụ nhấn vào một thứ gì đó bên cạnh ghế và một phần của cái lồng hình ống xoay sang một bên, kéo theo cả tấm lưới shigawire. Ngay khoảnh khắc đó, một chiếc ghế thấp trồi lên từ một tấm bảng trên sàn ngay trước mặt mụ, cách chưa đầy một bước chân."
+    },
+    {
+      "id": "c019_p0076",
+      "en": "Lucilla seated herself in the chair, knees almost touching her inquisitor. *Feet. Remember they kill with their feet.* She flexed her fingers, realizing then that she had been gripping her hands into fists. Damn the tensions!",
+      "vi": "Lucilla ngồi xuống ghế, đầu gối gần như chạm vào kẻ thẩm vấn mình. *Đôi chân. Hãy nhớ rằng chúng giết người bằng đôi chân.* Cô cử động các ngón tay, lúc đó mới nhận ra mình đã nắm chặt tay thành nắm đấm. Chết tiệt cái sự căng thẳng này!"
+    },
+    {
+      "id": "c019_p0077",
+      "en": "“You should have some food and drink,” Great Honored Matre said. She pushed something else on the side of her chair. A tray came up beside Lucilla—plate, spoon, a glass brimming with red liquid. *Showing off her toys.*",
+      "vi": "“Ngươi nên ăn uống chút gì đó,” Đại Honored Matre nói. Mụ nhấn vào một thứ khác bên cạnh ghế. Một khay thức ăn trồi lên bên cạnh Lucilla—đĩa, thìa, một ly đầy chất lỏng màu đỏ. *Đang khoe khoang mấy món đồ chơi của mụ đây.*"
+    },
+    {
+      "id": "c019_p0078",
+      "en": "Lucilla picked up the glass.",
+      "vi": "Lucilla cầm chiếc ly lên."
+    },
+    {
+      "id": "c019_p0079",
+      "en": "*Poison? Smell it first.*",
+      "vi": "*Thuốc độc ư? Phải ngửi trước đã.*"
+    },
+    {
+      "id": "c019_p0080",
+      "en": "She sampled the drink. Stimtea and melange! *I’m hungry.*",
+      "vi": "Cô nếm thử đồ uống. Trà kích thích và hương liệu! *Mình đang đói.*"
+    },
+    {
+      "id": "c019_p0081",
+      "en": "Lucilla returned an empty glass to the tray. The stim on her tongue smelled sharply of melange. *What is she doing? Wooing me?* Lucilla felt a flow of relief from the spice. The plate proved to hold beans in a piquant sauce. She ate it all after sampling the first bite for unwanted additives. Garlic in the sauce. She was hung up for the barest fraction of a second on Memory of this ingredient—adjunct to fine cooking, specific against werewolves, potent treatment for flatulence.",
+      "vi": "Lucilla đặt chiếc ly rỗng trở lại khay. Chất kích thích trên đầu lưỡi cô nồng mùi hương liệu. *Bà ta đang làm gì vậy? Đang muốn lấy lòng mình sao?* Lucilla cảm thấy một luồng thư thái lan tỏa từ hương liệu. Chiếc đĩa đựng những hạt đậu trong loại nước sốt đậm đà. Cô ăn hết sạch sau khi đã nếm thử miếng đầu tiên để kiểm tra các phụ gia không mong muốn. Tỏi trong nước sốt. Cô khựng lại trong một phần nghìn giây khi Ký ức về nguyên liệu này ùa về—một gia vị cho món ăn hảo hạng, một phương thuốc chống lại người sói, một liều thuốc mạnh trị chứng đầy hơi."
+    },
+    {
+      "id": "c019_p0082",
+      "en": "“You find our food pleasant?”",
+      "vi": "“Cô thấy thức ăn của chúng tôi hợp khẩu vị chứ?”"
+    },
+    {
+      "id": "c019_p0083",
+      "en": "Lucilla wiped her chin. “Very good. You are to be complimented on your chef.” *Never compliment the chef in a private establishment. Chefs can be replaced. Hostess is irreplaceable.* “A nice touch with garlic.”",
+      "vi": "Lucilla lau cằm. “Rất tuyệt. Bà nên gửi lời khen ngợi đến đầu bếp của mình.” *Đừng bao giờ khen đầu bếp ở một cơ sở tư nhân. Đầu bếp có thể thay thế. Nhưng nữ chủ nhân thì không.* “Một chút tỏi thật tinh tế.”"
+    },
+    {
+      "id": "c019_p0084",
+      "en": "“We’ve been studying some of the library salvaged from Lampadas.” Gloating: *See what you lost?* “So little of interest buried in all of that prattle.”",
+      "vi": "“Chúng tôi đã nghiên cứu một phần thư viện được cứu vớt từ Lampadas.” Bà ta đắc thắng: *Thấy những gì các người đã mất chưa?* “Chẳng có mấy điều thú vị được chôn vùi trong đống lảm nhảm đó cả.”"
+    },
+    {
+      "id": "c019_p0085",
+      "en": "*Does she want you to be her librarian?* Lucilla waited silently.",
+      "vi": "*Bà ta muốn mình trở thành thủ thư cho bà ta sao?* Lucilla im lặng chờ đợi."
+    },
+    {
+      "id": "c019_p0086",
+      "en": "“Some of my aides think there may be clues to your witches’ nest there or, at least, a way to eliminate you quickly. So many languages!”",
+      "vi": "“Một vài trợ lý của tôi nghĩ rằng có thể có những manh mối về cái tổ phù thủy của các người ở đó, hoặc ít nhất là một cách để loại bỏ các người nhanh chóng. Nhiều ngôn ngữ quá!”"
+    },
+    {
+      "id": "c019_p0087",
+      "en": "*Does she need a translator? Be blunt!*",
+      "vi": "*Bà ta cần một phiên dịch viên ư? Nói thẳng ra đi!*"
+    },
+    {
+      "id": "c019_p0088",
+      "en": "“What interests you?”",
+      "vi": "“Điều gì làm bà quan tâm?”"
+    },
+    {
+      "id": "c019_p0089",
+      "en": "“Very little. Who could possibly need accounts of the Butlerian Jihad?”",
+      "vi": "“Chẳng có gì nhiều. Ai lại có thể cần đến những ghi chép về Cuộc Thánh chiến Butlerian cơ chứ?”"
+    },
+    {
+      "id": "c019_p0090",
+      "en": "“They destroyed libraries, too.”",
+      "vi": "“Họ cũng đã phá hủy các thư viện mà.”"
+    },
+    {
+      "id": "c019_p0091",
+      "en": "“Don’t patronize me!”",
+      "vi": "“Đừng có lên giọng dạy đời ta!”"
+    },
+    {
+      "id": "c019_p0092",
+      "en": "*She’s sharper than we thought. Keep it blunt.*",
+      "vi": "*Bà ta sắc sảo hơn chúng ta tưởng. Cứ giữ thái độ thẳng thắn.*"
+    },
+    {
+      "id": "c019_p0093",
+      "en": "“I thought I was the object of patronage.”",
+      "vi": "“Tôi cứ ngỡ mình là đối tượng được bà bảo trợ.”"
+    },
+    {
+      "id": "c019_p0094",
+      "en": "“Listen to me, witch! You think you can be ruthless in defense of your nest but you do not understand what it is to be ruthless.”",
+      "vi": "“Nghe đây, mụ phù thủy! Ngươi nghĩ mình có thể tàn nhẫn để bảo vệ cái tổ của mình, nhưng ngươi chẳng hiểu thế nào là tàn nhẫn thực sự đâu.”"
+    },
+    {
+      "id": "c019_p0095",
+      "en": "“I don’t think you have yet told me how I can satisfy your curiosity.”",
+      "vi": "“Tôi không nghĩ bà đã nói cho tôi biết làm thế nào để tôi có thể thỏa mãn sự tò mò của bà.”"
+    },
+    {
+      "id": "c019_p0096",
+      "en": "“It’s your science we want, witch!” She pitched her voice lower. “Let us be reasonable. With your help we could achieve utopia.”",
+      "vi": "“Thứ chúng tôi muốn là khoa học của các người, mụ phù thủy!” Bà ta hạ thấp giọng. “Hãy thực tế đi. Với sự giúp đỡ của cô, chúng ta có thể đạt đến một xã hội không tưởng.”"
+    },
+    {
+      "id": "c019_p0097",
+      "en": "*And conquer all of your enemies and achieve orgasm every time.*",
+      "vi": "*Và chinh phục mọi kẻ thù của bà, rồi đạt được khoái cảm mỗi lần như vậy.*"
+    },
+    {
+      "id": "c019_p0098",
+      "en": "“You think science holds the keys to utopia?”",
+      "vi": "“Bà nghĩ khoa học nắm giữ chìa khóa đến xã hội không tưởng sao?”"
+    },
+    {
+      "id": "c019_p0099",
+      "en": "“And better organization for our affairs.”",
+      "vi": "“Và tổ chức công việc của chúng tôi tốt hơn nữa.”"
+    },
+    {
+      "id": "c019_p0100",
+      "en": "*Remember: Bureaucracy elevates conformity . . . make that elevates “fatal stupidity” to the status of religion.*",
+      "vi": "*Hãy nhớ lấy: Quan liêu đề cao sự tuân thủ . . . hay nói đúng hơn là nâng tầm “sự ngu ngốc chết người” lên thành tôn giáo.*"
+    },
+    {
+      "id": "c019_p0101",
+      "en": "“Paradox, Great Honored Matre. Science must be innovative. It brings change. That’s why science and bureaucracy fight a constant war.”",
+      "vi": "“Đó là nghịch lý, thưa Đại Thánh Mẫu. Khoa học phải mang tính đổi mới. Nó mang đến sự thay đổi. Đó là lý do tại sao khoa học và bộ máy quan liêu luôn trong một cuộc chiến không hồi kết.”"
+    },
+    {
+      "id": "c019_p0102",
+      "en": "*Does she know her roots?*",
+      "vi": "*Bà ta có biết nguồn gốc của mình không?*"
+    },
+    {
+      "id": "c019_p0103",
+      "en": "“But think of the power! Think of what you could control!” *She doesn’t know.*",
+      "vi": "“Nhưng hãy nghĩ đến quyền lực! Hãy nghĩ đến những gì bà có thể kiểm soát!” *Bà ta không hề hay biết.*"
+    },
+    {
+      "id": "c019_p0104",
+      "en": "Honored Matre assumptions about control fascinated Lucilla. You controlled your universe; you did not balance with it. You looked outward, never inward. You did not train yourself to sense your own subtle responses, you produced muscles (forces, powers) to overcome everything you defined as an obstacle. Were these women blind?",
+      "vi": "Những giả định của Đại Thánh Mẫu về sự kiểm soát khiến Lucilla thấy thật thú vị. Họ kiểm soát vũ trụ của mình; họ không bao giờ tìm cách hòa hợp với nó. Họ chỉ nhìn ra bên ngoài, không bao giờ nhìn vào nội tâm. Họ không rèn luyện bản thân để cảm nhận những phản ứng tinh tế của chính mình, mà chỉ tạo ra những cơ bắp (những thế lực, quyền năng) để đè bẹp tất cả những gì họ coi là chướng ngại vật. Phải chăng những người phụ nữ này đều mù quáng?"
+    },
+    {
+      "id": "c019_p0105",
+      "en": "When Lucilla did not speak, Honored Matre said: “We found much in the library about the Bene Tleilax.",
+      "vi": "Khi Lucilla im lặng, Đại Thánh Mẫu nói: “Chúng ta đã tìm thấy rất nhiều tư liệu trong thư viện về Bene Tleilax.”"
+    },
+    {
+      "id": "c019_p0106",
+      "en": "“You joined them for many projects, witch. Multiple projects: how to nullify a no-ship’s invisibility, how to penetrate the secrets of the living cell, your Missionaria Protectiva, and something called ‘the Language of God.’”",
+      "vi": "“Các người đã hợp tác với chúng trong nhiều dự án, mụ phù thủy. Nhiều dự án lắm: cách vô hiệu hóa khả năng tàng hình của một con tàu no-ship, cách thâm nhập vào những bí mật của tế bào sống, Missionaria Protectiva của các người, và một thứ gọi là ‘Ngôn ngữ của Chúa.’”"
+    },
+    {
+      "id": "c019_p0107",
+      "en": "Lucilla produced a tight smile. Did they fear there might be a real god out there somewhere? *Give her a little taste! Be candid.*",
+      "vi": "Lucilla nở một nụ cười gượng gạo. Phải chăng họ sợ rằng đâu đó ngoài kia thực sự có một vị thần? *Hãy cho bà ta nếm thử một chút! Hãy cứ thẳng thắn xem sao.*"
+    },
+    {
+      "id": "c019_p0108",
+      "en": "“We joined the Tleilaxu in nothing. Your people misinterpret what they found. You worry about being patronized? How do you think God would feel about it? We plant protective religions to help us. That is the Missionaria’s function. The Tleilaxu have only one religion.”",
+      "vi": "“Chúng tôi không hề hợp tác với Tleilaxu trong bất cứ việc gì. Người của bà đã hiểu sai những gì họ tìm thấy. Bà lo lắng về việc bị coi thường ư? Bà nghĩ Chúa sẽ cảm thấy thế nào về điều đó? Chúng tôi gieo rắc những tôn giáo bảo hộ để giúp đỡ chính mình. Đó là chức năng của Missionaria. Tleilaxu chỉ có duy nhất một tôn giáo mà thôi.”"
+    },
+    {
+      "id": "c019_p0109",
+      "en": "“You organize religions?”",
+      "vi": "“Các người tổ chức tôn giáo ư?”"
+    },
+    {
+      "id": "c019_p0110",
+      "en": "“Not quite. The organizational approach to religion is always apologetic. We do not apologize.”",
+      "vi": "“Không hẳn vậy. Cách tiếp cận tôn giáo theo kiểu tổ chức luôn mang tính biện hộ. Chúng tôi không bao giờ biện hộ.”"
+    },
+    {
+      "id": "c019_p0111",
+      "en": "“You are beginning to bore me. Why did we find so little about the God Emperor?” *Pouncing!*",
+      "vi": "“Ta bắt đầu thấy chán ngươi rồi đấy. Tại sao chúng ta lại tìm thấy quá ít thông tin về Hoàng đế Thần linh?” *Đang vồ lấy con mồi!*"
+    },
+    {
+      "id": "c019_p0112",
+      "en": "“Perhaps your people destroyed it.”",
+      "vi": "“Có lẽ người của bà đã phá hủy chúng rồi.”"
+    },
+    {
+      "id": "c019_p0113",
+      "en": "“Ahhh, then you do have an interest in him.”",
+      "vi": "“À, vậy ra ngươi cũng có hứng thú với ông ta.”"
+    },
+    {
+      "id": "c019_p0114",
+      "en": "*And so do you, Madame Spider!*",
+      "vi": "*Và bà cũng vậy, mụ nhện cái ạ!*"
+    },
+    {
+      "id": "c019_p0115",
+      "en": "“I would have presumed, Great Honored Matre, that Leto II and his Golden Path were subjects of study at many of your academic centers.”",
+      "vi": "“Tôi cứ ngỡ rằng, thưa Đại Thánh Mẫu, Leto II và Con đường Vàng của ông ta là những chủ đề được nghiên cứu tại nhiều trung tâm học thuật của bà.”"
+    },
+    {
+      "id": "c019_p0116",
+      "en": "*That was cruel!*",
+      "vi": "*Thật là tàn nhẫn!*"
+    },
+    {
+      "id": "c019_p0117",
+      "en": "“We have no academic centers!”",
+      "vi": "“Chúng ta không có các trung tâm học thuật!”"
+    },
+    {
+      "id": "c019_p0118",
+      "en": "“I find your interest in him surprising.”",
+      "vi": "“Tôi thấy sự quan tâm của bà đối với ông ta thật đáng ngạc nhiên.”"
+    },
+    {
+      "id": "c019_p0119",
+      "en": "“Casual interest, no more.”",
+      "vi": "“Chỉ là sự quan tâm tình cờ, không hơn không kém.”"
+    },
+    {
+      "id": "c019_p0120",
+      "en": "*And that Futar sprang from an oak tree struck by lightning!*",
+      "vi": "*Và con Futar đó hẳn là nhảy ra từ một cây sồi bị sét đánh trúng!*"
+    },
+    {
+      "id": "c019_p0121",
+      "en": "“We call his Golden Path ‘the paper chase.’ He blew it into the infinite winds and said: ‘See? There is where it goes.’ That’s the Scattering.”",
+      "vi": "“Chúng tôi gọi Con đường Vàng của ông ta là ‘cuộc săn đuổi giấy vụn’. Ông ta thổi nó vào những cơn gió vô tận và nói: ‘Thấy chưa? Nó đi về phía đó đấy.’ Đó chính là sự Phân tán.”"
+    },
+    {
+      "id": "c019_p0122",
+      "en": "“Some prefer to call it the Seeking.”",
+      "vi": "“Một số người thích gọi đó là sự Tìm kiếm hơn.”"
+    },
+    {
+      "id": "c019_p0123",
+      "en": "“Could he really predict our future? Is that what interests you?” *Bullseye!*",
+      "vi": "“Liệu ông ta có thực sự dự đoán được tương lai của chúng ta không? Đó có phải là điều khiến bà quan tâm?” *Trúng tim đen rồi!*"
+    },
+    {
+      "id": "c019_p0124",
+      "en": "Great Honored Matre coughed into her hand.",
+      "vi": "Đại Mẫu Honored Matre ho vào lòng bàn tay."
+    },
+    {
+      "id": "c019_p0125",
+      "en": "“We say Muad’Dib created a future. Leto II un-created it.”",
+      "vi": "“Chúng tôi nói rằng Muad’Dib đã tạo ra một tương lai. Leto II đã hủy bỏ nó.”"
+    },
+    {
+      "id": "c019_p0126",
+      "en": "“But if I could know . . .”",
+      "vi": "“Nhưng nếu tôi có thể biết được . . .”"
+    },
+    {
+      "id": "c019_p0127",
+      "en": "“Please! Great Honored Matre! People who demand that the oracle predict their lives really want to know where the treasure is hidden.”",
+      "vi": "“Làm ơn đi! Đại Mẫu Honored Matre! Những người đòi hỏi nhà tiên tri phải dự đoán cuộc đời mình thực chất chỉ muốn biết kho báu được giấu ở đâu mà thôi.”"
+    },
+    {
+      "id": "c019_p0128",
+      "en": "“But of course!”",
+      "vi": "“Nhưng tất nhiên là vậy rồi!”"
+    },
+    {
+      "id": "c019_p0129",
+      "en": "“Know your entire future and nothing will ever surprise you? Is that it?”",
+      "vi": "“Biết trước toàn bộ tương lai để không bao giờ phải ngạc nhiên nữa? Có phải ý bà là vậy không?”"
+    },
+    {
+      "id": "c019_p0130",
+      "en": "“In so many words.”",
+      "vi": "“Đại loại là thế.”"
+    },
+    {
+      "id": "c019_p0131",
+      "en": "“You don’t want the future, you want now extended forever.”",
+      "vi": "“Bà không muốn tương lai, bà chỉ muốn hiện tại được kéo dài mãi mãi.”"
+    },
+    {
+      "id": "c019_p0132",
+      "en": "“I could not have said it better.”",
+      "vi": "“Tôi không thể diễn đạt nó tốt hơn thế được.”"
+    },
+    {
+      "id": "c019_p0133",
+      "en": "“And you said I bored you!”",
+      "vi": "“Vậy mà bà lại nói tôi làm bà chán!”"
+    },
+    {
+      "id": "c019_p0134",
+      "en": "“What?”",
+      "vi": "“Cái gì?”"
+    },
+    {
+      "id": "c019_p0135",
+      "en": "*Orange in her eyes. Careful.*",
+      "vi": "*Mắt bà ta ánh lên sắc cam. Phải cẩn thận.*"
+    },
+    {
+      "id": "c019_p0136",
+      "en": "“Never another surprise? What could be more boring?”",
+      "vi": "“Không bao giờ còn sự ngạc nhiên nào nữa? Còn điều gì có thể nhàm chán hơn thế?”"
+    },
+    {
+      "id": "c019_p0137",
+      "en": "“Ahhhh . . . Oh! But that’s not what I mean.”",
+      "vi": "“À . . . Ồ! Nhưng ý tôi không phải như vậy.”"
+    },
+    {
+      "id": "c019_p0138",
+      "en": "“Then I’m afraid I do not understand what you want, Great Honored Matre.”",
+      "vi": "“Vậy thì tôi e rằng mình không hiểu bà muốn gì, Đại Mẫu Honored Matre.”"
+    },
+    {
+      "id": "c019_p0139",
+      "en": "“No matter. We’ll return to it tomorrow.",
+      "vi": "“Không sao cả. Chúng ta sẽ quay lại chuyện này vào ngày mai."
+    },
+    {
+      "id": "c019_p0140",
+      "en": "*Reprieve!*",
+      "vi": "*Được hoãn lại rồi!*"
+    },
+    {
+      "id": "c019_p0141",
+      "en": "Great Honored Matre stood. “Back into your cage.”",
+      "vi": "Đại Mẫu Honored Matre đứng dậy. “Trở lại lồng của ngươi đi.”"
+    },
+    {
+      "id": "c019_p0142",
+      "en": "“Eat?” The Futar sounded plaintive.",
+      "vi": "“Ăn?” Tiếng của con Futar nghe thật thảm thiết."
+    },
+    {
+      "id": "c019_p0143",
+      "en": "“I have some wonderful food for you downstairs, darling. Then I’ll rub your back.”",
+      "vi": "“Ta có chút thức ăn tuyệt vời cho ngươi ở dưới lầu đây, cưng à. Sau đó ta sẽ xoa lưng cho ngươi.”"
+    },
+    {
+      "id": "c019_p0144",
+      "en": "Lucilla entered her cage. Great Honored Matre threw a chair cushion in after her. “Use that against the shigawire. See how kind I can be?”",
+      "vi": "Lucilla bước vào lồng. Đại Mẫu Honored Matre ném một chiếc đệm ghế vào theo sau bà. “Dùng cái đó mà chống lại dây shigawire đi. Thấy ta tử tế đến mức nào chưa?”"
+    },
+    {
+      "id": "c019_p0145",
+      "en": "The cage door sealed with a click.",
+      "vi": "Cánh cửa lồng đóng sập lại với một tiếng tách."
+    },
+    {
+      "id": "c019_p0146",
+      "en": "The Futar in its cage slid back into the wall. The panel snapped closed over it.",
+      "vi": "Con Futar trong lồng trượt ngược vào trong tường. Tấm vách đóng sập lại che khuất nó."
+    },
+    {
+      "id": "c019_p0147",
+      "en": "“They get so restless when they’re hungry,” Great Honored Matre said. She opened the door to the room and turned to contemplate Lucilla for a moment. “You will not be disturbed here. I am refusing permission for anyone else to enter this room.”",
+      "vi": "“Chúng trở nên bồn chồn lắm khi đói bụng,” Đại Mẫu Honored Matre nói. Bà mở cửa phòng và quay lại nhìn Lucilla một lúc. “Ngươi sẽ không bị làm phiền ở đây đâu. Ta từ chối cho phép bất kỳ ai khác bước vào căn phòng này.”"
+    }
+  ]
+}

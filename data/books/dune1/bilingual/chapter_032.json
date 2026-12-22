@@ -1,0 +1,359 @@
+{
+  "chapter_id": "chapter_032",
+  "source_file": "xhtml/chapter023.xhtml",
+  "title_en": "Chapter 23",
+  "title_vi": "Chương 23",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c032_p0001",
+      "en": "When my father, the Padishah Emperor, heard of Duke Leto’s death and the manner of it, he went into such a rage as we had never before seen. He blamed my mother and the compact forced on him to place a Bene Gesserit on the throne. He blamed the Guild and the evil old Baron. He blamed everyone in sight, not excepting even me, for he said I was a witch like all the others. And when I sought to comfort him, saying it was done according to an older law of self-preservation to which even the most ancient rulers gave allegiance, he sneered at me and asked if I thought him a weakling. I saw then that he had been aroused to this passion not by concern over the dead Duke but by what that death implied for all royalty. As I look back on it, I think there may have been some prescience in my father, too, for it is certain that his line and Muad’Dib’s shared common ancestry.",
+      "vi": "Khi cha ta, Hoàng đế Padishah, nghe tin về cái chết của Công tước Leto cùng cách thức ngài ấy ra đi, ngài đã nổi giận lôi đình đến mức chưa từng thấy bao giờ. Ngàiổ trách mẫu thân ta và bản hiệp ước buộc ngài phải đưa một nữ tu Bene Gesserit lên ngai vàng. Ngài trách Hiệp hội và tên Nam tước già độc ác. Ngài trách tất cả những ai ở trước mặt, không ngoại trừ cả ta, vì ngài bảo ta cũng là một ả phù thủy giống như tất cả bọn họ. Và khi ta tìm cách an ủi ngài, nói rằng điều đó được thực hiện theo một đạo luật sinh tồn cổ xưa hơn mà ngay cả những vị quân vương cổ đại nhất cũng phải tuân theo, ngài đã nhếch mép chế nhạo ta và hỏi liệu ta có coi ngài là kẻ yếu đuối hay không. Lúc đó ta nhận ra rằng ngài bị kích động bởi cơn thịnh nộ này không phải vì thương tiếc vị Công tước đã khuất, mà vì những hệ lụy từ cái chết đó đối với tất cả tầng lớp hoàng tộc. Khi nhìn lại, ta nghĩ rằng cha ta có lẽ cũng có đôi chút khả năng tiên tri, bởi chắc chắn rằng dòng dõi của ngài và dòng dõi của Muad’Dib có chung một cội nguồn tổ tiên."
+    },
+    {
+      "id": "c032_p0002",
+      "en": "—FROM “IN MY FATHER’S HOUSE”\nBY THE PRINCESS IRULAN",
+      "vi": "—TRÍCH TỪ “TRONG NGÔI NHÀ CỦA CHA TA”\nBỞI CÔNG CHÚA IRULAN"
+    },
+    {
+      "id": "c032_p0003",
+      "en": "“Now Harkonnen shall kill Harkonnen,” Paul whispered.",
+      "vi": "“Giờ thì Harkonnen sẽ phải giết Harkonnen,” Paul thì thầm."
+    },
+    {
+      "id": "c032_p0004",
+      "en": "He had awakened shortly before nightfall, sitting up in the sealed and darkened stilltent. As he spoke, he heard the vague stirrings of his mother where she slept against the tent’s opposite wall.",
+      "vi": "Cậu đã tỉnh giấc ngay trước khi trời tối, ngồi dậy trong căn lều lọc nước (stillsuit) được đóng kín và tối thui. Khi cất lời, cậu nghe thấy những tiếng động mờ ảo của mẫu thân khi bà nằm ngủ sát bức tường đối diện của túp lều."
+    },
+    {
+      "id": "c032_p0005",
+      "en": "Paul glanced at the proximity detector on the floor, studying the dials illuminated in the blackness by phosphor tubes.",
+      "vi": "Paul liếc nhìn thiết bị dò tìm khoảng cách trên sàn, chăm chú quan sát các mặt đồng hồ được soi sáng trong bóng tối bởi các ống lân quang."
+    },
+    {
+      "id": "c032_p0006",
+      "en": "“It should be night soon,” his mother said. “Why don’t you lift the tent shades?”",
+      "vi": "“Chắc sắp đêm rồi,” mẫu thân cậu nói. “Sao con không mở mấy tấm che lều lên?”"
+    },
+    {
+      "id": "c032_p0007",
+      "en": "Paul realized then that her breathing had been different for some time, that she had lain silent in the darkness until certain he was awake.",
+      "vi": "Lúc đó Paul mới nhận ra nhịp thở của bà đã khác đi từ một lúc trước, rằng bà đã nằm lặng thầm trong bóng tối cho đến khi chắc chắn cậu đã tỉnh."
+    },
+    {
+      "id": "c032_p0008",
+      "en": "“Lifting the shades wouldn’t help,” he said. “There’s been a storm. The tent’s covered by sand. I’ll dig us out soon.”",
+      "vi": "“Mở mấy tấm che cũng chẳng ích gì đâu,” cậu nói. “Có bão rồi. Lều bị cát phủ kín cả. Chút nữa con sẽ đào chúng ta ra.”"
+    },
+    {
+      "id": "c032_p0009",
+      "en": "“No sign of Duncan yet?”",
+      "vi": "“Vẫn chưa thấy tăm tích gì của Duncan sao?”"
+    },
+    {
+      "id": "c032_p0010",
+      "en": "“None.”",
+      "vi": "“Không ạ.”"
+    },
+    {
+      "id": "c032_p0011",
+      "en": "Paul rubbed absently at the ducal signet on his thumb, and a sudden rage against the very substance of this planet which had helped kill his father set him trembling.",
+      "vi": "Paul vô thức chà xát chiếc nhẫn ấn triện công tước trên ngón cái, và một cơn giận dữ đột ngột sục sôi nhắm vào chính bản chất của hành tinh này — thứ đã góp phần giết chết cha cậu — khiến cậu run lên."
+    },
+    {
+      "id": "c032_p0012",
+      "en": "“I heard the storm begin,” Jessica said.",
+      "vi": "“Mẹ đã nghe thấy bão nổi lên,” Jessica nói."
+    },
+    {
+      "id": "c032_p0013",
+      "en": "The undemanding emptiness of her words helped restore some of his calm. His mind focused on the storm as he had seen it begin through the transparent end of their stilltent—cold dribbles of sand crossing the basin, then runnels and tails furrowing the sky. He had looked up to a rock spire, seen it change shape under the blast, becoming a low, cheddar-colored wedge. Sand funneled into their basin had shadowed the sky with dull curry, then blotted out all light as the tent was covered.",
+      "vi": "Sự trống trải, không đòi hỏi gì từ lời nói của bà đã giúp cậu lấy lại phần nào sự bình tĩnh. Tâm trí cậu tập trung vào cơn bão như lúc cậu nhìn thấy nó bắt đầu qua phần đầu trong suốt của căn lều lọc nước — những dòng cát lạnh lẽo quét qua lòng chảo, rồi những rãnh cát và dải cát cày xới bầu trời. Cậu từng ngước lên một ngọn tháp đá, thấy nó thay đổi hình dạng dưới sức gió mạnh, biến thành một khối hình nêm thấp màu phô mai cheddar. Cát cuồn cuộn đổ vào lòng chảo của họ, nhuộm bầu trời bằng màu bột cà ri xỉn đục, rồi dập tắt mọi ánh sáng khi túp lều bị vùi lấp."
+    },
+    {
+      "id": "c032_p0014",
+      "en": "Tent bows had creaked once as they accepted the pressure, then—silence broken only by the dim bellows wheezing of their sand snorkel pumping air from the surface.",
+      "vi": "Những thanh sườn lều đã kêu cót két một lần khi chúng hứng chịu áp lực, rồi — sự tĩnh lặng chỉ bị phá vỡ bởi tiếng thở khò khè mờ ảo của chiếc ống thở lấy không khí từ mặt đất."
+    },
+    {
+      "id": "c032_p0015",
+      "en": "“Try the receiver again,” Jessica said.",
+      "vi": "“Thử dùng máy thu tín hiệu lần nữa xem,” Jessica nói."
+    },
+    {
+      "id": "c032_p0016",
+      "en": "“No use,” he said.",
+      "vi": "“Vô ích thôi mẹ,” cậu nói."
+    },
+    {
+      "id": "c032_p0017",
+      "en": "He found his stillsuit’s watertube in its clip at his neck, drew a warm swallow into his mouth, and he thought that here he truly began an Arrakeen existence—living on reclaimed moisture from his own breath and body. It was flat and tasteless water, but it soothed his throat.",
+      "vi": "Cậu tìm thấy ống nước của bộ đồ lọc nước ở chiếc kẹp bên cổ, hút một ngụm nước ấm vào miệng, và cậu nghĩ rằng từ đây cậu thực sự bắt đầu một sự tồn tại trên Arrakis — sống bằng hơi ẩm được tái chế từ chính hơi thở và cơ thể mình. Đó là thứ nước nhạt nhẽo và vô vị, nhưng nó làm dịu cổ họng cậu."
+    },
+    {
+      "id": "c032_p0018",
+      "en": "Jessica heard Paul drinking, felt the slickness of her own stillsuit clinging to her body, but she refused to accept her thirst. To accept it would require awakening fully into the terrible necessities of Arrakis where they must guard even fractional traces of moisture, hoarding the few drops in the tent’s catchpockets, begrudging a breath wasted on the open air.",
+      "vi": "Jessica nghe thấy tiếng Paul đang uống nước, cảm nhận được lớp vải ẩm ướt của bộ đồ lọc nước đang bám chặt vào cơ thể mình, nhưng bà từ chối chấp nhận cơn khát. Chấp nhận nó nghĩa là phải tỉnh táo hoàn toàn trước những nhu cầu khắc nghiệt đến rợn ngợp của Arrakis, nơi họ phải gìn giữ ngay cả những vết tích độ ẩm nhỏ nhất, gom góp từng giọt trong các túi chứa của lều, tiếc nuối cả một hơi thở lãng phí vào không khí ngoài trời."
+    },
+    {
+      "id": "c032_p0019",
+      "en": "So much easier to drift back down into sleep.",
+      "vi": "Lại chìm sâu vào giấc ngủ thật dễ chịu làm sao."
+    },
+    {
+      "id": "c032_p0020",
+      "en": "But there had been a dream in this day’s sleep, and she shivered at memory of it. She had held dreaming hands beneath sandflow where a name had been written: *Duke Leto Atreides.* The name had blurred with the sand and she had moved to restore it, but the first letter filled before the last was begun.",
+      "vi": "Nhưng đã có một giấc mơ trong giấc ngủ ban ngày này, và bà rùng mình khi nhớ lại nó. Bà đã đưa đôi tay mơ màng của mình xuống dòng cát chảy, nơi một cái tên đã được viết lên: *Công tước Leto Atreides.* Cái tên đã mờ đi theo dòng cát và bà di chuyển để khôi phục lại nó, nhưng chữ cái đầu tiên đã bị lấp đầy trước khi chữ cái cuối cùng kịp được viết ra."
+    },
+    {
+      "id": "c032_p0021",
+      "en": "The sand would not stop.",
+      "vi": "Dòng cát cứ thế tuôn chảy không ngừng."
+    },
+    {
+      "id": "c032_p0022",
+      "en": "Her dream became wailing: louder and louder. That ridiculous wailing—part of her mind had realized the sound was her own voice as a tiny child, little more than a baby. A woman not quite visible to memory was going away.",
+      "vi": "Giấc mơ của bà hóa thành tiếng khóc than: ngày một lớn dần. Tiếng khóc than lố bịch ấy—một phần trong tâm trí bà nhận ra rằng âm thanh đó chính là giọng nói của chính bà khi còn là một đứa trẻ, chẳng hơn gì một đứa sơ mi. Một người phụ nữ không rõ mặt trong ký ức đang dần bước đi."
+    },
+    {
+      "id": "c032_p0023",
+      "en": "*My unknown mother,* Jessica thought. *The Bene Gesserit who bore me and gave me to the Sisters because that’s what she was commanded to do. Was she glad to rid herself of a Harkonnen child?*",
+      "vi": "*Hơi ấm vô danh của mẹ tôi,* Jessica thầm nghĩ. *Người phụ nữ Bene Gesserit đã sinh ra tôi và giao tôi cho các Sơ bởi vì đó là mệnh lệnh bà phải tuân theo. Liệu bà có thấy nhẹ nhõm khi rứt bỏ được một đứa con mang dòng máu Harkonnen?*"
+    },
+    {
+      "id": "c032_p0024",
+      "en": "“The place to hit them is in the spice,” Paul said.",
+      "vi": "“Nơi có thể giáng đòn chí mạng vào bọn chúng chính là nguồn hương liệu,” Paul nói."
+    },
+    {
+      "id": "c032_p0025",
+      "en": "*How can he think of attack at a time like this?* she asked herself.",
+      "vi": "*Sao nó có thể nghĩ đến chuyện tấn công vào lúc thế này cơ chứ?* bà tự hỏi."
+    },
+    {
+      "id": "c032_p0026",
+      "en": "“An entire planet full of spice,” she said. “How can you hit them there?”",
+      "vi": "“Cả một hành tinh ngập tràn hương liệu,” bà nói. “Làm sao con có thể đánh vào đó?”"
+    },
+    {
+      "id": "c032_p0027",
+      "en": "She heard him stirring, the sound of their pack being dragged across the tent floor.",
+      "vi": "Bà nghe thấy tiếng động lục đục của nó, tiếng chiếc ba lô bị kéo lê trên nền lều."
+    },
+    {
+      "id": "c032_p0028",
+      "en": "“It was sea power and air power on Caladan,” he said. “Here, it’s *desert power.* The Fremen are the key.”",
+      "vi": "“Đó là sức mạnh hải quân và không quân trên Caladan,” nó nói. “Còn ở đây, đó là *sức mạnh sa mạc*. Người Fremen chính là chìa khóa.”"
+    },
+    {
+      "id": "c032_p0029",
+      "en": "His voice came from the vicinity of the tent’s sphincter. Her Bene Gesserit training sensed in his tone an unresolved bitterness toward her.",
+      "vi": "Giọng nói của nó cất lên từ phía cửa lều. Khóa huấn luyện Bene Gesserit giúp bà cảm nhận được nỗi cay đắng chưa nguôi ngoai trong giọng điệu của nó hướng về bà."
+    },
+    {
+      "id": "c032_p0030",
+      "en": "*All his life he has been trained to hate Harkonnens,* she thought. *Now, he finds he is Harkonnen…because of me. How little he knows me! I was my Duke’s only woman. I accepted his life and his values even to defying my Bene Gesserit orders.*",
+      "vi": "*Cả đời nó đã được rèn luyện để căm thù nhà Harkonnen,* bà nghĩ. *Giờ đây, nó nhận ra mình mang dòng máu Harkonnen... chính vì tôi. Nó hiểu tôi ít biết bao! Tôi là người phụ nữ duy nhất của Công tước. Tôi đã chấp nhận cuộc đời ngài và những giá trị của ngài, thậm chí đến mức chống lại cả mệnh lệnh của hội Bene Gesserit.*"
+    },
+    {
+      "id": "c032_p0031",
+      "en": "The tent’s glowtab came alight under Paul’s hand, filled the domed area with green radiance. Paul crouched at the sphincter, his stillsuit hood adjusted for the open desert—forehead capped, mouth filter in place, nose plugs adjusted. Only his dark eyes were visible: a narrow band of face that turned once toward her and away.",
+      "vi": "Cầu sáng trong lều bỗng bừng sáng dưới bàn tay Paul, bao trùm không gian hình vòm bằng một thứ ánh sáng xanh lục. Paul ngồi xổm bên cửa lều, chiếc mũ trùm của bộ đồ lọc nước đã được chỉnh lại để ra sa mạc mở — trán che kín, bộ lọc miệng vào đúng vị trí, nút bịt mũi đã được điều chỉnh. Chỉ có đôi mắt sẫm màu của nó là còn lộ ra: một khoảng khuôn mặt hẹp quay phắt về phía bà rồi lại quay đi."
+    },
+    {
+      "id": "c032_p0032",
+      "en": "“Secure yourself for the open,” he said, and his voice was blurred behind the filter.",
+      "vi": "“Hãy chuẩn bị sẵn sàng để ra ngoài,” nó nói, và giọng nói của nó bị bóp méo đằng sau lớp màng lọc."
+    },
+    {
+      "id": "c032_p0033",
+      "en": "Jessica pulled the filter across her mouth, began adjusting her hood as she watched Paul break the tent seal.",
+      "vi": "Jessica kéo bộ lọc che kín miệng, bắt đầu chỉnh lại mũ trùm khi nhìn Paul tháo chốt niêm phong lều."
+    },
+    {
+      "id": "c032_p0034",
+      "en": "Sand rasped as he opened the sphincter and a burred fizzle of grains ran into the tent before he could immobilize it with a static compaction tool. A hole grew in the sandwall as the tool realigned the grains. He slipped out and her ears followed his progress to the surface.",
+      "vi": "Cát kêu sột soạt khi nó mở cửa lều và một dòng hạt cát xì rào tràn vào trong lều trước khi nó kịp cố định lại bằng một dụng cụ nén tĩnh điện. Một lỗ hổng lớn dần trên vách cát khi dụng cụ ấy sắp xếp lại các hạt cát. Nó trượt ra ngoài và đôi tai bà dõi theo từng bước di chuyển của nó lên bề mặt."
+    },
+    {
+      "id": "c032_p0035",
+      "en": "*What will we find out there?* she wondered. *Harkonnen troops and the Sardaukar, those are dangers we can expect. But what of the dangers we don’t know?*",
+      "vi": "*Chúng ta sẽ đối mặt với điều gì ngoài đó đây?* bà tự hỏi. *Quân Harkonnen và quân đội Sardaukar, đó là những mối nguy hiểm chúng ta có thể lường trước. Nhưng còn những hiểm họa mà ta không hề hay biết thì sao?*"
+    },
+    {
+      "id": "c032_p0036",
+      "en": "She thought of the compaction tool and the other strange instruments in the pack. Each of these tools suddenly stood in her mind as a sign of mysterious dangers.",
+      "vi": "Bà nghĩ đến dụng cụ nén cát và những món công cụ kỳ lạ khác trong ba lô. Bỗng chốc, mỗi món dụng cụ ấy hiện lên trong tâm trí bà như một điềm báo về những hiểm nguy ẩn giấu."
+    },
+    {
+      "id": "c032_p0037",
+      "en": "She felt then a hot breeze from surface sand touch her cheeks where they were exposed above the filter.",
+      "vi": "Lúc đó, bà cảm nhận được một luồng gió nóng từ lớp cát bề mặt chạm vào đôi gò má để lộ ra phía trên lớp màng lọc."
+    },
+    {
+      "id": "c032_p0038",
+      "en": "“Pass up the pack.” It was Paul’s voice, low and guarded.",
+      "vi": "“Đẩy ba lô lên đi.” Giọng Paul cất lên, trầm đục và đầy cảnh giác."
+    },
+    {
+      "id": "c032_p0039",
+      "en": "She moved to obey, heard the water literjons gurgle as she shoved the pack across the floor. She peered upward, saw Paul framed against stars.",
+      "vi": "Bà chuyển động để làm theo, nghe thấy tiếng nước trong bình chứa kêu òng ọc khi đẩy chiếc ba lô trượt qua sàn. Bà ngước nhìn lên, thấy bóng Paul in hình giữa bầu trời đầy sao."
+    },
+    {
+      "id": "c032_p0040",
+      "en": "“Here,” he said and reached down, pulled the pack to the surface.",
+      "vi": "“Lên đây,” nó nói rồi cúi người xuống, kéo chiếc ba lô lên bề mặt."
+    },
+    {
+      "id": "c032_p0041",
+      "en": "Now she saw only the circle of stars. They were like the luminous tips of weapons aimed down at her. A shower of meteors crossed her patch of night. The meteors seemed to her like a warning, like tiger stripes, like luminous grave slats clabbering her blood. And she felt the chill of the price on their heads.",
+      "vi": "Giờ đây bà chỉ nhìn thấy vòng tròn sao trời. Chúng giống như những mũi giáo sáng chói đang chĩa thẳng vào bà. Một trận mưa sao băng lướt qua khoảng trời của bà. Những vệt sao băng ấy gợi cho bà cảm giác như một lời cảnh báo, như những vệt sọc hổ, như những tấm ván quan tài lấp lánh đang đóng sập vào huyết quản. Và bà cảm nhận được cái lạnh thấu xương của cái giá phải trả cho mạng sống của hai mẹ con."
+    },
+    {
+      "id": "c032_p0042",
+      "en": "“Hurry up,” Paul said. “I want to collapse the tent.”",
+      "vi": "“Mau lên,” Paul nói. “Con muốn thu gọn lều lại.”"
+    },
+    {
+      "id": "c032_p0043",
+      "en": "A shower of sand from the surface brushed her left hand. *How much sand will the hand hold?* she asked herself.",
+      "vi": "Một nhúm cát từ miệng hố sạt xuống chạm vào tay trái bà. *Bàn tay này sẽ giữ được bao nhiêu cát?* bà tự hỏi."
+    },
+    {
+      "id": "c032_p0044",
+      "en": "“Shall I help you?” Paul asked.",
+      "vi": "“Mẹ có cần con giúp không?” Paul hỏi."
+    },
+    {
+      "id": "c032_p0045",
+      "en": "“No.”",
+      "vi": "“Không.”"
+    },
+    {
+      "id": "c032_p0046",
+      "en": "She swallowed in a dry throat, slipped into the hole, felt static-packed sand rasp under her hands. Paul reached down, took her arm. She stood beside him on a smooth patch of starlit desert, stared around. Sand almost brimmed their basin, leaving only a dim lip of surrounding rock. She probed the farther darkness with her trained senses.",
+      "vi": "Bà nuốt khan qua cổ họng khô khốc, trượt xuống lỗ hổng, cảm thấy lớp cát tĩnh điện lạo xạo dưới đôi tay. Paul với xuống, nắm lấy tay bà. Bà đứng cạnh nó trên một khoảng sa mạc phẳng lặng ngập ánh sao, đưa mắt nhìn quanh. Cát gần như tràn ngập trũng đất của họ, chỉ chừa lại một vành đá mờ ảo bao quanh. Bà dùng các giác quan được huấn luyện kỹ càng để thăm dò bóng tối xa xăm."
+    },
+    {
+      "id": "c032_p0047",
+      "en": "Noise of small animals.",
+      "vi": "Âm thanh của những loài động vật nhỏ."
+    },
+    {
+      "id": "c032_p0048",
+      "en": "Birds.",
+      "vi": "Tiếng chim."
+    },
+    {
+      "id": "c032_p0049",
+      "en": "A fall of dislodged sand and faint creature sounds within it.",
+      "vi": "Tiếng cát sạt lở kèm theo những âm thanh mờ ảo của sinh vật bên trong."
+    },
+    {
+      "id": "c032_p0050",
+      "en": "Paul collapsing their tent, recovering it up the hole.",
+      "vi": "Paul đang thu dẹp chiếc lều của họ, kéo nó lên qua miệng hố."
+    },
+    {
+      "id": "c032_p0051",
+      "en": "Starlight displaced just enough of the night to charge each shadow with menace. She looked at patches of blackness.",
+      "vi": "Ánh sao chỉ xua đi vừa đủ màn đêm để biến mỗi cái bóng thành một mối đe dọa. Bà nhìn vào những khoảng không đen kịt."
+    },
+    {
+      "id": "c032_p0052",
+      "en": "*Black is a blind remembering,* she thought. *You listen for pack sounds, for the cries of those who hunted your ancestors in a past so ancient only your most primitive cells remember. The ears see. The nostrils see.*",
+      "vi": "*Bóng tối là một sự hồi tưởng mù lòa,* bà nghĩ. *Ngươi lắng nghe tiếng động của bầy đàn, tiếng kêu của những kẻ từng săn đuổi tổ tiên ngươi trong một quá khứ xa xôi đến mức chỉ những tế bào nguyên thủy nhất mới nhớ được. Đôi tai biết nhìn. Cả khứu giác cũng biết nhìn.*"
+    },
+    {
+      "id": "c032_p0053",
+      "en": "Presently, Paul stood beside her, said: “Duncan told me that if he was captured, he could hold out…this long. We must leave here now.” He shouldered the pack, crossed to the shallow lip of the basin, climbed to a ledge that looked down on open desert.",
+      "vi": "Chẳng mấy chốc, Paul đứng bên cạnh bà, cất lời: “Duncan từng nói với con rằng nếu bị bắt, anh ấy có thể chịu đựng được... chừng này thời gian. Chúng ta phải rời khỏi đây ngay bây giờ.” Nó xốc chiếc ba lô lên vai, bước đến vành trũng nông của lòng chảo, trèo lên một gờ đá nhìn xuống vùng sa mạc hoang vu."
+    },
+    {
+      "id": "c032_p0054",
+      "en": "Jessica followed automatically, noting how she now lived in her son’s orbit.",
+      "vi": "Jessica lặng lẽ bước theo, nhận ra rằng giờ đây bà đang sống trong quỹ đạo của con trai mình."
+    },
+    {
+      "id": "c032_p0055",
+      "en": "*For now is my grief heavier than the sands of the seas,* she thought. *This world has emptied me of all but the oldest purpose: tomorrow’s life. I live now for my young Duke and the daughter yet to be.*",
+      "vi": "*Giờ đây nỗi đau của ta còn nặng nề hơn cả cát biển,* bà nghĩ. *Thế giới này đã tước đoạt khỏi ta tất cả, chỉ để lại mục đích lâu đời nhất: sự sống của ngày mai. Giờ đây ta sống vì vị Công tước trẻ tuổi của ta và đứa con gái chưa chào đời.*"
+    },
+    {
+      "id": "c032_p0056",
+      "en": "She felt the sand drag her feet as she climbed to Paul’s side.",
+      "vi": "Bà cảm thấy lớp cát níu chặt lấy đôi chân khi trèo lên bên cạnh Paul."
+    },
+    {
+      "id": "c032_p0057",
+      "en": "He looked north across a line of rocks, studying a distant escarpment.",
+      "vi": "Nó hướng mắt về phía bắc qua một dãy đá, đăm đăm quan sát vách đá ở đằng xa."
+    },
+    {
+      "id": "c032_p0058",
+      "en": "The faraway rock profile was like an ancient battleship of the seas outlined by stars. The long swish of it lifted on an invisible wave with syllables of boomerang antennae, funnels arcing back, a pi-shaped upthrusting at the stern.",
+      "vi": "Dáng hình khối đá xa xăm trông giống như một chiến hạm cổ đại của đại dương được khắc họa bởi các vì sao. Đường cong uyển chuyển của nó vươn lên trên con sóng vô hình với những vần điệu của các cột ăng-ten boomerang, những ống khói cong vút về phía sau, và phần đuôi tàu vươn cao hình chữ pi."
+    },
+    {
+      "id": "c032_p0059",
+      "en": "An orange glare burst above the silhouette and a line of brilliant purple cut downward toward the glare.",
+      "vi": "Một tia sáng màu cam bùng lên phía trên bóng hình ấy và một vạch sáng màu tím rực rỡ phóng thẳng xuống hướng ánh chớp."
+    },
+    {
+      "id": "c032_p0060",
+      "en": "Another line of purple!",
+      "vi": "Lại một vạch tím nữa!"
+    },
+    {
+      "id": "c032_p0061",
+      "en": "And another upthrusting orange glare!",
+      "vi": "Và lại một tia chớp màu cam vọt lên!"
+    },
+    {
+      "id": "c032_p0062",
+      "en": "It was like an ancient naval battle, remembered shellfire, and the sight held them staring.",
+      "vi": "Cảnh tượng ấy giống như một trận hải chiến cổ xưa, một ký ức về đạn pháo, khiến họ đứng sững sờ ngắm nhìn."
+    },
+    {
+      "id": "c032_p0063",
+      "en": "“Pillars of fire,” Paul whispered.",
+      "vi": "“Những cột lửa,” Paul thì thầm."
+    },
+    {
+      "id": "c032_p0064",
+      "en": "A ring of red eyes lifted over the distant rock. Lines of purple laced the sky.",
+      "vi": "Một vòng tròn những con mắt đỏ rực nhô lên trên mỏm đá xa xa. Những vạch sáng tím đan xen bầu trời."
+    },
+    {
+      "id": "c032_p0065",
+      "en": "“Jetflares and lasguns,” Jessica said.",
+      "vi": "“Động cơ phản lực và súng laser,” Lady Jessica nói."
+    },
+    {
+      "id": "c032_p0066",
+      "en": "The dust-reddened first moon of Arrakis lifted above the horizon to their left and they saw a storm trail there—a ribbon of movement over the desert.",
+      "vi": "Vầng trăng đầu tiên của Arrakis, bị nhuộm đỏ bởi bụi bặm, nhô lên trên đường chân trời bên trái họ và họ nhìn thấy vệt bão ở đó—một dải chuyển động vắt ngang sa mạc."
+    },
+    {
+      "id": "c032_p0067",
+      "en": "“It must be Harkonnen ’thopters hunting us,” Paul said. “The way they’re cutting up the desert…it’s as though they were making certain they stamped out whatever’s there…the way you’d stamp out a nest of insects.”",
+      "vi": "“Chắc chắn đó là phi cơ chuồn chuồn của nhà Harkonnen đang săn lùng chúng ta,” Paul nói. “Cách chúng cày xới sa mạc… cứ như thể chúng đang cố chắc chắn rằng sẽ tiêu diệt sạch bất cứ thứ gì ở đó… giống như cách người ta giẫm nát một ổ côn trùng vậy.”"
+    },
+    {
+      "id": "c032_p0068",
+      "en": "“Or a nest of Atreides,” Jessica said.",
+      "vi": "“Hoặc một ổ của nhà Atreides,” Lady Jessica nói."
+    },
+    {
+      "id": "c032_p0069",
+      "en": "“We must seek cover,” Paul said. “We’ll head south and keep to the rocks. If they caught us in the open….” He turned, adjusting the pack to his shoulders. “They’re killing anything that moves.”",
+      "vi": "“Chúng ta phải tìm chỗ trú ẩn,” Paul nói. “Chúng ta sẽ đi về phía nam và bám sát các mỏm đá. Nếu chúng tóm được chúng ta ngoài khoảng đất trống…” Cậu quay người lại, xốc lại ba lô trên vai. “Chúng đang giết bất cứ thứ gì di chuyển.”"
+    },
+    {
+      "id": "c032_p0070",
+      "en": "He took one step along the ledge and, in that instant, heard the low hiss of gliding aircraft, saw the dark shapes of ornithopters above them.",
+      "vi": "Cậu vừa bước một bước dọc theo gờ đá thì ngay khoảnh khắc đó, nghe thấy tiếng rít trầm đục của phi cơ đang lướt tới, và nhìn thấy những bóng đen của phi cơ chuồn chuồn ngay bên trên họ."
+    }
+  ]
+}

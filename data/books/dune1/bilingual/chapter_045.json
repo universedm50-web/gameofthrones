@@ -1,0 +1,734 @@
+{
+  "chapter_id": "chapter_045",
+  "source_file": "xhtml/chapter036.xhtml",
+  "title_en": "Chapter 36",
+  "title_vi": "Chương 36",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c045_p0001",
+      "en": "Muad’Dib tells us in “A Time of Reflection” that his first collisions with Arrakeen necessities were the true beginnings of his education. He learned then how to pole the sand for its weather, learned the language of the wind’s needles stinging his skin, learned how the nose can buzz with sand-itch and how to gather his body’s precious moisture around him to guard it and preserve it. As his eyes assumed the blue of the Ibad, he learned the Chakobsa way.",
+      "vi": "Muad’Dib kể với chúng ta trong “Thời khắc Suy ngẫm” rằng những va chạm đầu tiên của ngài với những khắc nghiệt trên Arrakis chính là khởi đầu thực sự cho quá trình tôi luyện của ngài. Khi ấy, ngài đã học cách đọc hướng gió trên cát để đoán thời tiết, học ngôn ngữ của những mũi kim gió đâm vào da thịt, học cách cảm nhận sự ngứa ngáy của cát trong mũi và cách giữ gìn hơi ẩm quý giá của cơ thể để bảo vệ và duy trì nó. Khi đôi mắt ngài chuyển sang sắc xanh của Ibad, ngài đã học được cả cách thức của người Chakobsa."
+    },
+    {
+      "id": "c045_p0002",
+      "en": "—STILGAR’S PREFACE TO “MUAD’DIB, THE MAN”\nBY THE PRINCESS IRULAN",
+      "vi": "—LỜI TỰA CỦA STILGAR CHO TÁC PHẨM “MUAD’DIB, NGƯỜI ĐÀN ÔNG ẤY” CỦA CÔNG CHÚA IRULAN"
+    },
+    {
+      "id": "c045_p0003",
+      "en": "Stilgar’s troop returning to the sietch with its two strays from the desert climbed out of the basin in the waning light of the first moon. The robed figures hurried with the smell of home in their nostrils. Dawn’s gray line behind them was brightest at the notch in their horizon-calendar that marked the middle of autumn, the month of Caprock.",
+      "vi": "Đội quân của Stilgar trở về sietch cùng hai kẻ lạc lối từ sa mạc, họ leo ra khỏi lòng chảo dưới ánh sáng lịm dần của mặt trăng đầu tiên. Những bóng người khoác áo choàng vội vã bước đi, trong mũi họ đã nồng nàn mùi hương của quê nhà. Vệt xám của bình minh phía sau họ rực sáng nhất tại khe hở trên lịch chân trời, đánh dấu giữa mùa thu, tháng Caprock."
+    },
+    {
+      "id": "c045_p0004",
+      "en": "Wind-raked dead leaves strewed the cliffbase where the sietch children had been gathering them, but the sounds of the troop’s passage (except for occasional blunderings by Paul and his mother) could not be distinguished from the natural sounds of the night.",
+      "vi": "Những chiếc lá khô bị gió cuốn nằm rải rác dưới chân vách đá nơi lũ trẻ trong sietch thường tụ tập, nhưng âm thanh từ bước chân của đội quân (ngoại trừ những lần vấp ngã vụng về của Paul và mẹ cậu) không thể bị phân biệt với những âm thanh tự nhiên của màn đêm."
+    },
+    {
+      "id": "c045_p0005",
+      "en": "Paul wiped sweat-caked dust from his forehead, felt a tug at his arm, heard Chani’s voice hissing. “Do as I told you: bring the fold of your hood down over your forehead! Leave only the eyes exposed. You waste moisture.”",
+      "vi": "Paul lau lớp bụi bám đầy mồ hôi trên trán, cảm thấy cánh tay bị kéo mạnh, rồi nghe tiếng Chani rít lên: “Làm như ta đã bảo: kéo nếp gấp của khăn trùm đầu xuống che trán đi! Chỉ để lộ đôi mắt thôi. Ngươi đang lãng phí hơi ẩm đấy.”"
+    },
+    {
+      "id": "c045_p0006",
+      "en": "A whispered command behind them demanded silence: “The desert hears you!”",
+      "vi": "Một mệnh lệnh thì thầm phía sau yêu cầu sự im lặng: “Sa mạc đang lắng nghe các ngươi đấy!”"
+    },
+    {
+      "id": "c045_p0007",
+      "en": "A bird chirruped from the rocks high above them.",
+      "vi": "Một con chim hót líu lo từ những tảng đá cao phía trên họ."
+    },
+    {
+      "id": "c045_p0008",
+      "en": "The troop stopped, and Paul sensed abrupt tension.",
+      "vi": "Đội quân dừng lại, và Paul cảm thấy một sự căng thẳng đột ngột."
+    },
+    {
+      "id": "c045_p0009",
+      "en": "There came a faint thumping from the rocks, a sound no louder than mice jumping in the sand.",
+      "vi": "Có tiếng đập nhẹ phát ra từ những tảng đá, âm thanh không lớn hơn tiếng chuột nhảy trên cát."
+    },
+    {
+      "id": "c045_p0010",
+      "en": "Again, the bird chirruped.",
+      "vi": "Một lần nữa, con chim lại hót líu lo."
+    },
+    {
+      "id": "c045_p0011",
+      "en": "A stir passed through the troop’s ranks. And again, the mouse-thumping pecked its way across the sand.",
+      "vi": "Một sự xao động lan qua hàng ngũ của đội quân. Và một lần nữa, tiếng đập của chuột lại vang lên trên cát."
+    },
+    {
+      "id": "c045_p0012",
+      "en": "Once more, the bird chirruped.",
+      "vi": "Con chim lại hót líu lo thêm lần nữa."
+    },
+    {
+      "id": "c045_p0013",
+      "en": "The troop resumed its climb up into a crack in the rocks, but there was a stillness of breath about the Fremen now that filled Paul with caution, and he noted covert glances toward Chani, the way she seemed to withdraw, pulling in upon herself.",
+      "vi": "Đội quân tiếp tục leo lên một khe nứt trong đá, nhưng giờ đây, sự tĩnh lặng bao trùm lấy những người Fremen khiến Paul cảm thấy thận trọng. Cậu để ý thấy những cái nhìn kín đáo hướng về phía Chani, cách cô dường như thu mình lại, co rút vào nội tâm."
+    },
+    {
+      "id": "c045_p0014",
+      "en": "There was rock underfoot now, a faint gray swishing of robes around them, and Paul sensed a relaxing of discipline, but still that quiet-of-the-person about Chani and the others. He followed a shadow shape—up steps, a turn, more steps, into a tunnel, past two moisture-sealed doors and into a globelighted narrow passage with yellow rock walls and ceiling.",
+      "vi": "Dưới chân giờ đã là đá, xung quanh là tiếng áo choàng sột soạt nhè nhẹ, và Paul cảm nhận được kỷ luật đã nới lỏng, nhưng sự tĩnh lặng trong tâm hồn Chani và những người khác vẫn còn đó. Cậu đi theo một bóng hình—lên những bậc thang, rẽ hướng, thêm những bậc thang nữa, vào một đường hầm, đi qua hai cánh cửa kín khí rồi bước vào một hành lang hẹp được chiếu sáng bởi cầu sáng, với tường và trần bằng đá vàng."
+    },
+    {
+      "id": "c045_p0015",
+      "en": "All around him, Paul saw the Fremen throwing back their hoods, removing nose plugs, breathing deeply. Someone sighed. Paul looked for Chani, found that she had left his side. He was hemmed in by a press of robed bodies. Someone jostled him, said, “Excuse me, Usul. What a crush! It’s always this way.”",
+      "vi": "Xung quanh mình, Paul thấy người Fremen hất khăn trùm đầu ra, tháo nút mũi, hít thở sâu. Ai đó thở dài. Paul tìm kiếm Chani, nhận ra cô đã rời khỏi bên cạnh cậu. Cậu bị vây kín bởi đám đông mặc áo choàng. Một người huých vào cậu, nói: “Thứ lỗi cho tôi, Usul. Thật là đông đúc! Lúc nào cũng vậy cả.”"
+    },
+    {
+      "id": "c045_p0016",
+      "en": "On his left, the narrow bearded face of the one called Farok turned toward Paul. The stained eyepits and blue darkness of eyes appeared even darker under the yellow globes. “Throw off your hood, Usul,” Farok said. “You’re home.” And he helped Paul, releasing the hood catch, elbowing a space around them.",
+      "vi": "Bên trái cậu, khuôn mặt gầy gò có râu của người tên Farok quay về phía Paul. Hốc mắt thâm quầng và sắc xanh thẳm của đôi mắt trông càng tối hơn dưới ánh đèn cầu vàng vọt. “Hất khăn trùm đầu ra đi, Usul,” Farok nói. “Ngươi đã về nhà rồi.” Và ông giúp Paul tháo chốt khăn, huých khuỷu tay để tạo khoảng trống xung quanh họ."
+    },
+    {
+      "id": "c045_p0017",
+      "en": "Paul slipped out his nose plugs, swung the mouth baffle aside. The odor of the place assailed him: unwashed bodies, distillate esthers of reclaimed wastes, everywhere the sour effluvia of humanity with, over it all, a turbulence of spice and spicelike harmonics.",
+      "vi": "Paul tháo nút mũi, gạt tấm chắn miệng sang một bên. Mùi của nơi này ập vào cậu: mùi cơ thể chưa tắm rửa, mùi este chưng cất từ chất thải được tái chế, khắp nơi là mùi hôi chua của con người, và trên tất cả là sự hỗn loạn của hương liệu cùng những âm hưởng tựa như hương liệu."
+    },
+    {
+      "id": "c045_p0018",
+      "en": "“Why are we waiting, Farok?” Paul asked.",
+      "vi": "“Tại sao chúng ta lại chờ đợi, Farok?” Paul hỏi."
+    },
+    {
+      "id": "c045_p0019",
+      "en": "“For the Reverend Mother, I think. You heard the message—poor Chani.”",
+      "vi": "“Vì Thánh Mẫu, ta nghĩ vậy. Ngươi đã nghe thông điệp rồi đấy—tội nghiệp Chani.”"
+    },
+    {
+      "id": "c045_p0020",
+      "en": "*Poor Chani?* Paul asked himself. He looked around, wondering where she was, where his mother had got to in all this crush.",
+      "vi": "*Tội nghiệp Chani?* Paul tự hỏi. Cậu nhìn quanh, tự hỏi cô đang ở đâu, và mẹ cậu đã lạc đi đâu trong đám đông này."
+    },
+    {
+      "id": "c045_p0021",
+      "en": "Farok took a deep breath. “The smells of home,” he said.",
+      "vi": "Farok hít một hơi thật sâu. “Mùi hương của quê nhà,” ông ta nói."
+    },
+    {
+      "id": "c045_p0022",
+      "en": "Paul saw that the man was enjoying the stink of this air, that there was no irony in his tone. He heard his mother cough then, and her voice came back to him through the press of the troop: “How rich the odors of your sietch, Stilgar. I see you do much working with the spice…you make paper…plastics…and isn’t that chemical explosives?”",
+      "vi": "Paul nhận thấy người đàn ông này đang tận hưởng cái mùi nồng nặc trong không khí, và không hề có chút mỉa mai nào trong giọng điệu của ông ta. Cậu nghe thấy mẹ mình ho, và giọng bà truyền tới qua đám đông quân lính: “Những mùi hương trong Sietch của ngài thật phong phú, Stilgar. Tôi thấy ngài làm việc với hương liệu rất nhiều… ngài làm giấy… nhựa… và đó chẳng phải là thuốc nổ hóa học sao?”"
+    },
+    {
+      "id": "c045_p0023",
+      "en": "“You know this from what you smell?” It was another man’s voice.",
+      "vi": "“Bà biết điều đó chỉ qua mùi hương sao?” Đó là giọng của một người đàn ông khác."
+    },
+    {
+      "id": "c045_p0024",
+      "en": "And Paul realized she was speaking for his benefit, that she wanted him to make a quick acceptance of this assault on his nostrils.",
+      "vi": "Và Paul nhận ra bà đang nói vì lợi ích của cậu, rằng bà muốn cậu nhanh chóng chấp nhận sự tấn công này vào khứu giác của mình."
+    },
+    {
+      "id": "c045_p0025",
+      "en": "There came a buzz of activity at the head of the troop and a prolonged indrawn breath that seemed to pass through the Fremen, and Paul heard hushed voices back down the line: “It’s true then—Liet is dead.”",
+      "vi": "Một sự xôn xao nổi lên ở phía đầu hàng quân và một hơi thở dài dường như lan truyền qua những người Fremen, và Paul nghe thấy những tiếng thì thầm dọc theo hàng ngũ: “Vậy là đúng rồi—Liet đã chết.”"
+    },
+    {
+      "id": "c045_p0026",
+      "en": "*Liet*, Paul thought. Then: *Chani, daughter of Liet.* The pieces fell together in his mind. Liet was the Fremen name of the planetologist.",
+      "vi": "*Liet*, Paul nghĩ. Sau đó: *Chani, con gái của Liet.* Những mảnh ghép khớp lại trong tâm trí cậu. Liet chính là cái tên Fremen của nhà hành tinh học."
+    },
+    {
+      "id": "c045_p0027",
+      "en": "Paul looked at Farok, asked: “Is it the Liet known as Kynes?”",
+      "vi": "Paul nhìn Farok, hỏi: “Có phải là Liet, người được biết đến là Kynes không?”"
+    },
+    {
+      "id": "c045_p0028",
+      "en": "“There is only one Liet,” Farok said.",
+      "vi": "“Chỉ có một Liet duy nhất,” Farok nói."
+    },
+    {
+      "id": "c045_p0029",
+      "en": "Paul turned, stared at the robed back of a Fremen in front of him. *Then Liet-Kynes is dead,* he thought.",
+      "vi": "Paul quay lại, nhìn chằm chằm vào tấm lưng khoác áo choàng của một người Fremen phía trước. *Vậy là Liet-Kynes đã chết,* cậu nghĩ."
+    },
+    {
+      "id": "c045_p0030",
+      "en": "“It was Harkonnen treachery,” someone hissed. “They made it seem an accident…lost in the desert…a ’thopter crash….”",
+      "vi": "“Đó là sự phản trắc của nhà Harkonnen,” ai đó rít lên. “Chúng dàn dựng như một tai nạn… lạc trong sa mạc… một vụ rơi phi cơ chuồn chuồn…”"
+    },
+    {
+      "id": "c045_p0031",
+      "en": "Paul felt a burst of anger. The man who had befriended them, helped save them from the Harkonnen hunters, the man who had sent his Fremen cohorts searching for two strays in the desert…another victim of the Harkonnens.",
+      "vi": "Paul cảm thấy một cơn giận trào dâng. Người đàn ông đã kết bạn với họ, giúp cứu họ khỏi những kẻ săn lùng nhà Harkonnen, người đã cử những nhóm Fremen đi tìm hai kẻ lạc lối trong sa mạc… lại là một nạn nhân khác của nhà Harkonnen."
+    },
+    {
+      "id": "c045_p0032",
+      "en": "“Does Usul hunger yet for revenge?” Farok asked.",
+      "vi": "“Usul đã khao khát trả thù chưa?” Farok hỏi."
+    },
+    {
+      "id": "c045_p0033",
+      "en": "Before Paul could answer, there came a low call and the troop swept forward into a wider chamber, carrying Paul with them. He found himself in an open space confronted by Stilgar and a strange woman wearing a flowing wraparound garment of brilliant orange and green. Her arms were bare to the shoulders, and he could see she wore no stillsuit. Her skin was a pale olive. Dark hair swept back from her high forehead, throwing emphasis on sharp cheekbones and aquiline nose between the dense darkness of her eyes.",
+      "vi": "Trước khi Paul kịp trả lời, một tiếng gọi trầm thấp vang lên và đoàn người tràn vào một căn phòng rộng hơn, kéo theo Paul. Cậu thấy mình đang ở một không gian mở, đối diện với Stilgar và một người phụ nữ lạ mặt mặc bộ trang phục quấn quanh người màu cam và xanh lá rực rỡ. Cánh tay bà để trần đến tận vai, và cậu có thể thấy bà không mặc bộ đồ lọc nước. Da bà có màu ô liu nhạt. Mái tóc sẫm màu vuốt ngược từ vầng trán cao, làm nổi bật gò má sắc sảo và chiếc mũi dọc dừa giữa đôi mắt đen thẳm."
+    },
+    {
+      "id": "c045_p0034",
+      "en": "She turned toward him, and Paul saw golden rings threaded with water tallies dangling from her ears.",
+      "vi": "Bà quay về phía cậu, và Paul nhìn thấy những chiếc vòng vàng xâu cùng các thẻ ghi lượng nước đung đưa bên tai bà."
+    },
+    {
+      "id": "c045_p0035",
+      "en": "“*This* bested my Jamis?” she demanded.",
+      "vi": "“*Đây* là kẻ đã đánh bại Jamis của ta sao?” bà chất vấn."
+    },
+    {
+      "id": "c045_p0036",
+      "en": "“Be silent, Harah,” Stilgar said. “It was Jamis’ doing—*he* invoked the tahaddi al-burhan.”",
+      "vi": "“Hãy im lặng, Harah,” Stilgar nói. “Đó là việc của Jamis—*hắn* đã khơi mào tahaddi al-burhan.”"
+    },
+    {
+      "id": "c045_p0037",
+      "en": "“He’s not but a boy!” she said. She gave her head a sharp shake from side to side, setting the water tallies to jingling. “My children made fatherless by another child? Surely, ’twas an accident!”",
+      "vi": "“Nó chẳng qua chỉ là một đứa trẻ!” bà nói. Bà lắc đầu mạnh từ bên này sang bên kia, khiến những thẻ nước kêu leng keng. “Các con ta trở thành mồ côi cha bởi một đứa trẻ khác? Chắc chắn, đó là một tai nạn!”"
+    },
+    {
+      "id": "c045_p0038",
+      "en": "“Usul, how many years have you?” Stilgar asked.",
+      "vi": "“Usul, ngươi bao nhiêu tuổi rồi?” Stilgar hỏi."
+    },
+    {
+      "id": "c045_p0039",
+      "en": "“Fifteen Standard,” Paul said.",
+      "vi": "“Mười lăm tuổi theo lịch Chuẩn,” Paul nói."
+    },
+    {
+      "id": "c045_p0040",
+      "en": "Stilgar swept his eyes over the troop. “Is there one among you cares to challenge me?”",
+      "vi": "Stilgar đảo mắt nhìn khắp đoàn người. “Có ai trong số các ngươi muốn thách đấu với ta không?”"
+    },
+    {
+      "id": "c045_p0041",
+      "en": "Silence.",
+      "vi": "Im lặng."
+    },
+    {
+      "id": "c045_p0042",
+      "en": "Stilgar looked at the woman. “Until I’ve learned his weirding ways, I’d not challenge him.”",
+      "vi": "Stilgar nhìn người phụ nữ. “Cho đến khi ta học được những chiêu thức kỳ lạ của cậu ta, ta sẽ không thách đấu đâu.”"
+    },
+    {
+      "id": "c045_p0043",
+      "en": "She returned his stare. “But—”",
+      "vi": "Nàng nhìn lại ông. “Nhưng—”"
+    },
+    {
+      "id": "c045_p0044",
+      "en": "“You saw the stranger woman who went with Chani to the Reverend Mother?” Stilgar asked. “She’s an out-freyn Sayyadina, mother to this lad. The mother and son are masters of the weirding ways of battle.”",
+      "vi": "“Ngươi đã thấy người phụ nữ lạ mặt đi cùng Chani đến gặp Thánh Mẫu rồi chứ?” Stilgar hỏi. “Bà ấy là một Sayyadina ngoại tộc, mẹ của chàng trai này. Cả hai mẹ con họ đều là bậc thầy về những chiêu thức chiến đấu kỳ lạ.”"
+    },
+    {
+      "id": "c045_p0045",
+      "en": "“Lisan al-Gaib,” the woman whispered. Her eyes held awe as she turned them back toward Paul.",
+      "vi": "“Lisan al-Gaib,” người phụ nữ thì thầm. Đôi mắt nàng ánh lên vẻ kinh ngạc khi quay nhìn về phía Paul."
+    },
+    {
+      "id": "c045_p0046",
+      "en": "*The legend again*, Paul thought.",
+      "vi": "*Lại là truyền thuyết đó*, Paul nghĩ."
+    },
+    {
+      "id": "c045_p0047",
+      "en": "“Perhaps,” Stilgar said. “It hasn’t been tested, though.” He returned his attention to Paul. “Usul, it’s our way that you’ve now the responsibility for Jamis’ woman here and for his two sons. His yali…his quarters, are yours. His coffee service is yours…and this, his woman.”",
+      "vi": "“Có lẽ vậy,” Stilgar nói. “Tuy nhiên, điều đó vẫn chưa được kiểm chứng.” Ông quay lại chú ý đến Paul. “Usul, theo tập tục của chúng ta, giờ đây ngươi phải chịu trách nhiệm cho người phụ nữ của Jamis ở đây và hai đứa con trai của ông ta. Yali của ông ta… khu nhà ở của ông ta, giờ là của ngươi. Bộ dụng cụ pha cà phê của ông ta là của ngươi… và cả người phụ nữ này nữa.”"
+    },
+    {
+      "id": "c045_p0048",
+      "en": "Paul studied the woman, wondering: *Why isn’t she mourning her man? Why does she show no hate for me?* Abruptly, he saw that the Fremen were staring at him, waiting.",
+      "vi": "Paul quan sát người phụ nữ, tự hỏi: *Tại sao nàng không để tang người đàn ông của mình? Tại sao nàng không tỏ ra căm ghét ta?* Đột nhiên, cậu nhận ra những người Fremen đang nhìn mình chằm chằm, chờ đợi."
+    },
+    {
+      "id": "c045_p0049",
+      "en": "Someone whispered: “There’s work to do. Say how you accept her.”",
+      "vi": "Ai đó thì thầm: “Còn việc phải làm đấy. Hãy nói xem ngươi chấp nhận nàng thế nào.”"
+    },
+    {
+      "id": "c045_p0050",
+      "en": "Stilgar said: “Do you accept Harah as woman or servant?”",
+      "vi": "Stilgar nói: “Ngươi chấp nhận Harah là vợ hay là người hầu?”"
+    },
+    {
+      "id": "c045_p0051",
+      "en": "Harah lifted her arms, turning slowly on one heel. “I am still young, Usul. It’s said I still look as young as when I was with Geoff…before Jamis bested him.”",
+      "vi": "Harah nhấc tay, chậm rãi xoay người trên gót chân. “Tôi vẫn còn trẻ, Usul. Người ta nói rằng tôi vẫn trông trẻ trung như hồi còn ở với Geoff… trước khi Jamis đánh bại ông ấy.”"
+    },
+    {
+      "id": "c045_p0052",
+      "en": "*Jamis killed another to win her*, Paul thought.",
+      "vi": "*Jamis đã giết một người khác để giành lấy nàng*, Paul nghĩ."
+    },
+    {
+      "id": "c045_p0053",
+      "en": "Paul said: “If I accept her as servant, may I yet change my mind at a later time?”",
+      "vi": "Paul nói: “Nếu tôi chấp nhận nàng là người hầu, liệu sau này tôi có thể thay đổi quyết định không?”"
+    },
+    {
+      "id": "c045_p0054",
+      "en": "“You’d have a year to change your decision,” Stilgar said. “After that, she’s a free woman to choose as she wishes…or you could free her to choose for herself at any time. But she’s your responsibility, no matter what, for one year…and you’ll always share some responsibility for the sons of Jamis.”",
+      "vi": "“Ngươi có một năm để thay đổi quyết định,” Stilgar nói. “Sau đó, nàng sẽ là một phụ nữ tự do để chọn lựa theo ý muốn… hoặc ngươi có thể giải phóng cho nàng bất cứ lúc nào. Nhưng dù thế nào đi nữa, nàng vẫn là trách nhiệm của ngươi trong một năm… và ngươi sẽ luôn phải chia sẻ một phần trách nhiệm đối với các con trai của Jamis.”"
+    },
+    {
+      "id": "c045_p0055",
+      "en": "“I accept her as servant,” Paul said.",
+      "vi": "“Tôi chấp nhận nàng là người hầu,” Paul nói."
+    },
+    {
+      "id": "c045_p0056",
+      "en": "Harah stamped a foot, shook her shoulders with anger. “But I’m young!”",
+      "vi": "Harah dậm chân, đôi vai run lên vì giận dữ. “Nhưng tôi còn trẻ mà!”"
+    },
+    {
+      "id": "c045_p0057",
+      "en": "Stilgar looked at Paul, said: “Caution’s a worthy trait in a man who’d lead.”",
+      "vi": "Stilgar nhìn Paul, nói: “Thận trọng là một đức tính đáng quý ở một người muốn làm lãnh đạo.”"
+    },
+    {
+      "id": "c045_p0058",
+      "en": "“But I’m young!” Harah repeated.",
+      "vi": "“Nhưng tôi còn trẻ mà!” Harah lặp lại."
+    },
+    {
+      "id": "c045_p0059",
+      "en": "“Be silent,” Stilgar commanded. “If a thing has merit, it’ll be. Show Usul to his quarters and see he has fresh clothing and a place to rest.”",
+      "vi": "“Im lặng,” Stilgar ra lệnh. “Nếu một việc có giá trị, nó sẽ được thực hiện. Hãy dẫn Usul về nơi ở của cậu ấy và đảm bảo cậu ấy có quần áo sạch cùng một chỗ để nghỉ ngơi.”"
+    },
+    {
+      "id": "c045_p0060",
+      "en": "“Oh-h-h-h!” she said.",
+      "vi": "“Ôi!” nàng thốt lên."
+    },
+    {
+      "id": "c045_p0061",
+      "en": "Paul had registered enough of her to have a first approximation. He felt the impatience of the troop, knew many things were being delayed here. He wondered if he dared ask the whereabouts of his mother and Chani, saw from Stilgar’s nervous stance that it would be a mistake.",
+      "vi": "Paul đã quan sát đủ để có một đánh giá sơ bộ về nàng. Cậu cảm nhận được sự thiếu kiên nhẫn của cả nhóm, biết rằng nhiều việc đang bị trì hoãn tại đây. Cậu tự hỏi liệu mình có nên hỏi về tung tích của mẹ và Chani không, nhưng nhìn vào thái độ bồn chồn của Stilgar, cậu hiểu rằng đó sẽ là một sai lầm."
+    },
+    {
+      "id": "c045_p0062",
+      "en": "He faced Harah, pitched his voice with tone and tremolo to accent her fear and awe, said: “Show me my quarters, Harah! We will discuss your youth another time.”",
+      "vi": "Cậu quay sang Harah, điều chỉnh giọng nói với âm sắc và độ rung để nhấn mạnh nỗi sợ hãi và sự kính sợ trong nàng, rồi nói: “Hãy dẫn ta về nơi ở của mình, Harah! Chúng ta sẽ bàn về tuổi trẻ của cô vào lúc khác.”"
+    },
+    {
+      "id": "c045_p0063",
+      "en": "She backed away two steps, cast a frightened glance at Stilgar. “He has the weirding voice,” she husked.",
+      "vi": "Nàng lùi lại hai bước, liếc nhìn Stilgar đầy sợ hãi. “Cậu ta có Giọng Nói kỳ lạ đó,” nàng thì thầm."
+    },
+    {
+      "id": "c045_p0064",
+      "en": "“Stilgar,” Paul said. “Chani’s father put heavy obligation on me. If there’s anything….”",
+      "vi": "“Stilgar,” Paul nói. “Cha của Chani đã đặt lên vai tôi một nghĩa vụ nặng nề. Nếu có bất cứ điều gì…”"
+    },
+    {
+      "id": "c045_p0065",
+      "en": "“It’ll be decided in council,” Stilgar said. “You can speak then.” He nodded in dismissal, turned away with the rest of the troop following him.",
+      "vi": "“Mọi việc sẽ được quyết định trong hội đồng,” Stilgar nói. “Khi đó cậu có thể lên tiếng.” Hắn gật đầu ra hiệu rồi quay lưng bỏ đi, những người còn lại trong nhóm nối gót theo sau."
+    },
+    {
+      "id": "c045_p0066",
+      "en": "Paul took Harah’s arm, noting how cool her flesh seemed, feeling her tremble. “I’ll not harm you, Harah,” he said. “Show me our quarters.” And he smoothed his voice with relaxants.",
+      "vi": "Paul nắm lấy cánh tay Harah, nhận thấy làn da nàng mát lạnh và cảm nhận được sự run rẩy của nàng. “Ta sẽ không làm hại cô, Harah,” cậu nói. “Hãy dẫn ta về nơi ở của chúng ta.” Và cậu làm dịu giọng mình bằng những âm điệu thư thái."
+    },
+    {
+      "id": "c045_p0067",
+      "en": "“You’ll not cast me out when the year’s gone?” she said. “I know for true I’m not as young as once I was.”",
+      "vi": "“Ngài sẽ không đuổi tôi đi khi hết một năm chứ?” nàng hỏi. “Tôi biết rõ mình không còn trẻ như trước nữa.”"
+    },
+    {
+      "id": "c045_p0068",
+      "en": "“As long as I live you’ll have a place with me,” he said. He released her arm. “Come now, where are our quarters?”",
+      "vi": "“Chừng nào ta còn sống, cô sẽ luôn có chỗ bên cạnh ta,” cậu nói. Cậu buông tay nàng ra. “Đi thôi, nơi ở của chúng ta ở đâu?”"
+    },
+    {
+      "id": "c045_p0069",
+      "en": "She turned, led the way down the passage, turning right into a wide cross tunnel lighted by evenly spaced yellow overhead globes. The stone floor was smooth, swept clean of sand.",
+      "vi": "Nàng quay người, dẫn lối dọc theo hành lang, rẽ phải vào một đường hầm ngang rộng rãi được chiếu sáng bởi những quả cầu sáng màu vàng treo trên cao cách đều nhau. Sàn đá nhẵn nhụi, đã được quét sạch cát."
+    },
+    {
+      "id": "c045_p0070",
+      "en": "Paul moved up beside her, studied the aquiline profile as they walked. “You do not hate me, Harah?”",
+      "vi": "Paul bước lên bên cạnh nàng, quan sát gương mặt với chiếc mũi khoằm của nàng khi họ đi. “Cô không căm ghét ta sao, Harah?”"
+    },
+    {
+      "id": "c045_p0071",
+      "en": "“Why should I hate you?”",
+      "vi": "“Tại sao tôi phải ghét ngài?”"
+    },
+    {
+      "id": "c045_p0072",
+      "en": "She nodded to a cluster of children who stared at them from the raised ledge of a side passage. Paul glimpsed adult shapes behind the children partly hidden by filmy hangings.",
+      "vi": "Nàng gật đầu về phía một nhóm trẻ con đang nhìn họ từ gờ đá cao của một lối đi phụ. Paul thoáng thấy bóng dáng những người lớn phía sau lũ trẻ, bị che khuất một phần bởi những tấm màn mỏng."
+    },
+    {
+      "id": "c045_p0073",
+      "en": "“I…bested Jamis.”",
+      "vi": "“Ta… đã đánh bại Jamis.”"
+    },
+    {
+      "id": "c045_p0074",
+      "en": "“Stilgar said the ceremony was held and you’re a friend of Jamis.” She glanced sidelong at him. “Stilgar said you gave moisture to the dead. Is that truth?”",
+      "vi": "“Stilgar nói nghi lễ đã được cử hành và ngài là bạn của Jamis.” Nàng liếc nhìn cậu. “Stilgar nói ngài đã dâng nước cho người chết. Điều đó có thật không?”"
+    },
+    {
+      "id": "c045_p0075",
+      "en": "“Yes.”",
+      "vi": "“Phải.”"
+    },
+    {
+      "id": "c045_p0076",
+      "en": "“It’s more than I’ll do…can do.”",
+      "vi": "“Đó là điều mà tôi… không thể làm được.”"
+    },
+    {
+      "id": "c045_p0077",
+      "en": "“Don’t you mourn him?”",
+      "vi": "“Cô không thương tiếc anh ấy sao?”"
+    },
+    {
+      "id": "c045_p0078",
+      "en": "“In the time of mourning, I’ll mourn him.”",
+      "vi": "“Đến thời gian để tang, tôi sẽ thương tiếc anh ấy.”"
+    },
+    {
+      "id": "c045_p0079",
+      "en": "They passed an arched opening. Paul looked through it at men and women working with stand-mounted machinery in a large, bright chamber. There seemed an extra tempo of urgency to them.",
+      "vi": "Họ đi ngang qua một lối vào hình vòm. Paul nhìn vào bên trong, thấy những người đàn ông và phụ nữ đang làm việc với các loại máy móc đặt trên bệ trong một căn phòng lớn, sáng sủa. Dường như họ đang làm việc với một nhịp độ khẩn trương hơn bình thường."
+    },
+    {
+      "id": "c045_p0080",
+      "en": "“What’re they doing in there?” Paul asked.",
+      "vi": "“Họ đang làm gì trong đó vậy?” Paul hỏi."
+    },
+    {
+      "id": "c045_p0081",
+      "en": "She glanced back as they passed beyond the arch, said: “They hurry to finish the quota in the plastics shop before we flee. We need many dew collectors for the planting.”",
+      "vi": "Nàng liếc nhìn lại khi họ đã đi qua lối vào, nói: “Họ đang vội vã hoàn thành hạn ngạch tại xưởng nhựa trước khi chúng ta sơ tán. Chúng ta cần rất nhiều thiết bị thu sương cho việc gieo trồng.”"
+    },
+    {
+      "id": "c045_p0082",
+      "en": "“Flee?”",
+      "vi": "“Sơ tán?”"
+    },
+    {
+      "id": "c045_p0083",
+      "en": "“Until the butchers stop hunting us or are driven from our land.”",
+      "vi": "“Cho đến khi lũ đồ tể ngừng săn đuổi chúng ta hoặc bị đánh đuổi khỏi vùng đất của chúng ta.”"
+    },
+    {
+      "id": "c045_p0084",
+      "en": "Paul caught himself in a stumble, sensing an arrested instant of time, remembering a fragment, a visual projection of prescience—but it was displaced, like a montage in motion. The bits of his prescient memory were not quite as he remembered them.",
+      "vi": "Paul khựng lại, cảm thấy một khoảnh khắc thời gian như bị ngưng đọng, anh nhớ lại một mảnh ký ức, một hình ảnh dự báo từ khả năng tiên tri—nhưng nó bị xáo trộn, giống như một đoạn phim đang chuyển động. Những mảnh ký ức tiên tri của anh không hoàn toàn giống như những gì anh từng nhớ."
+    },
+    {
+      "id": "c045_p0085",
+      "en": "“The Sardaukar hunt us,” he said.",
+      "vi": "“Quân Sardaukar đang săn đuổi chúng ta,” anh nói."
+    },
+    {
+      "id": "c045_p0086",
+      "en": "“They’ll not find much excepting an empty sietch or two,” she said. “And they’ll find their share of death in the sand.”",
+      "vi": "“Chúng sẽ chẳng tìm thấy gì ngoài một hoặc hai cái Sietch trống rỗng,” nàng nói. “Và chúng sẽ tìm thấy phần chết chóc của chính mình trên cát.”"
+    },
+    {
+      "id": "c045_p0087",
+      "en": "“They’ll find this place?” he asked.",
+      "vi": "“Chúng sẽ tìm thấy nơi này chứ?” anh hỏi."
+    },
+    {
+      "id": "c045_p0088",
+      "en": "“Likely.”",
+      "vi": "“Có khả năng.”"
+    },
+    {
+      "id": "c045_p0089",
+      "en": "“Yet we take the time to….” He motioned with his head toward the arch now far behind them. “…make…dew collectors?”",
+      "vi": "“Vậy mà chúng ta lại dành thời gian để…” Anh hất đầu về phía lối vào giờ đã ở xa phía sau họ. “…chế tạo…thiết bị thu sương?”"
+    },
+    {
+      "id": "c045_p0090",
+      "en": "“The planting goes on.”",
+      "vi": "“Việc gieo trồng vẫn phải tiếp tục.”"
+    },
+    {
+      "id": "c045_p0091",
+      "en": "“What’re dew collectors?” he asked.",
+      "vi": "“Thiết bị thu sương là gì vậy?” anh hỏi."
+    },
+    {
+      "id": "c045_p0092",
+      "en": "The glance she turned on him was full of surprise. “Don’t they teach you anything in the…wherever it is you come from?”",
+      "vi": "Cái nhìn nàng hướng về phía anh đầy ngạc nhiên. “Họ không dạy anh bất cứ điều gì ở… bất cứ nơi nào anh đến sao?”"
+    },
+    {
+      "id": "c045_p0093",
+      "en": "“Not about dew collectors.”",
+      "vi": "“Không phải về thiết bị thu sương.”"
+    },
+    {
+      "id": "c045_p0094",
+      "en": "“Hai!” she said, and there was a whole conversation in the one word.",
+      "vi": "“Hai!” nàng thốt lên, và cả một cuộc hội thoại đã nằm gọn trong từ ngữ đó."
+    },
+    {
+      "id": "c045_p0095",
+      "en": "“Well, what are they?”",
+      "vi": "“Được rồi, chúng là gì?”"
+    },
+    {
+      "id": "c045_p0096",
+      "en": "“Each bush, each weed you see out there in the erg,” she said, “how do you suppose it lives when we leave it? Each is planted most tenderly in its own little pit. The pits are filled with smooth ovals of chromoplastic. Light turns them white. You can see them glistening in the dawn if you look down from a high place. White reflects. But when Old Father Sun departs, the chromoplastic reverts to transparency in the dark. It cools with extreme rapidity. The surface condenses moisture out of the air. That moisture trickles down to keep our plants alive.”",
+      "vi": "“Mỗi bụi cây, mỗi loại cỏ anh thấy ngoài kia trên vùng erg,” nàng nói, “anh nghĩ chúng sống thế nào khi chúng ta rời đi? Mỗi cái đều được trồng rất cẩn thận trong một cái hố nhỏ của riêng nó. Những cái hố đó được lấp đầy bởi các mảnh nhựa crom hình bầu dục nhẵn nhụi. Ánh sáng làm chúng chuyển sang màu trắng. Anh có thể thấy chúng lấp lánh vào lúc bình minh nếu nhìn xuống từ một nơi cao. Màu trắng phản xạ ánh sáng. Nhưng khi Cha Mặt Trời khuất bóng, nhựa crom sẽ trở lại trạng thái trong suốt trong bóng tối. Nó nguội đi cực nhanh. Bề mặt của nó ngưng tụ độ ẩm từ không khí. Độ ẩm đó nhỏ giọt xuống để giữ cho cây cối của chúng ta tồn tại.”"
+    },
+    {
+      "id": "c045_p0097",
+      "en": "“Dew collectors,” he muttered, enchanted by the simple beauty of such a scheme.",
+      "vi": "“Thiết bị thu sương,” anh lẩm bẩm, bị mê hoặc bởi vẻ đẹp giản đơn của một kế hoạch như vậy."
+    },
+    {
+      "id": "c045_p0098",
+      "en": "“I’ll mourn Jamis in the proper time for it,” she said, as though her mind had not left his other question. “He was a good man, Jamis, but quick to anger. A good provider, Jamis, and a wonder with the children. He made no separation between Geoff’s boy, my firstborn, and his own true son. They were equal in his eyes.” She turned a questing stare on Paul. “Would it be that way with you, Usul?”",
+      "vi": "“Tôi sẽ thương tiếc Jamis vào thời điểm thích hợp,” nàng nói, như thể tâm trí nàng vẫn chưa rời khỏi câu hỏi trước đó của anh. “Anh ấy là một người đàn ông tốt, Jamis, nhưng lại nóng tính. Một người chu cấp tốt, Jamis, và rất tuyệt vời với lũ trẻ. Anh ấy không hề phân biệt giữa con trai của Geoff, đứa con đầu lòng của tôi, và con trai ruột của chính mình. Trong mắt anh ấy, chúng đều bình đẳng.” Nàng nhìn Paul với ánh mắt dò hỏi. “Liệu với anh, Usul, mọi chuyện có như vậy không?”"
+    },
+    {
+      "id": "c045_p0099",
+      "en": "“We don’t have that problem.”",
+      "vi": "“Chúng tôi không gặp phải vấn đề đó.”"
+    },
+    {
+      "id": "c045_p0100",
+      "en": "“But if—”",
+      "vi": "“Nhưng nếu—”"
+    },
+    {
+      "id": "c045_p0101",
+      "en": "“Harah!”",
+      "vi": "“Harah!”"
+    },
+    {
+      "id": "c045_p0102",
+      "en": "She recoiled at the harsh edge in his voice.",
+      "vi": "Nàng giật mình lùi lại trước giọng điệu gay gắt của anh."
+    },
+    {
+      "id": "c045_p0103",
+      "en": "They passed another brightly lighted room visible through an arch on their left. “What’s made there?” he asked.",
+      "vi": "Họ đi ngang qua một căn phòng khác được chiếu sáng rực rỡ, có thể nhìn thấy qua một vòm cửa bên tay trái. “Họ làm gì ở đó vậy?” anh hỏi."
+    },
+    {
+      "id": "c045_p0104",
+      "en": "“They repair the weaving machinery,” she said. “But it must be dismantled by tonight.” She gestured at a tunnel branching to their left. “Through there and beyond, that’s food processing and stillsuit maintenance.” She looked at Paul. “Your suit looks new. But if it needs work, I’m good with suits. I work in the factory in season.”",
+      "vi": "“Họ sửa chữa máy dệt,” nàng đáp. “Nhưng đến tối nay mọi thứ phải được tháo dỡ hết.” Nàng chỉ vào một đường hầm rẽ sang bên trái. “Đi qua đó và xa hơn nữa là khu vực chế biến thực phẩm và bảo trì bộ đồ lọc nước (stillsuit).” Nàng nhìn Paul. “Bộ đồ của anh trông còn mới. Nhưng nếu nó cần sửa chữa, tôi rất thạo việc đó. Tôi thường làm trong xưởng vào mùa.”"
+    },
+    {
+      "id": "c045_p0105",
+      "en": "They began coming on knots of people now and thicker clusterings of openings in the tunnel’s sides. A file of men and women passed them carrying packs that gurgled heavily, the smell of spice strong about them.",
+      "vi": "Họ bắt đầu gặp những nhóm người tụ tập và những lối mở dày đặc hơn ở hai bên vách hầm. Một hàng người gồm cả nam lẫn nữ đi ngang qua họ, mang theo những kiện hàng phát ra tiếng òng ọc nặng nề, mùi hương liệu (melange) nồng nặc tỏa ra xung quanh họ."
+    },
+    {
+      "id": "c045_p0106",
+      "en": "“They’ll not get our water,” Harah said. “Or our spice. You can be sure of that.”",
+      "vi": "“Họ sẽ không lấy được nước của chúng ta đâu,” Harah nói. “Hay hương liệu của chúng ta. Anh có thể chắc chắn về điều đó.”"
+    },
+    {
+      "id": "c045_p0107",
+      "en": "Paul glanced at the openings in the tunnel walls, seeing the heavy carpets on the raised ledge, glimpses of rooms with bright fabrics on the walls, piled cushions. People in the openings fell silent at their approach, followed Paul with untamed stares.",
+      "vi": "Paul liếc nhìn những lối mở trên vách hầm, thấy những tấm thảm dày trên bục cao, thoáng thấy những căn phòng với vải vóc rực rỡ treo trên tường và những đống đệm chất cao. Những người trong các lối mở im bặt khi họ đến gần, dõi theo Paul bằng những ánh mắt hoang dại."
+    },
+    {
+      "id": "c045_p0108",
+      "en": "“The people find it strange you bested Jamis,” Harah said. “Likely you’ll have some proving to do when we’re settled in a new sietch.”",
+      "vi": "“Mọi người thấy lạ vì anh đã đánh bại Jamis,” Harah nói. “Có lẽ anh sẽ phải chứng tỏ bản thân khi chúng ta ổn định ở một Sietch mới.”"
+    },
+    {
+      "id": "c045_p0109",
+      "en": "“I don’t like killing,” he said.",
+      "vi": "“Tôi không thích giết chóc,” anh nói."
+    },
+    {
+      "id": "c045_p0110",
+      "en": "“Thus Stilgar tells it,” she said, but her voice betrayed her disbelief.",
+      "vi": "“Stilgar cũng nói vậy,” nàng đáp, nhưng giọng điệu của nàng đã phản bội sự hoài nghi của chính mình."
+    },
+    {
+      "id": "c045_p0111",
+      "en": "A shrill chanting grew louder ahead of them. They came to another side opening wider than any of the others Paul had seen. He slowed his pace, staring in at a room crowded with children sitting cross-legged on a maroon-carpeted floor.",
+      "vi": "Một tiếng tụng kinh lanh lảnh vang lên to hơn ở phía trước. Họ đến một lối mở bên hông rộng hơn bất kỳ lối nào khác mà Paul từng thấy. Anh chậm bước lại, nhìn vào căn phòng đông đúc trẻ em đang ngồi xếp bằng trên sàn trải thảm màu hạt dẻ."
+    },
+    {
+      "id": "c045_p0112",
+      "en": "At a chalkboard against the far wall stood a woman in a yellow wraparound, a projecto-stylus in one hand. The board was filled with designs—circles, wedges and curves, snake tracks and squares, flowing arcs split by parallel lines. The woman pointed to the designs one after the other as fast as she could move the stylus, and the children chanted in rhythm with her moving hand.",
+      "vi": "Tại một tấm bảng đen dựa vào bức tường phía xa, một người phụ nữ mặc áo choàng vàng đang đứng, tay cầm một chiếc bút cảm ứng. Tấm bảng đầy những hình vẽ—hình tròn, hình nêm và đường cong, dấu vết rắn và hình vuông, những đường vòng cung chảy tràn bị chia cắt bởi các đường song song. Người phụ nữ chỉ vào các hình vẽ lần lượt nhanh nhất có thể, và lũ trẻ tụng theo nhịp tay di chuyển của cô."
+    },
+    {
+      "id": "c045_p0113",
+      "en": "Paul listened, hearing the voices grow dimmer behind as he moved deeper into the sietch with Harah.",
+      "vi": "Paul lắng nghe, nghe thấy những giọng nói nhỏ dần phía sau khi anh tiến sâu hơn vào Sietch cùng Harah."
+    },
+    {
+      "id": "c045_p0114",
+      "en": "“Tree,” the children chanted. “Tree, grass, dune, wind, mountain, hill, fire, lightning, rock, rocks, dust, sand, heat, shelter, full, winter, cold, empty, erosion, summer, cavern, day, tension, moon, night, caprock, sandtide, slope, planting, binder….”",
+      "vi": "“Cây,” lũ trẻ tụng. “Cây, cỏ, cồn cát, gió, núi, đồi, lửa, chớp, đá, đá tảng, bụi, cát, nhiệt, nơi trú ẩn, đầy, mùa đông, lạnh, trống rỗng, xói mòn, mùa hè, hang động, ngày, căng thẳng, mặt trăng, đêm, lớp đá phủ, thủy triều cát, sườn dốc, gieo trồng, chất kết dính….”"
+    },
+    {
+      "id": "c045_p0115",
+      "en": "“You conduct classes at a time like this?” Paul asked.",
+      "vi": "“Cô tổ chức lớp học vào thời điểm thế này sao?” Paul hỏi."
+    },
+    {
+      "id": "c045_p0116",
+      "en": "Her face went somber and grief edged her voice: “What Liet taught us, we cannot pause an instant in that. Liet who is dead must not be forgotten. It’s the Chakobsa way.”",
+      "vi": "Khuôn mặt nàng trở nên trầm buồn và nỗi đau đớn nhuốm trong giọng nói: “Những gì Liet đã dạy chúng tôi, chúng tôi không thể dừng lại dù chỉ một giây. Liet đã chết không được phép bị lãng quên. Đó là cách của Chakobsa.”"
+    },
+    {
+      "id": "c045_p0117",
+      "en": "She crossed the tunnel to the left, stepped up onto a ledge, parted gauzy orange hangings and stood aside: “Your yali is ready for you, Usul.”",
+      "vi": "Nàng băng qua đường hầm sang bên trái, bước lên một cái bục, rẽ những tấm màn bằng vải thưa màu cam và đứng sang một bên: “Yali của anh đã sẵn sàng rồi, Usul.”"
+    },
+    {
+      "id": "c045_p0118",
+      "en": "Paul hesitated before joining her on the ledge. He felt a sudden reluctance to be alone with this woman. It came to him that he was surrounded by a way of life that could only be understood by postulating an ecology of ideas and values. He felt that this Fremen world was fishing for him, trying to snare him in its ways. And he knew what lay in that snare—the wild jihad, the religious war he felt he should avoid at any cost.",
+      "vi": "Paul ngập ngừng trước khi bước lên bục cùng nàng. Anh cảm thấy một sự miễn cưỡng đột ngột khi phải ở một mình với người phụ nữ này. Anh chợt nhận ra mình đang bị bao quanh bởi một lối sống chỉ có thể hiểu được bằng cách giả định một hệ sinh thái của tư tưởng và giá trị. Anh cảm thấy thế giới Fremen này đang giăng bẫy mình, cố gắng bắt lấy anh trong những cách thức của họ. Và anh biết cái gì nằm trong cái bẫy đó—cuộc thánh chiến hoang dại, cuộc chiến tôn giáo mà anh cảm thấy mình nên tránh bằng mọi giá."
+    },
+    {
+      "id": "c045_p0119",
+      "en": "“This is your yali,” Harah said. “Why do you hesitate?”",
+      "vi": "“Đây là yali của anh,” Harah nói. “Tại sao anh lại do dự?”"
+    },
+    {
+      "id": "c045_p0120",
+      "en": "Paul nodded, joined her on the ledge. He lifted the hangings across from her, feeling metal fibers in the fabric, followed her into a short entrance way and then into a larger room, square, about six meters to a side—thick blue carpets on the floor, blue and green fabrics hiding the rock walls, glowglobes tuned to yellow overhead bobbing against draped yellow ceiling fabrics.",
+      "vi": "Paul gật đầu, bước lên bục cùng nàng. Anh vén những tấm màn đối diện nàng, cảm nhận được những sợi kim loại trong vải, rồi theo nàng vào một lối vào ngắn và sau đó là một căn phòng lớn hơn, hình vuông, mỗi cạnh khoảng sáu mét—những tấm thảm xanh dày trên sàn, vải xanh dương và xanh lá che khuất những bức tường đá, những quả cầu sáng (glowglobe) được điều chỉnh sang màu vàng lơ lửng phía trên, đung đưa bên dưới những tấm vải trần màu vàng."
+    },
+    {
+      "id": "c045_p0121",
+      "en": "The effect was that of an ancient tent.",
+      "vi": "Căn phòng mang lại cảm giác như một chiếc lều cổ xưa."
+    },
+    {
+      "id": "c045_p0122",
+      "en": "Harah stood in front of him, left hand on hip, her eyes studying his face. “The children are with a friend,” she said. “They will present themselves later.”",
+      "vi": "Harah đứng trước mặt anh, tay trái chống hông, đôi mắt chăm chú quan sát gương mặt anh. “Bọn trẻ đang ở với một người bạn,” nàng nói. “Chúng sẽ đến gặp anh sau.”"
+    },
+    {
+      "id": "c045_p0123",
+      "en": "Paul masked his unease beneath a quick scanning of the room. Thin hangings to the right, he saw, partly concealed a larger room with cushions piled around the walls. He felt a soft breeze from an air duct, saw the outlet cunningly hidden in a pattern of hangings directly ahead of him.",
+      "vi": "Paul che giấu sự bất an bằng cách nhanh chóng quét mắt nhìn quanh phòng. Anh thấy những tấm màn mỏng bên tay phải che khuất một phần căn phòng lớn hơn với những chiếc đệm xếp quanh tường. Anh cảm nhận được một làn gió nhẹ từ ống dẫn khí, nhìn thấy cửa thông gió được giấu khéo léo trong họa tiết của tấm màn ngay phía trước mặt."
+    },
+    {
+      "id": "c045_p0124",
+      "en": "“Do you wish me to help you remove your stillsuit?” Harah asked.",
+      "vi": "“Anh có muốn tôi giúp tháo bộ đồ lọc nước (stillsuit) ra không?” Harah hỏi."
+    },
+    {
+      "id": "c045_p0125",
+      "en": "“No…thank you.”",
+      "vi": "“Không… cảm ơn cô.”"
+    },
+    {
+      "id": "c045_p0126",
+      "en": "“Shall I bring food?”",
+      "vi": "“Tôi mang thức ăn đến nhé?”"
+    },
+    {
+      "id": "c045_p0127",
+      "en": "“Yes.”",
+      "vi": "“Được.”"
+    },
+    {
+      "id": "c045_p0128",
+      "en": "“There is a reclamation chamber off the other room.” She gestured. “For your comfort and convenience when you’re out of your stillsuit.”",
+      "vi": "“Có một phòng tái chế ở phía sau căn phòng kia.” Nàng ra hiệu. “Để anh thoải mái và thuận tiện hơn khi cởi bỏ bộ đồ lọc nước.”"
+    },
+    {
+      "id": "c045_p0129",
+      "en": "“You said we have to leave this sietch,” Paul said. “Shouldn’t we be packing or something?”",
+      "vi": "“Cô nói chúng ta phải rời khỏi Sietch này,” Paul nói. “Chẳng lẽ chúng ta không cần thu dọn hành lý hay làm gì đó sao?”"
+    },
+    {
+      "id": "c045_p0130",
+      "en": "“It will be done in its time,” she said. “The butchers have yet to penetrate to our region.”",
+      "vi": "“Mọi việc sẽ được thực hiện đúng thời điểm,” nàng đáp. “Bọn đồ tể vẫn chưa tiến đến khu vực của chúng ta.”"
+    },
+    {
+      "id": "c045_p0131",
+      "en": "Still she hesitated, staring at him.",
+      "vi": "Nàng vẫn ngập ngừng, nhìn chằm chằm vào anh."
+    },
+    {
+      "id": "c045_p0132",
+      "en": "“What is it?” he demanded.",
+      "vi": "“Có chuyện gì vậy?” anh hỏi."
+    },
+    {
+      "id": "c045_p0133",
+      "en": "“You’ve not the eyes of the Ibad,” she said. “It’s strange but not entirely unattractive.”",
+      "vi": "“Anh không có đôi mắt Ibad,” nàng nói. “Thật lạ, nhưng không phải là không cuốn hút.”"
+    },
+    {
+      "id": "c045_p0134",
+      "en": "“Get the food,” he said. “I’m hungry.”",
+      "vi": "“Đi lấy thức ăn đi,” anh nói. “Tôi đói rồi.”"
+    },
+    {
+      "id": "c045_p0135",
+      "en": "She smiled at him—a knowing, woman’s smile that he found disquieting. “I am your servant,” she said, and whirled away in one lithe motion, ducking behind a heavy wall hanging that revealed another passage before falling back into place.",
+      "vi": "Nàng mỉm cười với anh—một nụ cười đầy ẩn ý của phụ nữ khiến anh cảm thấy bất an. “Tôi là người hầu của anh,” nàng nói, rồi xoay người đi trong một cử động uyển chuyển, cúi người lách qua tấm màn dày che khuất một lối đi khác trước khi nó rủ xuống trở lại."
+    },
+    {
+      "id": "c045_p0136",
+      "en": "Feeling angry with himself, Paul brushed through the thin hanging on the right and into the larger room. He stood there a moment caught by uncertainty. And he wondered where Chani was…Chani who had just lost her father.",
+      "vi": "Cảm thấy giận chính mình, Paul vén tấm màn mỏng bên phải bước vào căn phòng lớn hơn. Anh đứng đó một lúc, lòng đầy hoang mang. Và anh tự hỏi Chani đang ở đâu… Chani, người vừa mất đi người cha của mình."
+    },
+    {
+      "id": "c045_p0137",
+      "en": "*We’re alike in that,* he thought.",
+      "vi": "*Chúng ta giống nhau ở điểm đó,* anh nghĩ."
+    },
+    {
+      "id": "c045_p0138",
+      "en": "A wailing cry sounded from the outer corridors, its volume muffled by the intervening hangings. It was repeated, a bit more distant. And again. Paul realized someone was calling the time. He focused on the fact that he had seen no clocks.",
+      "vi": "Một tiếng kêu than vang lên từ những hành lang bên ngoài, âm lượng bị những tấm màn ngăn cách làm cho dịu bớt. Tiếng kêu lặp lại, xa hơn một chút. Rồi lại một lần nữa. Paul nhận ra có ai đó đang báo giờ. Anh tập trung vào thực tế là mình chưa hề thấy bất kỳ chiếc đồng hồ nào."
+    },
+    {
+      "id": "c045_p0139",
+      "en": "The faint smell of burning creosote bush came to his nostrils, riding on the omnipresent stink of the sietch. Paul saw that he had already suppressed the odorous assault on his senses.",
+      "vi": "Mùi thoang thoảng của bụi cây creosote cháy xộc vào mũi anh, hòa lẫn với mùi hôi đặc trưng của Sietch. Paul nhận ra mình đã sớm chế ngự được sự tấn công của mùi vị lên các giác quan."
+    },
+    {
+      "id": "c045_p0140",
+      "en": "And he wondered again about his mother, how the moving montage of the future would incorporate her…and the daughter she bore. Mutable time-awareness danced around him. He shook his head sharply, focusing his attention on the evidences that spoke of profound depth and breadth in this Fremen culture that had swallowed them.",
+      "vi": "Và anh lại tự hỏi về mẹ mình, về việc dòng chảy biến đổi của tương lai sẽ kết hợp bà vào đó như thế nào… cùng với đứa con gái mà bà đang mang trong bụng. Nhận thức thời gian biến ảo nhảy múa quanh anh. Anh lắc đầu mạnh, tập trung sự chú ý vào những bằng chứng cho thấy chiều sâu và bề rộng đáng kinh ngạc trong nền văn hóa Fremen đã nuốt chửng lấy họ."
+    },
+    {
+      "id": "c045_p0141",
+      "en": "With its subtle oddities.",
+      "vi": "Với những nét kỳ lạ đầy tinh tế của nó."
+    },
+    {
+      "id": "c045_p0142",
+      "en": "He had seen a thing about the caverns and this room, a thing that suggested far greater differences than anything he had yet encountered.",
+      "vi": "Anh đã quan sát được một điều về những hang động và căn phòng này, một điều cho thấy những sự khác biệt lớn lao hơn nhiều so với bất cứ thứ gì anh từng gặp trước đây."
+    },
+    {
+      "id": "c045_p0143",
+      "en": "There was no sign of a poison snooper here, no indication of their use anywhere in the cave warren. Yet he could smell poisons in the sietch stench—strong ones, common ones.",
+      "vi": "Không hề có dấu hiệu của một thiết bị dò độc nào ở đây, cũng chẳng có biểu hiện nào cho thấy chúng được sử dụng trong mê cung hang động này. Thế nhưng, anh vẫn có thể ngửi thấy mùi độc tố lẫn trong cái mùi hôi đặc trưng của Sietch—những loại độc mạnh, những loại độc phổ biến."
+    },
+    {
+      "id": "c045_p0144",
+      "en": "He heard a rustle of hangings, thought it was Harah returning with food, and turned to watch her. Instead, from beneath a displaced pattern of hangings, he saw two young boys—perhaps aged nine and ten—staring out at him with greedy eyes. Each wore a small kindjal-type of crysknife, rested a hand on the hilt.",
+      "vi": "Anh nghe thấy tiếng sột soạt từ những tấm màn, ngỡ rằng Harah đã quay lại với thức ăn nên quay sang nhìn. Thay vào đó, từ bên dưới một tấm màn bị lệch, anh thấy hai cậu bé—có lẽ chừng chín hoặc mười tuổi—đang nhìn chằm chằm vào anh bằng đôi mắt đầy thèm khát. Mỗi đứa đều đeo một con dao răng giun loại nhỏ kiểu kindjal, tay đặt sẵn lên chuôi dao."
+    },
+    {
+      "id": "c045_p0145",
+      "en": "And Paul recalled the stories of the Fremen—that their children fought as ferociously as the adults.",
+      "vi": "Và Paul nhớ lại những câu chuyện về người Fremen—rằng trẻ con của họ chiến đấu hung hãn chẳng kém gì người lớn."
+    }
+  ]
+}

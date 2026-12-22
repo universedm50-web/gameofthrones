@@ -1,0 +1,669 @@
+{
+  "chapter_id": "chapter_011",
+  "source_file": "xhtml/10_Chapter_4.xhtml",
+  "title_en": "Chapter 4",
+  "title_vi": "Chương 4",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c011_p0001",
+      "en": "Humans live best when each has his place to stand, when each knows where he belongs in the scheme of things and what he may achieve. Destroy the place and you destroy the person.",
+      "vi": "Con người sống tốt nhất khi mỗi cá nhân có một chỗ đứng cho riêng mình, khi mỗi người biết rõ vị trí của mình trong trật tự vạn vật và những gì họ có thể đạt được. Hủy hoại chỗ đứng ấy là ngươi hủy hoại cả con người."
+    },
+    {
+      "id": "c011_p0002",
+      "en": "—BENE GESSERIT TEACHING",
+      "vi": "—LỜI DẠY CỦA BENE GESSERIT"
+    },
+    {
+      "id": "c011_p0003",
+      "en": "Miles Teg had not wanted the Gammu assignment. Weapons master to a ghola-child? Even such a ghola-child as this one, with all of the history woven around him. It was an unwanted intrusion into Teg’s well-ordered retirement.",
+      "vi": "Miles Teg vốn không hề muốn nhận nhiệm vụ trên Gammu. Làm bậc thầy vũ khí cho một đứa trẻ ghola ư? Ngay cả đối với một đứa trẻ ghola như thế này, với tất cả lớp lang lịch sử bao quanh nó. Đó là một sự xâm nhập không mong muốn vào quãng đời hưu trí yên bình của Teg."
+    },
+    {
+      "id": "c011_p0004",
+      "en": "But he had lived all of that life as a Military Mentat under the will of the Bene Gesserit and could not compute an act of disobedience.",
+      "vi": "Nhưng ông đã trải qua toàn bộ cuộc đời đó với tư cách là một Quân sư Mentat dưới ý nguyện của Bene Gesserit và không tài nào tính toán nổi một hành vi kháng lệnh."
+    },
+    {
+      "id": "c011_p0005",
+      "en": "*Quis custodiet ipsos custodiet?*",
+      "vi": "*Quis custodiet ipsos custodiet?*"
+    },
+    {
+      "id": "c011_p0006",
+      "en": "Who shall guard the guardians? Who shall see that the guardians commit no offenses?",
+      "vi": "Ai sẽ canh giữ những kẻ canh giữ? Ai sẽ đảm bảo rằng những kẻ canh giữ không phạm tội lỗi?"
+    },
+    {
+      "id": "c011_p0007",
+      "en": "This was a question that Teg had considered carefully on many occasions. It formed one of the basic tenets of his loyalty to the Bene Gesserit. Whatever else you might say about the Sisterhood, they displayed an admirable constancy of purpose.",
+      "vi": "Đây là một câu hỏi mà Teg đã suy ngẫm kỹ lưỡng trong nhiều dịp. Nó cấu thành một trong những nguyên tắc cơ bản trong lòng trung thành của ông đối với Bene Gesserit. Dù người ta có thể nói gì đi nữa về Hội Chị Em, họ vẫn thể hiện một sự kiên định đáng ngưỡng mộ về mục đích."
+    },
+    {
+      "id": "c011_p0008",
+      "en": "*Moral purpose,* Teg labeled it.",
+      "vi": "*Mục đích đạo đức,* Teg đã dán nhãn cho nó như vậy."
+    },
+    {
+      "id": "c011_p0009",
+      "en": "The Bene Gesserit moral purpose agreed completely with Teg’s principles. That those principles were Bene Gesserit–conditioned in him did not enter into the question. Rational thought, especially Mentat rationality, could make no other judgment.",
+      "vi": "Mục đích đạo đức của Bene Gesserit hoàn toàn phù hợp với các nguyên tắc của Teg. Việc những nguyên tắc đó đã được khắc ấn vào ông bởi Bene Gesserit không hề làm phương hại đến vấn đề. Tư duy lý tính, đặc biệt là tư duy lý tính của một Mentat, không thể đưa ra bất kỳ phán quyết nào khác."
+    },
+    {
+      "id": "c011_p0010",
+      "en": "Teg boiled it down to an essence: If only one person followed such guiding principles, this was a better universe. It was never a question of justice. Justice required resort to law and that could be a fickle mistress, subject always to the whims and prejudices of those who administered the laws. No, it was a question of fairness, a concept that went much deeper. The people upon whom judgment was passed must feel the fairness of it.",
+      "vi": "Teg cô đọng nó thành một bản chất cốt lõi: Nếu chỉ có một người tuân theo những nguyên tắc dẫn đường ấy, thì vũ trụ này đã trở nên tốt đẹp hơn rồi. Đó chưa bao giờ là vấn đề công lý. Công lý đòi hỏi phải nhờ cậy đến luật pháp, và thứ đó có thể là một kẻ bề tôi đồng bóng, luôn chịu sự chi phối bởi những thói thất thường và định kiến của những kẻ thực thi luật pháp. Không, đó là vấn đề về sự công bằng, một khái niệm sâu sắc hơn nhiều. Những kẻ phải chịu phán quyết buộc phải cảm nhận được sự công bằng trong đó."
+    },
+    {
+      "id": "c011_p0011",
+      "en": "To Teg, statements such as “the letter of the law must be observed” were dangerous to his guiding principles. Being fair required agreement, predictable constancy and, above all else, loyalty upward and downward in the hierarchy. Leadership guided by such principles required no outside controls. You did your duty because it was right. And you did not obey because that was *predictably* correct. You did it because the rightness was a thing of this moment. Prediction and prescience had nothing whatsoever to do with it.",
+      "vi": "Đối với Teg, những tuyên bố như “phải tuân thủ đúng câu chữ của luật pháp” là những điều nguy hiểm đối với các nguyên tắc dẫn đường của ông. Việc duy trì sự công bằng đòi hỏi sự đồng thuận, tính kiên định có thể dự đoán được và trên hết là lòng trung thành từ trên xuống dưới trong hệ thống phân cấp. Sự lãnh đạo được dẫn dắt bởi những nguyên tắc như vậy không cần đến sự kiểm soát từ bên ngoài. Ngươi làm tròn bổn phận của mình bởi vì điều đó là đúng đắn. Và ngươi không tuân lệnh chỉ vì hành động đó *chắc chắn* là đúng đắn theo dự liệu. Ngươi làm điều đó bởi vì tính đúng đắn là một phẩm chất hiển hiện ngay trong khoảnh khắc này. Sự dự đoán và khả năng tiên tri hoàn toàn không dính dáng gì đến nó."
+    },
+    {
+      "id": "c011_p0012",
+      "en": "Teg knew the Atreides reputation for reliable prescience, but gnomic utterances had no place in his universe. You took the universe as you found it and applied your principles where you could. Absolute commands in the hierarchy were always obeyed. Not that Taraza had made it a question of absolute command, but the implications were there.",
+      "vi": "Teg biết rõ tiếng tăm của nhà Atreides về năng lực tiên tri đáng tin cậy, nhưng những lời sấm truyền tối nghĩa chẳng có chỗ đứng nào trong vũ trụ của ông. Ngươi đón nhận vũ trụ theo cách ngươi tìm thấy nó và áp dụng các nguyên tắc của mình ở bất cứ nơi nào có thể. Những mệnh lệnh tuyệt đối trong hệ thống phân cấp luôn phải được tuân thủ. Không phải Taraza đã biến nó thành một vấn đề mệnh lệnh tuyệt đối, nhưng những hàm ý thì đã rõ mười mươi."
+    },
+    {
+      "id": "c011_p0013",
+      "en": "“You are the perfect person for this task.”",
+      "vi": "“Ông là người hoàn hảo nhất cho nhiệm vụ này.”"
+    },
+    {
+      "id": "c011_p0014",
+      "en": "He had lived a long life with many high points and he was retired with honor. Teg knew he was old, slow and with all the defects of age waiting just at the edges of his awareness, but the call to duty quickened him even while he was forced to put down the wish to say “No.”",
+      "vi": "Ông đã trải qua một cuộc đời dài với nhiều đỉnh cao vinh quang và đã về hưu trong danh dự. Teg biết mình đã già, chậm chạp và mang đầy những khiếm khuyết của tuổi già đang chực chờ ở rìa nhận thức, nhưng tiếng gọi của nhiệm vụ vẫn khiến tinh thần ông phấn chấn ngay cả khi ông phải nén lại mong muốn được thốt lên lời “Không.”"
+    },
+    {
+      "id": "c011_p0015",
+      "en": "The assignment had come from Taraza personally. The powerful senior of all (including the Missionaria Protectiva) singled him out. Not just a Reverend Mother but *the* Reverend Mother Superior.",
+      "vi": "Nhiệm vụ này xuất phát trực tiếp từ chính Taraza. Vị bề trên quyền lực nhất trong tất cả (bao gồm cả Missionaria Protectiva) đã chọn riêng ông. Không chỉ một vị Thánh Mẫu bình thường mà chính là *Bề trên* Thánh Mẫu."
+    },
+    {
+      "id": "c011_p0016",
+      "en": "Taraza came to his retirement sanctuary on Lernaeus. It honored him for her to do this and he knew it. She appeared at his gate unannounced, accompanied only by two acolyte servers and a small guard force, some of whose faces he recognized. Teg had trained them himself. The time of her arrival was interesting. Morning, shortly after his breakfast. She knew the patterns of his life and certainly knew that he was most alert at this hour. So she wanted him awake and at his fullest capabilities.",
+      "vi": "Taraza đã đến khu nhà nghỉ dưỡng hưu trí của ông trên Lernaeus. Việc bà làm vậy là một vinh dự lớn đối với ông và ông thừa hiểu điều đó. Bà xuất hiện tại cổng nhà ông mà không báo trước, chỉ đi cùng hai nữ tu tập sự và một đội vệ binh nhỏ, vài gương mặt trong số đó ông nhận ra. Chính tay Teg đã huấn luyện họ. Thời điểm bà đến thật thú vị. Buổi sáng, ngay sau bữa điểm tâm của ông. Bà nắm rõ nhịp sống của ông và chắc chắn biết rằng đây là lúc tinh thần ông tỉnh táo nhất. Thế nên bà muốn ông phải thức giấc và ở trong trạng thái năng lực sung mãn nhất."
+    },
+    {
+      "id": "c011_p0017",
+      "en": "Patrin, Teg’s old batman, brought Taraza into the east wing sitting room, a small and elegant setting with only solid furniture in it. Teg’s dislike of chairdogs and other living furniture was well known. Patrin had a sour look on his face as he ushered the black-robed Mother Superior into the room. Teg recognized the look immediately. Patrin’s long, pale face with its many age wrinkles might appear an unmoved mask to others, but Teg was alert to the deepened wrinkles beside the man’s mouth, the set stare in the old eyes. So Taraza had said something on the way in here that had disturbed Patrin.",
+      "vi": "Patrin, người hầu cận lâu năm của Teg, dẫn Taraza bước vào phòng khách ở cánh phía đông, một căn phòng nhỏ và thanh lịch chỉ kê những món đồ nội thất bằng gỗ vững chắc. Sự chán ghét của Teg đối với ghế chó và những món đồ nội thất sống khác là điều ai cũng biết. Patrin lộ vẻ mặt khó chịu khi dẫn vị Bề trên khoác áo choàng đen bước vào phòng. Teg nhận ra ngay nét mặt ấy. Gương mặt dài, nhợt nhạt với vô số nếp nhăn tuổi tác của Patrin có thể trông giống như một chiếc mặt nạ vô cảm đối với người khác, nhưng Teg rất nhạy bén trước những nếp nhăn hằn sâu bên khóe miệng người đàn ông, ánh mắt đờ đẫn trong đôi mắt già nua. Vậy là trên đường đi vào đây, Taraza đã nói điều gì đó khiến Patrin bận lòng."
+    },
+    {
+      "id": "c011_p0018",
+      "en": "Tall sliding doors of heavy plaz framed the room’s eastward view down a long sloping lawn to trees beside the river. Taraza paused just inside the room to admire the view.",
+      "vi": "Những cánh cửa trượt cao bằng chất liệu plaz nặng khung bao lấy tầm nhìn hướng đông của căn phòng, trải dài qua bãi cỏ thoai thoải xuống hàng cây ven sông. Taraza dừng bước ngay ngưỡng cửa để ngắm nhìn phong cảnh."
+    },
+    {
+      "id": "c011_p0019",
+      "en": "Without being told, Teg touched a button. Curtains slid across the view and glowglobes came alight. Teg’s action told Taraza he had computed a need for privacy. He emphasized this by ordering Patrin: “Please see that we are not disturbed.”",
+      "vi": "Không cần ai bảo, Teg chạm vào một nút bấm. Những tấm rèm khép lại che khuất khung cảnh bên ngoài và các quả cầu sáng bật sáng. Hành động của Teg ngầm báo cho Taraza biết ông đã tính toán rằng họ cần sự riêng tư. Ông nhấn mạnh điều đó bằng cách ra lệnh cho Patrin: “Hãy đảm bảo rằng không ai làm phiền chúng tôi.”"
+    },
+    {
+      "id": "c011_p0020",
+      "en": "“The orders for the South Farm, sir,” Patrin ventured.",
+      "vi": "“Mệnh lệnh cho Trang trại phía Nam thưa ngài,” Patrin dè dặt lên tiếng."
+    },
+    {
+      "id": "c011_p0021",
+      "en": "“Please see to that yourself. You and Firus know what I want.”",
+      "vi": "“Hãy tự mình lo việc đó đi. Cậu và Firus đều biết tôi muốn gì mà.”"
+    },
+    {
+      "id": "c011_p0022",
+      "en": "Patrin closed the door a little too sharply as he left, a tiny signal but it spoke much to Teg.",
+      "vi": "Patrin khép cửa lại có phần hơi mạnh tay khi rời đi, một tín hiệu rất nhỏ nhưng lại nói lên rất nhiều điều với Teg."
+    },
+    {
+      "id": "c011_p0023",
+      "en": "Taraza moved a pace into the room and examined it. “Lime green,” she said. “One of my favorite colors. Your mother had a fine eye.”",
+      "vi": "Taraza bước một bước vào phòng và quan sát căn phòng. “Màu xanh lá chanh,” bà nói. “Một trong những màu yêu thích của ta. Mẹ cậu có con mắt thẩm mỹ thật tinh tế.”"
+    },
+    {
+      "id": "c011_p0024",
+      "en": "Teg warmed to the remark. He had a deep affection for this building and this land. His family had been here only three generations but their mark was on the place. His mother’s touches had not really been changed in many rooms.",
+      "vi": "Teg cảm thấy ấm lòng trước lời nhận xét đó. Ông dành một tình cảm sâu sắc cho tòa nhà này và mảnh đất này. Gia đình ông mới chỉ định cư ở đây ba thế hệ nhưng dấu ấn của họ đã hằn sâu lên chốn này. Những nét chạm trổ của người mẹ hầu như không hề bị thay đổi ở rất nhiều căn phòng."
+    },
+    {
+      "id": "c011_p0025",
+      "en": "“It’s safe to love land and places,” Teg said.",
+      "vi": "“Yêu mến đất đai và xứ sở là một điều an toàn,” Teg nói."
+    },
+    {
+      "id": "c011_p0026",
+      "en": "“I particularly liked the burnt orange carpets in the hall and the stained glass fanlight over the entry door,” Taraza said. “That fanlight is a real antique, I am sure.”",
+      "vi": "“Ta đặc biệt thích những tấm thảm màu cam cháy ở sảnh và ô cửa sổ kính màu hình rẻ quạt phía trên cửa ra vào,” Taraza nói. “Ô cửa đó chắc chắn là một cổ vật thực sự.”"
+    },
+    {
+      "id": "c011_p0027",
+      "en": "“You did not come here to talk about interior decoration,” Teg said.",
+      "vi": "“Ngài không đến đây để bàn về trang trí nội thất đấy chứ,” Teg nói."
+    },
+    {
+      "id": "c011_p0028",
+      "en": "Taraza chuckled.",
+      "vi": "Taraza bật cười khúc khích."
+    },
+    {
+      "id": "c011_p0029",
+      "en": "She had a high-pitched voice, which the Sisterhood’s training had taught her to use with devastating effectiveness. It was not a voice easy to ignore, even when she appeared most carefully casual as she did now. Teg had seen her in Bene Gesserit Council. Her manner there was powerful and persuasive, every word an indicator of the incisive mind that guided her decisions. He could sense an important decision beneath her demeanor now.",
+      "vi": "Bà sở hữu một chất giọng cao, thứ mà quá trình huấn luyện của Hội Chị Em đã dạy bà cách sử dụng với hiệu quả tàn khốc. Đó không phải là một giọng nói dễ phớt lờ, ngay cả khi bà tỏ ra hết sức thản nhiên như lúc này. Teg từng chứng kiến bà trong Hội đồng Bene Gesserit. Phong thái của bà ở đó thật uy quyền và đầy sức thuyết phục, từng lời nói đều minh chứng cho một bộ óc sắc bén định hướng cho các quyết định của bà. Ông có thể cảm nhận được một quyết định quan trọng đang ẩn giấu đằng sau thái độ của bà lúc này."
+    },
+    {
+      "id": "c011_p0030",
+      "en": "Teg indicated a green upholstered chair at his left. She glanced at it, swept her gaze once more around the room and suppressed a smile.",
+      "vi": "Teg ra hiệu về phía chiếc ghế bọc nệm màu xanh lá ở bên trái mình. Bà liếc nhìn nó, đảo mắt một vòng quanh căn phòng lần nữa và kìm một nụ cười."
+    },
+    {
+      "id": "c011_p0031",
+      "en": "Not a chairdog in the house, she would wager. Teg was an antique surrounding himself with antiques. She seated herself and smoothed her robe while waiting for Teg to take a matching chair facing her.",
+      "vi": "Bà dám cá là chẳng có nổi một con chó ghế *chairdog* nào trong nhà này. Teg là một lão cổ hủ tự vây quanh mình bằng những món đồ cổ. Bà ngồi xuống và vuốt phẳng tà áo trong lúc chờ Teg ngồi vào chiếc ghế đối diện tương xứng với bà."
+    },
+    {
+      "id": "c011_p0032",
+      "en": "“I regret the need to ask that you come out of retirement, Bashar,” she said. “Unfortunately, circumstances give me little choice.”",
+      "vi": "“Ta rất tiếc khi phải yêu cầu ông rời khỏi chốn nghỉ hưu, thưa Bashar,” bà nói. “Đáng tiếc thay, hoàn cảnh không cho ta nhiều lựa chọn.”"
+    },
+    {
+      "id": "c011_p0033",
+      "en": "Teg rested his long arms casually on his chair’s arms, a Mentat in repose, waiting. His attitude said: “Fill my mind with data.”",
+      "vi": "Teg thả lỏng đôi cánh tay dài một cách tự nhiên lên tay vịn ghế, một Mentat đang tĩnh tâm, chờ đợi. Thái độ của ông ngầm nói rằng: “Hãy lấp đầy trí óc tôi bằng dữ liệu đi.”"
+    },
+    {
+      "id": "c011_p0034",
+      "en": "Taraza was momentarily abashed. This was an imposition. Teg was still a regal figure, tall and with that large head topped by gray hair. He was, she knew, four SY short of three hundred. Granting that the Standard Year was some twenty hours less than the so-called primitive year, it was still an impressive age with experiences in Bene Gesserit service that demanded that she respect him. Teg wore, she noted, a light gray uniform with no insignia: carefully tailored trousers and jacket, white shirt open at the throat to reveal a deeply wrinkled neck. There was a glint of gold at his waist and she recognized the Bashar’s sunburst he had received at retirement. How like the utilitarian Teg! He had made the golden bauble into a belt buckle. This reassured her. Teg would understand her problem.",
+      "vi": "Taraza thoáng bối rối. Đây quả là một sự làm phiền. Teg vẫn giữ được phong thái vương giả, cao lớn với chiếc đầu to mái tóc điểm bạc. Theo bà biết, ông còn thiếu bốn Năm Tiêu chuẩn nữa là tròn ba trăm tuổi. Giả sử rằng Năm Tiêu chuẩn ngắn hơn khoảng hai mươi giờ so với cái gọi là năm nguyên thủy, thì đó vẫn là một độ tuổi đáng nể cùng bề dày kinh nghiệm phục vụ Hội Chị Em đòi hỏi bà phải kính trọng ông. Teg đang mặc, bà chú ý, một bộ quân phục màu xám nhạt không có phù hiệu: quần và áo khoác được may đo tỉ mỉ, áo sơ mi trắng mở cổ để lộ chiếc cổ nhăn nheo sâu. Có một tia sáng vàng ở eo ông và bà nhận ra biểu tượng mặt trời tỏa sáng của cấp bậc Bashar mà ông từng nhận khi nghỉ hưu. Đúng là một kẻ thực dụng như Teg! Ông đã biến món đồ trang sức bằng vàng đó thành một chiếc khóa thắt lưng. Điều này khiến bà yên tâm phần nào. Teg sẽ thấu hiểu vấn đề của bà."
+    },
+    {
+      "id": "c011_p0035",
+      "en": "“Could I have a drink of water?” Taraza asked. “It has been a long and tiresome journey. We came the last stage by one of our transports, which we should have replaced five hundred years ago.”",
+      "vi": "“Ta xin ngụm nước được chứ?” Taraza hỏi. “Chặng đường vừa qua thật dài và mệt mỏi. Chặng cuối chúng ta đến đây bằng một chiếc tàu vận tải của hội, thứ mà lẽ ra chúng ta phải thay thế từ năm trăm năm trước rồi.”"
+    },
+    {
+      "id": "c011_p0036",
+      "en": "Teg lifted himself from the chair, went to a wall panel and removed a chilled water bottle and glass from a cabinet behind the panel. He put these on a low table at Taraza’s right hand. “I have melange,” he said.",
+      "vi": "Teg đứng dậy khỏi ghế, tiến đến một tấm ốp tường và lấy ra một chai nước lạnh cùng một cái ly từ chiếc tủ ẩn đằng sau tấm ốp. Ông đặt chúng lên chiếc bàn thấp bên tay phải Taraza. “Tôi có cả hương liệu *melange*,” ông nói."
+    },
+    {
+      "id": "c011_p0037",
+      "en": "“No, thank you, Miles. I’ve my own supply.”",
+      "vi": "“Không, cảm ơn cậu, Miles. Ta có nguồn của riêng mình rồi.”"
+    },
+    {
+      "id": "c011_p0038",
+      "en": "Teg resumed his seat and she noted the signs of stiffness. He was still remarkably supple, however, considering his years.",
+      "vi": "Teg trở lại chỗ ngồi và bà nhận thấy những dấu hiệu cứng khớp. Tuy nhiên, xét theo tuổi tác của ông, ông vẫn cực kỳ dẻo dai."
+    },
+    {
+      "id": "c011_p0039",
+      "en": "Taraza poured herself a half glass of water and drank it in one swallow. She replaced the glass on the side table with elaborate care. How to approach this? Teg’s manner did not fool her. He did not want to leave retirement. Her analysts had warned her about that. Since retirement, he had taken more than a casual interest in farming. His extensive acreage here on Lernaeus was essentially a research garden.",
+      "vi": "Taraza tự rót nửa ly nước và uống một hơi cạn sạch. Bà đặt chiếc ly lại lên chiếc bàn phụ với vẻ cực kỳ cẩn trọng. Phải tiếp cận chuyện này thế nào đây? Thái độ của Teg không đánh lừa được bà. Ông không hề muốn rời khỏi cuộc sống nghỉ hưu. Các nhà phân tích của bà đã cảnh báo bà về điều đó. Kể từ khi nghỉ hưu, ông đã dành sự quan tâm vượt mức bình thường cho việc làm nông. Diện tích đất đai rộng lớn của ông ở Lernaeus này thực chất là một khu vườn nghiên cứu."
+    },
+    {
+      "id": "c011_p0040",
+      "en": "She lifted her gaze and studied him openly. Square shoulders accentuated Teg’s narrow waist. He still kept himself active then. That long face with its sharp lines from the strong bones: typically Atreides. Teg returned her gaze as he always did, demanding attention but open to whatever the Mother Superior might say. His thin mouth was cocked into a slight smile, exposing bright and even teeth.",
+      "vi": "Bà ngẩng đầu lên và chăm chú nhìn ông một cách công khai. Đôi vai vuông vức làm nổi bật vòng eo thon gọn của Teg. Vậy là ông vẫn duy trì sự năng động. Gương mặt dài với những đường nét sắc sảo từ bộ xương chắc khỏe: mang đặc trưng thuần túy của nhà Atreides. Teg nhìn lại bà như mọi khi, đòi hỏi sự tập trung nhưng vẫn cởi mở đón nhận bất cứ điều gì Bề Trên có thể nói. Khóe miệng mỏng của bà cong lên thành một nụ cười nhẹ, để lộ hàm răng trắng đều."
+    },
+    {
+      "id": "c011_p0041",
+      "en": "*He knows I’m uncomfortable,* she thought. *Damn it! He’s just as much a servant of the Sisterhood as I am!*",
+      "vi": "*Hắn biết ta đang cảm thấy không thoải mái,* bà thầm nghĩ. *Chết tiệt thật! Hắn cũng là một kẻ phục vụ cho Hội Kín chẳng kém gì ta!*"
+    },
+    {
+      "id": "c011_p0042",
+      "en": "Teg did not prompt her with questions. His manner remained impeccable, curiously withdrawn. She reminded herself that this was a common trait of Mentats and nothing else should be read into it.",
+      "vi": "Teg không hề gặng hỏi. Thái độ của ông vẫn hoàn hảo, mang một vẻ dửng dưng đến kỳ lạ. Bà tự nhắc nhở bản thân rằng đây là một đặc điểm chung của các Mentat và không nên gán cho nó bất kỳ ý nghĩa nào khác."
+    },
+    {
+      "id": "c011_p0043",
+      "en": "Abruptly, Teg stood and strode to a sideboard at Taraza’s left. He turned, folded his arms across his breast and leaned there looking down at her.",
+      "vi": "Đột nhiên, Teg đứng dậy và sải bước tới chiếc tủ đựng đồ ở bên trái Taraza. Ông quay người, khoanh tay trước ngực và đứng tựa vào đó, cúi xuống nhìn bà."
+    },
+    {
+      "id": "c011_p0044",
+      "en": "Taraza was forced to swivel her chair to face him. *Damn him!* Teg was not going to make this any easier for her. All of the Reverend Mother Examiners had remarked a difficulty in getting Teg to sit for conversation. He preferred to stand, his shoulders held with military stiffness, his gaze aimed downward. Few Reverend Mothers matched his height—more than two meters. This trait, the analysts agreed, was Teg’s way (probably unconscious) of protesting the Sisterhood’s authority over him. None of this, however, showed itself in his other behavior. Teg had always been the most reliable military commander the Sisterhood had ever employed.",
+      "vi": "Taraza buộc phải xoay ghế lại để đối mặt với ông. *Mặc kệ hắn!* Teg không hề có ý định làm cho mọi chuyện trở nên dễ dàng hơn đối với bà. Tất cả các Thánh Mẫu Giám Khảo đều từng phàn nàn về sự khó khăn khi bắt Teg ngồi xuống để trò chuyện. Ông thích đứng hơn, với đôi vai ngẩng cao theo kiểu nhà binh cứng nhắc, ánh mắt hướng xuống dưới. Rất ít Thánh Mẫu có thể bì kịp chiều cao của ông—hơn hai mét. Các nhà phân tích đều đồng ý rằng đặc điểm này là cách của Teg (có lẽ là vô thức) nhằm phản đối quyền lực của Hội Kín đối với ông. Tuy nhiên, không có điều nào trong số này bộc lộ qua những hành vi khác của ông. Teg vẫn luôn là vị tư lệnh quân sự đáng tin cậy nhất mà Hội Kín từng tuyển dụng."
+    },
+    {
+      "id": "c011_p0045",
+      "en": "In a multisociety universe whose major binding forces interacted with complexity despite the simplicity of labels, reliable military commanders were worth their weight in melange many times over. Religions and the common memory of imperial tyrannies always figured in the negotiations but it was economic forces that eventually carried the day and the military *coin* could be entered on anybody’s adding machine. It was there in every negotiation and would be for as long as necessity drove the trading system—the need for particular things (such as spice or the technoproducts of Ix), the need for specialists (such as Mentats or Suk doctors), and all of the other mundane needs for which there were markets: for labor forces, for builders, for designers, for planiformed life, for artists, for exotic pleasures . . .",
+      "vi": "Trong một vũ trụ đa xã hội, nơi các lực lượng liên kết chính tương tác với đầy vẻ phức tạp bất chấp sự đơn giản của các nhãn dán, những tư lệnh quân sự đáng tin cậy có giá trị gấp nhiều lần trọng lượng của họ tính bằng hương liệu. Tôn giáo và ký ức chung về những triều đại bạo chúa luôn xuất hiện trong các cuộc đàm phán, nhưng cuối cùng chính các lực lượng kinh tế mới là yếu tố quyết định thắng lợi, và đồng *tiền* quân sự có thể được ghi vào sổ sách của bất kỳ ai. Nó hiện hữu trong mọi cuộc đàm phán và sẽ vẫn như vậy chừng nào nhu cầu còn thúc đẩy hệ thống thương mại—nhu cầu về những thứ cụ thể (chẳng hạn như hương liệu hoặc các sản phẩm công nghệ từ Ix), nhu cầu về các chuyên gia (như Mentat hoặc bác sĩ trường phái Suk), cùng tất cả những nhu cầu trần tục khác có thị trường riêng: lực lượng lao động, thợ xây dựng, nhà thiết kế, sự sống được quy hoạch, nghệ sĩ, hay những niềm vui kỳ lạ..."
+    },
+    {
+      "id": "c011_p0046",
+      "en": "No legal system could bind such complexity into a whole and this fact quite obviously brought up another necessity—the constant need for arbiters with clout. Reverend Mothers had naturally fallen into this role within the economic web and Miles Teg knew this. He also knew that he was once more being brought out as a bargaining chip. Whether he enjoyed that role did not figure in the negotiations.",
+      "vi": "Không có hệ thống pháp luật nào có thể ràng buộc sự phức tạp đó thành một thể thống nhất, và thực tế này hiển nhiên làm nảy sinh một nhu cầu thiết yếu khác—nhu cầu thường trực về những trọng tài có thế lực. Các Thánh Mẫu đã tự nhiên đảm nhận vai trò này trong mạng lưới kinh tế, và Miles Teg thừa hiểu điều đó. Ông cũng biết rằng mình lại một lần nữa bị đưa ra làm một con bài đàm phán. Việc ông có thích thú với vai trò đó hay không chẳng hề ảnh hưởng gì đến các cuộc thương lượng."
+    },
+    {
+      "id": "c011_p0047",
+      "en": "“It’s not as though you had any family to hold you here,” Taraza said.",
+      "vi": "“Đâu phải là anh vướng bận gia đình nào níu giữ ở đây đâu,” Taraza nói."
+    },
+    {
+      "id": "c011_p0048",
+      "en": "Teg accepted this silently. Yes, his wife had been dead thirty-eight years now. His children were all grown and, with the exception of one daughter, gone from the nest. He had his many personal interests but no family obligations. True.",
+      "vi": "Teg im lặng đón nhận lời đó. Phải, người vợ của ông đã qua đời từ ba mươi tám năm nay. Các con của ông đều đã trưởng thành và, ngoại trừ một cô con gái, đều đã rời khỏi tổ ấm. Ông có rất nhiều sở thích cá nhân nhưng không còn vướng bận nghĩa vụ gia đình nào nữa. Đúng vậy."
+    },
+    {
+      "id": "c011_p0049",
+      "en": "Taraza reminded him then of his long and faithful service to the Sisterhood, citing several memorable achievements. She knew the praise would have little effect on him but it provided her with a needed opening for what must follow.",
+      "vi": "Taraza lúc đó nhắc lại quãng thời gian phục vụ lâu dài và tận tụy của ông cho Hội Kín, đồng thời nhắc đến một số thành tựu đáng nhớ. Bà thừa biết những lời ca tụng ấy chẳng tác động mấy đến ông, nhưng nó tạo cho bà một bước đệm cần thiết để dẫn đến những điều tiếp theo."
+    },
+    {
+      "id": "c011_p0050",
+      "en": "“You have been apprised of your familial resemblance,” she said.",
+      "vi": "“Anh đã được thông báo về nét tương đồng gia tộc của mình rồi chứ,” bà nói."
+    },
+    {
+      "id": "c011_p0051",
+      "en": "Teg inclined his head no more than a millimeter.",
+      "vi": "Teg khẽ nghiêng đầu không quá một milimet."
+    },
+    {
+      "id": "c011_p0052",
+      "en": "“Your resemblance to the first Leto Atreides, grandfather of the Tyrant, is truly remarkable,” she said.",
+      "vi": "“Nét tương đồng giữa anh và Leto Atreides đệ nhất, ông nội của Bạo Chúa, thực sự rất đáng kinh ngạc,” bà nói."
+    },
+    {
+      "id": "c011_p0053",
+      "en": "Teg gave no sign that he heard or agreed. This was merely a datum, something already stored in his copious memory. He knew he bore Atreides genes. He had seen the likeness of Leto I at Chapter House. It had been oddly like looking into a mirror.",
+      "vi": "Teg không hề có biểu hiện gì cho thấy ông nghe thấy hoặc đồng tình. Đây đơn thuần chỉ là một dữ kiện, một thứ đã được lưu trữ sẵn trong trí nhớ phong phú của ông. Ông biết mình mang gien của nhà Atreides. Ông đã từng nhìn thấy dung mạo của Leto I tại Chapter House. Cảm giác đó kỳ lạ giống như đang soi gương vậy."
+    },
+    {
+      "id": "c011_p0054",
+      "en": "“You’re a bit taller,” Taraza said.",
+      "vi": "“Anh cao hơn một chút,” Taraza nói."
+    },
+    {
+      "id": "c011_p0055",
+      "en": "Teg continued to stare down at her.",
+      "vi": "Teg vẫn tiếp tục nhìn chằm chằm xuống bà."
+    },
+    {
+      "id": "c011_p0056",
+      "en": "“Damn it all, Bashar,” Taraza said, “will you at least try to help me?”",
+      "vi": "“Chết tiệt thật, Bashar,” Taraza nói, “anh có thể ít nhất cố gắng giúp tôi một tay được không?”"
+    },
+    {
+      "id": "c011_p0057",
+      "en": "“Is that an order, Mother Superior?”",
+      "vi": "“Đó là mệnh lệnh phải không, thưa Bề Trên?”"
+    },
+    {
+      "id": "c011_p0058",
+      "en": "“No, it’s not an order!”",
+      "vi": "“Không, đó không phải là mệnh lệnh!”"
+    },
+    {
+      "id": "c011_p0059",
+      "en": "Teg smiled slowly. The fact that Taraza allowed herself such an explosion in front of him said many things. She would not do that with people she felt were untrustworthy. And she certainly would not permit herself such an emotional display with a person she considered *merely* an underling.",
+      "vi": "Teg mỉm cười chậm rãi. Việc Taraza cho phép bản thân bộc phát sự tức giận như vậy trước mặt ông đã nói lên rất nhiều điều. Bà sẽ không bao giờ làm thế với những kẻ mà bà cảm thấy không đáng tin cậy. Và bà chắc chắn cũng sẽ không cho phép bản thân thể hiện cảm xúc như vậy trước một kẻ mà bà *chỉ* coi là một thuộc cấp."
+    },
+    {
+      "id": "c011_p0060",
+      "en": "Taraza sat back in her chair and grinned up at him. “All right,” she said. “You’ve had your fun. Patrin said you would be most upset with me if I called you back to duty. I assure you that you are crucial to our plans.”",
+      "vi": "Taraza ngả người ra sau ghế và nhe răng cười nhìn ông. “Được rồi,” bà nói. “Anh đã có những phút giây vui vẻ rồi đấy. Patrin đã nói rằng anh sẽ vô cùng khó chịu với tôi nếu tôi gọi anh trở lại làm nhiệm vụ. Tôi đảm bảo với anh rằng anh là người tối quan trọng đối với các kế hoạch của chúng ta.”"
+    },
+    {
+      "id": "c011_p0061",
+      "en": "“What plans, Mother Superior?”",
+      "vi": "“Kế hoạch gì vậy, thưa Thánh Mẫu?”"
+    },
+    {
+      "id": "c011_p0062",
+      "en": "“We are raising a Duncan Idaho ghola on Gammu. He is almost six years old and ready for military education.”",
+      "vi": "“Chúng ta đang nuôi dưỡng một bản sao ghola Duncan Idaho trên hành tinh Gammu. Nó đã gần sáu tuổi và sẵn sàng cho việc huấn luyện quân sự.”"
+    },
+    {
+      "id": "c011_p0063",
+      "en": "Teg allowed his eyes to widen slightly.",
+      "vi": "Teg khẽ mở lớn đôi mắt."
+    },
+    {
+      "id": "c011_p0064",
+      "en": "“It will be a taxing duty for you,” Taraza said, “but I want you to take over his training and protection as soon as possible.”",
+      "vi": "“Đó sẽ là một nhiệm vụ nặng nhọc đối với anh,” Taraza nói, “nhưng tôi muốn anh tiếp quản việc huấn luyện và bảo vệ nó càng sớm càng tốt.”"
+    },
+    {
+      "id": "c011_p0065",
+      "en": "“My likeness to the Atreides Duke,” Teg said. “You will use me to restore his original memories.”",
+      "vi": "“Ngoại hình của tôi giống với Công tước Atreides,” Teg nói. “Cô sẽ dùng tôi để khôi phục lại những ký ức nguyên thủy của cậu ấy.”"
+    },
+    {
+      "id": "c011_p0066",
+      "en": "“In eight or ten years, yes.”",
+      "vi": "“Trong khoảng tám hoặc mười năm nữa, phải.”"
+    },
+    {
+      "id": "c011_p0067",
+      "en": "“That long!” Teg shook his head. “Why Gammu?”",
+      "vi": "“Lâu đến thế cơ à!” Teg lắc đầu. “Tại sao lại là Gammu?”"
+    },
+    {
+      "id": "c011_p0068",
+      "en": "“His prana-bindu inheritance has been altered by the Bene Tleilax, at our orders. His reflexes will match in speed those of anyone born in our times. Gammu . . . the original Duncan Idaho was born and raised there. Because of the changes in his cellular inheritance we must keep all else as close to the original conditions as possible.”",
+      "vi": "“Hệ gene prana-bindu của nó đã được chỉnh sửa bởi hội Bene Tleilax, theo lệnh của chúng ta. Phản xạ của nó sẽ sánh kịp tốc độ của bất kỳ ai sinh ra trong thời đại chúng ta. Gammu... Duncan Idaho nguyên bản đã được sinh ra và lớn lên ở đó. Do những thay đổi trong di truyền tế bào, chúng ta phải giữ mọi thứ khác sát với điều kiện nguyên bản nhất có thể.”"
+    },
+    {
+      "id": "c011_p0069",
+      "en": "“Why are you doing this?” It was a Mentat’s data-conscious tone.",
+      "vi": "“Tại sao cô lại làm điều này?” Đó là giọng điệu đầy tính dữ liệu của một Mentat."
+    },
+    {
+      "id": "c011_p0070",
+      "en": "“A female child with the ability to control the worms had been discovered on Rakis. We will have use for our ghola there.”",
+      "vi": "“Một đứa trẻ gái có khả năng điều khiển những con giun cát đã được phát hiện trên hành tinh Rakis. Chúng ta sẽ cần đến con ghola của mình ở đó.”"
+    },
+    {
+      "id": "c011_p0071",
+      "en": "“You will breed them?”",
+      "vi": "“Cô sẽ cho chúng giao phối với nhau chứ?”"
+    },
+    {
+      "id": "c011_p0072",
+      "en": "“I am not engaging you as a Mentat. It is your military abilities and your likeness to the original Leto that we need. You know how to restore his original memories when the time comes.”",
+      "vi": "“Tôi không thuê anh với tư cách là một Mentat. Năng lực quân sự và sự tương đồng của anh với Leto nguyên bản mới là điều chúng ta cần. Anh biết cách khôi phục lại ký ức nguyên thủy của cậu ấy khi thời điểm đến.”"
+    },
+    {
+      "id": "c011_p0073",
+      "en": "“So you’re really bringing me back as a Weapons Master.”",
+      "vi": "“Vậy thực chất cô đang đưa tôi trở lại với vai trò Bậc thầy Vũ khí.”"
+    },
+    {
+      "id": "c011_p0074",
+      "en": "“You think that’s a comedown for the man who was Supreme Bashar of all our forces?”",
+      "vi": "“Anh nghĩ đó là sự giáng chức đối với người từng là Đại Tổng tư lệnh toàn bộ lực lượng của chúng ta sao?”"
+    },
+    {
+      "id": "c011_p0075",
+      "en": "“Mother Superior, you command and I obey. But I will not accept this post without full command of all of Gammu’s defenses.”",
+      "vi": "“Thưa Thánh Mẫu, ngài ra lệnh và thần tuân theo. Nhưng thần sẽ không nhận chức vụ này nếu không có toàn quyền chỉ huy mọi hệ thống phòng thủ của Gammu.”"
+    },
+    {
+      "id": "c011_p0076",
+      "en": "“That already has been arranged, Miles.”",
+      "vi": "“Việc đó đã được sắp xếp rồi, Miles.”"
+    },
+    {
+      "id": "c011_p0077",
+      "en": "“You always did know how my mind works.”",
+      "vi": "“Lúc nào cô cũng nắm rõ cách suy nghĩ của tôi.”"
+    },
+    {
+      "id": "c011_p0078",
+      "en": "“And I’ve always been confident of your loyalty.”",
+      "vi": "“Và tôi luôn đặt trọn niềm tin vào lòng trung thành của anh.”"
+    },
+    {
+      "id": "c011_p0079",
+      "en": "Teg pushed himself away from the sideboard and stood a moment in thought, then: “Who will brief me?”",
+      "vi": "Teg rời khỏi chiếc tủ áp tường, đứng trầm ngâm trong giây lát rồi cất lời: “Ai sẽ là người phổ biến thông tin cho tôi?”"
+    },
+    {
+      "id": "c011_p0080",
+      "en": "“Bellonda from Records, the same as before. She will provide you with a cipher to secure the exchange of messages between us.”",
+      "vi": "“Bellonda từ Cục Lưu trữ, vẫn như trước đây. Cô ấy sẽ cung cấp cho anh một mật mã để đảm bảo an toàn cho việc trao đổi thông tin giữa chúng ta.”"
+    },
+    {
+      "id": "c011_p0081",
+      "en": "“I will give you a list of people,” Teg said. “Old comrades and the children of some of them. I will want all of them waiting on Gammu when I arrive.”",
+      "vi": "“Tôi sẽ đưa cho cô một danh sách những người cần tìm,” Teg nói. “Những đồng đội cũ và con cái của một số người trong số họ. Tôi muốn tất cả bọn họ phải túc trực ở Gammu khi tôi đặt chân đến.”"
+    },
+    {
+      "id": "c011_p0082",
+      "en": "“You don’t think any of them will refuse?”",
+      "vi": "“Anh không nghĩ sẽ có ai từ chối chứ?”"
+    },
+    {
+      "id": "c011_p0083",
+      "en": "His look said: *“Don’t be silly!”*",
+      "vi": "Ánh mắt ông ngầm đáp lại: *“Đừng ngốc thế chứ!”*"
+    },
+    {
+      "id": "c011_p0084",
+      "en": "Taraza chuckled and she thought: *There’s a thing we learned well from the original Atreides—how to produce people who command the utmost devotion and loyalty.*",
+      "vi": "Taraza khúc khích cười và thầm nghĩ: *Có một điều chúng ta đã học rất giỏi từ dòng dõi Atreides nguyên bản—đó là cách tạo ra những con người tuyệt đối tận tụy và trung thành.*"
+    },
+    {
+      "id": "c011_p0085",
+      "en": "“Patrin will handle the recruiting,” Teg said. “He won’t accept rank, I know, but he’s to get the full pay and courtesies of a colonel-aide.”",
+      "vi": "“Patrin sẽ lo việc chiêu mộ,” Teg nói. “Tôi biết cậu ấy sẽ không nhận quân hàm đâu, nhưng cậu ấy phải được hưởng toàn bộ mức lương và sự trọng thị của một đại tá tùy viên.”"
+    },
+    {
+      "id": "c011_p0086",
+      "en": "“You will, of course, be restored to the rank of Supreme Bashar,” she said. “We will . . .”",
+      "vi": "“Đương nhiên, anh sẽ được phục hồi quân hàm Đại Bashar,” bà nói. “Chúng ta sẽ . . .”"
+    },
+    {
+      "id": "c011_p0087",
+      "en": "“No. You have Burzmali. We will not weaken him by bringing back his old Commander over him.”",
+      "vi": "“Không. Cô đang có Burzmali. Chúng ta sẽ không làm suy yếu cậu ấy bằng cách đặt vị Chỉ huy cũ lên đầu cậu ấy.”"
+    },
+    {
+      "id": "c011_p0088",
+      "en": "She studied him a moment, then: “We have not yet commissioned Burzmali as . . .”",
+      "vi": "Bà nhìn chăm chú ông một lát rồi cất lời: “Chúng ta vẫn chưa phong chức cho Burzmali làm . . .”"
+    },
+    {
+      "id": "c011_p0089",
+      "en": "“I am well aware of that. My old comrades keep me fully informed of Sisterhood politics. But you and I, Mother Superior, know it’s only a matter of time. Burzmali is the best.”",
+      "vi": "“Tôi thừa biết điều đó. Những đồng đội cũ vẫn cập nhật đầy đủ cho tôi về chính trị của Hội Chị Em. Nhưng cô và tôi, thưa Nữ bề trên, đều biết đó chỉ là vấn đề thời gian. Burzmali là người xuất sắc nhất.”"
+    },
+    {
+      "id": "c011_p0090",
+      "en": "She could only accept this. It was more than a military Mentat’s assessment. It was Teg’s assessment. Another thought struck her.",
+      "vi": "Bà chỉ còn cách chấp nhận điều đó. Nó vượt trên cả sự đánh giá của một Mentat quân sự. Đó chính là nhận định của Teg. Một ý nghĩ khác chợt xẹt qua đầu bà."
+    },
+    {
+      "id": "c011_p0091",
+      "en": "“Then you already knew about our dispute in Council!” she accused. “And you let me . . .”",
+      "vi": "“Hóa ra anh đã biết về cuộc tranh cãi của chúng ta trong Hội Đồng!” bà trách móc. “Và anh đã để tôi . . .”"
+    },
+    {
+      "id": "c011_p0092",
+      "en": "“Mother Superior, if I thought you would produce another monster on Rakis, I would have said so. You trust my decisions; I trust yours.”",
+      "vi": "“Thưa Nữ bề trên, nếu tôi nghĩ cô sẽ tạo ra một con quái vật nữa trên Rakis, tôi đã lên tiếng rồi. Cô tin tưởng các quyết định của tôi; tôi tin tưởng các quyết định của cô.”"
+    },
+    {
+      "id": "c011_p0093",
+      "en": "“Damn you, Miles, we’ve been apart too long.” Taraza stood. “I feel calmer just knowing you’ll be back in harness.”",
+      "vi": "“Mặc thây anh, Miles, chúng ta đã xa nhau quá lâu rồi.” Taraza đứng lên. “Tôi cảm thấy bình tĩnh hơn hẳn khi biết anh sắp quay lại chiến tuyến.”"
+    },
+    {
+      "id": "c011_p0094",
+      "en": "“Harness,” he said. “Yes. Reinstate me as a Bashar on special assignment. That way, when word gets back to Burzmali, there’ll be no silly questions.”",
+      "vi": "“Chiến tuyến,” ông lặp lại. “Phải. Hãy phục chức cho tôi làm Bashar với nhiệm vụ đặc biệt. Bằng cách đó, khi tin tức truyền đến tai Burzmali, sẽ chẳng có câu hỏi ngớ ngẩn nào được đặt ra.”"
+    },
+    {
+      "id": "c011_p0095",
+      "en": "Taraza produced a sheaf of ridulian papers from beneath her robe and passed them to Teg. “I’ve already signed these. Fill in your own reinstatement. The other authorizations are all there, transport vouchers and so on. I give you these orders personally. You are to obey me. You are *my* Bashar, do you understand?”",
+      "vi": "Taraza rút một tập giấy ridulian từ dưới tấm áo choàng và đưa cho Teg. “Tôi đã ký sẵn vào đây rồi. Anh cứ tự điền quyết định phục chức của mình vào. Những giấy phép khác đều có đủ ở đó cả, phiếu đi lại v.v. Tôi trao những mệnh lệnh này cho anh bằng tư cách cá nhân. Anh phải tuân lệnh tôi. Anh là Bashar *của tôi*, anh hiểu chứ?”"
+    },
+    {
+      "id": "c011_p0096",
+      "en": "“Wasn’t I always?” he asked.",
+      "vi": "“Chẳng phải từ trước đến nay vẫn vậy sao?” ông hỏi."
+    },
+    {
+      "id": "c011_p0097",
+      "en": "“It’s more important than ever now. Keep that ghola safe and train him well. He’s your responsibility. And I will back you in that against anyone.”",
+      "vi": "“Bây giờ điều đó còn quan trọng hơn gấp bội. Hãy giữ cho con ghola đó an toàn và huấn luyện nó cho thật tốt. Nó là trách nhiệm của anh. Và tôi sẽ hậu thuẫn anh trong việc đó trước bất kỳ ai.”"
+    },
+    {
+      "id": "c011_p0098",
+      "en": "“I hear Schwangyu commands on Gammu.”",
+      "vi": "“Tôi nghe nói Schwangyu đang nắm quyền chỉ huy ở Gammu.”"
+    },
+    {
+      "id": "c011_p0099",
+      "en": "“Against anyone, Miles. Don’t trust Schwangyu.”",
+      "vi": "“Trước bất kỳ ai, Miles. Đừng tin Schwangyu.”"
+    },
+    {
+      "id": "c011_p0100",
+      "en": "“I see. Will you lunch with us? My daughter has . . .”",
+      "vi": "“Tôi hiểu rồi. Cô có muốn dùng bữa trưa với chúng tôi không? Con gái tôi có . . .”"
+    },
+    {
+      "id": "c011_p0101",
+      "en": "“Forgive me, Miles, but I must get back soonest. I will send Bellonda at once.”",
+      "vi": "“Xin lỗi ngài, Miles, nhưng tôi phải quay về ngay lập tức. Tôi sẽ cử Bellonda đến ngay.”"
+    },
+    {
+      "id": "c011_p0102",
+      "en": "Teg saw her to the door, exchanged a few pleasantries with his old students in her party and watched as they left. They had an armored groundcar waiting in the drive, one of the new models that they obviously had brought with them. Sight of it gave Teg an uneasy feeling.",
+      "vi": "Teg tiễn bà ra cửa, trao đổi vài câu xã giao với những học trò cũ trong đoàn tùy tùng của bà và đứng nhìn họ rời đi. Họ có một chiếc xe bọc thép mặt đất đang đợi ở lối đi, một trong những mẫu xe mới rõ ràng đã được họ mang theo cùng. Cảnh tượng đó mang lại cho Teg một cảm giác bất an."
+    },
+    {
+      "id": "c011_p0103",
+      "en": "*Urgency!*",
+      "vi": "*Sự khẩn cấp!*"
+    },
+    {
+      "id": "c011_p0104",
+      "en": "Taraza had come in person, the Mother Superior herself on a messenger’s errand, knowing what that would reveal to him. Knowing so intimately how the Sisterhood performed, he saw the revelation in what had just happened. The dispute in the Bene Gesserit Council went far deeper than his informants had suggested.",
+      "vi": "Taraza đã thân chinh đến đây, chính Bề trên Nữ tu viện lại đi làm công việc của một sứ giả, ngầm hiểu rõ điều đó sẽ tiết lộ cho ông những gì. Thấu hiểu sâu sắc cách thức hoạt động của Hội Chị Em, ông nhận ra sự thật qua những gì vừa xảy ra. Cuộc tranh chấp trong Hội đồng Bene Gesserit còn sâu xa hơn nhiều so với những gì các mật thám của ông từng gợi ý."
+    },
+    {
+      "id": "c011_p0105",
+      "en": "*“You are my Bashar.”*",
+      "vi": "*“Ngài là Bashar của ta.”*"
+    },
+    {
+      "id": "c011_p0106",
+      "en": "Teg glanced through the sheaf of authorizations and vouchers Taraza had left with him. Already carrying her seal and signature. The trust this implied added to the other things he sensed and increased his disquiet.",
+      "vi": "Teg lướt nhìn chồng giấy phép và phiếu ủy quyền mà Taraza đã để lại cho ông. Chúng đã mang con dấu và chữ ký của bà. Sự tin tưởng ngầm ẩn này càng bồi đắp thêm những linh cảm khác của ông và làm tăng thêm nỗi bất an."
+    },
+    {
+      "id": "c011_p0107",
+      "en": "*“Don’t trust Schwangyu.”*",
+      "vi": "*“Đừng tin Schwangyu.”*"
+    },
+    {
+      "id": "c011_p0108",
+      "en": "He slipped the papers into his pocket and went in search of Patrin. Patrin would have to be briefed, and mollified. They would have to discuss whom to call in for this assignment. He began to list some of the names in his mind. Dangerous duty ahead. It called for only the best people. Damn! Everything on the estate here would have to be passed over to Firus and Dimela. So many details! He felt his pulse quicken as he strode through the house.",
+      "vi": "Ông nhét tập giấy vào túi và đi tìm Patrin. Patrin sẽ cần được thông báo tình hình và xoa dịu. Họ sẽ phải bàn bạc xem nên triệu tập ai cho nhiệm vụ lần này. Ông bắt đầu nhẩm lại một vài cái tên trong đầu. Một nhiệm vụ hiểm nguy đang chờ đợi phía trước. Nó đòi hỏi những con người xuất chúng nhất. Chết tiệt! Mọi thứ trong điền trang này sẽ phải bàn giao lại cho Firus và Dimela. Quá nhiều chi tiết! Ông cảm thấy nhịp tim mình đập nhanh hơn khi bước đi qua ngôi nhà."
+    },
+    {
+      "id": "c011_p0109",
+      "en": "Passing a house guard, one of his old soldiers, Teg paused: “Martin, cancel all of my appointments for today. Find my daughter and tell her to meet me in my study.”",
+      "vi": "Đi ngang qua một lính gác dinh thự, một trong những người lính cũ của mình, Teg dừng lại: “Martin, hãy hủy toàn bộ lịch hẹn của ta trong ngày hôm nay. Tìm con gái ta và bảo nó đến gặp ta ở phòng làm việc.”"
+    },
+    {
+      "id": "c011_p0110",
+      "en": "Word spread through the house and, from there, across the estate. Servants and family, knowing that *The* Reverend Mother Superior had just conversed privately with him, automatically set up a protective screen to keep idle distractions away from Teg. His eldest daughter, Dimela, cut him short when he tried to list details necessary to carry on his experimental farm projects.",
+      "vi": "Tin tức lan truyền khắp ngôi nhà và từ đó lan ra toàn điền trang. Các gia nhân và người nhà, khi biết rằng chính *Vị* Bề trên Nữ tu viện vừa có cuộc trò chuyện riêng tư với ông, đã tự động thiết lập một vành đai bảo vệ để giữ cho những sự xao lãng vô bổ không làm phiền đến Teg. Người con gái cả của ông, Dimela, ngắt lời ngay khi ông định liệt kê các chi tiết cần thiết để duy trì các dự án nông nghiệp thử nghiệm của mình."
+    },
+    {
+      "id": "c011_p0111",
+      "en": "“Father, I am not an infant!”",
+      "vi": "“Cha, con không phải là đứa trẻ sơ sinh!”"
+    },
+    {
+      "id": "c011_p0112",
+      "en": "They were in the small greenhouse attached to his study. Remains of Teg’s lunch sat on the corner of a potting bench. Patrin’s notebook was propped against the wall behind the luncheon tray.",
+      "vi": "Họ đang ở trong nhà kính nhỏ gắn liền với phòng làm việc của ông. Phần bữa trưa còn thừa của Teg nằm ở góc bàn ươm cây. Cuốn sổ tay của Patrin được dựng vào bức tường phía sau khay đựng thức ăn."
+    },
+    {
+      "id": "c011_p0113",
+      "en": "Teg looked sharply at his daughter. Dimela favored him in appearance but not in height. Too angular to be a beauty but she had made a good marriage. They had three fine children, Dimela and Firus.",
+      "vi": "Teg nhìn chằm chằm vào con gái. Dimela có nét mặt giống ông nhưng chiều cao thì không. Quá góc cạnh để có thể coi là một mỹ nhân nhưng con bé đã có một cuộc hôn nhân tốt đẹp. Dimela và Firus đã sinh được ba đứa con ngoan ngoãn."
+    },
+    {
+      "id": "c011_p0114",
+      "en": "“Where is Firus?” Teg asked.",
+      "vi": "“Firus đâu rồi?” Teg hỏi."
+    },
+    {
+      "id": "c011_p0115",
+      "en": "“He’s out seeing to the replanting of the South Farm.”",
+      "vi": "“Anh ấy ra ngoài xem xét việc trồng lại nông trại phía Nam rồi ạ.”"
+    },
+    {
+      "id": "c011_p0116",
+      "en": "“Oh, yes. Patrin mentioned that.”",
+      "vi": "“À, phải rồi. Patrin có nhắc đến chuyện đó.”"
+    },
+    {
+      "id": "c011_p0117",
+      "en": "Teg smiled. It had always pleased him that Dimela had refused the Sisterhood’s bid, preferring to marry Firus, a native of Lernaeus, and remain in her father’s entourage.",
+      "vi": "Teg mỉm cười. Ông vẫn luôn vui lòng vì Dimela đã từ chối lời chiêu mộ của Hội Chị Em, thà kết hôn với Firus, một người gốc Lernaeus, còn hơn và ở lại trong đoàn tùy tùng của cha mình."
+    },
+    {
+      "id": "c011_p0118",
+      "en": "“All I know is that they’re calling you back to duty,” Dimela said. “Is it a dangerous assignment?”",
+      "vi": "“Tất cả những gì con biết là họ đang triệu tập cha trở lại làm nhiệm vụ,” Dimela nói. “Đó có phải là một nhiệm vụ nguy hiểm không?”"
+    },
+    {
+      "id": "c011_p0119",
+      "en": "“You know, you sound exactly like your mother,” Teg said.",
+      "vi": "“Con biết không, con nói chuyện y hệt mẹ con vậy,” Teg nói."
+    },
+    {
+      "id": "c011_p0120",
+      "en": "“So it is dangerous! Damn them, haven’t you done enough for them?”",
+      "vi": "“Vậy đúng là nguy hiểm rồi! Chết tiệt bọn họ, cha đã làm chưa đủ cho họ sao?”"
+    },
+    {
+      "id": "c011_p0121",
+      "en": "“Apparently not.”",
+      "vi": "“Xem ra là chưa.”"
+    },
+    {
+      "id": "c011_p0122",
+      "en": "She turned away from him as Patrin entered the far end of the greenhouse. He heard her speak to Patrin as they passed.",
+      "vi": "Con bé quay lưng đi khi Patrin bước vào đầu kia nhà kính. Ông nghe thấy nó nói với Patrin khi hai người lướt qua nhau."
+    },
+    {
+      "id": "c011_p0123",
+      "en": "“The older he gets the more he gets like a Reverend Mother himself!”",
+      "vi": "“Càng già ông ấy lại càng giống y như một Thánh Mẫu!”"
+    },
+    {
+      "id": "c011_p0124",
+      "en": "What else could she expect? Teg wondered. The son of a Reverend Mother, fathered by a minor functionary of the Combine Honnete Ober Advancer Mercantiles, he had matured in a household that moved to the Sisterhood’s beat. It had been apparent to him at an early age that his father’s allegiance to CHOAM’s interplanetary trading network vanished when his mother objected.",
+      "vi": "Con bé còn mong đợi gì khác chứ? Teg tự hỏi. Là con của một Thánh Mẫu, sinh ra bởi một viên chức cấp thấp của Hiệp hội Thương mại Liên hành tinh CHOAM, ông đã trưởng thành trong một mái ấm tuân theo nhịp điệu của Hội Kín. Ng từ khi còn nhỏ, ông đã nhận ra lòng trung thành của cha mình đối với mạng lưới thương mại liên hành tinh của CHOAM sẽ tan biến ngay khi mẹ ông phản đối."
+    },
+    {
+      "id": "c011_p0125",
+      "en": "This house had been his mother’s house until her death less than a year after his father died. The imprint of her choices lay all around him.",
+      "vi": "Ngôi nhà này từng là nhà của mẹ ông cho đến khi bà qua đời chưa đầy một năm sau cái chết của cha ông. Dấu ấn từ những sự lựa chọn của bà hiện diện khắp nơi xung quanh ông."
+    },
+    {
+      "id": "c011_p0126",
+      "en": "Patrin stopped in front of him. “I came back for my notebook. Have you added any names?”",
+      "vi": "Patrin dừng lại trước mặt ông. “Tôi quay lại lấy cuốn sổ tay. Ngài đã bổ sung cái tên nào chưa?”"
+    },
+    {
+      "id": "c011_p0127",
+      "en": "“A few. You’d better get right on it.”",
+      "vi": "“Một vài cái. Cậu lo mà bắt tay vào việc ngay đi thì hơn.”"
+    },
+    {
+      "id": "c011_p0128",
+      "en": "“Yes, sir!” Patrin did a smart about-face and strode back the way he had come, slapping the notebook against his leg.",
+      "vi": "“Vâng, thưa ngài!” Patrin quay gắt một vòng dứt khoát và sải bước quay lại lối cũ, tay đập đập cuốn sổ vào đùi."
+    },
+    {
+      "id": "c011_p0129",
+      "en": "*He feels it, too,* Teg thought.",
+      "vi": "*Nó cũng cảm nhận được điều đó,* Teg thầm nghĩ."
+    },
+    {
+      "id": "c011_p0130",
+      "en": "Once more, Teg glanced around him. This house was still his mother’s place. After all the years he had lived here, raised a family here! Still her place. Oh, he had built this greenhouse, but the study there had been her private room.",
+      "vi": "Một lần nữa, Teg đưa mắt nhìn quanh. Nơi này vẫn là chốn của mẹ ông. Sau tất cả những năm tháng ông đã sống ở đây, đã gầy dựng gia đình ở đây! Vẫn là chốn của bà. Ồ, ông đã tự tay xây dựng khu nhà kính này, nhưng căn phòng làm việc kia từng là không gian riêng tư của bà."
+    },
+    {
+      "id": "c011_p0131",
+      "en": "Janet Roxbrough of the Lernaeus Roxbroughs. The furnishings, the decor, still her place. Taraza had seen that. He and his wife had changed some of the surface objects, but the core remained Janet Roxbrough’s. No question about the Fish Speaker blood in that lineage. What a prize she had been for the Sisterhood! That she had wed Loschy Teg and lived out her life here, that was the oddity. An undigestible fact until you knew how the Sisterhood’s breeding designs worked over the generations.",
+      "vi": "Janet Roxbrough thuộc dòng dõi Lernaeus Roxbrough. Đồ đạc, cách bài trí, tất cả vẫn mang dấu ấn của bà. Taraza đã nhận ra điều đó. Ông và vợ mình đã thay đổi một số vật dụng bề ngoài, nhưng phần cốt lõi vẫn thuộc về Janet Roxbrough. Không còn nghi ngờ gì về dòng máu Loa Ngữ (Fish Speaker) trong huyết thống đó. Bà ấy quả là một báu vật đối với Hội Kín! Việc bà kết hôn với Loschy Teg và sống trọn cuộc đời mình ở đây mới chính là điều kỳ lạ. Một sự thật khó lòng tiêu hóa trừ khi người ta hiểu các kế hoạch lai giống của Hội Kín vận hành qua các thế hệ ra sao."
+    },
+    {
+      "id": "c011_p0132",
+      "en": "*They’ve done it again,* Teg thought. *They’ve had me waiting in the wings all these years just for this moment.*",
+      "vi": "*Họ lại làm thế một lần nữa,* Teg thầm nghĩ. *Họ đã bắt ta phải chờ đợi nơi hậu trường suốt bao nhiêu năm nay chỉ vì khoảnh khắc này.*"
+    }
+  ]
+}

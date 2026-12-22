@@ -1,0 +1,450 @@
+{
+  "book_title": "A Feast for Crows",
+  "source_epub": "04 A Feast for Crows - George R R Martin.epub",
+  "total_chapters": 63,
+  "total_paragraphs": 8015,
+  "extracted_images": 17,
+  "chapters": [
+    {
+      "chapter_id": "chapter_001",
+      "source_file": "Text/Mart_9780553900323_epub_cvi_r1.htm",
+      "title_en": "COVER",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_002",
+      "source_file": "Text/Mart_9780553900323_epub_tp_r1.htm",
+      "title_en": "TITLE PAGE",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_003",
+      "source_file": "Text/Mart_9780553900323_epub_cop_r1.htm",
+      "title_en": "COPYRIGHT",
+      "section_type": "front_matter",
+      "paragraph_count": 22
+    },
+    {
+      "chapter_id": "chapter_004",
+      "source_file": "Text/Mart_9780553900323_epub_qts_r1.htm",
+      "title_en": "PRAISE FOR GEORGE R. R. MARTIN",
+      "section_type": "front_matter",
+      "paragraph_count": 7
+    },
+    {
+      "chapter_id": "chapter_005",
+      "source_file": "Text/Mart_9780553900323_epub_toc_r1.htm",
+      "title_en": "CONTENTS",
+      "section_type": "front_matter",
+      "paragraph_count": 31
+    },
+    {
+      "chapter_id": "chapter_006",
+      "source_file": "Text/Mart_9780553900323_epub_ded_r1.htm",
+      "title_en": "DEDICATION",
+      "section_type": "front_matter",
+      "paragraph_count": 1
+    },
+    {
+      "chapter_id": "chapter_007",
+      "source_file": "Text/Mart_9780553900323_epub_fm_r1.htm",
+      "title_en": "MAP",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_008",
+      "source_file": "Text/Mart_9780553900323_epub_prl_r1.htm",
+      "title_en": "PROLOGUE",
+      "section_type": "chapter",
+      "paragraph_count": 149
+    },
+    {
+      "chapter_id": "chapter_009",
+      "source_file": "Text/Mart_9780553900323_epub_c01_r1.htm",
+      "title_en": "THE PROPHET",
+      "section_type": "chapter",
+      "paragraph_count": 106
+    },
+    {
+      "chapter_id": "chapter_010",
+      "source_file": "Text/Mart_9780553900323_epub_c02_r1.htm",
+      "title_en": "THE CAPTAIN OF GUARDS",
+      "section_type": "chapter",
+      "paragraph_count": 173
+    },
+    {
+      "chapter_id": "chapter_011",
+      "source_file": "Text/Mart_9780553900323_epub_c03_r1.htm",
+      "title_en": "CERSEI",
+      "section_type": "chapter",
+      "paragraph_count": 83
+    },
+    {
+      "chapter_id": "chapter_012",
+      "source_file": "Text/Mart_9780553900323_epub_c04_r1.htm",
+      "title_en": "BRIENNE",
+      "section_type": "chapter",
+      "paragraph_count": 142
+    },
+    {
+      "chapter_id": "chapter_013",
+      "source_file": "Text/Mart_9780553900323_epub_c05_r1.htm",
+      "title_en": "SAMWELL",
+      "section_type": "chapter",
+      "paragraph_count": 151
+    },
+    {
+      "chapter_id": "chapter_014",
+      "source_file": "Text/Mart_9780553900323_epub_c06_r1.htm",
+      "title_en": "ARYA",
+      "section_type": "chapter",
+      "paragraph_count": 97
+    },
+    {
+      "chapter_id": "chapter_015",
+      "source_file": "Text/Mart_9780553900323_epub_c07_r1.htm",
+      "title_en": "CERSEI",
+      "section_type": "chapter",
+      "paragraph_count": 155
+    },
+    {
+      "chapter_id": "chapter_016",
+      "source_file": "Text/Mart_9780553900323_epub_c08_r1.htm",
+      "title_en": "JAIME",
+      "section_type": "chapter",
+      "paragraph_count": 128
+    },
+    {
+      "chapter_id": "chapter_017",
+      "source_file": "Text/Mart_9780553900323_epub_c09_r1.htm",
+      "title_en": "BRIENNE",
+      "section_type": "chapter",
+      "paragraph_count": 113
+    },
+    {
+      "chapter_id": "chapter_018",
+      "source_file": "Text/Mart_9780553900323_epub_c10_r1.htm",
+      "title_en": "SANSA",
+      "section_type": "chapter",
+      "paragraph_count": 140
+    },
+    {
+      "chapter_id": "chapter_019",
+      "source_file": "Text/Mart_9780553900323_epub_c11_r1.htm",
+      "title_en": "THE KRAKEN’S DAUGHTER",
+      "section_type": "chapter",
+      "paragraph_count": 138
+    },
+    {
+      "chapter_id": "chapter_020",
+      "source_file": "Text/Mart_9780553900323_epub_c12_r1.htm",
+      "title_en": "CERSEI",
+      "section_type": "chapter",
+      "paragraph_count": 123
+    },
+    {
+      "chapter_id": "chapter_021",
+      "source_file": "Text/Mart_9780553900323_epub_c13_r1.htm",
+      "title_en": "THE SOILED KNIGHT",
+      "section_type": "chapter",
+      "paragraph_count": 137
+    },
+    {
+      "chapter_id": "chapter_022",
+      "source_file": "Text/Mart_9780553900323_epub_c14_r1.htm",
+      "title_en": "BRIENNE",
+      "section_type": "chapter",
+      "paragraph_count": 181
+    },
+    {
+      "chapter_id": "chapter_023",
+      "source_file": "Text/Mart_9780553900323_epub_c15_r1.htm",
+      "title_en": "SAMWELL",
+      "section_type": "chapter",
+      "paragraph_count": 77
+    },
+    {
+      "chapter_id": "chapter_024",
+      "source_file": "Text/Mart_9780553900323_epub_c16_r1.htm",
+      "title_en": "JAIME",
+      "section_type": "chapter",
+      "paragraph_count": 142
+    },
+    {
+      "chapter_id": "chapter_025",
+      "source_file": "Text/Mart_9780553900323_epub_c17_r1.htm",
+      "title_en": "CERSEI",
+      "section_type": "chapter",
+      "paragraph_count": 217
+    },
+    {
+      "chapter_id": "chapter_026",
+      "source_file": "Text/Mart_9780553900323_epub_c18_r1.htm",
+      "title_en": "THE IRON CAPTAIN",
+      "section_type": "chapter",
+      "paragraph_count": 136
+    },
+    {
+      "chapter_id": "chapter_027",
+      "source_file": "Text/Mart_9780553900323_epub_c19_r1.htm",
+      "title_en": "THE DROWNED MAN",
+      "section_type": "chapter",
+      "paragraph_count": 95
+    },
+    {
+      "chapter_id": "chapter_028",
+      "source_file": "Text/Mart_9780553900323_epub_c20_r1.htm",
+      "title_en": "BRIENNE",
+      "section_type": "chapter",
+      "paragraph_count": 188
+    },
+    {
+      "chapter_id": "chapter_029",
+      "source_file": "Text/Mart_9780553900323_epub_c21_r1.htm",
+      "title_en": "THE QUEENMAKER",
+      "section_type": "chapter",
+      "paragraph_count": 146
+    },
+    {
+      "chapter_id": "chapter_030",
+      "source_file": "Text/Mart_9780553900323_epub_c22_r1.htm",
+      "title_en": "ARYA",
+      "section_type": "chapter",
+      "paragraph_count": 165
+    },
+    {
+      "chapter_id": "chapter_031",
+      "source_file": "Text/Mart_9780553900323_epub_c23_r1.htm",
+      "title_en": "ALAYNE",
+      "section_type": "chapter",
+      "paragraph_count": 168
+    },
+    {
+      "chapter_id": "chapter_032",
+      "source_file": "Text/Mart_9780553900323_epub_c24_r1.htm",
+      "title_en": "CERSEI",
+      "section_type": "chapter",
+      "paragraph_count": 195
+    },
+    {
+      "chapter_id": "chapter_033",
+      "source_file": "Text/Mart_9780553900323_epub_c25_r1.htm",
+      "title_en": "BRIENNE",
+      "section_type": "chapter",
+      "paragraph_count": 153
+    },
+    {
+      "chapter_id": "chapter_034",
+      "source_file": "Text/Mart_9780553900323_epub_c26_r1.htm",
+      "title_en": "SAMWELL",
+      "section_type": "chapter",
+      "paragraph_count": 116
+    },
+    {
+      "chapter_id": "chapter_035",
+      "source_file": "Text/Mart_9780553900323_epub_c27_r1.htm",
+      "title_en": "JAIME",
+      "section_type": "chapter",
+      "paragraph_count": 169
+    },
+    {
+      "chapter_id": "chapter_036",
+      "source_file": "Text/Mart_9780553900323_epub_c28_r1.htm",
+      "title_en": "CERSEI",
+      "section_type": "chapter",
+      "paragraph_count": 158
+    },
+    {
+      "chapter_id": "chapter_037",
+      "source_file": "Text/Mart_9780553900323_epub_c29_r1.htm",
+      "title_en": "THE REAVER",
+      "section_type": "chapter",
+      "paragraph_count": 139
+    },
+    {
+      "chapter_id": "chapter_038",
+      "source_file": "Text/Mart_9780553900323_epub_c30_r1.htm",
+      "title_en": "JAIME",
+      "section_type": "chapter",
+      "paragraph_count": 173
+    },
+    {
+      "chapter_id": "chapter_039",
+      "source_file": "Text/Mart_9780553900323_epub_c31_r1.htm",
+      "title_en": "BRIENNE",
+      "section_type": "chapter",
+      "paragraph_count": 103
+    },
+    {
+      "chapter_id": "chapter_040",
+      "source_file": "Text/Mart_9780553900323_epub_c32_r1.htm",
+      "title_en": "CERSEI",
+      "section_type": "chapter",
+      "paragraph_count": 134
+    },
+    {
+      "chapter_id": "chapter_041",
+      "source_file": "Text/Mart_9780553900323_epub_c33_r1.htm",
+      "title_en": "JAIME",
+      "section_type": "chapter",
+      "paragraph_count": 159
+    },
+    {
+      "chapter_id": "chapter_042",
+      "source_file": "Text/Mart_9780553900323_epub_c34_r1.htm",
+      "title_en": "CAT OF THE CANALS",
+      "section_type": "chapter",
+      "paragraph_count": 124
+    },
+    {
+      "chapter_id": "chapter_043",
+      "source_file": "Text/Mart_9780553900323_epub_c35_r1.htm",
+      "title_en": "SAMWELL",
+      "section_type": "chapter",
+      "paragraph_count": 56
+    },
+    {
+      "chapter_id": "chapter_044",
+      "source_file": "Text/Mart_9780553900323_epub_c36_r1.htm",
+      "title_en": "CERSEI",
+      "section_type": "chapter",
+      "paragraph_count": 173
+    },
+    {
+      "chapter_id": "chapter_045",
+      "source_file": "Text/Mart_9780553900323_epub_c37_r1.htm",
+      "title_en": "BRIENNE",
+      "section_type": "chapter",
+      "paragraph_count": 150
+    },
+    {
+      "chapter_id": "chapter_046",
+      "source_file": "Text/Mart_9780553900323_epub_c38_r1.htm",
+      "title_en": "JAIME",
+      "section_type": "chapter",
+      "paragraph_count": 165
+    },
+    {
+      "chapter_id": "chapter_047",
+      "source_file": "Text/Mart_9780553900323_epub_c39_r1.htm",
+      "title_en": "CERSEI",
+      "section_type": "chapter",
+      "paragraph_count": 166
+    },
+    {
+      "chapter_id": "chapter_048",
+      "source_file": "Text/Mart_9780553900323_epub_c40_r1.htm",
+      "title_en": "THE PRINCESS IN THE TOWER",
+      "section_type": "chapter",
+      "paragraph_count": 159
+    },
+    {
+      "chapter_id": "chapter_049",
+      "source_file": "Text/Mart_9780553900323_epub_c41_r1.htm",
+      "title_en": "ALAYNE",
+      "section_type": "chapter",
+      "paragraph_count": 230
+    },
+    {
+      "chapter_id": "chapter_050",
+      "source_file": "Text/Mart_9780553900323_epub_c42_r1.htm",
+      "title_en": "BRIENNE",
+      "section_type": "chapter",
+      "paragraph_count": 171
+    },
+    {
+      "chapter_id": "chapter_051",
+      "source_file": "Text/Mart_9780553900323_epub_c43_r1.htm",
+      "title_en": "CERSEI",
+      "section_type": "chapter",
+      "paragraph_count": 159
+    },
+    {
+      "chapter_id": "chapter_052",
+      "source_file": "Text/Mart_9780553900323_epub_c44_r1.htm",
+      "title_en": "JAIME",
+      "section_type": "chapter",
+      "paragraph_count": 144
+    },
+    {
+      "chapter_id": "chapter_053",
+      "source_file": "Text/Mart_9780553900323_epub_c45_r1.htm",
+      "title_en": "SAMWELL",
+      "section_type": "chapter",
+      "paragraph_count": 120
+    },
+    {
+      "chapter_id": "chapter_054",
+      "source_file": "Text/Mart_9780553900323_epub_c46_r1.htm",
+      "title_en": "MEANWHILE, BACK ON THE WALL . . .",
+      "section_type": "chapter",
+      "paragraph_count": 7
+    },
+    {
+      "chapter_id": "chapter_055",
+      "source_file": "Text/Mart_9780553900323_epub_app1_r1.htm",
+      "title_en": "APPENDIX I: THE KINGS AND THEIR COURTS",
+      "section_type": "appendix",
+      "paragraph_count": 267
+    },
+    {
+      "chapter_id": "chapter_056",
+      "source_file": "Text/Mart_9780553900323_epub_app2_r1.htm",
+      "title_en": "APPENDIX II: OTHER HOUSES GREAT AND SMALL",
+      "section_type": "appendix",
+      "paragraph_count": 618
+    },
+    {
+      "chapter_id": "chapter_057",
+      "source_file": "Text/Mart_9780553900323_epub_app3_r1.htm",
+      "title_en": "APPENDIX III: REBELS AND ROGUES SMALLFOLK AND SWORN BROTHERS",
+      "section_type": "appendix",
+      "paragraph_count": 147
+    },
+    {
+      "chapter_id": "chapter_058",
+      "source_file": "Text/Mart_9780553900323_epub_app4_r1.htm",
+      "title_en": "APPENDIX IV: BEYOND THE NARROW SEA",
+      "section_type": "appendix",
+      "paragraph_count": 77
+    },
+    {
+      "chapter_id": "chapter_059",
+      "source_file": "Text/Mart_9780553900323_epub_ack_r1.htm",
+      "title_en": "ACKNOWLEDGMENTS",
+      "section_type": "appendix",
+      "paragraph_count": 6
+    },
+    {
+      "chapter_id": "chapter_060",
+      "source_file": "Text/Mart_9780553900323_epub_ata_r1.htm",
+      "title_en": "ABOUT THE AUTHOR",
+      "section_type": "appendix",
+      "paragraph_count": 2
+    },
+    {
+      "chapter_id": "chapter_061",
+      "source_file": "Text/Mart_9780553900323_epub_adc_r1.htm",
+      "title_en": "ALSO BY GEORGE R.R. MARTIN",
+      "section_type": "appendix",
+      "paragraph_count": 24
+    },
+    {
+      "chapter_id": "chapter_062",
+      "source_file": "Text/Mart_9780553900323_epub_bm1_r1.htm",
+      "title_en": "EXCERPT FROM A DANCE WITH DRAGONS",
+      "section_type": "appendix",
+      "paragraph_count": 6
+    },
+    {
+      "chapter_id": "chapter_063",
+      "source_file": "Text/Mart_9780553900323_epub_bm2_r1.htm",
+      "title_en": "MART_9780553900323_EPUB_BM2_R1",
+      "section_type": "appendix",
+      "paragraph_count": 134
+    }
+  ]
+}

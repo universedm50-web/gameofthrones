@@ -1,0 +1,704 @@
+{
+  "chapter_id": "chapter_023",
+  "source_file": "xhtml/23_Chapter_15.xhtml",
+  "title_en": "Chapter 15",
+  "title_vi": "Chương 15",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c023_p0001",
+      "en": "And he saw a vision of armor. The armor was not his own skin; it was stronger than plasteel. Nothing penetrated his armor—not knife or poison or sand, not the dust of the desert or its desiccating heat. In his right hand he carried the power to make the Coriolis storm, to shake the earth and erode it into nothing. His eyes were fixed upon the Golden Path and in his left hand he carried the scepter of absolute mastery. And beyond the Golden Path, his eyes looked into eternity which he knew to be the food of his soul and of his everlasting flesh.",
+      "vi": "Và cậu nhìn thấy một viễn cảnh về chiếc áo giáp. Bộ giáp ấy không phải là lớp da thịt của chính cậu; nó bền chắc hơn nhựa thép. Không gì có thể xuyên thủng bộ giáp ấy—không dao găm hay độc dược hay cát bụi, không phải bụi sa mạc hay cái nóng làm khô kiệt vạn vật. Tay phải cậu nắm giữ sức mạnh tạo ra cơn bão Coriolis, làm rung chuyển mặt đất và bào mòn nó thành hư vô. Đôi mắt cậu dán chặt vào Con Đường Vàng và tay trái cậu nâng ngọn vương trượng thống trị tuyệt đối. Và vượt qua Con Đường Vàng, mắt cậu nhìn thấu cõi vĩnh hằng, thứ mà cậu biết chính là nguồn nuôi dưỡng cho tâm hồn và thể xác vĩnh cửu của mình."
+    },
+    {
+      "id": "c023_p0002",
+      "en": "—HEIGHIA, MY BROTHER’S DREAM",
+      "vi": "—HEIGHIA, GIẤC MƠ CỦA ANH TRAI TA"
+    },
+    {
+      "id": "c023_p0003",
+      "en": "FROM THE BOOK OF GHANIMA",
+      "vi": "TRÍCH TỪ QUYỂN SÁCH CỦA GHANIMA"
+    },
+    {
+      "id": "c023_p0004",
+      "en": "“It’d be better for me never to become Emperor,” Leto said. “Oh, I don’t imply that I’ve made my father’s mistake and peered into the future with a glass of spice. I say this thing out of selfishness. My sister and I desperately need a time of freedom when we can learn how to live with what we are.”",
+      "vi": "“Sẽ tốt hơn cho con nếu không bao giờ trở thành Hoàng đế,” Leto nói. “Ồ, con không có ý nói rằng con đã phạm phải sai lầm của cha con và nhìn vào tương lai bằng chiếc ly chứa hương liệu. Con nói điều này vì sự ích kỷ. Em gái con và con đang khao khát một khoảng thời gian tự do, nơi chúng con có thể học cách chung sống với bản thể thật của mình.”"
+    },
+    {
+      "id": "c023_p0005",
+      "en": "He fell silent, stared questioningly at the Lady Jessica. He’d spoken his piece as he and Ghanima had agreed. Now what would be their grandmother’s response?",
+      "vi": "Cậu im lặng, ánh mắt dò xét nhìn Phu nhân Jessica. Cậu đã nói lên những điều mà cậu và Ghanima đã thỏa thuận. Giờ thì bà của họ sẽ phản ứng ra sao?"
+    },
+    {
+      "id": "c023_p0006",
+      "en": "Jessica studied her grandson in the low light of glowglobes which illuminated her quarters in Sietch Tabr. It was still early morning of her second day here and she’d already had disturbing reports that the twins had spent a night of vigil outside the sietch. What were they doing? She had not slept well and she felt fatigue acids demanding that she come down from the hyper-level which had sustained her through all the demanding necessities since that crucial performance at the spaceport. This was the sietch of her nightmares—but outside, that was not the desert she remembered. *Where have all the flowers come from?* And the air around her felt too damp. Stillsuit discipline was lax among the young.",
+      "vi": "Jessica đăm đăm nhìn người cháu trai trong ánh sáng mờ ảo của các quả cầu sáng soi rọi căn phòng của bà ở Sietch Tabr. Lúc này hãy còn sớm trong ngày thứ hai bà ở đây, và bà đã nhận được những báo cáo đáng lo ngại rằng cặp song sinh đã trải qua một đêm thức trắng canh gác bên ngoài sietch. Chúng đang làm gì vậy? Bà ngủ không ngon giấc và cảm nhận rõ những axit mệt mỏi đang đòi hỏi bà phải hạ bớt mức độ hưng phấn đã duy trì bà vượt qua mọi nhu cầu cấp bách kể từ màn trình diễn quyết định tại cảng không gian. Đây là sietch của những cơn ác mộng trong bà — nhưng bên ngoài kia, đó không phải là hoang mạc mà bà từng nhớ. *Tất cả những đóa hoa ấy từ đâu ra vậy?* Và không khí quanh bà mang cảm giác quá ẩm ướt. Kỷ luật về bộ đồ lọc nước đã trở nên lỏng lẻo trong giới trẻ."
+    },
+    {
+      "id": "c023_p0007",
+      "en": "“What are you, child, that you need time to learn about yourself?” she asked.",
+      "vi": "“Con là ai, đứa trẻ, mà lại cần thời gian để tìm hiểu về bản thân mình?” bà hỏi."
+    },
+    {
+      "id": "c023_p0008",
+      "en": "He shook his head gently, knowing it to be a bizarre gesture of adulthood on a child’s body, reminding himself that he must keep this woman off balance. “First, I am not a child. Oh . . .” He touched his chest. “This is a child’s body; no doubt of that. But *I* am not a child.”",
+      "vi": "Cậu khẽ lắc đầu, biết rằng đó là một cử chỉ kỳ quặc của người trưởng thành trên thân xác một đứa trẻ, tự nhắc nhở bản thân rằng mình phải khiến người phụ nữ này mất đi thế chủ động. “Thứ nhất, con không phải là một đứa trẻ. Ồ…” Cậu chạm vào ngực mình. “Đây là một thân xác trẻ thơ; không còn nghi ngờ gì nữa. Nhưng *con* không phải là một đứa trẻ.”"
+    },
+    {
+      "id": "c023_p0009",
+      "en": "Jessica chewed her upper lip, disregarding what this betrayed. Her Duke, so many years dead on this accursed planet, had laughed at her when she did this. *“Your one unbridled response,”* he’d called that chewing of the lip. *“It tells me that you’re disturbed, and I must kiss those lips to still their fluttering.”*",
+      "vi": "Jessica cắn nhẹ môi trên, chẳng màng đến việc điều này làm lộ rõ tâm trạng. Vị Công tước của bà, người đã ngã xuống từ nhiều năm trước trên hành tinh bị nguyền rủa này, từng cười lớn khi bà làm thế. *“Phản ứng không màng kiềm chế duy nhất của em,”* ông từng gọi cử chỉ cắn môi đó. *“Nó cho anh biết rằng em đang bận lòng, và anh phải hôn lên đôi môi ấy để chặn đứng cái sự phấp phỏng của chúng.”*"
+    },
+    {
+      "id": "c023_p0010",
+      "en": "Now this grandson who bore the name of her Duke shocked her into heart-pounding stillness merely by smiling and saying: “You are disturbed; I see it by the fluttering of those lips.”",
+      "vi": "Giờ đây, người cháu trai mang tên vị Công tước của bà lại khiến bà chấn động đến mức tim đập thình thịch và chết lặng chỉ bằng một nụ cười và câu nói: “Người đang bận lòng; con thấy điều đó qua sự phấp phỏng của đôi môi kia.”"
+    },
+    {
+      "id": "c023_p0011",
+      "en": "It required the most profound discipline of her Bene Gesserit training to restore a semblance of calm. She managed: “Do you taunt me?”",
+      "vi": "Bà phải huy động đến kỷ luật thâm sâu nhất của quá trình huấn luyện Bene Gesserit mới lấy lại được vẻ điềm tĩnh bề ngoài. Bà cất lời: “Ngươi đang khiêu khích ta đấy à?”"
+    },
+    {
+      "id": "c023_p0012",
+      "en": "“Taunt you? Never. But I must make it clear to you how much we differ. Let me remind you of that sietch orgy so long ago when the Old Reverend Mother gave you her lives and her memories. She tuned herself to you and gave you that . . . that long chain of sausages, each one a person. You have them yet. So you know something of what Ghanima and I experience.”",
+      "vi": "“Khiêu khích Người ư? Không bao giờ. Nhưng con phải làm cho Người thấy rõ chúng ta khác biệt đến nhường nào. Hãy để con nhắc Người nhớ về buổi lễ cuồng hoan ở sietch dạo trước, khi vị Thánh Mẫu Già trao cho Người sinh mạng và ký ức của bà ấy. Bà ấy đã điều chỉnh tần số tâm trí để hòa hợp với Người và trao cho Người thứ đó… chuỗi xúc xích dài dằng dặc ấy, mỗi khúc là một con người. Người vẫn còn giữ chúng. Thế nên Người phần nào hiểu được những gì Ghanima và con đang trải qua.”"
+    },
+    {
+      "id": "c023_p0013",
+      "en": "“And Alia?” Jessica asked, testing him.",
+      "vi": "“Còn Alia thì sao?” Jessica hỏi, dò xét cậu."
+    },
+    {
+      "id": "c023_p0014",
+      "en": "“Didn’t you discuss that with Ghani?”",
+      "vi": "“Bộ Người chưa bàn chuyện đó với Ghani sao?”"
+    },
+    {
+      "id": "c023_p0015",
+      "en": "“I wish to discuss it with you.”",
+      "vi": "“Ta muốn bàn với con.”"
+    },
+    {
+      "id": "c023_p0016",
+      "en": "“Very well. Alia denied what she was and became that which she most feared. The *past-within* cannot be relegated to the unconscious. That is a dangerous course for any human, but for us who are pre-born, it is worse than death. And that is all I will say about Alia.”",
+      "vi": "“Rất sẵn lòng. Alia đã chối bỏ bản ngã của mình và trở thành thứ mà cô ta sợ hãi nhất. *Phần quá khứ ngự trị bên trong* không thể bị đẩy lùi vào cõi vô thức. Đó là một con đường nguy hiểm đối với bất kỳ ai, nhưng với những kẻ sinh ra đã mang ký ức như chúng con, nó còn tồi tệ hơn cái chết. Và đó là tất cả những gì con muốn nói về Alia.”"
+    },
+    {
+      "id": "c023_p0017",
+      "en": "“So you’re not a child,” Jessica said.",
+      "vi": "“Thế nên con không phải là một đứa trẻ,” Jessica nói."
+    },
+    {
+      "id": "c023_p0018",
+      "en": "“I’m millions of years old. That requires adjustments which humans have never before been called upon to make.”",
+      "vi": "“Con đã sống hàng triệu năm tuổi. Điều đó đòi hỏi những sự thích nghi mà chưa từng có con người nào trước đây phải thực hiện.”"
+    },
+    {
+      "id": "c023_p0019",
+      "en": "Jessica nodded, calmer now, much more cautious than she’d been with Ghanima. And where was Ghanima? Why had Leto come here alone?",
+      "vi": "Jessica gật đầu, giờ đây đã bình tĩnh hơn, thận trọng hơn rất nhiều so với khi ở cạnh Ghanima. Và Ghanima đang ở đâu? Tại sao Leto lại đến đây một mình?"
+    },
+    {
+      "id": "c023_p0020",
+      "en": "“Well, grandmother,” he said, “are we Abominations or are we the hope of the Atreides?”",
+      "vi": "“Nào, thưa bà,” cậu nói, “chúng con là Kẻ Ghê Tởm hay chúng con là niềm hy vọng của nhà Atreides?”"
+    },
+    {
+      "id": "c023_p0021",
+      "en": "Jessica ignored the question. “Where is your sister?”",
+      "vi": "Jessica phớt lờ câu hỏi đó. “Chị con đâu?”"
+    },
+    {
+      "id": "c023_p0022",
+      "en": "“She distracts Alia to keep us from being disturbed. It is necessary. But Ghani would say nothing more to you than I’ve said. Didn’t you observe that yesterday?”",
+      "vi": "“Con bé đang đánh lạc hướng Alia để ngăn không cho chúng ta bị quấy rầy. Điều đó là cần thiết. Nhưng Ghani sẽ chẳng nói với bà điều gì khác ngoài những gì con đã nói. Chẳng phải hôm qua bà đã nhận ra điều đó sao?”"
+    },
+    {
+      "id": "c023_p0023",
+      "en": "“What I observed yesterday is my affair. Why do you prattle about Abomination?”",
+      "vi": "“Những gì ta nhận ra hôm qua là chuyện của ta. Sao con lại nói nhảm về Kẻ Ghê Tởm?”"
+    },
+    {
+      "id": "c023_p0024",
+      "en": "“Prattle? Don’t give me your Bene Gesserit cant, grandmother. I’ll feed it back to you, word for word, right out of your own memories. I want more than the fluttering of your lips.”",
+      "vi": "“Nói nhảm ư? Đừng dùng thứ giáo điều Bene Gesserit đó với con, thưa bà. Con sẽ nhai lại nó cho bà nghe, từng từ một, lấy ra từ chính ký ức của bà. Con muốn nhiều hơn là những lời nói hời hợt trên đôi môi bà.”"
+    },
+    {
+      "id": "c023_p0025",
+      "en": "Jessica shook her head, feeling the coldness of this . . . *person* who carried her blood. The resources at his disposal daunted her. She tried to match his tone, asked: “What do you know of my intentions?”",
+      "vi": "Jessica lắc đầu, cảm thấy sự lạnh lẽo của . . . *con người* mang dòng máu của chính mình này. Nguồn lực mà cậu đang nắm giữ khiến bà chùn bước. Bà cố gắng bắt nhịp giọng điệu của cậu, hỏi: “Con biết gì về những ý định của ta?”"
+    },
+    {
+      "id": "c023_p0026",
+      "en": "He sniffed. “You needn’t inquire whether I’ve made the mistake my father made. I’ve not looked outside our garden of time—at least not by seeking it out. Leave absolute knowledge of the future to those moments of *déjà vu* which any human may experience. I *know* the trap of prescience. My father’s life tells me what I need to know about it. No, grandmother: to know the future absolutely is to be trapped into that future absolutely. It collapses time. Present becomes future. I require more freedom than that.”",
+      "vi": "Cậu hừ mũi. “Bà không cần phải dò hỏi xem con có mắc phải sai lầm mà cha con từng mắc hay không. Con chưa từng nhìn ra ngoài khu vườn thời gian của chúng ta—ít nhất là không phải bằng cách chủ động tìm kiếm nó. Hãy để tri thức tuyệt đối về tương lai cho những khoảnh khắc *déjà vu* mà bất kỳ con người nào cũng có thể trải qua. Con *biết* cái bẫy của khả năng tiên tri. Cuộc đời cha con đã cho con biết những gì con cần biết về nó. Không đâu, thưa bà: biết trước tương lai một cách tuyệt đối chính là bị giam cầm vào tương lai đó một cách tuyệt đối. Nó làm sụp đổ thời gian. Hiện tại trở thành tương lai. Con cần nhiều tự do hơn thế.”"
+    },
+    {
+      "id": "c023_p0027",
+      "en": "Jessica felt her tongue twitch with unspoken words. How could she respond to him with something he didn’t already know? This was monstrous! *He’s me! He’s my beloved Leto!* This thought shocked her. Momentarily she wondered if the childish mask might not lapse into those dear features and resurrect . . . *No!*",
+      "vi": "Jessica cảm thấy đầu lưỡi mình chộn rộn những lời chưa nói. Làm sao cô có thể đáp lại cậu bằng một điều gì đó mà cậu chưa hề biết? Thật là quái đản! *Nó là mình! Nó chính là Leto thân yêu của mình!* Suy nghĩ này khiến cô bàng hoàng. Trong khoảnh khắc, cô tự hỏi liệu chiếc mặt nạ trẻ con kia có tan biến để lộ những nét quen thuộc đó và hồi sinh . . . *Không!*"
+    },
+    {
+      "id": "c023_p0028",
+      "en": "Leto lowered his head, looked upward to study her. Yes, she could be maneuvered after all. He said: “When you think of prescience, which I hope is rarely, you’re probably no different from any other. Most people imagine how nice it would be to know tomorrow’s quotation on the price of whale fur. Or whether a Harkonnen will once more govern their homeworld of Giedi Prime? But of course *we* know the Harkonnens without prescience, don’t we, grandmother?”",
+      "vi": "Leto cúi đầu, ngước lên nhìn dò xét bà. Phải, rốt cuộc thì bà vẫn có thể bị thao túng. Cậu nói: “Khi bà nghĩ về khả năng tiên tri, mà con hy vọng là rất hiếm khi, chắc bà cũng chẳng khác gì những người khác. Hầu hết mọi người đều tưởng tượng sẽ tuyệt vời thế nào nếu biết giá thị trường lông thú kình ngư vào ngày mai. Hay liệu một kẻ thuộc nhà Harkonnen có còn cai trị quê hương Giedi Prime của chúng hay không? Nhưng tất nhiên *chúng ta* thì thừa biết về nhà Harkonnen mà chẳng cần đến khả năng tiên tri, phải không thưa bà?”"
+    },
+    {
+      "id": "c023_p0029",
+      "en": "She refused to rise to his baiting. Of course he would know about the cursed Harkonnen blood in his ancestry.",
+      "vi": "Bà từ chối sa bẫy của cậu. Dĩ nhiên là cậu phải biết về dòng máu Harkonnen đáng nguyền rủa trong huyết thống của mình rồi."
+    },
+    {
+      "id": "c023_p0030",
+      "en": "“Who is a Harkonnen?” he asked, goading. “Who is Beast Rabban? Any one of us, eh? But I digress. I speak the popular myth of prescience: to *know* the future absolutely! All of it! What fortunes could be made—and lost—on such absolute knowledge, eh? The rabble believes this. They believe that if a little bit is good, more must be better. How excellent! And if you handed one of them the complete scenario of his life, the unvarying dialogue up to his moment of death—what a hellish gift that’d be. What utter boredom! Every living instant he’d be replaying what he knew absolutely. No deviation. He could anticipate every response, every utterance—over and over and over and over and over and . . .”",
+      "vi": "“Ai là người nhà Harkonnen?” cậu hỏi, ngấm ngầm kích bác. “Ai là Quái vật Rabban? Bất kỳ ai trong chúng ta chăng? Nhưng con lạc đề rồi. Con đang nói về huyền thoại phổ biến của khả năng tiên tri: *biết* trước tương lai một cách tuyệt đối! Tất cả mọi thứ! Người ta có thể kiếm được biết bao tài sản—và mất sạch—nhờ vào thứ kiến thức tuyệt đối đó, phải không? Lũ dân đen tin điều đó. Chúng tin rằng một chút đã tốt thì nhiều hơn chắc chắn sẽ càng tuyệt vời hơn. Thật là xuất sắc! Và nếu bạn trao cho một kẻ trong số chúng toàn bộ kịch bản cuộc đời hắn, những lời thoại bất biến cho đến tận khoảnh khắc hắn chết—đó sẽ là một món quà địa ngục biết bao. Thật là chán ngắt đến cùng cực! Từng giây phút sống hắn sẽ phải phát lại những gì hắn đã biết chắc chắn. Không một chút chệch hướng. Hắn có thể đoán trước mọi phản ứng, mọi lời nói—hết lần này đến lần khác, hết lần này đến lần khác và...”"
+    },
+    {
+      "id": "c023_p0031",
+      "en": "Leto shook his head. “Ignorance has its advantages. A universe of surprises is what I pray for!”",
+      "vi": "Leto lắc đầu. “Sự vô minh có những lợi thế của nó. Một vũ trụ đầy những điều bất ngờ mới là thứ con cầu nguyện!”"
+    },
+    {
+      "id": "c023_p0032",
+      "en": "It was a long speech and, as she listened, Jessica marveled at how his mannerisms, his intonations, echoed his father—her lost son. Even the ideas: these were things Paul might have said.",
+      "vi": "Đó là một bài độc thoại dài và khi lắng nghe, Jessica không khỏi kinh ngạc trước việc dáng điệu, ngữ điệu của cậu gợi nhắc đến người cha—người con trai đã mất của bà. Ngay cả những ý tưởng: đây đều là những điều mà Paul từng nói."
+    },
+    {
+      "id": "c023_p0033",
+      "en": "“You remind me of your father,” she said.",
+      "vi": "“Con khiến ta nhớ đến cha mình,” bà nói."
+    },
+    {
+      "id": "c023_p0034",
+      "en": "“Is that hurtful to you?”",
+      "vi": "“Điều đó làm bà đau lòng sao?”"
+    },
+    {
+      "id": "c023_p0035",
+      "en": "“In a way, but it’s reassuring to know he lives on in you.”",
+      "vi": "“Phần nào là vậy, nhưng thật an lòng khi biết ông ấy vẫn đang sống trong hình hài của con.”"
+    },
+    {
+      "id": "c023_p0036",
+      "en": "“How little you understand of how he lives on in me.”",
+      "vi": "“Bà hiểu quá ít về việc ông ấy đang sống trong con như thế nào.”"
+    },
+    {
+      "id": "c023_p0037",
+      "en": "Jessica found his tone flat but dripping bitterness. She lifted her chin to look directly at him.",
+      "vi": "Jessica nhận thấy giọng điệu của cậu bình thản nhưng lại rỉ máu cay đắng. Cô ngẩng cằm nhìn thẳng vào cậu."
+    },
+    {
+      "id": "c023_p0038",
+      "en": "“Or how your Duke lives in me,” Leto said. “Grandmother, Ghanima is *you*! She’s you to such an extent that your life holds not a single secret from her up to the instant you bore our father. And me! What a catalogue of fleshly recordings am I. There are moments when it is too much to bear. You come here to judge us? You come here to judge Alia? Better that we judge you!”",
+      "vi": "“Hoặc là Công tước của bà đang sống trong con như thế nào,” Leto nói. “Thưa bà, Ghanima chính là *bà*! Con bé chính là bà đến mức cuộc đời bà không hề có lấy một bí mật nào đối với nó cho đến tận khoảnh khắc bà hạ sinh cha chúng con. Và cả con nữa! Con là một danh mục ghi chép đầy những đoạn ký ức bằng xương bằng thịt biết bao. Có những khoảnh khắc vượt quá sức chịu đựng. Bà đến đây để phán xét chúng con sao? Bà đến đây để phán xét Alia ư? Tốt hơn là chúng con phán xét bà đấy!”"
+    },
+    {
+      "id": "c023_p0039",
+      "en": "Jessica demanded answers of herself and found none. What was he doing? Why this emphasis on his difference? Did he court rejection? Had he reached Alia’s condition—Abomination?",
+      "vi": "Jessica tự chất vấn bản thân nhưng chẳng tìm được câu trả lời nào. Cậu đang làm gì thế? Tại sao lại nhấn mạnh vào sự khác biệt của mình như vậy? Cậu đang cố tình chuốc lấy sự cự tuyệt chăng? Cậu đã chạm đến tình trạng của Alia rồi sao—Kẻ Ghê Tởm?"
+    },
+    {
+      "id": "c023_p0040",
+      "en": "“This disturbs you,” he said.",
+      "vi": "“Điều này làm bà bối rối phải không,” cậu nói."
+    },
+    {
+      "id": "c023_p0041",
+      "en": "“It disturbs me.” She permitted herself a futile shrug. “Yes, it disturbs me—and for reasons you know full well. I’m sure you’ve reviewed my Bene Gesserit training. Ghanima admits it. I know Alia . . . did. You know the consequences of your *difference*.”",
+      "vi": "“Ta bối rối đấy.” Bà cho phép mình nhún vai đầy vô vọng. “Được rồi, ta bối rối—và vì những lý do mà con biết rõ hơn ai hết. Ta chắc chắn con đã xem xét qua quá trình huấn luyện Bene Gesserit của ta. Ghanima thừa nhận điều đó. Ta biết Alia . . . đã từng. Con hiểu rõ hậu quả từ sự *khác biệt* của chính con đấy.”"
+    },
+    {
+      "id": "c023_p0042",
+      "en": "He peered upward at her with disturbing intensity. “Almost, we did not take this tack with you,” he said, and there was a sense of her own fatigue in his voice. “We know the fluttering of your lips as your lover knew them. Any bedchamber endearment your Duke whispered is ours to recall at will. You’ve accepted this intellectually, no doubt. But I warn you that intellectual acceptance is not enough. If any of us becomes Abomination—it could be you within us who creates it! Or my father . . . or mother! Your Duke! Any one of you could possess us—and the condition would be the same.”",
+      "vi": "Cậu ngước nhìn bà với sự mãnh liệt đầy bất an. “Suýt chút nữa, chúng con đã không dùng cách này với bà,” cậu nói, và trong giọng nói ấy phảng phất cả sự mệt mỏi của chính bà. “Chúng con biết tiếng thở gấp trên đôi môi bà hệt như người tình của bà từng biết. Bất kỳ lời mật ngọt chốn phòng the nào vị Công tước của bà từng thì thầm đều là thứ chúng con có thể nhớ lại bất cứ lúc nào. Chắc chắn bà đã chấp nhận điều đó về mặt lý trí. Nhưng ta cảnh báo bà rằng sự chấp nhận về mặt lý trí là chưa đủ. Nếu bất kỳ ai trong chúng con trở thành Kẻ Ghê Tởm—rất có thể chính là bà bên trong chúng con tạo ra điều đó! Hoặc cha tôi . . . hay mẹ! Vị Công tước của bà! Bất kỳ ai trong số các người cũng có thể chiếm đoạt chúng con—và tình trạng ấy cũng sẽ y hệt như vậy.”"
+    },
+    {
+      "id": "c023_p0043",
+      "en": "Jessica felt a burning in her chest, dampness in her eyes. “Leto . . .” she managed, allowing herself to use his name at last. She found the pain less than she’d imagined it would be, forced herself to continue. “What is it you want of me?”",
+      "vi": "Jessica cảm thấy lồng ngực mình bỏng rát, khóe mắt cay sè. “Leto . . .” bà xoay xở thốt lên, cuối cùng cũng cho phép mình gọi tên cậu. Bà thấy nỗi đau ấy nhẹ nhàng hơn mình tưởng tượng, tự ép bản thân phải tiếp tục. “Con muốn gì ở ta?”"
+    },
+    {
+      "id": "c023_p0044",
+      "en": "“I would teach my grandmother.”",
+      "vi": "“Con muốn dạy bảo bà của mình.”"
+    },
+    {
+      "id": "c023_p0045",
+      "en": "“Teach me what?”",
+      "vi": "“Dạy ta cái gì?”"
+    },
+    {
+      "id": "c023_p0046",
+      "en": "“Last night, Ghani and I played the mother-father roles almost to our destruction, but we learned much. There are things one can know, given an awareness of conditions. Actions can be predicted. Alia, now—it’s well nigh certainty that she’s plotting to abduct you.”",
+      "vi": "“Đêm qua, Ghani và con đã sắm vai cha-mẹ suýt chút nữa đến mức tự hủy diệt, nhưng chúng con đã học được rất nhiều điều. Có những thứ con người có thể hiểu rõ, miễn là có sự nhận thức về hoàn cảnh. Hành động có thể được dự đoán. Còn Alia bây giờ—gần như chắc chắn là mụ ta đang âm mưu bắt cóc bà.”"
+    },
+    {
+      "id": "c023_p0047",
+      "en": "Jessica blinked, shocked by the swift accusation. She knew this trick well, had employed it many times: set a person up along one line of reasoning, then introduce the shocker from another line. She recovered with a sharp intake of breath.",
+      "vi": "Jessica chớp mắt, chấn động trước lời buộc tội đột ngột. Bà biết rõ thủ thuật này, đã dùng nó rất nhiều lần: đẩy một người theo một luồng suy luận, rồi tung ra đòn chí mạng từ một hướng khác. Bà lấy lại bình tĩnh bằng một hơi thở sâu."
+    },
+    {
+      "id": "c023_p0048",
+      "en": "“I know what Alia has been doing . . . what she *is*, but . . .”",
+      "vi": "“Ta biết Alia đã làm gì . . . mụ *là* ai, nhưng . . .”"
+    },
+    {
+      "id": "c023_p0049",
+      "en": "“Grandmother, pity her. Use your heart as well as your intelligence. You’ve done that before. You pose a threat, and Alia wants the Imperium for her own—at least, the thing she has become wants this.”",
+      "vi": "“Thưa bà, hãy rủ lòng thương cho mụ. Hãy dùng trái tim thay vì chỉ mỗi trí tuệ của bà. Bà đã từng làm thế rồi. Bà đang đặt ra một mối đe dọa, và Alia muốn chiếm lấy Đế Quốc cho riêng mình—ít nhất là thứ mà mụ ta đã trở thành muốn điều đó.”"
+    },
+    {
+      "id": "c023_p0050",
+      "en": "“How do I know this isn’t another Abomination speaking?”",
+      "vi": "“Làm sao ta biết đây không phải là một Kẻ Ghê Tởm khác đang lên tiếng?”"
+    },
+    {
+      "id": "c023_p0051",
+      "en": "He shrugged. “That’s where your heart comes in. Ghani and I know how she fell. It isn’t easy to adjust to the clamor of that inner multitude. Suppress their egos and they will come crowding back every time you invoke a memory. One day—” He swallowed in a dry throat. “—a strong one from that inner pack decides it’s time to share the flesh.”",
+      "vi": "Cậu nhún vai. “Đó là lúc trái tim bà phát huy tác dụng. Ghani và con biết cách mụ ta đã sa ngã. Thật không dễ dàng gì để thích nghi với sự hỗn tạp từ vô số tiếng gọi bên trong tâm trí đó. Hãy kìm nén cái tôi của họ và họ sẽ quay trở lại chen lấn mỗi khi bà gợi nhắc một ký ức. Đến một ngày—” Cậu nuốt khan qua cổ họng khô khốc. “—một kẻ mạnh mẽ trong đám đông bên trong ấy sẽ quyết định đã đến lúc chia sẻ phần xác thịt này.”"
+    },
+    {
+      "id": "c023_p0052",
+      "en": "“And there’s nothing you can do?” She asked the question although she feared the answer.",
+      "vi": "“Và không còn cách nào khác để cứu vãn sao?” Bà cất lời dẫu trong lòng sợ hãi câu trả lời."
+    },
+    {
+      "id": "c023_p0053",
+      "en": "“We believe there is something . . . yes. We cannot succumb to the spice; that’s paramount. And we must not suppress the past entirely. We must use it, make an amalgam of it. Finally we will mix them all into ourselves. We will no longer be our original selves—*but we will not be possessed*.”",
+      "vi": "“Chúng con tin là vẫn có cách . . . vâng. Chúng con không được khuất phục trước hương liệu; đó là điều tối quan trọng. Và chúng con không được phép kìm nén hoàn toàn quá khứ. Chúng con phải sử dụng nó, dung hợp nó thành một thể thống nhất. Cuối cùng, chúng con sẽ hòa quyện tất cả vào chính mình. Chúng con sẽ không còn là bản ngã nguyên thủy của mình nữa—*nhưng chúng con sẽ không bị chiếm đoạt*.”"
+    },
+    {
+      "id": "c023_p0054",
+      "en": "“You speak of a plot to abduct me.”",
+      "vi": "“Con đang nói về âm mưu bắt cóc ta.”"
+    },
+    {
+      "id": "c023_p0055",
+      "en": "“It’s obvious. Wensicia is ambitious for her son. Alia is ambitious for herself, and . . .”",
+      "vi": "“Điều đó quá hiển nhiên. Wensicia có tham vọng cho con trai ả. Alia có tham vọng cho chính mụ, và . . .”"
+    },
+    {
+      "id": "c023_p0056",
+      "en": "“Alia and Farad’n?”",
+      "vi": "“Alia và Farad’n ư?”"
+    },
+    {
+      "id": "c023_p0057",
+      "en": "“That’s not indicated,” he said. “But Alia and Wensicia run parallel courses right now. Wensicia has a sister in Alia’s house. What simpler thing than a message to—”",
+      "vi": "“Không có dấu hiệu cho thấy điều đó,” cậu nói. “Nhưng Alia và Wensicia đang đi trên những con đường song song vào lúc này. Wensicia có một người chị em sống trong dinh thự của Alia. Còn gì đơn giản hơn một thông điệp gửi đến—”"
+    },
+    {
+      "id": "c023_p0058",
+      "en": "“You know of such a message?”",
+      "vi": "“Con biết về một thông điệp như thế sao?”"
+    },
+    {
+      "id": "c023_p0059",
+      "en": "“As though I’d seen it and read its every word.”",
+      "vi": "“Cứ như thể con tận mắt nhìn thấy và đọc được từng từ trong đó vậy.”"
+    },
+    {
+      "id": "c023_p0060",
+      "en": "“But you’ve not seen such a message?”",
+      "vi": "“Nhưng con chưa từng nhìn thấy thông điệp đó?”"
+    },
+    {
+      "id": "c023_p0061",
+      "en": "“No need. I have only to know that the Atreides are all here together on Arrakis. All of the water in one cistern.” He gestured to encompass the planet.",
+      "vi": "“Không cần. Ta chỉ cần biết rằng tất cả người nhà Atreides đều đang ở đây, cùng nhau trên Arrakis. Tất cả lượng nước gom vào một bể chứa.” Cậu khua tay ám chỉ toàn bộ hành tinh."
+    },
+    {
+      "id": "c023_p0062",
+      "en": "“House Corrino wouldn’t dare attack us here!”",
+      "vi": "“Gia tộc Corrino sẽ không dám tấn công chúng ta ở đây đâu!”"
+    },
+    {
+      "id": "c023_p0063",
+      "en": "“Alia would profit if they did.” A sneer in his voice provoked her.",
+      "vi": "“Alia sẽ có lợi nếu chúng làm thế.” Giọng mỉa mai của cậu khiến bà nổi giận."
+    },
+    {
+      "id": "c023_p0064",
+      "en": "“I won’t be patronized by my own grandson!” she said.",
+      "vi": "“Ta không đời nào để chính đứa cháu nội của mình lên lớp dạy đời!” bà nói."
+    },
+    {
+      "id": "c023_p0065",
+      "en": "“Then dammit, woman, stop thinking of me as your grandson! Think of me as your *Duke* Leto!” Tone and facial expression, even the abrupt hand gesture, were so exact that she fell silent in confusion.",
+      "vi": "“Vậy thì chết tiệt, thưa bà, xin đừng coi con là đứa cháu nội của bà nữa! Hãy coi con là *Công tước* Leto của bà đi!” Giọng điệu, biểu cảm khuôn mặt, thậm chí cả cái khoát tay đột ngột của cậu giống hệt đến mức bà sững sờ im bặt."
+    },
+    {
+      "id": "c023_p0066",
+      "en": "In a dry, remote voice, Leto said: “I tried to prepare you. Give me that, at least.”",
+      "vi": "Với giọng khô khốc và xa cách, Leto nói: “Con đã cố chuẩn bị tinh thần cho bà. Ít ra hãy thừa nhận điều đó.”"
+    },
+    {
+      "id": "c023_p0067",
+      "en": "“Why would Alia abduct me?”",
+      "vi": "“Tại sao Alia lại muốn bắt cóc ta?”"
+    },
+    {
+      "id": "c023_p0068",
+      "en": "“To blame it on House Corrino, of course.”",
+      "vi": "“Đương nhiên là để đổ tội cho Gia tộc Corrino rồi.”"
+    },
+    {
+      "id": "c023_p0069",
+      "en": "“I don’t believe it. Even for her, this would be . . . monstrous! Too dangerous! How could she do it without . . . I cannot believe this!”",
+      "vi": "“Ta không tin nổi. Dù là con bé đi chăng nữa, điều này cũng thật... quái đản! Quá nguy hiểm! Nó làm thế bằng cách nào mà không... Ta không thể tin nổi chuyện này!”"
+    },
+    {
+      "id": "c023_p0070",
+      "en": "“When it happens, you’ll believe. Ahh, grandmother, Ghani and I have but to eavesdrop within ourselves and we *know*. It’s simple self-preservation. How else can we even guess at the mistakes being made around us?”",
+      "vi": "“Khi chuyện đó xảy ra, bà sẽ tin. À này, thưa bà nội, Ghani và con chỉ cần lắng nghe trong chính tâm trí mình là *biết* ngay. Đó đơn giản là bản năng sinh tồn. Bằng cách nào khác mà bọn con có thể đoán được những sai lầm đang diễn ra xung quanh mình chứ?”"
+    },
+    {
+      "id": "c023_p0071",
+      "en": "“I do not for a minute accept that abduction is part of Alia’s—”",
+      "vi": "“Ta không đời nào chấp nhận chuyện bắt cóc là một phần trong kế hoạch của Alia—”"
+    },
+    {
+      "id": "c023_p0072",
+      "en": "“Gods below! How can you, a Bene Gesserit, be this dense? The whole Imperium suspects why you’re here. Wensicia’s propagandists are all prepared to discredit you. Alia can’t wait for that to happen. If you go down, House Atreides could suffer a mortal blow.”",
+      "vi": "“Lạy các vị thần dưới đáy sâu! Sao một người thuộc phái Bene Gesserit như bà lại có thể tối tăm đến thế? Toàn bộ Đế Quốc đang nghi ngờ lý do bà có mặt ở đây. Đội ngũ tuyên truyền của Wensicia đã chuẩn bị sẵn sàng để bôi nhọ bà. Alia không thể chờ cho điều đó xảy ra được. Nếu bà ngã ngựa, Gia tộc Atreides sẽ phải chịu một đòn chí mạng.”"
+    },
+    {
+      "id": "c023_p0073",
+      "en": "“What does the whole Imperium suspect?”",
+      "vi": "“Toàn bộ Đế Quốc đang nghi ngờ điều gì?”"
+    },
+    {
+      "id": "c023_p0074",
+      "en": "She measured out the words as coldly as possible, knowing she could not sway this *unchild* with any wile of Voice.",
+      "vi": "Bà thốt ra từng từ lạnh lùng nhất có thể, thừa hiểu rằng mình không thể lung lay sinh vật *không phải trẻ con* này bằng bất kỳ mưu mẹo nào của Giọng Nói."
+    },
+    {
+      "id": "c023_p0075",
+      "en": "“The Lady Jessica plans to breed those twins together!” he rasped. “That’s what the Sisterhood wants. Incest!”",
+      "vi": "“Phu nhân Jessica có ý định cho cặp song sinh đó giao phối với nhau!” cậu nghiến răng gằn từng tiếng. “Đó là những gì Hội Chị Em muốn. Loạn luân!”"
+    },
+    {
+      "id": "c023_p0076",
+      "en": "She blinked. “Idle rumor.” She swallowed. “The Bene Gesserits will not let such a rumor run wild in the Imperium. We still have some influence. Remember that.”",
+      "vi": "Bà chớp mắt. “Tin đồn nhảm nhí.” Bà nuốt khan. “Hội Bene Gesserit sẽ không để một tin đồn như thế lan tràn khắp Đế Quốc. Chúng ta vẫn còn chút ảnh hưởng. Hãy nhớ lấy điều đó.”"
+    },
+    {
+      "id": "c023_p0077",
+      "en": "“Rumor? What rumor? You’ve certainly held your options open on interbreeding us.” He shook his head as she started to speak. “Don’t deny it. Let us pass puberty still living in the same household and *you* in that household, and your *influence* will be no more than a rag waved in the face of a sandworm.”",
+      "vi": "“Tin đồn? Tin đồn gì chứ? Chắc chắn là bà đã để ngỏ mọi lựa chọn về việc cho chúng tôi phối giống cận huyết rồi.” Cậu lắc đầu khi bà định lên tiếng. “Đừng chối. Cứ để chúng tôi qua tuổi dậy thì mà vẫn sống chung một mái nhà và *bà* cũng ở trong cái mái nhà đó, thì *sức ảnh hưởng* của bà chẳng khác nào một mảnh giẻ rách phất phơ trước mặt một con giun cát.”"
+    },
+    {
+      "id": "c023_p0078",
+      "en": "“Do you believe us to be such utter fools?” Jessica asked.",
+      "vi": "“Cháu nghĩ chúng ta là những kẻ ngốc nghếch đến thế sao?” Jessica hỏi."
+    },
+    {
+      "id": "c023_p0079",
+      "en": "“Indeed I do. Your Sisterhood is nothing but a bunch of damn fool old women who haven’t thought beyond their precious breeding program! Ghani and I know the leverage they have. Do *you* think *us* fools?”",
+      "vi": "“Quả thực là vậy. Hội Chị Em của bà chẳng qua chỉ là một lũ đàn bà già ngốc nghếch chết tiệt, những kẻ chẳng bao giờ nhìn xa hơn chương trình nhân giống quý giá của họ! Ghani và con thừa biết họ đang nắm giữ con bài thương lượng nào. Bà có nghĩ *chúng con* là những kẻ ngốc không?”"
+    },
+    {
+      "id": "c023_p0080",
+      "en": "“Leverage?”",
+      "vi": "“Con bài thương lượng?”"
+    },
+    {
+      "id": "c023_p0081",
+      "en": "“They know you’re a Harkonnen! It’ll be in their breeding records: Jessica out of Tanidia Nerus by the Baron Vladimir Harkonnen. That record *accidentally* made public would pull your teeth to—”",
+      "vi": "“Họ biết bà là một kẻ mang dòng máu Harkonnen! Chuyện đó có trong hồ sơ nhân giống của họ: Jessica, con của Tanidia Nerus với Nam tước Vladimir Harkonnen. Nếu hồ sơ đó *vô tình* bị công khai, nó sẽ nhổ sạch răng của bà để—”"
+    },
+    {
+      "id": "c023_p0082",
+      "en": "“You think the Sisterhood would stoop to blackmail?”",
+      "vi": "“Cháu nghĩ Hội Chị Em lại có thể hạ mình đi tống tiền sao?”"
+    },
+    {
+      "id": "c023_p0083",
+      "en": "“I *know* they would. Oh, they coated it sweetly. They told you to investigate the rumors about your daughter. They fed your curiosity and your fears. They invoked your sense of responsibility, made you feel guilty because you’d fled back to Caladan. And they offered you the prospect of *saving* your grandchildren.”",
+      "vi": "“Con *biết* họ sẽ làm thế. Ôi, họ đã bọc nó lại bằng một lớp vỏ ngọt ngào. Họ bảo bà điều tra những tin đồn về con gái mình. Họ khơi gợi sự tò mò và nỗi sợ hãi của bà. Họ khơi dậy tinh thần trách nhiệm, khiến bà cảm thấy tội lỗi vì đã trốn chạy trở về Caladan. Và họ vẽ ra trước mắt bà viễn cảnh *cứu lấy* các cháu mình.”"
+    },
+    {
+      "id": "c023_p0084",
+      "en": "Jessica could only stare at him in silence. It was as though he’d eavesdropped on the emotional meetings with her Proctors from the Sisterhood. She felt completely subdued by his words, and now began to accept the possibility that he spoke truth when he said Alia planned abduction.",
+      "vi": "Jessica chỉ có thể trân trân nhìn cậu ta trong im lặng. Cảm giác như thể cậu đã lén nghe những cuộc họp đầy cảm xúc giữa bà với các Giám thị bề trên trong Hội Chị Em. Bà cảm thấy hoàn toàn suy sụp trước những lời của cậu, và giờ đây bắt đầu chấp nhận khả năng rằng cậu đang nói thật khi cho biết Alia đang âm mưu bắt cóc."
+    },
+    {
+      "id": "c023_p0085",
+      "en": "“You see, grandmother, I have a difficult decision to make,” he said. “Do I follow the Atreides mystique? Do I live for my subjects . . . and die for them? Or do I choose another course—one which would permit me to live thousands of years?”",
+      "vi": "“Bà thấy đấy, thưa bà ngoại, con đang phải đưa ra một quyết định khó khăn,” cậu nói. “Con có nên đi theo hào quang thần bí của nhà Atreides không? Con có nên sống vì thần dân của mình... và chết vì họ không? Hay con nên chọn một con đường khác—một con đường cho phép con sống tới hàng ngàn năm?”"
+    },
+    {
+      "id": "c023_p0086",
+      "en": "Jessica recoiled involuntarily. These words spoken so easily touched on a subject the Bene Gesserits made almost unthinkable. Many Reverend Mothers could choose that course . . . or try it. The manipulation of internal chemistry was available to initiates of the Sisterhood. But if one did it, sooner or later all would try it. There could be no concealing such an accumulation of ageless women. They knew for a certainty that this course would lead them to destruction. Short-lived humanity would turn upon them. No—it was unthinkable.",
+      "vi": "Jessica vô thức lùi lại. Những lời nói được thốt ra một cách nhẹ nhàng ấy chạm vào một chủ đề mà các nữ tu Bene Gesserit gần như coi là điều cấm kỵ. Rất nhiều Thánh Mẫu có thể chọn con đường đó... hoặc thử nghiệm nó. Việc kiểm soát sinh hóa bên trong là điều nằm trong tầm tay của các thành viên nhập môn Hội Chị Em. Nhưng nếu một người làm vậy, sớm hay muộn tất cả mọi người cũng sẽ thử. Không thể nào che giấu một tập hợp những người phụ nữ trường sinh như thế. Họ biết chắc chắn rằng con đường này sẽ dẫn đến sự diệt vong của chính họ. Nhân loại đoản mệnh sẽ quay lưng chống lại họ. Không—đó là điều không thể tưởng tượng nổi."
+    },
+    {
+      "id": "c023_p0087",
+      "en": "“I don’t like the trend of your thoughts,” she said.",
+      "vi": "“Ta không thích hướng suy nghĩ của cháu chút nào,” bà nói."
+    },
+    {
+      "id": "c023_p0088",
+      "en": "“You don’t understand my thoughts,” he said. “Ghani and I . . .” He shook his head. “Alia had it in her grasp and threw it away.”",
+      "vi": "“Bà không hiểu suy nghĩ của con đâu,” cậu nói. “Ghani và con...” Cậu lắc đầu. “Alia đã nắm giữ nó trong tầm tay rồi lại vứt bỏ đi.”"
+    },
+    {
+      "id": "c023_p0089",
+      "en": "“Are you sure of that? I’ve already sent word to the Sisterhood that Alia practices the unthinkable. Look at her! She’s not aged a day since last I . . .”",
+      "vi": "“Cháu chắc chứ? Ta đã gửi tin cho Hội Chị Em rằng Alia đang thực hiện điều cấm kỵ đó. Hãy nhìn con bé xem! Nó không già đi một ngày nào kể từ lần cuối ta...”"
+    },
+    {
+      "id": "c023_p0090",
+      "en": "“Oh, that!” He dismissed Bene Gesserit body balance with a wave of his hand. “I’m speaking of something else—a perfection of being far beyond anything humans have ever before achieved.”",
+      "vi": "“Ồ, chuyện đó á!” Cậu phẩy tay gạt phăng nghệ thuật kiểm soát cơ thể của Bene Gesserit đi. “Con đang nói đến một thứ khác—sự hoàn hảo của bản thể vượt xa bất cứ điều gì con người từng đạt được trước đây.”"
+    },
+    {
+      "id": "c023_p0091",
+      "en": "Jessica remained silent, aghast at how easily he’d lifted her disclosure from her. He’d know surely that such a message represented a death sentence on Alia. And no matter how he changed the words, he could only be talking about committing the same offense. Didn’t he know the peril of his words?",
+      "vi": "Jessica vẫn giữ im lặng, bàng hoàng vì cậu đã dễ dàng lấy đi bí mật mà bà vừa tiết lộ đến thế. Cậu chắc chắn thừa biết rằng một thông điệp như vậy chẳng khác nào bản án tử hình dành cho Alia. Và dù cậu có đổi cách nói thế nào đi nữa, thì cậu cũng chỉ đang ám chỉ việc phạm phải chính tội ác đó mà thôi. Chẳng lẽ cậu không biết sự nguy hiểm trong lời nói của mình sao?"
+    },
+    {
+      "id": "c023_p0092",
+      "en": "“You must explain,” she said finally.",
+      "vi": "“Cháu phải giải thích rõ,” cuối cùng bà lên tiếng."
+    },
+    {
+      "id": "c023_p0093",
+      "en": "“How?” he asked. “Unless you understand that Time isn’t what it appears, I can’t even begin to explain. My father suspected it. He stood at the edge of realization, but fell back. Now it’s up to Ghani and me.”",
+      "vi": "“Bằng cách nào?” cậu hỏi. “Trừ khi bà hiểu rằng Thời Gian không giống như những gì nó thể hiện, còn nếu không thì con thậm chí chẳng thể bắt đầu giải thích nổi. Cha con đã hoài nghi điều đó. Người đã đứng ở mép vực của sự thấu tỏ, nhưng lại lùi bước. Giờ đây, mọi chuyện phụ thuộc vào Ghani và con.”"
+    },
+    {
+      "id": "c023_p0094",
+      "en": "“I insist that you explain,” Jessica said and she fingered the poisoned needle she held beneath a fold of her robe. It was the gom jabbar, so deadly that the slightest prick of it killed within seconds. And she thought: *They warned me I might have to use it*. The thought sent the muscles of her arm trembling in waves and she was thankful for the concealing robe.",
+      "vi": "“Ta bắt cháu phải giải thích,” Jessica nói và bà đưa ngón tay khẽ chạm vào chiếc kim tẩm độc giấu dưới vạt áo. Đó chính là chiếc gom jabbar, thứ vũ khí chết chóc đến mức chỉ một vết chích nhẹ cũng đủ cướp đi sinh mạng trong vòng vài giây. Và bà nghĩ: *Họ đã cảnh báo rằng có thể ta sẽ phải dùng đến nó*. Ý nghĩ ấy khiến các cơ trên cánh tay bà run lên từng hồi và bà thầm cảm ơn chiếc áo choàng đã che giấu điều đó."
+    },
+    {
+      "id": "c023_p0095",
+      "en": "“Very well,” he sighed. “First, as to Time: there is no difference between ten thousand years and one year; no difference between one hundred thousand years and a heartbeat. No difference. That is the first fact about Time. And the second fact: the entire universe with all of its Time is within me.”",
+      "vi": "“Được thôi,” cậu thở dài. “Thứ nhất, về Thời Gian: không có sự khác biệt nào giữa mười ngàn năm và một năm; không có sự khác biệt giữa một trăm ngàn năm và một nhịp đập của trái tim. Không có sự khác biệt nào cả. Đó là sự thật đầu tiên về Thời Gian. Và sự thật thứ hai: toàn bộ vũ trụ cùng tất cả Thời Gian của nó đều nằm bên trong con.”"
+    },
+    {
+      "id": "c023_p0096",
+      "en": "“What nonsense is this?” she demanded.",
+      "vi": "“Thứ vô nghĩa lý gì thế này?” bà gặng hỏi."
+    },
+    {
+      "id": "c023_p0097",
+      "en": "“You see? You don’t understand. I will try to explain in another way, then.” He raised his right hand to illustrate, moving it as he spoke. “We go forward, we come back.”",
+      "vi": "“Bà thấy chưa? Bà không hiểu. Vậy thì con sẽ thử giải thích theo một cách khác.” Cậu giơ tay phải lên để minh họa, cử động bàn tay theo lời mình nói. “Chúng ta tiến về phía trước, chúng ta quay trở lại.”"
+    },
+    {
+      "id": "c023_p0098",
+      "en": "“Those words explain nothing!”",
+      "vi": "“Những lời đó chẳng giải thích được gì cả!”"
+    },
+    {
+      "id": "c023_p0099",
+      "en": "“That is correct,” he said. “There are things which words cannot explain. You must experience them without words. But you are not prepared for such a venture, just as when you look at me you do not see me.”",
+      "vi": "“Đúng vậy,” cậu nói. “Có những thứ mà ngôn từ không thể giải thích nổi. Bà phải trải nghiệm chúng mà không cần dùng đến ngôn từ. Nhưng bà chưa sẵn sàng cho một cuộc hành trình như vậy, cũng giống như khi bà nhìn con mà không thực sự nhìn thấy con.”"
+    },
+    {
+      "id": "c023_p0100",
+      "en": "“But . . . I’m looking directly at you. Of course I see you!” She glared at him. His words reflected knowledge of the Zensunni Codex as she’d been taught it in the Bene Gesserit schools: play of words to confuse one’s understanding of philosophy.",
+      "vi": "“Nhưng... ta đang nhìn thẳng vào cháu đây. Dĩ nhiên là ta thấy cháu rồi!” Bà trừng mắt nhìn cậu. Những lời của cậu phản ánh sự hiểu biết về Kinh Zensunni như những gì bà từng được dạy trong các trường phái Bene Gesserit: cách chơi chữ nhằm làm rối loạn sự thấu hiểu triết lý của người khác."
+    },
+    {
+      "id": "c023_p0101",
+      "en": "“Some things occur beyond your control,” he said.",
+      "vi": "“Có những thứ xảy ra nằm ngoài tầm kiểm soát của bà,” cậu nói."
+    },
+    {
+      "id": "c023_p0102",
+      "en": "“How does that explain this . . . this *perfection* which is so far beyond other human experiences?”",
+      "vi": "“Làm sao điều đó giải thích được thứ này... sự *hoàn hảo* vượt xa mọi trải nghiệm của con người này?”"
+    },
+    {
+      "id": "c023_p0103",
+      "en": "He nodded. “If one delays old age or death by the use of melange or by that learned adjustment of fleshly balance which you Bene Gesserits so rightly fear, such a delay invokes only an illusion of control. Whether one walks rapidly through the sietch or slowly, one traverses the sietch. And that passage of time is experienced internally.”",
+      "vi": "Cậu gật đầu. “Nếu người ta trì hoãn tuổi già hoặc cái chết bằng cách sử dụng melange hoặc bằng sự điều chỉnh trạng thái cân bằng thể xác đã được học hỏi mà các bà thuộc hội Bene Gesserit hằng khiếp sợ, thì sự trì hoãn ấy chỉ gợi lên ảo tưởng về quyền kiểm soát. Dù ta đi nhanh qua sietch hay đi chậm, ta vẫn đang vượt qua sietch đó. Và sự trôi đi của thời gian ấy được trải nghiệm từ bên trong.”"
+    },
+    {
+      "id": "c023_p0104",
+      "en": "“Why do you bandy words this way? I cut my wisdom teeth on such nonsense long before even your father was born.”",
+      "vi": "“Tại sao cháu lại chơi chữ theo cách này? Ta đã mọc răng khôn với những thứ vô nghĩa như vậy từ trước khi cha cháu còn chưa ra đời.”"
+    },
+    {
+      "id": "c023_p0105",
+      "en": "“But only the teeth grew,” he said.",
+      "vi": "“Nhưng chỉ có răng là mọc thôi,” cậu nói."
+    },
+    {
+      "id": "c023_p0106",
+      "en": "“Words! Words!”",
+      "vi": "“Ngôn từ! Toàn là ngôn từ!”"
+    },
+    {
+      "id": "c023_p0107",
+      "en": "“Ahhh, you’re very close!”",
+      "vi": "“Àhh, bà đã rất gần rồi đấy!”"
+    },
+    {
+      "id": "c023_p0108",
+      "en": "“Hah!”",
+      "vi": "“Hừ!”"
+    },
+    {
+      "id": "c023_p0109",
+      "en": "“Grandmother?”",
+      "vi": "“Bà nội?”"
+    },
+    {
+      "id": "c023_p0110",
+      "en": "“Yes?”",
+      "vi": "“Gì thế?”"
+    },
+    {
+      "id": "c023_p0111",
+      "en": "He held his silence for a long space. Then: “You see? You can still respond as yourself.” He smiled at her. “But you cannot see past the shadows. I am here.” Again he smiled. “My father came very near to this. When he lived, he lived, but when he died, he failed to die.”",
+      "vi": "Cậu im lặng trong một khoảng lâu. Đoạn cậu nói: “Bà thấy chưa? Bà vẫn có thể phản ứng với tư cách là chính mình.” Cậu mỉm cười với bà. “Nhưng bà không thể nhìn xuyên qua những chiếc bóng. Con đang ở đây.” Lại một lần nữa cậu mỉm cười. “Cha con đã đến rất gần điều này. Khi sống, ngài sống trọn vẹn, nhưng khi chết, ngài lại không chịu chết.”"
+    },
+    {
+      "id": "c023_p0112",
+      "en": "“What’re you saying?”",
+      "vi": "“Cháu đang nói cái gì vậy?”"
+    },
+    {
+      "id": "c023_p0113",
+      "en": "“Show me his body!”",
+      "vi": "“Hãy cho con thấy xác của ngài!”"
+    },
+    {
+      "id": "c023_p0114",
+      "en": "“Do you think this Preacher . . .”",
+      "vi": "“Cháu có nghĩ rằng vị Thuyết Giả kia...”"
+    },
+    {
+      "id": "c023_p0115",
+      "en": "“Possible, but even so, that is not his body.”",
+      "vi": "“Có thể, nhưng dù thế đi nữa, đó cũng không phải là thể xác của ngài.”"
+    },
+    {
+      "id": "c023_p0116",
+      "en": "“You’ve explained nothing,” she accused.",
+      "vi": "“Cháu chẳng giải thích được gì cả,” bà buộc tội."
+    },
+    {
+      "id": "c023_p0117",
+      "en": "“Just as I warned you.”",
+      "vi": "“Đúng như con đã cảnh báo bà.”"
+    },
+    {
+      "id": "c023_p0118",
+      "en": "“Then why . . .”",
+      "vi": "“Vậy thì tại sao...”"
+    },
+    {
+      "id": "c023_p0119",
+      "en": "“You asked. You had to be shown. Now let us return to Alia and her plan of abduction for—”",
+      "vi": "“Bà đã hỏi. Bà buộc phải được cho thấy. Giờ chúng ta hãy quay lại với Alia và kế hoạch bắt cóc của nó nhằm—”"
+    },
+    {
+      "id": "c023_p0120",
+      "en": "“Are you planning the unthinkable?” she demanded, holding the poisonous gom jabbar at the ready beneath her robe.",
+      "vi": "“Cháu đang mưu tính chuyện tày trời gì phải không?” bà gặng hỏi, lăm lăm nắm chặt cây kim độc gom jabbar sẵn sàng bên dưới lớp áo choàng."
+    },
+    {
+      "id": "c023_p0121",
+      "en": "“Will you be her executioner?” he asked, his voice deceptively mild. He pointed a finger at the hand beneath her robe. “Do you think she’ll permit you to use that? Or do you think I’d let you use it?”",
+      "vi": "“Bà sẽ làm kẻ hành quyết nó chứ?” cậu hỏi, giọng điệu ngọt ngào đầy đánh lừa. Cậu chỉ ngón tay vào bàn tay đang giấu bên dưới lớp áo choàng của bà. “Bà nghĩ nó sẽ cho phép bà dùng thứ đó sao? Hay bà nghĩ tôi sẽ để bà dùng nó?”"
+    },
+    {
+      "id": "c023_p0122",
+      "en": "Jessica found she could not swallow.",
+      "vi": "Jessica nhận ra mình không thể nuốt nổi một ngụm nước bọt."
+    },
+    {
+      "id": "c023_p0123",
+      "en": "“In answer to your question,” he said, “I do not plan the unthinkable. I am not that stupid. But I am shocked at you. You dare judge Alia. Of course she’s broken the precious Bene Gesserit commandment! What’d you expect? You ran out on her, left her as queen here in all but name. All of that power! So you ran back to Caladan to nurse your wounds in Gurney’s arms. Good enough. But who are you to judge Alia?”",
+      "vi": "“Để trả lời cho câu hỏi của bà,” cậu nói, “tôi không mưu tính chuyện tày trời đó. Tôi không ngu ngốc đến thế. Nhưng tôi thực sự sốc về bà. Bà dám phán xét Alia. Tất nhiên là nó đã phá vỡ giáo điều quý giá của Bene Gesserit rồi! Bà còn mong đợi gì nữa? Bà đã bỏ chạy khỏi nó, bỏ mặc nó ở đây làm nữ vương trên danh nghĩa lẫn thực quyền. Quyền lực lớn lao biết bao! Thế nên bà mới chạy trốn về Caladan để liếm láp vết thương trong vòng tay của Gurney. Khá lắm. Nhưng bà là ai mà dám phán xét Alia?”"
+    },
+    {
+      "id": "c023_p0124",
+      "en": "“I tell you, I will not dis—”",
+      "vi": "“Ta nói cho cháu biết, ta sẽ không—”"
+    },
+    {
+      "id": "c023_p0125",
+      "en": "“Oh, shut up!” He looked away from her in disgust. But his words had been uttered in that special Bene Gesserit way—the controlling *Voice*. It silenced her as though a hand had been clapped over her mouth. She thought: *Who’d know how to hit me with Voice better than this one?* It was a mitigating argument which eased her wounded feelings. As many times as she’d used Voice on others, she’d never expected to be susceptible to it . . . not ever again . . . not since the school days when . . .",
+      "vi": "“Ồ, im đi!” Cậu quay đi với vẻ ghê tởm. Nhưng những lời đó được thốt ra bằng thứ phương pháp đặc trưng của Bene Gesserit—*Giọng Nói* uy quyền. Nó khiến bà câm bặt như thể có bàn tay vừa bịt chặt lấy miệng bà. Bà nghĩ: *Còn ai biết cách dùng Giọng Nói đánh trúng mình giỏi hơn kẻ này chứ?* Đó là một ý niệm xoa dịu làm vơi bớt nỗi lòng tổn thương của bà. Dù đã bao nhiêu lần dùng Giọng Nói với kẻ khác, bà chưa từng nghĩ có ngày mình lại dễ bị chi phối đến vậy... chưa bao giờ... kể từ những ngày còn ở trường học khi mà..."
+    },
+    {
+      "id": "c023_p0126",
+      "en": "He turned back to her. “I’m sorry. I just happen to know how blindly you can be expected to react when—”",
+      "vi": "Cậu quay lại nhìn bà. “Con xin lỗi. Chỉ là con biết rõ bà có thể phản ứng một cách mù quáng đến thế nào khi—”"
+    },
+    {
+      "id": "c023_p0127",
+      "en": "“Blindly? Me?” She was more outraged by this than she’d been by his exquisite use of Voice against her.",
+      "vi": "“Mù quáng? Ta á?” Bà còn phẫn nộ vì điều này hơn cả việc cậu sử dụng Giọng Nói tinh vi chống lại bà lúc nãy."
+    },
+    {
+      "id": "c023_p0128",
+      "en": "“You,” he said. “Blindly. If you’ve any honesty left in you at all, you’ll recognize your own reactions. I call your name and you say, ‘Yes?’ I silence your tongue. I invoke all your Bene Gesserit myths. Look inward the way you were taught. That, at least, is something you can do for your—”",
+      "vi": "“Chính bà,” cậu nói. “Mù quáng. Nếu bà vẫn còn chút thành thực nào trong người, bà sẽ nhận ra những phản ứng của chính mình. Con gọi tên bà và bà đáp, ‘Vâng?’ Con cấm miệng bà. Con gợi lại tất cả những huyền thoại Bene Gesserit trong bà. Hãy nhìn vào nội tâm theo cách bà đã được dạy. Ít nhất, đó là điều bà có thể làm cho—”"
+    },
+    {
+      "id": "c023_p0129",
+      "en": "“How dare you! What do you know of . . .” Her voice trailed off. Of course he knew!",
+      "vi": "“Sao cháu dám! Cháu biết gì về...” Giọng bà nhỏ dần. Dĩ nhiên là cậu biết chứ!"
+    },
+    {
+      "id": "c023_p0130",
+      "en": "“Look inward, I say!” His voice was imperious.",
+      "vi": "“Nhìn vào nội tâm đi, con bảo vậy!” Giọng cậu mang quyền uy tuyệt đối."
+    },
+    {
+      "id": "c023_p0131",
+      "en": "Again, his voice enthralled her. She found her senses stilled, felt a quickening of breath. Just beyond awareness lurked a pounding heart, the panting of . . . Abruptly she realized that the quickened breath, the pounding heart, were not latent, not held at bay by her Bene Gesserit control. Eyes widening in shocked awareness, she felt her own flesh obeying other commands. Slowly she recovered her poise, but the realization remained. This *unchild* had been playing her like a fine instrument throughout their interview.",
+      "vi": "Một lần nữa, giọng nói ấy lại mê hoặc bà. Bà thấy các giác quan của mình lắng xuống, nhịp thở dồn dập hơn. Ngay phía sau nhận thức là tiếng tim đập thình thịch, tiếng thở hổn hển của... Đột nhiên bà nhận ra nhịp thở dồn dập ấy, tiếng tim đập thình thịch ấy không hề tiềm ẩn, không hề bị kìm hãm bởi khả năng kiểm soát của Bene Gesserit. Với đôi mắt mở lớn đầy bàng hoàng, bà cảm thấy da thịt mình đang tuân theo những mệnh lệnh khác. Từ từ, bà lấy lại bình tĩnh, nhưng sự thật phũ phàng vẫn còn đó. Đứa *phi-nhi-đồng* này đã điều khiển bà như một nhạc cụ tinh xảo trong suốt cuộc trò chuyện."
+    },
+    {
+      "id": "c023_p0132",
+      "en": "“Now you know how profoundly you were conditioned by your precious Bene Gesserits,” he said.",
+      "vi": "“Giờ thì bà đã biết hội đồng Bene Gesserit quý giá của bà đã khắc ấn sâu sắc đến mức nào rồi đấy,” cậu nói."
+    },
+    {
+      "id": "c023_p0133",
+      "en": "She could only nod. Her belief in words lay shattered. Leto had forced her to look her physical universe squarely in the face, and she’d come away shaken, her mind running with a new awareness. *“Show me his body!”* He’d shown her her own body as though it were newborn. Not since her earliest schooling days on Wallach, not since those terrifying days before the Duke’s buyers came for her, not since then had she felt such trembling uncertainty about her next moments.",
+      "vi": "Bà chỉ có thể gật đầu. Niềm tin của bà vào ngôn từ đã vỡ nát. Leto đã buộc bà phải đối mặt trực diện với thế giới vật chất của mình, và bà đã rời đi trong sự run rẩy, tâm trí tràn ngập một nhận thức mới mẻ. *“Hãy cho ta thấy xác của nó!”* Cậu đã cho bà thấy thân xác của chính mình như thể nó vừa mới sinh ra. Kể từ những ngày đầu đi học trên Wallach, kể từ những ngày tháng kinh hoàng trước khi các đặc phái viên mua chuộc của Công tước đến đón bà, kể từ lúc đó trở đi, chưa bao giờ bà cảm thấy sự bất định run rẩy đến thế cho những khoảnh khắc tiếp theo của mình."
+    },
+    {
+      "id": "c023_p0134",
+      "en": "“You will allow yourself to be abducted,” Leto said.",
+      "vi": "“Bà sẽ chấp nhận để mình bị bắt cóc,” Leto nói."
+    },
+    {
+      "id": "c023_p0135",
+      "en": "“But—”",
+      "vi": "“Nhưng—”"
+    },
+    {
+      "id": "c023_p0136",
+      "en": "“I’m not asking for discussion on this point,” he said. “You will allow it. Think of this as a command from your Duke. You’ll see the purpose when it’s done. You’re going to confront a very interesting student.”",
+      "vi": "“Con không xin phép bàn bạc về vấn đề này,” cậu nói. “Bà sẽ chấp nhận nó. Hãy xem đây là mệnh lệnh từ vị Công tước của bà. Bà sẽ hiểu mục đích khi mọi chuyện hoàn tất. Bà sắp sửa phải đối mặt với một học viên rất thú vị đấy.”"
+    },
+    {
+      "id": "c023_p0137",
+      "en": "Leto stood, nodded. He said: “Some actions have an end but no beginning; some begin but do not end. It all depends upon where the observer is standing.” Turning, he left her chambers.",
+      "vi": "Leto đứng dậy, gật đầu. Cậu nói: “Có những hành động có điểm kết thúc nhưng chẳng có điểm khởi đầu; có những việc bắt đầu nhưng chẳng bao giờ chấm dứt. Tất cả đều tùy thuộc vào vị trí của người quan sát.” Quay người lại, cậu bước ra khỏi phòng của bà."
+    },
+    {
+      "id": "c023_p0138",
+      "en": "In the second anteroom, Leto met Ghanima hurrying into their private quarters. She stopped as she saw him, said: “Alia’s busy with the Convocation of the Faith.” She looked a question at the passage which led to Jessica’s quarters.",
+      "vi": "Ở phòng chờ thứ hai, Leto bắt gặp Ghanima đang vội vã bước vào tư thất của họ. Cô bé dừng lại khi thấy cậu, nói: “Alia đang bận với Đại hội Đức tin.” Cô bé liếc mắt nhìn sang lối đi dẫn đến phòng của Jessica với một dấu hỏi trong đầu."
+    },
+    {
+      "id": "c023_p0139",
+      "en": "“It worked,” Leto said.",
+      "vi": "“Đã thành công,” Leto nói."
+    }
+  ]
+}

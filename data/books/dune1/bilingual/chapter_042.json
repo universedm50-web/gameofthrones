@@ -1,0 +1,954 @@
+{
+  "chapter_id": "chapter_042",
+  "source_file": "xhtml/chapter033.xhtml",
+  "title_en": "Chapter 33",
+  "title_vi": "Chương 33",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c042_p0001",
+      "en": "My father, the Padishah Emperor, was 72 yet looked no more than 35 the year he encompassed the death of Duke Leto and gave Arrakis back to the Harkonnens. He seldom appeared in public wearing other than a Sardaukar uniform and a Burseg’s black helmet with the Imperial lion in gold upon its crest. The uniform was an open reminder of where his power lay. He was not always that blatant, though. When he wanted, he could radiate charm and sincerity, but I often wonder in these later days if anything about him was as it seemed. I think now he was a man fighting constantly to escape the bars of an invisible cage. You must remember that he was an emperor, father-head of a dynasty that reached back into the dimmest history. But we denied him a legal son. Was this not the most terrible defeat a ruler ever suffered? My mother obeyed her Sister Superiors where the Lady Jessica disobeyed. Which of them was the stronger? History already has answered.",
+      "vi": "Cha ta, Hoàng đế Padishah, đã 72 tuổi nhưng trông không quá 35 vào cái năm ngài dàn dựng cái chết của Công tước Leto và trao trả Arrakis cho nhà Harkonnen. Ngài hiếm khi xuất hiện trước công chúng mà không mặc quân phục Sardaukar và đội chiếc mũ sắt đen của Burseg với hình sư tử Đế quốc bằng vàng trên đỉnh. Bộ quân phục là lời nhắc nhở công khai về nơi quyền lực của ngài trú ngụ. Tuy nhiên, ngài không phải lúc nào cũng phô trương như vậy. Khi muốn, ngài có thể tỏa ra vẻ quyến rũ và chân thành, nhưng những ngày sau này, ta thường tự hỏi liệu có điều gì ở ngài là thật như vẻ ngoài hay không. Giờ đây ta nghĩ ngài là một người đàn ông không ngừng đấu tranh để thoát khỏi những chấn song của một cái lồng vô hình. Ngươi phải nhớ rằng ngài là một hoàng đế, người đứng đầu một triều đại kéo dài tận vào những trang sử mờ mịt nhất. Nhưng chúng ta đã từ chối ban cho ngài một người con trai hợp pháp. Chẳng phải đó là thất bại khủng khiếp nhất mà một nhà cai trị từng gánh chịu sao? Mẹ ta đã tuân lệnh các Thánh Mẫu bề trên, trong khi Phu nhân Jessica lại chống lệnh. Ai trong số họ mạnh mẽ hơn? Lịch sử đã có câu trả lời."
+    },
+    {
+      "id": "c042_p0002",
+      "en": "—FROM “IN MY FATHER’S HOUSE”\nBY THE PRINCESS IRULAN",
+      "vi": "—TRÍCH “TRONG GIA TỘC CỦA CHA TA”\nCỦA CÔNG CHÚA IRULAN"
+    },
+    {
+      "id": "c042_p0003",
+      "en": "Jessica awakened in cave darkness, sensing the stir of Fremen around her, smelling the acrid stillsuit odor. Her inner time sense told her it would soon be night outside, but the cave remained in blackness, shielded from the desert by the plastic hoods that trapped their body moisture within this space.",
+      "vi": "Jessica tỉnh giấc trong bóng tối của hang động, cảm nhận sự chuyển động của người Fremen xung quanh, ngửi thấy mùi hăng nồng của bộ đồ lọc nước (stillsuit). Cảm giác về thời gian mách bảo bà rằng bên ngoài sắp đến đêm, nhưng hang động vẫn chìm trong màn đen, được che chắn khỏi sa mạc bởi những tấm nhựa giữ lại độ ẩm cơ thể của họ trong không gian này."
+    },
+    {
+      "id": "c042_p0004",
+      "en": "She realized that she had permitted herself the utterly relaxing sleep of great fatigue, and this suggested something of her own unconscious assessment on personal security within Stilgar’s troop. She turned in the hammock that had been fashioned of her robe, slipped her feet to the rock floor and into her desert boots.",
+      "vi": "Bà nhận ra mình đã cho phép bản thân chìm vào giấc ngủ sâu đầy thư thái do quá mệt mỏi, và điều này cho thấy sự đánh giá vô thức của chính bà về mức độ an toàn cá nhân trong nhóm của Stilgar. Bà xoay người trong chiếc võng được làm từ chính chiếc áo choàng của mình, đặt chân xuống nền đá và xỏ vào đôi ủng sa mạc."
+    },
+    {
+      "id": "c042_p0005",
+      "en": "*I must remember to fasten the boots slip-fashion to help my stillsuit’s pumping action*, she thought. *There are so many things to remember*.",
+      "vi": "*Mình phải nhớ buộc ủng theo kiểu trượt để hỗ trợ cơ chế bơm của bộ đồ lọc nước*, bà nghĩ. *Có quá nhiều thứ phải ghi nhớ*."
+    },
+    {
+      "id": "c042_p0006",
+      "en": "She could still taste their morning meal—the morsel of bird flesh and grain bound within a leaf with spice honey—and it came to her that the use of time was turned around here: night was the day of activity and day was the time of rest.",
+      "vi": "Bà vẫn còn nếm được hương vị bữa sáng của họ—mẩu thịt chim và ngũ cốc gói trong lá với mật hương liệu—và bà nhận ra cách sử dụng thời gian ở đây đã bị đảo ngược: đêm là ngày của các hoạt động và ngày là thời gian để nghỉ ngơi."
+    },
+    {
+      "id": "c042_p0007",
+      "en": "*Night conceals; night is safest*.",
+      "vi": "*Đêm che giấu; đêm là an toàn nhất*."
+    },
+    {
+      "id": "c042_p0008",
+      "en": "She unhooked her robe from its hammock pegs in a rock alcove, fumbled with the fabric in the dark until she found the top, slipped into it.",
+      "vi": "Bà tháo chiếc áo choàng khỏi móc treo võng trong một hốc đá, lần mò với lớp vải trong bóng tối cho đến khi tìm thấy phần cổ áo và khoác vào người."
+    },
+    {
+      "id": "c042_p0009",
+      "en": "*How to get a message out to the Bene Gesserit?* she wondered. They would have to be told of the two strays in Arrakeen sanctuary.",
+      "vi": "*Làm thế nào để gửi thông điệp ra ngoài cho Bene Gesserit?* bà tự hỏi. Họ cần phải được thông báo về hai kẻ lạc lối trong khu bảo tồn Arrakeen."
+    },
+    {
+      "id": "c042_p0010",
+      "en": "Glowglobes came alight farther into the cave. She saw people moving there, Paul among them already dressed and with his hood thrown back to reveal the aquiline Atreides profile.",
+      "vi": "Những quả cầu sáng (glowglobe) bắt đầu tỏa sáng sâu hơn trong hang. Bà thấy mọi người đang di chuyển ở đó, trong đó có Paul, đã mặc quần áo chỉnh tề và hất ngược mũ trùm đầu để lộ gương mặt mang những đường nét quý tộc Atreides."
+    },
+    {
+      "id": "c042_p0011",
+      "en": "He had acted so strangely before they retired, she thought. *Withdrawn*. He was like one come back from the dead, not yet fully aware of his return, his eyes half shut and glassy with the inward stare. It made her think of his warning about the spice-impregnated diet: *addictive*.",
+      "vi": "Thằng bé đã hành xử rất lạ lùng trước khi họ đi ngủ, bà nghĩ. *Thu mình*. Nó giống như một người vừa trở về từ cõi chết, chưa hoàn toàn nhận thức được sự trở lại của mình, đôi mắt khép hờ và đờ đẫn với cái nhìn hướng vào nội tâm. Điều đó khiến bà nhớ đến lời cảnh báo của nó về chế độ ăn có hương liệu: *gây nghiện*."
+    },
+    {
+      "id": "c042_p0012",
+      "en": "*Are there side effects?* she wondered. *He said it had something to do with his prescient faculty, but he has been strangely silent about what he sees*.",
+      "vi": "*Có tác dụng phụ nào không?* bà tự hỏi. *Nó nói điều đó liên quan đến khả năng tiên tri của nó, nhưng nó lại giữ im lặng một cách kỳ lạ về những gì nó nhìn thấy*."
+    },
+    {
+      "id": "c042_p0013",
+      "en": "Stilgar came from shadows to her right, crossed to the group beneath the glowglobes. She marked how he fingered his beard and the watchful, cat-stalking look of him.",
+      "vi": "Stilgar bước ra từ bóng tối bên phải bà, đi về phía nhóm người dưới ánh sáng của những quả cầu. Bà chú ý cách hắn vuốt râu và ánh nhìn cảnh giác, rình rập như một con mèo của hắn."
+    },
+    {
+      "id": "c042_p0014",
+      "en": "Abrupt fear shot through Jessica as her senses awakened to the tensions visible in the people gathered around Paul—the stiff movements, the ritual positions.",
+      "vi": "Nỗi sợ hãi đột ngột chạy dọc sống lưng Jessica khi các giác quan của bà thức tỉnh trước những căng thẳng hiện rõ trên những người đang tụ tập quanh Paul—những cử động cứng nhắc, những vị trí mang tính nghi thức."
+    },
+    {
+      "id": "c042_p0015",
+      "en": "“They have my countenance!” Stilgar rumbled.",
+      "vi": "“Họ có vẻ mặt của ta!” Stilgar gầm gừ."
+    },
+    {
+      "id": "c042_p0016",
+      "en": "Jessica recognized the man Stilgar confronted—Jamis! She saw then the rage in Jamis—the tight set of his shoulders.",
+      "vi": "Jessica nhận ra người mà Stilgar đang đối mặt—Jamis! Lúc đó bà mới thấy cơn thịnh nộ trong Jamis—đôi vai hắn gồng lên đầy căng thẳng."
+    },
+    {
+      "id": "c042_p0017",
+      "en": "*Jamis, the man Paul bested!* she thought.",
+      "vi": "*Jamis, kẻ đã bị Paul đánh bại!* bà nghĩ."
+    },
+    {
+      "id": "c042_p0018",
+      "en": "“You know the rule, Stilgar,” Jamis said.",
+      "vi": "“Ngươi biết luật mà, Stilgar,” Jamis nói."
+    },
+    {
+      "id": "c042_p0019",
+      "en": "“Who knows it better?” Stilgar asked, and she heard the tone of placation in his voice, the attempt to smooth something over.",
+      "vi": "“Ai biết rõ hơn ta chứ?” Stilgar hỏi, và bà nghe thấy giọng điệu hòa giải trong lời hắn, một nỗ lực để xoa dịu tình hình."
+    },
+    {
+      "id": "c042_p0020",
+      "en": "“I choose the combat,” Jamis growled.",
+      "vi": "“Ta chọn cách quyết đấu,” Jamis gầm lên."
+    },
+    {
+      "id": "c042_p0021",
+      "en": "Jessica sped across the cave, grasped Stilgar’s arm. “What is this?” she asked.",
+      "vi": "Jessica lao nhanh qua hang động, nắm lấy cánh tay Stilgar. “Chuyện này là sao?” bà hỏi."
+    },
+    {
+      "id": "c042_p0022",
+      "en": "“It is the amtal rule,” Stilgar said. “Jamis is demanding the right to test your part in the legend.”",
+      "vi": "“Đó là luật amtal,” Stilgar nói. “Jamis đang đòi quyền được kiểm chứng vai trò của bà trong truyền thuyết.”"
+    },
+    {
+      "id": "c042_p0023",
+      "en": "“She must be championed,” Jamis said. “If her champion wins, that’s the truth in it. But it’s said….” He glanced across the press of people. “…that she’d need no champion from the Fremen—which can mean only that she brings her own champion.”",
+      "vi": "“Bà ta cần có người bảo vệ,” Jamis nói. “Nếu người bảo vệ của bà ta thắng, đó chính là sự thật. Nhưng người ta đồn rằng….” Hắn liếc nhìn đám đông đang chen chúc. “…rằng bà ta không cần bất kỳ người bảo vệ nào từ phía người Fremen—điều đó chỉ có thể mang nghĩa là bà ta tự mang theo người bảo vệ của riêng mình.”"
+    },
+    {
+      "id": "c042_p0024",
+      "en": "*He’s talking of single combat with Paul!* Jessica thought.",
+      "vi": "*Hắn đang nói đến việc quyết đấu tay đôi với Paul!* Jessica nghĩ."
+    },
+    {
+      "id": "c042_p0025",
+      "en": "She released Stilgar’s arm, took a half-step forward. “I’m always my own champion,” she said. “The meaning’s simple enough for….”",
+      "vi": "Bà buông tay Stilgar ra, bước tới nửa bước. “Ta luôn là người bảo vệ của chính mình,” bà nói. “Ý nghĩa đó đủ đơn giản cho….”"
+    },
+    {
+      "id": "c042_p0026",
+      "en": "“You’ll not tell us our ways!” Jamis snapped. “Not without more proof than I’ve seen. Stilgar could’ve told you what to say last morning. He could’ve filled your mind full of the coddle and you could’ve bird-talked it to us, hoping to make a false way among us.”",
+      "vi": "“Ngươi sẽ không dạy chúng ta về luật lệ của mình đâu!” Jamis quát lên. “Không phải khi chưa có bằng chứng thuyết phục hơn những gì ta đã thấy. Stilgar có thể đã bảo ngươi phải nói gì vào sáng sớm nay. Hắn có thể đã nhồi nhét vào đầu ngươi những lời đường mật và ngươi chỉ đang lặp lại như con vẹt, hy vọng tạo ra một con đường giả dối giữa chúng ta.”"
+    },
+    {
+      "id": "c042_p0027",
+      "en": "*I can take him*, Jessica thought, *but that might conflict with the way they interpret the legend*. And again she wondered at the way the Missionaria Protectiva’s work had been twisted on this planet.",
+      "vi": "*Ta có thể hạ hắn*, Jessica nghĩ, *nhưng điều đó có thể xung đột với cách họ diễn giải truyền thuyết*. Và một lần nữa, bà tự hỏi về cách mà công việc của Missionaria Protectiva đã bị bóp méo trên hành tinh này."
+    },
+    {
+      "id": "c042_p0028",
+      "en": "Stilgar looked at Jessica, spoke in a low voice but one designed to carry to the crowd’s fringe. “Jamis is one to hold a grudge, Sayyadina. Your son bested him and—”",
+      "vi": "Stilgar nhìn Jessica, nói bằng giọng trầm nhưng đủ để truyền đến tận rìa đám đông. “Jamis là kẻ thù dai, Sayyadina. Con trai bà đã đánh bại hắn và—”"
+    },
+    {
+      "id": "c042_p0029",
+      "en": "“It was an accident!” Jamis roared. “There was witch-force at Tuono Basin and I’ll prove it now!”",
+      "vi": "“Đó là một tai nạn!” Jamis gầm lên. “Đã có ma thuật phù thủy tại Tuono Basin và giờ ta sẽ chứng minh điều đó!”"
+    },
+    {
+      "id": "c042_p0030",
+      "en": "“…and I’ve bested him myself,” Stilgar continued. “He seeks by this tahaddi challenge to get back at me as well. There’s too much of violence in Jamis for him ever to make a good leader—too much ghafla, the distraction. He gives his mouth to the rules and his heart to the sarfa, the turning away. No, he could never make a good leader. I’ve preserved him this long because he’s useful in a fight as such, but when he gets this carving anger on him he’s dangerous to his own society.”",
+      "vi": "“…và chính ta cũng đã đánh bại hắn,” Stilgar tiếp tục. “Hắn tìm cách thách đấu tahaddi này để trả đũa cả ta nữa. Trong người Jamis có quá nhiều bạo lực để có thể trở thành một thủ lĩnh tốt—quá nhiều ghafla, sự xao nhãng. Hắn dùng miệng để nói về luật lệ nhưng trái tim lại hướng về sarfa, sự quay lưng. Không, hắn không bao giờ có thể là một thủ lĩnh tốt. Ta giữ hắn lại đến tận bây giờ vì hắn hữu dụng trong chiến đấu, nhưng khi cơn giận dữ này xâm chiếm, hắn trở nên nguy hiểm với chính cộng đồng của mình.”"
+    },
+    {
+      "id": "c042_p0031",
+      "en": "“Stilgar-r-r-r!” Jamis rumbled.",
+      "vi": "“Stilgar-r-r-r!” Jamis gầm gừ."
+    },
+    {
+      "id": "c042_p0032",
+      "en": "And Jessica saw what Stilgar was doing, trying to enrage Jamis, to take the challenge away from Paul.",
+      "vi": "Và Jessica hiểu Stilgar đang làm gì, hắn đang cố chọc giận Jamis để chuyển hướng lời thách đấu khỏi Paul."
+    },
+    {
+      "id": "c042_p0033",
+      "en": "Stilgar faced Jamis, and again Jessica heard the soothing in the rumbling voice. “Jamis, he’s but a boy. He’s—”",
+      "vi": "Stilgar đối mặt với Jamis, và một lần nữa Jessica nghe thấy sự xoa dịu trong giọng nói trầm đục. “Jamis, nó chỉ là một đứa trẻ. Nó—”"
+    },
+    {
+      "id": "c042_p0034",
+      "en": "“You named him a man,” Jamis said. “His mother *says* he’s been through the gom jabbar. He’s full-fleshed and with a surfeit of water. The ones who carried their pack say there’s literjons of water in it. Literjons! And us sipping our catchpockets the instant they show dewsparkle.”",
+      "vi": "“Ngươi đã gọi nó là một người đàn ông,” Jamis nói. “Mẹ nó *nói* rằng nó đã vượt qua bài kiểm tra gom jabbar. Nó khỏe mạnh và dư thừa nước. Những kẻ mang hành lý của chúng nói rằng trong đó có hàng lít nước. Hàng lít! Trong khi chúng ta phải chắt chiu từng giọt trong túi lọc ngay khi thấy hơi sương.”"
+    },
+    {
+      "id": "c042_p0035",
+      "en": "Stilgar glanced at Jessica. “Is this true? Is there water in your pack?”",
+      "vi": "Stilgar liếc nhìn Jessica. “Điều này có thật không? Trong hành lý của bà có nước sao?”"
+    },
+    {
+      "id": "c042_p0036",
+      "en": "“Yes.”",
+      "vi": "“Phải.”"
+    },
+    {
+      "id": "c042_p0037",
+      "en": "“Literjons of it?”",
+      "vi": "“Hàng lít nước sao?”"
+    },
+    {
+      "id": "c042_p0038",
+      "en": "“Two literjons.”",
+      "vi": "“Hai lít.”"
+    },
+    {
+      "id": "c042_p0039",
+      "en": "“What was intended with this wealth?”",
+      "vi": "“Số tài sản đó được dự định dùng vào việc gì?”"
+    },
+    {
+      "id": "c042_p0040",
+      "en": "*Wealth?* she thought. She shook her head, feeling the coldness in his voice.",
+      "vi": "*Tài sản ư?* bà nghĩ. Bà lắc đầu, cảm nhận được sự lạnh lùng trong giọng nói của hắn."
+    },
+    {
+      "id": "c042_p0041",
+      "en": "“Where I was born, water fell from the sky and ran over the land in wide rivers,” she said. “There were oceans of it so broad you could not see the other shore. I’ve not been trained to your water discipline. I never before had to think of it this way.”",
+      "vi": "“Nơi ta sinh ra, nước rơi từ trên trời xuống và chảy tràn trên mặt đất thành những dòng sông rộng lớn,” bà nói. “Có những đại dương mênh mông đến mức ngươi không thể nhìn thấy bờ bên kia. Ta chưa từng được huấn luyện để tuân thủ kỷ luật nước như các ngươi. Ta chưa bao giờ phải nghĩ về nước theo cách này.”"
+    },
+    {
+      "id": "c042_p0042",
+      "en": "A sighing gasp arose from the people around them: “Water fell from the sky…it ran *over* the land.”",
+      "vi": "Một tiếng thở dài kinh ngạc vang lên từ những người xung quanh: “Nước rơi từ trên trời… nó chảy tràn *trên* mặt đất.”"
+    },
+    {
+      "id": "c042_p0043",
+      "en": "“Did you know there’re those among us who’ve lost from their catchpockets by accident and will be in sore trouble before we reach Tabr this night?”",
+      "vi": "“Ngươi có biết trong số chúng ta có những người vô tình làm mất nước từ túi chứa và sẽ gặp rắc rối lớn trước khi chúng ta đến được Tabr đêm nay không?”"
+    },
+    {
+      "id": "c042_p0044",
+      "en": "“How could I know?” Jessica shook her head. “If they’re in need, give them water from our pack.”",
+      "vi": "“Làm sao ta biết được?” Jessica lắc đầu. “Nếu họ cần, hãy lấy nước từ túi của chúng ta mà chia cho họ.”"
+    },
+    {
+      "id": "c042_p0045",
+      "en": "“Is that what you intended with this wealth?”",
+      "vi": "“Đó có phải là điều ngươi dự định làm với số tài sản này không?”"
+    },
+    {
+      "id": "c042_p0046",
+      "en": "“I intended it to save life,” she said.",
+      "vi": "“Ta dự định dùng nó để cứu mạng,” bà đáp."
+    },
+    {
+      "id": "c042_p0047",
+      "en": "“Then we accept your blessing, Sayyadina.”",
+      "vi": "“Vậy chúng ta xin nhận ân huệ của ngươi, thưa Sayyadina.”"
+    },
+    {
+      "id": "c042_p0048",
+      "en": "“You’ll not buy us off with water,” Jamis growled. “Nor will you anger me against yourself, Stilgar. I see you trying to make me call you out before I’ve proved my words.”",
+      "vi": "“Ngươi không thể mua chuộc chúng ta bằng nước,” Jamis gầm gừ. “Và ngươi cũng đừng hòng khiến ta nổi giận với ngươi, Stilgar. Ta thấy ngươi đang cố ép ta phải thách đấu trước khi ta kịp chứng minh lời mình nói.”"
+    },
+    {
+      "id": "c042_p0049",
+      "en": "Stilgar faced Jamis. “Are you determined to press this fight against a child, Jamis?” His voice was low, venomous.",
+      "vi": "Stilgar đối mặt với Jamis. “Ngươi thực sự quyết tâm gây chiến với một đứa trẻ sao, Jamis?” Giọng ông trầm thấp, đầy sát khí."
+    },
+    {
+      "id": "c042_p0050",
+      "en": "“She must be championed.”",
+      "vi": "“Nó cần phải có người bảo vệ.”"
+    },
+    {
+      "id": "c042_p0051",
+      "en": "“Even though she has my countenance?”",
+      "vi": "“Ngay cả khi nó có sự bảo trợ của ta?”"
+    },
+    {
+      "id": "c042_p0052",
+      "en": "“I invoke the amtal rule,” Jamis said. “It’s my right.”",
+      "vi": "“Ta viện dẫn quy tắc amtal,” Jamis nói. “Đó là quyền của ta.”"
+    },
+    {
+      "id": "c042_p0053",
+      "en": "Stilgar nodded. “Then, if the boy does not carve you down, you’ll answer to my knife afterward. And this time I’ll not hold back the blade as I’ve done before.”",
+      "vi": "Stilgar gật đầu. “Vậy thì, nếu thằng bé không hạ được ngươi, ngươi sẽ phải trả giá bằng lưỡi dao của ta sau đó. Và lần này ta sẽ không nương tay như trước nữa.”"
+    },
+    {
+      "id": "c042_p0054",
+      "en": "“You cannot do this thing,” Jessica said. “Paul’s just—”",
+      "vi": "“Ngươi không thể làm thế,” Jessica nói. “Paul chỉ mới—”"
+    },
+    {
+      "id": "c042_p0055",
+      "en": "“You must not interfere, Sayyadina,” Stilgar said. “Oh, I know you can take me and, therefore, can take anyone among us, but you cannot best us all united. This must be; it is the amtal rule.”",
+      "vi": "“Người không được can thiệp, thưa Sayyadina,” Stilgar nói. “Ồ, ta biết người có thể hạ gục ta, và vì thế, người có thể hạ gục bất cứ ai trong chúng ta, nhưng người không thể thắng được tất cả chúng ta cùng lúc. Việc này phải xảy ra; đó là quy tắc amtal.”"
+    },
+    {
+      "id": "c042_p0056",
+      "en": "Jessica fell silent, staring at him in the green light of the glowglobes, seeing the demoniacal stiffness that had taken over his expression. She shifted her attention to Jamis, saw the brooding look to his brows and thought: *I should’ve seen that before. He broods. He’s the silent kind, one who works himself up inside. I should’ve been prepared.*",
+      "vi": "Jessica im lặng, nhìn ông dưới ánh xanh của những chiếc cầu sáng, nhận ra vẻ cứng nhắc đầy ma quái đã chiếm lấy gương mặt ông. Bà chuyển sự chú ý sang Jamis, nhìn thấy vẻ u ám nơi chân mày hắn và nghĩ: *Lẽ ra mình phải nhận ra điều đó sớm hơn. Hắn là kẻ hay trầm tư. Hắn thuộc loại người im lặng, kẻ luôn tự nung nấu sự thù hận bên trong. Lẽ ra mình phải chuẩn bị kỹ hơn.*"
+    },
+    {
+      "id": "c042_p0057",
+      "en": "“If you harm my son,” she said, “you’ll have me to meet. I call you out now. I’ll carve you into a joint of—”",
+      "vi": "“Nếu ngươi làm hại con trai ta,” bà nói, “ngươi sẽ phải đối mặt với ta. Ta thách đấu ngươi ngay bây giờ. Ta sẽ xẻ thịt ngươi thành từng mảnh—”"
+    },
+    {
+      "id": "c042_p0058",
+      "en": "“Mother.” Paul stepped forward, touched her sleeve. “Perhaps if I explain to Jamis how—”",
+      "vi": "“Mẹ.” Paul bước tới, chạm vào tay áo bà. “Có lẽ nếu con giải thích cho Jamis hiểu cách—”"
+    },
+    {
+      "id": "c042_p0059",
+      "en": "“Explain!” Jamis sneered.",
+      "vi": "“Giải thích ư!” Jamis cười khẩy."
+    },
+    {
+      "id": "c042_p0060",
+      "en": "Paul fell silent, staring at the man. He felt no fear of him. Jamis appeared clumsy in his movements and he had fallen so easily in their night encounter on the sand. But Paul still felt the nexus-boiling of this cave, still remembered the prescient visions of himself dead under a knife. There had been so few avenues of escape for him in that vision….",
+      "vi": "Paul im lặng, nhìn chằm chằm vào người đàn ông đó. Cậu không cảm thấy sợ hãi. Jamis có vẻ vụng về trong các cử động và đã ngã gục quá dễ dàng trong cuộc chạm trán đêm đó trên cát. Nhưng Paul vẫn cảm nhận được bầu không khí căng thẳng như sôi sục trong hang động này, vẫn nhớ những viễn cảnh tiên tri về cái chết của chính mình dưới lưỡi dao. Trong viễn cảnh đó, cậu có quá ít lối thoát..."
+    },
+    {
+      "id": "c042_p0061",
+      "en": "Stilgar said: “Sayyadina, you must step back now where—”",
+      "vi": "Stilgar lên tiếng: “Sayyadina, giờ bà phải lùi lại phía sau, nơi—”"
+    },
+    {
+      "id": "c042_p0062",
+      "en": "“Stop calling her Sayyadina!” Jamis said. “That’s yet to be proved. So she knows the prayer! What’s that? Every child among us knows it.”",
+      "vi": "“Đừng gọi bà ta là Sayyadina nữa!” Jamis nói. “Điều đó vẫn chưa được chứng minh. Bà ta biết lời cầu nguyện thì đã sao? Chẳng phải đứa trẻ nào trong chúng ta cũng thuộc lòng sao?”"
+    },
+    {
+      "id": "c042_p0063",
+      "en": "*He has talked enough*, Jessica thought. *I’ve the key to him. I could immobilize him with a word.* She hesitated. *But I cannot stop them all.*",
+      "vi": "*Hắn nói đủ rồi*, Jessica nghĩ. *Ta đã nắm được điểm yếu của hắn. Ta có thể khiến hắn tê liệt chỉ bằng một lời nói.* Bà do dự. *Nhưng ta không thể ngăn cản tất cả bọn họ.*"
+    },
+    {
+      "id": "c042_p0064",
+      "en": "“You will answer to me then,” Jessica said, and she pitched her voice in a twisting tone with a little whine in it and a catch at the end.",
+      "vi": "“Vậy thì ngươi sẽ phải trả lời ta,” Jessica nói, bà điều chỉnh Giọng Nói của mình bằng một tông điệu vặn xoắn, kèm theo một chút âm thanh rên rỉ và nghẹn lại ở cuối câu."
+    },
+    {
+      "id": "c042_p0065",
+      "en": "Jamis stared at her, fright visible on his face.",
+      "vi": "Jamis nhìn chằm chằm vào bà, nỗi sợ hãi hiện rõ trên khuôn mặt."
+    },
+    {
+      "id": "c042_p0066",
+      "en": "“I’ll teach you agony,” she said in the same tone. “Remember *that* as you fight. You’ll have agony such as will make the gom jabbar a happy memory by comparison. You will writhe with your entire—”",
+      "vi": "“Ta sẽ dạy cho ngươi biết thế nào là nỗi thống khổ,” bà nói bằng chính tông giọng đó. “Hãy nhớ lấy *điều đó* khi ngươi chiến đấu. Ngươi sẽ phải chịu đựng nỗi đau khiến cho gom jabbar trở thành một ký ức hạnh phúc khi so sánh với nó. Ngươi sẽ quằn quại với toàn bộ—”"
+    },
+    {
+      "id": "c042_p0067",
+      "en": "“She tries a spell on me!” Jamis gasped. He put his clenched right fist beside his ear. “I invoke the silence on her!”",
+      "vi": "“Bà ta đang dùng bùa chú lên ta!” Jamis thở hổn hển. Hắn giơ nắm tay phải siết chặt lên cạnh tai. “Ta triệu hồi sự im lặng lên bà ta!”"
+    },
+    {
+      "id": "c042_p0068",
+      "en": "“So be it then,” Stilgar said. He cast a warning glance at Jessica. “If you speak again, Sayyadina, we’ll know it’s your witchcraft and you’ll be forfeit.” He nodded for her to step back.",
+      "vi": "“Vậy thì cứ như thế đi,” Stilgar nói. Ông liếc nhìn Jessica đầy cảnh báo. “Nếu bà còn lên tiếng, Sayyadina, chúng ta sẽ biết đó là tà thuật của bà và bà sẽ phải chịu hình phạt.” Ông gật đầu ra hiệu cho bà lùi lại."
+    },
+    {
+      "id": "c042_p0069",
+      "en": "Jessica felt hands pulling her, helping her back, and she sensed they were not unkindly. She saw Paul being separated from the throng, the elfin-faced Chani whispering in his ear as she nodded toward Jamis.",
+      "vi": "Jessica cảm thấy có những bàn tay kéo mình lại, giúp bà lùi ra sau, và bà cảm nhận được họ không có ác ý. Bà thấy Paul đang bị tách khỏi đám đông, cô gái Chani với khuôn mặt tinh anh đang thì thầm vào tai cậu trong khi gật đầu về phía Jamis."
+    },
+    {
+      "id": "c042_p0070",
+      "en": "A ring formed within the troop. More glowglobes were brought and all of them tuned to the yellow band.",
+      "vi": "Một vòng tròn được hình thành giữa đám đông. Nhiều cầu sáng hơn được mang đến và tất cả đều được điều chỉnh sang dải ánh sáng vàng."
+    },
+    {
+      "id": "c042_p0071",
+      "en": "Jamis stepped into the ring, slipped out of his robe and tossed it to someone in the crowd. He stood there in a cloudy gray slickness of stillsuit that was patched and marked by tucks and gathers. For a moment, he bent with his mouth to his shoulder, drinking from a catchpocket tube. Presently he straightened, peeled off and detached the suit, handed it carefully into the crowd. He stood waiting, clad in loincloth and some tight fabric over his feet, a crysknife in his right hand.",
+      "vi": "Jamis bước vào vòng tròn, cởi bỏ áo choàng và ném cho một người trong đám đông. Hắn đứng đó trong bộ đồ lọc nước màu xám đục, đầy những vết vá và các nếp gấp. Một lát sau, hắn cúi người, ghé miệng vào vai để uống nước từ ống dẫn của túi chứa. Chẳng bao lâu sau, hắn đứng thẳng dậy, cởi bỏ bộ đồ và cẩn thận đưa cho người trong đám đông. Hắn đứng chờ, chỉ mặc khố và một lớp vải bó sát trên chân, tay phải cầm một con dao răng giun."
+    },
+    {
+      "id": "c042_p0072",
+      "en": "Jessica saw the girl-child Chani helping Paul, saw her press a crysknife handle into his palm, saw him heft it, testing the weight and balance. And it came to Jessica that Paul had been trained in prana and bindu, the nerve and the fiber—that he had been taught fighting in a deadly school, his teachers men like Duncan Idaho and Gurney Halleck, men who were legends in their own lifetimes. The boy knew the devious ways of the Bene Gesserit and he looked supple and confident.",
+      "vi": "Jessica nhìn thấy cô bé Chani đang giúp đỡ Paul, thấy cô bé ấn cán dao răng giun vào lòng bàn tay cậu, thấy cậu cầm nó lên, kiểm tra trọng lượng và độ cân bằng. Và Jessica chợt nhận ra rằng Paul đã được huấn luyện về prana và bindu, về thần kinh và cơ bắp—rằng cậu đã được dạy chiến đấu trong một ngôi trường chết chóc, bởi những người thầy như Duncan Idaho và Gurney Halleck, những huyền thoại sống. Cậu thiếu niên biết những mánh khóe của Bene Gesserit và trông cậu thật dẻo dai, đầy tự tin."
+    },
+    {
+      "id": "c042_p0073",
+      "en": "*But he’s only fifteen*, she thought. *And he has no shield. I must stop this. Somehow, there must be a way to….* She looked up, saw Stilgar watching her.",
+      "vi": "*Nhưng thằng bé mới chỉ mười lăm tuổi*, bà nghĩ. *Và nó không có khiên năng lượng. Ta phải dừng việc này lại. Bằng cách nào đó, phải có cách để….* Bà ngước lên, thấy Stilgar đang dõi theo mình."
+    },
+    {
+      "id": "c042_p0074",
+      "en": "“You cannot stop it,” he said. “You must not speak.”",
+      "vi": "“Bà không thể ngăn cản nó đâu,” ông nói. “Bà không được phép lên tiếng.”"
+    },
+    {
+      "id": "c042_p0075",
+      "en": "She put a hand over her mouth, thinking: *I’ve planted fear in Jamis’ mind. It’ll slow him some…perhaps. If I could only pray—truly pray.*",
+      "vi": "Bà đặt tay lên miệng, thầm nghĩ: *Ta đã gieo rắc nỗi sợ vào tâm trí Jamis. Nó sẽ làm hắn chậm lại… có lẽ vậy. Giá mà ta có thể cầu nguyện—cầu nguyện một cách thành tâm.*"
+    },
+    {
+      "id": "c042_p0076",
+      "en": "Paul stood alone now just into the ring, clad in the fighting trunks he’d worn under his stillsuit. He held a crysknife in his right hand; his feet were bare against the sand-gritted rock. Idaho had warned him time and again: *“When in doubt of your surface, bare feet are best.”* And there were Chani’s words of instruction still in the front of his consciousness: *“Jamis turns to the right with his knife after a parry. It’s a habit in him we’ve all seen. And he’ll aim for the eyes to catch a blink in which to slash you. And he can fight either hand; look out for a knife shift.”*",
+      "vi": "Paul giờ đây đứng một mình trong vòng tròn, chỉ mặc chiếc quần chiến đấu mà cậu đã mặc bên trong bộ đồ lọc nước. Cậu cầm con dao răng giun trong tay phải; đôi chân trần đặt trên nền đá đầy cát. Idaho đã cảnh báo cậu hết lần này đến lần khác: *“Khi không chắc chắn về bề mặt di chuyển, chân trần là tốt nhất.”* Và những lời chỉ dẫn của Chani vẫn còn văng vẳng trong tâm trí cậu: *“Jamis thường xoay sang phải cùng với con dao sau khi đỡ đòn. Đó là thói quen mà tất cả chúng ta đều biết. Hắn sẽ nhắm vào mắt để chớp lấy khoảnh khắc ngươi chớp mắt mà chém ngươi. Và hắn có thể chiến đấu bằng cả hai tay; hãy cẩn thận với cú đổi tay cầm dao.”*"
+    },
+    {
+      "id": "c042_p0077",
+      "en": "But strongest in Paul so that he felt it with his entire body was training and the instinctual reaction mechanism that had been hammered into him day after day, hour after hour on the practice floor.",
+      "vi": "Nhưng điều mạnh mẽ nhất trong Paul, khiến cậu cảm nhận được bằng cả cơ thể mình, chính là quá trình huấn luyện và cơ chế phản xạ bản năng đã được tôi luyện trong cậu ngày qua ngày, giờ qua giờ trên sàn tập."
+    },
+    {
+      "id": "c042_p0078",
+      "en": "Gurney Halleck’s words were there to remember: *“The good knife fighter thinks on point and blade and shearing-guard simultaneously. The point can also cut; the blade can also stab; the shearing-guard can also trap your opponent’s blade.”*",
+      "vi": "Những lời của Gurney Halleck hiện lên trong tâm trí: *“Một đấu sĩ dao giỏi phải suy nghĩ về mũi dao, lưỡi dao và gờ bảo vệ cùng một lúc. Mũi dao cũng có thể cắt; lưỡi dao cũng có thể đâm; gờ bảo vệ cũng có thể bẫy lưỡi dao của đối thủ.”*"
+    },
+    {
+      "id": "c042_p0079",
+      "en": "Paul glanced at the crysknife. There was no shearing-guard; only the slim round ring of the handle with its raised lips to protect the hand. And even so, he realized that he did not know the breaking tension of this blade, did not even know if it *could* be broken.",
+      "vi": "Paul liếc nhìn con dao răng giun. Không có gờ bảo vệ; chỉ có vòng tròn nhỏ bao quanh cán dao với những gờ nổi để bảo vệ bàn tay. Dù vậy, cậu nhận ra mình không biết độ bền của lưỡi dao này, thậm chí không biết liệu nó *có thể* bị gãy hay không."
+    },
+    {
+      "id": "c042_p0080",
+      "en": "Jamis began sidling to the right along the edge of the ring opposite Paul.",
+      "vi": "Jamis bắt đầu di chuyển sang phải dọc theo mép vòng tròn, đối diện với Paul."
+    },
+    {
+      "id": "c042_p0081",
+      "en": "Paul crouched, realizing then that he had no shield, but was trained to fighting with its subtle field around him, trained to react on defense with utmost speed while his attack would be timed to the controlled slowness necessary for penetrating the enemy’s shield. In spite of constant warning from his trainers not to depend on the shield’s mindless blunting of attack speed, he knew that shield-awareness was part of him.",
+      "vi": "Paul hạ thấp người, lúc này cậu mới nhận ra mình không có khiên năng lượng, nhưng cậu đã được huấn luyện để chiến đấu với trường lực tinh vi bao quanh cơ thể, được rèn luyện để phản xạ phòng thủ với tốc độ tối đa trong khi các đòn tấn công phải được tính toán với sự chậm rãi có kiểm soát cần thiết để xuyên thủng khiên của đối phương. Bất chấp những lời cảnh báo liên tục từ các huấn luyện viên rằng không được phụ thuộc vào khả năng chặn đòn tấn công tự động của khiên, cậu biết rằng ý thức về khiên đã ăn sâu vào tiềm thức của mình."
+    },
+    {
+      "id": "c042_p0082",
+      "en": "Jamis called out in ritual challenge: “May thy knife chip and shatter!”",
+      "vi": "Jamis cất tiếng thách đấu theo nghi thức: “Cầu cho dao ngươi sứt mẻ và vỡ tan!”"
+    },
+    {
+      "id": "c042_p0083",
+      "en": "*This knife will break then*, Paul thought.",
+      "vi": "*Vậy thì con dao này sẽ gãy*, Paul thầm nghĩ."
+    },
+    {
+      "id": "c042_p0084",
+      "en": "He cautioned himself that Jamis also was without shield, but the man wasn’t trained to its use, had no shield-fighter inhibitions.",
+      "vi": "Cậu tự nhắc nhở bản thân rằng Jamis cũng không có khiên, nhưng gã không được huấn luyện để sử dụng nó, và không bị gò bó bởi những thói quen của một đấu sĩ dùng khiên."
+    },
+    {
+      "id": "c042_p0085",
+      "en": "Paul stared across the ring at Jamis. The man’s body looked like knotted whipcord on a dried skeleton. His crysknife shone milky yellow in the light of the glowglobes.",
+      "vi": "Paul nhìn trừng trừng vào Jamis bên kia vòng tròn. Cơ thể gã trông như những sợi roi bện chặt trên một bộ xương khô. Con dao răng giun của gã tỏa ánh vàng đục dưới ánh sáng của những quả cầu sáng."
+    },
+    {
+      "id": "c042_p0086",
+      "en": "Fear coursed through Paul. He felt suddenly alone and naked standing in dull yellow light within this ring of people. Prescience had fed his knowledge with countless experiences, hinted at the strongest currents of the future and the strings of decision that guided them, but this was the *real-now.* This was death hanging on an infinite number of minuscule mischances.",
+      "vi": "Nỗi sợ hãi chạy dọc sống lưng Paul. Cậu đột nhiên cảm thấy đơn độc và trần trụi khi đứng dưới ánh sáng vàng nhạt trong vòng vây của những con người này. Khả năng tiên tri đã bồi đắp cho cậu vô số trải nghiệm, gợi mở những dòng chảy mạnh mẽ nhất của tương lai và những sợi dây quyết định dẫn dắt chúng, nhưng đây mới là *thực tại ngay lúc này*. Đây là cái chết đang treo lơ lửng trên vô số những sai lầm nhỏ nhặt."
+    },
+    {
+      "id": "c042_p0087",
+      "en": "Anything could tip the future here, he realized. Someone coughing in the troop of watchers, a distraction. A variation in a glowglobe’s brilliance, a deceptive shadow.",
+      "vi": "Bất cứ điều gì cũng có thể làm chệch hướng tương lai tại đây, cậu nhận ra. Một tiếng ho trong đám đông khán giả, một sự xao nhãng. Một sự thay đổi trong độ sáng của quả cầu, một cái bóng đánh lừa thị giác."
+    },
+    {
+      "id": "c042_p0088",
+      "en": "*I’m afraid*, Paul told himself.",
+      "vi": "*Mình đang sợ*, Paul tự nhủ."
+    },
+    {
+      "id": "c042_p0089",
+      "en": "And he circled warily opposite Jamis, repeating silently to himself the Bene Gesserit litany against fear. *“Fear is the mind-killer….”* It was a cool bath washing over him. He felt muscles untie themselves, become poised and ready.",
+      "vi": "Và cậu thận trọng di chuyển vòng quanh đối diện với Jamis, lặp lại trong thầm lặng bài kinh cầu Bene Gesserit chống lại nỗi sợ hãi. *“Sợ hãi là kẻ hủy diệt tâm trí….”* Nó như một dòng nước mát lành gột rửa tâm hồn cậu. Cậu cảm thấy các cơ bắp được thả lỏng, trở nên linh hoạt và sẵn sàng."
+    },
+    {
+      "id": "c042_p0090",
+      "en": "“I’ll sheath my knife in your blood,” Jamis snarled. And in the middle of the last word he pounced.",
+      "vi": "“Ta sẽ nhuộm máu ngươi lên lưỡi dao này,” Jamis gầm gừ. Và ngay giữa từ cuối cùng, gã lao tới."
+    },
+    {
+      "id": "c042_p0091",
+      "en": "Jessica saw the motion, stifled an outcry.",
+      "vi": "Jessica nhìn thấy chuyển động đó, cố nén một tiếng kêu kinh hãi."
+    },
+    {
+      "id": "c042_p0092",
+      "en": "Where the man struck there was only empty air and Paul stood now behind Jamis with a clear shot at the exposed back.",
+      "vi": "Nơi gã đàn ông vừa lao tới chỉ còn là khoảng không, và Paul giờ đã đứng sau lưng Jamis với một cơ hội tấn công rõ ràng vào phần lưng hở sườn."
+    },
+    {
+      "id": "c042_p0093",
+      "en": "*Now, Paul! Now!* Jessica screamed it in her mind.",
+      "vi": "*Ngay bây giờ, Paul! Ngay đi!* Jessica hét lên trong tâm trí."
+    },
+    {
+      "id": "c042_p0094",
+      "en": "Paul’s motion was slowly timed, beautifully fluid, but so slow it gave Jamis the margin to twist away, backing and turning to the right.",
+      "vi": "Động tác của Paul được tính toán chậm rãi, uyển chuyển tuyệt đẹp, nhưng chính sự chậm rãi đó đã tạo cho Jamis khoảng trống để né tránh, lùi lại và xoay người sang phải."
+    },
+    {
+      "id": "c042_p0095",
+      "en": "Paul withdrew, crouching low. “First, you must find my blood,” he said.",
+      "vi": "Paul lùi lại, hạ thấp người. “Trước hết, ngươi phải tìm thấy máu của ta đã,” cậu nói."
+    },
+    {
+      "id": "c042_p0096",
+      "en": "Jessica recognized the shield-fighter timing in her son, and it came over her what a two-edged thing that was. The boy’s reactions were those of youth and trained to a peak these people had never seen. But the attack was trained, too, and conditioned by the necessities of penetrating a shield barrier. A shield would repel too fast a blow, admit only the slowly deceptive counter. It needed control and trickery to get through a shield.",
+      "vi": "Jessica nhận ra nhịp độ của một đấu sĩ dùng khiên nơi con trai mình, và cô chợt hiểu ra đó là một con dao hai lưỡi. Phản xạ của cậu là phản xạ của tuổi trẻ, được rèn luyện đến đỉnh cao mà những con người này chưa từng thấy. Nhưng đòn tấn công cũng đã được huấn luyện và định hình bởi nhu cầu xuyên thủng lớp khiên bảo vệ. Một chiếc khiên sẽ đẩy lùi những đòn đánh quá nhanh, chỉ chấp nhận những đòn phản công chậm rãi đầy đánh lừa. Cần phải có sự kiểm soát và mánh khóe mới có thể xuyên qua một chiếc khiên."
+    },
+    {
+      "id": "c042_p0097",
+      "en": "*Does Paul see it?* she asked herself. *He must!*",
+      "vi": "*Liệu Paul có thấy điều đó không?* cô tự hỏi. *Nó phải thấy chứ!*"
+    },
+    {
+      "id": "c042_p0098",
+      "en": "Again Jamis attacked, ink-dark eyes glaring, his body a yellow blur under the glowglobes.",
+      "vi": "Jamis lại tấn công, đôi mắt đen như mực trừng trừng, cơ thể gã là một vệt mờ màu vàng dưới ánh sáng của các quả cầu."
+    },
+    {
+      "id": "c042_p0099",
+      "en": "And again Paul slipped away to return too slowly on the attack.",
+      "vi": "Và một lần nữa, Paul lách người né tránh để rồi lại phản công quá chậm."
+    },
+    {
+      "id": "c042_p0100",
+      "en": "And again.",
+      "vi": "Và lại một lần nữa."
+    },
+    {
+      "id": "c042_p0101",
+      "en": "And again.",
+      "vi": "Và lại một lần nữa."
+    },
+    {
+      "id": "c042_p0102",
+      "en": "Each time, Paul’s counterblow came an instant late.",
+      "vi": "Mỗi lần như vậy, đòn phản công của Paul đều chậm hơn một nhịp."
+    },
+    {
+      "id": "c042_p0103",
+      "en": "And Jessica saw a thing she hoped Jamis did not see. Paul’s defensive reactions were blindingly fast, but they moved each time at the precisely correct angle they would take if a shield were helping deflect part of Jamis’ blow.",
+      "vi": "Và Jessica nhận ra một điều mà bà hy vọng Jamis không thấy. Những phản xạ phòng thủ của Paul nhanh đến mức kinh ngạc, nhưng mỗi lần di chuyển, cậu đều thực hiện ở một góc độ chính xác như thể đang có một chiếc khiên năng lượng giúp làm chệch hướng một phần đòn tấn công của Jamis."
+    },
+    {
+      "id": "c042_p0104",
+      "en": "“Is your son playing with that poor fool?” Stilgar asked. He waved her to silence before she could respond. “Sorry; you must remain silent.”",
+      "vi": "“Con trai bà đang đùa giỡn với kẻ khờ khạo tội nghiệp kia sao?” Stilgar hỏi. Ông vẫy tay ra hiệu cho bà im lặng trước khi bà kịp đáp lời. “Xin lỗi; bà phải giữ im lặng.”"
+    },
+    {
+      "id": "c042_p0105",
+      "en": "Now the two figures on the rock floor circled each other: Jamis with knife hand held far forward and tipped up slightly; Paul crouched with knife held low.",
+      "vi": "Giờ đây, hai bóng người trên sàn đá đang quần thảo quanh nhau: Jamis với bàn tay cầm dao đưa ra xa phía trước và hơi chếch lên; Paul khom người, tay cầm dao hạ thấp."
+    },
+    {
+      "id": "c042_p0106",
+      "en": "Again, Jamis pounced, and this time he twisted to the right where Paul had been dodging.",
+      "vi": "Một lần nữa, Jamis lao tới, và lần này gã xoay người sang phải, nơi Paul vừa né tránh."
+    },
+    {
+      "id": "c042_p0107",
+      "en": "Instead of faking back and out, Paul met the man’s knife hand on the point of his own blade. Then the boy was gone, twisting away to the left and thankful for Chani’s warning.",
+      "vi": "Thay vì giả vờ lùi lại và né ra ngoài, Paul đón lấy bàn tay cầm dao của gã bằng chính mũi dao của mình. Sau đó, cậu bé đã biến mất, xoay người sang trái và thầm cảm ơn lời cảnh báo của Chani."
+    },
+    {
+      "id": "c042_p0108",
+      "en": "Jamis backed into the center of the circle, rubbing his knife hand. Blood dripped from the injury for a moment, stopped. His eyes were wide and staring—two blue-black holes—studying Paul with a new wariness in the dull light of the glowglobes.",
+      "vi": "Jamis lùi lại vào giữa vòng tròn, xoa bàn tay cầm dao. Máu rỉ ra từ vết thương trong chốc lát rồi ngừng hẳn. Đôi mắt gã mở to trân trối—hai hố đen xanh thẳm—đang quan sát Paul với một sự thận trọng mới dưới ánh sáng mờ nhạt của những quả cầu."
+    },
+    {
+      "id": "c042_p0109",
+      "en": "“Ah, that one hurt,” Stilgar murmured.",
+      "vi": "“À, cú đó đau đấy,” Stilgar lẩm bẩm."
+    },
+    {
+      "id": "c042_p0110",
+      "en": "Paul crouched at the ready and, as he had been trained to do after first blood, called out: “Do you yield?”",
+      "vi": "Paul khom người sẵn sàng và, như đã được huấn luyện sau khi đổ máu lần đầu, cậu cất tiếng: “Ngươi có chịu thua không?”"
+    },
+    {
+      "id": "c042_p0111",
+      "en": "“Hah!” Jamis cried.",
+      "vi": "“Hah!” Jamis gầm lên."
+    },
+    {
+      "id": "c042_p0112",
+      "en": "An angry murmur arose from the troop.",
+      "vi": "Một tiếng xì xào giận dữ nổi lên từ đám đông."
+    },
+    {
+      "id": "c042_p0113",
+      "en": "“Hold!” Stilgar called out. “The lad doesn’t know our rule.” Then, to Paul: “There can be no yielding in the tahaddi challenge. Death is the test of it.”",
+      "vi": "“Dừng lại!” Stilgar hô lớn. “Cậu nhóc không biết luật của chúng ta.” Sau đó, ông quay sang Paul: “Trong cuộc thách đấu tahaddi không có chuyện chịu thua. Cái chết chính là bài kiểm tra cho nó.”"
+    },
+    {
+      "id": "c042_p0114",
+      "en": "Jessica saw Paul swallow hard. And she thought: *He’s never killed a man like this…in the hot blood of a knife fight. Can he do it?*",
+      "vi": "Jessica thấy Paul nuốt khan. Và bà nghĩ: *Thằng bé chưa từng giết người theo cách này… trong cơn nóng giận của một cuộc đấu dao. Liệu nó có làm được không?*"
+    },
+    {
+      "id": "c042_p0115",
+      "en": "Paul circled slowly right, forced by Jamis’ movement. The prescient knowledge of the time-boiling variables in this cave came back to plague him now. His new understanding told him there were too many swiftly compressed decisions in this fight for any clear channel ahead to show itself.",
+      "vi": "Paul chậm rãi lách người sang phải, bị ép buộc bởi chuyển động của Jamis. Kiến thức tiên tri về những biến số đang sôi sục trong hang động này lại quay về hành hạ cậu. Sự thấu hiểu mới cho cậu biết rằng có quá nhiều quyết định phải đưa ra trong chớp mắt trong cuộc chiến này, đến mức không một con đường rõ ràng nào phía trước có thể hiện ra."
+    },
+    {
+      "id": "c042_p0116",
+      "en": "Variable piled on variable—that was why this cave lay as a blurred nexus in his path. It was like a gigantic rock in the flood, creating maelstroms in the current around it.",
+      "vi": "Biến số chồng chất lên biến số—đó là lý do tại sao hang động này nằm như một điểm nút mờ mịt trên con đường của cậu. Nó giống như một tảng đá khổng lồ giữa dòng lũ, tạo ra những xoáy nước dữ dội xung quanh."
+    },
+    {
+      "id": "c042_p0117",
+      "en": "“Have an end to it, lad,” Stilgar muttered. “Don’t play with him.”",
+      "vi": "“Kết thúc nó đi, nhóc,” Stilgar lầm bầm. “Đừng đùa giỡn với hắn.”"
+    },
+    {
+      "id": "c042_p0118",
+      "en": "Paul crept farther into the ring, relying on his own edge in speed.",
+      "vi": "Paul tiến sâu hơn vào vòng tròn, dựa vào lợi thế tốc độ của chính mình."
+    },
+    {
+      "id": "c042_p0119",
+      "en": "Jamis backed now that the realization swept over him—that this was no soft offworlder in the tahaddi ring, easy prey for a Fremen crysknife.",
+      "vi": "Jamis lùi lại khi nhận thức ập đến—rằng đây không phải là một kẻ ngoại thế mềm yếu trong vòng đấu tahaddi, một con mồi dễ xơi cho dao răng giun của người Fremen."
+    },
+    {
+      "id": "c042_p0120",
+      "en": "Jessica saw the shadow of desperation in the man’s face. *Now is when he’s most dangerous,* she thought. *Now he’s desperate and can do anything. He sees that this is not like a child of his own people, but a fighting machine born and trained to it from infancy. Now the fear I planted in him has come to bloom.*",
+      "vi": "Jessica nhìn thấy bóng dáng của sự tuyệt vọng trên khuôn mặt gã. *Giờ mới là lúc hắn nguy hiểm nhất,* bà nghĩ. *Giờ hắn đã tuyệt vọng và có thể làm bất cứ điều gì. Hắn nhận ra đây không phải là một đứa trẻ thuộc tộc người của hắn, mà là một cỗ máy chiến đấu được sinh ra và huấn luyện từ tấm bé. Giờ đây, nỗi sợ mà ta gieo vào hắn đã đơm hoa kết trái.*"
+    },
+    {
+      "id": "c042_p0121",
+      "en": "And she found in herself a sense of pity for Jamis—an emotion tempered by awareness of the immediate peril to her son.",
+      "vi": "Và bà chợt thấy trong lòng mình dấy lên một nỗi thương cảm dành cho Jamis—một cảm xúc bị kìm hãm bởi nhận thức về mối nguy hiểm cận kề đối với con trai bà."
+    },
+    {
+      "id": "c042_p0122",
+      "en": "*Jamis could do anything…any unpredictable thing*, she told herself. She wondered then if Paul had glimpsed this future, if he were reliving this experience. But she saw the way her son moved, the beads of perspiration on his face and shoulders, the careful wariness visible in the flow of muscles. And for the first time she sensed, without understanding it, the uncertainty factor in Paul’s gift.",
+      "vi": "*Jamis có thể làm bất cứ điều gì… bất cứ điều gì không thể đoán trước,* bà tự nhủ. Khi đó, bà tự hỏi liệu Paul có nhìn thấy trước tương lai này, liệu thằng bé có đang sống lại trải nghiệm này hay không. Nhưng bà nhìn cách con trai mình di chuyển, những giọt mồ hôi trên mặt và vai nó, sự thận trọng tỉ mỉ hiện rõ trong từng thớ cơ. Và lần đầu tiên, bà cảm nhận được, dù không hiểu rõ, yếu tố bất định trong món quà của Paul."
+    },
+    {
+      "id": "c042_p0123",
+      "en": "Paul pressed the fight now, circling but not attacking. He had seen the fear in his opponent. Memory of Duncan Idaho’s voice flowed through Paul’s awareness: *“When your opponent fears you, then’s the moment when you give the fear its own rein, give it the time to work on him. Let it become terror. The terrified man fights himself. Eventually, he attacks in desperation. That is the most dangerous moment, but the terrified man can be trusted usually to make a fatal mistake. You are being trained here to detect these mistakes and use them.”*",
+      "vi": "Paul giờ đây ép đối thủ vào thế trận, lượn vòng quanh nhưng không tấn công. Nó đã nhìn thấy nỗi sợ trong mắt đối thủ. Ký ức về giọng nói của Duncan Idaho vang vọng trong tâm trí Paul: *“Khi đối thủ sợ ngươi, đó là lúc ngươi hãy để nỗi sợ đó tự tung tự tác, cho nó thời gian để bào mòn hắn. Hãy để nó biến thành sự kinh hoàng. Kẻ kinh hoàng sẽ tự chiến đấu với chính mình. Cuối cùng, hắn sẽ tấn công trong tuyệt vọng. Đó là khoảnh khắc nguy hiểm nhất, nhưng kẻ kinh hoàng thường sẽ mắc phải một sai lầm chết người. Ngươi được huấn luyện ở đây để phát hiện những sai lầm đó và tận dụng chúng.”*"
+    },
+    {
+      "id": "c042_p0124",
+      "en": "The crowd in the cavern began to mutter.",
+      "vi": "Đám đông trong hang bắt đầu xì xào."
+    },
+    {
+      "id": "c042_p0125",
+      "en": "*They think Paul’s toying with Jamis,* Jessica thought. *They think Paul’s being needlessly cruel.*",
+      "vi": "*Họ nghĩ Paul đang đùa giỡn với Jamis,* Jessica nghĩ. *Họ nghĩ Paul đang tàn nhẫn một cách vô ích.*"
+    },
+    {
+      "id": "c042_p0126",
+      "en": "But she sensed also the undercurrent of crowd excitement, their enjoyment of the spectacle. And she could see the pressure building up in Jamis. The moment when it became too much for him to contain was as apparent to her as it was to Jamis…or to Paul.",
+      "vi": "Nhưng bà cũng cảm nhận được luồng cảm xúc ngầm của đám đông, sự phấn khích của họ khi thưởng thức màn trình diễn. Và bà có thể thấy áp lực đang đè nặng lên Jamis. Khoảnh khắc khi mọi thứ trở nên quá sức chịu đựng đối với gã cũng rõ ràng với bà như với Jamis… hoặc với Paul."
+    },
+    {
+      "id": "c042_p0127",
+      "en": "Jamis leaped high, feinting and striking down with his right hand, but the hand was empty. The crysknife had been shifted to his left hand.",
+      "vi": "Jamis nhảy cao lên, giả vờ tấn công bằng tay phải, nhưng bàn tay đó trống không. Con dao răng giun đã được chuyển sang tay trái."
+    },
+    {
+      "id": "c042_p0128",
+      "en": "Jessica gasped.",
+      "vi": "Jessica hít một hơi kinh ngạc."
+    },
+    {
+      "id": "c042_p0129",
+      "en": "But Paul had been warned by Chani: *“Jamis fights with either hand.”* And the depth of his training had taken in that trick *en passant. “Keep the mind on the knife and not on the hand that holds it,”* Gurney Halleck had told him time and again. *“The knife is more dangerous than the hand and the knife can be in either hand.”*",
+      "vi": "Nhưng Paul đã được Chani cảnh báo: *“Jamis chiến đấu bằng cả hai tay.”* Và chiều sâu trong quá trình huấn luyện đã giúp nó tiếp nhận mánh khóe đó một cách tự nhiên. *“Hãy tập trung tâm trí vào con dao chứ không phải bàn tay cầm nó,”* Gurney Halleck đã nói với nó hết lần này đến lần khác. *“Con dao nguy hiểm hơn bàn tay và nó có thể nằm ở bất cứ tay nào.”*"
+    },
+    {
+      "id": "c042_p0130",
+      "en": "And Paul had seen Jamis’ mistake: bad footwork so that it took the man a heartbeat longer to recover from his leap, which had been intended to confuse Paul and hide the knife shift.",
+      "vi": "Và Paul đã nhìn thấy sai lầm của Jamis: bước chân lỗi khiến gã mất thêm một nhịp để lấy lại thăng bằng sau cú nhảy, vốn được dự định để làm Paul bối rối và che giấu việc đổi tay cầm dao."
+    },
+    {
+      "id": "c042_p0131",
+      "en": "Except for the low yellow light of the glowglobes and the inky eyes of the staring troop, it was similar to a session on the practice floor. Shields didn’t count where the body’s own movement could be used against it. Paul shifted his own knife in a blurred motion, slipped sideways and thrust upward where Jamis’ chest was descending—then away to watch the man crumble.",
+      "vi": "Ngoại trừ ánh sáng vàng nhạt của những quả cầu sáng và đôi mắt đen láy của toán người đang nhìn chằm chằm, khung cảnh này chẳng khác nào một buổi tập trên sàn đấu. Khiên năng lượng không có tác dụng khi chuyển động của chính cơ thể có thể được dùng để chống lại nó. Paul chuyển con dao của mình trong một động tác mờ ảo, lách sang bên và đâm ngược lên nơi lồng ngực Jamis đang hạ xuống—rồi lùi ra để nhìn gã đàn ông đổ gục."
+    },
+    {
+      "id": "c042_p0132",
+      "en": "Jamis fell like a limp rag, face down, gasped once and turned his face toward Paul, then lay still on the rock floor. His dead eyes stared out like beads of dark glass.",
+      "vi": "Jamis ngã xuống như một tấm giẻ rách, úp mặt xuống đất, thở hắt ra một tiếng rồi xoay mặt về phía Paul, sau đó nằm bất động trên sàn đá. Đôi mắt chết chóc của gã nhìn trân trân như những viên bi thủy tinh tối màu."
+    },
+    {
+      "id": "c042_p0133",
+      "en": "*“Killing with the point lacks artistry,”* Idaho had once told Paul, *“but don’t let that hold your hand when the opening presents itself.”*",
+      "vi": "*“Giết người bằng mũi dao thì thiếu tính nghệ thuật,”* Idaho đã từng nói với Paul, *“nhưng đừng để điều đó ngăn cản tay ngươi khi thời cơ xuất hiện.”*"
+    },
+    {
+      "id": "c042_p0134",
+      "en": "The troop rushed forward, filling the ring, pushing Paul aside. They hid Jamis in a frenzy of huddling activity. Presently a group of them hurried back into the depths of the cavern carrying a burden wrapped in a robe.",
+      "vi": "Toán người lao tới, lấp đầy vòng tròn, đẩy Paul sang một bên. Họ che khuất Jamis trong một sự hỗn loạn vội vã. Chẳng bao lâu sau, một nhóm người trong số họ vội vã đi sâu vào trong hang, mang theo một vật được bọc trong áo choàng."
+    },
+    {
+      "id": "c042_p0135",
+      "en": "And there was no body on the rock floor.",
+      "vi": "Và trên sàn đá không còn cái xác nào nữa."
+    },
+    {
+      "id": "c042_p0136",
+      "en": "Jessica pressed through toward her son. She felt that she swam in a sea of robed and stinking backs, a throng strangely silent.",
+      "vi": "Jessica chen qua đám đông để đến chỗ con trai. Bà cảm thấy như mình đang bơi trong một biển những tấm lưng mặc áo choàng bốc mùi, một đám đông im lặng một cách kỳ lạ."
+    },
+    {
+      "id": "c042_p0137",
+      "en": "*Now is the terrible moment,* she thought. *He has killed a man in clear superiority of mind and muscle. He must not grow to enjoy such a victory.*",
+      "vi": "*Đây là khoảnh khắc khủng khiếp,* bà nghĩ. *Nó đã giết một người bằng sự vượt trội rõ rệt về trí tuệ và cơ bắp. Nó không được phép nảy sinh niềm vui từ một chiến thắng như vậy.*"
+    },
+    {
+      "id": "c042_p0138",
+      "en": "She forced herself through the last of the troop and into a small open space where two bearded Fremen were helping Paul into his stillsuit.",
+      "vi": "Bà tự ép mình đi xuyên qua toán người cuối cùng để vào một khoảng trống nhỏ, nơi hai người Fremen có râu đang giúp Paul mặc lại bộ đồ lọc nước."
+    },
+    {
+      "id": "c042_p0139",
+      "en": "Jessica stared at her son. Paul’s eyes were bright. He breathed heavily, permitting the ministrations to his body rather than helping them.",
+      "vi": "Jessica nhìn chằm chằm vào con trai. Đôi mắt Paul sáng rực. Nó thở dốc, để mặc cho họ chăm sóc cơ thể mình thay vì tự giúp họ."
+    },
+    {
+      "id": "c042_p0140",
+      "en": "“Him against Jamis and not a mark on him,” one of the men muttered.",
+      "vi": "“Nó đấu với Jamis mà không hề có một vết xước,” một trong những người đàn ông lẩm bẩm."
+    },
+    {
+      "id": "c042_p0141",
+      "en": "Chani stood at one side, her eyes focused on Paul. Jessica saw the girl’s excitement, the admiration in the elfin face.",
+      "vi": "Chani đứng một bên, đôi mắt dán chặt vào Paul. Jessica nhìn thấy sự phấn khích của cô gái, sự ngưỡng mộ hiện rõ trên gương mặt thanh tú như yêu tinh kia."
+    },
+    {
+      "id": "c042_p0142",
+      "en": "*It must be done now and swiftly,* Jessica thought.",
+      "vi": "*Phải làm ngay, và phải thật nhanh,* Jessica nghĩ."
+    },
+    {
+      "id": "c042_p0143",
+      "en": "She compressed ultimate scorn into her voice and manner, said: “Well-l-l, now—how does it feel to be a killer?”",
+      "vi": "Bà dồn hết sự khinh miệt tối thượng vào giọng nói và thái độ của mình, rồi cất lời: “Chà, thế nào rồi—cảm giác trở thành kẻ sát nhân ra sao?”"
+    },
+    {
+      "id": "c042_p0144",
+      "en": "Paul stiffened as though he had been struck. He met his mother’s cold glare and his face darkened with a rush of blood. Involuntarily he glanced toward the place on the cavern floor where Jamis had lain.",
+      "vi": "Paul cứng đờ người như thể vừa bị đánh trúng. Nó đối mặt với cái nhìn lạnh lùng của mẹ, gương mặt đỏ bừng vì máu dồn lên. Theo bản năng, nó liếc nhìn về phía mặt sàn hang nơi Jamis từng nằm."
+    },
+    {
+      "id": "c042_p0145",
+      "en": "Stilgar pressed through to Jessica’s side, returning from the cave depths where the body of Jamis had been taken. He spoke to Paul in a bitter, controlled tone: “When the time comes for you to call me out and try for my burda, do not think you will play with me the way you played with Jamis.”",
+      "vi": "Stilgar chen qua đám đông đến bên cạnh Jessica, vừa trở về từ sâu trong hang nơi thi thể Jamis đã được đưa đi. Ông nói với Paul bằng giọng cay đắng, đầy kìm nén: “Khi đến lúc ngươi thách đấu ta và muốn giành lấy vị trí thủ lĩnh, đừng tưởng ngươi có thể đùa giỡn với ta như cách ngươi đã làm với Jamis.”"
+    },
+    {
+      "id": "c042_p0146",
+      "en": "Jessica sensed the way her own words and Stilgar’s sank into Paul, doing their harsh work on the boy. The mistake these people made—it served a purpose now. She searched the faces around them as Paul was doing, seeing what he saw. Admiration, yes, and fear…and in some—loathing. She looked at Stilgar, saw his fatalism, knew how the fight had seemed to him.",
+      "vi": "Jessica cảm nhận được những lời của chính mình và của Stilgar đã thấm sâu vào Paul, gây ra những tác động khắc nghiệt lên đứa trẻ. Sai lầm mà những người này mắc phải—giờ đây nó lại phục vụ một mục đích. Bà quan sát những gương mặt xung quanh như Paul đang làm, nhìn thấy những gì nó thấy. Sự ngưỡng mộ, đúng vậy, và cả nỗi sợ hãi… và ở một vài người—là sự ghê tởm. Bà nhìn Stilgar, thấy sự cam chịu trong ông, và hiểu trận đấu đã hiện lên trong mắt ông như thế nào."
+    },
+    {
+      "id": "c042_p0147",
+      "en": "Paul looked at his mother. “You know what it was,” he said.",
+      "vi": "Paul nhìn mẹ mình. “Mẹ biết rõ chuyện đó là thế nào mà,” nó nói."
+    },
+    {
+      "id": "c042_p0148",
+      "en": "She heard the return to sanity, the remorse in his voice. Jessica swept her glance across the troop, said: “Paul has never before killed a man with a naked blade.”",
+      "vi": "Bà nghe thấy sự tỉnh táo trở lại, sự hối hận trong giọng nói của nó. Jessica đảo mắt nhìn khắp toán người, nói: “Paul chưa bao giờ giết người bằng lưỡi dao trần trước đây cả.”"
+    },
+    {
+      "id": "c042_p0149",
+      "en": "Stilgar faced her, disbelief in his face.",
+      "vi": "Stilgar quay sang bà, vẻ hoài nghi hiện rõ trên khuôn mặt."
+    },
+    {
+      "id": "c042_p0150",
+      "en": "“I wasn’t playing with him,” Paul said. He pressed in front of his mother, straightening his robe, glanced at the dark place of Jamis’ blood on the cavern floor. “I did not want to kill him.”",
+      "vi": "“Tôi không hề đùa giỡn với ông ấy,” Paul nói. Nó bước lên phía trước mẹ mình, chỉnh lại áo choàng, liếc nhìn vệt máu của Jamis trên sàn hang. “Tôi không hề muốn giết ông ấy.”"
+    },
+    {
+      "id": "c042_p0151",
+      "en": "Jessica saw belief come slowly to Stilgar, saw the relief in him as he tugged at his beard with a deeply veined hand. She heard muttering awareness spread through the troop.",
+      "vi": "Jessica thấy Stilgar dần tin tưởng, thấy sự nhẹ nhõm trong ông khi ông vuốt chòm râu bằng bàn tay đầy gân guốc. Bà nghe thấy những tiếng xì xào thấu hiểu lan truyền khắp toán người."
+    },
+    {
+      "id": "c042_p0152",
+      "en": "“That’s why y’ asked him to yield,” Stilgar said. “I see. Our ways are different, but you’ll see the sense in them. I thought we’d admitted a scorpion into our midst.” He hesitated, then: “And I shall not call you lad the more.”",
+      "vi": "“Đó là lý do ngươi yêu cầu hắn đầu hàng,” Stilgar nói. “Ta hiểu rồi. Cách của chúng ta khác biệt, nhưng ngươi sẽ thấy được ý nghĩa trong đó. Ta đã nghĩ chúng ta vừa đưa một con bọ cạp vào giữa hàng ngũ.” Ông ngập ngừng, rồi nói tiếp: “Và ta sẽ không gọi ngươi là thằng nhóc nữa.”"
+    },
+    {
+      "id": "c042_p0153",
+      "en": "A voice from the troop called out: “Needs a naming, Stil.”",
+      "vi": "Một giọng nói từ trong toán người vang lên: “Cần một cái tên, Stil à.”"
+    },
+    {
+      "id": "c042_p0154",
+      "en": "Stilgar nodded, tugging at his beard. “I see strength in you…like the strength beneath a pillar.” Again he paused, then: “You shall be known among us as Usul, the base of the pillar. This is your secret name, your troop name. We of Sietch Tabr may use it, but none other may so presume…Usul.”",
+      "vi": "Stilgar gật đầu, vuốt chòm râu. “Ta thấy sức mạnh trong ngươi… giống như sức mạnh dưới một cây cột trụ.” Ông lại ngập ngừng, rồi nói: “Trong chúng ta, ngươi sẽ được biết đến là Usul, nền tảng của cột trụ. Đây là tên bí mật của ngươi, tên trong toán quân của ngươi. Chúng ta, những người ở Sietch Tabr, có thể gọi tên đó, nhưng không ai khác được phép mạo phạm… Usul.”"
+    },
+    {
+      "id": "c042_p0155",
+      "en": "Murmuring went through the troop: “Good choice, that…strong…bring us luck.” And Jessica sensed the acceptance, knowing she was included in it with her champion. She was indeed Sayyadina.",
+      "vi": "Những tiếng thì thầm lan khắp toán người: “Lựa chọn hay đấy… mạnh mẽ… mang lại may mắn cho chúng ta.” Và Jessica cảm nhận được sự chấp nhận, biết rằng bà cũng được bao gồm trong đó cùng với người hùng của mình. Bà thực sự đã là một Sayyadina."
+    },
+    {
+      "id": "c042_p0156",
+      "en": "“Now, what name of manhood do *you* choose for us to call you openly?” Stilgar asked.",
+      "vi": "“Giờ đây, cái tên nam nhi nào mà *ngươi* chọn để chúng ta gọi công khai?” Stilgar hỏi."
+    },
+    {
+      "id": "c042_p0157",
+      "en": "Paul glanced at his mother, back to Stilgar. Bits and pieces of this moment registered on his prescient *memory*, but he felt the differences as though they were physical, a pressure forcing him through the narrow door of the present.",
+      "vi": "Paul liếc nhìn mẹ, rồi quay lại nhìn Stilgar. Những mảnh ghép của khoảnh khắc này đã hiện lên trong *ký ức* tiên tri của nó, nhưng nó cảm nhận được những khác biệt như thể chúng là vật chất hữu hình, một áp lực thúc đẩy nó đi qua cánh cửa hẹp của hiện tại."
+    },
+    {
+      "id": "c042_p0158",
+      "en": "“How do you call among you the little mouse, the mouse that jumps?” Paul asked, remembering the *pop-hop* of motion at Tuono Basin. He illustrated with one hand.",
+      "vi": "“Các người gọi con chuột nhỏ, con chuột biết nhảy là gì?” Paul hỏi, nhớ lại chuyển động *nhảy tưng tưng* ở Lưu vực Tuono. Nó dùng một tay để minh họa."
+    },
+    {
+      "id": "c042_p0159",
+      "en": "A chuckle sounded through the troop.",
+      "vi": "Một tiếng cười khúc khích vang lên khắp toán người."
+    },
+    {
+      "id": "c042_p0160",
+      "en": "“We call that one muad’dib,” Stilgar said.",
+      "vi": "“Chúng ta gọi con đó là muad’dib,” Stilgar nói."
+    },
+    {
+      "id": "c042_p0161",
+      "en": "Jessica gasped. It was the name Paul had told her, saying that the Fremen would accept them and call him thus. She felt a sudden fear *of* her son and *for* him.",
+      "vi": "Jessica hít một hơi sắc lạnh. Đó chính là cái tên mà Paul đã nói với bà, rằng người Fremen sẽ chấp nhận họ và gọi nó bằng cái tên đó. Bà bỗng cảm thấy một nỗi sợ hãi dâng trào *cho* con trai mình và *vì* chính nó."
+    },
+    {
+      "id": "c042_p0162",
+      "en": "Paul swallowed. He felt that he played a part already played over countless times in his mind…yet…there were differences. He could see himself perched on a dizzying summit, having experienced much and possessed of a profound store of knowledge, but all around him was abyss.",
+      "vi": "Paul nuốt khan. Nó cảm thấy như mình đang đóng một vai diễn đã được diễn đi diễn lại vô số lần trong tâm trí… nhưng… vẫn có những điểm khác biệt. Nó có thể thấy chính mình đang đứng trên một đỉnh cao chóng mặt, đã trải nghiệm nhiều điều và sở hữu một kho tàng kiến thức uyên thâm, nhưng bao quanh nó chỉ là vực thẳm."
+    },
+    {
+      "id": "c042_p0163",
+      "en": "And again he remembered the vision of fanatic legions following the green and black banner of the Atreides, pillaging and burning across the universe in the name of their prophet Muad’Dib. *That must not happen,* he told himself.",
+      "vi": "Và một lần nữa, nó nhớ lại viễn cảnh về những quân đoàn cuồng tín đang theo sau lá cờ xanh đen của Gia tộc Atreides, cướp bóc và thiêu rụi khắp vũ trụ dưới danh nghĩa vị tiên tri Muad’Dib của họ. *Điều đó không được phép xảy ra,* nó tự nhủ."
+    },
+    {
+      "id": "c042_p0164",
+      "en": "“Is that the name you wish, Muad’Dib?” Stilgar asked.",
+      "vi": "“Đó có phải là cái tên ngươi mong muốn, Muad’Dib?” Stilgar hỏi."
+    },
+    {
+      "id": "c042_p0165",
+      "en": "“I am an Atreides,” Paul whispered, and then louder: “It’s not right that I give up entirely the name my father gave me. Could I be known among you as Paul-Muad’Dib?”",
+      "vi": "“Ta là một Atreides,” Paul thì thầm, rồi nói lớn hơn: “Sẽ không phải nếu ta hoàn toàn từ bỏ cái tên mà cha ta đã đặt cho ta. Liệu ta có thể được biết đến giữa các người với cái tên Paul-Muad’Dib không?”"
+    },
+    {
+      "id": "c042_p0166",
+      "en": "“You are Paul-Muad’Dib,” Stilgar said.",
+      "vi": "“Ngươi chính là Paul-Muad’Dib,” Stilgar nói."
+    },
+    {
+      "id": "c042_p0167",
+      "en": "And Paul thought: *That was in no vision of mine. I did a different thing.*",
+      "vi": "Và Paul nghĩ: *Điều đó không hề nằm trong bất kỳ viễn cảnh nào của ta. Ta đã làm một việc khác đi.*"
+    },
+    {
+      "id": "c042_p0168",
+      "en": "But he felt that the abyss remained all around him.",
+      "vi": "Nhưng nó cảm thấy vực thẳm vẫn luôn bao quanh mình."
+    },
+    {
+      "id": "c042_p0169",
+      "en": "Again a murmuring response went through the troop as man turned to man: “Wisdom with strength…Couldn’t ask more…It’s the legend for sure…Lisan al-Gaib…Lisan al-Gaib….”",
+      "vi": "Một lần nữa, tiếng xì xào lan truyền khắp toán người khi họ quay sang nhìn nhau: “Trí tuệ đi cùng sức mạnh… Không thể đòi hỏi gì hơn… Chắc chắn là huyền thoại rồi… Lisan al-Gaib… Lisan al-Gaib….”"
+    },
+    {
+      "id": "c042_p0170",
+      "en": "“I will tell you a thing about your new name,” Stilgar said. “The choice pleases us. Muad’Dib is wise in the ways of the desert. Muad’Dib creates his own water. Muad’Dib hides from the sun and travels in the cool night. Muad’Dib is fruitful and multiplies over the land. Muad’Dib we call ‘instructor-of-boys.’ That is a powerful base on which to build your life, Paul-Muad’Dib, who is Usul among us. We welcome you.”",
+      "vi": "“Ta sẽ nói cho ngươi một điều về cái tên mới của ngươi,” Stilgar nói. “Sự lựa chọn này làm chúng ta hài lòng. Muad’Dib thông tuệ về những quy luật của sa mạc. Muad’Dib tự tạo ra nước cho chính mình. Muad’Dib trốn tránh mặt trời và di chuyển trong màn đêm mát mẻ. Muad’Dib sinh sôi nảy nở trên khắp vùng đất này. Chúng ta gọi Muad’Dib là ‘người hướng dẫn cho những chàng trai’. Đó là một nền tảng mạnh mẽ để xây dựng cuộc đời ngươi, Paul-Muad’Dib, người mà giữa chúng ta được gọi là Usul. Chúng ta chào đón ngươi.”"
+    },
+    {
+      "id": "c042_p0171",
+      "en": "Stilgar touched Paul’s forehead with one palm, withdrew his hand, embraced Paul and murmured, “Usul.”",
+      "vi": "Stilgar chạm lòng bàn tay lên trán Paul, rút tay về, ôm lấy nó và thì thầm: “Usul.”"
+    },
+    {
+      "id": "c042_p0172",
+      "en": "As Stilgar released him, another member of the troop embraced Paul, repeating his new troop name. And Paul was passed from embrace to embrace through the troop, hearing the voices, the shadings of tone: “Usul…Usul…Usul.” Already, he could place some of them by name. And there was Chani who pressed her cheek against his as she held him and said his name.",
+      "vi": "Khi Stilgar buông ra, một thành viên khác trong toán người lại ôm lấy Paul, nhắc lại cái tên mới của nó. Và Paul được chuyền tay từ cái ôm này sang cái ôm khác khắp toán người, lắng nghe những giọng nói, những sắc thái biểu cảm: “Usul… Usul… Usul.” Nó đã có thể nhận diện được tên của một vài người trong số họ. Và có cả Chani, người đã áp má vào má nó khi ôm lấy nó và gọi tên nó."
+    },
+    {
+      "id": "c042_p0173",
+      "en": "Presently Paul stood again before Stilgar, who said: “Now, you are of the Ichwan Bedwine, our brother.” His face hardened, and he spoke with command in his voice. “And now, Paul-Muad’Dib, tighten up that stillsuit.” He glanced at Chani. “Chani! Paul-Muad’Dib’s nose plugs are as poor a fit I’ve ever seen! I thought I ordered you to see after him!”",
+      "vi": "Chẳng bao lâu sau, Paul đứng trước mặt Stilgar lần nữa, ông nói: “Giờ đây, ngươi đã là người của Ichwan Bedwine, là anh em của chúng ta.” Gương mặt ông trở nên nghiêm nghị, và ông nói với giọng ra lệnh. “Và bây giờ, Paul-Muad’Dib, hãy thắt chặt bộ đồ lọc nước (stillsuit) đó lại.” Ông liếc nhìn Chani. “Chani! Nút mũi của Paul-Muad’Dib lỏng lẻo nhất mà ta từng thấy! Ta tưởng ta đã ra lệnh cho con phải chăm sóc cho cậu ấy!”"
+    },
+    {
+      "id": "c042_p0174",
+      "en": "“I hadn’t the makings, Stil,” she said. “There’s Jamis’, of course, but—”",
+      "vi": "“Con không có đồ thay thế, Stil,” cô nói. “Tất nhiên là có của Jamis, nhưng mà—”"
+    },
+    {
+      "id": "c042_p0175",
+      "en": "“Enough of that!”",
+      "vi": "“Đủ rồi!”"
+    },
+    {
+      "id": "c042_p0176",
+      "en": "“Then I’ll share one of mine,” she said. “I can make do with one until—”",
+      "vi": "“Vậy con sẽ chia sẻ một cái của con,” cô nói. “Con có thể xoay xở với một cái cho đến khi—”"
+    },
+    {
+      "id": "c042_p0177",
+      "en": "“You will not,” Stilgar said. “I know there are spares among us. Where are the spares? Are we a troop together or a band of savages?”",
+      "vi": "“Con sẽ không làm thế,” Stilgar nói. “Ta biết trong chúng ta có đồ dự phòng. Đồ dự phòng đâu cả rồi? Chúng ta là một toán người hay là một lũ man di?”"
+    },
+    {
+      "id": "c042_p0178",
+      "en": "Hands reached out from the troop offering hard, fibrous objects. Stilgar selected four, handed them to Chani. “Fit these to Usul and the Sayyadina.”",
+      "vi": "Những bàn tay vươn ra từ toán người, đưa những vật dụng cứng và có sợi. Stilgar chọn bốn cái, đưa cho Chani. “Lắp những cái này cho Usul và Sayyadina.”"
+    },
+    {
+      "id": "c042_p0179",
+      "en": "A voice lifted from the back of the troop: “What of the water, Stil? What of the literjons in their pack?”",
+      "vi": "Một giọng nói vang lên từ phía sau toán người: “Còn về nước thì sao, Stil? Còn những bình literjon trong túi của họ thì sao?”"
+    },
+    {
+      "id": "c042_p0180",
+      "en": "“I know your need, Farok,” Stilgar said. He glanced at Jessica. She nodded.",
+      "vi": "“Ta biết nhu cầu của ngươi, Farok,” Stilgar nói. Ông liếc nhìn Jessica. Bà gật đầu."
+    },
+    {
+      "id": "c042_p0181",
+      "en": "“Broach one for those that need it,” Stilgar said. “Watermaster…where is a watermaster? Ah, Shimoom, care for the measuring of what is needed. The necessity and no more. This water is the dower property of the Sayyadina and will be repaid in the sietch at field rates less pack fees.”",
+      "vi": "“Hãy mở một bình cho những ai cần,” Stilgar nói. “Người quản lý nước… người quản lý nước đâu rồi? À, Shimoom, hãy lo việc đong đếm lượng nước cần thiết. Chỉ đúng mức cần thiết, không hơn. Số nước này là tài sản riêng của Thánh Mẫu (Sayyadina) và sẽ được hoàn trả tại sietch theo tỷ giá thực địa trừ đi phí vận chuyển.”"
+    },
+    {
+      "id": "c042_p0182",
+      "en": "“What is the repayment at field rates?” Jessica asked.",
+      "vi": "“Tỷ giá hoàn trả thực địa là bao nhiêu?” Jessica hỏi."
+    },
+    {
+      "id": "c042_p0183",
+      "en": "“Ten for one,” Stilgar said.",
+      "vi": "“Mười trả một,” Stilgar đáp."
+    },
+    {
+      "id": "c042_p0184",
+      "en": "“But—”",
+      "vi": "“Nhưng—”"
+    },
+    {
+      "id": "c042_p0185",
+      "en": "“It’s a wise rule as you’ll come to see,” Stilgar said.",
+      "vi": "“Đó là một quy tắc khôn ngoan mà bà sẽ sớm hiểu ra thôi,” Stilgar nói."
+    },
+    {
+      "id": "c042_p0186",
+      "en": "A rustling of robes marked movement at the back of the troop as men turned to get the water.",
+      "vi": "Tiếng áo choàng sột soạt báo hiệu sự chuyển động ở phía sau toán người khi họ quay đi để lấy nước."
+    },
+    {
+      "id": "c042_p0187",
+      "en": "Stilgar held up a hand, and there was silence. “As to Jamis,” he said, “I order the full ceremony. Jamis was our companion and brother of the Ichwan Bedwine. There shall be no turning away without the respect due one who proved our fortune by his tahaddi challenge. I invoke the rite…at sunset when the dark shall cover him.”",
+      "vi": "Stilgar giơ một tay lên, và không gian trở nên tĩnh lặng. “Về phần Jamis,” ông nói, “ta ra lệnh cử hành nghi lễ đầy đủ. Jamis là bạn đồng hành và là anh em trong Ichwan Bedwine của chúng ta. Sẽ không ai được phép quay lưng mà không dành sự tôn trọng xứng đáng cho người đã chứng minh vận mệnh của chúng ta qua lời thách đấu tahaddi. Ta triệu hồi nghi thức… vào lúc hoàng hôn khi bóng tối bao phủ lấy anh ấy.”"
+    },
+    {
+      "id": "c042_p0188",
+      "en": "Paul, hearing these words, realized that he had plunged once more into the abyss…blind time. There was no past occupying the future in his mind…except…except…he could still sense the green and black Atreides banner waving…somewhere ahead…still see the jihad’s bloody swords and fanatic legions.",
+      "vi": "Paul, khi nghe những lời này, nhận ra rằng cậu lại một lần nữa rơi xuống vực thẳm… thời gian mù mịt. Không có quá khứ nào chiếm lĩnh tương lai trong tâm trí cậu… ngoại trừ… ngoại trừ… cậu vẫn có thể cảm nhận được lá cờ xanh đen của gia tộc Atreides đang phấp phới… đâu đó phía trước… vẫn thấy những thanh kiếm đẫm máu và các quân đoàn cuồng tín của cuộc thánh chiến."
+    },
+    {
+      "id": "c042_p0189",
+      "en": "*It will not be,* he told himself. *I cannot let it be.*",
+      "vi": "*Điều đó sẽ không xảy ra,* cậu tự nhủ. *Ta không thể để nó xảy ra.*"
+    }
+  ]
+}

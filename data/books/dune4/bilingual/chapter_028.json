@@ -1,0 +1,964 @@
+{
+  "chapter_id": "chapter_028",
+  "source_file": "xhtml/27_Chapter_17.xhtml",
+  "title_en": "Chapter 17",
+  "title_vi": "Chương 17",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c028_p0001",
+      "en": "Our ancestor, Assur-nasir-apli, who was known as the cruelest of the cruel, seized the throne by slaying his own father and starting the reign of the sword. His conquests included the Urumia Lake region, which led him to Commagene and Khabur. His son received tribute from the Shuites, from Tyre, Sidon, Gebel and even from Jehu, son of Omri, whose very name struck terror into thousands. The conquests which began with Assur-nasir-apli carried arms into Media and later into Israel, Damascus, Edom, Arpad, Babylon and Umlias. Does anyone remember these names and places now? I have given you enough clues: Try to name the planet.",
+      "vi": "Tổ tiên của chúng ta, Assur-nasir-apli, kẻ được biết đến là tàn bạo nhất trong những kẻ tàn bạo, đã chiếm lấy ngai vàng bằng cách sát hại chính cha mình và bắt đầu triều đại của gươm giáo. Những cuộc chinh phạt của hắn bao gồm vùng Hồ Urumia, dẫn hắn đến Commagene và Khabur. Con trai hắn nhận cống phẩm từ người Shuite, từ Tyre, Sidon, Gebel và thậm chí từ Jehu, con trai của Omri, kẻ mà cái tên thôi cũng đủ khiến hàng ngàn người khiếp sợ. Những cuộc chinh phạt bắt đầu với Assur-nasir-apli đã mang vũ khí đến Media và sau đó là Israel, Damascus, Edom, Arpad, Babylon và Umlias. Giờ đây, có ai còn nhớ những cái tên và địa danh này không? Ta đã đưa cho ngươi đủ manh mối: Hãy thử gọi tên hành tinh đó xem."
+    },
+    {
+      "id": "c028_p0002",
+      "en": "—THE STOLEN JOURNALS",
+      "vi": "—NHỮNG NHẬT KÝ BỊ ĐÁNH CẮP"
+    },
+    {
+      "id": "c028_p0003",
+      "en": "The air was stagnant deep within the carved cut of the Royal Road leading down to the flat approach to the bridge across the Idaho River. The road turned to the right out of the man-made immensity of rock and earth. Moneo, walking beside the Royal Cart, saw the paved ribbon leading across a narrow ridgetop to the lacery of plasteel which was the bridge almost a kilometer distant.",
+      "vi": "Không khí tù đọng sâu trong đoạn đường cắt xẻ của Con đường Hoàng gia dẫn xuống lối đi bằng phẳng tới cây cầu bắc qua sông Idaho. Con đường rẽ phải ra khỏi khối đá và đất khổng lồ do bàn tay con người tạo nên. Moneo, đi bộ bên cạnh Xe Hoàng gia, nhìn thấy dải nhựa đường dẫn qua một đỉnh núi hẹp tới cấu trúc plasteel tinh xảo chính là cây cầu cách đó gần một cây số."
+    },
+    {
+      "id": "c028_p0004",
+      "en": "The river, still deep in a chasm, turned inward toward him on the right and then ran straight through multi-stage cascades toward the far side of the Forbidden Forest where the confining walls dropped down almost to the level of the water. There at the outskirts of Onn lay the orchards and gardens which helped to feed the city.",
+      "vi": "Con sông, vẫn nằm sâu trong vực thẳm, uốn vào phía trong về bên phải rồi chảy thẳng qua những tầng thác đổ về phía bên kia của Khu rừng Cấm, nơi những bức tường bao quanh hạ thấp xuống gần bằng mực nước. Tại ngoại ô Onn, nơi đó có những vườn cây ăn quả và vườn tược giúp cung cấp thực phẩm cho thành phố."
+    },
+    {
+      "id": "c028_p0005",
+      "en": "Moneo, looking at the distant stretch of river visible from where he walked, saw that the canyon top was bathed in light, while the water still flowed in shadows broken only by the faint silvery shimmering of the cascades.",
+      "vi": "Moneo, nhìn về đoạn sông xa xa có thể thấy được từ nơi ông đang đi, nhận thấy đỉnh hẻm núi đang tắm trong ánh sáng, trong khi dòng nước vẫn chảy trong bóng tối, chỉ bị phá vỡ bởi ánh bạc mờ nhạt của những dòng thác."
+    },
+    {
+      "id": "c028_p0006",
+      "en": "Straight ahead of him, the road to the bridge was brilliant in sunlight, the dark shadows of erosion gullies on both sides set off like arrows to indicate the correct path. The rising sun already had made the roadway hot. The air trembled above it, a warning of the day to come.",
+      "vi": "Ngay phía trước ông, con đường dẫn đến cây cầu rực rỡ dưới ánh mặt trời, những bóng tối sẫm của các rãnh xói mòn ở cả hai bên nổi bật lên như những mũi tên chỉ dẫn con đường đúng đắn. Mặt trời đang lên đã khiến mặt đường trở nên nóng rực. Không khí rung động phía trên đó, một lời cảnh báo về ngày sắp tới."
+    },
+    {
+      "id": "c028_p0007",
+      "en": "*We**’ll be safely into the City before the worst of the heat,* Moneo thought.",
+      "vi": "*Chúng ta sẽ vào Thành phố an toàn trước khi cái nóng lên đến đỉnh điểm,* Moneo nghĩ."
+    },
+    {
+      "id": "c028_p0008",
+      "en": "He trotted along in the weary patience which always overcame him at this point, his gaze fixed forward in expectation of the petitioning Museum Fremen. They would come up out of one of the erosion gullies, he knew. Somewhere on this side of the bridge. That was the agreement he had made with them. No way to stop them now. And the God Emperor still showed signs of the Worm.",
+      "vi": "Ông bước đi với sự kiên nhẫn mệt mỏi luôn xâm chiếm lấy mình tại thời điểm này, ánh mắt dán chặt về phía trước chờ đợi những người Fremen Bảo tàng đến thỉnh cầu. Ông biết họ sẽ xuất hiện từ một trong những rãnh xói mòn. Đâu đó ở phía bên này cây cầu. Đó là thỏa thuận ông đã đạt được với họ. Giờ không còn cách nào ngăn cản họ nữa. Và Hoàng đế Thần vẫn đang biểu hiện những dấu hiệu của Giun."
+    },
+    {
+      "id": "c028_p0009",
+      "en": "Leto heard the Fremen before any of his party either saw or heard them.",
+      "vi": "Leto nghe thấy tiếng người Fremen trước khi bất kỳ ai trong đoàn tùy tùng của ngài nhìn thấy hay nghe thấy họ."
+    },
+    {
+      "id": "c028_p0010",
+      "en": "“Listen!” he called.",
+      "vi": "“Nghe này!” ngài gọi."
+    },
+    {
+      "id": "c028_p0011",
+      "en": "Moneo came to full alert.",
+      "vi": "Moneo lập tức cảnh giác cao độ."
+    },
+    {
+      "id": "c028_p0012",
+      "en": "Leto rolled his body on the cart, arched the front upward out of the bubble shield and peered ahead.",
+      "vi": "Leto xoay người trên xe, cong phần trước lên khỏi lá chắn bong bóng và nhìn về phía trước."
+    },
+    {
+      "id": "c028_p0013",
+      "en": "Moneo knew this kind of thing well. The God Emperor’s senses, so much more acute than any of those around him, had detected a disturbance ahead. The Fremen were beginning to move up to the road. Moneo let himself fall back one pace and moved out to the limit of his dutiful position. He heard it himself then.",
+      "vi": "Moneo hiểu rõ kiểu chuyện này. Các giác quan của Hoàng đế Thần, nhạy bén hơn nhiều so với bất kỳ ai xung quanh, đã phát hiện ra sự xáo trộn phía trước. Người Fremen đang bắt đầu tiến lên con đường. Moneo lùi lại một bước và di chuyển ra giới hạn vị trí làm nhiệm vụ của mình. Lúc đó chính ông cũng nghe thấy."
+    },
+    {
+      "id": "c028_p0014",
+      "en": "There was the sound of gravel spilling.",
+      "vi": "Có tiếng sỏi đá đổ xuống."
+    },
+    {
+      "id": "c028_p0015",
+      "en": "The first Fremen appeared, coming up out of gullies on both sides of the road no more than a hundred meters ahead of the Royal party.",
+      "vi": "Những người Fremen đầu tiên xuất hiện, trèo lên từ các rãnh xói mòn ở cả hai bên con đường, cách đoàn tùy tùng Hoàng gia không quá một trăm mét."
+    },
+    {
+      "id": "c028_p0016",
+      "en": "Duncan Idaho dashed forward and slowed himself to a trot beside Moneo.",
+      "vi": "Duncan Idaho lao lên phía trước rồi giảm tốc độ xuống thành bước chạy bộ bên cạnh Moneo."
+    },
+    {
+      "id": "c028_p0017",
+      "en": "“Are those the Fremen?” Idaho asked.",
+      "vi": "“Đó có phải là người Fremen không?” Idaho hỏi."
+    },
+    {
+      "id": "c028_p0018",
+      "en": "“Yes.” Moneo spoke with his attention on the God Emperor, who had lowered his bulk back onto the cart.",
+      "vi": "“Phải.” Moneo trả lời, sự chú ý vẫn dồn vào Hoàng đế Thần, người vừa hạ khối thân mình xuống lại trên xe."
+    },
+    {
+      "id": "c028_p0019",
+      "en": "The Museum Fremen assembled on the road, dropped their outer robes to reveal inner robes of red and purple. Moneo gasped. The Fremen were togged out as pilgrims with some kind of black garment under the colorful robes. The ones in the foreground waved rolls of paper as the entire group began singing and dancing toward the royal entourage.",
+      "vi": "Những người Fremen Bảo tàng tập hợp trên đường, cởi bỏ áo choàng ngoài để lộ ra những lớp áo trong màu đỏ và tím. Moneo sững sờ. Người Fremen ăn mặc như những người hành hương với một loại trang phục màu đen bên dưới những lớp áo sặc sỡ. Những kẻ ở phía trước vẫy vẫy những cuộn giấy khi cả nhóm bắt đầu hát và nhảy múa tiến về phía đoàn tùy tùng hoàng gia."
+    },
+    {
+      "id": "c028_p0020",
+      "en": "“A petition, Lord,” the leaders cried. “Hear our petition!”",
+      "vi": "“Một bản thỉnh cầu, thưa Ngài,” những kẻ cầm đầu kêu lên. “Hãy lắng nghe lời thỉnh cầu của chúng tôi!”"
+    },
+    {
+      "id": "c028_p0021",
+      "en": "“Duncan!” Leto cried. “Clear them out!”",
+      "vi": "“Duncan!” Leto hét lên. “Dẹp bọn chúng đi!”"
+    },
+    {
+      "id": "c028_p0022",
+      "en": "Fish Speakers surged forward through the courtiers as their Lord shouted. Idaho waved them forward and began running toward the approaching mob. The guards formed a phalanx, Idaho at the apex.",
+      "vi": "Các Nữ tư tế Fish Speaker lao tới xuyên qua đám cận thần khi Chúa tể của họ ra lệnh. Idaho vẫy tay ra hiệu cho họ tiến lên và bắt đầu chạy về phía đám đông đang ập đến. Đội cận vệ dàn thành một đội hình phalanx, với Idaho ở vị trí mũi nhọn."
+    },
+    {
+      "id": "c028_p0023",
+      "en": "Leto slammed closed the bubble cover of his cart, increased its speed and called out in an amplified roar: “Clear away! Clear away!”",
+      "vi": "Leto đóng sập nắp bong bóng trên xe của mình, tăng tốc độ và gầm lên qua hệ thống khuếch đại âm thanh: “Dạt ra! Dạt ra ngay!”"
+    },
+    {
+      "id": "c028_p0024",
+      "en": "The Museum Fremen, seeing the guards run forward, the cart picking up speed as Leto shouted, made as though to open a path up the center of the road. Moneo, forced to run to keep up with the cart, his attention momentarily on the running footsteps of the courtiers behind him, saw the first unexpected change of program by the Fremen.",
+      "vi": "Những người Fremen Bảo tàng, khi thấy đội cận vệ lao tới và chiếc xe tăng tốc theo tiếng thét của Leto, đã làm bộ như muốn mở một lối đi ở giữa con đường. Moneo, kẻ buộc phải chạy để theo kịp chiếc xe, với sự chú ý đang dồn vào tiếng bước chân của đám cận thần phía sau, đã nhìn thấy sự thay đổi kịch bản bất ngờ đầu tiên từ phía người Fremen."
+    },
+    {
+      "id": "c028_p0025",
+      "en": "As one person, the chanting throng threw off the pilgrim cloaks to reveal black uniforms identical to those worn by Idaho.",
+      "vi": "Như một người duy nhất, đám đông đang tụng niệm đồng loạt vứt bỏ những chiếc áo choàng hành hương để lộ ra bộ đồng phục màu đen giống hệt bộ mà Idaho đang mặc."
+    },
+    {
+      "id": "c028_p0026",
+      "en": "*What are they doing?* Moneo wondered.",
+      "vi": "*Chúng đang làm cái quái gì vậy?* Moneo tự hỏi."
+    },
+    {
+      "id": "c028_p0027",
+      "en": "Even while he was asking himself this question, Moneo saw the flesh of the approaching faces melt away in Face Dancer mockery, every face resolving into a likeness of Duncan Idaho.",
+      "vi": "Ngay trong khi đang tự hỏi câu đó, Moneo nhìn thấy da thịt trên những khuôn mặt đang ập đến tan chảy ra trong trò biến hình của Face Dancer, mỗi khuôn mặt đều biến đổi thành một bản sao của Duncan Idaho."
+    },
+    {
+      "id": "c028_p0028",
+      "en": "“Face Dancers!” someone screamed.",
+      "vi": "“Face Dancer!” ai đó hét lên."
+    },
+    {
+      "id": "c028_p0029",
+      "en": "Leto, too, had been distracted by the confusion of events, the sounds of many feet running on the road, the barked orders as Fish Speakers formed their phalanx. He had applied more speed to his cart, closing the distance between himself and the guards, beginning then to ring a warning bell and sound the cart’s distortion klaxon. White noise blared across the scene, disorienting even some of the Fish Speakers who were conditioned to it.",
+      "vi": "Leto cũng đã bị xao nhãng bởi sự hỗn loạn của các sự kiện, âm thanh của vô số bàn chân đang chạy trên đường, những mệnh lệnh được quát tháo khi các Fish Speaker dàn đội hình phalanx. Ông đã tăng tốc độ cho chiếc xe, thu hẹp khoảng cách giữa mình và đội cận vệ, bắt đầu rung chuông cảnh báo và phát âm thanh từ còi báo động gây nhiễu của xe. Tiếng ồn trắng vang dội khắp hiện trường, làm mất phương hướng ngay cả với một số Fish Speaker vốn đã được huấn luyện để chịu đựng nó."
+    },
+    {
+      "id": "c028_p0030",
+      "en": "At that instant, the petitioners discarded their pilgrim cloaks and began the transformation maneuver, their faces flickering into likenesses of Duncan Idaho. Leto heard the scream: “Face Dancers!” He identified its source, a consort clerk in Royal Accounting.",
+      "vi": "Ngay khoảnh khắc đó, những kẻ thỉnh cầu vứt bỏ áo choàng hành hương và bắt đầu thao tác biến hình, khuôn mặt chúng chập chờn biến thành những bản sao của Duncan Idaho. Leto nghe thấy tiếng thét: “Face Dancer!” Ông nhận ra nguồn phát ra tiếng thét đó, là một thư ký trong bộ phận Kế toán Hoàng gia."
+    },
+    {
+      "id": "c028_p0031",
+      "en": "Leto’s initial reaction was amusement.",
+      "vi": "Phản ứng đầu tiên của Leto là sự thích thú."
+    },
+    {
+      "id": "c028_p0032",
+      "en": "Guards and Face Dancers collided. Screams and shouts replaced the petitioners’ chanting. Leto recognized Tleilaxu battle-commands. A thick knot of Fish Speakers formed around the black-clad figure of his Duncan. The guards were obeying Leto’s oft-repeated instruction to protect their ghola-commander.",
+      "vi": "Đội cận vệ và các Face Dancer va chạm nhau. Tiếng thét và tiếng quát tháo thay thế cho tiếng tụng niệm của những kẻ thỉnh cầu. Leto nhận ra các chiến thuật chiến đấu của người Tleilaxu. Một nhóm Fish Speaker dày đặc hình thành xung quanh nhân vật mặc đồ đen là Duncan của ông. Đội cận vệ đang tuân thủ chỉ thị thường xuyên của Leto là phải bảo vệ chỉ huy ghola của họ."
+    },
+    {
+      "id": "c028_p0033",
+      "en": "*But how will they tell him from the others?*",
+      "vi": "*Nhưng làm sao họ phân biệt được hắn với những kẻ còn lại?*"
+    },
+    {
+      "id": "c028_p0034",
+      "en": "Leto brought his cart almost to a stop. He could see Fish Speakers on the left swinging their stunclubs. Sunlight flashed from knives. Then came the buzzing hum of lasguns, a sound Leto’s grandmother had once described as “the most terrible in our universe.” More hoarse shouts and screams erupted from the vanguard.",
+      "vi": "Leto gần như dừng chiếc xe lại. Ông có thể thấy các Fish Speaker bên trái đang vung gậy gây choáng. Ánh mặt trời lóe lên từ những lưỡi dao. Sau đó là tiếng vo ve của súng laser, một âm thanh mà bà của Leto từng mô tả là “thứ khủng khiếp nhất trong vũ trụ của chúng ta.” Thêm nhiều tiếng quát tháo và tiếng thét khản đặc vang lên từ đội tiên phong."
+    },
+    {
+      "id": "c028_p0035",
+      "en": "Leto reacted with the first sound of lasguns. He swerved the Royal Cart off the road to his right, shifted from wheels to suspensors and drove the vehicle back like a battering ram into a clot of Face Dancers trying to enter the fray from his side. Turning in a tight arc, he hit more of them on the other side, feeling the crushing impact of flesh against plasteel, a red spray of blood, then he was down off the road into an erosion gully. The brown serrated sides of the gully flashed past him. He swept upward and swooped across the river canyon to a high, rock-girt viewpoint beside the Royal Road. There, he stopped and turned, well beyond the range of hand-held lasguns.",
+      "vi": "Leto phản ứng ngay khi tiếng súng laser đầu tiên vang lên. Ông bẻ lái chiếc xe Hoàng gia rời khỏi con đường sang bên phải, chuyển từ bánh xe sang thiết bị phản trọng lực và điều khiển chiếc xe lao ngược lại như một chiếc búa đập vào đám Face Dancer đang cố gắng tham chiến từ phía ông. Quay một vòng cung hẹp, ông đâm sầm vào thêm nhiều kẻ nữa ở phía bên kia, cảm nhận được sự va chạm nghiền nát của da thịt vào lớp plasteel, một vệt máu đỏ tươi, rồi ông lao xuống khỏi con đường vào một rãnh xói mòn. Những cạnh lởm chởm màu nâu của rãnh xói lướt qua ông. Ông vút lên cao và bay qua hẻm núi sông đến một điểm quan sát đầy đá cao bên cạnh Con đường Hoàng gia. Ở đó, ông dừng lại và quay đầu, nằm ngoài tầm bắn của những khẩu súng laser cầm tay."
+    },
+    {
+      "id": "c028_p0036",
+      "en": "*What a surprise!*",
+      "vi": "*Thật là một bất ngờ!*"
+    },
+    {
+      "id": "c028_p0037",
+      "en": "Laughter shook his great body with grunting, trembling convulsions. Slowly, the amusement subsided.",
+      "vi": "Tiếng cười làm rung chuyển cơ thể vĩ đại của ông với những cơn co thắt run rẩy. Chậm rãi, sự thích thú lắng xuống."
+    },
+    {
+      "id": "c028_p0038",
+      "en": "From his vantage, Leto could see the bridge and the area of the attack. Bodies lay in tangled disarray all across the scene and into the flanking gullies. He recognized courtier finery, Fish Speaker uniforms, the bloodied black of the Face Dancer disguises. Surviving courtiers huddled in the background while Fish Speakers sped among the fallen making sure the attackers were dead with a swift knife stroke into each body.",
+      "vi": "Từ vị trí thuận lợi của mình, Leto có thể nhìn thấy cây cầu và khu vực xảy ra cuộc tấn công. Những thi thể nằm ngổn ngang khắp hiện trường và tràn vào các rãnh xói hai bên. Ông nhận ra trang phục xa hoa của cận thần, đồng phục của Fish Speaker, và màu đen đẫm máu của những kẻ cải trang Face Dancer. Những cận thần sống sót co cụm ở phía sau trong khi các Fish Speaker di chuyển nhanh giữa những người ngã xuống, đảm bảo những kẻ tấn công đã chết bằng một nhát dao nhanh gọn vào từng thi thể."
+    },
+    {
+      "id": "c028_p0039",
+      "en": "Leto swept his gaze across the scene searching for the black uniform of his Duncan. There was not one such uniform standing. Not one! Leto put down a surge of frustration, then saw a clutch of Fish Speaker guards among the courtiers and . . . and a naked figure there.",
+      "vi": "Leto quét ánh nhìn khắp hiện trường để tìm bộ đồng phục màu đen của Duncan. Không có bộ đồng phục nào như thế còn đứng vững. Không một ai! Leto dằn xuống một cơn giận dữ, rồi nhìn thấy một nhóm cận vệ Fish Speaker giữa đám cận thần và . . . và một nhân vật trần truồng ở đó."
+    },
+    {
+      "id": "c028_p0040",
+      "en": "*Naked!*",
+      "vi": "*Trần truồng!*"
+    },
+    {
+      "id": "c028_p0041",
+      "en": "It was Duncan! *Naked! Of course!* The Duncan Idaho *without* a uniform was not a Face Dancer.",
+      "vi": "Đó chính là Duncan! *Trần truồng! Tất nhiên rồi!* Một Duncan Idaho *không* mặc đồng phục thì không thể là kẻ cải trang Face Dancer."
+    },
+    {
+      "id": "c028_p0042",
+      "en": "Again, laughter shook him. Surprises on both sides. What a shock that must have been to the attackers. Obviously, they had not prepared themselves for such a response.",
+      "vi": "Một lần nữa, tiếng cười lại rung lên trong lồng ngực ông. Những bất ngờ đến từ cả hai phía. Hẳn là những kẻ tấn công đã phải bàng hoàng đến mức nào. Rõ ràng, chúng đã không chuẩn bị tinh thần cho một phản ứng như vậy."
+    },
+    {
+      "id": "c028_p0043",
+      "en": "Leto eased his cart out onto the roadway, dropped the wheels into position and rolled down to the bridge. He crossed the bridge with a sense of *déjà vu,* aware of the countless bridges in his memories, the crossings to view the aftermaths of battles. As he cleared the bridge, Idaho broke from the knot of guards and ran toward him, skipping and dodging the bodies. Leto stopped his cart and stared at the naked runner. The Duncan was like a Greek warrior-messenger dashing toward his commander to report the outcome of battle. The condensation of history stunned Leto’s memories.",
+      "vi": "Leto điều khiển chiếc xe của mình tiến ra đường cái, hạ bánh xe xuống vị trí và lăn bánh về phía cây cầu. Ông băng qua cầu với cảm giác *déjà vu*, ý thức được vô số cây cầu trong ký ức của mình, những lần băng qua để nhìn ngắm hậu quả của các cuộc chiến. Khi ông vừa qua khỏi cầu, Idaho tách khỏi nhóm cận vệ và chạy về phía ông, nhảy tránh những thi thể nằm rải rác. Leto dừng xe và nhìn chằm chằm vào người chạy bộ trần truồng. Duncan lúc này trông như một chiến binh đưa tin thời Hy Lạp đang lao về phía chỉ huy để báo cáo kết quả trận đánh. Sự cô đọng của lịch sử khiến ký ức của Leto choáng váng."
+    },
+    {
+      "id": "c028_p0044",
+      "en": "Idaho skidded to a stop beside the cart. Leto opened the bubble cover.",
+      "vi": "Idaho dừng lại bên cạnh chiếc xe. Leto mở nắp che bằng bong bóng."
+    },
+    {
+      "id": "c028_p0045",
+      "en": "“Face Dancers, every damned one!” Idaho panted.",
+      "vi": "“Face Dancers, tất cả bọn chúng đều là Face Dancers!” Idaho hổn hển nói."
+    },
+    {
+      "id": "c028_p0046",
+      "en": "Not trying to conceal his amusement, Leto asked: “Whose idea was it to strip off your uniform?”",
+      "vi": "Không cố che giấu sự thích thú, Leto hỏi: “Ý tưởng cởi bỏ đồng phục của ngươi là của ai vậy?”"
+    },
+    {
+      "id": "c028_p0047",
+      "en": "“Mine! But they wouldn’t let me fight!”",
+      "vi": "“Của tôi! Nhưng bọn họ không cho tôi chiến đấu!”"
+    },
+    {
+      "id": "c028_p0048",
+      "en": "Moneo came running up then with a group of guards. One of the Fish Speakers tossed a guard’s blue cloak to Idaho, calling out: “We’re trying to salvage a complete uniform from the bodies.”",
+      "vi": "Moneo lúc đó chạy đến cùng một nhóm cận vệ. Một trong những Fish Speaker ném chiếc áo choàng xanh của cận vệ cho Idaho, gọi lớn: “Chúng tôi đang cố gắng tìm một bộ đồng phục nguyên vẹn từ những thi thể kia.”"
+    },
+    {
+      "id": "c028_p0049",
+      "en": "“I ripped mine off,” Idaho explained.",
+      "vi": "“Tôi đã xé nát bộ của mình rồi,” Idaho giải thích."
+    },
+    {
+      "id": "c028_p0050",
+      "en": "“Did any of the Face Dancers escape?” Moneo asked.",
+      "vi": "“Có tên Face Dancer nào trốn thoát không?” Moneo hỏi."
+    },
+    {
+      "id": "c028_p0051",
+      "en": "“Not a one,” Idaho said. “I admit your women are good fighters, but why wouldn’t they let me get into . . .”",
+      "vi": "“Không một tên nào,” Idaho nói. “Tôi thừa nhận phụ nữ của ông là những chiến binh giỏi, nhưng tại sao họ lại không để tôi tham gia vào...”"
+    },
+    {
+      "id": "c028_p0052",
+      "en": "“Because they have instructions to protect you,” Leto said. “They always protect the most valuable . . .”",
+      "vi": "“Bởi vì họ có chỉ thị phải bảo vệ ngươi,” Leto nói. “Họ luôn bảo vệ thứ quý giá nhất...”"
+    },
+    {
+      "id": "c028_p0053",
+      "en": "“Four of them died getting me out of there!” Idaho said.",
+      "vi": "“Bốn người trong số họ đã chết để đưa tôi ra khỏi đó!” Idaho nói."
+    },
+    {
+      "id": "c028_p0054",
+      "en": "“We lost more than thirty people altogether, Lord,” Moneo said. “We’re still counting.”",
+      "vi": "“Chúng ta đã mất hơn ba mươi người, thưa Ngài,” Moneo nói. “Chúng tôi vẫn đang kiểm đếm.”"
+    },
+    {
+      "id": "c028_p0055",
+      "en": "“How many Face Dancers?” Leto asked.",
+      "vi": "“Có bao nhiêu tên Face Dancer?” Leto hỏi."
+    },
+    {
+      "id": "c028_p0056",
+      "en": "“It looks like there were an even fifty of them, Lord,” Moneo said. He spoke softly, a stricken look on his face.",
+      "vi": "“Dường như có đúng năm mươi tên, thưa Ngài,” Moneo nói. Ông nói khẽ, vẻ mặt đầy đau xót."
+    },
+    {
+      "id": "c028_p0057",
+      "en": "Leto began to chuckle.",
+      "vi": "Leto bắt đầu cười khúc khích."
+    },
+    {
+      "id": "c028_p0058",
+      "en": "“Why are you laughing?” Idaho demanded. “More than thirty of our people . . .”",
+      "vi": "“Tại sao ngài lại cười?” Idaho chất vấn. “Hơn ba mươi người của chúng ta đã...”"
+    },
+    {
+      "id": "c028_p0059",
+      "en": "“But the Tleilaxu were so inept,” Leto said. “Do you not realize that only about five hundred years ago they would’ve been far more efficient, far more dangerous? Imagine them daring that foolish masquerade! And not anticipating your brilliant response!”",
+      "vi": "“Nhưng bọn Tleilaxu thật quá kém cỏi,” Leto nói. “Ngươi không nhận ra rằng chỉ khoảng năm trăm năm trước, chúng đã có thể hiệu quả hơn nhiều, nguy hiểm hơn nhiều sao? Hãy tưởng tượng chúng dám thực hiện màn cải trang ngu ngốc đó! Và lại không lường trước được phản ứng xuất sắc của ngươi!”"
+    },
+    {
+      "id": "c028_p0060",
+      "en": "“They had lasguns,” Idaho said.",
+      "vi": "“Chúng có súng laser,” Idaho nói."
+    },
+    {
+      "id": "c028_p0061",
+      "en": "Leto twisted his bulky forward segments around and pointed at a hole burned in his canopy almost at the cart’s midpoint. A melted and fused starburst surrounded the hole.",
+      "vi": "Leto xoay những phân đoạn cơ thể to lớn về phía trước và chỉ vào một lỗ thủng bị đốt cháy trên mái che, gần như ngay chính giữa cỗ xe. Một vết nổ hình sao bị nung chảy bao quanh lỗ thủng đó."
+    },
+    {
+      "id": "c028_p0062",
+      "en": "“They hit several other places underneath,” Leto said. “Fortunately, they did not damage any suspensors or wheels.”",
+      "vi": "“Chúng đã bắn trúng vài chỗ khác ở bên dưới,” Leto nói. “May mắn thay, chúng không làm hỏng bất kỳ thiết bị phản trọng lực hay bánh xe nào.”"
+    },
+    {
+      "id": "c028_p0063",
+      "en": "Idaho stared at the hole in the canopy, noted that it lined up with Leto’s body.",
+      "vi": "Idaho nhìn chằm chằm vào lỗ thủng trên mái che, nhận ra rằng nó nằm thẳng hàng với vị trí cơ thể của Leto."
+    },
+    {
+      "id": "c028_p0064",
+      "en": "“Didn’t it hit you?” he asked.",
+      "vi": "“Nó không bắn trúng ngài sao?” anh hỏi."
+    },
+    {
+      "id": "c028_p0065",
+      "en": "“Oh, yes,” Leto said.",
+      "vi": "“Ồ, có chứ,” Leto đáp."
+    },
+    {
+      "id": "c028_p0066",
+      "en": "“Are you injured?”",
+      "vi": "“Ngài có bị thương không?”"
+    },
+    {
+      "id": "c028_p0067",
+      "en": "“I am immune to lasguns,” Leto lied. “When we get time, I will demonstrate.”",
+      "vi": "“Ta miễn nhiễm với súng laser,” Leto nói dối. “Khi nào có thời gian, ta sẽ chứng minh cho ngươi thấy.”"
+    },
+    {
+      "id": "c028_p0068",
+      "en": "“Well, I’m not immune,” Idaho said. “And neither are your guards. Every one of us should have a shield belt.”",
+      "vi": "“Chà, tôi thì không miễn nhiễm,” Idaho nói. “Và cả đội cận vệ của ngài cũng vậy. Mỗi người trong chúng ta đều nên có một đai khiên năng lượng.”"
+    },
+    {
+      "id": "c028_p0069",
+      "en": "“Shields are banned throughout the Empire,” Leto said. “It is a capital offense to have a shield.”",
+      "vi": "“Khiên năng lượng đã bị cấm trên toàn Đế Quốc,” Leto nói. “Sở hữu khiên năng lượng là một trọng tội.”"
+    },
+    {
+      "id": "c028_p0070",
+      "en": "“The question of shields,” Moneo ventured.",
+      "vi": "“Vấn đề về khiên năng lượng,” Moneo lên tiếng."
+    },
+    {
+      "id": "c028_p0071",
+      "en": "Idaho thought Moneo was asking for an explanation of shields and said: “The belts develop a force field which will repel any object trying to enter at a dangerous speed. They have one major drawback. If you intersect the force field with a lasgun beam, the resultant explosion rivals that of a very large fusion bomb. Attacker and attacked go together.”",
+      "vi": "Idaho tưởng Moneo đang yêu cầu giải thích về khiên năng lượng nên nói: “Các đai khiên tạo ra một trường lực đẩy lùi bất kỳ vật thể nào cố gắng xâm nhập với tốc độ nguy hiểm. Chúng có một nhược điểm lớn. Nếu ngươi để trường lực đó giao thoa với tia súng laser, vụ nổ tạo ra sẽ tương đương với một quả bom nhiệt hạch cỡ lớn. Kẻ tấn công và người bị tấn công sẽ cùng tan xác.”"
+    },
+    {
+      "id": "c028_p0072",
+      "en": "Moneo only stared at Idaho, who nodded.",
+      "vi": "Moneo chỉ nhìn chằm chằm vào Idaho, người đang gật đầu."
+    },
+    {
+      "id": "c028_p0073",
+      "en": "“I see why they were banned,” Idaho said. “I presume the Great Convention against atomics is still in force and working well?”",
+      "vi": "“Tôi hiểu tại sao chúng bị cấm rồi,” Idaho nói. “Tôi cho rằng Công ước Đại đồng chống lại vũ khí nguyên tử vẫn còn hiệu lực và đang hoạt động tốt chứ?”"
+    },
+    {
+      "id": "c028_p0074",
+      "en": "“Working even better since we searched out all of the Family atomics and removed them to a safe place,” Leto said. “But we do not have time to discuss such matters here.”",
+      "vi": "“Hoạt động còn tốt hơn kể từ khi chúng ta truy tìm tất cả vũ khí nguyên tử của các Gia tộc và di dời chúng đến một nơi an toàn,” Leto nói. “Nhưng chúng ta không có thời gian để thảo luận về những vấn đề đó ở đây.”"
+    },
+    {
+      "id": "c028_p0075",
+      "en": "“We can discuss one thing,” Idaho said. “Walking out here in the open is too dangerous. We should . . .”",
+      "vi": "“Chúng ta có thể thảo luận một việc,” Idaho nói. “Đi bộ ngoài trời thế này quá nguy hiểm. Chúng ta nên...”"
+    },
+    {
+      "id": "c028_p0076",
+      "en": "“It is the tradition and we will continue it,” Leto said.",
+      "vi": "“Đó là truyền thống và chúng ta sẽ tiếp tục duy trì nó,” Leto nói."
+    },
+    {
+      "id": "c028_p0077",
+      "en": "Moneo leaned close to Idaho’s ear. “You are disturbing the Lord Leto,” he said.",
+      "vi": "Moneo nghiêng người lại gần tai Idaho. “Ngươi đang làm phiền Chúa tể Leto đấy,” ông nói."
+    },
+    {
+      "id": "c028_p0078",
+      "en": "“But . . .”",
+      "vi": "“Nhưng mà...”"
+    },
+    {
+      "id": "c028_p0079",
+      "en": "“Have you not considered how much easier it is to control a *walking* population?” Moneo asked.",
+      "vi": "“Ngươi đã bao giờ cân nhắc việc kiểm soát một dân số *đi bộ* dễ dàng đến mức nào chưa?” Moneo hỏi."
+    },
+    {
+      "id": "c028_p0080",
+      "en": "Idaho jerked around to stare into Moneo’s eyes with sudden comprehension.",
+      "vi": "Idaho giật mình quay phắt lại, nhìn thẳng vào mắt Moneo với sự thấu hiểu đột ngột."
+    },
+    {
+      "id": "c028_p0081",
+      "en": "Leto took the opportunity to begin issuing orders. “Moneo, see that there is no sign of the attack left here, not one spot of blood or a torn rag of clothing—nothing.”",
+      "vi": "Leto chớp lấy cơ hội để bắt đầu ra lệnh. “Moneo, hãy đảm bảo rằng không còn dấu vết nào của cuộc tấn công ở đây, không một vệt máu hay một mảnh vải rách—không gì cả.”"
+    },
+    {
+      "id": "c028_p0082",
+      "en": "“Yes, Lord.”",
+      "vi": "“Tuân lệnh, thưa Ngài.”"
+    },
+    {
+      "id": "c028_p0083",
+      "en": "Idaho turned at the sound of people pressing close around them, saw that all of the survivors, even the wounded wearing emergency bandages, had come up to listen.",
+      "vi": "Idaho quay lại khi nghe tiếng người chen chúc xung quanh, nhận thấy tất cả những người sống sót, ngay cả những người bị thương đang băng bó khẩn cấp, đều đã tiến lại gần để lắng nghe."
+    },
+    {
+      "id": "c028_p0084",
+      "en": "“All of you,” Leto said, addressing the throng around the cart. “Not a word of this. Let the Tleilaxu worry.” He looked at Idaho.",
+      "vi": "“Tất cả các ngươi,” Leto nói, hướng về đám đông quanh chiếc xe. “Không một lời nào về chuyện này. Hãy để bọn Tleilaxu phải lo lắng.” Ngài nhìn Idaho."
+    },
+    {
+      "id": "c028_p0085",
+      "en": "“Duncan, how did those Face Dancers get into a region where only my Museum Fremen should roam free?”",
+      "vi": "“Duncan, làm thế nào mà những kẻ Face Dancer đó lại lọt được vào khu vực chỉ dành cho những người Fremen Bảo tàng của ta tự do đi lại?”"
+    },
+    {
+      "id": "c028_p0086",
+      "en": "Idaho glanced involuntarily at Moneo.",
+      "vi": "Idaho vô thức liếc nhìn Moneo."
+    },
+    {
+      "id": "c028_p0087",
+      "en": "“Lord, it is my fault,” Moneo said. “I was the one who arranged for the Fremen to present their petition here. I even reassured Duncan Idaho about them.”",
+      "vi": "“Thưa Ngài, đó là lỗi của tôi,” Moneo nói. “Chính tôi là người đã sắp xếp để những người Fremen trình bày kiến nghị tại đây. Tôi thậm chí còn trấn an Duncan Idaho về họ.”"
+    },
+    {
+      "id": "c028_p0088",
+      "en": "“I recall your mentioning the petition,” Leto said.",
+      "vi": "“Ta nhớ ngươi có nhắc đến bản kiến nghị,” Leto nói."
+    },
+    {
+      "id": "c028_p0089",
+      "en": "“I thought it might amuse you, Lord.”",
+      "vi": "“Tôi nghĩ điều đó có thể làm Ngài thấy thú vị, thưa Ngài.”"
+    },
+    {
+      "id": "c028_p0090",
+      "en": "“Petitions do not amuse me, they annoy me. I am especially annoyed by petitions from people whose one purpose in my scheme of things is to preserve the ancient forms.”",
+      "vi": "“Kiến nghị không làm ta thấy thú vị, chúng làm ta khó chịu. Ta đặc biệt khó chịu với những kiến nghị từ những kẻ mà mục đích duy nhất trong kế hoạch của ta là bảo tồn các hình thức cổ xưa.”"
+    },
+    {
+      "id": "c028_p0091",
+      "en": "“Lord, it was just that you have spoken so many times about the boredom of these peregrinations into . . .”",
+      "vi": "“Thưa Ngài, chỉ vì Ngài đã nhiều lần nói về sự nhàm chán của những chuyến hành trình này vào...”"
+    },
+    {
+      "id": "c028_p0092",
+      "en": "“But I am not here to ease the boredom of others!”",
+      "vi": "“Nhưng ta không ở đây để làm vơi đi sự nhàm chán của người khác!”"
+    },
+    {
+      "id": "c028_p0093",
+      "en": "“Lord?”",
+      "vi": "“Thưa Ngài?”"
+    },
+    {
+      "id": "c028_p0094",
+      "en": "“The Museum Fremen understand nothing about the old ways. They are only good at going through the motions. This naturally bores them and their petitions always seek to introduce changes. *That’s* what annoys me. I will not permit changes. Now, where did you learn of the supposed petition?”",
+      "vi": "“Những người Fremen Bảo tàng chẳng hiểu gì về lối sống cũ. Họ chỉ giỏi làm cho có lệ. Điều này đương nhiên khiến họ thấy chán và các kiến nghị của họ luôn tìm cách đưa ra những thay đổi. *Đó* mới là điều làm ta khó chịu. Ta sẽ không cho phép bất kỳ thay đổi nào. Giờ thì, ngươi biết về bản kiến nghị đó từ đâu?”"
+    },
+    {
+      "id": "c028_p0095",
+      "en": "“From the Fremen themselves,” Moneo said. “A dele . . .” He broke off, scowling.",
+      "vi": "“Từ chính những người Fremen đó,” Moneo nói. “Một phái đ...” Ông ngập ngừng, cau mày."
+    },
+    {
+      "id": "c028_p0096",
+      "en": "“Were the members of the delegation known to you?”",
+      "vi": "“Các thành viên của phái đoàn đó có quen biết với ngươi không?”"
+    },
+    {
+      "id": "c028_p0097",
+      "en": "“Of course, Lord. Otherwise I’d . . .”",
+      "vi": "“Tất nhiên rồi, thưa Ngài. Nếu không thì tôi đã...”"
+    },
+    {
+      "id": "c028_p0098",
+      "en": "“They’re dead,” Idaho said.",
+      "vi": "“Họ chết rồi,” Idaho nói."
+    },
+    {
+      "id": "c028_p0099",
+      "en": "Moneo looked at him, uncomprehending.",
+      "vi": "Moneo nhìn anh, không hiểu chuyện gì đang xảy ra."
+    },
+    {
+      "id": "c028_p0100",
+      "en": "“The people you knew were killed and replaced by Face Dancer mimics,” Idaho said.",
+      "vi": "“Những người mà ông quen biết đã bị giết và bị thay thế bởi những kẻ giả dạng Face Dancer,” Idaho nói."
+    },
+    {
+      "id": "c028_p0101",
+      "en": "“I have been remiss,” Leto said. “I should’ve taught all of you how to detect Face Dancers. It will be corrected now that they grow foolishly bold.”",
+      "vi": "“Ta đã sơ suất,” Leto nói. “Ta đáng lẽ phải dạy cho tất cả các ngươi cách phát hiện những kẻ giả dạng Face Dancer. Giờ đây khi chúng trở nên liều lĩnh một cách ngu ngốc, sai lầm đó sẽ được sửa chữa.”"
+    },
+    {
+      "id": "c028_p0102",
+      "en": "“Why are they so bold?” Idaho asked.",
+      "vi": "“Tại sao chúng lại liều lĩnh đến vậy?” Idaho hỏi."
+    },
+    {
+      "id": "c028_p0103",
+      "en": "“Perhaps to distract us from something else,” Moneo said.",
+      "vi": "“Có lẽ để đánh lạc hướng chúng ta khỏi một điều gì đó khác,” Moneo nói."
+    },
+    {
+      "id": "c028_p0104",
+      "en": "Leto smiled at Moneo. Under the stress of personal threat, the majordomo’s mind worked well. He had failed his Lord by mistaking Face Dancer mimics for known Fremen. Now, Moneo felt that his continued service might depend upon those abilities for which the God Emperor had originally chosen him.",
+      "vi": "Leto mỉm cười với Moneo. Dưới áp lực của mối đe dọa cá nhân, trí tuệ của vị quản gia vẫn vận hành rất tốt. Ông đã làm thất vọng chủ nhân khi nhầm lẫn những kẻ giả dạng Face Dancer với những người Fremen quen thuộc. Giờ đây, Moneo cảm thấy sự phục vụ của mình có thể phụ thuộc vào chính những khả năng mà Thần Hoàng đã chọn ông ngay từ đầu."
+    },
+    {
+      "id": "c028_p0105",
+      "en": "“And now we have time to prepare ourselves,” Leto said.",
+      "vi": "“Và giờ chúng ta có thời gian để tự chuẩn bị,” Leto nói."
+    },
+    {
+      "id": "c028_p0106",
+      "en": "“Distract us from what?” Idaho demanded.",
+      "vi": "“Đánh lạc hướng chúng ta khỏi điều gì?” Idaho gặng hỏi."
+    },
+    {
+      "id": "c028_p0107",
+      "en": "“From another plot in which they participate,” Leto said. “They think I will punish them severely for this, but the Tleilaxu core remains safe because of you, Duncan.”",
+      "vi": "“Khỏi một âm mưu khác mà chúng đang tham gia,” Leto nói. “Chúng nghĩ ta sẽ trừng phạt chúng thật nặng vì chuyện này, nhưng cốt lõi của bọn Tleilaxu vẫn được an toàn nhờ có ngươi, Duncan ạ.”"
+    },
+    {
+      "id": "c028_p0108",
+      "en": "“They didn’t intend to fail here,” Idaho said.",
+      "vi": "“Chúng không hề có ý định thất bại ở đây,” Idaho nói."
+    },
+    {
+      "id": "c028_p0109",
+      "en": "“But it was a contingency for which they were prepared,” Moneo said.",
+      "vi": "“Nhưng đó là một tình huống dự phòng mà chúng đã chuẩn bị sẵn,” Moneo nói."
+    },
+    {
+      "id": "c028_p0110",
+      "en": "“They believe I will not destroy them because they hold the original cells of my Duncan Idaho,” Leto said. “Do you understand, Duncan?”",
+      "vi": "“Chúng tin rằng ta sẽ không tiêu diệt chúng vì chúng đang nắm giữ những tế bào gốc của Duncan Idaho của ta,” Leto nói. “Ngươi hiểu chứ, Duncan?”"
+    },
+    {
+      "id": "c028_p0111",
+      "en": "“Are they right?” Idaho demanded.",
+      "vi": "“Liệu chúng có đúng không?” Idaho gặng hỏi."
+    },
+    {
+      "id": "c028_p0112",
+      "en": "“They approach being wrong,” Leto said. He returned his attention to Moneo. “No sign of this event must go with us to Onn. Fresh uniforms, new guards to replace the dead and wounded . . . everything just as it was.”",
+      "vi": "“Chúng sắp sửa sai lầm rồi,” Leto nói. Ngài quay sự chú ý về phía Moneo. “Không được để bất kỳ dấu vết nào của sự kiện này theo chúng ta đến Onn. Quân phục mới, lính canh mới để thay thế những kẻ đã chết và bị thương... mọi thứ phải y như cũ.”"
+    },
+    {
+      "id": "c028_p0113",
+      "en": "“There are dead among your courtiers, Lord,” Moneo said.",
+      "vi": "“Thưa Ngài, trong số các cận thần của Ngài đã có người chết,” Moneo nói."
+    },
+    {
+      "id": "c028_p0114",
+      "en": "“Replace them!”",
+      "vi": "“Hãy thay thế họ!”"
+    },
+    {
+      "id": "c028_p0115",
+      "en": "Moneo bowed. “Yes, Lord.”",
+      "vi": "Moneo cúi đầu. “Tuân lệnh, thưa Ngài.”"
+    },
+    {
+      "id": "c028_p0116",
+      "en": "“And send for a new canopy to my cart!”",
+      "vi": "“Và hãy gọi người đến thay tấm màn che mới cho cỗ xe của ta!”"
+    },
+    {
+      "id": "c028_p0117",
+      "en": "“As my Lord commands.”",
+      "vi": "“Mọi việc sẽ được thực hiện theo lệnh của Ngài.”"
+    },
+    {
+      "id": "c028_p0118",
+      "en": "Leto backed his cart a few paces away, turned it and headed for the bridge, calling back to Idaho. “Duncan, you will accompany me.”",
+      "vi": "Leto lùi cỗ xe lại vài bước, quay đầu xe hướng về phía cây cầu, rồi gọi vọng lại cho Idaho. “Duncan, ngươi sẽ đi cùng ta.”"
+    },
+    {
+      "id": "c028_p0119",
+      "en": "Slowly at first, reluctance heavy in every movement, Idaho left Moneo and the others, then, increasing his pace, came up beside the cart’s open bubble and walked there while staring in at Leto.",
+      "vi": "Ban đầu với vẻ chậm chạp, sự miễn cưỡng đè nặng trong từng cử động, Idaho rời bỏ Moneo và những người khác, rồi sau đó, anh tăng tốc, tiến đến bên cạnh buồng lái mở của cỗ xe và vừa đi vừa nhìn chằm chằm vào Leto."
+    },
+    {
+      "id": "c028_p0120",
+      "en": "“What troubles you, Duncan?” Leto asked.",
+      "vi": "“Điều gì đang làm ngươi bận tâm, Duncan?” Leto hỏi."
+    },
+    {
+      "id": "c028_p0121",
+      "en": "“Do you really think of me as *your* Duncan?”",
+      "vi": "“Ngài thực sự coi tôi là Duncan *của ngài* sao?”"
+    },
+    {
+      "id": "c028_p0122",
+      "en": "“Of course, just as you think of me as *your* Leto.”",
+      "vi": "“Tất nhiên rồi, cũng giống như ngươi coi ta là Leto *của ngươi* vậy.”"
+    },
+    {
+      "id": "c028_p0123",
+      "en": "“Why didn’t you *know* this attack was coming?”",
+      "vi": "“Tại sao ngài lại không *biết trước* cuộc tấn công này sẽ xảy ra?”"
+    },
+    {
+      "id": "c028_p0124",
+      "en": "“Through my vaunted prescience?”",
+      "vi": "“Thông qua khả năng tiên tri lẫy lừng của ta ư?”"
+    },
+    {
+      "id": "c028_p0125",
+      "en": "“Yes!”",
+      "vi": "“Đúng vậy!”"
+    },
+    {
+      "id": "c028_p0126",
+      "en": "“The Face Dancers have not attracted my attention for a long time,” Leto said.",
+      "vi": "“Đã từ lâu rồi, những kẻ Face Dancer không còn thu hút sự chú ý của ta nữa,” Leto nói."
+    },
+    {
+      "id": "c028_p0127",
+      "en": "“I presume that is changed now?”",
+      "vi": "“Tôi cho rằng điều đó đã thay đổi rồi chứ?”"
+    },
+    {
+      "id": "c028_p0128",
+      "en": "“Not to any great degree.”",
+      "vi": "“Cũng không đáng kể là bao.”"
+    },
+    {
+      "id": "c028_p0129",
+      "en": "“Why not?”",
+      "vi": "“Tại sao lại không?”"
+    },
+    {
+      "id": "c028_p0130",
+      "en": "“Because Moneo was correct. I will not let myself be distracted.”",
+      "vi": "“Bởi vì Moneo đã nói đúng. Ta sẽ không để bản thân bị xao nhãng.”"
+    },
+    {
+      "id": "c028_p0131",
+      "en": "“Could they really have killed you there?”",
+      "vi": "“Liệu chúng có thực sự giết được ngài ở đó không?”"
+    },
+    {
+      "id": "c028_p0132",
+      "en": "“A distinct possibility. You know, Duncan, few understand what a disaster my end will be.”",
+      "vi": "“Một khả năng hoàn toàn có thể xảy ra. Ngươi biết đấy, Duncan, ít ai hiểu được sự kết thúc của ta sẽ là một thảm họa đến nhường nào.”"
+    },
+    {
+      "id": "c028_p0133",
+      "en": "“What’re the Tleilaxu plotting?”",
+      "vi": "“Người Tleilaxu đang âm mưu điều gì?”"
+    },
+    {
+      "id": "c028_p0134",
+      "en": "“A snare, I think. A lovely snare. They have sent me a signal, Duncan.”",
+      "vi": "“Một cái bẫy, ta nghĩ vậy. Một cái bẫy tuyệt đẹp. Chúng đã gửi cho ta một tín hiệu, Duncan.”"
+    },
+    {
+      "id": "c028_p0135",
+      "en": "“What signal?”",
+      "vi": "“Tín hiệu gì?”"
+    },
+    {
+      "id": "c028_p0136",
+      "en": "“There is a new escalation in the desperate motives which drive some of my subjects.”",
+      "vi": "“Có một sự leo thang mới trong những động cơ tuyệt vọng đang thúc đẩy một số thần dân của ta.”"
+    },
+    {
+      "id": "c028_p0137",
+      "en": "They left the bridge and began the climb to Leto’s viewpoint. Idaho walked in a fermenting silence.",
+      "vi": "Họ rời khỏi cây cầu và bắt đầu leo lên điểm quan sát của Leto. Idaho bước đi trong một bầu không khí im lặng đầy xáo trộn."
+    },
+    {
+      "id": "c028_p0138",
+      "en": "At the top, Leto lifted his gaze over the far cliffs and looked at the barrens of the Sareer.",
+      "vi": "Trên đỉnh, Leto đưa mắt nhìn qua những vách đá xa xôi và hướng về vùng đất hoang Sareer."
+    },
+    {
+      "id": "c028_p0139",
+      "en": "The lamentations of those in his entourage who had lost loved ones continued at the attack scene beyond the bridge. With his acute hearing, Leto could separate Moneo’s voice warning them that the time of mourning was necessarily short. They had other loved ones at the Citadel and they well knew the God Emperor’s wrath.",
+      "vi": "Tiếng than khóc của những người trong đoàn tùy tùng, những kẻ vừa mất đi người thân, vẫn tiếp diễn tại hiện trường vụ tấn công phía bên kia cây cầu. Với thính giác nhạy bén, Leto có thể tách biệt được giọng của Moneo đang cảnh báo họ rằng thời gian để tang nhất thiết phải ngắn ngủi. Họ còn những người thân khác ở Thành trì và họ hiểu rõ cơn thịnh nộ của Hoàng đế Thần thánh."
+    },
+    {
+      "id": "c028_p0140",
+      "en": "*Their tears will be gone and smiles will be pasted on their faces by the time we reach Onn,* Leto thought. *They think I spurn them! What does that really matter? This is a flickering nuisance among the short-lived and the short-thoughted.*",
+      "vi": "*Nước mắt của họ sẽ cạn khô và những nụ cười sẽ được gượng ép trên khuôn mặt họ vào lúc chúng ta đến Onn,* Leto nghĩ. *Họ nghĩ rằng ta khinh rẻ họ! Điều đó thì có nghĩa lý gì chứ? Đây chỉ là một sự phiền toái thoáng qua giữa những kẻ đoản mệnh và thiển cận.*"
+    },
+    {
+      "id": "c028_p0141",
+      "en": "The view of the desert soothed him. He could not see the river in its canyon from this point without turning completely around and looking toward the Festival City. The Duncan remained mercifully silent beside the cart. Turning his gaze slightly to the left, Leto could see an edge of the Forbidden Forest. Against that glimpse of verdant landscape, his memory suddenly compressed the Sareer into a tiny, weak remnant of the planet-wide desert which once had been so mighty that all men feared it, even the wild Fremen who had roamed it.",
+      "vi": "Khung cảnh sa mạc xoa dịu tâm trí ngài. Từ vị trí này, ngài không thể nhìn thấy dòng sông trong hẻm núi nếu không xoay người hoàn toàn và nhìn về hướng Thành phố Lễ hội. Duncan vẫn giữ sự im lặng đáng thương bên cạnh chiếc xe. Khi đưa mắt nhìn sang trái, Leto có thể thấy một rìa của Khu rừng Cấm. Đối lập với mảng xanh tươi tốt đó, ký ức của ngài đột nhiên thu nhỏ Sareer thành một tàn tích nhỏ bé, yếu ớt của sa mạc bao phủ toàn hành tinh, nơi từng hùng vĩ đến mức tất cả mọi người đều khiếp sợ, ngay cả những người Fremen hoang dã từng rong ruổi trên đó."
+    },
+    {
+      "id": "c028_p0142",
+      "en": "*It is the river*, Leto thought. *If I turn, I will see the thing that I have done.*",
+      "vi": "*Đó là dòng sông*, Leto nghĩ. *Nếu ta quay lại, ta sẽ nhìn thấy thứ mà mình đã gây ra.*"
+    },
+    {
+      "id": "c028_p0143",
+      "en": "The man-made chasm through which the Idaho River tumbled was only an extension of the Gap which Paul Muad’Dib had blasted through the towering Shield Wall for the passage of his worm-mounted legions. Where water flowed now, Muad’Dib had led his Fremen out of a Coriolis storm’s dust into history . . . *and into this.*",
+      "vi": "Khe vực nhân tạo mà dòng sông Idaho đổ xuống chỉ là phần mở rộng của Khe hở mà Paul Muad’Dib từng phá vỡ qua Bức tường Khiên cao chót vót để các quân đoàn cưỡi giun của ông đi qua. Nơi nước đang chảy bây giờ, Muad’Dib đã dẫn dắt người Fremen của mình thoát khỏi bụi bặm của cơn bão Coriolis để bước vào lịch sử... *và bước vào chính điều này.*"
+    },
+    {
+      "id": "c028_p0144",
+      "en": "Leto heard Moneo’s familiar footsteps, the sounds of the majordomo laboring up to the viewpoint. Moneo came up to stand beside Idaho and paused a moment to catch his breath.",
+      "vi": "Leto nghe thấy tiếng bước chân quen thuộc của Moneo, âm thanh của vị quản gia đang vất vả leo lên điểm quan sát. Moneo tiến đến đứng cạnh Idaho và dừng lại một chút để lấy hơi."
+    },
+    {
+      "id": "c028_p0145",
+      "en": "“How long until we can go on?” Idaho asked.",
+      "vi": "“Còn bao lâu nữa chúng ta mới có thể tiếp tục?” Idaho hỏi."
+    },
+    {
+      "id": "c028_p0146",
+      "en": "Moneo waved him to silence and addressed Leto. “Lord, we have had a message from Onn. The Bene Gesserit send word that the Tleilaxu will attack before you reach the bridge.”",
+      "vi": "Moneo ra hiệu cho anh im lặng rồi quay sang Leto. “Thưa Chúa thượng, chúng ta vừa nhận được tin từ Onn. Hội Bene Gesserit gửi lời rằng người Tleilaxu sẽ tấn công trước khi ngài đến được cây cầu.”"
+    },
+    {
+      "id": "c028_p0147",
+      "en": "Idaho snorted. “Aren’t they a little late?”",
+      "vi": "Idaho khịt mũi. “Chẳng phải họ hơi chậm chân sao?”"
+    },
+    {
+      "id": "c028_p0148",
+      "en": "“It is not their fault,” Moneo said. “The captain of the Fish Speaker Guard would not believe them.”",
+      "vi": "“Đó không phải lỗi của họ,” Moneo nói. “Đội trưởng Đội cận vệ Fish Speaker đã không tin lời họ.”"
+    },
+    {
+      "id": "c028_p0149",
+      "en": "Other members of Leto’s entourage began trickling onto the viewpoint level. Some of them appeared drugged, still in shock. The Fish Speakers moved briskly among them, commanding a show of good spirits.",
+      "vi": "Những thành viên khác trong đoàn tùy tùng của Leto bắt đầu lác đác xuất hiện trên tầng quan sát. Một vài người trong số họ trông như bị đánh thuốc, vẫn còn đang bàng hoàng. Các Fish Speaker di chuyển nhanh nhẹn giữa họ, ra lệnh phải tỏ ra phấn chấn."
+    },
+    {
+      "id": "c028_p0150",
+      "en": "“Remove the Guard from the Bene Gesserit Embassy,” Leto said. “Send them a message. Tell them that their audience will still be the last one, but they are not to fear this. Tell them that the last will be first. They will know the allusion.”",
+      "vi": "“Hãy rút Đội cận vệ khỏi Đại sứ quán Bene Gesserit,” Leto nói. “Gửi cho họ một thông điệp. Hãy bảo rằng buổi diện kiến của họ vẫn sẽ là buổi cuối cùng, nhưng họ không cần phải sợ điều này. Hãy nói với họ rằng kẻ cuối cùng sẽ trở thành kẻ đầu tiên. Họ sẽ hiểu ẩn ý đó.”"
+    },
+    {
+      "id": "c028_p0151",
+      "en": "“What about the Tleilaxu?” Idaho asked.",
+      "vi": "“Còn về người Tleilaxu thì sao?” Idaho hỏi."
+    },
+    {
+      "id": "c028_p0152",
+      "en": "Leto kept his attention on Moneo. “Yes, the Tleilaxu. We will send them a signal.”",
+      "vi": "Leto vẫn tập trung sự chú ý vào Moneo. “Phải, người Tleilaxu. Chúng ta sẽ gửi cho họ một tín hiệu.”"
+    },
+    {
+      "id": "c028_p0153",
+      "en": "“Yes, Lord?”",
+      "vi": "“Vâng, thưa Chúa thượng?”"
+    },
+    {
+      "id": "c028_p0154",
+      "en": "“When I order it, and not until then, you will have the Tleilaxu Ambassador publicly flogged and expelled.”",
+      "vi": "“Khi ta ra lệnh, và chỉ khi đó, ngươi hãy cho người đánh đòn công khai Đại sứ Tleilaxu rồi trục xuất hắn.”"
+    },
+    {
+      "id": "c028_p0155",
+      "en": "“Lord!”",
+      "vi": "“Thưa Chúa thượng!”"
+    },
+    {
+      "id": "c028_p0156",
+      "en": "“You disagree?”",
+      "vi": "“Ngươi không đồng ý sao?”"
+    },
+    {
+      "id": "c028_p0157",
+      "en": "“If we are to keep this secret”—Moneo glanced over his shoulder—“how will you explain the flogging?”",
+      "vi": "“Nếu chúng ta muốn giữ bí mật này”—Moneo liếc nhìn qua vai—“ngài sẽ giải thích việc đánh đòn đó như thế nào?”"
+    },
+    {
+      "id": "c028_p0158",
+      "en": "“We will not explain.”",
+      "vi": "“Chúng ta sẽ không giải thích.”"
+    },
+    {
+      "id": "c028_p0159",
+      "en": "“We will give no reason at all?”",
+      "vi": "“Chúng ta sẽ không đưa ra bất kỳ lý do nào sao?”"
+    },
+    {
+      "id": "c028_p0160",
+      "en": "“No reason.”",
+      "vi": "“Không lý do nào cả.”"
+    },
+    {
+      "id": "c028_p0161",
+      "en": "“But, Lord, the rumors and the stories that will . . .”",
+      "vi": "“Nhưng, thưa Chúa thượng, những lời đồn đại và những câu chuyện sẽ...”"
+    },
+    {
+      "id": "c028_p0162",
+      "en": "“I am reacting, Moneo! Let them sense the underground part of me which does things without my knowing because it has not the wherewithal of knowing.”",
+      "vi": "“Ta đang phản ứng đây, Moneo! Hãy để họ cảm nhận phần bản năng ẩn sâu trong ta, thứ hành động mà chính ta cũng không hay biết vì nó không cần đến sự hiểu biết của lý trí.”"
+    },
+    {
+      "id": "c028_p0163",
+      "en": "“This will cause great fear, Lord.”",
+      "vi": "“Việc này sẽ gây ra nỗi sợ hãi tột cùng, thưa Chúa thượng.”"
+    },
+    {
+      "id": "c028_p0164",
+      "en": "A gruff burst of laughter escaped Idaho. He stepped between Moneo and the cart. “He does a kindness to this Ambassador! There’ve been rulers who would’ve killed the fool over a slow fire.”",
+      "vi": "Một tràng cười khàn đục thoát ra từ cổ họng Idaho. Anh bước xen vào giữa Moneo và cỗ xe. “Ngài ấy đang ban ơn cho tên Đại sứ này đấy! Đã từng có những kẻ cai trị sẽ thiêu sống tên ngốc đó trên lửa chậm rồi.”"
+    },
+    {
+      "id": "c028_p0165",
+      "en": "Moneo tried to speak to Leto around Idaho’s shoulder. “But, Lord, this action will confirm for the Tleilaxu that you were attacked.”",
+      "vi": "Moneo cố gắng nói với Leto qua vai của Idaho. “Nhưng, thưa Chúa thượng, hành động này sẽ xác nhận với người Tleilaxu rằng ngài đã bị tấn công.”"
+    },
+    {
+      "id": "c028_p0166",
+      "en": "“They already know that,” Leto said. “But they will not talk about it.”",
+      "vi": "“Họ đã biết điều đó rồi,” Leto nói. “Nhưng họ sẽ không bàn tán về nó đâu.”"
+    },
+    {
+      "id": "c028_p0167",
+      "en": "“And when none of the attackers return . . .” Idaho said.",
+      "vi": "“Và khi không một kẻ tấn công nào quay trở về...” Idaho nói."
+    },
+    {
+      "id": "c028_p0168",
+      "en": "“Do you understand, Moneo?” Leto asked. “When we march into Onn apparently unscathed, the Tleilaxu will believe they have suffered utter failure.”",
+      "vi": "“Ngươi có hiểu không, Moneo?” Leto hỏi. “Khi chúng ta tiến vào Onn mà trông vẫn bình an vô sự, người Tleilaxu sẽ tin rằng họ đã chuốc lấy một thất bại thảm hại.”"
+    },
+    {
+      "id": "c028_p0169",
+      "en": "Moneo glanced around at the Fish Speakers and courtiers listening spellbound to this conversation. Seldom had any of them heard such a revealing exchange between the God Emperor and his most immediate aides.",
+      "vi": "Moneo liếc nhìn xung quanh những Nữ tu Chiến binh và các cận thần đang lắng nghe cuộc đối thoại này với vẻ mê hoặc. Hiếm khi nào họ được nghe một cuộc trao đổi đầy hé lộ như vậy giữa Hoàng đế Thần thánh và những trợ tá thân cận nhất của ngài."
+    },
+    {
+      "id": "c028_p0170",
+      "en": "“When will my Lord signal punishment of the Ambassador?” Moneo asked.",
+      "vi": "“Khi nào Chúa thượng của tôi sẽ ra lệnh trừng phạt tên Đại sứ?” Moneo hỏi."
+    },
+    {
+      "id": "c028_p0171",
+      "en": "“During the audience.”",
+      "vi": "“Trong buổi yết kiến.”"
+    },
+    {
+      "id": "c028_p0172",
+      "en": "Leto heard ’thopters coming, saw the glint of sunlight on their wings and rotors and, when he focused intently, made out the fresh canopy for his cart slung beneath one of them.",
+      "vi": "Leto nghe thấy tiếng phi cơ chuồn chuồn đang đến gần, nhìn thấy ánh mặt trời lấp lánh trên cánh và cánh quạt của chúng, và khi tập trung cao độ, ngài nhận ra tấm mái che mới cho cỗ xe của mình đang được treo dưới một trong số chúng."
+    },
+    {
+      "id": "c028_p0173",
+      "en": "“Have this damaged canopy returned to the Citadel and restored,” Leto said, still peering at the approaching ’thopters. “If questions are asked, tell the artisans to say that it’s just routine, another canopy scratched by blown sand.”",
+      "vi": "“Hãy mang tấm mái che bị hỏng này về Thành trì và khôi phục nó,” Leto nói, vẫn dõi mắt theo những chiếc phi cơ đang tiến lại gần. “Nếu có ai hỏi, hãy bảo các thợ thủ công cứ nói đó chỉ là việc thường lệ, một tấm mái che khác bị trầy xước do gió cát thổi bay.”"
+    },
+    {
+      "id": "c028_p0174",
+      "en": "Moneo sighed. “Yes, Lord. It will be done as you say.”",
+      "vi": "Moneo thở dài. “Vâng, thưa Chúa thượng. Mọi việc sẽ được thực hiện đúng như lời ngài.”"
+    },
+    {
+      "id": "c028_p0175",
+      "en": "“Come, Moneo, cheer up,” Leto said. “Walk beside me as we continue.” Turning to Idaho, Leto said, “Take some of the guards and scout ahead.”",
+      "vi": "“Nào, Moneo, hãy vui lên đi,” Leto nói. “Hãy bước bên cạnh ta khi chúng ta tiếp tục đi. Quay sang Idaho, Leto nói, “Hãy dẫn vài lính canh đi trinh sát phía trước.”"
+    },
+    {
+      "id": "c028_p0176",
+      "en": "“Do you think there’ll be another attack?” Idaho asked.",
+      "vi": "“Ngài có nghĩ sẽ có một cuộc tấn công khác không?” Idaho hỏi."
+    },
+    {
+      "id": "c028_p0177",
+      "en": "“No, but it’ll give the guards something to do. And get a fresh uniform. I don’t want you wearing something that has been contaminated by the dirty Tleilaxu.”",
+      "vi": "“Không, nhưng việc đó sẽ giúp đám lính canh có việc để làm. Và hãy đi thay một bộ quân phục mới đi. Ta không muốn ngươi mặc thứ gì đó đã bị vấy bẩn bởi lũ Tleilaxu dơ bẩn kia.”"
+    },
+    {
+      "id": "c028_p0178",
+      "en": "Idaho moved off in obedience.",
+      "vi": "Idaho tuân lệnh và rời đi."
+    },
+    {
+      "id": "c028_p0179",
+      "en": "Leto signaled Moneo to come closer, closer. When Moneo was bending into the cart, face less than a meter from Leto’s, Leto pitched his voice low and said:",
+      "vi": "Leto ra hiệu cho Moneo lại gần hơn, gần hơn nữa. Khi Moneo cúi người vào trong cỗ xe, gương mặt chỉ cách Leto chưa đầy một mét, Leto hạ thấp giọng và nói:"
+    },
+    {
+      "id": "c028_p0180",
+      "en": "“There is a special lesson here for you, Moneo.”",
+      "vi": "“Có một bài học đặc biệt ở đây dành cho ngươi, Moneo.”"
+    },
+    {
+      "id": "c028_p0181",
+      "en": "“Lord, I know I should have suspected the Face . . .”",
+      "vi": "“Thưa Ngài, tôi biết mình đáng lẽ phải nghi ngờ những kẻ Face Dancer...”"
+    },
+    {
+      "id": "c028_p0182",
+      "en": "“Not the Face Dancers! It is a lesson for your daughter.”",
+      "vi": "“Không phải lũ Face Dancer! Đây là bài học dành cho con gái ngươi.”"
+    },
+    {
+      "id": "c028_p0183",
+      "en": "“Siona? What could she . . .”",
+      "vi": "“Siona ư? Con bé thì có thể...”"
+    },
+    {
+      "id": "c028_p0184",
+      "en": "“Tell her this: In a fragile way, she is like that force within me which acts without knowing. Because of her, I remember what it was to be human . . . and to love.”",
+      "vi": "“Hãy nói với con bé điều này: Theo một cách mong manh, nó giống như thứ sức mạnh bên trong ta, thứ hành động mà không hề hay biết. Nhờ có nó, ta nhớ lại cảm giác được làm người... và được yêu thương.”"
+    },
+    {
+      "id": "c028_p0185",
+      "en": "Moneo stared at Leto without comprehension.",
+      "vi": "Moneo nhìn Leto trân trân, không hiểu nổi."
+    },
+    {
+      "id": "c028_p0186",
+      "en": "“Simply give her the message,” Leto said. “You needn’t try to understand it. Merely tell her my words.”",
+      "vi": "“Cứ truyền đạt lại thông điệp đó cho nó,” Leto nói. “Ngươi không cần cố hiểu làm gì. Chỉ cần nói lại đúng những lời của ta.”"
+    },
+    {
+      "id": "c028_p0187",
+      "en": "Moneo withdrew. “As my Lord commands.”",
+      "vi": "Moneo lùi lại. “Tuân lệnh, thưa Ngài.”"
+    },
+    {
+      "id": "c028_p0188",
+      "en": "Leto closed the bubble canopy, making a single unit of the entire cover for the approaching crews on the ’thopters to replace.",
+      "vi": "Leto đóng nắp vòm bảo vệ lại, biến toàn bộ phần che chắn thành một khối thống nhất để các đội phi hành đoàn trên những chiếc phi cơ chuồn chuồn sắp tới thay thế."
+    },
+    {
+      "id": "c028_p0189",
+      "en": "Moneo turned and glanced around at the people waiting on the flat area of the viewpoint. He noted then a thing he had not observed earlier, a thing revealed by the disarray which some of the people had not yet repaired. Some of the courtiers had fitted themselves with delicate devices to assist their hearing. They had been eavesdropping. And such devices could only come from Ix.",
+      "vi": "Moneo quay lại và nhìn quanh những người đang chờ đợi trên khu vực bằng phẳng của đài quan sát. Khi đó, ông nhận ra một điều mà trước đó mình đã bỏ sót, một điều lộ ra từ sự xáo trộn mà một vài người vẫn chưa kịp chỉnh đốn. Một số cận thần đã trang bị cho mình những thiết bị tinh vi để hỗ trợ thính giác. Họ đã nghe lén. Và những thiết bị như vậy chỉ có thể đến từ Ix."
+    },
+    {
+      "id": "c028_p0190",
+      "en": "*I will warn the Duncan and the Guard,* Moneo thought.",
+      "vi": "*Ta sẽ cảnh báo Duncan và Đội Cận vệ,* Moneo nghĩ."
+    },
+    {
+      "id": "c028_p0191",
+      "en": "Somehow, he thought of this discovery as a symptom of rot. How could they prohibit such things when most of the courtiers and the Fish Speakers either knew or suspected that the God Emperor traded with Ix for forbidden machines?",
+      "vi": "Bằng cách nào đó, ông coi phát hiện này là một triệu chứng của sự mục rữa. Làm sao họ có thể cấm đoán những thứ như vậy khi hầu hết các cận thần và các Nữ tu Fish Speaker đều biết hoặc nghi ngờ rằng Hoàng đế Thần linh đang giao thương với Ix để có được những cỗ máy bị cấm?"
+    }
+  ]
+}

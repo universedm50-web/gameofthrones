@@ -1,0 +1,1279 @@
+{
+  "chapter_id": "chapter_032",
+  "source_file": "xhtml/31_Chapter_21.xhtml",
+  "title_en": "Chapter 21",
+  "title_vi": "Chương 21",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c032_p0001",
+      "en": "Safaris through ancestral memories teach me many things. The patterns, ahhh, the patterns. Liberal bigots are the ones who trouble me most. I distrust the extremes. Scratch a conservative and you find someone who prefers the past over any future. Scratch a liberal and find a closet aristocrat. It’s true! Liberal governments always develop into aristocracies. The bureaucracies betray the true intent of people who form such governments. Right from the first, the *little people* who formed the governments which promised to equalize the social burdens found themselves suddenly in the hands of bureaucratic aristocracies. Of course, all bureaucracies follow this pattern, but what a hypocrisy to find this even under a communized banner. Ahhh, well, if patterns teach me anything it’s that patterns are repeated. My oppressions, by and large, are no worse than any of the others and, at least, I teach a new lesson.",
+      "vi": "Những chuyến du hành qua ký ức tổ tiên dạy ta nhiều điều. Những khuôn mẫu, ôi, những khuôn mẫu. Những kẻ cuồng tín tự do là những người khiến ta phiền lòng nhất. Ta không tin tưởng vào những thái cực. Hãy cào lớp vỏ của một kẻ bảo thủ, ngươi sẽ tìm thấy một người ưa chuộng quá khứ hơn bất kỳ tương lai nào. Cào lớp vỏ của một kẻ tự do, ngươi sẽ thấy một quý tộc ẩn mình. Điều đó hoàn toàn đúng! Các chính phủ tự do luôn phát triển thành các chế độ quý tộc. Những bộ máy quan liêu phản bội lại ý định thực sự của những người đã tạo ra các chính phủ đó. Ngay từ đầu, những *con người nhỏ bé* vốn đã tạo ra các chính phủ với lời hứa san bằng gánh nặng xã hội, bỗng chốc thấy mình nằm trong tay của những tầng lớp quý tộc quan liêu. Tất nhiên, mọi bộ máy quan liêu đều tuân theo khuôn mẫu này, nhưng thật đạo đức giả khi thấy điều đó ngay cả dưới ngọn cờ cộng sản. À, chà, nếu các khuôn mẫu dạy ta điều gì, thì đó là các khuôn mẫu luôn lặp lại. Sự áp bức của ta, nhìn chung, không tệ hơn bất kỳ sự áp bức nào khác và ít nhất, ta đang dạy một bài học mới."
+    },
+    {
+      "id": "c032_p0002",
+      "en": "—THE STOLEN JOURNALS",
+      "vi": "—NHỮNG NHẬT KÝ BỊ ĐÁNH CẮP"
+    },
+    {
+      "id": "c032_p0003",
+      "en": "It was well into the darkness of Audience Day before Leto could meet with the Bene Gesserit delegation. Moneo had prepared the Reverend Mothers for the delay, repeating the God Emperor’s reassurances.",
+      "vi": "Đã quá nửa đêm của Ngày Tiếp Kiến trước khi Leto có thể gặp phái đoàn Bene Gesserit. Moneo đã chuẩn bị cho các Thánh Mẫu về sự chậm trễ này, nhắc lại những lời trấn an của Hoàng đế Thần thánh."
+    },
+    {
+      "id": "c032_p0004",
+      "en": "Reporting back to his Emperor, Moneo had said: “They expect a rich reward.”",
+      "vi": "Khi báo cáo lại với Hoàng đế của mình, Moneo đã nói: “Họ mong đợi một phần thưởng hậu hĩnh.”"
+    },
+    {
+      "id": "c032_p0005",
+      "en": "“We shall see,” Leto had said. “We shall see. Now, tell me what it was the Duncan demanded of you as you entered.”",
+      "vi": "“Chúng ta sẽ xem sao,” Leto nói. “Chúng ta sẽ xem sao. Bây giờ, hãy nói cho ta biết Duncan đã yêu cầu gì ở ngươi khi ngươi bước vào.”"
+    },
+    {
+      "id": "c032_p0006",
+      "en": "“He wished to know if you had ever before had someone flogged.”",
+      "vi": "“Ngài ấy muốn biết liệu trước đây ngài đã từng cho ai chịu hình phạt đánh roi chưa.”"
+    },
+    {
+      "id": "c032_p0007",
+      "en": "“And you replied?”",
+      "vi": "“Và ngươi đã trả lời thế nào?”"
+    },
+    {
+      "id": "c032_p0008",
+      "en": "“That there was no record of, nor had I ever before witnessed, such a punishment.”",
+      "vi": "“Rằng không có ghi chép nào, và tôi cũng chưa từng chứng kiến một hình phạt như vậy trước đây.”"
+    },
+    {
+      "id": "c032_p0009",
+      "en": "“His response?”",
+      "vi": "“Phản ứng của ngài ấy?”"
+    },
+    {
+      "id": "c032_p0010",
+      "en": "“This is not Atreides.”",
+      "vi": "“Đây không phải là Atreides.”"
+    },
+    {
+      "id": "c032_p0011",
+      "en": "“Does he think I’m insane?”",
+      "vi": "“Ngài ấy có nghĩ ta bị điên không?”"
+    },
+    {
+      "id": "c032_p0012",
+      "en": "“He did not say that.”",
+      "vi": "“Ngài ấy không nói như vậy.”"
+    },
+    {
+      "id": "c032_p0013",
+      "en": "“There was more to your encounter. What else troubles our new Duncan?”",
+      "vi": "“Cuộc chạm trán của ngươi còn có điều gì khác. Còn điều gì khiến Duncan mới của chúng ta phiền lòng?”"
+    },
+    {
+      "id": "c032_p0014",
+      "en": "“He has met the Ixian Ambassador, Lord. He finds Hwi Noree attractive. He inquired of . . .”",
+      "vi": "“Ngài ấy đã gặp Đại sứ Ixian, thưa Ngài. Ngài ấy thấy Hwi Noree rất cuốn hút. Ngài ấy đã hỏi về…”"
+    },
+    {
+      "id": "c032_p0015",
+      "en": "“That must be prevented, Moneo! I trust you to raise barriers against any liaison between the Duncan and Hwi.”",
+      "vi": "“Điều đó phải được ngăn chặn, Moneo! Ta tin tưởng ngươi trong việc dựng lên những rào cản chống lại bất kỳ sự liên lạc nào giữa Duncan và Hwi.”"
+    },
+    {
+      "id": "c032_p0016",
+      "en": "“My Lord commands.”",
+      "vi": "“Tuân lệnh, thưa Ngài.”"
+    },
+    {
+      "id": "c032_p0017",
+      "en": "“Indeed I do! Go now and prepare for our meeting with the women of the Bene Gesserit. I will receive them at False Sietch.”",
+      "vi": "“Đúng vậy! Hãy đi ngay và chuẩn bị cho cuộc gặp của chúng ta với những người phụ nữ thuộc Bene Gesserit. Ta sẽ tiếp họ tại Sietch Giả.”"
+    },
+    {
+      "id": "c032_p0018",
+      "en": "“Lord, is there significance in this choice of a meeting place?”",
+      "vi": "“Thưa Ngài, việc chọn địa điểm gặp mặt này có ý nghĩa gì không?”"
+    },
+    {
+      "id": "c032_p0019",
+      "en": "“A whim. On your way out, tell the Duncan he may take out a troop of guards and scour the City for trouble.”",
+      "vi": "“Chỉ là một ý thích bất chợt. Trên đường ra ngoài, hãy bảo Duncan rằng ngài ấy có thể dẫn một đội bảo vệ đi càn quét khắp Thành phố để tìm kiếm rắc rối.”"
+    },
+    {
+      "id": "c032_p0020",
+      "en": "Waiting for the Bene Gesserit delegation at False Sietch, Leto reviewed this exchange, finding some amusement in it. He could imagine the reactions through the Festival City at the approach of a disturbed Duncan Idaho in command of a Fish Speaker troop.",
+      "vi": "Trong khi chờ đợi phái đoàn Bene Gesserit tại Sietch Giả, Leto xem xét lại cuộc trao đổi này, cảm thấy có chút thú vị trong đó. Ngài có thể hình dung ra phản ứng của mọi người khắp Thành phố Lễ hội khi một Duncan Idaho đầy bất ổn tiến đến dưới quyền chỉ huy của một đội quân Fish Speaker."
+    },
+    {
+      "id": "c032_p0021",
+      "en": "*Like the quick silence of frogs when a predator comes.*",
+      "vi": "*Như sự im lặng đột ngột của lũ ếch khi kẻ săn mồi xuất hiện.*"
+    },
+    {
+      "id": "c032_p0022",
+      "en": "Now that he was in False Sietch, Leto found himself pleased by the choice. A free-form building of irregular domes at the edge of Onn, False Sietch was almost a kilometer across. It had been the first abode of the Museum Fremen and now was their school, its corridors and chambers patrolled by alert Fish Speakers.",
+      "vi": "Giờ đây khi đã ở trong Sietch Giả, Leto cảm thấy hài lòng với lựa chọn này. Là một công trình kiến trúc tự do với những mái vòm bất đối xứng nằm ở rìa Onn, Sietch Giả trải rộng gần một cây số. Đây từng là nơi ở đầu tiên của những người Fremen Bảo tàng, và giờ là trường học của họ, nơi các hành lang và phòng ốc luôn được canh gác bởi những Fish Speaker đầy cảnh giác."
+    },
+    {
+      "id": "c032_p0023",
+      "en": "The reception hall where Leto waited, an oval about two hundred meters in its long dimension, was illuminated by giant glowglobes which floated in blue-green isolation some thirty meters above the floor. The light muted the dull browns and tans of the imitation stone from which the entire structure had been fashioned. Leto waited on a low ledge at one end of the chamber, looking outward through a half-circle window longer than his body. The opening, four stories above the ground, framed a view which included a remnant of the ancient Shield Wall preserved for its cliffside caves where Atreides troops had once been slaughtered by Harkonnen attackers. The frosty light of First Moon silvered the cliff’s outlines. Fires dotted the cliffside, the flames exposed where no Fremen would have dared betray his presence. The fires winked at Leto as people passed in front of them—Museum Fremen exercising their right to occupy the sacred precincts.",
+      "vi": "Đại sảnh tiếp đón nơi Leto đang chờ đợi, một không gian hình bầu dục dài khoảng hai trăm mét, được chiếu sáng bởi những quả cầu sáng khổng lồ lơ lửng trong sự cô độc xanh lục cách sàn nhà chừng ba mươi mét. Ánh sáng làm dịu đi những mảng màu nâu và rám nắng nhạt nhẽo của loại đá giả mà toàn bộ cấu trúc này được xây dựng từ đó. Leto chờ đợi trên một gờ đá thấp ở một đầu đại sảnh, nhìn ra ngoài qua một khung cửa sổ hình bán nguyệt dài hơn cơ thể ngài. Khe hở này, nằm cao hơn mặt đất bốn tầng, đóng khung một tầm nhìn bao gồm tàn tích của Bức tường Khiên cổ đại, nơi được bảo tồn nhờ những hang động vách đá, nơi quân Atreides từng bị quân Harkonnen tàn sát. Ánh sáng lạnh lẽo của Vầng trăng Đầu tiên phủ một lớp bạc lên những đường nét vách đá. Những đốm lửa rải rác trên vách đá, những ngọn lửa lộ thiên mà không một người Fremen nào dám để lộ sự hiện diện của mình. Những đốm lửa nhấp nháy trước mắt Leto khi mọi người đi ngang qua chúng—những người Fremen Bảo tàng đang thực thi quyền chiếm giữ các khu vực thánh địa."
+    },
+    {
+      "id": "c032_p0024",
+      "en": "*Museum Fremen!* Leto thought.",
+      "vi": "*Người Fremen Bảo tàng!* Leto nghĩ."
+    },
+    {
+      "id": "c032_p0025",
+      "en": "They were such narrow thinkers with near horizons.",
+      "vi": "Họ là những kẻ có tư duy hạn hẹp với tầm nhìn gần."
+    },
+    {
+      "id": "c032_p0026",
+      "en": "*But why should I object? They are what I made them.*",
+      "vi": "*Nhưng tại sao ta phải phản đối? Họ chính là những gì ta đã tạo ra.*"
+    },
+    {
+      "id": "c032_p0027",
+      "en": "Leto heard the Bene Gesserit delegation then. They chanted as they approached, a heavy sound all a-jostle with vowels.",
+      "vi": "Leto nghe thấy phái đoàn Bene Gesserit tiến đến. Họ tụng niệm khi bước tới, một âm thanh trầm đục đầy những nguyên âm chồng chéo."
+    },
+    {
+      "id": "c032_p0028",
+      "en": "Moneo preceded them with a guard detail which took up position on Leto’s ledge. Moneo stood on the chamber floor just below Leto’s face, glanced at Leto, turned to the open hall.",
+      "vi": "Moneo đi trước họ cùng một đội bảo vệ, đội này đã vào vị trí trên gờ đá của Leto. Moneo đứng trên sàn đại sảnh ngay bên dưới tầm mắt Leto, liếc nhìn ngài rồi quay sang phía đại sảnh đang mở."
+    },
+    {
+      "id": "c032_p0029",
+      "en": "The women entered in a double file, ten of them led by two Reverend Mothers in traditional black robes.",
+      "vi": "Những người phụ nữ bước vào theo hai hàng dọc, mười người trong số họ được dẫn đầu bởi hai Thánh Mẫu (Reverend Mother) trong bộ áo choàng đen truyền thống."
+    },
+    {
+      "id": "c032_p0030",
+      "en": "“That is Anteac on the left, Luyseyal on the right,” Moneo said.",
+      "vi": "“Đó là Anteac ở bên trái, Luyseyal ở bên phải,” Moneo nói."
+    },
+    {
+      "id": "c032_p0031",
+      "en": "The names recalled for Leto the earlier words about the Reverend Mothers brought in by Moneo, agitated and distrustful. Moneo did not like the *witches.*",
+      "vi": "Những cái tên gợi lại cho Leto những lời trước đó về các Thánh Mẫu (Reverend Mother) mà Moneo đã đưa đến, đầy bất an và nghi kỵ. Moneo không thích những *phù thủy* này."
+    },
+    {
+      "id": "c032_p0032",
+      "en": "“They’re both Truthsayers,” Moneo had said. “Anteac is much older than Luyseyal, but the latter is reputed to be the best Truthsayer the Bene Gesserit have. You may note that Anteac has a scar on her forehead whose origin we have been unable to discover. Luyseyal has red hair and appears remarkably young for one of her reputation.”",
+      "vi": "“Cả hai đều là Người Phân Định Sự Thật (Truthsayer),” Moneo đã nói. “Anteac lớn tuổi hơn Luyseyal rất nhiều, nhưng người sau lại được đồn đại là Người Phân Định Sự Thật giỏi nhất mà Bene Gesserit có. Ngài có thể để ý rằng Anteac có một vết sẹo trên trán mà chúng ta không thể tìm ra nguồn gốc. Luyseyal có mái tóc đỏ và trông trẻ đến kinh ngạc so với danh tiếng của bà ta.”"
+    },
+    {
+      "id": "c032_p0033",
+      "en": "As he watched the Reverend Mothers approach with their entourage, Leto felt the quick surge of his memories. The women wore their hoods forward, shrouding their faces. The attendants and acolytes walked at a respectful distance behind . . . it was all of a piece. Some patterns did not change. These women might have been entering a real sietch with real Fremen here to honor them.",
+      "vi": "Khi quan sát các Thánh Mẫu (Reverend Mother) tiến lại gần cùng đoàn tùy tùng, Leto cảm thấy những ký ức trào dâng nhanh chóng. Những người phụ nữ đội mũ trùm đầu về phía trước, che khuất khuôn mặt. Những người hầu cận và môn đệ bước đi ở một khoảng cách tôn kính phía sau... tất cả đều là một thể thống nhất. Có những khuôn mẫu không bao giờ thay đổi. Những người phụ nữ này có lẽ đang bước vào một sietch thực sự với những người Fremen thực sự ở đây để tôn vinh họ."
+    },
+    {
+      "id": "c032_p0034",
+      "en": "*Their heads know what their bodies deny*, he thought.",
+      "vi": "*Đầu óc họ biết những gì cơ thể họ phủ nhận*, ngài nghĩ."
+    },
+    {
+      "id": "c032_p0035",
+      "en": "Leto’s penetrating vision saw the subservient caution in their eyes, but they strode up the long chamber like people confident of their religious power.",
+      "vi": "Tầm nhìn thấu suốt của Leto thấy được sự thận trọng phục tùng trong ánh mắt họ, nhưng họ vẫn sải bước dọc đại sảnh như những người tự tin vào quyền năng tôn giáo của mình."
+    },
+    {
+      "id": "c032_p0036",
+      "en": "It pleased Leto to think that the Bene Gesserit possessed only such powers as he permitted. The reasons for this indulgence were clear to him. Of all the people in his Empire, Reverend Mothers were most like him—limited to the memories of only their female ancestors and the collateral female identities of their inheritance ritual—still, each of them did exist as somewhat of an integrated mob.",
+      "vi": "Leto thấy hài lòng khi nghĩ rằng Bene Gesserit chỉ sở hữu những quyền năng mà ngài cho phép. Lý do cho sự nuông chiều này rất rõ ràng đối với ngài. Trong tất cả mọi người trong Đế Quốc của ngài, các Thánh Mẫu (Reverend Mother) là những người giống ngài nhất—bị giới hạn trong ký ức của chỉ những tổ tiên nữ giới và các danh tính nữ giới liên đới trong nghi lễ thừa kế của họ—tuy nhiên, mỗi người trong số họ vẫn tồn tại như một dạng đám đông tích hợp."
+    },
+    {
+      "id": "c032_p0037",
+      "en": "The Reverend Mothers came to a stop at the required ten paces from Leto’s ledge. The entourage spread out on each side.",
+      "vi": "Các Thánh Mẫu (Reverend Mother) dừng lại ở khoảng cách mười bước chân theo quy định từ gờ đá của Leto. Đoàn tùy tùng tản ra hai bên."
+    },
+    {
+      "id": "c032_p0038",
+      "en": "It amused Leto to greet such delegations in the voice and persona of his grandmother, Jessica. The Bene Gesserit had come to expect this and he did not disappoint them.",
+      "vi": "Leto thấy thú vị khi chào đón những phái đoàn như vậy bằng giọng nói và nhân cách của bà nội mình, Jessica. Bene Gesserit đã mong đợi điều này và ngài không làm họ thất vọng."
+    },
+    {
+      "id": "c032_p0039",
+      "en": "“Welcome, Sisters,” he said. The voice was a smooth contralto, definitely Jessica’s controlled feminine tones with just a hint of mockery—a voice recorded and often studied in the Sisterhood’s Chapter House.",
+      "vi": "“Chào mừng, các Chị em,” ngài nói. Giọng nói là một âm vực nữ trầm mượt mà, chính xác là tông giọng nữ tính được kiểm soát của Jessica với một chút giễu cợt—một giọng nói đã được ghi âm và thường xuyên được nghiên cứu tại Chapter House của Hội Chị em."
+    },
+    {
+      "id": "c032_p0040",
+      "en": "As he spoke, Leto sensed menace. Reverend Mothers were never pleased when he greeted them this way, but the reaction here carried different undertones. Moneo, too, sensed it. He raised a finger and the guards moved closer to Leto.",
+      "vi": "Khi ngài nói, Leto cảm nhận được sự đe dọa. Các Thánh Mẫu (Reverend Mother) không bao giờ hài lòng khi ngài chào đón họ theo cách này, nhưng phản ứng ở đây mang những ẩn ý khác. Moneo cũng cảm nhận được điều đó. Ông giơ một ngón tay lên và các lính canh tiến lại gần Leto hơn."
+    },
+    {
+      "id": "c032_p0041",
+      "en": "Anteac spoke first: “Lord, we watched that display in the plaza this morning. What do you gain by such antics?”",
+      "vi": "Anteac lên tiếng trước: “Thưa Ngài, chúng tôi đã chứng kiến màn trình diễn đó tại quảng trường sáng nay. Ngài đạt được lợi ích gì từ những trò hề như vậy?”"
+    },
+    {
+      "id": "c032_p0042",
+      "en": "*So that’s the tone we wish to set*, he thought.",
+      "vi": "*Vậy ra đó là giọng điệu mà họ muốn thiết lập*, ngài nghĩ."
+    },
+    {
+      "id": "c032_p0043",
+      "en": "Speaking in his own voice, he said: “You are temporarily in my good graces. Would you change that?”",
+      "vi": "Sử dụng giọng nói thật của chính mình, ngài đáp: “Các ngươi tạm thời vẫn đang nhận được sự ưu ái của ta. Các ngươi muốn thay đổi điều đó sao?”"
+    },
+    {
+      "id": "c032_p0044",
+      "en": "“Lord,” Anteac said, “we are shocked that you could thus punish an Ambassador. We do not understand what you gain by this.”",
+      "vi": "“Thưa Ngài,” Anteac nói, “chúng tôi bàng hoàng khi thấy Ngài trừng phạt một Đại sứ như vậy. Chúng tôi không hiểu Ngài đạt được điều gì từ việc này.”"
+    },
+    {
+      "id": "c032_p0045",
+      "en": "“I gain nothing. I am diminished.”",
+      "vi": "“Ta chẳng đạt được gì cả. Ta chỉ đang tự hạ thấp chính mình.”"
+    },
+    {
+      "id": "c032_p0046",
+      "en": "Luyseyal spoke up: “This can only reinforce thoughts of oppression.”",
+      "vi": "Luyseyal lên tiếng: “Điều này chỉ có thể củng cố thêm những suy nghĩ về sự áp bức.”"
+    },
+    {
+      "id": "c032_p0047",
+      "en": "“I wonder why so few ever thought of the Bene Gesserit as oppressors?” Leto asked.",
+      "vi": "“Ta tự hỏi tại sao lại có quá ít người từng nghĩ Bene Gesserit là những kẻ áp bức?” Leto hỏi."
+    },
+    {
+      "id": "c032_p0048",
+      "en": "Anteac spoke to her companion: “If it pleases the God Emperor to inform us, he will do so. Let us get to the purposes of our Embassy.”",
+      "vi": "Anteac nói với người đồng hành: “Nếu Hoàng đế Thần linh muốn thông báo cho chúng ta, Ngài sẽ làm vậy. Hãy đi thẳng vào mục đích của phái đoàn chúng ta.”"
+    },
+    {
+      "id": "c032_p0049",
+      "en": "Leto smiled. “The two of you can come closer. Leave your attendants and approach.”",
+      "vi": "Leto mỉm cười. “Hai người có thể tiến lại gần hơn. Hãy để lại những kẻ tùy tùng và bước tới đây.”"
+    },
+    {
+      "id": "c032_p0050",
+      "en": "Moneo stepped two paces to his right as the Reverend Mothers moved in characteristic silent gliding to within three paces of the ledge.",
+      "vi": "Moneo bước hai bước sang phải khi các Thánh Mẫu (Reverend Mother) di chuyển với phong thái lướt đi trong im lặng đặc trưng, tiến lại gần gờ tường trong phạm vi ba bước chân."
+    },
+    {
+      "id": "c032_p0051",
+      "en": "“It’s almost as though they had no feet!” Moneo had once complained.",
+      "vi": "“Cứ như thể họ không có bàn chân vậy!” Moneo đã từng phàn nàn như thế."
+    },
+    {
+      "id": "c032_p0052",
+      "en": "Recalling this, Leto observed how carefully Moneo watched the two women. They were menacing, but Moneo dared not object to their nearness. The God Emperor had ordered it; thus it would be.",
+      "vi": "Nhớ lại điều đó, Leto quan sát cách Moneo cẩn trọng theo dõi hai người phụ nữ. Họ đầy đe dọa, nhưng Moneo không dám phản đối việc họ đến gần. Hoàng đế Thần linh đã ra lệnh; vì vậy, mọi chuyện phải diễn ra như thế."
+    },
+    {
+      "id": "c032_p0053",
+      "en": "Leto lifted his attention to the attendants waiting where the Bene Gesserit entourage had first stopped. The acolytes wore hoodless black gowns. He saw tiny clues to forbidden rituals about them—an amulet, a small trinket, a colorful corner of a kerchief so arranged that more color might be flashed carefully. Leto knew that the Reverend Mothers allowed this because they no longer could share the spice as once they had.",
+      "vi": "Leto hướng sự chú ý đến những kẻ tùy tùng đang chờ đợi tại nơi đoàn tùy tùng Bene Gesserit dừng lại lần đầu. Các môn sinh mặc áo choàng đen không mũ. Ngài nhìn thấy những manh mối nhỏ nhặt về các nghi lễ bị cấm trên người họ—một lá bùa, một món đồ trang sức nhỏ, một góc khăn choàng đầy màu sắc được sắp đặt khéo léo để có thể phô bày thêm sắc màu một cách kín đáo. Leto biết các Thánh Mẫu (Reverend Mother) cho phép điều này vì họ không còn có thể chia sẻ hương liệu (Melange) như trước đây nữa."
+    },
+    {
+      "id": "c032_p0054",
+      "en": "*Ritual substitutes.*",
+      "vi": "*Những nghi lễ thay thế.*"
+    },
+    {
+      "id": "c032_p0055",
+      "en": "There were significant changes across the past ten years. A new parsimony had entered the Sisterhood’s thinking.",
+      "vi": "Đã có những thay đổi đáng kể trong mười năm qua. Một sự tằn tiện mới đã len lỏi vào tư duy của Hội Chị em."
+    },
+    {
+      "id": "c032_p0056",
+      "en": "*They are coming out*, Leto told himself. *The old, old mysteries are still here.*",
+      "vi": "*Họ đang bộc lộ ra*, Leto tự nhủ. *Những bí ẩn cổ xưa vẫn còn tồn tại ở đây.*"
+    },
+    {
+      "id": "c032_p0057",
+      "en": "The ancient patterns had lain dormant in the Bene Gesserit memories for all of those millennia.",
+      "vi": "Những khuôn mẫu cổ xưa đã nằm im lìm trong ký ức của Bene Gesserit suốt hàng thiên niên kỷ đó."
+    },
+    {
+      "id": "c032_p0058",
+      "en": "*Now, they emerge. I must warn my Fish Speakers.*",
+      "vi": "*Giờ đây, chúng đang trỗi dậy. Ta phải cảnh báo các Nữ Tư tế Cá của mình.*"
+    },
+    {
+      "id": "c032_p0059",
+      "en": "He returned his attention to the Reverend Mothers.",
+      "vi": "Ngài quay trở lại với các Thánh Mẫu (Reverend Mother)."
+    },
+    {
+      "id": "c032_p0060",
+      "en": "“You have requests?”",
+      "vi": "“Các ngươi có yêu cầu gì?”"
+    },
+    {
+      "id": "c032_p0061",
+      "en": "“What is it like to be you?” Luyseyal asked.",
+      "vi": "“Cảm giác trở thành ngài là như thế nào?” Luyseyal hỏi."
+    },
+    {
+      "id": "c032_p0062",
+      "en": "Leto blinked. That was an interesting attack. They had not tried it in more than a generation. Well . . . why not?",
+      "vi": "Leto chớp mắt. Đó là một đòn tấn công thú vị. Chúng đã không thử cách đó trong hơn một thế hệ. Chà... tại sao lại không chứ?"
+    },
+    {
+      "id": "c032_p0063",
+      "en": "“Sometimes my dreams are blocked off and redirected into strange places,” he said. “If my cosmic memories are a web, as you two certainly know, then think about the dimensions of *my* web and where such memories and dreams might lead.”",
+      "vi": "“Đôi khi những giấc mơ của ta bị chặn lại và chuyển hướng đến những nơi kỳ lạ,” ngài nói. “Nếu những ký ức vũ trụ của ta là một mạng lưới, như hai người chắc chắn đã biết, thì hãy nghĩ về quy mô mạng lưới của ta và nơi mà những ký ức cùng giấc mơ đó có thể dẫn tới.”"
+    },
+    {
+      "id": "c032_p0064",
+      "en": "“You speak of our certain knowledge,” Anteac said. “Why can’t we join forces at last? We are more alike than we are different.”",
+      "vi": "“Ngài nói về sự hiểu biết chắc chắn của chúng tôi,” Anteac đáp. “Tại sao cuối cùng chúng ta không thể hợp lực? Chúng ta giống nhau nhiều hơn là khác biệt.”"
+    },
+    {
+      "id": "c032_p0065",
+      "en": "“I would sooner link myself to those degenerate Great Houses bewailing their lost spice riches!”",
+      "vi": "“Ta thà liên kết mình với những Gia tộc lớn suy đồi đang than khóc cho sự giàu có từ hương liệu đã mất của chúng còn hơn!”"
+    },
+    {
+      "id": "c032_p0066",
+      "en": "Anteac held herself still, but Luyseyal pointed a finger at Leto. “We offer community!”",
+      "vi": "Anteac giữ tư thế bất động, nhưng Luyseyal chỉ ngón tay về phía Leto. “Chúng tôi đề nghị một cộng đồng!”"
+    },
+    {
+      "id": "c032_p0067",
+      "en": "“And I insist on conflict?”",
+      "vi": "“Và ta khăng khăng đòi xung đột?”"
+    },
+    {
+      "id": "c032_p0068",
+      "en": "Anteac stirred, then: “It is said that there is a principle of conflict which originated with the single cell and has never deteriorated.”",
+      "vi": "Anteac cử động, rồi nói: “Người ta nói rằng có một nguyên tắc xung đột bắt nguồn từ tế bào đơn lẻ và chưa bao giờ suy giảm.”"
+    },
+    {
+      "id": "c032_p0069",
+      "en": "“Some things remain incompatible,” Leto agreed.",
+      "vi": "“Có những thứ vẫn không thể hòa hợp,” Leto đồng tình."
+    },
+    {
+      "id": "c032_p0070",
+      "en": "“Then how does our Sisterhood maintain its community?” Luyseyal demanded.",
+      "vi": "“Vậy thì Hội kín của chúng tôi duy trì cộng đồng bằng cách nào?” Luyseyal chất vấn."
+    },
+    {
+      "id": "c032_p0071",
+      "en": "Leto hardened his voice. “As you well know, the secret of community lies in suppression of the incompatible.”",
+      "vi": "Leto đanh giọng. “Như các ngươi biết rõ, bí mật của cộng đồng nằm ở việc trấn áp những yếu tố không thể hòa hợp.”"
+    },
+    {
+      "id": "c032_p0072",
+      "en": "“There can be enormous value in cooperation,” Anteac said.",
+      "vi": "“Sự hợp tác có thể mang lại giá trị to lớn,” Anteac nói."
+    },
+    {
+      "id": "c032_p0073",
+      "en": "“To you, not to me.”",
+      "vi": "“Đối với các ngươi, chứ không phải đối với ta.”"
+    },
+    {
+      "id": "c032_p0074",
+      "en": "Anteac contrived a sigh. “Then, Lord, will you tell us about the physical changes in your person?”",
+      "vi": "Anteac cố tạo ra một tiếng thở dài. “Vậy, thưa Chúa tể, ngài có muốn kể cho chúng tôi nghe về những thay đổi thể chất trên cơ thể ngài không?”"
+    },
+    {
+      "id": "c032_p0075",
+      "en": "“Someone besides yourself should know about and record such things,” Luyseyal said.",
+      "vi": "“Ngoài ngài ra, cần phải có ai đó biết và ghi chép lại những điều như vậy,” Luyseyal nói."
+    },
+    {
+      "id": "c032_p0076",
+      "en": "“In case something dreadful should happen to me?” Leto asked.",
+      "vi": "“Để phòng trường hợp có chuyện kinh khủng xảy ra với ta sao?” Leto hỏi."
+    },
+    {
+      "id": "c032_p0077",
+      "en": "“Lord!” Anteac protested. “We do not . . .”",
+      "vi": "“Thưa Chúa tể!” Anteac phản đối. “Chúng tôi không hề...”"
+    },
+    {
+      "id": "c032_p0078",
+      "en": "“You dissect me with words when you would prefer sharper instruments,” Leto said. “Hypocrisy offends me.”",
+      "vi": "“Các ngươi mổ xẻ ta bằng lời nói khi thực lòng muốn dùng những công cụ sắc bén hơn,” Leto nói. “Sự đạo đức giả làm ta thấy khó chịu.”"
+    },
+    {
+      "id": "c032_p0079",
+      "en": "“We protest, Lord,” Anteac said.",
+      "vi": "“Chúng tôi xin phản đối, thưa Chúa tể,” Anteac nói."
+    },
+    {
+      "id": "c032_p0080",
+      "en": "“Indeed you do. I hear you.”",
+      "vi": "“Quả thực là các ngươi đang phản đối. Ta nghe thấy cả rồi.”"
+    },
+    {
+      "id": "c032_p0081",
+      "en": "Luyseyal crept a few millimeters closer to the ledge, bringing a sharp stare from Moneo, who glanced up at Leto then. Moneo’s expression demanded action, but Leto ignored him, curious now about Luyseyal’s intentions. The sense of menace was centered in the red-haired one.",
+      "vi": "Luyseyal rón rén tiến thêm vài milimet về phía gờ đá, khiến Moneo nhìn nàng ta bằng ánh mắt sắc lẹm, rồi anh ta ngước lên nhìn Leto. Biểu cảm của Moneo như đang thúc giục ngài hành động, nhưng Leto phớt lờ anh ta, giờ đây ngài đang tò mò về ý đồ của Luyseyal. Cảm giác đe dọa tập trung cả vào ả đàn bà tóc đỏ đó."
+    },
+    {
+      "id": "c032_p0082",
+      "en": "*What is she?* Leto wondered. *Could she be a Face Dancer, after all?*",
+      "vi": "*Ả là thứ gì?* Leto tự hỏi. *Chẳng lẽ ả thực sự là một Kẻ Múa Mặt (Face Dancer) sao?*"
+    },
+    {
+      "id": "c032_p0083",
+      "en": "No. None of the telltale signs were there. No. Luyseyal presented an elaborately relaxed appearance, not even a little twist of her features to test the God Emperor’s powers of observation.",
+      "vi": "Không. Chẳng có dấu hiệu nào cho thấy điều đó. Không. Luyseyal tỏ ra vô cùng thư thái, thậm chí không một nét biến chuyển nhỏ nào trên gương mặt để thử thách khả năng quan sát của Hoàng đế Thần thánh."
+    },
+    {
+      "id": "c032_p0084",
+      "en": "“Will you not tell us about your physical changes, Lord?” Anteac asked.",
+      "vi": "“Ngài sẽ không kể cho chúng tôi nghe về những thay đổi thể chất của ngài sao, thưa Chúa tể?” Anteac hỏi."
+    },
+    {
+      "id": "c032_p0085",
+      "en": "*Diversion!* Leto thought.",
+      "vi": "*Đánh lạc hướng!* Leto nghĩ."
+    },
+    {
+      "id": "c032_p0086",
+      "en": "“My brain grows enormous,” he said. “Most of the human skull has dissolved away. There are no severe limits to the growth of my cortex and its attendant nervous system.”",
+      "vi": "“Não bộ của ta đang phát triển khổng lồ,” ngài nói. “Hầu hết hộp sọ con người đã tan biến. Không có giới hạn nghiêm ngặt nào cho sự phát triển của vỏ não và hệ thần kinh đi kèm với nó.”"
+    },
+    {
+      "id": "c032_p0087",
+      "en": "Moneo darted a startled glance at Leto. Why was the God Emperor giving away such vital information? These two would trade it.",
+      "vi": "Moneo liếc nhìn Leto đầy kinh ngạc. Tại sao Hoàng đế Thần thánh lại tiết lộ thông tin quan trọng như vậy? Hai người này chắc chắn sẽ đem nó ra trao đổi."
+    },
+    {
+      "id": "c032_p0088",
+      "en": "But both women were obviously fascinated by this revelation, hesitating in whatever plan they had evolved.",
+      "vi": "Nhưng cả hai người phụ nữ rõ ràng đều bị mê hoặc bởi tiết lộ này, họ ngập ngừng trước bất cứ kế hoạch nào mà họ đã vạch ra."
+    },
+    {
+      "id": "c032_p0089",
+      "en": "“Does your brain have a center?” Luyseyal asked.",
+      "vi": "“Não của ngài có một trung tâm không?” Luyseyal hỏi."
+    },
+    {
+      "id": "c032_p0090",
+      "en": "“I am the center,” Leto said.",
+      "vi": "“Ta chính là trung tâm,” Leto nói."
+    },
+    {
+      "id": "c032_p0091",
+      "en": "“A location?” Anteac asked. She gestured vaguely at him. Luyseyal glided a few millimeters closer to the ledge.",
+      "vi": "“Một vị trí cụ thể ư?” Anteac hỏi. Ả khẽ ra hiệu về phía ngài. Luyseyal lướt thêm vài milimet nữa về phía gờ đá."
+    },
+    {
+      "id": "c032_p0092",
+      "en": "“What value do you place on the things I reveal to you?” Leto asked.",
+      "vi": "“Các ngươi đặt giá trị gì vào những điều ta tiết lộ cho các ngươi?” Leto hỏi."
+    },
+    {
+      "id": "c032_p0093",
+      "en": "The two women betrayed no change of expression, which was betrayal enough by itself. A smile flitted across Leto’s lips.",
+      "vi": "Hai người phụ nữ không hề bộc lộ sự thay đổi biểu cảm nào, bản thân điều đó đã là một sự phản bội. Một nụ cười thoáng qua trên môi Leto."
+    },
+    {
+      "id": "c032_p0094",
+      "en": "“The marketplace has captured you,” he said. “Even the Bene Gesserit has been infected by the *suk* mentality.”",
+      "vi": "“Thương trường đã chiếm hữu các ngươi,” ngài nói. “Ngay cả Bene Gesserit cũng đã bị lây nhiễm bởi tâm lý *suk*.”"
+    },
+    {
+      "id": "c032_p0095",
+      "en": "“We do not deserve that accusation,” Anteac said.",
+      "vi": "“Chúng tôi không đáng bị buộc tội như vậy,” Anteac nói."
+    },
+    {
+      "id": "c032_p0096",
+      "en": "“But you do. The *suk* mentality dominates my Empire. The uses of the market have only been sharpened and amplified by the demands of our times. We have all become traders.”",
+      "vi": "“Nhưng các ngươi đáng bị như vậy. Tâm lý *suk* thống trị Đế Quốc của ta. Những cách thức của thị trường chỉ càng trở nên sắc bén và khuếch đại hơn bởi những yêu cầu của thời đại chúng ta. Tất cả chúng ta đều đã trở thành những kẻ buôn bán.”"
+    },
+    {
+      "id": "c032_p0097",
+      "en": "“Even you, Lord?” Luyseyal asked.",
+      "vi": "“Ngay cả ngài sao, thưa Chúa tể?” Luyseyal hỏi."
+    },
+    {
+      "id": "c032_p0098",
+      "en": "“You tempt my wrath,” he said. “You’re a specialist in that, aren’t you?”",
+      "vi": "“Các ngươi đang thách thức cơn thịnh nộ của ta đấy,” ngài nói. “Các ngươi là chuyên gia trong việc đó, phải không?”"
+    },
+    {
+      "id": "c032_p0099",
+      "en": "“Lord?” Luyseyal’s voice was calm, but overly controlled.",
+      "vi": "“Thưa Chúa tể?” Giọng của Luyseyal bình thản, nhưng có phần kiểm soát quá mức."
+    },
+    {
+      "id": "c032_p0100",
+      "en": "“Specialists are not to be trusted,” Leto said. “Specialists are masters of exclusion, experts in the narrow.”",
+      "vi": "“Không nên tin tưởng các chuyên gia,” Leto nói. “Các chuyên gia là bậc thầy của sự loại trừ, là những kẻ thông thái trong phạm vi hẹp hòi.”"
+    },
+    {
+      "id": "c032_p0101",
+      "en": "“We hope to be architects of a better future,” Anteac said.",
+      "vi": "“Chúng tôi hy vọng sẽ là những kiến trúc sư cho một tương lai tốt đẹp hơn,” Anteac nói."
+    },
+    {
+      "id": "c032_p0102",
+      "en": "“Better than what?” Leto asked.",
+      "vi": "“Tốt đẹp hơn cái gì?” Leto hỏi."
+    },
+    {
+      "id": "c032_p0103",
+      "en": "Luyseyal eased herself a fractional pace closer to Leto.",
+      "vi": "Luyseyal khẽ nhích người lại gần Leto thêm một chút."
+    },
+    {
+      "id": "c032_p0104",
+      "en": "“We hope to set our standards by your judgment, Lord,” Anteac said.",
+      "vi": "“Chúng tôi hy vọng sẽ đặt ra các tiêu chuẩn dựa trên sự phán xét của ngài, thưa Chúa tể,” Anteac nói."
+    },
+    {
+      "id": "c032_p0105",
+      "en": "“But you would be architects. Would you build higher walls? Never forget, Sisters, that I know you. You are efficient purveyors of blinders.”",
+      "vi": "“Nhưng các ngươi muốn làm kiến trúc sư ư. Các ngươi định xây những bức tường cao hơn sao? Đừng bao giờ quên, các Thánh Mẫu, rằng ta hiểu rõ các ngươi. Các ngươi là những kẻ cung cấp hiệu quả cho những chiếc bịt mắt.”"
+    },
+    {
+      "id": "c032_p0106",
+      "en": "“Life continues, Lord,” Anteac said.",
+      "vi": "“Sự sống vẫn tiếp diễn, thưa Chúa tể,” Anteac nói."
+    },
+    {
+      "id": "c032_p0107",
+      "en": "“Indeed! And so does the universe.”",
+      "vi": "“Quả vậy! Và vũ trụ cũng thế.”"
+    },
+    {
+      "id": "c032_p0108",
+      "en": "Luyseyal eased herself a bit closer, ignoring the fixity of Moneo’s attention.",
+      "vi": "Luyseyal tiến lại gần hơn một chút, phớt lờ ánh mắt chăm chú đầy cảnh giác của Moneo."
+    },
+    {
+      "id": "c032_p0109",
+      "en": "Leto smelled it then and almost laughed aloud.",
+      "vi": "Leto ngửi thấy mùi đó và suýt chút nữa bật cười thành tiếng."
+    },
+    {
+      "id": "c032_p0110",
+      "en": "*Spice-essence!*",
+      "vi": "*Tinh chất hương liệu!*"
+    },
+    {
+      "id": "c032_p0111",
+      "en": "They had brought some spice-essence. They knew the old stories about sandworms and spice-essence, of course. Luyseyal carried it. She thought of it as a specific poison for sandworms. That was obvious. Bene Gesserit records and the Oral History agreed on this. The essence shattered the worm, precipitating its dissolution and resulting (eventually) in sandtrout which would produce more sandworms—etcetera, etcetera, etcetera . . .",
+      "vi": "Chúng đã mang theo một ít tinh chất hương liệu. Tất nhiên, chúng biết những câu chuyện cổ về giun cát và tinh chất hương liệu. Luyseyal là người mang nó. Ả nghĩ đó là một loại độc dược đặc hiệu dành cho giun cát. Điều đó quá rõ ràng. Các ghi chép của Bene Gesserit và Lịch sử Truyền miệng đều đồng nhất về điểm này. Tinh chất sẽ làm tan rã giun cát, đẩy nhanh quá trình phân hủy và dẫn đến (cuối cùng) là sự hình thành của ấu trùng cát, thứ sẽ tạo ra nhiều giun cát hơn nữa—vân vân, vân vân, vân vân..."
+    },
+    {
+      "id": "c032_p0112",
+      "en": "“There is another change in me that you should know about,” Leto said. “I am not yet sandworm, not fully. Think of me as something closer to a colony creature with sensory alterations.”",
+      "vi": "“Có một thay đổi khác ở ta mà các ngươi nên biết,” Leto nói. “Ta vẫn chưa hoàn toàn là giun cát. Hãy nghĩ về ta như một sinh vật thuộc địa với những thay đổi về giác quan.”"
+    },
+    {
+      "id": "c032_p0113",
+      "en": "Luyseyal’s left hand moved almost imperceptibly toward a fold in her gown. Moneo saw it and looked to Leto for instructions, but Leto only returned the hooded glare of Luyseyal’s eyes.",
+      "vi": "Bàn tay trái của Luyseyal di chuyển gần như không thể nhận thấy về phía nếp gấp trên áo choàng. Moneo nhìn thấy điều đó và hướng ánh mắt về phía Leto để chờ chỉ thị, nhưng Leto chỉ đáp lại bằng cái nhìn trùm kín đầy đe dọa từ đôi mắt của Luyseyal."
+    },
+    {
+      "id": "c032_p0114",
+      "en": "“There have been fads in smells,” Leto said.",
+      "vi": "“Đã từng có những trào lưu về mùi hương,” Leto nói."
+    },
+    {
+      "id": "c032_p0115",
+      "en": "Luyseyal’s hand hesitated.",
+      "vi": "Bàn tay của Luyseyal khựng lại."
+    },
+    {
+      "id": "c032_p0116",
+      "en": "“Perfumes and essences,” he said. “I remember them all, even the cults of the non-smells are mine. People have used underarm sprays and crotch sprays to mask their natural odors. Did you know that? Of course you knew it!”",
+      "vi": "“Nước hoa và tinh chất,” ngài nói. “Ta nhớ tất cả, ngay cả những giáo phái bài trừ mùi hương cũng thuộc về ta. Người ta từng dùng bình xịt nách và xịt vùng kín để che giấu mùi cơ thể tự nhiên. Các ngươi có biết điều đó không? Tất nhiên là các ngươi biết rồi!”"
+    },
+    {
+      "id": "c032_p0117",
+      "en": "Anteac’s gaze moved toward Luyseyal.",
+      "vi": "Ánh mắt của Anteac chuyển sang phía Luyseyal."
+    },
+    {
+      "id": "c032_p0118",
+      "en": "Neither woman dared speak.",
+      "vi": "Không người phụ nữ nào dám lên tiếng."
+    },
+    {
+      "id": "c032_p0119",
+      "en": "“People knew instinctively that their pheromones betrayed them,” Leto said.",
+      "vi": "“Con người biết theo bản năng rằng pheromone của họ đã phản bội chính họ,” Leto nói."
+    },
+    {
+      "id": "c032_p0120",
+      "en": "The women stood immobile. They heard him. Of all his people, Reverend Mothers were best equipped to understand his hidden message.",
+      "vi": "Hai người phụ nữ đứng bất động. Họ đã nghe thấy ngài. Trong số tất cả những người của ngài, các Thánh Mẫu là những người được trang bị tốt nhất để thấu hiểu thông điệp ẩn giấu của ngài."
+    },
+    {
+      "id": "c032_p0121",
+      "en": "“You’d like to mine me for my riches of memory,” Leto said, his voice accusing.",
+      "vi": "“Các ngươi muốn khai thác ta như một mỏ khoáng sản ký ức,” Leto nói, giọng ngài đầy vẻ buộc tội."
+    },
+    {
+      "id": "c032_p0122",
+      "en": "“We are jealous, Lord,” Luyseyal confessed.",
+      "vi": "“Chúng thần chỉ là đang đố kỵ mà thôi, thưa Ngài,” Luyseyal thú nhận."
+    },
+    {
+      "id": "c032_p0123",
+      "en": "“You have misread the history of spice-essence,” Leto said. “Sandtrout sense it only as water.”",
+      "vi": "“Các ngươi đã hiểu sai lịch sử về tinh chất hương liệu rồi,” Leto nói. “Lũ ấu trùng cát chỉ cảm nhận được nó như nước mà thôi.”"
+    },
+    {
+      "id": "c032_p0124",
+      "en": "“It was a test, Lord,” Anteac said. “That is all.”",
+      "vi": "“Đó chỉ là một bài kiểm tra, thưa Ngài,” Anteac nói. “Chỉ có vậy thôi.”"
+    },
+    {
+      "id": "c032_p0125",
+      "en": "“You would test me?”",
+      "vi": "“Các ngươi muốn thử thách ta sao?”"
+    },
+    {
+      "id": "c032_p0126",
+      "en": "“Blame our curiosity, Lord,” Anteac said.",
+      "vi": "“Xin hãy trách sự tò mò của chúng thần, thưa Ngài,” Anteac đáp."
+    },
+    {
+      "id": "c032_p0127",
+      "en": "“I, too, am curious. Put your spice-essence on the ledge beside Moneo. I will keep it.”",
+      "vi": "“Ta cũng tò mò đây. Hãy đặt tinh chất hương liệu của các ngươi lên gờ đá bên cạnh Moneo. Ta sẽ giữ nó.”"
+    },
+    {
+      "id": "c032_p0128",
+      "en": "Slowly, demonstrating by the steadiness of her movements that she intended no attack, Luyseyal reached beneath her gown and removed a small vial which glistened with an inner blue radiance. She placed the vial gently on the ledge. Not by any sign did she indicate that she might try something desperate.",
+      "vi": "Chậm rãi, thể hiện qua sự điềm tĩnh trong từng cử động để chứng tỏ rằng bà không có ý định tấn công, Luyseyal đưa tay xuống dưới lớp áo choàng và lấy ra một lọ nhỏ đang tỏa ánh sáng xanh huyền bí từ bên trong. Bà nhẹ nhàng đặt lọ thuốc lên gờ đá. Không một dấu hiệu nào cho thấy bà có thể đang toan tính một hành động liều lĩnh."
+    },
+    {
+      "id": "c032_p0129",
+      "en": "“Truthsayer, indeed,” Leto said.",
+      "vi": "“Quả là một Người Phân Định Sự Thật,” Leto nói."
+    },
+    {
+      "id": "c032_p0130",
+      "en": "She favored him with a faint grimace which might have been a smile, then withdrew to Anteac’s side.",
+      "vi": "Bà đáp lại ngài bằng một cái nhăn mặt nhẹ, có lẽ là một nụ cười, rồi lùi lại phía sau Anteac."
+    },
+    {
+      "id": "c032_p0131",
+      "en": "“Where did you get the spice-essence?” Leto asked.",
+      "vi": "“Các ngươi lấy tinh chất hương liệu này ở đâu ra?” Leto hỏi."
+    },
+    {
+      "id": "c032_p0132",
+      "en": "“We bought it from smugglers,” Anteac said.",
+      "vi": "“Chúng thần mua lại từ những kẻ buôn lậu,” Anteac nói."
+    },
+    {
+      "id": "c032_p0133",
+      "en": "“There’ve been no smugglers for almost twenty-five hundred years.”",
+      "vi": "“Đã gần hai mươi lăm thế kỷ nay làm gì còn kẻ buôn lậu nào nữa.”"
+    },
+    {
+      "id": "c032_p0134",
+      "en": "“Waste not, want not,” Anteac said.",
+      "vi": "“Biết tiết kiệm thì sẽ không bao giờ thiếu thốn,” Anteac đáp."
+    },
+    {
+      "id": "c032_p0135",
+      "en": "“I see. And now you must reevaluate what you think of as your own patience, is that not so?”",
+      "vi": "“Ta hiểu rồi. Và giờ các ngươi phải đánh giá lại những gì mình coi là sự kiên nhẫn của bản thân, phải vậy không?”"
+    },
+    {
+      "id": "c032_p0136",
+      "en": "“We have been watching the evolution of your body, Lord,” Anteac said. “We thought . . .” She permitted herself a small shrug, the level of gesture warranted for use with a Sister and not given lightly.",
+      "vi": "“Chúng thần đã theo dõi sự tiến hóa trong cơ thể Ngài, thưa Ngài,” Anteac nói. “Chúng thần đã nghĩ rằng...” Bà cho phép mình nhún vai một cái nhẹ, một cử chỉ vốn chỉ dành cho các Chị em trong hội và không bao giờ được thực hiện một cách tùy tiện."
+    },
+    {
+      "id": "c032_p0137",
+      "en": "Leto pursed his lips in response. “I cannot shrug,” he said.",
+      "vi": "Leto mím môi đáp lại. “Ta không thể nhún vai,” ngài nói."
+    },
+    {
+      "id": "c032_p0138",
+      "en": "“Will you punish us?” Luyseyal asked.",
+      "vi": "“Ngài sẽ trừng phạt chúng thần chứ?” Luyseyal hỏi."
+    },
+    {
+      "id": "c032_p0139",
+      "en": "“For amusing me?”",
+      "vi": "“Vì đã làm ta thấy thú vị sao?”"
+    },
+    {
+      "id": "c032_p0140",
+      "en": "Luyseyal glanced at the vial on the ledge.",
+      "vi": "Luyseyal liếc nhìn chiếc lọ trên gờ đá."
+    },
+    {
+      "id": "c032_p0141",
+      "en": "“I swore to reward you,” Leto said. “I shall.”",
+      "vi": "“Ta đã thề sẽ ban thưởng cho các ngươi,” Leto nói. “Ta sẽ thực hiện điều đó.”"
+    },
+    {
+      "id": "c032_p0142",
+      "en": "“We would prefer to protect you in our community, Lord,” Anteac said.",
+      "vi": "“Chúng thần muốn được bảo vệ ngài trong cộng đồng của mình hơn, thưa Chúa tể,” Anteac nói."
+    },
+    {
+      "id": "c032_p0143",
+      "en": "“Do not seek too great a reward,” he said.",
+      "vi": "“Đừng tìm kiếm một phần thưởng quá lớn lao,” ngài nói."
+    },
+    {
+      "id": "c032_p0144",
+      "en": "Anteac nodded. “You deal with the Ixians, Lord. We have reason to believe they may venture against you.”",
+      "vi": "Anteac gật đầu. “Ngài đang giao thiệp với người Ix, thưa Chúa tể. Chúng thần có lý do để tin rằng họ có thể sẽ chống lại ngài.”"
+    },
+    {
+      "id": "c032_p0145",
+      "en": "“I fear them no more than I fear you.”",
+      "vi": "“Ta không sợ họ hơn bất cứ nỗi sợ nào ta dành cho các ngươi.”"
+    },
+    {
+      "id": "c032_p0146",
+      "en": "“Surely you’ve heard what the Ixians are doing,” Luyseyal said.",
+      "vi": "“Chắc chắn ngài đã nghe những gì người Ix đang thực hiện,” Luyseyal nói."
+    },
+    {
+      "id": "c032_p0147",
+      "en": "“Moneo brings me an occasional copy of a message between persons or groups in my Empire. I hear many stories.”",
+      "vi": "“Moneo thỉnh thoảng mang cho ta bản sao các thông điệp giữa những cá nhân hoặc nhóm người trong Đế Quốc của ta. Ta nghe được rất nhiều câu chuyện.”"
+    },
+    {
+      "id": "c032_p0148",
+      "en": "“We speak of a new Abomination, Lord!” Anteac said.",
+      "vi": "“Chúng thần đang nói về một sự Ghê tởm mới, thưa Chúa tể!” Anteac nói."
+    },
+    {
+      "id": "c032_p0149",
+      "en": "“You think the Ixians can produce an artificial intelligence?” he asked. “Conscious the way you are conscious?”",
+      "vi": "“Các ngươi nghĩ người Ix có thể tạo ra một trí tuệ nhân tạo sao?” ngài hỏi. “Có ý thức theo cách các ngươi có ý thức?”"
+    },
+    {
+      "id": "c032_p0150",
+      "en": "“We fear it, Lord,” Anteac said.",
+      "vi": "“Chúng thần lo sợ điều đó, thưa Chúa tể,” Anteac nói."
+    },
+    {
+      "id": "c032_p0151",
+      "en": "“You would have me believe that the Butlerian Jihad survives among the Sisterhood?”",
+      "vi": "“Các ngươi muốn ta tin rằng Cuộc Thánh chiến Butlerian vẫn còn tồn tại trong nội bộ Hội Chị em sao?”"
+    },
+    {
+      "id": "c032_p0152",
+      "en": "“We do not trust the unknown which can arise from imaginative technology,” Anteac said.",
+      "vi": "“Chúng thần không tin tưởng vào những điều chưa biết có thể nảy sinh từ công nghệ đầy tham vọng,” Anteac nói."
+    },
+    {
+      "id": "c032_p0153",
+      "en": "Luyseyal leaned toward him. “The Ixians boast that their machine will transcend Time in the way that you do it, Lord.”",
+      "vi": "Luyseyal nghiêng người về phía ngài. “Người Ix khoe khoang rằng cỗ máy của họ sẽ vượt qua Thời gian theo cách mà ngài đang làm, thưa Chúa tể.”"
+    },
+    {
+      "id": "c032_p0154",
+      "en": "“And the Guild says there’s Time-chaos around the Ixians,” Leto mocked. “Are we to fear all creation, then?”",
+      "vi": "“Và Hiệp hội Không gian nói rằng có sự hỗn loạn Thời gian xung quanh người Ix,” Leto chế nhạo. “Vậy ra chúng ta phải sợ hãi tất cả mọi tạo vật sao?”"
+    },
+    {
+      "id": "c032_p0155",
+      "en": "Anteac drew herself up stiffly.",
+      "vi": "Anteac đứng thẳng người một cách cứng nhắc."
+    },
+    {
+      "id": "c032_p0156",
+      "en": "“I speak truth with you two,” Leto said. “I recognize your abilities. Will you not recognize mine?”",
+      "vi": "“Ta nói sự thật với hai ngươi,” Leto nói. “Ta công nhận năng lực của các ngươi. Các ngươi sẽ không công nhận năng lực của ta sao?”"
+    },
+    {
+      "id": "c032_p0157",
+      "en": "Luyseyal gave him a curt nod. “Tleilax and Ix make alliance with the Guild and seek our full cooperation.”",
+      "vi": "Luyseyal gật đầu cụt lủn với ngài. “Tleilax và Ix đang liên minh với Hiệp hội Không gian và tìm kiếm sự hợp tác toàn diện từ chúng thần.”"
+    },
+    {
+      "id": "c032_p0158",
+      "en": "“And you fear Ix the most?”",
+      "vi": "“Và các ngươi sợ Ix nhất sao?”"
+    },
+    {
+      "id": "c032_p0159",
+      "en": "“We fear anything we do not control,” Anteac said.",
+      "vi": "“Chúng thần sợ bất cứ thứ gì mà chúng thần không kiểm soát được,” Anteac nói."
+    },
+    {
+      "id": "c032_p0160",
+      "en": "“And you do not control me.”",
+      "vi": "“Và các ngươi không kiểm soát được ta.”"
+    },
+    {
+      "id": "c032_p0161",
+      "en": "“Without you, people would need us!” Anteac said.",
+      "vi": "“Nếu không có ngài, nhân loại sẽ cần đến chúng thần!” Anteac nói."
+    },
+    {
+      "id": "c032_p0162",
+      "en": "“Truth at last!” Leto said. “You come to me as your Oracle and you ask me to put your fears to rest.”",
+      "vi": "“Cuối cùng thì cũng nói thật!” Leto nói. “Các ngươi đến gặp ta với tư cách là một Nhà tiên tri và cầu xin ta trút bỏ nỗi sợ hãi cho các ngươi.”"
+    },
+    {
+      "id": "c032_p0163",
+      "en": "Anteac’s voice was frigidly controlled. “Will Ix make a mechanical brain?”",
+      "vi": "Giọng của Anteac lạnh lùng và đầy kiểm soát. “Liệu Ix có chế tạo ra một bộ não cơ khí không?”"
+    },
+    {
+      "id": "c032_p0164",
+      "en": "“A brain? Of course not!”",
+      "vi": "“Một bộ não ư? Tất nhiên là không rồi!”"
+    },
+    {
+      "id": "c032_p0165",
+      "en": "Luyseyal appeared to relax, but Anteac remained unmoving. She was not satisfied with the Oracle.",
+      "vi": "Luyseyal có vẻ thư giãn hơn, nhưng Anteac vẫn bất động. Bà ta không hài lòng với câu trả lời của Nhà tiên tri."
+    },
+    {
+      "id": "c032_p0166",
+      "en": "*Why is it that foolishness repeats itself with such monotonous precision?* Leto wondered. His memories offered up countless scenes to match this one—caverns, priests and priestesses caught up in holy ecstasy, portentous voices delivering dangerous prophecies through the smoke of holy narcotics.",
+      "vi": "*Tại sao sự ngu ngốc cứ lặp lại với độ chính xác đơn điệu đến thế?* Leto tự hỏi. Những ký ức của ngài gợi lại vô số cảnh tượng tương tự—những hang động, những giáo sĩ và nữ tu chìm đắm trong sự cuồng tín thánh thiêng, những giọng nói đầy điềm báo truyền đi các lời tiên tri nguy hiểm qua làn khói của những loại ma túy thiêng liêng."
+    },
+    {
+      "id": "c032_p0167",
+      "en": "He glanced down at the iridescent vial on the ledge beside Moneo. What was the current value of that thing? Enormous. It was the *essence.* Concentrated wealth concentrated.",
+      "vi": "Ngài liếc nhìn chiếc lọ óng ánh trên gờ đá cạnh Moneo. Giá trị hiện tại của thứ đó là bao nhiêu? Thật khổng lồ. Đó chính là *tinh túy*. Sự giàu có được cô đặc lại."
+    },
+    {
+      "id": "c032_p0168",
+      "en": "“You have already paid the Oracle,” he said. “It amuses me to give you full value.”",
+      "vi": "“Các ngươi đã trả phí cho Nhà tiên tri rồi,” ngài nói. “Ta thấy thú vị khi trao cho các ngươi giá trị trọn vẹn.”"
+    },
+    {
+      "id": "c032_p0169",
+      "en": "How alert the women became!",
+      "vi": "Những người phụ nữ trở nên cảnh giác làm sao!"
+    },
+    {
+      "id": "c032_p0170",
+      "en": "“Hear me!” he said. “What you fear is not what you fear.”",
+      "vi": "“Hãy nghe ta!” ngài nói. “Thứ các ngươi sợ hãi không phải là thứ các ngươi nghĩ.”"
+    },
+    {
+      "id": "c032_p0171",
+      "en": "Leto liked the sound of that. Sufficiently portentous for any Oracle. Anteac and Luyseyal stared up at him, dutiful supplicants. Behind them, an acolyte cleared her throat.",
+      "vi": "Leto thích âm thanh đó. Đủ vẻ điềm báo cho bất kỳ Nhà tiên tri nào. Anteac và Luyseyal ngước nhìn ngài, những kẻ cầu khẩn đầy phục tùng. Phía sau họ, một nữ tu tập sự hắng giọng."
+    },
+    {
+      "id": "c032_p0172",
+      "en": "*That one will be identified and reprimanded later*, Leto thought.",
+      "vi": "*Kẻ đó sẽ bị nhận diện và khiển trách sau*, Leto nghĩ."
+    },
+    {
+      "id": "c032_p0173",
+      "en": "Anteac had now had sufficient time to ruminate on Leto’s words. She said: “An obscure truth is not the truth.”",
+      "vi": "Anteac giờ đã có đủ thời gian để nghiền ngẫm lời của Leto. Bà ta nói: “Một sự thật mơ hồ không phải là sự thật.”"
+    },
+    {
+      "id": "c032_p0174",
+      "en": "“But I have directed your attention correctly,” Leto said.",
+      "vi": "“Nhưng ta đã hướng sự chú ý của các ngươi đi đúng hướng rồi đấy,” Leto nói."
+    },
+    {
+      "id": "c032_p0175",
+      "en": "“Are you telling us not to fear the machine?” Luyseyal asked.",
+      "vi": "“Ngài đang bảo chúng thần đừng sợ cỗ máy sao?” Luyseyal hỏi."
+    },
+    {
+      "id": "c032_p0176",
+      "en": "“You have the power of reason,” he said. “Why come begging to me?”",
+      "vi": "“Các ngươi có sức mạnh của lý trí,” ngài nói. “Tại sao lại đến cầu xin ta?”"
+    },
+    {
+      "id": "c032_p0177",
+      "en": "“But we do not have *your* powers,” Anteac said.",
+      "vi": "“Nhưng chúng thần không có những sức mạnh *của ngài*,” Anteac nói."
+    },
+    {
+      "id": "c032_p0178",
+      "en": "“You complain then that you do not sense the gossamer waves of Time. You do not sense my continuum. And you fear a mere machine!”",
+      "vi": "“Vậy ra các ngươi phàn nàn rằng mình không cảm nhận được những làn sóng mỏng manh của Thời gian. Các ngươi không cảm nhận được dòng chảy liên tục của ta. Và các ngươi lại sợ hãi một cỗ máy tầm thường!”"
+    },
+    {
+      "id": "c032_p0179",
+      "en": "“Then you will not answer us,” Anteac said.",
+      "vi": "“Vậy là ngài sẽ không trả lời chúng thần,” Anteac nói."
+    },
+    {
+      "id": "c032_p0180",
+      "en": "“Do not make the mistake of thinking me ignorant about your Sisterhood’s ways,” he said. “You are alive. Your senses are exquisitely tuned. I do not stop this, nor should you.”",
+      "vi": "“Đừng phạm sai lầm khi nghĩ rằng ta không biết gì về những phương thức của Hội Bene Gesserit các ngươi,” ngài nói. “Các ngươi đang sống. Các giác quan của các ngươi được tinh chỉnh một cách tuyệt vời. Ta không ngăn cản điều đó, và các ngươi cũng không nên.”"
+    },
+    {
+      "id": "c032_p0181",
+      "en": "“But the Ixians play with automation!” Anteac protested.",
+      "vi": "“Nhưng người Ix đang đùa giỡn với sự tự động hóa!” Anteac phản đối."
+    },
+    {
+      "id": "c032_p0182",
+      "en": "“Discrete pieces, finite bits linked one to another,” he agreed. “Once set in motion, what is to stop it?”",
+      "vi": "“Những mảnh ghép rời rạc, những bit hữu hạn được liên kết với nhau,” ngài đồng tình. “Một khi đã khởi động, thì điều gì có thể ngăn cản nó?”"
+    },
+    {
+      "id": "c032_p0183",
+      "en": "Luyseyal discarded all pretense of Bene Gesserit self-control, a fine comment on her recognition of Leto’s powers. Her voice almost screeched: “Do you know what the Ixians boast? That their machine will predict *your* actions!”",
+      "vi": "Luyseyal từ bỏ mọi vẻ ngoài của sự tự chủ Bene Gesserit, một minh chứng rõ ràng cho việc bà ta nhận ra sức mạnh của Leto. Giọng bà ta gần như rít lên: “Ngài có biết người Ix đang huênh hoang điều gì không? Rằng cỗ máy của họ sẽ dự đoán được *mọi* hành động của ngài!”"
+    },
+    {
+      "id": "c032_p0184",
+      "en": "“Why should I fear that? The closer they come to me, the more they must be my allies. They cannot conquer me, but I can conquer them.”",
+      "vi": "“Tại sao ta phải sợ điều đó? Họ càng tiến gần đến ta, họ càng buộc phải trở thành đồng minh của ta. Họ không thể chinh phục ta, nhưng ta có thể chinh phục họ.”"
+    },
+    {
+      "id": "c032_p0185",
+      "en": "Anteac made to speak but stopped when Luyseyal touched her arm.",
+      "vi": "Anteac định nói gì đó nhưng dừng lại khi Luyseyal chạm vào cánh tay bà."
+    },
+    {
+      "id": "c032_p0186",
+      "en": "“Are you already allied with Ix?” Luyseyal asked. “We hear that you conferred overlong with their new Ambassador, this Hwi Noree.”",
+      "vi": "“Ngài đã liên minh với Ix rồi sao?” Luyseyal hỏi. “Chúng tôi nghe nói ngài đã hội đàm quá lâu với Đại sứ mới của họ, người phụ nữ tên Hwi Noree này.”"
+    },
+    {
+      "id": "c032_p0187",
+      "en": "“I have no allies,” he said. “Only servants, students and enemies.”",
+      "vi": "“Ta không có đồng minh,” ngài nói. “Chỉ có bề tôi, môn sinh và kẻ thù.”"
+    },
+    {
+      "id": "c032_p0188",
+      "en": "“And you do not fear the Ixians’ machine?” Anteac insisted.",
+      "vi": "“Và ngài không sợ cỗ máy của người Ix sao?” Anteac khăng khăng."
+    },
+    {
+      "id": "c032_p0189",
+      "en": "“Is automation synonymous with conscious intelligence?” he asked.",
+      "vi": "“Sự tự động hóa có đồng nghĩa với trí tuệ có ý thức không?” ngài hỏi."
+    },
+    {
+      "id": "c032_p0190",
+      "en": "Anteac’s eyes went wide and filmy as she withdrew into her memories. Leto found himself caught by fascination with what she must be encountering there within her own internal mob.",
+      "vi": "Đôi mắt Anteac mở to và mờ đục khi bà rút vào trong những ký ức của mình. Leto thấy bản thân bị cuốn hút bởi những gì bà đang phải đối mặt trong chính đám đông nội tâm của mình."
+    },
+    {
+      "id": "c032_p0191",
+      "en": "*We share some of those memories*, he thought.",
+      "vi": "*Chúng ta chia sẻ một vài trong số những ký ức đó*, ngài nghĩ."
+    },
+    {
+      "id": "c032_p0192",
+      "en": "Leto felt then the seductive attraction of community with Reverend Mothers. It would be so familiar, so supportive . . . and so deadly. Anteac was trying to lure him once more.",
+      "vi": "Leto cảm nhận được sức hấp dẫn đầy cám dỗ của việc cộng hưởng với các Thánh Mẫu. Nó sẽ rất quen thuộc, rất nâng đỡ... và cũng rất chết chóc. Anteac đang cố gắng dụ dỗ ngài một lần nữa."
+    },
+    {
+      "id": "c032_p0193",
+      "en": "She spoke: “The machine cannot anticipate every problem of importance to humans. It is the difference between serial bits and an unbroken continuum. We have the one; machines are confined to the other.”",
+      "vi": "Bà ta lên tiếng: “Cỗ máy không thể dự đoán mọi vấn đề quan trọng đối với con người. Đó là sự khác biệt giữa các bit nối tiếp và một dòng chảy liên tục không đứt đoạn. Chúng tôi có cái thứ nhất; máy móc chỉ bị giới hạn trong cái thứ hai.”"
+    },
+    {
+      "id": "c032_p0194",
+      "en": "“You still have the power of reason,” he said.",
+      "vi": "“Các ngươi vẫn còn sức mạnh của lý trí,” ngài nói."
+    },
+    {
+      "id": "c032_p0195",
+      "en": "“Share!” Luyseyal said. It was a command to Anteac and it revealed with sharp abruptness who really dominated this pair—the younger over the older.",
+      "vi": "“Chia sẻ đi!” Luyseyal nói. Đó là một mệnh lệnh dành cho Anteac và nó tiết lộ một cách đột ngột ai mới thực sự thống trị cặp đôi này—người trẻ hơn áp đảo người lớn tuổi hơn."
+    },
+    {
+      "id": "c032_p0196",
+      "en": "*Exquisite*, Leto thought.",
+      "vi": "*Thật tinh tế*, Leto nghĩ."
+    },
+    {
+      "id": "c032_p0197",
+      "en": "“Intelligence adapts,” Anteac said.",
+      "vi": "“Trí tuệ biết thích nghi,” Anteac nói."
+    },
+    {
+      "id": "c032_p0198",
+      "en": "*Parsimonious with her words, too*, Leto thought, hiding his amusement.",
+      "vi": "*Cũng tiết kiệm lời lẽ nữa*, Leto nghĩ, giấu đi vẻ thích thú."
+    },
+    {
+      "id": "c032_p0199",
+      "en": "“Intelligence creates,” Leto said. “That means you must deal with responses never before imagined. You must confront the *new.*”",
+      "vi": "“Trí tuệ biết sáng tạo,” Leto nói. “Điều đó có nghĩa là các ngươi phải đối phó với những phản ứng chưa từng được hình dung trước đây. Các ngươi phải đối mặt với cái *mới*.”"
+    },
+    {
+      "id": "c032_p0200",
+      "en": "“Such as the possibility of the Ixian Machine,” Anteac said. It was not a question.",
+      "vi": "“Chẳng hạn như khả năng về Cỗ máy Ixian,” Anteac nói. Đó không phải là một câu hỏi."
+    },
+    {
+      "id": "c032_p0201",
+      "en": "“Isn’t it interesting,” Leto asked, “that being a superb Reverend Mother is not enough?”",
+      "vi": "“Chẳng phải rất thú vị sao,” Leto hỏi, “khi việc trở thành một Thánh Mẫu (Reverend Mother) xuất chúng vẫn là chưa đủ?”"
+    },
+    {
+      "id": "c032_p0202",
+      "en": "His acute senses detected the sudden fearful tightening in both of the women. Truthsayers, indeed!",
+      "vi": "Các giác quan nhạy bén của ngài phát hiện sự căng thẳng đầy sợ hãi đột ngột ở cả hai người phụ nữ. Đúng là những Người Phân Định Sự Thật (Truthsayer)!"
+    },
+    {
+      "id": "c032_p0203",
+      "en": "“You are right to fear me,” he said. Raising his voice, he demanded: “How do you know you’re even alive?”",
+      "vi": "“Các ngươi sợ ta là đúng,” ngài nói. Rồi cất cao giọng, ngài chất vấn: “Làm sao các ngươi biết được mình thực sự đang sống?”"
+    },
+    {
+      "id": "c032_p0204",
+      "en": "As Moneo had done so many times, they heard in his voice the deadly consequences of failure to answer him correctly. It fascinated Leto that both women glanced at Moneo before either responded.",
+      "vi": "Như Moneo đã làm biết bao lần, họ nghe thấy trong giọng nói của ngài những hậu quả chết người nếu không trả lời thỏa đáng. Leto thấy thú vị khi cả hai người phụ nữ đều liếc nhìn Moneo trước khi bất kỳ ai trong số họ lên tiếng."
+    },
+    {
+      "id": "c032_p0205",
+      "en": "“I am the mirror of myself,” Luyseyal said, a pat Bene Gesserit answer which Leto found offensive.",
+      "vi": "“Tôi là tấm gương phản chiếu chính mình,” Luyseyal nói, một câu trả lời rập khuôn của Bene Gesserit mà Leto cảm thấy khó chịu."
+    },
+    {
+      "id": "c032_p0206",
+      "en": "“I don’t need pre-set tools to deal with my human problems,” Anteac said. “Your question is sophomoric!”",
+      "vi": "“Tôi không cần những công cụ được thiết lập sẵn để giải quyết các vấn đề nhân sinh của mình,” Anteac nói. “Câu hỏi của ngài thật nông cạn!”"
+    },
+    {
+      "id": "c032_p0207",
+      "en": "“Hah, hah!” Leto laughed. “How would you like to quit the Bene Gesserit and join me?”",
+      "vi": "“Hah, hah!” Leto cười lớn. “Các ngươi có muốn rời bỏ Bene Gesserit để theo ta không?”"
+    },
+    {
+      "id": "c032_p0208",
+      "en": "He could see her consider and then reject the invitation, but she did not hide her amusement.",
+      "vi": "Ngài có thể thấy bà ta cân nhắc rồi từ chối lời mời, nhưng bà ta không giấu đi vẻ thích thú của mình."
+    },
+    {
+      "id": "c032_p0209",
+      "en": "Leto looked at the puzzled Luyseyal. “If it falls outside your yardsticks, then you are engaged with intelligence, not with automation,” he said. And he thought: *That Luyseyal will never again dominate old Anteac.*",
+      "vi": "Leto nhìn Luyseyal đang bối rối. “Nếu điều đó nằm ngoài thước đo của các ngươi, thì nghĩa là các ngươi đang đối diện với trí tuệ, chứ không phải với sự tự động hóa,” ngài nói. Và ngài nghĩ: *Luyseyal đó sẽ không bao giờ có thể lấn lướt Anteac già dặn kia được nữa.*"
+    },
+    {
+      "id": "c032_p0210",
+      "en": "Luyseyal was angry now and not bothering to conceal it. She said: “The Ixians are rumored to have provided you with machines that simulate human thinking. If you have such a low opinion of them, why . . .”",
+      "vi": "Luyseyal giờ đã tức giận và không buồn che giấu điều đó. Bà ta nói: “Người ta đồn rằng người Ixian đã cung cấp cho ngài những cỗ máy mô phỏng tư duy con người. Nếu ngài có cái nhìn thấp kém về chúng như vậy, tại sao...”"
+    },
+    {
+      "id": "c032_p0211",
+      "en": "“She should not be let out of the Chapter House without a guardian,” Leto said, addressing Anteac. “Is she afraid to address her own memories?”",
+      "vi": "“Không nên để ả ra khỏi Chapter House mà không có người giám hộ,” Leto nói, hướng về phía Anteac. “Phải chăng ả sợ phải đối diện với ký ức của chính mình?”"
+    },
+    {
+      "id": "c032_p0212",
+      "en": "Luyseyal paled, but remained silent.",
+      "vi": "Luyseyal tái mặt, nhưng vẫn im lặng."
+    },
+    {
+      "id": "c032_p0213",
+      "en": "Leto studied her coldly. “Our ancestors’ long unconscious relationship with machines has taught us something, don’t you think?”",
+      "vi": "Leto lạnh lùng quan sát bà ta. “Mối quan hệ vô thức lâu dài của tổ tiên chúng ta với máy móc đã dạy cho chúng ta một bài học, các ngươi không nghĩ vậy sao?”"
+    },
+    {
+      "id": "c032_p0214",
+      "en": "Luyseyal merely glared at him, not ready yet to risk death through open defiance of the God Emperor.",
+      "vi": "Luyseyal chỉ trừng mắt nhìn ngài, chưa sẵn sàng mạo hiểm mạng sống bằng cách công khai chống đối Hoàng đế."
+    },
+    {
+      "id": "c032_p0215",
+      "en": "“Would you say we at least know the attraction of machines?” Leto asked.",
+      "vi": "“Các ngươi có cho rằng ít nhất chúng ta cũng biết được sức hút của máy móc không?” Leto hỏi."
+    },
+    {
+      "id": "c032_p0216",
+      "en": "Luyseyal nodded.",
+      "vi": "Luyseyal gật đầu."
+    },
+    {
+      "id": "c032_p0217",
+      "en": "“A well-maintained machine can be more reliable than a human servant,” Leto said. “We can trust machines not to indulge in emotional distractions.”",
+      "vi": "“Một cỗ máy được bảo trì tốt có thể đáng tin cậy hơn một tôi tớ con người,” Leto nói. “Chúng ta có thể tin tưởng rằng máy móc sẽ không bị xao nhãng bởi những cảm xúc cá nhân.”"
+    },
+    {
+      "id": "c032_p0218",
+      "en": "Luyseyal found her voice. “Does this mean you intend to remove the Butlerian prohibition against abominable machines?”",
+      "vi": "Luyseyal tìm lại được giọng nói của mình. “Điều này có nghĩa là ngài định gỡ bỏ lệnh cấm của Cuộc Thánh chiến Butlerian đối với những cỗ máy gớm ghiếc sao?”"
+    },
+    {
+      "id": "c032_p0219",
+      "en": "“I swear to you,” Leto said, speaking in his icy voice of disdain, “that if you display further such stupidity, I will have you publicly executed. I am *not* your Oracle!”",
+      "vi": "“Ta thề với các ngươi,” Leto nói, bằng giọng điệu khinh khỉnh lạnh lẽo, “rằng nếu các ngươi còn tỏ ra ngu ngốc như vậy, ta sẽ xử tử các ngươi công khai. Ta *không phải* là Nhà Tiên tri của các ngươi!”"
+    },
+    {
+      "id": "c032_p0220",
+      "en": "Luyseyal opened her mouth and closed it without speaking.",
+      "vi": "Luyseyal há miệng rồi lại ngậm lại mà không thốt nên lời."
+    },
+    {
+      "id": "c032_p0221",
+      "en": "Anteac touched her companion’s arm, sending a quick tremor through Luyseyal’s body. Anteac spoke softly in an exquisite demonstration of Voice: “Our God Emperor will never openly defy the proscriptions of the Butlerian Jihad.”",
+      "vi": "Anteac chạm vào cánh tay người đồng hành, khiến cơ thể Luyseyal khẽ run lên. Anteac nói khẽ, một màn trình diễn Giọng Nói tinh tế: “Hoàng đế của chúng ta sẽ không bao giờ công khai đi ngược lại những lệnh cấm của Cuộc Thánh chiến Butlerian.”"
+    },
+    {
+      "id": "c032_p0222",
+      "en": "Leto smiled at her, a gentle commendation. It was such a pleasure to see a professional performing at her best.",
+      "vi": "Leto mỉm cười với bà ta, một lời tán thưởng nhẹ nhàng. Thật là một niềm vui khi được chứng kiến một chuyên gia thể hiện năng lực ở mức cao nhất."
+    },
+    {
+      "id": "c032_p0223",
+      "en": "“That should be obvious to any conscious intelligence,” he said. “There are limits of my own choosing, places where I will not interfere.”",
+      "vi": "“Điều đó lẽ ra phải hiển nhiên với bất kỳ trí tuệ tỉnh táo nào,” ngài nói. “Có những giới hạn do chính ta lựa chọn, những nơi mà ta sẽ không can thiệp.”"
+    },
+    {
+      "id": "c032_p0224",
+      "en": "He could see both women absorbing the multi-pronged thrust of his words, weighing the possible meanings and intents. Was the God Emperor distracting them, focusing their attention on the Ixians while he maneuvered elsewhere? Was he telling the Bene Gesserit that the time had come to choose sides against the Ixians? Was it possible his words had no more than their surface motivations? Whatever his reasons, they could not be ignored. He was undoubtedly the most devious creature the universe had ever spawned.",
+      "vi": "Ngài có thể thấy cả hai người phụ nữ đang tiếp nhận tầng tầng lớp lớp ý nghĩa trong lời nói của mình, cân nhắc những ẩn ý và mục đích có thể xảy ra. Liệu Hoàng đế có đang đánh lạc hướng họ, tập trung sự chú ý của họ vào người Ix trong khi ngài đang điều động ở nơi khác? Liệu ngài có đang nói với Bene Gesserit rằng đã đến lúc phải chọn phe đối đầu với người Ix? Liệu có khả năng lời nói của ngài không có gì hơn ngoài những động cơ bề nổi? Dù lý do là gì, họ cũng không thể phớt lờ chúng. Ngài chắc chắn là sinh vật xảo quyệt nhất mà vũ trụ từng sản sinh."
+    },
+    {
+      "id": "c032_p0225",
+      "en": "Leto scowled at Luyseyal, knowing he could only add to their confusion. “I point out to you, Marcus Claire Luyseyal, a lesson from past over-machined societies which you appear *not* to have learned. The devices themselves condition the users to employ each other the way they employ machines.”",
+      "vi": "Leto nhìn Luyseyal đầy nghiêm nghị, biết rằng ngài chỉ có thể làm tăng thêm sự bối rối của họ. “Ta chỉ ra cho ngươi thấy, Marcus Claire Luyseyal, một bài học từ những xã hội quá phụ thuộc vào máy móc trong quá khứ mà dường như ngươi *chưa* học được. Bản thân những thiết bị đó đã định hình người sử dụng chúng đối xử với nhau theo cách họ sử dụng máy móc.”"
+    },
+    {
+      "id": "c032_p0226",
+      "en": "He turned his attention to Moneo. “Moneo?”",
+      "vi": "Ngài chuyển sự chú ý sang Moneo. “Moneo?”"
+    },
+    {
+      "id": "c032_p0227",
+      "en": "“I see him, Lord.”",
+      "vi": "“Thần thấy ngài ấy rồi, thưa Chúa thượng.”"
+    },
+    {
+      "id": "c032_p0228",
+      "en": "Moneo craned his neck to peer over the Bene Gesserit entourage. Duncan Idaho had entered the far portal, and strode across the open floor of the chamber toward Leto. Moneo did not relax his wariness, his distrust of the Bene Gesserit, but he recognized the nature of Leto’s lecture. *He is testing, always testing.*",
+      "vi": "Moneo rướn cổ nhìn qua đoàn tùy tùng của Bene Gesserit. Duncan Idaho đã bước vào từ cổng phía xa và sải bước qua sàn phòng trống về phía Leto. Moneo không hề lơi lỏng sự cảnh giác, sự ngờ vực của ông đối với Bene Gesserit, nhưng ông nhận ra bản chất trong bài giảng của Leto. *Ngài ấy đang thử thách, luôn luôn thử thách.*"
+    },
+    {
+      "id": "c032_p0229",
+      "en": "Anteac cleared her throat. “Lord, what of our reward?”",
+      "vi": "Anteac hắng giọng. “Thưa Chúa thượng, còn phần thưởng của chúng tôi thì sao?”"
+    },
+    {
+      "id": "c032_p0230",
+      "en": "“You are brave,” Leto said. “No doubt that’s why you were chosen for this Embassy. Very well, for the next decade I will continue your spice allotment at its present level. As for the rest, I will ignore what you really intended with the spice-essence. Am I not generous?”",
+      "vi": "“Các ngươi rất dũng cảm,” Leto nói. “Không nghi ngờ gì nữa, đó là lý do tại sao các ngươi được chọn cho phái đoàn này. Được thôi, trong thập kỷ tới ta sẽ tiếp tục duy trì mức phân bổ hương liệu hiện tại cho các ngươi. Còn về phần còn lại, ta sẽ phớt lờ những gì các ngươi thực sự dự định với tinh chất hương liệu. Chẳng phải ta rất hào phóng sao?”"
+    },
+    {
+      "id": "c032_p0231",
+      "en": "“Most generous, Lord,” Anteac said, and there was not the slightest hint of bitterness in her voice.",
+      "vi": "“Vô cùng hào phóng, thưa Chúa thượng,” Anteac đáp, và không có lấy một chút cay đắng nào trong giọng nói của bà ta."
+    },
+    {
+      "id": "c032_p0232",
+      "en": "Duncan Idaho brushed past the women then and stopped beside Moneo to peer up at Leto. “M’Lord, there’s . . .” He broke off and glanced at the two Reverend Mothers.",
+      "vi": "Duncan Idaho lướt qua hai người phụ nữ rồi dừng lại bên cạnh Moneo để nhìn lên Leto. “Thưa Chúa thượng, có...” Anh ngập ngừng và liếc nhìn hai vị Thánh Mẫu."
+    },
+    {
+      "id": "c032_p0233",
+      "en": "“Speak openly,” Leto commanded.",
+      "vi": "“Cứ nói tự nhiên,” Leto ra lệnh."
+    },
+    {
+      "id": "c032_p0234",
+      "en": "“Yes, m’Lord.” There was reluctance in him, but he obeyed. “We were attacked at the southeast edge of the City, a distraction I believe because there now are reports of more violence in the City and in the Forbidden Forest—many scattered raiding parties.”",
+      "vi": "“Vâng, thưa Chúa thượng.” Có sự miễn cưỡng trong anh, nhưng anh vẫn tuân lệnh. “Chúng tôi đã bị tấn công ở rìa phía đông nam của Thành phố, một sự đánh lạc hướng mà tôi tin là vậy vì hiện có báo cáo về nhiều vụ bạo lực hơn trong Thành phố và trong Khu rừng Cấm—nhiều nhóm đột kích rải rác.”"
+    },
+    {
+      "id": "c032_p0235",
+      "en": "“They are hunting my wolves,” Leto said. “In the forest and in the City, they are hunting my wolves.”",
+      "vi": "“Chúng đang săn đuổi những con sói của ta,” Leto nói. “Trong rừng và trong Thành phố, chúng đang săn đuổi những con sói của ta.”"
+    },
+    {
+      "id": "c032_p0236",
+      "en": "Idaho’s brows contracted into a puzzled frown. “Wolves in the City, m’Lord?”",
+      "vi": "Lông mày của Idaho nhíu lại đầy khó hiểu. “Sói trong Thành phố sao, thưa Chúa thượng?”"
+    },
+    {
+      "id": "c032_p0237",
+      "en": "“Predators,” Leto said. “Wolves—to me there is no essential difference.”",
+      "vi": "“Những kẻ săn mồi,” Leto nói. “Sói—đối với ta thì không có sự khác biệt bản chất nào cả.”"
+    },
+    {
+      "id": "c032_p0238",
+      "en": "Moneo gasped.",
+      "vi": "Moneo thở hắt ra."
+    },
+    {
+      "id": "c032_p0239",
+      "en": "Leto smiled at him, thinking how beautiful it was to observe a moment of realization—a veil pulled away from the eyes, the mind opened.",
+      "vi": "Leto mỉm cười với ông, nghĩ rằng thật đẹp đẽ biết bao khi quan sát một khoảnh khắc giác ngộ—một bức màn được vén khỏi đôi mắt, tâm trí được khai mở."
+    },
+    {
+      "id": "c032_p0240",
+      "en": "“I have brought a large force of guards to protect this place,” Idaho said. “They are posted through the . . .”",
+      "vi": "“Tôi đã mang đến một lực lượng bảo vệ lớn để bảo vệ nơi này,” Idaho nói. “Họ đã được bố trí khắp...”"
+    },
+    {
+      "id": "c032_p0241",
+      "en": "“I knew you would,” Leto said. “Now pay close attention while I tell you where to send the rest of your forces.”",
+      "vi": "“Ta biết ngươi sẽ làm vậy,” Leto nói. “Giờ hãy chú ý lắng nghe khi ta bảo ngươi nơi cần gửi phần lực lượng còn lại của mình đến.”"
+    },
+    {
+      "id": "c032_p0242",
+      "en": "As the Reverend Mothers watched in awe, Leto laid out for Idaho the exact points for ambushes, detailing the size of each force and even some of the specific personnel, the timing, the necessary weapons, the precise deployments at each place. Idaho’s capacious memory catalogued each instruction. He was too caught up in the recital to question it until Leto fell silent, but a look of puzzled fear came over Idaho then.",
+      "vi": "Trong khi các Thánh Mẫu (Reverend Mother) dõi theo đầy kinh ngạc, Leto vạch ra cho Idaho những vị trí chính xác để phục kích, chi tiết hóa quy mô của từng lực lượng, thậm chí cả một số nhân sự cụ thể, thời điểm, vũ khí cần thiết và cách triển khai chính xác tại mỗi địa điểm. Trí nhớ bao quát của Idaho đã ghi lại từng chỉ dẫn. Anh quá mải mê với những lời tường thuật đó đến mức không kịp đặt câu hỏi cho đến khi Leto im lặng, nhưng khi ấy, một vẻ sợ hãi đầy bối rối đã hiện lên trên gương mặt Idaho."
+    },
+    {
+      "id": "c032_p0243",
+      "en": "For Leto, it was as though he peered directly into Idaho’s most essential awareness to read the thoughts there. *I was a trusted soldier of the original Lord Leto*, Idaho was thinking. *That Leto, the grandfather of this one, saved me and took me into his household like a son. But even though that Leto still has some kind of existence in this one . . .* *this is not him.*",
+      "vi": "Đối với Leto, dường như ông đang nhìn thấu vào nhận thức cốt lõi nhất của Idaho để đọc lấy những suy nghĩ bên trong. *Ta từng là một người lính đáng tin cậy của Công tước Leto nguyên bản*, Idaho đang nghĩ. *Vị Leto đó, ông nội của người này, đã cứu ta và đưa ta vào gia tộc như một đứa con trai. Nhưng dù cho vị Leto đó vẫn tồn tại theo một cách nào đó trong người này... thì đây không phải là ông ấy.*"
+    },
+    {
+      "id": "c032_p0244",
+      "en": "“M’Lord, why do you need *me*?” Idaho asked.",
+      "vi": "“Thưa Ngài, tại sao Ngài lại cần *tôi*?” Idaho hỏi."
+    },
+    {
+      "id": "c032_p0245",
+      "en": "“For your strength and loyalty.”",
+      "vi": "“Vì sức mạnh và lòng trung thành của ngươi.”"
+    },
+    {
+      "id": "c032_p0246",
+      "en": "Idaho shook his head. “But . . .”",
+      "vi": "Idaho lắc đầu. “Nhưng...”"
+    },
+    {
+      "id": "c032_p0247",
+      "en": "“You obey,” Leto said, and he noted the way these words were being absorbed by the Reverend Mothers. *Truth, only truth, for they are Truthsayers.*",
+      "vi": "“Ngươi phải tuân lệnh,” Leto nói, và ông để ý cách những lời này được các Thánh Mẫu (Reverend Mother) tiếp nhận. *Sự thật, chỉ có sự thật, vì họ là những Người Phân Định Sự Thật (Truthsayer).*"
+    },
+    {
+      "id": "c032_p0248",
+      "en": "“Because I owe a debt to the Atreides,” Idaho said.",
+      "vi": "“Bởi vì tôi mang nợ gia tộc Atreides,” Idaho nói."
+    },
+    {
+      "id": "c032_p0249",
+      "en": "“That is where we place our trust,” Leto said. “And Duncan?”",
+      "vi": "“Đó là nơi chúng ta đặt niềm tin,” Leto nói. “Còn Duncan thì sao?”"
+    },
+    {
+      "id": "c032_p0250",
+      "en": "“M’Lord?” Idaho’s voice said he had found ground where he could stand.",
+      "vi": "“Thưa Ngài?” Giọng của Idaho cho thấy anh đã tìm lại được chỗ đứng vững chãi cho mình."
+    },
+    {
+      "id": "c032_p0251",
+      "en": "“Leave at least one survivor at each place,” Leto said. “Otherwise, our efforts are wasted.”",
+      "vi": "“Hãy để lại ít nhất một người sống sót ở mỗi địa điểm,” Leto nói. “Nếu không, những nỗ lực của chúng ta sẽ trở nên vô ích.”"
+    },
+    {
+      "id": "c032_p0252",
+      "en": "Idaho nodded once, curtly, and left, striding back across the hall the way he had come. And Leto thought it would take an extremely sensitive eye indeed to see that it was a different Idaho leaving, far different from the one who had entered.",
+      "vi": "Idaho gật đầu một cái, dứt khoát, rồi rời đi, sải bước dọc theo đại sảnh quay trở lại lối cũ. Và Leto nghĩ rằng phải cần một đôi mắt cực kỳ tinh tường mới có thể nhận ra rằng một Idaho khác biệt đang rời đi, khác xa so với người đã bước vào."
+    },
+    {
+      "id": "c032_p0253",
+      "en": "Anteac said: “This comes of flogging that Ambassador.”",
+      "vi": "Anteac nói: “Đây là kết quả của việc đánh đập vị Đại sứ đó.”"
+    },
+    {
+      "id": "c032_p0254",
+      "en": "“Exactly,” Leto agreed. “Recount this carefully to your Superior, the admirable Reverend Mother Syaksa. Tell her for me that I prefer the company of predators above that of the prey.” He glanced at Moneo, who drew himself to attention. “Moneo, the wolves are gone from my forest. They must be replaced by human wolves. See to it.”",
+      "vi": "“Chính xác,” Leto đồng tình. “Hãy thuật lại điều này thật cẩn thận với cấp trên của các người, Thánh Mẫu (Reverend Mother) Syaksa đáng kính. Hãy nói với bà ấy rằng ta thích bầu bạn với những kẻ săn mồi hơn là con mồi.” Ông liếc nhìn Moneo, người đang đứng nghiêm chỉnh. “Moneo, những con sói đã rời khỏi khu rừng của ta. Chúng phải được thay thế bằng những con sói nhân loại. Hãy lo liệu việc đó.”"
+    }
+  ]
+}

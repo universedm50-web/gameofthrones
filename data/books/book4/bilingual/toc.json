@@ -1,0 +1,111 @@
+{
+  "book_title": "A Feast for Crows",
+  "translated_chapters": 13,
+  "translated_paragraphs": 865,
+  "chapters": [
+    {
+      "chapter_id": "chapter_001",
+      "source_file": "Text/Mart_9780553900323_epub_cvi_r1.htm",
+      "title_en": "COVER",
+      "title_vi": "BÌA",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_002",
+      "source_file": "Text/Mart_9780553900323_epub_tp_r1.htm",
+      "title_en": "TITLE PAGE",
+      "title_vi": "TRANG TỰA",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_003",
+      "source_file": "Text/Mart_9780553900323_epub_cop_r1.htm",
+      "title_en": "COPYRIGHT",
+      "title_vi": "Bản quyền",
+      "section_type": "front_matter",
+      "paragraph_count": 22
+    },
+    {
+      "chapter_id": "chapter_004",
+      "source_file": "Text/Mart_9780553900323_epub_qts_r1.htm",
+      "title_en": "PRAISE FOR GEORGE R. R. MARTIN",
+      "title_vi": "Lời khen ngợi dành cho George R. R. Martin",
+      "section_type": "front_matter",
+      "paragraph_count": 7
+    },
+    {
+      "chapter_id": "chapter_005",
+      "source_file": "Text/Mart_9780553900323_epub_toc_r1.htm",
+      "title_en": "CONTENTS",
+      "title_vi": "MỤC LỤC",
+      "section_type": "front_matter",
+      "paragraph_count": 31
+    },
+    {
+      "chapter_id": "chapter_006",
+      "source_file": "Text/Mart_9780553900323_epub_ded_r1.htm",
+      "title_en": "DEDICATION",
+      "title_vi": "Lời đề tặng",
+      "section_type": "front_matter",
+      "paragraph_count": 1
+    },
+    {
+      "chapter_id": "chapter_007",
+      "source_file": "Text/Mart_9780553900323_epub_fm_r1.htm",
+      "title_en": "MAP",
+      "title_vi": "Bản đồ",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_008",
+      "source_file": "Text/Mart_9780553900323_epub_prl_r1.htm",
+      "title_en": "PROLOGUE",
+      "title_vi": "Mở đầu",
+      "section_type": "chapter",
+      "paragraph_count": 149
+    },
+    {
+      "chapter_id": "chapter_009",
+      "source_file": "Text/Mart_9780553900323_epub_c01_r1.htm",
+      "title_en": "THE PROPHET",
+      "title_vi": "Nhà Tiên Tri",
+      "section_type": "chapter",
+      "paragraph_count": 106
+    },
+    {
+      "chapter_id": "chapter_010",
+      "source_file": "Text/Mart_9780553900323_epub_c02_r1.htm",
+      "title_en": "THE CAPTAIN OF GUARDS",
+      "title_vi": "Đội trưởng Đội Cận vệ",
+      "section_type": "chapter",
+      "paragraph_count": 173
+    },
+    {
+      "chapter_id": "chapter_011",
+      "source_file": "Text/Mart_9780553900323_epub_c03_r1.htm",
+      "title_en": "CERSEI",
+      "title_vi": "Cersei",
+      "section_type": "chapter",
+      "paragraph_count": 83
+    },
+    {
+      "chapter_id": "chapter_012",
+      "source_file": "Text/Mart_9780553900323_epub_c04_r1.htm",
+      "title_en": "BRIENNE",
+      "title_vi": "Brienne",
+      "section_type": "chapter",
+      "paragraph_count": 142
+    },
+    {
+      "chapter_id": "chapter_013",
+      "source_file": "Text/Mart_9780553900323_epub_c05_r1.htm",
+      "title_en": "SAMWELL",
+      "title_vi": "Samwell",
+      "section_type": "chapter",
+      "paragraph_count": 151
+    }
+  ]
+}

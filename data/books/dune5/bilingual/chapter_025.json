@@ -1,0 +1,749 @@
+{
+  "chapter_id": "chapter_025",
+  "source_file": "xhtml/24_Chapter_18.xhtml",
+  "title_en": "Chapter 18",
+  "title_vi": "Chương 18",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c025_p0001",
+      "en": "Nothing surpasses the complexity of the human mind.",
+      "vi": "Không có gì vượt qua được sự phức tạp của tâm trí con người."
+    },
+    {
+      "id": "c025_p0002",
+      "en": "—LETO II: DAR-ES-BALAT RECORDS",
+      "vi": "—LETO II: GHI CHÉP DAR-ES-BALAT"
+    },
+    {
+      "id": "c025_p0003",
+      "en": "The Gammu night, often quickly foreboding in this latitude, was almost two hours away. Gathering clouds shadowed the Keep. At Lucilla’s command, Duncan had returned to the courtyard for an intense session of self-directed practice.",
+      "vi": "Đêm trên hành tinh Gammu, thường nhanh chóng kéo đến với vẻ điềm báo ở vĩ độ này, hãy còn cách đó gần hai tiếng đồng hồ. Những đám mây tụ lại bao trùm pháo đài trong bóng râm. Theo lệnh của Lucilla, Duncan đã quay lại sân trong để có một buổi tập luyện chuyên sâu tự định hướng."
+    },
+    {
+      "id": "c025_p0004",
+      "en": "Lucilla observed from the parapet where she had first watched him.",
+      "vi": "Lucilla quan sát từ bờ tường thành, nơi cô từng lần đầu tiên nhìn thấy cậu."
+    },
+    {
+      "id": "c025_p0005",
+      "en": "Duncan moved in the tumbling twists of the Bene Gesserit eightfold combat, hurling his body across the grass, rolling, flipping himself from side to side, darting up and then down.",
+      "vi": "Duncan di chuyển trong những cú xoay lộn vòng của thế chiến đấu bát phân thuộc phái Bene Gesserit, phóng thân mình băng qua bãi cỏ, lăn lộn, tung người từ bên này sang bên kia, lao vút lên rồi lại sà xuống."
+    },
+    {
+      "id": "c025_p0006",
+      "en": "It was a fine display of random dodging, Lucilla thought. She could see no predictable pattern in his movements and the speed was dazzling. He was almost sixteen SY and already coming onto the platform potential of his prana-bindu endowment.",
+      "vi": "Đó là một màn trình diễn né tránh ngẫu nhiên tuyệt vời, Lucilla nghĩ. Cô không thể nhận thấy bất kỳ mô hình dự đoán nào trong các chuyển động của cậu và tốc độ thì thật chói lọi. Cậu đã gần mười sáu tuổi tiêu chuẩn và bắt đầu vươn tới tiềm năng nền tảng của năng lực prana-bindu."
+    },
+    {
+      "id": "c025_p0007",
+      "en": "The carefully controlled movements of his training exercises revealed so much! He had responded quickly when she first ordered these evening sessions. The initial step of her instructions from Taraza had been accomplished. The ghola loved her. No doubt of it. She was mother-fixed to him. And it had been accomplished without seriously weakening him, although Teg’s anxieties had been aroused.",
+      "vi": "Những chuyển động được kiểm soát cẩn thận trong các bài tập rèn luyện đã bộc lộ quá nhiều điều! Cậu đã đáp ứng rất nhanh khi cô lần đầu ra lệnh thực hiện các buổi tập buổi tối này. Bước đầu tiên trong chỉ thị của Taraza dành cho cô đã hoàn thành. Ghola đã yêu cô. Không còn nghi ngờ gì nữa. Cậu đã bị ám ảnh gắn bó như với người mẹ đối với cô. Và điều đó đã được thực hiện mà không làm cậu suy yếu nghiêm trọng, mặc dù những lo lắng của Teg đã trỗi dậy."
+    },
+    {
+      "id": "c025_p0008",
+      "en": "*My shadow is on this ghola but he is not a supplicant nor a dependent follower,* she reassured herself. *Teg worries about it for no reason.*",
+      "vi": "*Bóng tối của ta đang đặt lên ghola này nhưng cậu ấy không phải kẻ cầu xin hay một kẻ phụ thuộc bám đuôi,* cô tự trấn an bản thân. *Teg lo lắng về điều đó chẳng vì lý do gì cả.*"
+    },
+    {
+      "id": "c025_p0009",
+      "en": "Just that morning, she had told Teg, “Wherever his strengths dictate, he continues to express himself freely.”",
+      "vi": "Ngay từ sáng hôm đó, cô đã nói với Teg rằng, “Bất cứ nơi nào thế mạnh của cậu ấy chỉ lối, cậu ấy vẫn tiếp tục thể hiện bản thân một cách tự do.”"
+    },
+    {
+      "id": "c025_p0010",
+      "en": "Teg should see him right now, she thought. These new practice movements were largely Duncan’s own creation.",
+      "vi": "Lẽ ra Teg nên nhìn thấy cậu ngay lúc này, cô nghĩ. Những động tác luyện tập mới này phần lớn là do chính Duncan sáng tạo ra."
+    },
+    {
+      "id": "c025_p0011",
+      "en": "Lucilla suppressed a gasp of appreciation at a particularly nimble leap, which took Duncan almost to the center of the courtyard. The ghola was developing a nerve-muscle equilibrium that, given time, might be matched to a psychological equilibrium at least equal to Teg’s. The cultural impact of such an achievement would be awesome. Look at all those who gave instinctive allegiance to Teg and, through Teg, to the Sisterhood.",
+      "vi": "Lucilla kìm nén một tiếng thở dốc đầy thán phục trước một cú nhảy cực kỳ linh hoạt, đưa Duncan bay gần đến trung tâm sân trong. Ghola đang phát triển một trạng thái cân bằng giữa thần kinh và cơ bắp mà, nếu có thời gian, có thể sánh ngang với sự cân bằng tâm lý ít nhất là tương đương với Teg. Tác động văn hóa của một thành tựu như vậy sẽ thật đáng sợ. Hãy nhìn tất cả những kẻ dành sự trung thành bản năng cho Teg và, thông qua Teg, dành cho Hội Chị Em."
+    },
+    {
+      "id": "c025_p0012",
+      "en": "*We have the Tyrant to thank for much of that,* she thought.",
+      "vi": "*Chúng ta phải cảm ơn Bạo Chúa vì phần lớn điều đó,* cô nghĩ."
+    },
+    {
+      "id": "c025_p0013",
+      "en": "Before Leto II, no widespread system of cultural adjustments had ever endured long enough to approach the balance that the Bene Gesserit held as an ideal. It was this equilibrium—*“flowing along the blade of a sword”*—that fascinated Lucilla. It was why she lent herself so unreservedly to a project whose total design she did not know, but which demanded of her a performance that instinct labeled repugnant.",
+      "vi": "Trước thời Leto II, chưa từng có hệ thống điều chỉnh văn hóa rộng khắp nào tồn tại đủ lâu để tiệm cận sự cân bằng mà phái Bene Gesserit coi là lý tưởng. Chính sự cân bằng này—*“lướt đi dọc theo lưỡi gươm”*—đã làm Lucilla mê mẩn. Đó là lý do tại sao cô lại dấn thân một cách không do dự vào một dự án có tổng thể thiết kế mà cô không hề hay biết, nhưng lại đòi hỏi ở cô một màn thể hiện mà trực giác gọi là đáng ghê tởm."
+    },
+    {
+      "id": "c025_p0014",
+      "en": "*Duncan is so young!*",
+      "vi": "*Duncan còn quá trẻ!*"
+    },
+    {
+      "id": "c025_p0015",
+      "en": "What the Sisterhood required of her next had been spelled out explicitly by Taraza: *the Sexual Imprint.* Only that morning, Lucilla had posed naked before her mirror, forming the attitudes and motions of face and body that she knew she would use to obey Taraza’s orders. In artificial repose, Lucilla had seen her own face appear like that of a prehistoric love goddess—opulent with flesh and the promise of softness into which an aroused male might hurl himself.",
+      "vi": "Điều mà Hội Chị Em yêu cầu ở cô tiếp theo đã được Taraza vạch ra một cách vô cùng rõ ràng: *Khắc ấn Tình dục.* Ngay sáng hôm đó, Lucilla đã đứng khỏa thân trước gương, tạo dáng vẻ và cử động của khuôn mặt lẫn cơ thể mà cô biết mình sẽ sử dụng để tuân theo mệnh lệnh của Taraza. Trong tư thế bất động giả tạo, Lucilla đã thấy khuôn mặt chính mình hiện lên giống như một nữ thần tình yêu thời tiền sử — đẫy đà da thịt và mang lời hứa hẹn về sự mềm mại nơi một người đàn ông đang khao khát có thể lao vào."
+    },
+    {
+      "id": "c025_p0016",
+      "en": "In her education, Lucilla had seen ancient statues from the First Times, little stone figures of human females with wide hips and sagging breasts that assured abundance for a suckling infant. At will, Lucilla could produce a youthful simulation of that ancient form.",
+      "vi": "Trong quá trình học tập, Lucilla từng được thấy những bức tượng cổ từ Thời Khai Nguyên, những hình nhân bằng đá nhỏ xíu khắc họa những người phụ nữ với phần hông rộng và bầu ngực trĩu nặng đảm bảo sự dồi dào cho một đứa trẻ bú mớm. Theo ý muốn, Lucilla có thể tạo ra một hình ảnh mô phỏng đầy trẻ trung của dáng hình cổ xưa đó."
+    },
+    {
+      "id": "c025_p0017",
+      "en": "In the courtyard below Lucilla, Duncan paused a moment and appeared to be thinking out his next movements. Presently, he nodded to himself, leaped high and twisted in the air, landing like a springbok on one leg, which kicked him sideways into gyrations more akin to dance than to combat.",
+      "vi": "Ở khoảng sân bên dưới Lucilla, Duncan dừng lại một thoáng và có vẻ như đang suy nghĩ về những động tác tiếp theo của mình. Chẳng mấy chốc, cậu tự gật đầu, bật nhảy thật cao và xoay mình giữa không trung, đáp xuống như một con linh dương nhảy chồm trên một chân, rồi cú đá đó văng cậu sang một bên với những vòng xoáy giống vũ đạo hơn là chiến đấu."
+    },
+    {
+      "id": "c025_p0018",
+      "en": "Lucilla drew her mouth into a tight line of resolution.",
+      "vi": "Lucilla mím chặt đôi môi thành một đường nét quyết tâm."
+    },
+    {
+      "id": "c025_p0019",
+      "en": "*Sexual Imprint.*",
+      "vi": "*Khắc ấn Tình dục.*"
+    },
+    {
+      "id": "c025_p0020",
+      "en": "The secret of sex was no secret at all, she thought. The roots were attached to life itself. This explained, of course, why her first command-seduction for the Sisterhood had planted a male face in her memory. The Breeding Mistress had told her to expect this and not be alarmed by it. But Lucilla had realized then that the Sexual Imprint was a two-edged sword. You might learn to flow along the edge of the blade but you could be cut by it. Sometimes, when that male face of her first command-seduction returned unbidden into her mind, Lucilla felt confounded by it. The memory came so frequently at the peak of an intimate moment, forcing her to great efforts of concealment.",
+      "vi": "Bí mật của tình dục vốn chẳng phải là bí mật nào cả, cô nghĩ. Gốc rễ của nó gắn liền với chính sự sống. Điều này tất nhiên giải thích tại sao lần quyến rũ theo mệnh lệnh đầu tiên của cô cho Hội Chị Em đã khắc sâu một khuôn mặt đàn ông vào trí nhớ cô. Nữ Giám Sát Sinh Sản đã bảo cô hãy chuẩn bị tinh thần cho điều đó và đừng hoảng sợ. Nhưng khi ấy Lucilla đã nhận ra rằng Khắc ấn Tình dục là con dao hai lưỡi. Bạn có thể học cách lướt đi trên mép lưỡi gươm nhưng bạn cũng có thể bị nó cắt đứt. Đôi khi, khi gương mặt người đàn ông từ lần quyến rũ theo mệnh lệnh đầu tiên ấy bất ngờ hiện về trong tâm trí, Lucilla cảm thấy vô cùng bối rối. Ký ức đó xuất hiện quá thường xuyên vào khoảnh khắc đỉnh cao của sự gần gũi, buộc cô phải nỗ lực hết sức để che giấu."
+    },
+    {
+      "id": "c025_p0021",
+      "en": "“You are strengthened thus,” the Breeding Mistresses reassured her.",
+      "vi": "“Nhờ thế mà các cô được tăng thêm sức mạnh,” các Nữ Giám Sát Sinh Sản đã trấn an cô như vậy."
+    },
+    {
+      "id": "c025_p0022",
+      "en": "Still, there were times when she felt that she had trivialized something better left a mystery.",
+      "vi": "Dẫu vậy, vẫn có những lúc cô cảm thấy mình đã tầm thường hóa một thứ lẽ ra nên được giữ kín như một bí ẩn."
+    },
+    {
+      "id": "c025_p0023",
+      "en": "A feeling of sourness at what she must do swept over Lucilla. These evenings when she observed Duncan’s training sessions had been her favorite times each day. The lad’s muscular development showed such definite progress—moving in the growth of sensitive muscle and nerve links—all of the prana-bindu marvels for which the Sisterhood was so famous. The next step was almost upon her, though, and she no longer could sink into watchful appreciation of her charge.",
+      "vi": "Một cảm giác cay đắng trước những việc cô phải làm trùm lấy Lucilla. Những buổi chiều tối khi cô quan sát các buổi luyện tập của Duncan vốn là khoảng thời gian yêu thích nhất trong ngày của cô. Sự phát triển cơ bắp của cậu thiếu niên cho thấy những tiến bộ rõ rệt — chuyển động trong sự lớn lên của các cơ nhạy bén và liên kết thần kinh — tất cả những điều kỳ diệu theo phương pháp prana-bindu mà Hội Chị Em nổi tiếng khắp nơi. Tuy nhiên, bước tiếp theo đã cận kề, và cô không thể tiếp tục chìm đắm trong sự ngắm nhìn đầy cảnh giác đối với đứa trẻ dưới sự bảo trợ của mình nữa."
+    },
+    {
+      "id": "c025_p0024",
+      "en": "Miles Teg would come out presently, she knew. Duncan’s training would move again into the practice room with its more deadly weapons.",
+      "vi": "Miles Teg sẽ bước ra ngay bây giờ, cô biết vậy. Buổi luyện tập của Duncan sẽ chuyển trở lại phòng tập với những thứ vũ khí chết chóc hơn."
+    },
+    {
+      "id": "c025_p0025",
+      "en": "*Teg.*",
+      "vi": "*Teg.*"
+    },
+    {
+      "id": "c025_p0026",
+      "en": "Once more, Lucilla wondered about him. She had felt herself more than once attracted to him in a particular way that she recognized immediately. An Imprinter enjoyed some latitude in selecting her own breeding partners, provided she had no prior commitments nor contrary orders. Teg was old but his records suggested he might still be virile. She would not be able to keep the child, of course, but she had learned to deal with that.",
+      "vi": "Một lần nữa, Lucilla lại nghĩ về ông. Đã hơn một lần cô cảm thấy bị thu hút bởi ông theo một cách đặc biệt mà cô nhận ra ngay lập tức. Một Nữ Khắc Ấn được hưởng một số quyền tự chủ nhất định trong việc lựa chọn bạn tình để sinh sản, miễn là cô không vướng bận cam kết nào trước đó hay có mệnh lệnh trái ngược. Teg đã già nhưng các hồ sơ cho thấy ông vẫn có thể còn sung sức. Tất nhiên cô sẽ không thể giữ đứa trẻ lại, nhưng cô đã học cách để đối phó với điều đó."
+    },
+    {
+      "id": "c025_p0027",
+      "en": "*Why not?* she had asked herself.",
+      "vi": "*Tại sao lại không chứ?* cô từng tự hỏi."
+    },
+    {
+      "id": "c025_p0028",
+      "en": "Her plan had been simple in the extreme. Complete the Imprint on the ghola and then, registering her intent with Taraza, conceive a child by the redoubtable Miles Teg. Practical introductory seduction had been indicated, but Teg had not succumbed. His Mentat cynicism stopped her one afternoon in the dressing chamber off the Weapons Room.",
+      "vi": "Kế hoạch của cô vô cùng đơn giản. Hoàn tất việc Khắc ấn lên người ghola, rồi sau đó, đăng ký ý định của mình với Taraza để mang thai một đứa con với vị Miles Teg đáng kính. Việc quyến rồng dạo đầu thực tế đã được lên kế hoạch, nhưng Teg lại không hề sụp bẫy. Sự hoài nghi mang phong cách Mentat của ông đã chặn đứng cô vào một buổi chiều trong phòng thay đồ cạnh Phòng Vũ Khí."
+    },
+    {
+      "id": "c025_p0029",
+      "en": "“My breeding days are over, Lucilla. The Sisterhood should be satisfied with what I already have given.”",
+      "vi": "“Những ngày sinh sản của ta đã qua rồi, Lucilla. Hội Chị Em nên thấy hài lòng với những gì ta đã cống hiến.”"
+    },
+    {
+      "id": "c025_p0030",
+      "en": "Teg, clad only in black exercise leotards, finished wiping his sweaty face with a towel and dropped the towel into a hamper. He spoke without looking at her: “Would you please leave me now?”",
+      "vi": "Teg, người chỉ mặc bộ đồ tập màu đen ôm sát, lau khô khuôn mặt đẫm mồ hôi bằng một chiếc khăn rồi ném chiếc khăn vào giỏ đựng. Ông nói mà không nhìn lấy cô: “Cô vui lòng rời đi được chứ?”"
+    },
+    {
+      "id": "c025_p0031",
+      "en": "*So he saw through her overtures!*",
+      "vi": "*Hóa ra ông ấy đã nhìn thấu những ý đồ của cô!*"
+    },
+    {
+      "id": "c025_p0032",
+      "en": "She should have anticipated that, Teg being who he was. Lucilla knew she might still seduce him. No Reverend Mother of her training should fail, not even with a Mentat of Teg’s obvious powers.",
+      "vi": "Lẽ ra cô phải lường trước điều đó, với tư cách của Teg. Lucilla biết cô vẫn có thể quyến rũ ông. Không một Thánh Mẫu nào được huấn luyện như cô lại phải chịu thất bại, ngay cả với một Mentat sở hữu năng lực hiển hách như Teg."
+    },
+    {
+      "id": "c025_p0033",
+      "en": "Lucilla stood there a moment undecided, her mind automatically planning how to circumvent this preliminary rejection. Something stopped her. Not anger at the rejection, not the remote possibility that he might indeed be proof against her wiles. Pride and its possible fall (there was always that possibility) had little to do with it.",
+      "vi": "Lucilla đứng đó một phút lưỡng lự, tâm trí cô tự động lên kế hoạch làm sao để vượt qua sự từ chối ban đầu này. Có cái gì đó đã ngăn cô lại. Không phải sự giận dữ trước lời từ chối, cũng không phải khả năng mong manh rằng ông thực sự có thể miễn dịch trước những thủ đoạn của cô. Lòng kiêu hãnh và nguy cơ vấp ngã của nó (luôn có khả năng đó) chẳng liên quan mấy đến chuyện này."
+    },
+    {
+      "id": "c025_p0034",
+      "en": "*Dignity.*",
+      "vi": "*Phẩm giá.*"
+    },
+    {
+      "id": "c025_p0035",
+      "en": "There was a quiet dignity in Teg and she had the certain knowledge of what his courage and prowess had already given to the Sisterhood. Not quite sure of her motives, Lucilla turned away from him. Possibly it was the underlying gratitude that the Sisterhood felt toward him. To seduce Teg now would be demeaning, not only of him but of herself. She could not bring herself to such an action, not without a direct order from a superior.",
+      "vi": "Teg toát lên một nét phẩm giá điềm đạm và cô nắm chắc trong tay nhận thức về lòng dũng cảm cũng như chiến công mà ông đã cống hiến cho Hội Chị Em. Không hoàn toàn chắc chắn về động cơ của mình, Lucilla quay lưng bước đi. Có lẽ đó là lòng biết ơn sâu sắc mà Hội Chị Em dành cho ông. Việc quyến rũ Teg lúc này sẽ là hành vi hạ thấp, không chỉ đối với ông mà còn với chính cô. Cô không thể ép mình làm một hành động như vậy, trừ khi có lệnh trực tiếp từ người bề trên."
+    },
+    {
+      "id": "c025_p0036",
+      "en": "As she stood on the parapet, some of these memories clouded her senses. There was movement in the shadows at the doorway from the Weapons Wing. Teg could be glimpsed there. Lucilla took a firmer grip on her responses and focused on Duncan. The ghola had stopped his controlled tumbling across the lawn. He stood quietly, breathing deeply, his attention aimed upward at Lucilla. She saw perspiration on his face and in dark blotchings on his light blue singlesuit.",
+      "vi": "Khi cô đứng trên lan can, một vài ký ức ấy làm mờ đi các giác quan của cô. Có chuyển động trong bóng râm ở ngưỡng cửa dẫn từ Cánh Vũ Khí. Có thể thoáng thấy bóng Teg ở đó. Lucilla siết chặt lại khả năng tự kiểm soát và hướng sự tập trung vào Duncan. Cậu ghola đã dừng những bước nhào lộn có kiểm soát trên bãi cỏ. Cậu đứng lặng lẽ, thở sâu, ánh mắt hướng lên phía Lucilla. Cô thấy mồ hôi trên khuôn mặt cậu và những vệt sẫm màu trên bộ đồ đơn sắc màu xanh nhạt."
+    },
+    {
+      "id": "c025_p0037",
+      "en": "Leaning over the parapet, Lucilla called down to him: “That was very good, Duncan. Tomorrow, I will begin teaching you more of the foot-fist combinations.”",
+      "vi": "Nói dựa người vào lan can, Lucilla gọi vọng xuống: “Làm tốt lắm, Duncan. Ngày mai, ta sẽ bắt đầu dạy em thêm các đòn kết hợp tay-chân.”"
+    },
+    {
+      "id": "c025_p0038",
+      "en": "The words came out of her without censoring and she knew their source at once. They were for Teg standing in the shadowed doorway down there, not for the ghola. She was saying to Teg: “See! You aren’t the only one who teaches him deadly abilities.”",
+      "vi": "Những lời đó thốt ra từ cô một cách vô thức và cô nhận ra nguồn gốc của chúng ngay lập tức. Chúng dành cho Teg đang đứng ở ngưỡng cửa tối tăm dưới kia, chứ không phải cho cậu ghola. Cô đang nói với Teg rằng: “Nhìn đi! Ngươi không phải là kẻ duy nhất dạy cho nó những kỹ năng chết chóc.”"
+    },
+    {
+      "id": "c025_p0039",
+      "en": "Lucilla realized then that Teg had insinuated himself further into her psyche than she should permit. Grimly, she swung her gaze to the tall figure emerging from the doorway’s shadows. Duncan already was running toward the Bashar.",
+      "vi": "Lucilla lúc đó mới nhận ra rằng Teg đã len lỏi vào tâm trí cô sâu hơn mức cô nên cho phép. Với vẻ mặt nghiêm nghị, cô chuyển ánh nhìn sang dáng người cao lớn đang bước ra từ bóng tối của ngưỡng cửa. Duncan đã bắt đầu chạy về phía vị Bashar."
+    },
+    {
+      "id": "c025_p0040",
+      "en": "As Lucilla focused on Teg, reaction flashed through her ignited by the most elemental Bene Gesserit responses. The steps of this reaction could be defined later: *Something wrong! Danger! Teg is not Teg!* In the reactive flash, however, none of this took separate form. She responded, hurling all the volume of Voice she could muster:",
+      "vi": "Khi Lucilla tập trung vào Teg, một phản ứng bùng lên trong cô, được kích hoạt bởi những bản năng Bene Gesserit nguyên thủy nhất. Trình tự của phản ứng này có thể được xác định rõ sau đó: *Có điều gì đó bất ổn! Nguy hiểm! Teg không phải là Teg!* Tuy nhiên, trong khoảnh khắc phản ứng chớp nhoáng ấy, không có ý nghĩ nào trong số đó kịp định hình thành một dạng thức riêng biệt. Cô phản ứng lại, tung ra toàn bộ âm lượng của Giọng Nói mà cô có thể tụ hội:"
+    },
+    {
+      "id": "c025_p0041",
+      "en": "*“Duncan! Down!”*",
+      "vi": "*“Duncan! Nằm xuống!”*"
+    },
+    {
+      "id": "c025_p0042",
+      "en": "Duncan dropped flat on the grass, his attention riveted to the Teg-figure emerging from the Weapons Wing. There was a field-model lasgun in the man’s hands.",
+      "vi": "Duncan ngã sụp xuống bãi cỏ, ánh mắt dán chặt vào hình bóng giống hệt Teg đang bước ra từ Cánh Vũ Khí. Trên tay kẻ đó là một khẩu súng laser thực chiến."
+    },
+    {
+      "id": "c025_p0043",
+      "en": "*Face Dancer!* Lucilla thought. Only hyperalertness revealed him to her. *One of the new ones!*",
+      "vi": "*Vũ công Mặt!* Lucilla thầm nghĩ. Chỉ nhờ sự cảnh giác tột độ cô mới nhận ra hắn. *Một kẻ trong số những kẻ mới!*"
+    },
+    {
+      "id": "c025_p0044",
+      "en": "“Face Dancer!” Lucilla shouted.",
+      "vi": "“Vũ công Mặt!” Lucilla hét lên."
+    },
+    {
+      "id": "c025_p0045",
+      "en": "Duncan kicked himself sideways and leaped up, twisting flat in the air at least a meter off the ground. The speed of his reaction shocked Lucilla. She had not known any human could move that fast! The lasgun’s first bolt cut beneath Duncan as he seemed to float in the air.",
+      "vi": "Duncan nhún người nhảy sang một bên rồi tung mình bật dậy, xoay người nằm phẳng trong không trung cách mặt đất ít nhất một mét. Tốc độ phản ứng của cậu khiến Lucilla bàng hoàng. Cô chưa từng biết có con người nào có thể chuyển động nhanh đến thế! Phát đạn laser đầu tiên sượt qua bên dưới Duncan khi cậu có vẻ như đang lơ lửng trên không."
+    },
+    {
+      "id": "c025_p0046",
+      "en": "Lucilla jumped to the parapet and dropped to a handhold on the window ledge of the next lower level. Before she was stopped, her right hand shot out and found the protruding rainspout that memory told her was there. Her body arched sideways and she dropped to a window ledge at the next level. Desperation drove her even though she knew she would be too late.",
+      "vi": "Lucilla lao tới lan can và bám lấy gờ cửa sổ của tầng thấp hơn ngay bên dưới. Trước khi kịp dừng lại, tay phải cô vung ra và tóm lấy ống thoát nước nhô ra mà ký ức mách bảo là đang ở đó. Cơ thể cô uốn cong sang một bên và cô rơi xuống gờ cửa sổ ở tầng tiếp theo. Sự tuyệt vọng thúc đẩy cô dẫu cô biết mình sẽ đến quá muộn."
+    },
+    {
+      "id": "c025_p0047",
+      "en": "Something crackled on the wall above her. She saw a molten line cut toward her as she flung herself to the left, twisting and dropping onto the lawn. Her gaze captured the scene around her in a flashing deit-grasp as she landed.",
+      "vi": "Có tiếng lách tách phát ra trên bức tường phía trên cô. Cô nhìn thấy một đường sáng nung chảy cắt hướng về phía mình khi cô quăng người sang trái, vừa xoay người vừa thả mình rơi xuống bãi cỏ. Ánh mắt cô thâu tóm khung cảnh xung quanh trong một cái nhìn sắc bén như chớp khi cô chạm đất."
+    },
+    {
+      "id": "c025_p0048",
+      "en": "Duncan moved toward the attacker, dodging and twisting in a terrifying replay of his practice session. The speed of his movements!",
+      "vi": "Duncan lao về phía kẻ tấn công, né tránh và xoay người trong một màn tái hiện đáng sợ từ buổi luyện tập của cậu. Tốc độ chuyển động của cậu mới nhanh làm sao!"
+    },
+    {
+      "id": "c025_p0049",
+      "en": "Lucilla saw indecision in the face of the false Teg.",
+      "vi": "Lucilla nhìn thấy sự do dự hiện lên trên khuôn mặt của tên Teg giả mạo."
+    },
+    {
+      "id": "c025_p0050",
+      "en": "She darted toward the Face Dancer, *feeling* the creature’s thoughts: *Two of them after me!*",
+      "vi": "Cô lao vút về phía Vũ công Mặt, *cảm nhận* được suy nghĩ của sinh vật đó: *Hai đứa đang truy đuổi ta!*"
+    },
+    {
+      "id": "c025_p0051",
+      "en": "Failure was inevitable, though, and Lucilla knew it even as she ran. The Face Dancer had only to shift his weapon into full burn at close range. He could lace the air in front of him. Nothing could penetrate such a defense. As she cast about in her mind, desperately seeking some way to defeat the attacker, she saw red smoke appear on the false Teg’s breast. A line of red darted upward at an oblique angle through the muscles of the arm holding the lasgun. The arm fell away like a piece dropping from a statue. The shoulder tipped away from the torso in a spout of blood. The figure toppled, dissolving into more red smoke and blood spray, crumbling into pieces on the steps, all dark tans and blue-tinged reds.",
+      "vi": "Tuy nhiên, thất bại là điều không thể tránh khỏi, và Lucilla biết điều đó ngay cả khi cô đang chạy. Tên Vũ công Mặt chỉ cần chuyển vũ khí sang chế độ công phá toàn lực ở cự ly gần. Hắn có thể quét sạch không gian phía trước mặt. Không gì có thể xuyên thủng một lớp phòng thủ như vậy. Khi cô đang cuống cuồng suy tính trong đầu, tuyệt vọng tìm kiếm cách để hạ gục kẻ tấn công, cô thấy làn khói đỏ xuất hiện trên ngực kẻ mạo danh Teg. Một đường đỏ vút lên theo một góc chéo xuyên qua các thớ cơ của cánh tay đang cầm súng laser. Cánh tay rơi rời ra như một mảnh vỡ từ bức tượng. Phần vai trật khỏi lồng ngực trong một vòi máu phun trào. Thân hình đổ sụp, tan biến vào làn khói đỏ và những tia máu tung tóe, vỡ vụn thành từng mảnh trên các bậc thềm, nhuốm một màu nâu sẫm và đỏ ánh xanh."
+    },
+    {
+      "id": "c025_p0052",
+      "en": "Lucilla smelled the distinctive Face Dancer pheromones as she stopped. Duncan came up beside her. He peered past the dead Face Dancer at movement in the hallway.",
+      "vi": "Lucilla ngửi thấy mùi pheromone đặc trưng của Vũ công Mặt khi cô dừng lại. Duncan bước đến bên cạnh cô. Cậu nheo mắt nhìn qua xác tên Vũ công Mặt đang nằm đó để quan sát chuyển động trong hành lốp."
+    },
+    {
+      "id": "c025_p0053",
+      "en": "Another Teg emerged behind the dead one. Lucilla identified the reality: Teg himself.",
+      "vi": "Một bóng người giống Teg khác xuất hiện phía sau cái xác. Lucilla xác định thực tế: Chính là Teg."
+    },
+    {
+      "id": "c025_p0054",
+      "en": "“That’s the Bashar,” Duncan said.",
+      "vi": "“Đó chính là vị Bashar,” Duncan nói."
+    },
+    {
+      "id": "c025_p0055",
+      "en": "Lucilla experienced a small surge of pleasure that Duncan had learned this identity-lesson so well: how to recognize your friends even if you only saw bits of them. She pointed to the dead Face Dancer. “Smell him.”",
+      "vi": "Lucilla cảm thấy một niềm vui le lói khi Duncan đã tiếp thu bài học nhận diện này quá xuất sắc: cách nhận ra bạn bè của mình ngay cả khi cậu chỉ nhìn thấy một phần cơ thể họ. Cô chỉ vào xác tên Vũ công Mặt. “Ngửi mùi hắn đi.”"
+    },
+    {
+      "id": "c025_p0056",
+      "en": "Duncan inhaled. “Yes, I have it. But he wasn’t a very good copy. I saw what he was as soon as you did.”",
+      "vi": "Duncan hít một hơi. “Vâng, tôi nhận ra rồi. Nhưng hắn ta đóng vai chưa được hoàn hảo lắm. Em nhận ra bản chất của hắn ngay khi chị vừa phát hiện ra.”"
+    },
+    {
+      "id": "c025_p0057",
+      "en": "Teg emerged into the courtyard carrying a heavy lasgun cradled across his left arm. His right hand held a firm grip on the stock and trigger. He swept his gaze around the courtyard, then focused on Duncan and finally on Lucilla.",
+      "vi": "Teg bước ra khoảng sân trong, tay ôm một khẩu súng laser nặng vắt ngang cẳng tay trái. Tay phải ông giữ chặt báng súng và cò súng. Ông đảo mắt nhìn quanh khoảng sân, rồi dừng lại ở Duncan và cuối cùng là Lucilla."
+    },
+    {
+      "id": "c025_p0058",
+      "en": "“Bring Duncan inside,” Teg said.",
+      "vi": "“Dẫn Duncan vào trong,” Teg nói."
+    },
+    {
+      "id": "c025_p0059",
+      "en": "It was the order of a battlefield commander, depending only on superior knowledge of what should be done in the emergency. Lucilla obeyed without question.",
+      "vi": "Đó là mệnh lệnh của một vị chỉ huy chiến trường, dựa hoàn toàn vào sự am hiểu tường tận về những việc cần phải làm trong tình huống khẩn cấp. Lucilla tuân lệnh không một chút thắc mắc."
+    },
+    {
+      "id": "c025_p0060",
+      "en": "Duncan did not speak as she led him by the hand past the bloody meat that had been the Face Dancer, then into the Weapons Wing. Once inside, he glanced back at the sodden heap and asked: “Who let him in?”",
+      "vi": "Duncan không nói một lời khi cô dắt tay cậu bước qua đống thịt bê bết máu từng là tên Vũ công Mặt, rồi đi vào Cánh Vũ Khí. Vừa bước vào trong, cậu ngoái lại nhìn đống hỗn độn đẫm máu ấy và hỏi: “Ai đã thả hắn vào đây?”"
+    },
+    {
+      "id": "c025_p0061",
+      "en": "Not: “How did he get in?” she observed. Duncan already had seen past the inconsequentials to the heart of their problem.",
+      "vi": "Không phải: “Làm sao hắn lọt vào được?” mà cô nhận ra. Duncan đã nhìn thấu qua những chuyện vụn vặt để nắm lấy cốt lõi vấn đề của họ."
+    },
+    {
+      "id": "c025_p0062",
+      "en": "Teg strode ahead of them toward his own quarters. He stopped at the door, glanced inside and motioned for Lucilla and Duncan to follow.",
+      "vi": "Teg bước dài đi trước họ về phía phòng riêng của ông. Ông dừng lại trước cửa, liếc nhìn vào bên trong và ra hiệu cho Lucilla cùng Duncan đi theo."
+    },
+    {
+      "id": "c025_p0063",
+      "en": "In Teg’s bedroom there was the thick smell of burned flesh and wisps of smoke dominated by the charred barbecue odor that Lucilla so detested: cooked human meat! A figure in one of Teg’s uniforms lay face down on the floor where it had fallen off his bed.",
+      "vi": "Trong phòng ngủ của Teg sực nức mùi thịt cháy và những làn khói mỏng vương vất thứ mùi thịt nướng khét lẹt mà Lucilla vô cùng căm ghét: thịt người bị nấu chín! Một hình người mặc quân phục của Teg đang nằm sấp trên sàn nhà, nơi nó vừa rơi khỏi giường."
+    },
+    {
+      "id": "c025_p0064",
+      "en": "Teg rolled the figure over with one boot toe, exposing the face: staring eyes, a rictus grin. Lucilla recognized one of the perimeter guards, one of those who had come to the Keep with Schwangyu, so the Keep’s records said.",
+      "vi": "Teg dùng mũi giày lật ngửa cái xác lại, để lộ gương mặt: đôi mắt trân trân, nụ cười co giật. Lucilla nhận ra đó là một lính gác vòng ngoài, một trong số những kẻ đã đến Pháo đài cùng Schwangyu, theo như ghi chép của Pháo đài."
+    },
+    {
+      "id": "c025_p0065",
+      "en": "“Their point man,” Teg said. “Patrin took care of him and we put one of my uniforms on him. It was enough to fool the Face Dancers because we didn’t let them see the face before we attacked. They didn’t have time to make a memory print.”",
+      "vi": "“Mũi nhọn của chúng,” Teg nói. “Patrin đã xử lý hắn và chúng ta mặc quân phục của ta cho hắn. Chừng đó là đủ để qua mắt bọn Vũ công Mặt vì ta không cho chúng nhìn thấy mặt trước khi tấn công. Chúng không có thời gian để lưu lại ký ức.”"
+    },
+    {
+      "id": "c025_p0066",
+      "en": "“You know about that?” Lucilla was startled.",
+      "vi": "“Anh biết chuyện đó ư?” Lucilla giật mình."
+    },
+    {
+      "id": "c025_p0067",
+      "en": "“Bellonda briefed me thoroughly!”",
+      "vi": "“Bellonda đã phổ biến tình hình cho ta rất kỹ!”"
+    },
+    {
+      "id": "c025_p0068",
+      "en": "Abruptly, Lucilla saw the further significance of what Teg said. She suppressed a swift flare of anger. “How did you let one of them get into the courtyard?”",
+      "vi": "Ngay lập tức, Lucilla nhận ra ý nghĩa sâu xa hơn trong lời Teg nói. Cô nén lại một ngọn lửa giận đang bùng lên. “Sao anh lại để một kẻ trong số chúng lọt được vào sân trong?”"
+    },
+    {
+      "id": "c025_p0069",
+      "en": "His voice mild, Teg said: “There was rather urgent activity in here. I had to make a choice, which turned out to be the right one.”",
+      "vi": "Với giọng điềm tĩnh, Teg đáp: “Có khá nhiều việc khẩn cấp diễn ra ở đây. Ta buộc phải đưa ra lựa chọn, và hóa ra đó lại là lựa chọn đúng đắn.”"
+    },
+    {
+      "id": "c025_p0070",
+      "en": "She did not try to hide her anger. “The choice to let Duncan fend for himself?”",
+      "vi": "Cô không buồn giấu giếm sự phẫn nộ. “Lựa chọn để mặc Duncan tự sinh tự diệt ư?”"
+    },
+    {
+      "id": "c025_p0071",
+      "en": "“To leave him in your care or let other attackers get themselves firmly entrenched inside. Patrin and I had a bad time clearing this wing. We had our hands full.” Teg glanced at Duncan. “He came through very well, thanks to our training.”",
+      "vi": "“Để cậu bé lại trong sự chăm sóc của cô hoặc để những kẻ tấn công khác kịp cố thủ sâu bên trong. Patrin và ta đã có một phen vất vả mới dọn sạch được cánh nhà này. Chúng ta bận tối mày tối mặt.” Teg liếc nhìn Duncan. “Cậu bé đã vượt qua rất tốt, nhờ vào sự huấn luyện của chúng ta.”"
+    },
+    {
+      "id": "c025_p0072",
+      "en": "“That . . . that *thing* almost got him!”",
+      "vi": "“Thứ... thứ *quái vật* đó suýt nữa đã tước mạng cậu bé!”"
+    },
+    {
+      "id": "c025_p0073",
+      "en": "“Lucilla!” Teg shook his head. “I had it timed. You two could last at least a minute out there. I knew you would throw yourself in that *thing*’s path and sacrifice yourself to save Duncan. Another twenty seconds.”",
+      "vi": "“Lucilla!” Teg lắc đầu. “Ta đã tính giờ. Hai người có thể trụ lại ít nhất một phút ngoài đó. Ta biết cô sẽ lao thân vào đường đi của *thứ* đó và hy sinh bản thân để cứu Duncan. Thêm hai mươi giây nữa thôi.”"
+    },
+    {
+      "id": "c025_p0074",
+      "en": "At Teg’s words, Duncan turned a shiny-eyed look on Lucilla. “Would you have done that?”",
+      "vi": "Nghe những lời của Teg, Duncan ngước đôi mắt sáng rực nhìn Lucilla. “Cô sẽ làm thế thật sao?”"
+    },
+    {
+      "id": "c025_p0075",
+      "en": "When Lucilla did not respond, Teg said: “She would have done that.”",
+      "vi": "Khi Lucilla không đáp, Teg nói: “Cô ấy sẽ làm thế.”"
+    },
+    {
+      "id": "c025_p0076",
+      "en": "Lucilla did not deny it. She remembered now, though, the incredible speed with which Duncan had moved, the dazzling shifts of his attack.",
+      "vi": "Lucilla không phủ nhận. Dù vậy, lúc này cô chợt nhớ lại tốc độ kinh hoàng mà Duncan vừa thể hiện, những cú chuyển hướng chớp nhoáng trong đòn tấn công của cậu."
+    },
+    {
+      "id": "c025_p0077",
+      "en": "“Battle decisions,” Teg said, looking at Lucilla.",
+      "vi": "“Quyết định trên chiến trường,” Teg nói, nhìn Lucilla."
+    },
+    {
+      "id": "c025_p0078",
+      "en": "She accepted this. As usual, Teg had made the correct choice. She knew, though, that she would have to communicate with Taraza. The prana-bindu accelerations in this ghola went beyond anything she had expected. She stiffened as Teg straightened to full alert, his gaze on the doorway behind her. Lucilla whirled.",
+      "vi": "Cô chấp nhận điều đó. Như mọi khi, Teg đã đưa ra lựa chọn chính xác. Tuy nhiên, cô biết mình sẽ phải liên lạc với Taraza. Sự thúc đẩy prana-bindu ở thể ghola này vượt xa bất cứ điều gì cô từng mong đợi. Cô bỗng cứng đờ người khi Teg đứng thẳng dậy trong tư thế cảnh giác cao độ, ánh mắt hướng về phía ô cửa sau lưng cô. Lucilla quay phắt lại."
+    },
+    {
+      "id": "c025_p0079",
+      "en": "Schwangyu stood there, Patrin behind her, another heavy lasgun over his arm. Its muzzle, Lucilla noted, was aimed at Schwangyu.",
+      "vi": "Schwangyu đang đứng đó, phía sau là Patrin đang ôm một khẩu súng laser hạng nặng khác trên cánh tay. Lucilla nhận thấy nòng súng của anh đang chĩa thẳng vào Schwangyu."
+    },
+    {
+      "id": "c025_p0080",
+      "en": "“She insisted,” Patrin said. There was an angry set to the old aide’s face. The deep lines beside his mouth pointed downward.",
+      "vi": "“Bà ta cứ khăng khăng đòi vào,” Patrin nói. Khuôn mặt người phụ tá già lộ rõ vẻ giận dữ. Những nếp nhăn hằn sâu bên khóe miệng trĩu xuống."
+    },
+    {
+      "id": "c025_p0081",
+      "en": "“There’s a trail of bodies clear out to the south pillbox,” Schwangyu said. “Your people won’t let me out there to inspect. I command you to countermand those orders immediately.”",
+      "vi": "“Có một vệt xác chết kéo dài tận ra đến ụ pháo phía nam,” Schwangyu nói. “Người của ông không cho tôi ra ngoài đó để thị sát. Tôi ra lệnh cho ông phải thu hồi những mệnh lệnh đó ngay lập tức.”"
+    },
+    {
+      "id": "c025_p0082",
+      "en": "“Not until my clean-up crews are finished,” Teg said.",
+      "vi": "“Không đời nào, cho đến khi các đội dọn dẹp của tôi hoàn thành công việc,” Teg nói."
+    },
+    {
+      "id": "c025_p0083",
+      "en": "“They’re still killing people out there! I can hear it!” A venomous edge had entered Schwangyu’s voice. She glared at Lucilla.",
+      "vi": "“Họ vẫn đang giết người ngoài đó! Tôi nghe thấy đấy chứ!” Giọng Schwangyu mang theo một vẻ cay độc. Bà ta trừng mắt nhìn Lucilla."
+    },
+    {
+      "id": "c025_p0084",
+      "en": "“We’re also questioning people out there,” Teg said.",
+      "vi": "“Chúng tôi cũng đang thẩm vấn mọi người ngoài đó,” Teg nói."
+    },
+    {
+      "id": "c025_p0085",
+      "en": "Schwangyu shifted her glare to Teg. “If it’s too dangerous here then we will take the . . . the child to my quarters. Now!”",
+      "vi": "Schwangyu chuyển ánh mắt giận dữ sang Teg. “Nếu ở đây quá nguy hiểm thì chúng ta sẽ đưa... đứa trẻ về phòng của tôi. Ngay lập tức!”"
+    },
+    {
+      "id": "c025_p0086",
+      "en": "“We will not do that,” Teg said. His tone was low-key but positive.",
+      "vi": "“Chúng ta sẽ không làm thế,” Teg nói. Giọng ông bình thản nhưng quả quyết."
+    },
+    {
+      "id": "c025_p0087",
+      "en": "Schwangyu stiffened with displeasure. Patrin’s knuckles went white on the stock of his lasgun. Schwangyu swung her gaze past the gun and up to Lucilla’s appraising stare. The two women looked into each other’s eyes.",
+      "vi": "Schwangyu cứng đờ người vì khó chịu. Khớp tay Patrin trắng bệch trên báng súng laser. Schwangyu đảo mắt qua khẩu súng để chạm vào ánh nhìn dò xét của Lucilla. Hai người phụ nữ nhìn thẳng vào mắt nhau."
+    },
+    {
+      "id": "c025_p0088",
+      "en": "Teg allowed the moment to hold for a beat, then said: “Lucilla, take Duncan into my sitting room.” He nodded toward a door behind him.",
+      "vi": "Teg để sự im lặng kéo dài trong giây lát, rồi nói: “Lucilla, đưa Duncan vào phòng khách của tôi.” Ông hất cằm về phía cánh cửa sau lưng."
+    },
+    {
+      "id": "c025_p0089",
+      "en": "Lucilla obeyed, pointedly keeping her body between Schwangyu and Duncan the whole time.",
+      "vi": "Lucilla tuân lệnh, cố tình dùng thân mình che chắn giữa Schwangyu và Duncan trong suốt quãng đường."
+    },
+    {
+      "id": "c025_p0090",
+      "en": "Once behind the closed door, Duncan said: “She almost called me ‘the ghola.’ She’s really upset.”",
+      "vi": "Ngay khi cánh cửa đóng lại, Duncan nói: “Suýt nữa bà ta gọi cháu là ‘thằng ghola’. Bà ta thực sự đang nổi giận.”"
+    },
+    {
+      "id": "c025_p0091",
+      "en": "“Schwangyu has let several things slip past her guard,” Lucilla said.",
+      "vi": "“Schwangyu đã để lộ sơ hở trong một vài câu nói,” Lucilla nhận xét."
+    },
+    {
+      "id": "c025_p0092",
+      "en": "She glanced around Teg’s sitting room, her first view of this part of his quarters: the Bashar’s inner sanctum. It reminded her of her own quarters—that same mixture of orderliness and casual disarray. Reading spools lay in a clutter on a small table beside an old-fashioned chair upholstered in soft gray. The spool reader had been swung aside as though its user had just stepped out for a moment, intending to return soon. A Bashar’s black uniform jacket lay across a nearby hard chair with sewing material in a small open box atop it. The jacket’s cuff showed a carefully patched hole.",
+      "vi": "Cô đảo mắt quan sát phòng khách của Teg, lần đầu tiên được chứng kiến khu vực này trong tư dinh của ông: thánh địa riêng của vị Bashar. Nơi này gợi cho cô nhớ đến tư dinh của chính mình — cũng là sự kết hợp giữa ngăn nắp và bừa bộn một cách ngẫu hứng. Những cuộn băng đọc sách nằm ngổn ngang trên một chiếc bàn nhỏ bên cạnh chiếc ghế bọc nỉ màu xám mềm mại mang kiểu dáng cổ điển. Thiết bị đọc cuộn băng đã được xoay sang một bên như thể người dùng vừa bước ra ngoài một lúc và dự định sẽ quay lại sớm. Chiếc áo khoác đồng phục màu đen của Bashar đặt vắt vẻo trên một chiếc ghế tựa cứng gần đó, bên trên là một hộp nhỏ đựng dụng cụ khâu vá đang mở nắp. Cổ tay áo khoác lộ ra một vết rách được vá khéo léo."
+    },
+    {
+      "id": "c025_p0093",
+      "en": "*So he does his own mending.*",
+      "vi": "*Hóa ra ông ấy tự tay vá víu lấy quần áo.*"
+    },
+    {
+      "id": "c025_p0094",
+      "en": "This was an aspect of the famous Miles Teg she had not expected. If she had thought about it, she would have said Patrin would absorb such chores.",
+      "vi": "Đây là một khía cạnh ở vị Miles Teg nổi tiếng mà cô chưa từng ngờ tới. Nếu phải đoán trước, cô sẽ nghĩ Patrin mới là người gánh vác những công việc vụn vặt đó."
+    },
+    {
+      "id": "c025_p0095",
+      "en": "“Schwangyu let the attackers in, didn’t she?” Duncan asked.",
+      "vi": "“Schwangyu đã thả cho những kẻ tấn công vào đúng không cô?” Duncan hỏi."
+    },
+    {
+      "id": "c025_p0096",
+      "en": "“Her people did.” Lucilla did not hide her anger. “She has gone too far. A pact with the Tleilaxu!”",
+      "vi": "“Người của bà ta đã làm thế.” Lucilla không che giấu sự tức giận. “Bà ta đã đi quá xa rồi. Lại còn cấu kết với người Tleilaxu!”"
+    },
+    {
+      "id": "c025_p0097",
+      "en": "“Will Patrin kill her?”",
+      "vi": "“Patrin có giết bà ta không?”"
+    },
+    {
+      "id": "c025_p0098",
+      "en": "“I don’t know nor do I care!”",
+      "vi": "“Ta không biết và cũng chẳng thèm quan tâm!”"
+    },
+    {
+      "id": "c025_p0099",
+      "en": "Outside the door, Schwangyu spoke with anger, her voice loud and quite clear: “Are we just going to wait here, Bashar?”",
+      "vi": "Bên ngoài cánh cửa, giọng Schwangyu vang lên đầy phẫn nộ, cao và vô cùng rõ ràng: “Chẳng lẽ chúng ta cứ đứng đây chờ đợi thế này thôi sao, Bashar?”"
+    },
+    {
+      "id": "c025_p0100",
+      "en": "“You can leave anytime you wish.” That was Teg.",
+      "vi": "“Cô có thể rời đi bất cứ lúc nào cô muốn.” Đó là tiếng của Teg."
+    },
+    {
+      "id": "c025_p0101",
+      "en": "“But I can’t enter the south tunnel!”",
+      "vi": "“Nhưng ta không thể vào đường hầm phía nam!”"
+    },
+    {
+      "id": "c025_p0102",
+      "en": "Schwangyu sounded petulant. Lucilla knew it for something the old woman did deliberately. What was she planning? Teg must be very cautious now. He had been clever out there, revealing for Lucilla the gaps in Schwangyu’s control, but they had not plumbed Schwangyu’s resources. Lucilla wondered if she should leave Duncan here and return to Teg’s side.",
+      "vi": "Giọng Schwangyu nghe có vẻ cáu kỉnh. Lucilla thừa biết đó là một chiêu trò mà mụ già cố tình bày ra. Mụ đang mưu tính điều gì? Lúc này Teg phải hết sức cẩn trọng. Ông đã rất khôn ngoan khi vạch trần cho Lucilla thấy những lỗ hổng trong khả năng tự chủ của Schwangyu, nhưng họ vẫn chưa dò thấu tận cùng nguồn lực của mụ. Lucilla tự hỏi liệu cô có nên để Duncan ở lại đây và quay về bên cạnh Teg hay không."
+    },
+    {
+      "id": "c025_p0103",
+      "en": "Teg said: “You can go now but I advise you not to return to your quarters.”",
+      "vi": "Teg đáp: “Cô có thể đi ngay bây giờ, nhưng ta khuyên cô không nên quay về phòng của mình.”"
+    },
+    {
+      "id": "c025_p0104",
+      "en": "“And why not?” Schwangyu sounded surprised, really surprised and not covering it well.",
+      "vi": "“Và tại sao lại không?” Giọng Schwangyu lộ vẻ kinh ngạc, thực sự kinh ngạc và mụ che giấu điều đó không khéo cho lắm."
+    },
+    {
+      "id": "c025_p0105",
+      "en": "“One moment,” Teg said.",
+      "vi": "“Đợi một chút,” Teg nói."
+    },
+    {
+      "id": "c025_p0106",
+      "en": "Lucilla became aware of shouting at a distance. A heavy thumping explosion sounded from nearby and then another one more distant. Dust sifted from the cornice above the door to Teg’s sitting room.",
+      "vi": "Lucilla thoáng nghe tiếng hò hét từ đằng xa. Một tiếng nổ chấn động vang lên từ gần đó, rồi tiếp tục một tiếng nổ thứ hai ở xa hơn. Bụi rơi lả tả từ gờ tường bên trên cửa phòng khách của Teg."
+    },
+    {
+      "id": "c025_p0107",
+      "en": "“What was that?” Schwangyu again, her voice overly loud.",
+      "vi": "“Thứ gì thế?” Lại là tiếng của Schwangyu, giọng mụ cao vút một cách thái quá."
+    },
+    {
+      "id": "c025_p0108",
+      "en": "Lucilla moved to place herself between Duncan and the wall to the hallway.",
+      "vi": "Lucilla di chuyển để chắn giữa Duncan và bức tường hướng ra hành lang."
+    },
+    {
+      "id": "c025_p0109",
+      "en": "Duncan stared at the door, his body poised for defense.",
+      "vi": "Duncan dán mắt vào cánh cửa, cơ thể trong tư thế sẵn sàng phòng thủ."
+    },
+    {
+      "id": "c025_p0110",
+      "en": "“That first blast was what I expected them to do.” Teg again. “The second, I fear, was what *they* did not expect.”",
+      "vi": "“Vụ nổ đầu tiên là những gì ta dự tính chúng sẽ làm.” Teg nói tiếp. “Vụ nổ thứ hai, ta e rằng, là điều mà *chính chúng* đã không ngờ tới.”"
+    },
+    {
+      "id": "c025_p0111",
+      "en": "A whistle piped nearby loud enough to cover something Schwangyu said.",
+      "vi": "Một tiếng còi hú vang lên ở gần đó, đủ lớn để lấn át lời Schwangyu vừa thốt lên."
+    },
+    {
+      "id": "c025_p0112",
+      "en": "“That’s it, Bashar!” Patrin.",
+      "vi": "“Xong rồi, thưa Bashar!” Tiếng của Patrin."
+    },
+    {
+      "id": "c025_p0113",
+      "en": "“What is happening?” Schwangyu demanded.",
+      "vi": "“Chuyện gì đang xảy ra vậy?” Schwangyu gặng hỏi."
+    },
+    {
+      "id": "c025_p0114",
+      "en": "“The first explosion, dear Reverend Mother, was your quarters being destroyed by our attackers. The second explosion was us destroying the attackers.”",
+      "vi": "“Vụ nổ đầu tiên, thưa Thánh Mẫu kính mến, là việc phòng ở của bà đã bị lực lượng tấn công của chúng ta phá hủy. Vụ nổ thứ hai là việc chúng ta tiêu diệt toán kẻ tấn công.”"
+    },
+    {
+      "id": "c025_p0115",
+      "en": "“I just got the signal, Bashar!” Patrin again. “We got them all. They came down by floater from the no-ship just as you expected.”",
+      "vi": "“Tôi vừa nhận được tín hiệu, thưa Bashar!” Patrin báo cáo tiếp. “Chúng ta đã tóm gọn toàn bộ bọn chúng. Chúng dùng phi cơ hạ cánh từ con tàu-vô-định xuống đúng như ngài đã dự đoán.”"
+    },
+    {
+      "id": "c025_p0116",
+      "en": "“The ship?” Teg’s voice was full of angry demand.",
+      "vi": "“Còn con tàu?” Giọng Teg đầy vẻ gay gắt chất vấn."
+    },
+    {
+      "id": "c025_p0117",
+      "en": "“Destroyed the instant it came through the space fold. No survivors.”",
+      "vi": "“Đã bị tiêu diệt ngay khoảnh khắc nó vượt qua không gian gấp khúc. Không còn ai sống sót.”"
+    },
+    {
+      "id": "c025_p0118",
+      "en": "“You fools!” Schwangyu screamed. “Do you know what you’ve done?”",
+      "vi": "“Đồ lũ ngu ngốc!” Schwangyu thét lên. “Các ngươi có biết mình vừa làm gì không?”"
+    },
+    {
+      "id": "c025_p0119",
+      "en": "“I carried out my orders to protect that boy from any attack,” Teg said. “By the way, weren’t you supposed to be in your quarters at this hour?”",
+      "vi": "“Ta đã thực hiện mệnh lệnh bảo vệ cậu bé đó khỏi mọi cuộc tấn công,” Teg nói. “Nhân tiện, chẳng phải giờ này bà phải ở trong phòng của mình sao?”"
+    },
+    {
+      "id": "c025_p0120",
+      "en": "“What?”",
+      "vi": "“Cái gì?”"
+    },
+    {
+      "id": "c025_p0121",
+      "en": "“They were after you when they blasted your quarters. The Tleilaxu are very dangerous, Reverend Mother.”",
+      "vi": "“Chúng nhắm vào bà khi chúng cho nổ tung phòng của bà đấy. Người Tleilaxu rất nguy hiểm, thưa Thánh Mẫu.”"
+    },
+    {
+      "id": "c025_p0122",
+      "en": "“I don’t believe you!”",
+      "vi": "“Ta không tin ngươi!”"
+    },
+    {
+      "id": "c025_p0123",
+      "en": "“I suggest you go look. Patrin, let her pass.”",
+      "vi": "“Tôi đề nghị bà cứ đi xem thử. Patrin, hãy để bà ấy qua.”"
+    },
+    {
+      "id": "c025_p0124",
+      "en": "As she listened, Lucilla heard the unspoken argument. The Mentat Bashar had been trusted here more than a Reverend Mother and Schwangyu knew it. She would be desperate. That was clever, suggesting her quarters had been destroyed. She might not believe it, though. Foremost in Schwangyu’s mind now would be the realization that both Teg and Lucilla recognized her complicity in the attack. There was no telling how many others were aware of this. Patrin knew, of course.",
+      "vi": "Vừa lắng nghe, Lucilla vừa nhận ra cuộc tranh cãi ngầm. Vị Bashar kiêm Mentat đã giành được sự tín nhiệm ở đây hơn cả một Thánh Mẫu, và Schwangyu thừa điều đó. Bà ta hẳn đang tuyệt vọng. Thật khôn ngoan khi ám chỉ rằng phòng ở của bà ta đã bị phá hủy. Dù vậy, có lẽ bà ta sẽ không tin ngay. Điều quan trọng nhất trong tâm trí Schwangyu lúc này là nhận thức rằng cả Teg và Lucilla đều đã nhận ra sự đồng lõa của bà ta trong vụ tấn công. Không thể biết chắc có bao nhiêu kẻ khác cũng đã hay biết chuyện này. Đương nhiên là Patrin biết."
+    },
+    {
+      "id": "c025_p0125",
+      "en": "Duncan stared at the closed door, his head tipped slightly to the right. There was a curious expression on his face, as though he saw through the door and actually watched the people out there.",
+      "vi": "Duncan đăm đăm nhìn cánh cửa khép kín, đầu hơi nghiêng sang phải. Trên gương mặt cậu xuất hiện một vẻ tò mò kỳ lạ, tựa như cậu có thể nhìn thấu qua cánh cửa và đang thực sự quan sát những kẻ ngoài kia vậy."
+    },
+    {
+      "id": "c025_p0126",
+      "en": "Schwangyu spoke, the most careful control in her voice. “I don’t believe my quarters were destroyed.” She knew Lucilla was listening.",
+      "vi": "Schwangyu lên tiếng, giọng nói được kìm nén hết mức có thể. “Ta không tin phòng của ta đã bị phá hủy đâu.” Bà ta thừa biết Lucilla đang lắng nghe."
+    },
+    {
+      "id": "c025_p0127",
+      "en": "“There is only one way to make sure,” Teg said.",
+      "vi": "“Chỉ có một cách để chắc chắn thôi,” Teg nói."
+    },
+    {
+      "id": "c025_p0128",
+      "en": "*Clever!* Lucilla thought. Schwangyu could not make a decision until she was certain whether the Tleilaxu had acted treacherously.",
+      "vi": "*Thật khôn ngoan!* Lucilla thầm nghĩ. Schwangyu không thể đưa ra quyết định nào cho đến khi bà ta tận mắt xác định liệu người Tleilaxu có phản trắc hay không."
+    },
+    {
+      "id": "c025_p0129",
+      "en": "“You will wait here for me, then! That’s an order!” Lucilla heard the swish of Schwangyu’s robes as the Reverend Mother departed.",
+      "vi": "“Các ngươi sẽ đợi ta ở đây! Đó là mệnh lệnh!” Lucilla nghe thấy tiếng y phục của Schwangyu sột soạt khi vị Thánh Mẫu bước đi."
+    },
+    {
+      "id": "c025_p0130",
+      "en": "*Very bad emotional control,* Lucilla thought. What this revealed about Teg, though, was equally disturbing. *He did it to her!* Teg had kept a Reverend Mother off balance.",
+      "vi": "*Khả năng kiểm soát cảm xúc thật quá kém,* Lucilla nghĩ. Tuy nhiên, những điều này bộc lộ về Teg lại mang đến một nỗi bất an không kém. *Lão đã chơi trò tâm lý với bà ta!* Teg đã khiến một vị ThánhMẫu phải mất đi sự bình tĩnh."
+    },
+    {
+      "id": "c025_p0131",
+      "en": "The door in front of Duncan swung open. Teg stood there, one hand on the latch. “Quick!” Teg said. “We must be out of the Keep before she returns.”",
+      "vi": "Cánh cửa trước mặt Duncan bật mở. Teg đứng đó, một tay đặt trên chốt cửa. “Nhanh lên!” Teg giục. “Chúng ta phải rời khỏi Thành lũy trước khi bà ta quay lại.”"
+    },
+    {
+      "id": "c025_p0132",
+      "en": "“Out of the Keep?” Lucilla did not hide her shock.",
+      "vi": "“Rời khỏi Thành lũy ư?” Lucilla không giấu được vẻ kinh ngạc."
+    },
+    {
+      "id": "c025_p0133",
+      "en": "“Quick, I say! Patrin has prepared a way for us.”",
+      "vi": "“Mau lên, ta bảo thế! Patrin đã dọn sẵn một con đường cho chúng ta rồi.”"
+    },
+    {
+      "id": "c025_p0134",
+      "en": "“But I must—”",
+      "vi": "“Nhưng tôi phải—”"
+    },
+    {
+      "id": "c025_p0135",
+      "en": "“You must nothing! Come as you are. Follow me or we will be forced to take you.”",
+      "vi": "“Cô chẳng phải làm gì hết! Cứ thế mà đi. Theo tôi ngay, nếu không chúng tôi buộc phải dùng vũ lực với cô đấy.”"
+    },
+    {
+      "id": "c025_p0136",
+      "en": "“Do you really think you could take a . . .” Lucilla broke off. This was a new Teg in front of her and she knew he would not have made such a threat unless he was prepared to carry it out.",
+      "vi": "“Anh thực sự nghĩ mình có thể bắt ép một . . .” Lucilla nghẹn lời. Một con người hoàn toàn mới của Teg đang đứng trước mặt cô, và cô thừa hiểu lão sẽ không thốt ra lời đe dọa ấy trừ khi đã chuẩn bị sẵn sàng để thực hiện nó."
+    },
+    {
+      "id": "c025_p0137",
+      "en": "“Very well,” she said. She took Duncan’s hand and followed Teg out of his quarters.",
+      "vi": "“Được rồi,” cô nói. Cô nắm lấy tay Duncan và bước theo Teg rời khỏi căn phòng."
+    },
+    {
+      "id": "c025_p0138",
+      "en": "Patrin stood in the hallway looking to his right. “She’s gone,” the old man said. He looked at Teg. “You know what to do, Bashar?”",
+      "vi": "Patrin đang đứng ở hành lang, mắt hướng về phía bên phải. “Bà ta đi rồi,” lão già nói. Lão nhìn Teg. “Ngài biết phải làm gì chứ, thưa Bashar?”"
+    },
+    {
+      "id": "c025_p0139",
+      "en": "“Pat!”",
+      "vi": "“Pat!”"
+    },
+    {
+      "id": "c025_p0140",
+      "en": "Lucilla had never before heard Teg use the batman’s diminutive name.",
+      "vi": "Lucilla chưa bao giờ nghe thấy Teg gọi người hầu cận của mình bằng cái tên thân mật đó trước đây."
+    },
+    {
+      "id": "c025_p0141",
+      "en": "Patrin grinned, a gleaming full-toothed smile. “Sorry, Bashar. The excitement, you know. I’ll leave you to it, then. I have my part to play.”",
+      "vi": "Patrin cười toe toét, khoe trọn hàm răng trắng bóng. “Xin lỗi, thưa Bashar. Sự náo động này đấy, ngài biết rồi đấy. Vậy tôi để ngài tự lo việc đó nhé. Tôi còn phần việc của mình phải làm.”"
+    },
+    {
+      "id": "c025_p0142",
+      "en": "Teg waved Lucilla and Duncan down the hallway to the right. She obeyed and heard Teg close on her heels. Duncan’s hand was sweaty in her hand. He pulled free and strode beside her without looking back.",
+      "vi": "Teg ra hiệu cho Lucilla và Duncan đi xuống hành lang bên phải. Cô tuân lệnh và nghe thấy tiếng bước chân Teg sát nút phía sau. Bàn tay Duncan đẫm mồ hôi trong tay cô. Cậu giật tay ra và rảo bước bên cạnh cô mà không ngoảnh lại."
+    },
+    {
+      "id": "c025_p0143",
+      "en": "The suspensor-drop at the end of the hallway was guarded by two of Teg’s own people. He nodded to them. “Nobody follows.”",
+      "vi": "Buồng thả phản trọng lực ở cuối hành lang được canh gác bởi hai người của chính Teg. Lão gật đầu với họ. “Không ai được phép bám theo.”"
+    },
+    {
+      "id": "c025_p0144",
+      "en": "They spoke in unison: “Right, Bashar.”",
+      "vi": "Họ đồng thanh đáp: “Rõ, thưa Bashar.”"
+    },
+    {
+      "id": "c025_p0145",
+      "en": "Lucilla realized as she entered the drop with Duncan and Teg that she had chosen sides in a dispute whose workings she did not fully understand. She could feel the movements of the Sisterhood’s politics like a swift current of water pouring all around her. Usually, the movement remained mostly a gentle wave washing the strand, but now she sensed a great destructive surge preparing to thunder its surf upon her.",
+      "vi": "Khi bước vào buồng thả cùng Duncan và Teg, Lucilla chợt nhận ra mình đã chọn phe trong một cuộc tranh chấp mà cô chưa hiểu hết mọi cơ vận hành của nó. Cô có thể cảm nhận những chuyển động trong chính trị của Hội Chị Em tựa như dòng nước xiết cuồn cuộn vây quanh mình. Thường thì những chuyển động ấy chỉ là gợn sóng nhẹ vỗ bờ, nhưng giờ đây, cô linh cảm một đợt sóng thần sức tàn phá khổng lồ đang chực trào gầm rú đổ ập lên người mình."
+    },
+    {
+      "id": "c025_p0146",
+      "en": "Duncan spoke as they emerged into the sorting chamber for the south pillbox.",
+      "vi": "Duncan cất lời khi họ bước ra căn phòng phân loại dành cho trạm châu lũy phía nam."
+    },
+    {
+      "id": "c025_p0147",
+      "en": "“We should all be armed,” he said.",
+      "vi": "“Tất cả chúng ta đều nên vũ trang,” cậu nói."
+    },
+    {
+      "id": "c025_p0148",
+      "en": "“We will be very soon,” Teg said. “And I hope you’re prepared to kill anyone who tries to stop us.”",
+      "vi": "“Chúng ta sẽ có vũ khí rất sớm thôi,” Teg nói. “Và ta hy vọng cậu đã sẵn sàng giết bất cứ kẻ nào dám ngáng đường chúng ta.”"
+    }
+  ]
+}

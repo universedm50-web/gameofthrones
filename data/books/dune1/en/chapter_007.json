@@ -1,0 +1,40 @@
+{
+  "chapter_id": "chapter_007",
+  "source_file": "xhtml/toc.xhtml",
+  "title_en": "Contents",
+  "section_type": "front_matter",
+  "paragraphs": [
+    {
+      "id": "c007_p0001",
+      "en": "APPENDIX I: The Ecology of Dune"
+    },
+    {
+      "id": "c007_p0002",
+      "en": "APPENDIX II: The Religion of Dune"
+    },
+    {
+      "id": "c007_p0003",
+      "en": "APPENDIX III: Report on Bene Gesserit Motives and Purposes"
+    },
+    {
+      "id": "c007_p0004",
+      "en": "APPENDIX IV: The Almanak en-Ashraf (Selected Excerpts of the Noble Houses)"
+    },
+    {
+      "id": "c007_p0005",
+      "en": "Terminology of the Imperium"
+    },
+    {
+      "id": "c007_p0006",
+      "en": "Cartographic Notes"
+    },
+    {
+      "id": "c007_p0007",
+      "en": "Map"
+    },
+    {
+      "id": "c007_p0008",
+      "en": "Afterword by Brian Herbert"
+    }
+  ]
+}

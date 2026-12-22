@@ -1,0 +1,104 @@
+{
+  "chapter_id": "chapter_009",
+  "source_file": "xhtml/09_Chapter_1.xhtml",
+  "title_en": "Chapter 1",
+  "title_vi": "Chương 1",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c009_p0001",
+      "en": "Such a rich store of myths enfolds Paul Muad’Dib, the Mentat Emperor, and his sister, Alia, it is difficult to see the real persons behind these veils. But there were, after all, a man born Paul Atreides and a woman born Alia. Their flesh was subject to space and time. And even though their oracular powers placed them beyond the usual limits of time and space, they came from human stock. They experienced real events which left real traces upon a real universe. To understand them, it must be seen that their catastrophe was the catastrophe of all mankind. This work is dedicated, then, not to Muad’Dib or his sister, but to their heirs—to all of us.",
+      "vi": "Một kho tàng huyền thoại đồ sộ như vậy đã bao bọc lấy Paul Muad’Dib, vị Hoàng đế Mentat, cùng người em gái Alia của ngài, khiến ta khó lòng nhìn thấy những con người thực sự đằng sau những bức màn đó. Nhưng suy cho cùng, vẫn có một người đàn ông tên là Paul Atreides và một người phụ nữ tên là Alia. Da thịt họ vẫn chịu sự chi phối của không gian và thời gian. Và dù cho khả năng tiên tri đã đưa họ vượt ra ngoài những giới hạn thông thường của thời gian và không gian, họ vẫn xuất thân từ dòng giống con người. Họ đã trải qua những sự kiện có thật, để lại những dấu vết thực sự trên một vũ trụ có thật. Để thấu hiểu họ, ta phải thấy rằng thảm kịch của họ chính là thảm kịch của toàn nhân loại. Vì vậy, tác phẩm này không dành riêng cho Muad’Dib hay em gái ngài, mà dành cho những người thừa kế của họ—dành cho tất cả chúng ta."
+    },
+    {
+      "id": "c009_p0002",
+      "en": "—DEDICATION IN THE MUAD’DIB CONCORDANCE AS COPIED FROM THE TABLA MEMORIUM OF THE MAHDI SPIRIT CULT",
+      "vi": "—LỜI ĐỀ TẶNG TRONG BỘ MUAD’DIB CONCORDANCE ĐƯỢC SAO CHÉP TỪ TABLA MEMORIUM CỦA GIÁO PHÁI TÔN THỜ MAHDI"
+    },
+    {
+      "id": "c009_p0003",
+      "en": "Muad’Dib’s Imperial reign generated more historians than any other era in human history. Most of them argued a particular viewpoint, jealous and sectarian, but it says something about the peculiar impact of this man that he aroused such passions on so many diverse worlds.",
+      "vi": "Triều đại của Muad’Dib đã sản sinh ra nhiều sử gia hơn bất kỳ thời đại nào khác trong lịch sử nhân loại. Hầu hết họ đều tranh luận từ một quan điểm riêng biệt, đầy đố kỵ và bè phái, nhưng việc ngài khơi dậy những cảm xúc mãnh liệt như vậy trên biết bao thế giới khác nhau đã nói lên phần nào tầm ảnh hưởng kỳ lạ của con người này."
+    },
+    {
+      "id": "c009_p0004",
+      "en": "Of course, he contained the ingredients of history, ideal and idealized. This man, born Paul Atreides in an ancient Great Family, received the deep *prana-bindu* training from the Lady Jessica, his Bene Gesserit mother, and had through this a superb control over muscles and nerves. But more than that, he was a *mentat*, an intellect whose capacities surpassed those of the religiously proscribed mechanical computers used by the ancients.",
+      "vi": "Tất nhiên, ngài chứa đựng những yếu tố của lịch sử, cả lý tưởng lẫn được lý tưởng hóa. Người đàn ông này, sinh ra là Paul Atreides trong một Đại Gia tộc cổ xưa, đã nhận được sự huấn luyện *prana-bindu* sâu sắc từ Phu nhân Jessica, người mẹ thuộc dòng Bene Gesserit của ngài, và nhờ đó ngài có khả năng kiểm soát cơ bắp và thần kinh tuyệt vời. Nhưng hơn thế nữa, ngài còn là một *mentat*, một trí tuệ có năng lực vượt xa những chiếc máy tính cơ khí vốn đã bị tôn giáo cấm đoán từ thời cổ đại."
+    },
+    {
+      "id": "c009_p0005",
+      "en": "Above all else, Muad’Dib was the *kwisatz haderach* which the Sisterhood’s breeding program had sought across thousands of generations.",
+      "vi": "Trên hết thảy, Muad’Dib chính là *kwisatz haderach* mà chương trình nhân giống của Hội Nữ tu đã tìm kiếm qua hàng ngàn thế hệ."
+    },
+    {
+      "id": "c009_p0006",
+      "en": "The kwisatz haderach, then, the one who could be “many places at once,” this prophet, this man through whom the Bene Gesserit hoped to control human destiny—this man became Emperor Muad’Dib and executed a marriage of convenience with a daughter of the Padishah Emperor he had defeated.",
+      "vi": "Vậy nên, kwisatz haderach, người có thể “hiện diện ở nhiều nơi cùng một lúc”, vị tiên tri này, con người mà qua đó Bene Gesserit hy vọng sẽ kiểm soát được vận mệnh nhân loại—người đàn ông này đã trở thành Hoàng đế Muad’Dib và thực hiện một cuộc hôn nhân chính trị với con gái của vị Hoàng đế Padishah mà ngài đã đánh bại."
+    },
+    {
+      "id": "c009_p0007",
+      "en": "Think on the paradox, the failure implicit in this moment, for you surely have read other histories and know the surface facts. Muad’Dib’s wild Fremen did, indeed, overwhelm the Padishah Shaddam IV. They toppled the Sardaukar legions, the allied forces of the Great Houses, the Harkonnen armies and the mercenaries bought with money voted in the Landsraad. He brought the Spacing Guild to its knees and placed his own sister, Alia, on the religious throne the Bene Gesserit had thought their own.",
+      "vi": "Hãy suy ngẫm về nghịch lý, về sự thất bại tiềm ẩn trong khoảnh khắc này, vì chắc hẳn bạn đã đọc những cuốn sử khác và biết những sự kiện bề nổi. Những người Fremen hoang dã của Muad’Dib quả thực đã đánh bại Hoàng đế Padishah Shaddam IV. Họ lật đổ các quân đoàn Sardaukar, các lực lượng đồng minh của các Đại Gia tộc, quân đội Harkonnen và cả đám lính đánh thuê được mua bằng tiền từ Hội đồng Landsraad. Ngài đã buộc Hiệp hội Không gian (Spacing Guild) phải quỳ gối và đưa em gái mình, Alia, lên ngôi vị tôn giáo mà Bene Gesserit từng nghĩ là của riêng họ."
+    },
+    {
+      "id": "c009_p0008",
+      "en": "He did all these things and more.",
+      "vi": "Ngài đã làm tất cả những điều đó và hơn thế nữa."
+    },
+    {
+      "id": "c009_p0009",
+      "en": "Muad’Dib’s Qizarate missionaries carried their religious war across space in a Jihad whose major impetus endured only twelve standard years, but in that time, religious colonialism brought all but a fraction of the human universe under one rule.",
+      "vi": "Các nhà truyền giáo Qizarate của Muad’Dib đã mang cuộc chiến tranh tôn giáo của họ đi khắp không gian trong một cuộc Thánh chiến mà động lực chính chỉ kéo dài mười hai năm tiêu chuẩn, nhưng trong khoảng thời gian đó, chủ nghĩa thực dân tôn giáo đã đưa gần như toàn bộ vũ trụ nhân loại vào dưới một sự cai trị duy nhất."
+    },
+    {
+      "id": "c009_p0010",
+      "en": "He did this because capture of Arrakis, that planet known more often as Dune, gave him a monopoly over the ultimate coin of the realm—the geriatric spice, melange, the poison that gave life.",
+      "vi": "Ngài làm được điều này vì việc chiếm được Arrakis, hành tinh thường được biết đến với cái tên Dune, đã cho ngài quyền độc quyền đối với loại tiền tệ tối thượng của đế quốc—hương liệu (Melange) trường sinh, thứ thuốc độc mang lại sự sống."
+    },
+    {
+      "id": "c009_p0011",
+      "en": "Here was another ingredient of ideal history: a material whose psychic chemistry unraveled Time. Without melange, the Sisterhood’s Reverend Mothers could not perform their feats of observation and human control. Without melange, the Guild’s Steersmen could not navigate across space. Without melange, billions upon billions of Imperial citizens would die of addictive withdrawal.",
+      "vi": "Đây là một yếu tố khác của lịch sử lý tưởng: một loại vật chất có hóa học tâm linh làm sáng tỏ Thời gian. Nếu không có hương liệu (Melange), các Thánh Mẫu (Reverend Mother) của Hội Nữ tu không thể thực hiện các kỳ công quan sát và kiểm soát con người. Nếu không có hương liệu (Melange), các Hoa tiêu của Hiệp hội không thể điều hướng xuyên không gian. Nếu không có hương liệu (Melange), hàng tỷ tỷ công dân Đế Quốc sẽ chết vì hội chứng cai nghiện."
+    },
+    {
+      "id": "c009_p0012",
+      "en": "Without melange, Paul-Muad’Dib could not prophesy.",
+      "vi": "Nếu không có hương liệu (Melange), Paul-Muad’Dib không thể tiên tri."
+    },
+    {
+      "id": "c009_p0013",
+      "en": "We know this moment of supreme power contained failure. There can be only one answer, that completely accurate and total prediction is lethal.",
+      "vi": "Chúng ta biết khoảnh khắc quyền lực tối thượng này chứa đựng cả sự thất bại. Chỉ có thể có một câu trả lời duy nhất, đó là việc dự đoán hoàn toàn chính xác và tuyệt đối là một điều chết chóc."
+    },
+    {
+      "id": "c009_p0014",
+      "en": "Other histories say Muad’Dib was defeated by obvious plotters—the Guild, the Sisterhood and the scientific amoralists of the Bene Tleilax with their Face-Dancer disguises. Other histories point out the spies in Muad’Dib’s household. They make much of the Dune Tarot which clouded Muad’Dib’s powers of prophecy. Some show how Muad’Dib was made to accept the services of a *ghola*, the flesh brought back from the dead and trained to destroy him. But certainly they must know this ghola was Duncan Idaho, the Atreides lieutenant who perished saving the life of the young Paul.",
+      "vi": "Các cuốn sử khác nói rằng Muad’Dib bị đánh bại bởi những kẻ âm mưu lộ liễu—Hiệp hội, Hội Nữ tu và những kẻ vô đạo đức khoa học của Bene Tleilax với những lớp ngụy trang Face-Dancer. Các cuốn sử khác chỉ ra những kẻ gián điệp trong gia đình Muad’Dib. Họ nhấn mạnh vào bộ bài Dune Tarot đã làm lu mờ khả năng tiên tri của Muad’Dib. Một số cho thấy cách Muad’Dib bị buộc phải chấp nhận sự phục vụ của một *ghola*, xác thịt được đưa trở về từ cõi chết và được huấn luyện để tiêu diệt ngài. Nhưng chắc chắn họ phải biết rằng ghola này chính là Duncan Idaho, vị trung úy của Atreides, người đã hy sinh để cứu mạng Paul khi còn trẻ."
+    },
+    {
+      "id": "c009_p0015",
+      "en": "Yet, they delineate the Qizarate cabal guided by Korba the Panegyrist. They take us step by step through Korba’s plan to make a martyr of Muad’Dib and place the blame on Chani, the Fremen concubine.",
+      "vi": "Tuy nhiên, họ lại phác họa âm mưu Qizarate dưới sự dẫn dắt của Korba kẻ Tán tụng. Họ dẫn dắt chúng ta từng bước qua kế hoạch của Korba nhằm biến Muad’Dib thành một vị tử vì đạo và đổ lỗi cho Chani, người thiếp Fremen của ngài."
+    },
+    {
+      "id": "c009_p0016",
+      "en": "How can any of this explain the facts as history has revealed them? They cannot. Only through the lethal nature of prophecy can we understand the failure of such enormous and far-seeing power.",
+      "vi": "Làm sao bất kỳ điều nào trong số này có thể giải thích các sự kiện như lịch sử đã phơi bày? Chúng không thể. Chỉ thông qua bản chất chết chóc của lời tiên tri, chúng ta mới có thể hiểu được sự thất bại của một quyền lực to lớn và nhìn xa trông rộng đến thế."
+    },
+    {
+      "id": "c009_p0017",
+      "en": "Hopefully, other historians will learn something from this revelation.",
+      "vi": "Hy vọng rằng, các sử gia khác sẽ học được điều gì đó từ sự tiết lộ này."
+    },
+    {
+      "id": "c009_p0018",
+      "en": "—Analysis of History: Muad’Dib",
+      "vi": "—Phân tích Lịch sử: Muad’Dib"
+    },
+    {
+      "id": "c009_p0019",
+      "en": "by Bronso of Ix",
+      "vi": "bởi Bronso xứ Ix"
+    }
+  ]
+}

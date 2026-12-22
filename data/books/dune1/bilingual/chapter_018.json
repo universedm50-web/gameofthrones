@@ -1,0 +1,659 @@
+{
+  "chapter_id": "chapter_018",
+  "source_file": "xhtml/chapter010.xhtml",
+  "title_en": "Chapter 10",
+  "title_vi": "Chương 10",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c018_p0001",
+      "en": "What had the Lady Jessica to sustain her in her time of trial? Think you carefully on this Bene Gesserit proverb and perhaps you will see: “Any road followed precisely to its end leads precisely nowhere. Climb the mountain just a little bit to test that it’s a mountain. From the top of the mountain, you cannot see the mountain.”",
+      "vi": "Phu nhân Jessica đã có điều gì chống đỡ trong những giờ phút thử thách của bà? Hãy ngẫm nghĩ thật kỹ về câu châm ngôn Bene Gesserit này và có lẽ ngươi sẽ hiểu: “Mọi con đường được đi chính xác đến tận cùng đều dẫn đến một nơi chẳng có gì. Hãy leo lên ngọn núi chỉ một chút để kiểm chứng đó là một ngọn núi. Từ đỉnh núi, ngươi không thể nhìn thấy ngọn núi.”"
+    },
+    {
+      "id": "c018_p0002",
+      "en": "—FROM “MUAD’DIB: FAMILY COMMENTARIES”\nBY THE PRINCESS IRULAN",
+      "vi": "—TRÍCH “MUAD’DIB: NHỮNG BÌNH LUẬN GIA ĐÌNH”\nBỞI CÔNG CHÚA IRULAN"
+    },
+    {
+      "id": "c018_p0003",
+      "en": "At the end of the south wing, Jessica found a metal stair spiraling up to an oval door. She glanced back down the hall, again up at the door.",
+      "vi": "Cuối dãy hành lang phía nam, Jessica tìm thấy một chiếc cầu thang kim loại xoắn ốc dẫn lên một cánh cửa hình bầu dục. Bà liếc nhìn xuống hành lang một lần nữa, rồi ngước nhìn cánh cửa."
+    },
+    {
+      "id": "c018_p0004",
+      "en": "*Oval?* she wondered. *What an odd shape for a door in a house.*",
+      "vi": "*Hình bầu dục ư?* bà tự hỏi. *Thật là một hình thù kỳ lạ cho cánh cửa trong một ngôi nhà.*"
+    },
+    {
+      "id": "c018_p0005",
+      "en": "Through the windows beneath the spiral stair she could see the great white sun of Arrakis moving on toward evening. Long shadows stabbed down the hall. She returned her attention to the stairs. Harsh sidelighting picked out bits of dried earth on the open metalwork of the steps.",
+      "vi": "Qua những khung cửa sổ phía dưới chân cầu thang, bà có thể nhìn thấy mặt trời trắng vĩ đại của Arrakis đang dịch chuyển về phía chiều tà. Những chiếc bóng dài cắm phập xuống hành lang. Bà quay lại chú ý đến bậc thang. Ánh sáng xiên gay gắt làm nổi bật những vệt đất khô trên khung kim loại hở của các bậc."
+    },
+    {
+      "id": "c018_p0006",
+      "en": "Jessica put a hand on the rail, began to climb. The rail felt cold under her sliding palm. She stopped at the door, saw it had no handle, but there was a faint depression on the surface of it where a handle should have been.",
+      "vi": "Jessica đặt một tay lên thanh vịn, bắt đầu leo lên. Thanh vịn lạnh ngắt dưới lòng bàn tay đang trượt của bà. Bà dừng lại trước cánh cửa, thấy nó không có tay nắm, nhưng trên bề mặt có một vết lõm mờ ảo ngay vị trí lẽ ra phải có tay nắm."
+    },
+    {
+      "id": "c018_p0007",
+      "en": "*Surely not a palm lock*, she told herself. *A palm lock must be keyed to one individual’s hand shape and palm lines.* But it looked like a palm lock. And there were ways to open any palm lock—as she had learned at school.",
+      "vi": "*Chắc chắn không phải ổ khóa lòng bàn tay rồi*, bà tự nhủ. *Ổ khóa lòng bàn tay phải được mã hóa theo hình dáng bàn tay và đường chỉ tay của một cá nhân.* Nhưng nó trông giống ổ khóa lòng bàn tay thật. Và luôn có cách để mở bất kỳ ổ khóa lòng bàn tay nào—như bà đã học được ở trường."
+    },
+    {
+      "id": "c018_p0008",
+      "en": "Jessica glanced back to make certain she was unobserved, placed her palm against the depression in the door. The most gentle of pressures to distort the lines—a turn of the wrist, another turn, a sliding twist of the palm across the surface.",
+      "vi": "Jessica liếc nhìn lại để chắc chắn không ai nhìn thấy, áp lòng bàn tay vào chỗ lõm trên cửa. Một lực ấn nhẹ nhàng nhất để làm biến dạng các đường nét—một cú xoay cổ tay, một cú xoay nữa, một cái trượt uốn lượn của lòng bàn tay trên bề mặt."
+    },
+    {
+      "id": "c018_p0009",
+      "en": "She felt the click.",
+      "vi": "Bà nghe thấy tiếng cách."
+    },
+    {
+      "id": "c018_p0010",
+      "en": "But there were hurrying footsteps in the hall beneath her. Jessica lifted her hand from the door, turned, saw Mapes come to the foot of the stairs.",
+      "vi": "Nhưng có những tiếng bước chân vội vã ở hành lang bên dưới. Jessica rút tay khỏi cửa, quay lại, thấy Mapes đang tiến đến chân cầu thang."
+    },
+    {
+      "id": "c018_p0011",
+      "en": "“There are men in the great hall say they’ve been sent by the Duke to get young master Paul,” Mapes said. “They’ve the ducal signet and the guard has identified them.” She glanced at the door, back to Jessica.",
+      "vi": "“Có những người ở đại sảnh nói rằng họ được Công tước phái đến để đón thiếu gia Paul,” Mapes nói. “Họ mang theo ấn triện của Công tước và đội vệ binh đã xác nhận danh tính.” Ả liếc nhìn cánh cửa, rồi quay lại nhìn Jessica."
+    },
+    {
+      "id": "c018_p0012",
+      "en": "*A cautious one, this Mapes*, Jessica thought. *That’s a good sign.*",
+      "vi": "*Con mụ Mapes này thật cẩn trọng*, Jessica nghĩ. *Đó là một dấu hiệu tốt.*"
+    },
+    {
+      "id": "c018_p0013",
+      "en": "“He’s in the fifth room from this end of the hall, the small bedroom,” Jessica said. “If you have trouble waking him, call on Dr. Yueh in the next room. Paul may require a wakeshot.”",
+      "vi": "“Thằng bé ở căn phòng thứ năm tính từ đầu hành lang này, căn phòng ngủ nhỏ,” Jessica nói. “Nếu cô gặp rắc rối khi đánh thức nó, hãy gọi bác sĩ Yueh ở phòng bên cạnh. Paul có thể cần một mũi tiêm đánh thức.”"
+    },
+    {
+      "id": "c018_p0014",
+      "en": "Again, Mapes cast a piercing stare at the oval door, and Jessica thought she detected loathing in the expression. Before Jessica could ask about the door and what it concealed, Mapes had turned away, hurrying back down the hall.",
+      "vi": "Một lần nữa, Mapes ném ánh nhìn sắc lẹm vào cánh cửa bầu dục, và Jessica tưởng như mình phát hiện ra sự căm ghét trong biểu cảm đó. Trước khi Jessica kịp hỏi về cánh cửa và thứ ẩn giấu đằng sau nó, Mapes đã quay người, vội vã bước trở lại hành lang."
+    },
+    {
+      "id": "c018_p0015",
+      "en": "*Hawat certified this place*, Jessica thought. *There can’t be anything too terrible in here.*",
+      "vi": "*Hawat đã kiểm định nơi này*, Jessica nghĩ. *Chắc không có thứ gì quá khủng khiếp ở trong đây đâu.*"
+    },
+    {
+      "id": "c018_p0016",
+      "en": "She pushed the door. It swung inward onto a small room with another oval door opposite. The other door had a wheel handle.",
+      "vi": "Bà đẩy cửa. Nó quay vào trong, mở ra một căn phòng nhỏ với một cánh cửa hình bầu dục khác nằm đối diện. Cánh cửa kia có tay nắm dạng vô lăng."
+    },
+    {
+      "id": "c018_p0017",
+      "en": "*An airlock!* Jessica thought. She glanced down, saw a door prop fallen to the floor of the little room. The prop carried Hawat’s personal mark. *The door was left propped open*, she thought. *Someone probably knocked the prop down accidentally, not realizing the outer door would close on a palm lock.*",
+      "vi": "*Một buồng chuyển áp!* Jessica nghĩ. Bà cúi nhìn xuống, thấy một thanh chặn cửa đã rơi xuống sàn căn phòng nhỏ. Thanh chặn có mang ký hiệu riêng của Hawat. *Cánh cửa đã bị bỏ mở hé*, bà nghĩ. *Chắc ai đó vô tình làm rơi thanh chặn mà không nhận ra cánh cửa bên ngoài sẽ tự đóng lại bằng ổ khóa lòng bàn tay.*"
+    },
+    {
+      "id": "c018_p0018",
+      "en": "She stepped over the lip into the little room.",
+      "vi": "Bà bước qua gờ cửa vào trong căn phòng nhỏ."
+    },
+    {
+      "id": "c018_p0019",
+      "en": "*Why an airlock in a house?* she asked herself. And she thought suddenly of exotic creatures sealed off in special climates.",
+      "vi": "*Tại sao trong nhà lại có buồng chuyển áp?* bà tự hỏi. Và đột nhiên bà nghĩ đến những sinh vật kỳ lạ được niêm phong trong các điều kiện khí hậu đặc biệt."
+    },
+    {
+      "id": "c018_p0020",
+      "en": "*Special climate!*",
+      "vi": "*Khí hậu đặc biệt!*"
+    },
+    {
+      "id": "c018_p0021",
+      "en": "That would make sense on Arrakis where even the driest of off-planet growing things had to be irrigated.",
+      "vi": "Điều đó thật hợp lý trên Arrakis, nơi ngay cả những loài thực vật khô cằn nhất từ ngoài hành tinh cũng cần phải được tưới tiêu."
+    },
+    {
+      "id": "c018_p0022",
+      "en": "The door behind her began swinging closed. She caught it and propped it open securely with the stick Hawat had left. Again, she faced the wheel-locked inner door, seeing now a faint inscription etched in the metal above the handle. She recognized Galach words, read:",
+      "vi": "Cánh cửa phía sau bà bắt đầu khép lại. Bà giữ lấy nó và dùng chiếc gậy Hawat để lại để chèn chặt. Một lần nữa, bà đối diện với cánh cửa trong có khóa xoay, lúc này mới nhìn thấy một dòng chữ mờ được khắc trên kim loại phía trên tay cầm. Bà nhận ra đó là ngôn ngữ Galach, đọc rằng:"
+    },
+    {
+      "id": "c018_p0023",
+      "en": "“O, Man! Here is a lovely portion of God’s Creation; then, stand before it and learn to love the perfection of Thy Supreme Friend.”",
+      "vi": "“Ôi, con người! Đây là một phần đáng yêu trong sự Sáng tạo của Chúa; vậy, hãy đứng trước nó và học cách yêu lấy sự hoàn mỹ của Đấng Bạn Hữu Tối Cao của ngươi.”"
+    },
+    {
+      "id": "c018_p0024",
+      "en": "Jessica put her weight on the wheel. It turned left and the inner door opened. A gentle draft feathered her cheek, stirred her hair. She felt change in the air, a richer taste. She swung the door wide, looked through into massed greenery with yellow sunlight pouring across it.",
+      "vi": "Jessica dồn trọng lượng vào bánh xe. Nó xoay sang trái và cánh cửa trong mở ra. Một luồng gió nhẹ mơn trớn má bà, làm lay động mái tóc. Bà cảm nhận được sự thay đổi trong không khí, một hương vị đậm đà hơn. Bà mở rộng cánh cửa, nhìn vào bên trong, nơi những mảng xanh mướt đang tắm mình dưới ánh mặt trời vàng rực."
+    },
+    {
+      "id": "c018_p0025",
+      "en": "*A yellow sun?* she asked herself. Then: *Filter glass!*",
+      "vi": "*Một mặt trời vàng ư?* bà tự hỏi. Rồi: *Kính lọc sáng!*"
+    },
+    {
+      "id": "c018_p0026",
+      "en": "She stepped over the sill and the door swung closed behind.",
+      "vi": "Bà bước qua ngưỡng cửa và cánh cửa khép lại phía sau."
+    },
+    {
+      "id": "c018_p0027",
+      "en": "“A wet-planet conservatory,” she breathed.",
+      "vi": "“Một nhà kính của hành tinh ẩm ướt,” bà thầm thì."
+    },
+    {
+      "id": "c018_p0028",
+      "en": "Potted plants and low-pruned trees stood all about. She recognized a mimosa, a flowering quince, a sondagi, green-blossomed pleniscenta, green and white striped akarso…roses….",
+      "vi": "Những chậu cây và những hàng cây tỉa thấp đứng khắp nơi. Bà nhận ra một cây mimosa, một cây mộc qua đang nở hoa, một cây sondagi, cây pleniscenta với những đóa hoa xanh, cây akarso sọc xanh trắng… những đóa hồng…."
+    },
+    {
+      "id": "c018_p0029",
+      "en": "*Even roses!*",
+      "vi": "*Cả hoa hồng nữa!*"
+    },
+    {
+      "id": "c018_p0030",
+      "en": "She bent to breathe the fragrance of a giant pink blossom, straightened to peer around the room.",
+      "vi": "Bà cúi xuống hít hà hương thơm của một đóa hoa hồng phấn khổng lồ, rồi đứng thẳng dậy để quan sát căn phòng."
+    },
+    {
+      "id": "c018_p0031",
+      "en": "Rhythmic noise invaded her senses.",
+      "vi": "Những âm thanh nhịp nhàng ùa vào giác quan của bà."
+    },
+    {
+      "id": "c018_p0032",
+      "en": "She parted a jungle overlapping of leaves, looked through to the center of the room. A low fountain stood there, small with fluted lips. The rhythmic noise was a peeling, spooling arc of water falling thud-a-gallop onto the metal bowl.",
+      "vi": "Bà rẽ đám lá rậm rạp, nhìn xuyên qua trung tâm căn phòng. Một đài phun nước thấp đứng đó, nhỏ nhắn với những đường viền chạm trổ. Âm thanh nhịp nhàng chính là tiếng nước chảy róc rách, đổ xuống lòng chảo kim loại."
+    },
+    {
+      "id": "c018_p0033",
+      "en": "Jessica sent herself through the quick sense-clearing regimen, began a methodical inspection of the room’s perimeter. It appeared to be about ten meters square. From its placement above the end of the hall and from subtle differences in construction, she guessed it had been added onto the roof of this wing long after the original building’s completion.",
+      "vi": "Jessica thực hiện bài tập làm sạch giác quan nhanh chóng, rồi bắt đầu kiểm tra tỉ mỉ chu vi căn phòng. Nó rộng khoảng mười mét vuông. Dựa vào vị trí phía trên cuối hành lang và những khác biệt tinh tế trong cấu trúc, bà đoán rằng nó đã được xây thêm trên mái của cánh nhà này rất lâu sau khi tòa nhà ban đầu hoàn thiện."
+    },
+    {
+      "id": "c018_p0034",
+      "en": "She stopped at the south limits of the room in front of the wide reach of filter glass, stared around. Every available space in the room was crowded with exotic wet-climate plants. Something rustled in the greenery. She tensed, then glimpsed a simple clock-set servok with pipe and hose arms. An arm lifted, sent out a fine spray of dampness that misted her cheeks. The arm retracted and she looked at what it had watered: a fern tree.",
+      "vi": "Bà dừng lại ở phía nam căn phòng, trước tấm kính lọc sáng rộng lớn, nhìn quanh. Mọi không gian trống đều chật kín những loài cây ưa ẩm kỳ lạ. Có tiếng sột soạt trong đám lá. Bà căng người, rồi thoáng thấy một thiết bị tự động đơn giản với những cánh tay là ống dẫn. Một cánh tay nâng lên, phun ra một làn sương ẩm ướt làm mát đôi má bà. Cánh tay thu lại và bà nhìn vào thứ nó vừa tưới: một cây dương xỉ."
+    },
+    {
+      "id": "c018_p0035",
+      "en": "Water everywhere in this room—on a planet where water was the most precious juice of life. Water being wasted so conspicuously that it shocked her to inner stillness.",
+      "vi": "Nước ở khắp nơi trong căn phòng này—trên một hành tinh mà nước là thứ chất lỏng quý giá nhất của sự sống. Nước bị lãng phí một cách phô trương đến mức khiến bà bàng hoàng đến lặng người."
+    },
+    {
+      "id": "c018_p0036",
+      "en": "She glanced out at the filter-yellowed sun. It hung low on a jagged horizon above cliffs that formed part of the immense rock uplifting known as the Shield Wall.",
+      "vi": "Bà liếc nhìn ra mặt trời đã bị lọc thành màu vàng. Nó treo thấp trên đường chân trời lởm chởm phía trên những vách đá, một phần của khối đá khổng lồ được gọi là Bức tường Khiên (Shield Wall)."
+    },
+    {
+      "id": "c018_p0037",
+      "en": "*Filter glass*, she thought. *To turn a white sun into something softer and more familiar. Who could have built such a place? Leto? It would be like him to surprise me with such a gift, but there hasn’t been time. And he’s been busy with more serious problems.*",
+      "vi": "*Kính lọc sáng*, bà nghĩ. *Để biến mặt trời trắng thành thứ gì đó dịu nhẹ và quen thuộc hơn. Ai có thể xây dựng nơi này? Leto ư? Anh ấy có thể làm tôi bất ngờ với món quà như thế này, nhưng làm gì có thời gian. Hơn nữa, anh ấy đang bận rộn với những vấn đề nghiêm trọng hơn nhiều.*"
+    },
+    {
+      "id": "c018_p0038",
+      "en": "She recalled the report that many Arrakeen houses were sealed by airlock doors and windows to conserve and reclaim interior moisture. Leto had said it was a deliberate statement of power and wealth for this house to ignore such precautions, its doors and windows being sealed only against the omnipresent dust.",
+      "vi": "Bà nhớ lại báo cáo rằng nhiều ngôi nhà ở Arrakeen được niêm phong bằng cửa buồng chuyển áp và cửa sổ để bảo tồn và thu hồi độ ẩm bên trong. Leto từng nói rằng việc gia tộc này phớt lờ những biện pháp phòng ngừa đó, chỉ niêm phong cửa ra vào và cửa sổ để chống lại bụi bặm luôn hiện hữu, là một tuyên ngôn đầy chủ ý về quyền lực và sự giàu có."
+    },
+    {
+      "id": "c018_p0039",
+      "en": "But this room embodied a statement far more significant than the lack of waterseals on outer doors. She estimated that this pleasure room used water enough to support a thousand persons on Arrakis—possibly more.",
+      "vi": "Nhưng căn phòng này lại thể hiện một tuyên ngôn quan trọng hơn nhiều so với việc thiếu các gioăng chống thoát nước ở cửa ngoài. Bà ước tính căn phòng giải trí này sử dụng lượng nước đủ để nuôi sống hàng ngàn người trên Arrakis—thậm chí có thể hơn."
+    },
+    {
+      "id": "c018_p0040",
+      "en": "Jessica moved along the window, continuing to stare into the room. The move brought into view a metallic surface at table height beside the fountain and she glimpsed a white notepad and stylus there partly concealed by an overhanging fan leaf. She crossed to the table, noted Hawat’s daysigns on it, studied a message written on the pad:",
+      "vi": "Jessica di chuyển dọc theo cửa sổ, tiếp tục nhìn vào trong phòng. Chuyển động đó đưa vào tầm mắt bà một bề mặt kim loại cao ngang tầm bàn bên cạnh đài phun nước, và bà thoáng thấy một cuốn sổ ghi chú trắng cùng cây bút stylus ở đó, bị che khuất một phần bởi tán lá xòe rộng. Bà bước tới bàn, chú ý đến những ký hiệu ngày tháng của Hawat trên đó, rồi nghiên cứu một tin nhắn được viết trên sổ:"
+    },
+    {
+      "id": "c018_p0041",
+      "en": "“TO THE LADY JESSICA—",
+      "vi": "“GỬI PHU NHÂN JESSICA—"
+    },
+    {
+      "id": "c018_p0042",
+      "en": "May this place give you as much pleasure as it has given me. Please permit the room to convey a lesson we learned from the same teachers: the proximity of a desirable thing tempts one to overindulgence. On that path lies danger.",
+      "vi": "Mong rằng nơi này mang lại cho ngài nhiều niềm vui như nó từng mang lại cho tôi. Xin hãy để căn phòng này truyền tải một bài học mà chúng ta đã học được từ cùng một những người thầy: sự cận kề của một thứ hấp dẫn sẽ cám dỗ con người ta quá đà. Trên con đường đó ẩn chứa hiểm nguy."
+    },
+    {
+      "id": "c018_p0043",
+      "en": "My kindest wishes,",
+      "vi": "Những lời chúc tốt đẹp nhất của tôi,"
+    },
+    {
+      "id": "c018_p0044",
+      "en": "MARGOT LADY FENRING”",
+      "vi": "MARGOT PHU NHÂN FENRING”"
+    },
+    {
+      "id": "c018_p0045",
+      "en": "Jessica nodded, remembering that Leto had referred to the Emperor’s former proxy here as Count Fenring. But the hidden message of the note demanded immediate attention, couched as it was in a way to inform her the writer was another Bene Gesserit. A bitter thought touched Jessica in passing: *The Count married his Lady.*",
+      "vi": "Jessica gật đầu, nhớ lại rằng Leto từng nhắc đến cựu đặc phái viên của Hoàng đế ở đây với danh hiệu Bá tước Fenring. Nhưng thông điệp ẩn giấu trong bức thư đòi hỏi sự chú ý tức khắc, được diễn đạt theo cách để cho bà biết rằng người viết là một chị em Bene Gesserit khác. Một ý nghĩ cay đắng thoáng qua tâm trí Jessica: *Bá tước đã kết hôn với vị Phu nhân của mình.*"
+    },
+    {
+      "id": "c018_p0046",
+      "en": "Even as this thought flicked through her mind, she was bending to seek out the hidden message. It had to be there. The visible note contained the code phrase every Bene Gesserit not bound by a School Injunction was required to give another Bene Gesserit when conditions demanded it: “On that path lies danger.”",
+      "vi": "Ngay khi ý nghĩ ấy xẹt qua tâm trí, bà đã cúi xuống để tìm kiếm thông điệp ẩn. Nó phải ở đó. Tờ giấy hiển thị chứa cụm từ mã hóa mà mọi chị em Bene Gesserit không bị ràng buộc bởi Lệnh cấm của Trường phái đều bắt buộc phải trao cho một chị em Bene Gesserit khác khi hoàn cảnh đòi hỏi: “Trên con đường đó ẩn chứa hiểm nguy.”"
+    },
+    {
+      "id": "c018_p0047",
+      "en": "Jessica felt the back of the note, rubbed the surface for coded dots. Nothing. The edge of the pad came under her seeking fingers. Nothing. She replaced the pad where she had found it, feeling a sense of urgency.",
+      "vi": "Jessica sờ mặt sau của tờ giấy, xoa bề mặt để tìm các dấu chấm mã hóa. Không có gì. Cạnh của cuốn sổ nằm dưới những ngón tay đang tìm kiếm của bà. Không có gì. Bà đặt cuốn sổ trở lại nơi mình đã tìm thấy nó, dâng lên một cảm giác cấp bách."
+    },
+    {
+      "id": "c018_p0048",
+      "en": "*Something in the position of the pad?* she wondered.",
+      "vi": "*Có gì đó nằm ở vị trí của cuốn sổ ư?* bà tự hỏi."
+    },
+    {
+      "id": "c018_p0049",
+      "en": "But Hawat had been over this room, doubtless had moved the pad. She looked at the leaf above the pad. The leaf! She brushed a finger along the under surface, along the edge, along the stem. It was there! Her fingers detected the subtle coded dots, scanned them in a single passage:",
+      "vi": "Nhưng Hawat đã kiểm tra căn phòng này, chắc chắn hắn đã dịch chuyển cuốn sổ. Bà nhìn vào chiếc lá phía trên cuốn sổ. Chiếc lá! Bà lướt nhẹ một ngón tay dọc theo mặt dưới, dọc theo mép lá, dọc theo cuống lá. Nó đây rồi! Những ngón tay bà nhận ra các dấu chấm mã hóa tinh vi, lướt qua chúng trong một đường quét duy nhất:"
+    },
+    {
+      "id": "c018_p0050",
+      "en": "“Your son and the Duke are in immediate danger. A bedroom has been designed to attract your son. The H loaded it with death traps to be discovered, leaving one that may escape detection.” Jessica put down the urge to run back to Paul; the full message had to be learned. Her fingers sped over the dots: “I do not know the exact nature of the menace, but it has something to do with a bed. The threat to your Duke involves defection of a trusted companion or lieutenant. The H plan to give you as gift to a minion. To the best of my knowledge, this conservatory is safe. Forgive that I cannot tell more. My sources are few as my Count is not in the pay of the H. In haste, MF.”",
+      "vi": "“Con trai ngài và Công tước đang gặp nguy hiểm cận kề. Một phòng ngủ đã được thiết kế để thu hút con trai ngài. Nhà H đã chất đầy vào đó những cái bẫy chết người để bị phát hiện, chừa lại một cái có thể thoát khỏi sự dò xét.” Jessica nén lại sự thôi thúc muốn quay lại chỗ Paul ngay lập tức; toàn bộ thông điệp phải được nắm bắt. Những ngón tay bà lướt nhanh trên các dấu chấm: “Tôi không rõ bản chất chính xác của mối đe dọa, nhưng nó có liên quan đến một chiếc giường. Mối đe dọa đối với vị Công tước của ngài liên quan đến sự phản bội của một người bạn đồng hành hoặc cấp tướng đáng tin cậy. Nhà H có kế hoạch ban tặng ngài như một món quà cho một tên sai vặt. Theo tôi được biết, khu nhà kính này an toàn. Xin thứ lỗi vì tôi không thể tiết lộ thêm. Nguồn tin của tôi rất ít vì Bá tước của tôi không nhận tiền từ nhà H. Trong lúc vội vã, MF.”"
+    },
+    {
+      "id": "c018_p0051",
+      "en": "Jessica thrust the leaf aside, whirled to dash back to Paul. In that instant, the airlock door slammed open. Paul jumped through it, holding something in his right hand, slammed the door behind him. He saw his mother, pushed through the leaves to her, glanced at the fountain, thrust his hand and the thing it clutched under the falling water.",
+      "vi": "Jessica hất chiếc lá sang một bên, quay ngoắt lại để lao về chỗ Paul. Đúng khoảnh khắc đó, cửa buồng chuyển áp đột ngột bật mở. Paul nhảy bổ qua cửa, tay phải cầm thứ gì đó, rồi sập cửa lại đằng sau. Cậu nhìn thấy mẹ mình, lách qua mấy tán lá để tiến đến chỗ bà, liếc nhìn đài phun nước, rồi thò bàn tay cùng thứ đang cầm chặt xuống dòng nước đang tuôn rơi."
+    },
+    {
+      "id": "c018_p0052",
+      "en": "“Paul!” She grabbed his shoulder, staring at the hand. “What is that?”",
+      "vi": "“Paul!” Bà chộp lấy vai cậu, trân trân nhìn bàn tay ấy. “Thứ gì thế?”"
+    },
+    {
+      "id": "c018_p0053",
+      "en": "He spoke casually, but she caught the effort behind the tone: “Hunter-seeker. Caught it in my room and smashed its nose, but I want to be sure. Water should short it out.”",
+      "vi": "Cậu nói một cách thản nhiên, nhưng bà vẫn nhận ra sự cố gắng đằng sau giọng điệu đó: “Sát thủ tầm nhiệt ạ. Con bắt được nó trong phòng mình và đập nát phần đầu, nhưng con muốn chắc chắn. Nước sẽ làm nó chập mạch.”"
+    },
+    {
+      "id": "c018_p0054",
+      "en": "“Immerse it!” she commanded.",
+      "vi": "“Nhấn chìm nó xuống!” bà ra lệnh."
+    },
+    {
+      "id": "c018_p0055",
+      "en": "He obeyed.",
+      "vi": "Cậu làm theo."
+    },
+    {
+      "id": "c018_p0056",
+      "en": "Presently, she said: “Withdraw your hand. Leave the thing in the water.”",
+      "vi": "Một lát sau, bà nói: “Rút tay ra đi. Cứ để thứ đó trong nước.”"
+    },
+    {
+      "id": "c018_p0057",
+      "en": "He brought out his hand, shook water from it, staring at the quiescent metal in the fountain. Jessica broke off a plant stem, prodded the deadly sliver.",
+      "vi": "Cậu rụt tay lại, vẩy nước cho khô, đăm đăm nhìn khối kim loại đang bất động trong đài phun nước. Jessica bẻ một nhánh cây, chọc vào mảnh sắc nhọn chết người đó."
+    },
+    {
+      "id": "c018_p0058",
+      "en": "It was dead.",
+      "vi": "Nó đã chết."
+    },
+    {
+      "id": "c018_p0059",
+      "en": "She dropped the stem into the water, looked at Paul. His eyes studied the room with a searching intensity that she recognized—the B.G. Way.",
+      "vi": "Bà thả nhánh cây xuống nước, nhìn Paul. Đôi mắt cậu đang quan sát căn phòng với sự tập trung dò xét mà bà thừa nhận—Đạo Bene Gesserit."
+    },
+    {
+      "id": "c018_p0060",
+      "en": "“This place could conceal anything,” he said.",
+      "vi": "“Nơi này có thể che giấu bất cứ thứ gì,” cậu nói."
+    },
+    {
+      "id": "c018_p0061",
+      "en": "“I’ve reason to believe it’s safe,” she said.",
+      "vi": "“Mẹ có lý do để tin rằng nơi này an toàn,” bà nói."
+    },
+    {
+      "id": "c018_p0062",
+      "en": "“My room was supposed to be safe, too. Hawat said—”",
+      "vi": "“Phòng con lẽ ra cũng phải an toàn chứ. Hawat đã nói—”"
+    },
+    {
+      "id": "c018_p0063",
+      "en": "“It was a hunter-seeker,” she reminded him. “That means someone inside the house to operate it. Seeker control beams have a limited range. The thing could’ve been spirited in here after Hawat’s investigation.”",
+      "vi": "“Đó là một thiết bị sát thủ tầm nhiệt,” bà nhắc cậu. “Điều đó có nghĩa là có kẻ bên trong dinh thự đã điều khiển nó. Các tia điều khiển sát thủ có tầm hoạt động hạn chế. Món đồ đó hoàn toàn có thể được lén đưa vào đây sau cuộc điều tra của Hawat.”"
+    },
+    {
+      "id": "c018_p0064",
+      "en": "But she thought of the message of the leaf: *“…defection of a trusted companion or lieutenant.” Not Hawat, surely. Oh, surely not Hawat.*",
+      "vi": "Nhưng bà lại nghĩ đến thông điệp từ chiếc lá: *“…sự phản bội của một đồng minh hoặc trung úy đáng tin cậy.” Không thể nào là Hawat được. Ồ, chắc chắn không phải Hawat.*"
+    },
+    {
+      "id": "c018_p0065",
+      "en": "“Hawat’s men are searching the house right now,” he said. “That seeker almost got the old woman who came to wake me.”",
+      "vi": "“Người của Hawat đang lùng sục khắp dinh thự ngay lúc này,” cậu nói. “Con sát thủ đó suýt nữa đã giết chết mụ già đến đánh thức con.”"
+    },
+    {
+      "id": "c018_p0066",
+      "en": "“The Shadout Mapes,” Jessica said, remembering the encounter at the stairs. “A summons from your father to—”",
+      "vi": "“Shadout Mapes,” Jessica nói, nhớ lại cuộc chạm trán ở bậc cầu thang. “Một lời triệu tập từ cha con để—”"
+    },
+    {
+      "id": "c018_p0067",
+      "en": "“That can wait,” Paul said. “Why do you think this room’s safe?”",
+      "vi": "“Việc đó có thể chờ,” Paul nói. “Tại sao mẹ nghĩ căn phòng này an toàn?”"
+    },
+    {
+      "id": "c018_p0068",
+      "en": "She pointed to the note, explained about it.",
+      "vi": "Bà chỉ vào mẩu giấy, giải thích về nó."
+    },
+    {
+      "id": "c018_p0069",
+      "en": "He relaxed slightly.",
+      "vi": "Cậu thả lỏng người đôi chút."
+    },
+    {
+      "id": "c018_p0070",
+      "en": "But Jessica remained inwardly tense, thinking: *A hunter-seeker! Merciful Mother!* It took all her training to prevent a fit of hysterical trembling.",
+      "vi": "Nhưng trong lòng Jessica vẫn vô cùng căng thẳng, bà nghĩ: *Một kẻ sát thủ tầm nhiệt! Hỡi Thánh Mẫu từ bi!* Bà phải huy động toàn bộ quá trình huấn luyện của mình mới kìm nén được cơn run rẩy vì hoảng loạn."
+    },
+    {
+      "id": "c018_p0071",
+      "en": "Paul spoke matter-of-factly: “It’s the Harkonnens, of course. We shall have to destroy them.”",
+      "vi": "Paul điềm tĩnh nói: “Tất nhiên là lũ Harkonnen rồi. Chúng ta sẽ phải tiêu diệt chúng.”"
+    },
+    {
+      "id": "c018_p0072",
+      "en": "A rapping sounded at the airlock door—the code knock of one of Hawat’s corps.",
+      "vi": "Một tiếng gõ vang lên ở cửa phòng khóa khí—tiếng gõ ám hiệu của một thành viên trong lực lượng của Hawat."
+    },
+    {
+      "id": "c018_p0073",
+      "en": "“Come in,” Paul called.",
+      "vi": "“Vào đi,” Paul gọi."
+    },
+    {
+      "id": "c018_p0074",
+      "en": "The door swung wide and a tall man in Atreides uniform with a Hawat insignia on his cap leaned into the room. “There you are, sir,” he said. “The housekeeper said you’d be here.” He glanced around the room. “We found a cairn in the cellar and caught a man in it. He had a seeker console.”",
+      "vi": "Cánh cửa bật mở và một người đàn ông cao lớn mặc quân phục Atreides với phù hiệu Hawat trên mũ nghếch đầu vào phòng. “Ngài đây rồi,” anh ta nói. “Bà quản gia nói ngài sẽ ở đây.” Anh ta liếc nhìn quanh căn phòng. “Chúng tôi tìm thấy một đống đá cuội chất đống dưới tầng hầm và bắt được một kẻ trốn trong đó. Hắn mang theo một bảng điều khiển sát thủ.”"
+    },
+    {
+      "id": "c018_p0075",
+      "en": "“I’ll want to take part in the interrogation,” Jessica said.",
+      "vi": "“Ta muốn tham gia vào cuộc thẩm vấn,” Jessica nói."
+    },
+    {
+      "id": "c018_p0076",
+      "en": "“Sorry, my Lady. We messed him up catching him. He died.”",
+      "vi": "“Xin lỗi Phu nhân. Chúng tôi đã lỡ tay đánh hắn tơi tả lúc bắt giữ. Hắn chết rồi.”"
+    },
+    {
+      "id": "c018_p0077",
+      "en": "“Nothing to identify him?” she asked.",
+      "vi": "“Không tìm thấy gì để nhận dạng hắn sao?” bà hỏi."
+    },
+    {
+      "id": "c018_p0078",
+      "en": "“We’ve found nothing yet, my Lady.”",
+      "vi": "“Chúng tôi chưa tìm thấy gì cả, thưa Phu nhân.”"
+    },
+    {
+      "id": "c018_p0079",
+      "en": "“Was he an Arrakeen native?” Paul asked.",
+      "vi": "“Hắn có phải là người bản địa Arrakis không?” Paul hỏi."
+    },
+    {
+      "id": "c018_p0080",
+      "en": "Jessica nodded at the astuteness of the question.",
+      "vi": "Jessica gật đầu tán thưởng sự nhạy bén trong câu hỏi đó."
+    },
+    {
+      "id": "c018_p0081",
+      "en": "“He has the native look,” the man said. “Put into that cairn more’n a month ago, by the look, and left there to await our coming. Stone and mortar where he came through into the cellar were untouched when we inspected the place yesterday. I’ll stake my reputation on it.”",
+      "vi": "“Hắn có vẻ ngoài giống người bản địa,” người đàn ông nói. “Dựa vào tình trạng, hắn đã bị nhét vào đống đá xếp đó hơn một tháng trước, và để lại ở đó để chờ chúng ta tới. Đá và vữa ở chỗ hắn đục xuyên vào tầng hầm vẫn còn nguyên vẹn khi chúng ta kiểm tra nơi này ngày hôm qua. Tôi xin lấy uy tín của mình ra để bảo đảm.”"
+    },
+    {
+      "id": "c018_p0082",
+      "en": "“No one questions your thoroughness,” Jessica said.",
+      "vi": "“Không ai nghi ngờ sự thấu đáo của anh cả,” Jessica nói."
+    },
+    {
+      "id": "c018_p0083",
+      "en": "“I question it, my Lady. We should’ve used sonic probes down there.”",
+      "vi": "“Chính tôi lại nghi ngờ nó, thưa Phu nhân. Lẽ ra chúng ta nên dùng máy dò siêu âm dưới đó.”"
+    },
+    {
+      "id": "c018_p0084",
+      "en": "“I presume that’s what you’re doing now,” Paul said.",
+      "vi": "“Ta đoán đó là những gì anh đang làm lúc này,” Paul nói."
+    },
+    {
+      "id": "c018_p0085",
+      "en": "“Yes, sir.”",
+      "vi": "“Vâng, thưa ngài.”"
+    },
+    {
+      "id": "c018_p0086",
+      "en": "“Send word to my father that we’ll be delayed.”",
+      "vi": "“Hãy gửi lời cho cha tôi rằng chúng ta sẽ bị chậm trễ.”"
+    },
+    {
+      "id": "c018_p0087",
+      "en": "“At once, sir.” He glanced at Jessica. “It’s Hawat’s order that under such circumstances as these the young master be guarded in a safe place.” Again, his eyes swept the room. “What of this place?”",
+      "vi": "“Tuân lệnh, thưa ngài.” Anh ta liếc nhìn Jessica. “Hawat có lệnh rằng trong những hoàn cảnh thế này, thiếu gia phải được bảo vệ ở một nơi an toàn.” Lại một lần nữa, ánh mắt anh ta quét quanh căn phòng. “Còn nơi này thì sao?”"
+    },
+    {
+      "id": "c018_p0088",
+      "en": "“I’ve reason to believe it safe,” she said. “Both Hawat and I have inspected it.”",
+      "vi": "“Ta có lý do để tin rằng nó an toàn,” cô nói. “Cả Hawat và ta đều đã kiểm tra rồi.”"
+    },
+    {
+      "id": "c018_p0089",
+      "en": "“Then I’ll mount guard outside here, m’Lady, until we’ve been over the house once more.” He bowed, touched his cap to Paul, backed out and swung the door closed behind him.",
+      "vi": "“Vậy tôi sẽ đứng gác bên ngoài này, thưa Phu nhân, cho đến khi chúng ta kiểm tra lại ngôi nhà thêm lần nữa.” Anh ta cúi đầu, chạm tay vào vành mũ chào Paul, lùi lại và khép cửa lại phía sau."
+    },
+    {
+      "id": "c018_p0090",
+      "en": "Paul broke the sudden silence, saying: “Had we better go over the house later ourselves? Your eyes might see things others would miss.”",
+      "vi": "Paul phá vỡ sự im lặng bất chợt, nói: “Liệu chúng ta có nên tự mình kiểm tra lại ngôi nhà sau không? Mắt mẹ có thể nhìn thấy những thứ mà người khác bỏ sót.”"
+    },
+    {
+      "id": "c018_p0091",
+      "en": "“This wing was the only place I hadn’t examined,” she said. “I put it off to last because….”",
+      "vi": "“Khu cánh nhà này là nơi duy nhất ta chưa kiểm tra,” cô nói. “Ta để nó lại cuối cùng bởi vì…”"
+    },
+    {
+      "id": "c018_p0092",
+      "en": "“Because Hawat gave it his personal attention,” he said.",
+      "vi": "“Bởi vì Hawat đã tự mình chú ý đến nó,” cậu nói."
+    },
+    {
+      "id": "c018_p0093",
+      "en": "She darted a quick look at his face, questioning.",
+      "vi": "Cô liếc nhanh vào khuôn mặt cậu với vẻ dò hỏi."
+    },
+    {
+      "id": "c018_p0094",
+      "en": "“Do you distrust Hawat?” she asked.",
+      "vi": "“Con không tin tưởng Hawat à?” cô hỏi."
+    },
+    {
+      "id": "c018_p0095",
+      "en": "“No, but he’s getting old…he’s overworked. We could take some of the load from him.”",
+      "vi": "“Không, nhưng ông ấy đang già đi… ông ấy quá tải rồi. Chúng ta có thể gánh bớt một phần gánh nặng thay ông ấy.”"
+    },
+    {
+      "id": "c018_p0096",
+      "en": "“That’d only shame him and impair his efficiency,” she said. “A stray insect won’t be able to wander into this wing after he hears about this. He’ll be shamed that….”",
+      "vi": "“Điều đó chỉ làm ông ấy hổ thẹn và làm giảm sút hiệu suất làm việc thôi,” cô nói. “Ngay cả một con côn trùng lạc đường cũng sẽ không thể bén mảng vào khu cánh nhà này sau khi ông ấy nghe chuyện này. Ông ấy sẽ xấu hổ vì…”"
+    },
+    {
+      "id": "c018_p0097",
+      "en": "“We must take our own measures,” he said.",
+      "vi": "“Chúng ta phải tự hành động thôi,” cậu nói."
+    },
+    {
+      "id": "c018_p0098",
+      "en": "“Hawat has served three generations of Atreides with honor,” she said. “He deserves every respect and trust we can pay him…many times over.”",
+      "vi": "“Hawat đã phục vụ ba thế hệ nhà Atreides với sự tận tụy,” cô nói. “Ông ấy xứng đáng nhận được mọi sự tôn trọng và tin tưởng mà chúng ta có thể dành cho — gấp nhiều lần như thế.”"
+    },
+    {
+      "id": "c018_p0099",
+      "en": "Paul said: “When my father is bothered by something you’ve done he says *‘Bene Gesserit!’* like a swear word.”",
+      "vi": "Paul nói: “Khi cha bực mình vì điều gì đó mẹ làm, cha thường thốt lên *‘Bene Gesserit!’* như một lời nguyền rủa.”"
+    },
+    {
+      "id": "c018_p0100",
+      "en": "“And what is it about me that bothers your father?”",
+      "vi": "“Và điều gì ở mẹ khiến cha con phiền lòng?”"
+    },
+    {
+      "id": "c018_p0101",
+      "en": "“When you argue with him.”",
+      "vi": "“Khi con tranh cãi với cha.”"
+    },
+    {
+      "id": "c018_p0102",
+      "en": "“You are not your father, Paul.”",
+      "vi": "“Con không phải là cha con, Paul.”"
+    },
+    {
+      "id": "c018_p0103",
+      "en": "And Paul thought: *It’ll worry her, but I must tell her what that Mapes woman said about a traitor among us.*",
+      "vi": "Và Paul thầm nghĩ: *Việc này sẽ khiến mẹ lo lắng, nhưng con phải nói cho mẹ biết những gì người phụ nữ tên Mapes đã nói về một kẻ phản bội trong chúng ta.*"
+    },
+    {
+      "id": "c018_p0104",
+      "en": "“What’re you holding back?” Jessica asked. “This isn’t like you, Paul.”",
+      "vi": "“Con đang giấu giếm điều gì thế?” Jessica hỏi. “Điều đó không giống con chút nào, Paul.”"
+    },
+    {
+      "id": "c018_p0105",
+      "en": "He shrugged, recounted the exchange with Mapes.",
+      "vi": "Cậu nhún vai, kể lại cuộc trao đổi với Mapes."
+    },
+    {
+      "id": "c018_p0106",
+      "en": "And Jessica thought of the message of the leaf. She came to sudden decision, showed Paul the leaf, told him its message.",
+      "vi": "Và Jessica nghĩ đến thông điệp trên chiếc lá. Cô đi đến một quyết định bất ngờ, đưa chiếc lá cho Paul và kể cho cậu nghe về nội dung của nó."
+    },
+    {
+      "id": "c018_p0107",
+      "en": "“My father must learn of this at once,” he said. “I’ll radiograph it in code and get it off.”",
+      "vi": "“Cha con phải biết chuyện này ngay lập tức,” cậu nói. “Con sẽ mã hóa bức ảnh chụp nó và gửi đi.”"
+    },
+    {
+      "id": "c018_p0108",
+      "en": "“No,” she said. “You will wait until you can see him alone. As few as possible must learn about it.”",
+      "vi": "“Không,” cô nói. “Con sẽ đợi cho đến khi có thể gặp riêng ông ấy. Càng ít người biết về chuyện này càng tốt.”"
+    },
+    {
+      "id": "c018_p0109",
+      "en": "“Do you mean we should trust no one?”",
+      "vi": "“Ý mẹ là chúng ta không nên tin tưởng bất kỳ ai sao?”"
+    },
+    {
+      "id": "c018_p0110",
+      "en": "“There’s another possibility,” she said. “This message may have been meant to get to us. The people who gave it to us may believe it’s true, but it may be that the only purpose was to get this message to us.”",
+      "vi": "“Còn một khả năng nữa,” cô nói. “Thông điệp này có thể đã được cố tình truyền đến tay chúng ta. Những người đưa nó cho chúng ta có thể tin rằng nó là sự thật, nhưng mục đích duy nhất của họ có lẽ chỉ là để đẩy thông điệp này đến chúng ta.”"
+    },
+    {
+      "id": "c018_p0111",
+      "en": "Paul’s face remained sturdily somber. “To sow distrust and suspicion in our ranks, to weaken us that way,” he said.",
+      "vi": "Khuôn mặt Paul vẫn kiên nghị và trầm ngâm. “Để gieo rắc sự ngờ vực và nghi kỵ trong hàng ngũ của chúng ta, nhằm làm chúng ta suy yếu theo cách đó,” cậu nói."
+    },
+    {
+      "id": "c018_p0112",
+      "en": "“You must tell your father privately and caution him about this aspect of it,” she said.",
+      "vi": "“Con phải nói riêng với cha con và cảnh báo ông ấy về khía cạnh này,” cô nói."
+    },
+    {
+      "id": "c018_p0113",
+      "en": "“I understand.”",
+      "vi": "“Con hiểu rồi.”"
+    },
+    {
+      "id": "c018_p0114",
+      "en": "She turned to the tall reach of filter glass, stared out to the southwest where the sun of Arrakis was sinking—a yellowed ball above the cliffs.",
+      "vi": "Cô quay về phía tấm kính lọc cao vút, phóng tầm mắt nhìn ra hướng tây nam, nơi mặt trời của Arrakis đang lặn xuống — một quả cầu ngả vàng lơ lửng phía trên những vách đá."
+    },
+    {
+      "id": "c018_p0115",
+      "en": "Paul turned with her, said: “I don’t think it’s Hawat, either. Is it possible it’s Yueh?”",
+      "vi": "Paul quay người theo mẹ, cất lời: “Con cũng nghĩ đó không phải là Hawat. Liệu có khả năng đó là Yueh không?”"
+    },
+    {
+      "id": "c018_p0116",
+      "en": "“He’s not a lieutenant or companion,” she said. “And I can assure you he hates the Harkonnens as bitterly as we do.”",
+      "vi": "“Ông ấy không phải là cận tướng hay thân tín,” cô nói. “Và mẹ có thể cam đoan với con rằng ông ấy căm thù gia tộc Harkonnen sâu sắc chẳng kém gì chúng ta.”"
+    },
+    {
+      "id": "c018_p0117",
+      "en": "Paul directed his attention to the cliffs, thinking: *And it couldn’t be Gurney…or Duncan. Could it be one of the sub-lieutenants? Impossible. They’re all from families that’ve been loyal to us for generations—for good reason.*",
+      "vi": "Paul hướng sự chú ý về phía các vách đá, thầm nghĩ: *Và chắc chắn không thể là Gurney… hay Duncan. Liệu có phải là một trong số các sĩ quan cấp dưới không? Không thể nào. Tất cả bọn họ đều xuất thân từ những gia tộc đã trung thành với chúng ta qua bao thế hệ — vì những lý do chính đáng.*"
+    },
+    {
+      "id": "c018_p0118",
+      "en": "Jessica rubbed her forehead, sensing her own fatigue. *So much peril here!* She looked out at the filter-yellowed landscape, studying it. Beyond the ducal grounds stretched a high-fenced storage yard—lines of spice silos in it with stilt-legged watchtowers standing around it like so many startled spiders. She could see at least twenty storage yards of silos reaching out to the cliffs of the Shield Wall—silos repeated, stuttering across the basin.",
+      "vi": "Jessica xoa trán, cảm nhận rõ sự mệt mỏi của chính mình. *Biết bao hiểm họa chực chờ nơi này!* Cô nhìn ra khung cảnh ngả vàng qua tấm kính lọc, chăm chú quan sát. Phía bên kia khuôn viên dinh thự công tước là một bãi chứa có hàng rào cao bao quanh — những hàng silo chứa hương liệu nằm trong đó với các tháp canh chống chân cao đứng rải rác trông giống như những con nhện đang giật mình hoảng hốt. Cô có thể nhìn thấy ít nhất là hai mươi bãi chứa silo kéo dài đến tận các vách đá của Bức Tường Khiên — các silo nối tiếp nhau, trải dài ngắt quãng khắp lòng bồn địa."
+    },
+    {
+      "id": "c018_p0119",
+      "en": "Slowly, the filtered sun buried itself beneath the horizon. Stars leaped out. She saw one bright star so low on the horizon that it twinkled with a clear, precise rhythm—a trembling of light: blink-blink-blink-blink-blink…",
+      "vi": "Chậm rãi, vầng thái dương được lọc qua lớp kính đã chìm khuất dưới đường chân trời. Những vì sao bừng sáng trên bầu trời. Cô nhìn thấy một ngôi sao rực rỡ nằm sát đường chân trời đến mức nó nhấp nháy với một nhịp điệu rõ ràng, chuẩn xác — một ánh sáng rung rinh: chớp-chớp-chớp-chớp-chớp…"
+    },
+    {
+      "id": "c018_p0120",
+      "en": "Paul stirred beside her in the dusky room.",
+      "vi": "Paul cựa mình bên cạnh cô trong căn phòng mờ tối."
+    },
+    {
+      "id": "c018_p0121",
+      "en": "But Jessica concentrated on that single bright star, realizing that it was *too* low, that it must come from the Shield Wall cliffs.",
+      "vi": "Nhưng Jessica dồn toàn bộ sự chú ý vào ngôi sao rực rỡ đơn độc ấy, chợt nhận ra rằng nó ở *quá* thấp, rằng nó hẳn phát ra từ vách đá của Bức Tường Khiên."
+    },
+    {
+      "id": "c018_p0122",
+      "en": "*Someone signaling!*",
+      "vi": "*Có kẻ đang phát tín hiệu!*"
+    },
+    {
+      "id": "c018_p0123",
+      "en": "She tried to read the message, but it was in no code she had ever learned.",
+      "vi": "Cô cố gắng giải mã thông điệp, nhưng đó lại không thuộc bất kỳ mật mã nào mà cô từng được học."
+    },
+    {
+      "id": "c018_p0124",
+      "en": "Other lights had come on down on the plain beneath the cliffs: little yellows spaced out against blue darkness. And one light off to their left grew brighter, began to wink back at the cliff—very fast: blinksquirt, glimmer, blink!",
+      "vi": "Những ánh đèn khác bắt đầu bật lên ở vùng đồng bằng bên dưới vách đá: những đốm vàng nhỏ trải đều trên nền bóng tối màu lam. Và một ngọn đèn ở phía bên trái họ bỗng sáng rực lên, bắt đầu nhấp nháy đáp lại vách đá — cực kỳ nhanh: chớp-lóe, ánh lấp lánh, chớp!"
+    },
+    {
+      "id": "c018_p0125",
+      "en": "And it was gone.",
+      "vi": "Và nó vụt tắt."
+    },
+    {
+      "id": "c018_p0126",
+      "en": "The false star in the cliff winked out immediately.",
+      "vi": "Ngôi sao giả mạo trên vách đá cũng tắt ngấm ngay lập tức."
+    },
+    {
+      "id": "c018_p0127",
+      "en": "Signals…and they filled her with premonition.",
+      "vi": "Những tín hiệu… và chúng tràn ngập trong cô một cảm giác điềm báo chẳng lành."
+    },
+    {
+      "id": "c018_p0128",
+      "en": "*Why were lights used to signal across the basin?* she asked herself. *Why couldn’t they use the communications network?*",
+      "vi": "*Tại sao lại dùng đèn để phát tín hiệu băng qua bồn địa chứ?* cô tự hỏi. *Tại sao họ không thể sử dụng mạng lưới thông tin liên lạc?*"
+    },
+    {
+      "id": "c018_p0129",
+      "en": "The answer was obvious: the communinet was certain to be tapped now by agents of the Duke Leto. Light signals could only mean that messages were being sent between his enemies—between Harkonnen agents.",
+      "vi": "Câu trả lời vô cùng hiển nhiên: mạng thông tin liên lạc giờ đây chắc chắn đã bị các mật vụ của Công tước Leto cài máy nghe lén. Việc dùng tín hiệu ánh sáng chỉ có thể mang một ý nghĩa rằng các thông điệp đang được truyền đi giữa những kẻ thù của ngài — giữa các mật vụ của nhà Harkonnen."
+    },
+    {
+      "id": "c018_p0130",
+      "en": "There came a tapping at the door behind them and the voice of Hawat’s man: “All clear, sir…m’Lady. Time to be getting the young master to his father.”",
+      "vi": "Có tiếng gõ cửa vang lên từ phía sau họ kèm theo giọng nói của cận vệ thuộc phe Hawat: “Mọi thứ đã an toàn, thưa... thưa Phu nhân. Đã đến lúc đưa vị thiếu gia đến gặp phụ thân ngài rồi.”"
+    }
+  ]
+}

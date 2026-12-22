@@ -1,0 +1,839 @@
+{
+  "chapter_id": "chapter_046",
+  "source_file": "xhtml/45_Chapter_35.xhtml",
+  "title_en": "Chapter 35",
+  "title_vi": "Chương 35",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c046_p0001",
+      "en": "You know the myth of the Great Spice Hoard? Yes, I know about that story, too. A majordomo brought it to me one day to amuse me. The story says there is a hoard of melange, a gigantic hoard, big as a great mountain. The hoard is concealed in the depths of a distant planet. It is not Arrakis, that planet. It is not Dune. The spice was hidden there long ago, even before the First Empire and the Spacing Guild. The story says Paul Muad’Dib went there and lives yet beside the hoard, kept alive by it, waiting. The majordomo did not understand why the story disturbed me.",
+      "vi": "Ngươi có biết huyền thoại về Kho báu Hương liệu Vĩ đại không? Phải, ta cũng biết câu chuyện đó. Một quản gia đã mang nó đến kể cho ta nghe vào một ngày nọ để mua vui. Câu chuyện kể rằng có một kho tàng melange, một kho tàng khổng lồ, to lớn như một ngọn núi vĩ đại. Kho báu đó được giấu kín trong chiều sâu của một hành tinh xa xôi. Đó không phải là Arrakis, không phải là Dune. Hương liệu đã được cất giấu ở đó từ rất lâu, thậm chí trước cả Đế Quốc thứ nhất và Hiệp hội Không gian. Câu chuyện nói rằng Paul Muad’Dib đã đến đó và hiện vẫn đang sống bên cạnh kho báu, được nó duy trì sự sống, và đang chờ đợi. Vị quản gia đó đã không hiểu tại sao câu chuyện lại khiến ta bận tâm."
+    },
+    {
+      "id": "c046_p0002",
+      "en": "—THE STOLEN JOURNALS",
+      "vi": "—NHỮNG NHẬT KÝ BỊ ĐÁNH CẮP"
+    },
+    {
+      "id": "c046_p0003",
+      "en": "Idaho trembled with anger as he strode along the gray plastone halls toward his quarters in the Citadel. At each guard post he passed, the woman there snapped to attention. He did not respond. Idaho knew he was causing disturbance among them. Nobody could mistake the Commander’s mood. But he did not abate his purposeful stride. The heavy thumping of his boots echoed along the walls.",
+      "vi": "Idaho run lên vì giận dữ khi sải bước dọc theo những hành lang bằng nhựa đá xám hướng về phía khu nhà của mình trong Thành trì. Tại mỗi trạm gác mà anh đi qua, những nữ chiến binh ở đó đều đứng nghiêm chào. Anh không đáp lại. Idaho biết mình đang gây ra sự xáo trộn trong hàng ngũ họ. Không ai có thể nhầm lẫn tâm trạng của vị Chỉ huy lúc này. Nhưng anh không hề giảm bớt những bước chân đầy quyết tâm của mình. Tiếng ủng nện nặng nề vang vọng dọc theo các bức tường."
+    },
+    {
+      "id": "c046_p0004",
+      "en": "He could still taste the noon meal—oddly familiar Atreides chopstick-fare of mixed grains herb-seasoned and baked around a pungent morsel of pseudomeat, all of it washed down with a drink of clear *cidrit* juice. Moneo had found him at table in the Guard Mess, alone in a corner with a regional operations schedule propped up beside his plate.",
+      "vi": "Anh vẫn còn cảm nhận được dư vị bữa trưa—món ăn kiểu Atreides quen thuộc một cách kỳ lạ với các loại ngũ cốc trộn gia vị thảo mộc, nướng quanh một miếng giả thịt nồng đượm, tất cả được trôi xuống bằng một ngụm nước ép *cidrit* trong vắt. Moneo đã tìm thấy anh tại bàn ăn trong Nhà ăn của Đội cận vệ, ngồi lẻ loi trong một góc với lịch trình tác chiến khu vực đặt bên cạnh đĩa ăn."
+    },
+    {
+      "id": "c046_p0005",
+      "en": "Without invitation, Moneo had seated himself opposite Idaho and had pushed aside the operations schedule.",
+      "vi": "Không cần mời, Moneo đã tự ngồi xuống đối diện với Idaho và đẩy lịch trình tác chiến sang một bên."
+    },
+    {
+      "id": "c046_p0006",
+      "en": "“I bring a message from the God Emperor,” Moneo said.",
+      "vi": "“Tôi mang đến một thông điệp từ Hoàng đế Thần thánh,” Moneo nói."
+    },
+    {
+      "id": "c046_p0007",
+      "en": "The tightly controlled tone warned Idaho that this was no casual encounter. Others sensed it. Listening silence settled over the women at nearby tables, spreading out through the room.",
+      "vi": "Giọng điệu được kiểm soát chặt chẽ cảnh báo Idaho rằng đây không phải là một cuộc gặp gỡ tình cờ. Những người khác cũng cảm nhận được điều đó. Một sự im lặng lắng nghe bao trùm lấy những người phụ nữ tại các bàn gần đó, lan tỏa khắp căn phòng."
+    },
+    {
+      "id": "c046_p0008",
+      "en": "Idaho put down his chopsticks. “Yes?”",
+      "vi": "Idaho đặt đôi đũa xuống. “Vâng?”"
+    },
+    {
+      "id": "c046_p0009",
+      "en": "“These were the words of the God Emperor,” Moneo said. “‘It is my bad luck that Duncan Idaho should become enamored of Hwi Noree. This mischance must not continue.’”",
+      "vi": "“Đây là lời của Hoàng đế Thần thánh,” Moneo nói. “‘Thật là vận rủi của ta khi Duncan Idaho lại phải lòng Hwi Noree. Sự cố ngoài ý muốn này không được phép tiếp diễn.’”"
+    },
+    {
+      "id": "c046_p0010",
+      "en": "Anger thinned Idaho’s lips, but he remained silent.",
+      "vi": "Cơn giận khiến đôi môi Idaho mím chặt, nhưng anh vẫn giữ im lặng."
+    },
+    {
+      "id": "c046_p0011",
+      "en": "“Such foolishness endangers us all,” Moneo said. “Noree is the God Emperor’s intended.”",
+      "vi": "“Sự ngu ngốc như vậy gây nguy hiểm cho tất cả chúng ta,” Moneo nói. “Noree là người mà Hoàng đế Thần thánh đã chọn.”"
+    },
+    {
+      "id": "c046_p0012",
+      "en": "Idaho tried to control his anger, but the words were a betrayal: “He can’t marry her!”",
+      "vi": "Idaho cố gắng kiềm chế cơn giận, nhưng những lời đó giống như một sự phản bội: “Ngài ấy không thể cưới cô ấy!”"
+    },
+    {
+      "id": "c046_p0013",
+      "en": "“Why not?”",
+      "vi": "“Tại sao không?”"
+    },
+    {
+      "id": "c046_p0014",
+      "en": "“What game is he playing, Moneo?”",
+      "vi": "“Ngài ấy đang chơi trò gì vậy, Moneo?”"
+    },
+    {
+      "id": "c046_p0015",
+      "en": "“I am a messenger with a single message, no more,” Moneo said.",
+      "vi": "“Tôi chỉ là một người đưa tin với một thông điệp duy nhất, không hơn,” Moneo nói."
+    },
+    {
+      "id": "c046_p0016",
+      "en": "Idaho’s voice was low and threatening. “But he confides in you.”",
+      "vi": "Giọng Idaho trầm xuống đầy đe dọa. “Nhưng ngài ấy tâm sự với ông.”"
+    },
+    {
+      "id": "c046_p0017",
+      "en": "“The God Emperor sympathizes with you,” Moneo lied.",
+      "vi": "“Hoàng đế Thần thánh cảm thông với anh,” Moneo nói dối."
+    },
+    {
+      "id": "c046_p0018",
+      "en": "“Sympathizes!” Idaho shouted the word, creating a new depth to the room’s silence.",
+      "vi": "“Cảm thông!” Idaho hét lên từ đó, tạo ra một tầng im lặng sâu hơn nữa trong căn phòng."
+    },
+    {
+      "id": "c046_p0019",
+      "en": "“Noree is a woman of obvious attractions,” Moneo said. “But she is not for you.”",
+      "vi": "“Noree là một người phụ nữ có sức hút rõ ràng,” Moneo nói. “Nhưng cô ấy không dành cho anh.”"
+    },
+    {
+      "id": "c046_p0020",
+      "en": "“The God Emperor has spoken,” Idaho sneered, “and there is no appeal.”",
+      "vi": "“Hoàng đế Thần thánh đã phán,” Idaho cười khẩy, “và không có quyền kháng cáo.”"
+    },
+    {
+      "id": "c046_p0021",
+      "en": "“I see that you understand the message,” Moneo said.",
+      "vi": "“Ta thấy anh đã hiểu thông điệp đó,” Moneo nói."
+    },
+    {
+      "id": "c046_p0022",
+      "en": "Idaho started to push himself away from the table.",
+      "vi": "Idaho bắt đầu đẩy mình rời khỏi bàn."
+    },
+    {
+      "id": "c046_p0023",
+      "en": "“Where are you going?” Moneo demanded.",
+      "vi": "“Anh định đi đâu?” Moneo gặng hỏi."
+    },
+    {
+      "id": "c046_p0024",
+      "en": "“I’m going to have this out with him right now!”",
+      "vi": "“Tôi sẽ đi làm cho ra lẽ với ông ta ngay bây giờ!”"
+    },
+    {
+      "id": "c046_p0025",
+      "en": "“That is certain suicide,” Moneo said.",
+      "vi": "“Đó chắc chắn là tự sát,” Moneo nói."
+    },
+    {
+      "id": "c046_p0026",
+      "en": "Idaho glared at him, aware suddenly of the listening intensity in the women at the tables around them. An expression which Muad’Dib would have recognized immediately came over Idaho’s face: *“Playing to the Devil’s Gallery,”* Muad’Dib had called it.",
+      "vi": "Idaho trừng mắt nhìn ông ta, đột nhiên nhận ra sự tập trung lắng nghe của những phụ nữ tại các bàn xung quanh. Một biểu cảm mà Muad’Dib sẽ nhận ra ngay lập tức hiện lên trên gương mặt Idaho: *“Diễn kịch trước mặt Quỷ dữ,”* Muad’Dib đã từng gọi như vậy."
+    },
+    {
+      "id": "c046_p0027",
+      "en": "“D’you know what the original Atreides Dukes always said?” Idaho asked. There was a mocking tone in his voice.",
+      "vi": "“Ông có biết các Công tước Atreides đời đầu luôn nói gì không?” Idaho hỏi. Giọng anh mang âm hưởng mỉa mai."
+    },
+    {
+      "id": "c046_p0028",
+      "en": "“Is it pertinent?”",
+      "vi": "“Chuyện đó có liên quan không?”"
+    },
+    {
+      "id": "c046_p0029",
+      "en": "“They said your liberties all vanish when you look up to any absolute ruler.”",
+      "vi": "“Họ nói rằng mọi quyền tự do của ngươi sẽ tan biến khi ngươi phải ngước nhìn một kẻ cai trị tuyệt đối.”"
+    },
+    {
+      "id": "c046_p0030",
+      "en": "Rigid with fear, Moneo leaned toward Idaho. Moneo’s lips barely moved. His voice was little more than a whisper. “Don’t say such things.”",
+      "vi": "Cứng đờ vì sợ hãi, Moneo nghiêng người về phía Idaho. Đôi môi Moneo gần như không cử động. Giọng ông chỉ hơn tiếng thì thầm một chút. “Đừng nói những điều như vậy.”"
+    },
+    {
+      "id": "c046_p0031",
+      "en": "“Because one of these women will report it?”",
+      "vi": "“Vì một trong những người phụ nữ này sẽ báo cáo lại sao?”"
+    },
+    {
+      "id": "c046_p0032",
+      "en": "Moneo shook his head in disbelief. “You are more reckless than any of the others.”",
+      "vi": "Moneo lắc đầu đầy hoài nghi. “Anh liều lĩnh hơn bất kỳ ai trong số những người khác.”"
+    },
+    {
+      "id": "c046_p0033",
+      "en": "“Really?”",
+      "vi": "“Thật sao?”"
+    },
+    {
+      "id": "c046_p0034",
+      "en": "“Please! It is perilous in the extreme to take this attitude.”",
+      "vi": "“Làm ơn đi! Việc giữ thái độ này là cực kỳ nguy hiểm.”"
+    },
+    {
+      "id": "c046_p0035",
+      "en": "Idaho heard the nervous stirring that swept through the room.",
+      "vi": "Idaho nghe thấy sự xôn xao đầy lo lắng lan khắp căn phòng."
+    },
+    {
+      "id": "c046_p0036",
+      "en": "“He can only kill us,” Idaho said.",
+      "vi": "“Ông ta cũng chỉ có thể giết chúng ta thôi,” Idaho nói."
+    },
+    {
+      "id": "c046_p0037",
+      "en": "Moneo spoke in a tight whisper: “You fool! The Worm can dominate him at the slightest provocation!”",
+      "vi": "Moneo thì thầm đầy căng thẳng: “Đồ ngốc! Con Giun có thể chế ngự ông ta chỉ với một sự khiêu khích nhỏ nhất!”"
+    },
+    {
+      "id": "c046_p0038",
+      "en": "“The Worm, you say?” Idaho’s voice was unnecessarily loud.",
+      "vi": "“Con Giun, ông nói vậy sao?” Giọng Idaho cố tình lớn hơn mức cần thiết."
+    },
+    {
+      "id": "c046_p0039",
+      "en": "“You must trust him,” Moneo said.",
+      "vi": "“Anh phải tin tưởng ông ấy,” Moneo nói."
+    },
+    {
+      "id": "c046_p0040",
+      "en": "Idaho glanced left and right. “Yes, I think they heard that.”",
+      "vi": "Idaho liếc nhìn sang trái rồi sang phải. “Phải, tôi nghĩ họ đã nghe thấy điều đó rồi.”"
+    },
+    {
+      "id": "c046_p0041",
+      "en": "“He is billions upon billions of people united in that one body,” Moneo said.",
+      "vi": "“Ngài ấy là hàng tỷ tỷ con người hợp nhất trong một cơ thể duy nhất đó,” Moneo nói."
+    },
+    {
+      "id": "c046_p0042",
+      "en": "“So I’ve been told.”",
+      "vi": "“Tôi đã được nghe kể như vậy.”"
+    },
+    {
+      "id": "c046_p0043",
+      "en": "“He is God and we are mortal,” Moneo said.",
+      "vi": "“Ngài ấy là Thần, còn chúng ta chỉ là những kẻ phàm trần,” Moneo nói."
+    },
+    {
+      "id": "c046_p0044",
+      "en": "“How is it a god can do evil things?” Idaho asked.",
+      "vi": "“Làm sao một vị thần lại có thể làm những điều ác độc?” Idaho hỏi."
+    },
+    {
+      "id": "c046_p0045",
+      "en": "Moneo thrust his chair backward and leaped to his feet. “I wash my hands of you!” Whirling away, he dashed from the room.",
+      "vi": "Moneo đẩy mạnh chiếc ghế ra sau và bật đứng dậy. “Ta không còn can dự gì đến ngươi nữa!” Vừa quay người, ông vừa lao ra khỏi phòng."
+    },
+    {
+      "id": "c046_p0046",
+      "en": "Idaho looked out into the room, finding himself the center of attention for all of the guards’ faces.",
+      "vi": "Idaho nhìn ra khắp căn phòng, nhận ra mình đang trở thành tâm điểm chú ý của tất cả những người lính gác."
+    },
+    {
+      "id": "c046_p0047",
+      "en": "“Moneo doesn’t judge, but I do,” Idaho said.",
+      "vi": "“Moneo không phán xét, nhưng tôi thì có,” Idaho nói."
+    },
+    {
+      "id": "c046_p0048",
+      "en": "It surprised him then to glimpse a few wry smiles among the women. They all returned to their eating.",
+      "vi": "Anh ngạc nhiên khi thoáng thấy vài nụ cười mỉa mai trên gương mặt những người phụ nữ. Họ đều quay lại với bữa ăn của mình."
+    },
+    {
+      "id": "c046_p0049",
+      "en": "As he strode down the hall of the Citadel, Idaho replayed the conversation, seeking out the oddities in Moneo’s behavior. The terror could be recognized and even understood, but it had seemed far more than fear of death . . . far, far more.",
+      "vi": "Khi sải bước dọc hành lang của Tòa Thành, Idaho hồi tưởng lại cuộc trò chuyện, tìm kiếm những điểm kỳ lạ trong thái độ của Moneo. Nỗi kinh hoàng đó có thể nhận ra và thậm chí là hiểu được, nhưng nó dường như còn hơn cả nỗi sợ cái chết... nhiều, nhiều hơn thế nữa."
+    },
+    {
+      "id": "c046_p0050",
+      "en": "*The Worm can dominate him.*",
+      "vi": "*Con Giun có thể chế ngự ngài ấy.*"
+    },
+    {
+      "id": "c046_p0051",
+      "en": "Idaho felt that this had slipped out of Moneo, an inadvertent betrayal. What could it mean?",
+      "vi": "Idaho cảm thấy điều này đã vô tình tuột ra khỏi miệng Moneo, một sự tiết lộ không chủ ý. Nó có thể mang ý nghĩa gì?"
+    },
+    {
+      "id": "c046_p0052",
+      "en": "*More reckless than any of the others.*",
+      "vi": "*Liều lĩnh hơn bất kỳ kẻ nào khác.*"
+    },
+    {
+      "id": "c046_p0053",
+      "en": "It galled Idaho that he should have to bear comparisons to himself-as-an-unknown. How careful had *the others* been?",
+      "vi": "Việc phải chịu sự so sánh với chính bản thân mình trong quá khứ—những phiên bản mà anh không hề hay biết—khiến Idaho cảm thấy khó chịu. *Những kẻ khác* đã cẩn trọng đến mức nào?"
+    },
+    {
+      "id": "c046_p0054",
+      "en": "Idaho came to his own door, put a hand on the palm-lock and hesitated. He felt like a hunted animal retreating to his den. The guards in the mess surely would have reported that conversation to Leto by now. What would the *God* Emperor do? Idaho’s hand moved across the lock. The door swung inward. He entered the anteroom of his apartment and sealed the door, looking at it.",
+      "vi": "Idaho tiến đến cửa phòng mình, đặt tay lên khóa vân tay rồi ngập ngừng. Anh cảm thấy như một con thú bị săn đuổi đang rút lui về hang ổ. Những người lính gác trong phòng ăn chắc hẳn đã báo cáo cuộc trò chuyện đó cho Leto rồi. *Thần* Hoàng đế sẽ làm gì? Tay Idaho di chuyển trên mặt khóa. Cánh cửa mở vào trong. Anh bước vào tiền sảnh của căn hộ và đóng chặt cửa lại, nhìn chằm chằm vào nó."
+    },
+    {
+      "id": "c046_p0055",
+      "en": "*Will he send his Fish Speakers for me?*",
+      "vi": "*Liệu ngài ấy có phái những Nữ tư tế Fish Speaker đến bắt ta không?*"
+    },
+    {
+      "id": "c046_p0056",
+      "en": "Idaho glanced around the entry area. It was a conventional space—racks for clothing and shoes, a full-length mirror, a weapons cupboard. He looked at the closed door of the cupboard. Not one of the weapons behind that door offered any real threat to the God Emperor. There wasn’t even a lasgun . . . although even lasguns were ineffectual against *the Worm*, according to all the accounts.",
+      "vi": "Idaho liếc nhìn quanh khu vực lối vào. Đó là một không gian thông thường—giá treo quần áo và giày dép, một chiếc gương soi toàn thân, một tủ đựng vũ khí. Anh nhìn vào cánh cửa tủ đang đóng kín. Không một vũ khí nào sau cánh cửa đó tạo ra mối đe dọa thực sự đối với Thần Hoàng đế. Thậm chí không có lấy một khẩu súng laser... mặc dù theo mọi lời kể, ngay cả súng laser cũng vô dụng trước *Con Giun*."
+    },
+    {
+      "id": "c046_p0057",
+      "en": "*He knows I will defy him.*",
+      "vi": "*Ngài ấy biết ta sẽ chống lại ngài.*"
+    },
+    {
+      "id": "c046_p0058",
+      "en": "Idaho sighed and looked toward the arched portal which led into the sitting area. Moneo had replaced the soft furniture with heavier, stiffer pieces, some of them recognizably Fremen—culled from the coffers of the Museum Fremen.",
+      "vi": "Idaho thở dài và nhìn về phía cổng vòm dẫn vào phòng khách. Moneo đã thay thế những món đồ nội thất mềm mại bằng những món đồ nặng nề, cứng nhắc hơn, một vài trong số đó dễ dàng nhận ra là đồ của người Fremen—được thu gom từ kho tàng của Bảo tàng Fremen."
+    },
+    {
+      "id": "c046_p0059",
+      "en": "*Museum Fremen!*",
+      "vi": "*Bảo tàng Fremen!*"
+    },
+    {
+      "id": "c046_p0060",
+      "en": "Idaho spat and strode through the portal. Two steps into the room he stopped, shocked. The soft light from the north windows revealed Hwi Noree seated on the low sling-divan. She wore a shimmering blue gown which draped itself revealingly around her figure. Hwi looked up at his entrance.",
+      "vi": "Idaho khạc nhổ rồi sải bước qua cổng vòm. Chỉ mới đi được hai bước vào phòng, anh khựng lại, bàng hoàng. Ánh sáng dịu nhẹ từ những khung cửa sổ phía bắc chiếu rọi Hwi Noree đang ngồi trên chiếc ghế dài thấp. Nàng mặc một chiếc váy màu xanh lam lấp lánh, ôm sát lấy thân hình quyến rũ. Hwi ngước nhìn khi anh bước vào."
+    },
+    {
+      "id": "c046_p0061",
+      "en": "“Thank the gods you’ve not been harmed,” she said.",
+      "vi": "“Tạ ơn các thần linh là anh không hề hấn gì,” nàng nói."
+    },
+    {
+      "id": "c046_p0062",
+      "en": "Idaho glanced back at his entry, at the palm-locked door. He returned a speculative look at Hwi. No one but a few selected guards should be able to open that door.",
+      "vi": "Idaho liếc nhìn lại lối vào, về phía cánh cửa khóa bằng dấu vân tay. Anh quay lại nhìn Hwi đầy ngờ vực. Không ai ngoài một vài lính gác được tuyển chọn kỹ lưỡng mới có thể mở được cánh cửa đó."
+    },
+    {
+      "id": "c046_p0063",
+      "en": "She smiled at his confusion. “We Ixians manufactured those locks,” she said.",
+      "vi": "Nàng mỉm cười trước vẻ bối rối của anh. “Chính người Ix chúng em đã sản xuất ra những chiếc khóa đó,” nàng nói."
+    },
+    {
+      "id": "c046_p0064",
+      "en": "He found himself filled with fear for her. “What are you doing here?”",
+      "vi": "Anh nhận ra bản thân đang ngập tràn nỗi sợ hãi cho nàng. “Em đang làm gì ở đây thế?”"
+    },
+    {
+      "id": "c046_p0065",
+      "en": "“We must talk.”",
+      "vi": "“Chúng ta phải nói chuyện.”"
+    },
+    {
+      "id": "c046_p0066",
+      "en": "“About what?”",
+      "vi": "“Về chuyện gì?”"
+    },
+    {
+      "id": "c046_p0067",
+      "en": "“Duncan . . .” She shook her head. “About us.”",
+      "vi": "“Duncan. . .” Nàng lắc đầu. “Về chúng ta.”"
+    },
+    {
+      "id": "c046_p0068",
+      "en": "“They warned you,” he said.",
+      "vi": "“Họ đã cảnh báo em,” anh nói."
+    },
+    {
+      "id": "c046_p0069",
+      "en": "“I’ve been told to reject you.”",
+      "vi": "“Em đã được bảo là phải từ chối anh.”"
+    },
+    {
+      "id": "c046_p0070",
+      "en": "“Moneo sent you!”",
+      "vi": "“Moneo đã sai em đến!”"
+    },
+    {
+      "id": "c046_p0071",
+      "en": "“Two guardswomen who overheard you in the mess—they brought me. They think you are in terrible danger.”",
+      "vi": "“Hai nữ vệ binh đã nghe lén anh ở nhà ăn—họ đã đưa em đến đây. Họ nghĩ rằng anh đang gặp nguy hiểm tột cùng.”"
+    },
+    {
+      "id": "c046_p0072",
+      "en": "“Is that why you’re here?”",
+      "vi": "“Đó có phải là lý do em ở đây không?”"
+    },
+    {
+      "id": "c046_p0073",
+      "en": "She stood, one graceful motion which reminded him of the way Leto’s grandmother, Jessica, had moved—the same fluid control of muscles, every movement beautiful.",
+      "vi": "Nàng đứng dậy, một chuyển động uyển chuyển gợi anh nhớ đến cách di chuyển của bà nội Leto, Jessica—cùng một sự kiểm soát cơ bắp mượt mà, mọi cử động đều đẹp đẽ."
+    },
+    {
+      "id": "c046_p0074",
+      "en": "Realization came as a shock. “You’re Bene Gesserit . . .”",
+      "vi": "Sự thật lóe lên như một cú sốc. “Em là người của hội Bene Gesserit. . .”"
+    },
+    {
+      "id": "c046_p0075",
+      "en": "“No! They were among my teachers, but I am not Bene Gesserit.”",
+      "vi": "“Không! Họ từng là những người thầy của em, nhưng em không phải là người của Bene Gesserit.”"
+    },
+    {
+      "id": "c046_p0076",
+      "en": "Suspicions clouded his mind. What allegiances were really at work in Leto’s Empire? What does a ghola know about such things?",
+      "vi": "Những mối nghi ngờ phủ kín tâm trí anh. Những liên minh nào thực sự đang hoạt động trong Đế Quốc của Leto? Một ghola thì biết gì về những chuyện thế này chứ?"
+    },
+    {
+      "id": "c046_p0077",
+      "en": "*The changes since last I lived . .* *.*",
+      "vi": "*Những đổi thay kể từ kiếp trước của ta. . .* *.*"
+    },
+    {
+      "id": "c046_p0078",
+      "en": "“I suppose you’re still just a simple Ixian,” he said.",
+      "vi": "“Ta đoán là em vẫn chỉ là một người Ix đơn thuần thôi,” anh nói."
+    },
+    {
+      "id": "c046_p0079",
+      "en": "“Please don’t sneer at me, Duncan.”",
+      "vi": "“Xin đừng mỉa mai em, Duncan.”"
+    },
+    {
+      "id": "c046_p0080",
+      "en": "“What are you?”",
+      "vi": "“Em rốt cuộc là ai?”"
+    },
+    {
+      "id": "c046_p0081",
+      "en": "“I am the intended bride of the God Emperor.”",
+      "vi": "“Em là người vợ hứa hôn của vị Thần Hoàng.”"
+    },
+    {
+      "id": "c046_p0082",
+      "en": "“And you’ll serve him faithfully!”",
+      "vi": "“Và em sẽ phục vụ ngài ấy thật tận tụy!”"
+    },
+    {
+      "id": "c046_p0083",
+      "en": "“I will.”",
+      "vi": "“Em sẽ thế.”"
+    },
+    {
+      "id": "c046_p0084",
+      "en": "“Then there’s nothing for us to talk about.”",
+      "vi": "“Vậy thì chúng ta chẳng còn gì để nói với nhau nữa.”"
+    },
+    {
+      "id": "c046_p0085",
+      "en": "“Except this thing between us.”",
+      "vi": "“Trừ thứ tình cảm giữa chúng ta.”"
+    },
+    {
+      "id": "c046_p0086",
+      "en": "He cleared his throat. “What thing?”",
+      "vi": "Anh hắng giọng. “Thứ tình cảm nào?”"
+    },
+    {
+      "id": "c046_p0087",
+      "en": "“This attraction.” She raised a hand as he started to speak. “I want to hurl myself into your arms, to find the love and shelter I know is there. You want it, too.”",
+      "vi": "“Sự hút lẫn nhau này.” Cô giơ tay lên khi anh định nói. “Em muốn lao vào vòng tay anh, tìm kiếm tình yêu và sự che chở mà em biết là đang ở đó. Anh cũng muốn thế.”"
+    },
+    {
+      "id": "c046_p0088",
+      "en": "He held himself rigid. “The God Emperor forbids!”",
+      "vi": "Anh gồng mình cứng ngắc. “Thần Hoàng đã cấm!”"
+    },
+    {
+      "id": "c046_p0089",
+      "en": "“But I am here.” She took two steps toward him, the gown rippling across her body.",
+      "vi": "“Nhưng em đang ở đây.” Cô bước về phía anh hai bước, tà áo lướt gợn sóng trên cơ thể."
+    },
+    {
+      "id": "c046_p0090",
+      "en": "“Hwi . . .” He tried to swallow in a dry throat. “It’s best you leave.”",
+      "vi": "“Hwi . . .” Anh cố nuốt xuống cổ họng khô khốc. “Tốt nhất là em nên rời đi.”"
+    },
+    {
+      "id": "c046_p0091",
+      "en": "“Prudent, but not best,” she said.",
+      "vi": "“Thận trọng đấy, nhưng chưa chắc đã là tốt nhất,” cô nói."
+    },
+    {
+      "id": "c046_p0092",
+      "en": "“If he finds that you’ve been here . . .”",
+      "vi": "“Nếu ngài ấy phát hiện em đã ở đây . . .”"
+    },
+    {
+      "id": "c046_p0093",
+      "en": "“It is not my way to leave you like this.” Again, she stopped his response with a lifted hand. “I was bred and trained for just one purpose.”",
+      "vi": "“Bỏ đi thế này không phải cách của em.” Lại một lần nữa, cô chặn câu trả lời của anh bằng bàn tay giơ lên. “Em được sinh ra và huấn luyện chỉ vì một mục đích duy nhất.”"
+    },
+    {
+      "id": "c046_p0094",
+      "en": "Her words filled him with icy caution. “What purpose?”",
+      "vi": "Những lời cô khiến anh tràn ngập sự cảnh giác lạnh lẽo. “Mục đích gì?”"
+    },
+    {
+      "id": "c046_p0095",
+      "en": "“To woo the God Emperor. Oh, he knows this. He would not change a thing about me.”",
+      "vi": "“Để quyến rũ Thần Hoàng. Ồ, ngài ấy biết điều này. Ngài ấy sẽ không thay đổi bất cứ điều gì ở em cả.”"
+    },
+    {
+      "id": "c046_p0096",
+      "en": "“Nor would I.”",
+      "vi": "“Ta cũng thế.”"
+    },
+    {
+      "id": "c046_p0097",
+      "en": "She moved a step closer. He smelled the milky warmth of her breath.",
+      "vi": "Cô bước lại gần hơn một bước. Anh ngửi thấy mùi hương ngọt ngào tựa sữa phảng phất từ hơi thở của cô."
+    },
+    {
+      "id": "c046_p0098",
+      "en": "“They made me too well,” she said. “I was designed to please an Atreides. Leto says his Duncan is more an Atreides than many born to the name.”",
+      "vi": "“Họ tạo ra em quá ư hoàn hảo,” cô nói. “Em được thiết kế để làm vừa lòng một người nhà Atreides. Leto bảo rằng Duncan của ngài ấy mang dòng máu Atreides còn đậm đà hơn nhiều kẻ sinh ra đã mang họ đó.”"
+    },
+    {
+      "id": "c046_p0099",
+      "en": "“Leto?”",
+      "vi": "“Leto?”"
+    },
+    {
+      "id": "c046_p0100",
+      "en": "“How else should I address the one I’ll wed?”",
+      "vi": "“Em phải gọi người mà mình sắp kết hôn thế nào đây?”"
+    },
+    {
+      "id": "c046_p0101",
+      "en": "Even as she spoke, Hwi leaned toward Idaho. As though a magnet had found its point of critical attraction, they moved together. Hwi pressed her cheek against his tunic, her arms around him feeling the hard muscles. Idaho rested his chin in her hair, the musk filling his senses.",
+      "vi": "Ngay khi cô vừa dứt lời, Hwi đã ngả người về phía Idaho. Tựa như một thỏi nam châm tìm thấy điểm hút cực hạn, họ quấn lấy nhau. Hwi áp má vào chiếc áo chùng của anh, đôi tay vòng qua ôm lấy cơ thể săn chắc. Idaho tì cằm lên mái tóc cô, hương thơm ngào ngạt tràn ngập các giác quan của anh."
+    },
+    {
+      "id": "c046_p0102",
+      "en": "“This is insane,” he whispered.",
+      "vi": "“Thật điên rồ,” anh thì thầm."
+    },
+    {
+      "id": "c046_p0103",
+      "en": "“Yes.”",
+      "vi": "“Vâng.”"
+    },
+    {
+      "id": "c046_p0104",
+      "en": "He lifted her chin and kissed her.",
+      "vi": "Anh nâng cằm cô lên và hôn cô."
+    },
+    {
+      "id": "c046_p0105",
+      "en": "She pressed herself against him.",
+      "vi": "Cô áp sát vào người anh."
+    },
+    {
+      "id": "c046_p0106",
+      "en": "Neither of them doubted where this must lead. She did not resist when he lifted her off her feet and carried her into the bedroom.",
+      "vi": "Không ai trong số họ hoài nghi về cái kết tất yếu này. Cô không hề kháng cự khi anh bổng nhấc cô lên và bế thẳng vào phòng ngủ."
+    },
+    {
+      "id": "c046_p0107",
+      "en": "Only once did Idaho speak. “You’re not a virgin.”",
+      "vi": "Chỉ một lần duy nhất Idaho cất tiếng. “Em không còn trong trắng.”"
+    },
+    {
+      "id": "c046_p0108",
+      "en": "“Nor are you, Love.”",
+      "vi": "“Anh cũng vậy thôi, tình yêu của em.”"
+    },
+    {
+      "id": "c046_p0109",
+      "en": "“Love,” he whispered. “Love, love, love . . .”",
+      "vi": "“Tình yêu,” anh thì thầm. “Tình yêu, tình yêu, tình yêu…”"
+    },
+    {
+      "id": "c046_p0110",
+      "en": "“Yes . . . yes!”",
+      "vi": "“Vâng… vâng!”"
+    },
+    {
+      "id": "c046_p0111",
+      "en": "In the post-coital peace, Hwi put both hands behind her head and stretched, twisting on the rumpled bed. Idaho sat with his back to her looking out the window.",
+      "vi": "Trong sự tĩnh lặng sau cuộc hoan ca, Hwi đặt cả hai tay sau đầu vươn vai, oằn mình trên chiếc giường xộc xệch. Idaho quay lưng về phía cô, thẫn thờ nhìn ra ngoài cửa sổ."
+    },
+    {
+      "id": "c046_p0112",
+      "en": "“Who were your other lovers?” he asked.",
+      "vi": "“Những kẻ tình nhân khác của em là ai?” anh hỏi."
+    },
+    {
+      "id": "c046_p0113",
+      "en": "She lifted herself on one elbow. “I’ve had no other lovers.”",
+      "vi": "Cô chống một khuỷu tay nâng người lên. “Em chưa từng có người tình nào khác.”"
+    },
+    {
+      "id": "c046_p0114",
+      "en": "“But . . .” He turned and looked down at her.",
+      "vi": "“Nhưng…” Anh quay lại nhìn xuống cô."
+    },
+    {
+      "id": "c046_p0115",
+      "en": "“In my teens,” she said, “there was a young man who needed me very much.” She smiled. “Afterward, I was very ashamed. How trusting I was! I thought I had failed the people who depended on me. But they found out and they were elated. You know, I think I was being tested.”",
+      "vi": "“Thời niên thiếu của em,” cô nói, “đã có một chàng trai rất cần đến em.” Cô mỉm cười. “Sau đó, em đã vô cùng hổ thẹn. Sao mà mình lại dễ tin người đến thế! Em cứ nghĩ mình đã phụ bạc những con người đang trông cậy vào em. Nhưng rồi họ phát hiện ra và tỏ ra vô cùng phấn khích. Anh biết đấy, em nghĩ rằng khi ấy mình đang trải qua một bài kiểm tra.”"
+    },
+    {
+      "id": "c046_p0116",
+      "en": "Idaho scowled. “Is that how it was with me? I needed you?”",
+      "vi": "Idaho cau mày. “Với anh cũng vậy sao? Anh cần em à?”"
+    },
+    {
+      "id": "c046_p0117",
+      "en": "“No, Duncan.” Her features were grave. “We gave joy to each other because that’s how it is with love.”",
+      "vi": "“Không, Duncan.” Nét mặt cô trở nên nghiêm nghị. “Chúng ta trao cho nhau niềm hoan lạc bởi tình yêu vốn dĩ là thế.”"
+    },
+    {
+      "id": "c046_p0118",
+      "en": "“Love!” he said, and it was a bitter sound.",
+      "vi": "“Tình yêu!” anh thốt lên, giọng đầy cay đắng."
+    },
+    {
+      "id": "c046_p0119",
+      "en": "She said: “My Uncle Malky used to say that love was a bad bargain because you get no guarantees.”",
+      "vi": "Cô nói: “Người chú Malky của em từng bảo rằng tình yêu là một vụ làm ăn tồi tệ vì chẳng có gì đảm bảo cả.”"
+    },
+    {
+      "id": "c046_p0120",
+      "en": "“Your Uncle Malky was a wise man.”",
+      "vi": "“Chú Malky của em là một người khôn ngoan.”"
+    },
+    {
+      "id": "c046_p0121",
+      "en": "“He was stupid! Love *needs* no guarantees.”",
+      "vi": "“Em ấy thật ngốc nghếch! Tình yêu *không cần* sự đảm bảo nào cả.”"
+    },
+    {
+      "id": "c046_p0122",
+      "en": "A smile twitched at the corners of Idaho’s mouth.",
+      "vi": "Một nụ cười thoáng hiện ở khóe miệng Idaho."
+    },
+    {
+      "id": "c046_p0123",
+      "en": "She grinned up at him. “You know it’s love when you want to give joy and damn the consequences.”",
+      "vi": "Cô ngước lên nhìn anh cười toe toét. “Anh biết đó là tình yêu khi mình muốn mang lại niềm vui và mặc kệ mọi hậu quả.”"
+    },
+    {
+      "id": "c046_p0124",
+      "en": "He nodded. “I think only of the danger to you.”",
+      "vi": "Anh gật đầu. “Anh chỉ nghĩ đến mối nguy hiểm đối với em.”"
+    },
+    {
+      "id": "c046_p0125",
+      "en": "“We are what we are,” she said.",
+      "vi": "“Chúng ta thế nào thì cứ là thế ấy,” cô nói."
+    },
+    {
+      "id": "c046_p0126",
+      "en": "“What will we do?”",
+      "vi": "“Chúng ta sẽ làm gì đây?”"
+    },
+    {
+      "id": "c046_p0127",
+      "en": "“We’ll cherish this for as long as we live.”",
+      "vi": "“Chúng ta sẽ trân trọng điều này chừng nào chúng ta còn sống.”"
+    },
+    {
+      "id": "c046_p0128",
+      "en": "“You sound . . . so final.”",
+      "vi": "“Nghe em . . . có vẻ tuyệt tình quá.”"
+    },
+    {
+      "id": "c046_p0129",
+      "en": "“I am.”",
+      "vi": "“Đúng vậy.”"
+    },
+    {
+      "id": "c046_p0130",
+      "en": "“But we’ll see each other every . . .”",
+      "vi": "“Nhưng chúng ta sẽ gặp lại nhau mỗi khi . . .”"
+    },
+    {
+      "id": "c046_p0131",
+      "en": "“Never again like this.”",
+      "vi": "“Sẽ không bao giờ có lần như thế này nữa.”"
+    },
+    {
+      "id": "c046_p0132",
+      "en": "“Hwi!” He hurled himself across the bed and buried his face in her breast.",
+      "vi": "“Hwi!” Anh lao người qua chiếc giường và vùi mặt vào ngực cô."
+    },
+    {
+      "id": "c046_p0133",
+      "en": "She stroked his hair.",
+      "vi": "Cô dịu dàng vuốt tóc anh."
+    },
+    {
+      "id": "c046_p0134",
+      "en": "His voice muffled against her, he said: “What if I’ve impreg . . .”",
+      "vi": "Giọng anh nghẹn ngào áp vào ngực cô, anh nói: “Lỡ như anh đã làm em có th . . .”"
+    },
+    {
+      "id": "c046_p0135",
+      "en": "“Shush! If there’s to be a child, there will be a child.”",
+      "vi": "“Suỵt! Nếu có một đứa trẻ ra đời, thì sẽ có một đứa trẻ.”"
+    },
+    {
+      "id": "c046_p0136",
+      "en": "Idaho lifted his head and looked at her. “But he’ll know for sure!”",
+      "vi": "Idaho ngẩng đầu lên nhìn cô. “Nhưng hắn sẽ biết chắc chắn!”"
+    },
+    {
+      "id": "c046_p0137",
+      "en": "“He’ll know anyway.”",
+      "vi": "“Đằng nào ngài ấy cũng sẽ biết.”"
+    },
+    {
+      "id": "c046_p0138",
+      "en": "“You think he really knows everything?”",
+      "vi": "“Em nghĩ ngài ấy thực sự biết mọi thứ sao?”"
+    },
+    {
+      "id": "c046_p0139",
+      "en": "“Not everything, but he’ll know this.”",
+      "vi": "“Không phải mọi thứ, nhưng ngài ấy sẽ biết chuyện này.”"
+    },
+    {
+      "id": "c046_p0140",
+      "en": "“How?”",
+      "vi": "“Bằng cách nào?”"
+    },
+    {
+      "id": "c046_p0141",
+      "en": "“I will tell him.”",
+      "vi": "“Em sẽ nói cho ngài ấy biết.”"
+    },
+    {
+      "id": "c046_p0142",
+      "en": "Idaho pushed himself away from her and sat up on the bed. Anger warred with confusion in his expression.",
+      "vi": "Idaho đẩy người ra khỏi cô và ngồi dậy trên giường. Nét mặt anh là sự giằng co giữa cơn thịnh nộ và nỗi hoang mang."
+    },
+    {
+      "id": "c046_p0143",
+      "en": "“I must,” she said.",
+      "vi": "“Em buộc phải làm thế,” cô nói."
+    },
+    {
+      "id": "c046_p0144",
+      "en": "“If he turns against you . . . Hwi, there are stories. You could be in terrible danger!”",
+      "vi": "“Nếu ngài ấy quay lưng chống lại em... Hwi, có rất nhiều lời đồn đại. Em có thể gặp nguy hiểm tột cùng đấy!”"
+    },
+    {
+      "id": "c046_p0145",
+      "en": "“No. I have needs, too. He knows this. He will not harm either of us.”",
+      "vi": "“Không đâu. Em cũng có những nhu cầu riêng. Ngài ấy biết điều đó. Ngài ấy sẽ không tổn hại đến ai trong chúng ta đâu.”"
+    },
+    {
+      "id": "c046_p0146",
+      "en": "“But he . . .”",
+      "vi": "“Nhưng ngài ấy...”"
+    },
+    {
+      "id": "c046_p0147",
+      "en": "“He will not destroy *me.* He will know that if he harms you that would destroy me.”",
+      "vi": "“Ngài ấy sẽ không hủy hoại *em.* Ngài ấy thừa hiểu rằng nếu làm tổn thương anh thì điều đó sẽ hủy hoại chính em.”"
+    },
+    {
+      "id": "c046_p0148",
+      "en": "“How can you marry him?”",
+      "vi": "“Sao em có thể kết hôn với ngài ấy cơ chứ?”"
+    },
+    {
+      "id": "c046_p0149",
+      "en": "“Dear Duncan, have you not seen that he needs me more than you do?”",
+      "vi": "“Duncan thân mến, anh vẫn chưa nhận ra rằng ngài ấy cần em hơn là cần anh sao?”"
+    },
+    {
+      "id": "c046_p0150",
+      "en": "“But he cannot . . . I mean, you can’t possibly . . .”",
+      "vi": "“Nhưng ngài ấy không thể... Ý anh là, em không thể nào...”"
+    },
+    {
+      "id": "c046_p0151",
+      "en": "“The joy that you and I have in each other, I’ll not have that with Leto. It’s impossible for him. He has confessed this to me.”",
+      "vi": "“Niềm hạnh phúc mà anh và em có được khi ở bên nhau, em sẽ không thể có được điều đó với Leto. Chuyện đó là bất khả thi đối với ngài ấy. Ngài ấy đã thú nhận điều này với em rồi.”"
+    },
+    {
+      "id": "c046_p0152",
+      "en": "“Then why can’t . . . If he loves you . . .”",
+      "vi": "“Vậy thì tại sao... Nếu ngài ấy yêu em...”"
+    },
+    {
+      "id": "c046_p0153",
+      "en": "“He has larger plans and larger needs.” She reached out and took Idaho’s right hand in both of hers. “I’ve known that since I first began to study about him. Needs larger than either of us have.”",
+      "vi": "“Ngài ấy có những kế hoạch lớn lao hơn và những nhu cầu lớn lao hơn.” Cô vươn tay nắm lấy bàn tay phải của Idaho trong cả hai tay mình. “Em đã biết điều đó từ khi bắt đầu tìm hiểu về ngài ấy. Những nhu cầu lớn lao hơn bất kỳ ai trong chúng ta.”"
+    },
+    {
+      "id": "c046_p0154",
+      "en": "“What plans? What needs?”",
+      "vi": "“Kế hoạch nào? Nhu cầu nào?”"
+    },
+    {
+      "id": "c046_p0155",
+      "en": "“Ask him.”",
+      "vi": "“Hãy hỏi ngài ấy đi.”"
+    },
+    {
+      "id": "c046_p0156",
+      "en": "“Do *you* know?”",
+      "vi": "“Chính *em* có biết không?”"
+    },
+    {
+      "id": "c046_p0157",
+      "en": "“Yes.”",
+      "vi": "“Có.”"
+    },
+    {
+      "id": "c046_p0158",
+      "en": "“You mean you believe those stories about . . .”",
+      "vi": "“Ý em là em tin những câu chuyện đó về...”"
+    },
+    {
+      "id": "c046_p0159",
+      "en": "“There is honesty and goodness in him. I know it by my own responses to him. What my Ixian masters made in me was, I think, a reagent which reveals more than they wanted me to know.”",
+      "vi": "“Có sự chân thành và lòng tốt ẩn chứa trong con người ngài ấy. Em biết điều đó qua chính những rung cảm của bản thân trước ngài ấy. Những bậc thầy Ixian đã tạo ra em, ngẫm lại, như một chất xúc tác để vạch trần nhiều điều hơn những gì họ muốn em biết.”"
+    },
+    {
+      "id": "c046_p0160",
+      "en": "“Then you believe him!” Idaho accused. He tried to pull his hand away from her.",
+      "vi": "“Thế ra em tin ngài ấy sao!” Idaho buông lời buộc tội. Anh cố rụt tay lại khỏi tay cô."
+    },
+    {
+      "id": "c046_p0161",
+      "en": "“If you go to him, Duncan, and . . .”",
+      "vi": "“Nếu anh đến gặp ngài ấy, Duncan, và...”"
+    },
+    {
+      "id": "c046_p0162",
+      "en": "“He’ll never see me again!”",
+      "vi": "“Ngài ấy sẽ không bao giờ gặp lại tôi nữa!”"
+    },
+    {
+      "id": "c046_p0163",
+      "en": "“He will.”",
+      "vi": "“Ngài ấy sẽ gặp.”"
+    },
+    {
+      "id": "c046_p0164",
+      "en": "She pulled his hand to her mouth and kissed his fingers.",
+      "vi": "Cô kéo tay anh áp vào miệng và hôn lên những ngón tay anh."
+    },
+    {
+      "id": "c046_p0165",
+      "en": "“I’m a hostage,” he said. “You’ve made me fearful . . . the two of you together . . .”",
+      "vi": "“Anh là một con tin,” anh nói. “Em đã khiến anh sợ hãi... cả hai mẹ con em...”"
+    },
+    {
+      "id": "c046_p0166",
+      "en": "“I never thought it would be easy to serve God,” she said. “I just didn’t think it would be this hard.”",
+      "vi": "“Em chưa từng nghĩ phục vụ Chúa lại là chuyện dễ dàng,” cô nói. “Em chỉ không ngờ nó lại khó khăn đến thế.”"
+    }
+  ]
+}

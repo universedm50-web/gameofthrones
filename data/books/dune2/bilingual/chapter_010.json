@@ -1,0 +1,929 @@
+{
+  "chapter_id": "chapter_010",
+  "source_file": "xhtml/10_Chapter_2.xhtml",
+  "title_en": "Chapter 2",
+  "title_vi": "Chương 2",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c010_p0001",
+      "en": "There exists no separation between gods and men; one blends softly casual into the other.",
+      "vi": "Không có sự phân biệt nào giữa thần linh và con người; cái này hòa quyện một cách tự nhiên và nhẹ nhàng vào cái kia."
+    },
+    {
+      "id": "c010_p0002",
+      "en": "—PROVERBS OF MUAD’DIB",
+      "vi": "—CHÂM NGÔN CỦA MUAD’DIB"
+    },
+    {
+      "id": "c010_p0003",
+      "en": "Despite the murderous nature of the plot he hoped to devise, the thoughts of Scytale, the Tleilaxu Face Dancer, returned again and again to rueful compassion.",
+      "vi": "Bất chấp bản chất sát nhân của âm mưu mà hắn hy vọng sẽ vạch ra, tâm trí của Scytale, kẻ Biến hình Tleilaxu, cứ quay đi quay lại với niềm trắc ẩn đầy hối tiếc."
+    },
+    {
+      "id": "c010_p0004",
+      "en": "*I shall regret causing death and misery to Muad’Dib,* he told himself.",
+      "vi": "*Ta sẽ hối hận vì đã gây ra cái chết và sự khốn cùng cho Muad’Dib,* hắn tự nhủ."
+    },
+    {
+      "id": "c010_p0005",
+      "en": "He kept this benignity carefully hidden from his fellow conspirators. Such feelings told him, though, that he found it easier to identify with the victim than with the attackers—a thing characteristic of the Tleilaxu.",
+      "vi": "Hắn cẩn thận giấu kín sự nhân từ này khỏi những kẻ đồng mưu. Tuy nhiên, những cảm xúc đó cho hắn biết rằng hắn thấy dễ đồng cảm với nạn nhân hơn là với những kẻ tấn công—một đặc điểm điển hình của người Tleilaxu."
+    },
+    {
+      "id": "c010_p0006",
+      "en": "Scytale stood in bemused silence somewhat apart from the others. The argument about psychic poison had been going on for some time now. It was energetic and vehement, but polite in that blindly compulsive way adepts of the Great Schools always adopted for matters close to their dogma.",
+      "vi": "Scytale đứng lặng lẽ trong sự ngẩn ngơ, tách biệt đôi chút khỏi những người còn lại. Cuộc tranh luận về chất độc tâm linh đã kéo dài được một lúc. Nó diễn ra đầy mãnh liệt và gay gắt, nhưng vẫn giữ vẻ lịch thiệp theo cái cách mù quáng đầy ám ảnh mà các bậc thầy của những Trường phái lớn luôn áp dụng cho những vấn đề gần gũi với giáo điều của họ."
+    },
+    {
+      "id": "c010_p0007",
+      "en": "“When you think you have him skewered, right then you’ll find him unwounded!”",
+      "vi": "“Khi ngươi nghĩ rằng mình đã xiên được hắn, thì ngay lúc đó ngươi sẽ thấy hắn không hề hấn gì!”"
+    },
+    {
+      "id": "c010_p0008",
+      "en": "That was the old Reverend Mother of the Bene Gesserit, Gaius Helen Mohiam, their hostess here on Wallach IX. She was a black-robed stick figure, a witch crone seated in a floater chair at Scytale’s left. Her aba hood had been thrown back to expose a leathery face beneath silver hair. Deeply pocketed eyes stared out of skull-mask features.",
+      "vi": "Đó là Thánh Mẫu (Reverend Mother) già của Bene Gesserit, Gaius Helen Mohiam, chủ nhà của họ tại Wallach IX. Bà là một hình nhân gầy guộc khoác áo đen, một mụ phù thủy già ngồi trên chiếc ghế nổi bên trái Scytale. Chiếc mũ trùm đầu aba đã được lật ngược ra sau để lộ khuôn mặt nhăn nheo dưới mái tóc bạc. Đôi mắt sâu hoắm nhìn ra từ những đường nét như hộp sọ."
+    },
+    {
+      "id": "c010_p0009",
+      "en": "They were using a *mirabhasa* language, honed phalange consonants and joined vowels. It was an instrument for conveying fine emotional subtleties. Edric, the Guild Steersman, replied to the Reverend Mother now with a vocal curtsy contained in a sneer—a lovely touch of disdainful politeness.",
+      "vi": "Họ đang sử dụng ngôn ngữ *mirabhasa*, với những phụ âm được gọt giũa và các nguyên âm nối liền. Đó là một công cụ để truyền tải những sắc thái cảm xúc tinh tế. Edric, Hoa tiêu Hiệp hội (Guild Navigator), đáp lại Thánh Mẫu bằng một cái cúi chào bằng giọng nói ẩn chứa trong sự khinh miệt—một nét chấm phá tuyệt vời của sự lịch thiệp đầy coi thường."
+    },
+    {
+      "id": "c010_p0010",
+      "en": "Scytale looked at the Guild envoy. Edric swam in a container of orange gas only a few paces away. His container sat in the center of the transparent dome which the Bene Gesserit had built for this meeting. The Guildsman was an elongated figure, vaguely humanoid with finned feet and hugely fanned membranous hands—a fish in a strange sea. His tank’s vents emitted a pale orange cloud rich with the smell of the geriatric spice, melange.",
+      "vi": "Scytale nhìn vị đặc phái viên của Hiệp hội. Edric đang bơi trong một bình chứa đầy khí màu cam chỉ cách đó vài bước chân. Bình chứa của hắn nằm ở trung tâm mái vòm trong suốt mà Bene Gesserit đã xây dựng cho cuộc gặp gỡ này. Gã Hoa tiêu là một hình thể thuôn dài, trông giống con người với đôi chân có vây và đôi bàn tay màng xòe rộng—một con cá trong một đại dương kỳ lạ. Các lỗ thông hơi trên bình chứa của hắn tỏa ra một đám mây màu cam nhạt, nồng nặc mùi hương liệu (melange) trường sinh."
+    },
+    {
+      "id": "c010_p0011",
+      "en": "“If we go on this way, we’ll die of stupidity!”",
+      "vi": "“Nếu chúng ta cứ tiếp tục thế này, chúng ta sẽ chết vì sự ngu ngốc!”"
+    },
+    {
+      "id": "c010_p0012",
+      "en": "That was the fourth person present—the *potential* member of the conspiracy—Princess Irulan, wife (*but not mate,* Scytale reminded himself) of their mutual foe. She stood at a corner of Edric’s tank, a tall blond beauty, splendid in a robe of blue whale fur and matching hat. Gold buttons glittered at her ears. She carried herself with an aristocrat’s hauteur, but something in the absorbed smoothness of her features betrayed the controls of her Bene Gesserit background.",
+      "vi": "Đó là người thứ tư có mặt—thành viên *tiềm năng* của âm mưu—Công chúa Irulan, vợ (*nhưng không phải bạn đời,* Scytale tự nhắc nhở bản thân) của kẻ thù chung của họ. Nàng đứng ở một góc bình chứa của Edric, một mỹ nhân tóc vàng cao ráo, lộng lẫy trong chiếc áo choàng lông cá voi xanh và chiếc mũ đồng bộ. Những chiếc cúc vàng lấp lánh bên tai nàng. Nàng mang phong thái kiêu hãnh của một quý tộc, nhưng có điều gì đó trong vẻ trơn tru đầy tập trung trên khuôn mặt nàng đã phản bội sự kiểm soát từ nền tảng Bene Gesserit của nàng."
+    },
+    {
+      "id": "c010_p0013",
+      "en": "Scytale’s mind turned from nuances of language and faces to nuances of location. All around the dome lay hills mangy with melting snow which reflected mottled wet blueness from the small blue-white sun hanging at the meridian.",
+      "vi": "Tâm trí Scytale chuyển từ những sắc thái của ngôn ngữ và khuôn mặt sang những sắc thái của địa điểm. Bao quanh mái vòm là những ngọn đồi xơ xác với lớp tuyết đang tan, phản chiếu sắc xanh lam ẩm ướt lốm đốm từ mặt trời nhỏ màu xanh trắng đang treo ở đường kinh tuyến."
+    },
+    {
+      "id": "c010_p0014",
+      "en": "*Why this particular place?* Scytale wondered. The Bene Gesserit seldom did anything casually. Take the dome’s open plan: a more conventional and confining space might’ve inflicted the Guildsman with claustrophobic nervousness. Inhibitions in his psyche were those of birth and life off-planet in open space.",
+      "vi": "*Tại sao lại là nơi này?* Scytale tự hỏi. Bene Gesserit hiếm khi làm bất cứ điều gì một cách ngẫu nhiên. Hãy nhìn vào thiết kế mở của mái vòm: một không gian thông thường và gò bó hơn có lẽ đã khiến gã Hoa tiêu rơi vào trạng thái lo âu vì sợ không gian hẹp. Những ức chế trong tâm trí hắn là kết quả của việc sinh ra và lớn lên ngoài hành tinh trong không gian mở."
+    },
+    {
+      "id": "c010_p0015",
+      "en": "To have built this place especially for Edric, though—what a sharp finger that pointed at his weakness.",
+      "vi": "Việc xây dựng nơi này dành riêng cho Edric—thật là một ngón tay sắc bén chỉ thẳng vào điểm yếu của hắn."
+    },
+    {
+      "id": "c010_p0016",
+      "en": "*What here,* Scytale wondered, *was aimed at me?*",
+      "vi": "*Điều gì ở đây,* Scytale tự hỏi, *là nhắm vào mình?*"
+    },
+    {
+      "id": "c010_p0017",
+      "en": "“Have you nothing to say for yourself, Scytale?” the Reverend Mother demanded.",
+      "vi": "“Ngươi không có gì để nói về bản thân mình sao, Scytale?” Thánh Mẫu chất vấn."
+    },
+    {
+      "id": "c010_p0018",
+      "en": "“You wish to draw me into this fools’ fight?” Scytale asked. “Very well. We’re dealing with a potential messiah. You don’t launch a frontal attack upon such a one. Martyrdom would defeat us.”",
+      "vi": "“Bà muốn kéo ta vào cuộc chiến ngu ngốc này sao?” Scytale hỏi. “Được thôi. Chúng ta đang đối phó với một đấng cứu thế tiềm năng. Bà không thể thực hiện một cuộc tấn công trực diện vào một kẻ như vậy. Sự tử vì đạo sẽ đánh bại chúng ta.”"
+    },
+    {
+      "id": "c010_p0019",
+      "en": "They all stared at him.",
+      "vi": "Tất cả họ đều nhìn chằm chằm vào hắn."
+    },
+    {
+      "id": "c010_p0020",
+      "en": "“You think that’s the only danger?” the Reverend Mother demanded, voice wheezing.",
+      "vi": "“Ngươi nghĩ đó là mối nguy hiểm duy nhất sao?” Thánh Mẫu hỏi, giọng khò khè."
+    },
+    {
+      "id": "c010_p0021",
+      "en": "Scytale shrugged. He had chosen a bland, round-faced appearance for this meeting, jolly features and vapid full lips, the body of a bloated dumpling. It occurred to him now, as he studied his fellow conspirators, that he had made an ideal choice—out of instinct perhaps. He alone in this group could manipulate fleshly appearance across a wide spectrum of bodily shapes and features. He was the human chameleon, a Face Dancer, and the shape he wore now invited others to judge him too lightly.",
+      "vi": "Scytale nhún vai. Hắn đã chọn một diện mạo nhạt nhòa, khuôn mặt tròn trịa cho cuộc gặp gỡ này, với những đường nét vui vẻ và đôi môi đầy đặn vô hồn, thân hình như một chiếc bánh bao sưng phồng. Giờ đây, khi quan sát những kẻ đồng mưu, hắn chợt nhận ra mình đã có một lựa chọn lý tưởng—có lẽ là nhờ bản năng. Chỉ mình hắn trong nhóm này có khả năng thao túng vẻ ngoài xác thịt trên một phạm vi rộng lớn các hình dạng và đặc điểm cơ thể. Hắn là kẻ tắc kè hoa nhân loại, một Kẻ Nhảy Mặt (Face Dancer), và hình hài hắn đang mang lúc này khiến người khác dễ dàng đánh giá thấp hắn."
+    },
+    {
+      "id": "c010_p0022",
+      "en": "“Well?” the Reverend Mother pressed.",
+      "vi": "“Sao nào?” Thánh Mẫu thúc giục."
+    },
+    {
+      "id": "c010_p0023",
+      "en": "“I was enjoying the silence,” Scytale said. “Our hostilities are better left unvoiced.”",
+      "vi": "“Tôi đang tận hưởng sự im lặng,” Scytale nói. “Những sự thù địch của chúng ta tốt nhất là đừng nên thốt ra thành lời.”"
+    },
+    {
+      "id": "c010_p0024",
+      "en": "The Reverend Mother drew back, and Scytale saw her reassessing him. They were all products of profound prana-bindu training, capable of muscle and nerve control that few humans ever achieved. But Scytale, a Face Dancer, had muscles and nerve linkages the others didn’t even possess plus a special quality of *sympatico*, a mimic’s insight with which he could put on the psyche of another as well as the other’s appearance.",
+      "vi": "Thánh Mẫu lùi lại, và Scytale thấy bà đang đánh giá lại hắn. Tất cả bọn họ đều là sản phẩm của quá trình huấn luyện prana-bindu thâm sâu, có khả năng kiểm soát cơ bắp và thần kinh mà ít người thường nào đạt được. Nhưng Scytale, một Kẻ Nhảy Mặt, sở hữu những liên kết cơ bắp và thần kinh mà những kẻ khác thậm chí không có, cộng thêm một phẩm chất đặc biệt là *sympatico*, một sự thấu cảm của kẻ bắt chước, nhờ đó hắn có thể khoác lên mình tâm lý của người khác cũng như diện mạo của họ."
+    },
+    {
+      "id": "c010_p0025",
+      "en": "Scytale gave her enough time to complete the reassessment, said: “Poison!” He uttered the word with the atonals which said he alone understood its secret meaning.",
+      "vi": "Scytale cho bà đủ thời gian để hoàn tất việc đánh giá lại, rồi nói: “Độc dược!” Hắn thốt ra từ đó với những âm sắc phi nhạc tính, khẳng định rằng chỉ mình hắn hiểu được ý nghĩa bí mật của nó."
+    },
+    {
+      "id": "c010_p0026",
+      "en": "The Guildsman stirred and his voice rolled from the glittering speaker globe which orbited a corner of his tank above Irulan. “We’re discussing *psychic* poison, not a physical one.”",
+      "vi": "Hoa tiêu Hiệp hội cựa quậy và giọng nói của hắn vang lên từ quả cầu loa lấp lánh đang lơ lửng ở một góc bể chứa phía trên Irulan. “Chúng ta đang thảo luận về chất độc *tâm linh*, không phải chất độc vật lý.”"
+    },
+    {
+      "id": "c010_p0027",
+      "en": "Scytale laughed. Mirabhasa laughter could flay an opponent and he held nothing back now.",
+      "vi": "Scytale cười lớn. Tiếng cười Mirabhasa có thể lột da một đối thủ và giờ đây hắn chẳng hề kiêng dè gì cả."
+    },
+    {
+      "id": "c010_p0028",
+      "en": "Irulan smiled in appreciation, but the corners of the Reverend Mother’s eyes revealed a faint hint of anger.",
+      "vi": "Irulan mỉm cười tán thưởng, nhưng khóe mắt Thánh Mẫu lại thoáng lộ vẻ giận dữ."
+    },
+    {
+      "id": "c010_p0029",
+      "en": "“Stop that!” Mohiam rasped.",
+      "vi": "“Dừng lại!” Mohiam gằn giọng."
+    },
+    {
+      "id": "c010_p0030",
+      "en": "Scytale stopped, but he had their attention now, Edric in a silent rage, the Reverend Mother alert in her anger, Irulan amused but puzzled.",
+      "vi": "Scytale dừng lại, nhưng giờ đây hắn đã thu hút được sự chú ý của họ: Edric đang lặng lẽ nổi giận, Thánh Mẫu cảnh giác trong cơn thịnh nộ, còn Irulan thì thích thú nhưng đầy bối rối."
+    },
+    {
+      "id": "c010_p0031",
+      "en": "“Our friend Edric suggests,” Scytale said, “that a pair of Bene Gesserit witches trained in all their subtle ways have not learned the true uses of deception.”",
+      "vi": "“Người bạn Edric của chúng ta gợi ý rằng,” Scytale nói, “một cặp phù thủy Bene Gesserit được huấn luyện trong tất cả những phương thức tinh vi của họ mà vẫn chưa học được cách sử dụng sự lừa dối thực thụ.”"
+    },
+    {
+      "id": "c010_p0032",
+      "en": "Mohiam turned to stare out at the cold hills of her Bene Gesserit homeworld. She was beginning to see the vital thing here, Scytale realized. That was good. Irulan, though, was another matter.",
+      "vi": "Mohiam quay đi, nhìn ra những ngọn đồi lạnh lẽo của hành tinh quê hương Bene Gesserit. Scytale nhận ra bà đang bắt đầu nhìn thấy điều cốt yếu ở đây. Thế là tốt. Tuy nhiên, Irulan lại là một vấn đề khác."
+    },
+    {
+      "id": "c010_p0033",
+      "en": "“Are you one of us or not, Scytale?” Edric asked. He stared out of tiny rodent eyes.",
+      "vi": "“Ngươi là một trong số chúng ta hay không, Scytale?” Edric hỏi. Hắn nhìn ra từ đôi mắt nhỏ xíu như loài gặm nhấm."
+    },
+    {
+      "id": "c010_p0034",
+      "en": "“My allegiance is not the issue,” Scytale said. He kept his attention on Irulan. “You are wondering, Princess, if this was why you came all those parsecs, risked so much?”",
+      "vi": "“Lòng trung thành của tôi không phải là vấn đề,” Scytale nói. Hắn vẫn giữ sự chú ý vào Irulan. “Công chúa, người đang tự hỏi liệu đây có phải là lý do người đã vượt hàng parsec đường xa, mạo hiểm nhiều đến thế hay không?”"
+    },
+    {
+      "id": "c010_p0035",
+      "en": "She nodded agreement.",
+      "vi": "Nàng gật đầu đồng tình."
+    },
+    {
+      "id": "c010_p0036",
+      "en": "“Was it to bandy platitudes with a humanoid fish or dispute with a fat Tleilaxu Face Dancer?” Scytale asked.",
+      "vi": "“Có phải là để trao đổi những lời sáo rỗng với một con cá hình người hay tranh cãi với một Kẻ Nhảy Mặt Tleilaxu béo mập?” Scytale hỏi."
+    },
+    {
+      "id": "c010_p0037",
+      "en": "She stepped away from Edric’s tank, shaking her head in annoyance at the thick odor of melange.",
+      "vi": "Nàng bước ra xa khỏi bể chứa của Edric, lắc đầu đầy khó chịu trước mùi hương liệu nồng nặc."
+    },
+    {
+      "id": "c010_p0038",
+      "en": "Edric took this moment to pop a melange pill into his mouth. He ate the spice and breathed it and, no doubt, drank it, Scytale noted. Understandable, because the spice heightened a Steersman’s prescience, gave him the power to guide a Guild heighliner across space at translight speeds. With spice awareness he found that line of the ship’s future which avoided peril. Edric smelled another kind of peril now, but his crutch of prescience might not find it.",
+      "vi": "Edric tận dụng khoảnh khắc này để nhét một viên hương liệu vào miệng. Hắn ăn hương liệu, hít thở hương liệu và chắc chắn là uống cả hương liệu nữa, Scytale ghi nhận. Điều này dễ hiểu, bởi hương liệu giúp tăng cường khả năng tiên tri của một Hoa tiêu, ban cho hắn sức mạnh để dẫn dắt tàu Heighliner của Hiệp hội băng qua không gian với tốc độ nhanh hơn ánh sáng. Với nhận thức từ hương liệu, hắn tìm thấy lộ trình tương lai của con tàu để tránh khỏi hiểm nguy. Edric đang ngửi thấy một loại hiểm nguy khác, nhưng chiếc nạng tiên tri của hắn có lẽ sẽ không tìm ra nó."
+    },
+    {
+      "id": "c010_p0039",
+      "en": "“I think it was a mistake for me to come here,” Irulan said.",
+      "vi": "“Tôi nghĩ việc mình đến đây là một sai lầm,” Irulan nói."
+    },
+    {
+      "id": "c010_p0040",
+      "en": "The Reverend Mother turned, opened her eyes, closed them, a curiously reptilian gesture.",
+      "vi": "Thánh Mẫu quay lại, mở mắt rồi nhắm mắt, một cử chỉ mang vẻ bò sát kỳ lạ."
+    },
+    {
+      "id": "c010_p0041",
+      "en": "Scytale shifted his gaze from Irulan to the tank, inviting the Princess to share his viewpoint. She would, Scytale knew, see Edric as a repellent figure: the bold stare, those monstrous feet and hands moving softly in the gas, the smoky swirling of orange eddies around him. She would wonder about his sex habits, thinking how odd it would be to mate with such a one. Even the field-force generator which recreated for Edric the weightlessness of space would set him apart from her now.",
+      "vi": "Scytale chuyển ánh nhìn từ Irulan sang chiếc bể, mời gọi Công chúa chia sẻ góc nhìn của mình. Scytale biết, nàng sẽ nhìn Edric như một thực thể đáng ghê tởm: cái nhìn chằm chằm đầy táo tợn, đôi chân và đôi tay quái dị đang chuyển động nhẹ nhàng trong làn khí, những vòng xoáy khói màu cam bao quanh hắn. Nàng sẽ tự hỏi về thói quen tình dục của hắn, nghĩ rằng thật kỳ quặc nếu phải giao phối với một kẻ như vậy. Ngay cả bộ tạo trường lực giúp Edric duy trì trạng thái không trọng lực của không gian cũng khiến hắn trở nên tách biệt với nàng vào lúc này."
+    },
+    {
+      "id": "c010_p0042",
+      "en": "“Princess,” Scytale said, “because of Edric here, your husband’s oracular sight cannot stumble upon certain incidents, including this one . . . presumably.”",
+      "vi": "“Thưa Công chúa,” Scytale nói, “nhờ có Edric ở đây, tầm nhìn tiên tri của chồng ngài không thể chạm tới một số sự kiện nhất định, bao gồm cả sự kiện này... có lẽ là vậy.”"
+    },
+    {
+      "id": "c010_p0043",
+      "en": "“Presumably,” Irulan said.",
+      "vi": "“Có lẽ là vậy,” Irulan nói."
+    },
+    {
+      "id": "c010_p0044",
+      "en": "Eyes closed, the Reverend Mother nodded. “The phenomenon of prescience is poorly understood even by its initiates,” she said.",
+      "vi": "Đôi mắt nhắm nghiền, Thánh Mẫu gật đầu. “Hiện tượng tiên tri vốn ít được thấu hiểu ngay cả bởi những người đã khai tâm,” bà nói."
+    },
+    {
+      "id": "c010_p0045",
+      "en": "“I am a full Guild Navigator and have the Power,” Edric said.",
+      "vi": "“Ta là một Hoa tiêu Hiệp hội chính thức và ta sở hữu Sức mạnh đó,” Edric nói."
+    },
+    {
+      "id": "c010_p0046",
+      "en": "Again, the Reverend Mother opened her eyes. This time, she stared at the Face Dancer, eyes probing with that peculiar Bene Gesserit intensity. She was weighing minutiae.",
+      "vi": "Một lần nữa, Thánh Mẫu mở mắt. Lần này, bà nhìn chằm chằm vào kẻ Face Dancer, đôi mắt dò xét với sự tập trung đặc trưng của Bene Gesserit. Bà đang cân nhắc từng chi tiết nhỏ nhặt."
+    },
+    {
+      "id": "c010_p0047",
+      "en": "“No, Reverend Mother,” Scytale murmured, “I am not as simple as I appeared.”",
+      "vi": "“Không, thưa Thánh Mẫu,” Scytale thì thầm, “tôi không đơn giản như vẻ ngoài của mình đâu.”"
+    },
+    {
+      "id": "c010_p0048",
+      "en": "“We don’t understand this Power of second sight,” Irulan said. “There’s a point. Edric says my husband cannot see, know or predict what happens within the sphere of a Navigator’s influence. But how far does that influence extend?”",
+      "vi": "“Chúng ta không hiểu rõ Sức mạnh tiên tri này,” Irulan nói. “Có một điểm mấu chốt. Edric nói rằng chồng tôi không thể nhìn thấy, biết trước hay dự đoán những gì xảy ra trong phạm vi ảnh hưởng của một Hoa tiêu. Nhưng phạm vi ảnh hưởng đó kéo dài bao xa?”"
+    },
+    {
+      "id": "c010_p0049",
+      "en": "“There are people and things in our universe which I know only by their effects,” Edric said, his fish mouth held in a thin line. “I know they have been here . . . there . . . somewhere. As water creatures stir up the currents in their passage, so the prescient stir up Time. I have seen where your husband has been; never have I seen him nor the people who truly share his aims and loyalties. This is the concealment which an adept gives to those who are his.”",
+      "vi": "“Có những con người và sự vật trong vũ trụ của chúng ta mà tôi chỉ biết được thông qua những tác động của họ,” Edric nói, cái miệng hình cá mím lại thành một đường mỏng. “Tôi biết họ đã ở đây... ở đó... ở một nơi nào đó. Như những sinh vật dưới nước khuấy động dòng chảy khi chúng đi qua, những kẻ có khả năng tiên tri cũng khuấy động Thời gian. Tôi đã thấy chồng ngài từng ở đâu; nhưng tôi chưa bao giờ thấy chính hắn hay những người thực sự chia sẻ mục tiêu và lòng trung thành với hắn. Đây chính là sự che giấu mà một bậc thầy ban cho những kẻ thuộc về mình.”"
+    },
+    {
+      "id": "c010_p0050",
+      "en": "“Irulan is not yours,” Scytale said. And he looked sideways at the Princess.",
+      "vi": "“Irulan không thuộc về ngài,” Scytale nói. Và hắn liếc nhìn Công chúa."
+    },
+    {
+      "id": "c010_p0051",
+      "en": "“We all know why the conspiracy must be conducted only in my presence,” Edric said.",
+      "vi": "“Tất cả chúng ta đều biết tại sao âm mưu này chỉ có thể được thực hiện khi có sự hiện diện của tôi,” Edric nói."
+    },
+    {
+      "id": "c010_p0052",
+      "en": "Using the voice mode for describing a machine, Irulan said: “You have your uses, apparently.”",
+      "vi": "Sử dụng tông giọng mô tả một cỗ máy, Irulan nói: “Rõ ràng là ngài cũng có những công dụng của riêng mình.”"
+    },
+    {
+      "id": "c010_p0053",
+      "en": "*She sees him now for what he is,* Scytale thought. *Good!*",
+      "vi": "*Nàng đã nhìn thấu bản chất của hắn,* Scytale nghĩ. *Tốt!*"
+    },
+    {
+      "id": "c010_p0054",
+      "en": "“The future is a thing to be shaped,” Scytale said. “Hold that thought, Princess.”",
+      "vi": "“Tương lai là thứ cần được định hình,” Scytale nói. “Hãy ghi nhớ điều đó, thưa Công chúa.”"
+    },
+    {
+      "id": "c010_p0055",
+      "en": "Irulan glanced at the Face Dancer.",
+      "vi": "Irulan liếc nhìn kẻ Face Dancer."
+    },
+    {
+      "id": "c010_p0056",
+      "en": "“People who share Paul’s aims and loyalties,” she said. “Certain of his Fremen legionaries, then, wear his cloak. I have seen him prophesy for them, heard their cries of adulation for their Mahdi, their Muad’Dib.”",
+      "vi": "“Những người chia sẻ mục tiêu và lòng trung thành với Paul,” nàng nói. “Vậy thì, một số quân đoàn Fremen của hắn đang khoác lên mình chiếc áo choàng của hắn. Tôi đã thấy hắn tiên tri cho họ, nghe những tiếng tung hô của họ dành cho Mahdi, dành cho Muad’Dib của họ.”"
+    },
+    {
+      "id": "c010_p0057",
+      "en": "*It has occurred to her,* Scytale thought, *that she is on trial here, that a judgment remains to be made which could preserve her or destroy her. She sees the trap we set for her.*",
+      "vi": "*Nàng đã nhận ra,* Scytale nghĩ, *rằng mình đang bị xét xử tại đây, rằng một phán quyết vẫn chưa được đưa ra, thứ có thể bảo vệ hoặc hủy diệt nàng. Nàng đã thấy cái bẫy mà chúng ta giăng ra cho nàng.*"
+    },
+    {
+      "id": "c010_p0058",
+      "en": "Momentarily, Scytale’s gaze locked with that of the Reverend Mother and he experienced the odd realization that they had shared this thought about Irulan. The Bene Gesserit, of course, had briefed their Princess, primed her with the *lie adroit.* But the moment always came when a Bene Gesserit must trust her own training and instincts.",
+      "vi": "Trong một khoảnh khắc, ánh mắt của Scytale khóa chặt với Thánh Mẫu và hắn chợt nhận ra rằng họ đã cùng chia sẻ suy nghĩ này về Irulan. Tất nhiên, các Bene Gesserit đã chỉ dẫn cho Công chúa của họ, trang bị cho nàng những lời *nói dối khéo léo.* Nhưng luôn có thời điểm mà một Bene Gesserit phải tin tưởng vào sự huấn luyện và bản năng của chính mình."
+    },
+    {
+      "id": "c010_p0059",
+      "en": "“Princess, I know what it is you most desire from the Emperor,” Edric said.",
+      "vi": "“Thưa Công chúa, tôi biết điều ngài khao khát nhất từ Hoàng đế là gì,” Edric nói."
+    },
+    {
+      "id": "c010_p0060",
+      "en": "“Who does not know it?” Irulan asked.",
+      "vi": "“Ai mà không biết điều đó chứ?” Irulan hỏi."
+    },
+    {
+      "id": "c010_p0061",
+      "en": "“You wish to be the founding mother of the royal dynasty,” Edric said, as though he had not heard her. “Unless you join us, that will never happen. Take my oracular word on it. The Emperor married you for political reasons, but you’ll never share his bed.”",
+      "vi": "“Ngài mong muốn trở thành người mẹ khai quốc của vương triều,” Edric nói, như thể hắn không hề nghe thấy lời nàng. “Trừ khi ngài tham gia cùng chúng tôi, điều đó sẽ không bao giờ xảy ra. Hãy tin vào lời tiên tri của tôi. Hoàng đế cưới ngài vì lý do chính trị, nhưng ngài sẽ không bao giờ được chung chăn gối với ngài ấy.”"
+    },
+    {
+      "id": "c010_p0062",
+      "en": "“So the oracle is also a voyeur,” Irulan sneered.",
+      "vi": "“Vậy ra kẻ tiên tri lại còn là một kẻ nhìn trộm,” Irulan khinh bỉ."
+    },
+    {
+      "id": "c010_p0063",
+      "en": "“The Emperor is more firmly wedded to his Fremen concubine than he is to you!” Edric snapped.",
+      "vi": "“Hoàng đế gắn kết với người vợ lẽ Fremen của ngài ấy còn chặt chẽ hơn nhiều so với ngài!” Edric gắt lên."
+    },
+    {
+      "id": "c010_p0064",
+      "en": "“And she gives him no heir,” Irulan said.",
+      "vi": "“Và ả ta không sinh cho ngài ấy người thừa kế nào cả,” Irulan nói."
+    },
+    {
+      "id": "c010_p0065",
+      "en": "“Reason is the first victim of strong emotion,” Scytale murmured. He sensed the outpouring of Irulan’s anger, saw his admonition take effect.",
+      "vi": "“Lý trí là nạn nhân đầu tiên của những cảm xúc mãnh liệt,” Scytale thì thầm. Hắn cảm nhận được sự tuôn trào trong cơn giận của Irulan, thấy lời cảnh báo của mình đã có hiệu quả."
+    },
+    {
+      "id": "c010_p0066",
+      "en": "“She gives him no heir,” Irulan said, her voice measuring out controlled calmness, “because I am secretly administering a contraceptive. Is that the sort of admission you wanted from me?”",
+      "vi": "“Ả không sinh cho ngài ấy người thừa kế nào,” Irulan nói, giọng nàng đong đếm sự bình tĩnh đầy kiểm soát, “bởi vì tôi đang bí mật cho ả dùng thuốc tránh thai. Đó có phải là kiểu thú nhận mà các người muốn nghe từ tôi không?”"
+    },
+    {
+      "id": "c010_p0067",
+      "en": "“It’d not be a thing for the Emperor to discover,” Edric said, smiling.",
+      "vi": "“Đó sẽ không phải là điều Hoàng đế muốn khám phá ra đâu,” Edric nói, mỉm cười."
+    },
+    {
+      "id": "c010_p0068",
+      "en": "“I have lies ready for him,” Irulan said. “He may have truthsense, but some lies are easier to believe than the truth.”",
+      "vi": "“Tôi đã chuẩn bị sẵn những lời nói dối cho ngài ấy,” Irulan nói. “Ngài ấy có thể có khả năng phân định sự thật, nhưng có những lời nói dối còn dễ tin hơn cả sự thật.”"
+    },
+    {
+      "id": "c010_p0069",
+      "en": "“You must make the choice, Princess,” Scytale said, “but understand what it is protects you.”",
+      "vi": "“Ngài phải đưa ra lựa chọn, thưa Công chúa,” Scytale nói, “nhưng hãy hiểu điều gì đang bảo vệ ngài.”"
+    },
+    {
+      "id": "c010_p0070",
+      "en": "“Paul is fair with me,” she said. “I sit in his Council.”",
+      "vi": "“Paul đối xử công bằng với tôi,” nàng nói. “Tôi vẫn ngồi trong Hội đồng của ngài ấy.”"
+    },
+    {
+      "id": "c010_p0071",
+      "en": "“In the twelve years you’ve been his Princess Consort,” Edric asked, “has he shown you the slightest warmth?”",
+      "vi": "“Trong mười hai năm ngài làm Công chúa phối ngẫu, ngài ấy đã từng thể hiện chút hơi ấm nào với ngài chưa?” Edric hỏi."
+    },
+    {
+      "id": "c010_p0072",
+      "en": "Irulan shook her head.",
+      "vi": "Irulan lắc đầu."
+    },
+    {
+      "id": "c010_p0073",
+      "en": "“He deposed your father with his infamous Fremen horde, married you to fix his claim to the throne, yet he has never crowned you Empress,” Edric said.",
+      "vi": "“Ngài ấy đã phế truất cha ngài bằng đám quân Fremen khét tiếng, cưới ngài để củng cố quyền lực lên ngai vàng, nhưng ngài ấy chưa bao giờ phong ngài làm Hoàng hậu,” Edric nói."
+    },
+    {
+      "id": "c010_p0074",
+      "en": "“Edric tries to sway you with emotion, Princess,” Scytale said. “Is that not interesting?”",
+      "vi": "“Edric đang cố gắng lay chuyển ngài bằng cảm xúc, thưa Công chúa,” Scytale nói. “Chẳng phải điều đó rất thú vị sao?”"
+    },
+    {
+      "id": "c010_p0075",
+      "en": "She glanced at the Face Dancer, saw the bold smile on his features, answered it with raised eyebrows. She was fully aware now, Scytale saw, that if she left this conference under Edric’s sway, part of their plot, these moments might be concealed from Paul’s oracular vision. If she withheld commitment, though . . .",
+      "vi": "Nàng liếc nhìn gã Face Dancer, thấy nụ cười táo bạo trên gương mặt hắn, và đáp lại bằng cách nhướng mày. Scytale nhận thấy nàng giờ đã hoàn toàn tỉnh táo, rằng nếu nàng rời khỏi cuộc họp này dưới sự chi phối của Edric, trở thành một phần trong âm mưu của họ, thì những khoảnh khắc này có thể sẽ bị che giấu khỏi tầm nhìn tiên tri của Paul. Tuy nhiên, nếu nàng từ chối cam kết..."
+    },
+    {
+      "id": "c010_p0076",
+      "en": "“Does it seem to you, Princess,” Scytale asked, “that Edric holds undue sway in our conspiracy?”",
+      "vi": "“Ngài có thấy, thưa Công chúa,” Scytale hỏi, “rằng Edric đang nắm giữ quyền chi phối quá mức trong âm mưu của chúng ta không?”"
+    },
+    {
+      "id": "c010_p0077",
+      "en": "“I’ve already agreed,” Edric said, “that I’ll defer to the best judgment offered in our councils.”",
+      "vi": "“Tôi đã đồng ý rồi,” Edric nói, “rằng tôi sẽ tuân theo phán quyết tốt nhất được đưa ra trong các cuộc họp của chúng ta.”"
+    },
+    {
+      "id": "c010_p0078",
+      "en": "“And who chooses the best judgment?” Scytale asked.",
+      "vi": "“Và ai là người chọn ra phán quyết tốt nhất đó?” Scytale hỏi."
+    },
+    {
+      "id": "c010_p0079",
+      "en": "“Do you wish the Princess to leave here without joining us?” Edric asked.",
+      "vi": "“Ngài muốn Công chúa rời khỏi đây mà không tham gia cùng chúng ta sao?” Edric hỏi."
+    },
+    {
+      "id": "c010_p0080",
+      "en": "“He wishes her commitment to be a real one,” the Reverend Mother growled. “There should be no trickery between us.”",
+      "vi": "“Hắn muốn sự cam kết của ngài ấy phải là thật lòng,” Thánh Mẫu gầm gừ. “Không nên có bất kỳ sự lừa lọc nào giữa chúng ta.”"
+    },
+    {
+      "id": "c010_p0081",
+      "en": "Irulan, Scytale saw, had relaxed into a thinking posture, hands concealed in the sleeves of her robe. She would be thinking now of the bait Edric had offered: *to found a royal dynasty!* She would be wondering what scheme the conspirators had provided to protect themselves from her. She would be weighing many things.",
+      "vi": "Scytale nhận thấy Irulan đã thả lỏng người vào một tư thế suy tư, đôi tay giấu trong ống tay áo choàng. Giờ đây, hẳn nàng đang nghĩ về miếng mồi mà Edric đã đưa ra: *được sáng lập một vương triều!* Nàng hẳn đang tự hỏi những kẻ đồng mưu đã chuẩn bị kế sách gì để tự bảo vệ mình trước nàng. Nàng đang cân nhắc rất nhiều điều."
+    },
+    {
+      "id": "c010_p0082",
+      "en": "“Scytale,” Irulan said presently, “it is said that you Tleilaxu have an odd system of honor: your victims must always have a means of escape.”",
+      "vi": "“Scytale,” Irulan lên tiếng, “người ta nói rằng các người, những kẻ Tleilaxu, có một hệ thống danh dự kỳ lạ: nạn nhân của các người luôn phải có một lối thoát.”"
+    },
+    {
+      "id": "c010_p0083",
+      "en": "“If they can but find it,” Scytale agreed.",
+      "vi": "“Nếu họ có thể tìm ra nó,” Scytale đồng tình."
+    },
+    {
+      "id": "c010_p0084",
+      "en": "“Am I a victim?” Irulan asked.",
+      "vi": "“Ta có phải là một nạn nhân không?” Irulan hỏi."
+    },
+    {
+      "id": "c010_p0085",
+      "en": "A burst of laughter escaped Scytale.",
+      "vi": "Một tràng cười bật ra từ Scytale."
+    },
+    {
+      "id": "c010_p0086",
+      "en": "The Reverend Mother snorted.",
+      "vi": "Thánh Mẫu khịt mũi."
+    },
+    {
+      "id": "c010_p0087",
+      "en": "“Princess,” Edric said, his voice softly persuasive, “you already are one of us, have no fear of that. Do you not spy upon the Imperial Household for your Bene Gesserit superiors?”",
+      "vi": "“Thưa Công chúa,” Edric nói, giọng hắn êm ái đầy thuyết phục, “người đã là một trong số chúng tôi rồi, đừng lo sợ điều đó. Chẳng phải người đang làm gián điệp trong Hoàng gia cho các bề trên Bene Gesserit của mình sao?”"
+    },
+    {
+      "id": "c010_p0088",
+      "en": "“Paul knows I report to my teachers,” she said.",
+      "vi": "“Paul biết ta báo cáo cho các giáo viên của mình,” nàng nói."
+    },
+    {
+      "id": "c010_p0089",
+      "en": "“But don’t you give them the material for strong propaganda against your Emperor?” Edric asked.",
+      "vi": "“Nhưng chẳng phải người đang cung cấp cho họ những tài liệu để làm tuyên truyền mạnh mẽ chống lại Hoàng đế của người sao?” Edric hỏi."
+    },
+    {
+      "id": "c010_p0090",
+      "en": "*Not “our” Emperor,* Scytale noted. *“Your” Emperor. Irulan is too much the Bene Gesserit to miss that slip.*",
+      "vi": "*Không phải “của chúng ta”,* Scytale ghi nhận. *“Của người”. Irulan quá mức là một Bene Gesserit để có thể bỏ qua sơ hở đó.*"
+    },
+    {
+      "id": "c010_p0091",
+      "en": "“The question is one of powers and how they may be used,” Scytale said, moving closer to the Guildsman’s tank. “We of the Tleilaxu believe that in all the universe there is only the insatiable appetite of matter, that energy is the only true *solid.* And energy learns. Hear me well, Princess: energy learns. This, we call power.”",
+      "vi": "“Vấn đề nằm ở quyền lực và cách sử dụng chúng,” Scytale nói, tiến lại gần bể chứa của Hoa tiêu. “Chúng tôi, những người Tleilaxu, tin rằng trong toàn vũ trụ chỉ tồn tại sự thèm khát vô độ của vật chất, rằng năng lượng mới là *thực thể* duy nhất đích thực. Và năng lượng biết học hỏi. Hãy nghe cho kỹ đây, thưa Công chúa: năng lượng biết học hỏi. Đó là điều chúng tôi gọi là quyền lực.”"
+    },
+    {
+      "id": "c010_p0092",
+      "en": "“You haven’t convinced me we can defeat the Emperor,” Irulan said.",
+      "vi": "“Các người vẫn chưa thuyết phục được ta rằng chúng ta có thể đánh bại Hoàng đế,” Irulan nói."
+    },
+    {
+      "id": "c010_p0093",
+      "en": "“We haven’t even convinced ourselves,” Scytale said.",
+      "vi": "“Ngay cả chúng tôi cũng chưa tự thuyết phục được mình,” Scytale đáp."
+    },
+    {
+      "id": "c010_p0094",
+      "en": "“Everywhere we turn,” Irulan said, “his power confronts us. He’s the kwisatz haderach, the one who can be many places at once. He’s the Mahdi whose merest whim is absolute command to his Qizarate missionaries. He’s the mentat whose computational mind surpasses the greatest ancient computers. He is Muad’Dib whose orders to the Fremen legions depopulate planets. He possesses oracular vision which sees into the future. He has that gene pattern which we Bene Gesserits covet for—”",
+      "vi": "“Đi đến đâu,” Irulan nói, “quyền lực của ngài ấy cũng đối đầu với chúng ta. Ngài ấy là Kwisatz Haderach, người có thể ở nhiều nơi cùng một lúc. Ngài ấy là Mahdi, kẻ mà chỉ một ý muốn nhỏ nhất cũng trở thành mệnh lệnh tuyệt đối đối với các nhà truyền giáo Qizarate. Ngài ấy là Mentat với trí tuệ tính toán vượt xa những cỗ máy cổ đại vĩ đại nhất. Ngài ấy là Muad’Dib, người mà các mệnh lệnh gửi tới những quân đoàn Fremen đã xóa sổ cả những hành tinh. Ngài ấy sở hữu tầm nhìn tiên tri thấu suốt tương lai. Ngài ấy có kiểu gen mà chúng ta, những Bene Gesserit, khao khát vì—”"
+    },
+    {
+      "id": "c010_p0095",
+      "en": "“We know his attributes,” the Reverend Mother interrupted. “And we know the abomination, his sister Alia, possesses this gene pattern. But they’re also humans, both of them. Thus, they have weaknesses.”",
+      "vi": "“Chúng ta biết các đặc tính của hắn,” Thánh Mẫu ngắt lời. “Và chúng ta biết kẻ dị hợm, em gái hắn là Alia, cũng sở hữu kiểu gen này. Nhưng cả hai bọn chúng cũng chỉ là con người. Vì vậy, chúng đều có những điểm yếu.”"
+    },
+    {
+      "id": "c010_p0096",
+      "en": "“And where are those human weaknesses?” the Face Dancer asked. “Shall we search for them in the religious arm of his Jihad? Can the Emperor’s Qizara be turned against him? What about the civil authority of the Great Houses? Can the Landsraad Congress do more than raise a verbal clamor?”",
+      "vi": "“Và những điểm yếu con người đó nằm ở đâu?” Kẻ Vũ điệu Mặt hỏi. “Chúng ta có nên tìm kiếm chúng trong nhánh tôn giáo của cuộc Thánh chiến của hắn không? Liệu các Qizara của Hoàng đế có thể bị xoay chuyển để chống lại hắn? Còn về quyền lực dân sự của các Đại Gia tộc thì sao? Liệu Hội đồng Landsraad có thể làm được gì hơn là chỉ gây ra những lời ồn ào vô nghĩa?”"
+    },
+    {
+      "id": "c010_p0097",
+      "en": "“I suggest the Combine Honnete Ober Advancer Mercantiles,” Edric said turning in his tank. “CHOAM is business and business follows profits.”",
+      "vi": "“Tôi đề nghị nhắm vào Combine Honnete Ober Advancer Mercantiles,” Edric nói khi xoay người trong bể chứa. “CHOAM là kinh doanh, và kinh doanh thì luôn chạy theo lợi nhuận.”"
+    },
+    {
+      "id": "c010_p0098",
+      "en": "“Or perhaps the Emperor’s mother,” Scytale said. “The Lady Jessica, I understand, remains on Caladan, but is in frequent communication with her son.”",
+      "vi": "“Hoặc có lẽ là mẹ của Hoàng đế,” Scytale nói. “Tôi được biết Phu nhân Jessica vẫn đang ở lại Caladan, nhưng thường xuyên liên lạc với con trai mình.”"
+    },
+    {
+      "id": "c010_p0099",
+      "en": "“That traitorous bitch,” Mohiam said, voice level. “Would I might disown my own hands which trained her.”",
+      "vi": "“Ả phản bội đó,” Mohiam nói, giọng bình thản. “Ước gì ta có thể chối bỏ chính đôi tay của mình đã đào tạo ả.”"
+    },
+    {
+      "id": "c010_p0100",
+      "en": "“Our conspiracy requires a lever,” Scytale said.",
+      "vi": "“Âm mưu của chúng ta cần một đòn bẩy,” Scytale nói."
+    },
+    {
+      "id": "c010_p0101",
+      "en": "“We are more than conspirators,” the Reverend Mother countered.",
+      "vi": "“Chúng ta không chỉ là những kẻ đồng mưu,” Thánh Mẫu (Reverend Mother) phản bác."
+    },
+    {
+      "id": "c010_p0102",
+      "en": "“Ah, yes,” Scytale agreed. “We are energetic and we learn quickly. This makes us the one true hope, the certain salvation of humankind.” He spoke in the speech mode for absolute conviction, which was perhaps the ultimate sneer coming, as it did, from a Tleilaxu.",
+      "vi": "“À, phải rồi,” Scytale tán đồng. “Chúng ta đầy năng lượng và học hỏi rất nhanh. Điều này khiến chúng ta trở thành niềm hy vọng duy nhất, sự cứu rỗi chắc chắn của nhân loại.” Hắn nói bằng giọng điệu của sự xác tín tuyệt đối, thứ mà khi phát ra từ miệng một kẻ Tleilaxu, có lẽ chính là sự mỉa mai tột cùng."
+    },
+    {
+      "id": "c010_p0103",
+      "en": "Only the Reverend Mother appeared to understand the subtlety. “Why?” she asked, directing the question at Scytale.",
+      "vi": "Chỉ có Thánh Mẫu (Reverend Mother) dường như hiểu được sự tinh tế đó. “Tại sao?” bà hỏi, hướng câu hỏi về phía Scytale."
+    },
+    {
+      "id": "c010_p0104",
+      "en": "Before the Face Dancer could answer, Edric cleared his throat, said: “Let us not bandy philosophical nonsense. Every question can be boiled down to the one: ‘Why is there anything?’ Every religious, business and governmental question has the single derivative: ‘Who will exercise the power?’ Alliances, combines, complexes, they all chase mirages unless they go for the power. All else is nonsense, as most thinking beings come to realize.”",
+      "vi": "Trước khi gã Face Dancer kịp trả lời, Edric hắng giọng và nói: “Chúng ta đừng phí lời vào những triết lý vô nghĩa. Mọi câu hỏi đều có thể quy về một mối: ‘Tại sao vạn vật lại tồn tại?’ Mọi vấn đề về tôn giáo, kinh doanh và chính phủ đều có chung một hệ quả: ‘Ai sẽ là kẻ nắm quyền?’ Các liên minh, các tập đoàn, các tổ hợp, tất cả đều chỉ đuổi theo những ảo ảnh trừ khi chúng nhắm thẳng vào quyền lực. Mọi thứ khác đều là vô nghĩa, như hầu hết những sinh vật có tư duy đều sớm nhận ra.”"
+    },
+    {
+      "id": "c010_p0105",
+      "en": "Scytale shrugged, a gesture designed solely for the Reverend Mother. Edric had answered her question for him. The pontificating fool was their major weakness. To make sure the Reverend Mother understood, Scytale said: “Listening carefully to the teacher, one acquires an education.”",
+      "vi": "Scytale nhún vai, một cử chỉ dành riêng cho Thánh Mẫu (Reverend Mother). Edric đã trả lời câu hỏi của bà thay cho hắn. Gã khờ thích giáo điều đó chính là điểm yếu lớn nhất của chúng. Để đảm bảo Thánh Mẫu (Reverend Mother) hiểu rõ, Scytale nói: “Lắng nghe cẩn thận lời người thầy, ta sẽ thu nhận được sự giáo dục.”"
+    },
+    {
+      "id": "c010_p0106",
+      "en": "The Reverend Mother nodded slowly.",
+      "vi": "Thánh Mẫu (Reverend Mother) chậm rãi gật đầu."
+    },
+    {
+      "id": "c010_p0107",
+      "en": "“Princess,” Edric said, “make your choice. You have been chosen as an instrument of destiny, the very finest . . .”",
+      "vi": "“Công chúa,” Edric nói, “hãy đưa ra lựa chọn của người. Người đã được chọn làm công cụ của định mệnh, một công cụ tinh xảo nhất...”"
+    },
+    {
+      "id": "c010_p0108",
+      "en": "“Save your praise for those who can be swayed by it,” Irulan said. “Earlier, you mentioned a ghost, a revenant with which we may contaminate the Emperor. Explain this.”",
+      "vi": "“Hãy dành những lời tán dương đó cho kẻ nào dễ bị lung lay bởi chúng,” Irulan nói. “Trước đó, ngươi có nhắc đến một bóng ma, một kẻ trở về từ cõi chết mà chúng ta có thể dùng để làm vấy bẩn Hoàng đế. Hãy giải thích điều đó.”"
+    },
+    {
+      "id": "c010_p0109",
+      "en": "“The Atreides will defeat himself!” Edric crowed.",
+      "vi": "“Gia tộc Atreides sẽ tự đánh bại chính mình!” Edric reo lên."
+    },
+    {
+      "id": "c010_p0110",
+      "en": "“Stop talking riddles!” Irulan snapped. “What is this ghost?”",
+      "vi": "“Đừng nói những lời đố kỵ nữa!” Irulan gắt lên. “Bóng ma đó là gì?”"
+    },
+    {
+      "id": "c010_p0111",
+      "en": "“A very unusual ghost,” Edric said. “It has a body and a name. The body—that’s the flesh of a renowned swordmaster known as Duncan Idaho. The name . . .”",
+      "vi": "“Một bóng ma rất bất thường,” Edric nói. “Nó có một cơ thể và một cái tên. Cơ thể đó—chính là da thịt của một bậc thầy kiếm thuật lừng danh tên là Duncan Idaho. Còn cái tên...”"
+    },
+    {
+      "id": "c010_p0112",
+      "en": "“Idaho’s dead,” Irulan said. “Paul has mourned the loss often in my presence. He saw Idaho killed by my father’s Sardaukar.”",
+      "vi": "“Idaho đã chết rồi,” Irulan nói. “Paul đã nhiều lần than khóc cho sự mất mát đó trước mặt ta. Chàng đã tận mắt chứng kiến Idaho bị quân Sardaukar của cha ta giết chết.”"
+    },
+    {
+      "id": "c010_p0113",
+      "en": "“Even in defeat,” Edric said, “your father’s Sardaukar did not abandon wisdom. Let us suppose a wise Sardaukar commander recognized the swordmaster in a corpse his men had slain. What then? There exist uses for such flesh and training . . . if one acts swiftly.”",
+      "vi": "“Ngay cả trong thất bại,” Edric nói, “quân Sardaukar của cha người cũng không từ bỏ sự khôn ngoan. Hãy giả sử một chỉ huy Sardaukar sáng suốt đã nhận ra bậc thầy kiếm thuật trong cái xác mà quân của ông ta vừa hạ sát. Vậy thì sao? Luôn có những công dụng cho thứ da thịt và kỹ năng đó... nếu người ta hành động đủ nhanh.”"
+    },
+    {
+      "id": "c010_p0114",
+      "en": "“A Tleilaxu ghola,” Irulan whispered, looking sideways at Scytale.",
+      "vi": "“Một ghola của Tleilaxu,” Irulan thì thầm, liếc nhìn sang Scytale."
+    },
+    {
+      "id": "c010_p0115",
+      "en": "Scytale, observing her attention, exercised his Face Dancer powers—shape flowing into shape, flesh moving and readjusting. Presently, a slender man stood before her. The face remained somewhat round, but darker and with slightly flattened features. High cheekbones formed shelves for eyes with definite epicanthic folds. The hair was black and unruly.",
+      "vi": "Scytale, nhận thấy sự chú ý của nàng, đã vận dụng năng lực Face Dancer của mình—hình hài chảy tràn, da thịt di chuyển và tái cấu trúc. Ngay lập tức, một người đàn ông mảnh khảnh đứng trước mặt nàng. Khuôn mặt vẫn hơi tròn, nhưng sẫm màu hơn và các đường nét hơi phẳng xuống. Gò má cao tạo thành khung cho đôi mắt với nếp gấp mí đặc trưng. Mái tóc đen và rối bời."
+    },
+    {
+      "id": "c010_p0116",
+      "en": "“A ghola of this appearance,” Edric said, pointing to Scytale.",
+      "vi": "“Một ghola với ngoại hình này,” Edric nói, chỉ tay về phía Scytale."
+    },
+    {
+      "id": "c010_p0117",
+      "en": "“Or merely another Face Dancer?” Irulan asked.",
+      "vi": "“Hay chỉ đơn thuần là một Face Dancer khác?” Irulan hỏi."
+    },
+    {
+      "id": "c010_p0118",
+      "en": "“No Face Dancer,” Edric said. “A Face Dancer risks exposure under prolonged surveillance. No; let us assume that our wise Sardaukar commander had Idaho’s corpse preserved for the axolotl tanks. Why not? This corpse held the flesh and nerves of one of the finest swordsmen in history, an adviser to the Atreides, a military genius. What a waste to lose all that training and ability when it might be revived as an instructor for the Sardaukar.”",
+      "vi": "“Không phải Face Dancer,” Edric nói. “Một Face Dancer có nguy cơ bị lộ tẩy dưới sự giám sát kéo dài. Không; hãy giả sử rằng vị chỉ huy Sardaukar khôn ngoan của chúng ta đã bảo quản cái xác của Idaho cho các bể axolotl. Tại sao không chứ? Cái xác này chứa đựng da thịt và thần kinh của một trong những kiếm sĩ vĩ đại nhất lịch sử, một cố vấn của gia tộc Atreides, một thiên tài quân sự. Thật lãng phí nếu mất đi tất cả sự huấn luyện và khả năng đó khi nó có thể được hồi sinh như một người hướng dẫn cho quân Sardaukar.”"
+    },
+    {
+      "id": "c010_p0119",
+      "en": "“I heard not a whisper of this and I was one of my father’s confidantes,” Irulan said.",
+      "vi": "“Ta chưa từng nghe một lời thì thầm nào về chuyện này, dù ta là một trong những người tâm phúc của cha ta,” Irulan nói."
+    },
+    {
+      "id": "c010_p0120",
+      "en": "“Ahh, but your father was a defeated man and within a few hours you had been sold to the new Emperor,” Edric said.",
+      "vi": "“À, nhưng cha người là một kẻ bại trận và chỉ trong vài giờ, người đã bị bán cho vị Hoàng đế mới,” Edric nói."
+    },
+    {
+      "id": "c010_p0121",
+      "en": "“Was it done?” she demanded.",
+      "vi": "“Việc đó đã được thực hiện chưa?” bà gặng hỏi."
+    },
+    {
+      "id": "c010_p0122",
+      "en": "With a maddening air of complacency, Edric said: “Let us presume that our wise Sardaukar commander, knowing the need for speed, immediately sent the preserved flesh of Idaho to the Bene Tleilax. Let us suppose further that the commander and his men died before conveying this information to your father—who couldn’t have made much use of it anyway. There would remain then a physical fact, a bit of flesh which had been sent off to the Tleilaxu. There was only one way for it to be sent, of course, on a heighliner. We of the Guild naturally know every cargo we transport. Learning of this one, would we not think it additional wisdom to purchase the ghola as a gift befitting an Emperor?”",
+      "vi": "Với vẻ tự mãn đến phát điên, Edric nói: “Hãy giả định rằng vị chỉ huy Sardaukar khôn ngoan của chúng ta, vì biết cần phải hành động nhanh chóng, đã lập tức gửi phần da thịt được bảo quản của Idaho đến cho Bene Tleilax. Hãy giả định thêm rằng vị chỉ huy và thuộc hạ của ông ta đã chết trước khi kịp truyền đạt thông tin này cho cha người—người mà dù sao cũng chẳng thể tận dụng nó được nhiều. Khi đó, sẽ còn lại một sự thật vật chất, một mẩu thịt đã được gửi đến chỗ người Tleilaxu. Tất nhiên, chỉ có một cách để gửi nó đi, đó là trên một con tàu Heighliner. Chúng ta, những người thuộc Hiệp hội Không gian, đương nhiên biết rõ mọi loại hàng hóa mà mình vận chuyển. Khi biết về món hàng này, chẳng phải chúng ta sẽ nghĩ rằng việc mua lại gholah để làm một món quà xứng tầm cho Hoàng đế là một sự khôn ngoan bổ sung sao?”"
+    },
+    {
+      "id": "c010_p0123",
+      "en": "“You’ve done it then,” Irulan said.",
+      "vi": "“Vậy là các người đã làm điều đó,” Irulan nói."
+    },
+    {
+      "id": "c010_p0124",
+      "en": "Scytale, who had resumed his roly-poly first appearance, said: “As our long-winded friend indicates, we’ve done it.”",
+      "vi": "Scytale, kẻ đã quay lại với hình dáng tròn trịa ban đầu, nói: “Như người bạn dài dòng của chúng ta đã chỉ ra, chúng tôi đã làm điều đó.”"
+    },
+    {
+      "id": "c010_p0125",
+      "en": "“How has Idaho been conditioned?” Irulan asked.",
+      "vi": "“Idaho đã được huấn luyện như thế nào?” Irulan hỏi."
+    },
+    {
+      "id": "c010_p0126",
+      "en": "“Idaho?” Edric asked, looking at the Tleilaxu. “Do you know of an Idaho, Scytale?”",
+      "vi": "“Idaho ư?” Edric hỏi, nhìn về phía gã Tleilaxu. “Ngươi có biết một kẻ tên Idaho không, Scytale?”"
+    },
+    {
+      "id": "c010_p0127",
+      "en": "“We sold you a creature called Hayt,” Scytale said.",
+      "vi": "“Chúng tôi đã bán cho các người một sinh vật tên là Hayt,” Scytale nói."
+    },
+    {
+      "id": "c010_p0128",
+      "en": "“Ah, yes—Hayt,” Edric said. “Why did you sell him to us?”",
+      "vi": "“À, phải rồi—Hayt,” Edric nói. “Tại sao các người lại bán hắn cho chúng ta?”"
+    },
+    {
+      "id": "c010_p0129",
+      "en": "“Because we once bred a kwisatz haderach of our own,” Scytale said.",
+      "vi": "“Bởi vì chúng tôi từng tự nhân giống được một Kwisatz Haderach của riêng mình,” Scytale nói."
+    },
+    {
+      "id": "c010_p0130",
+      "en": "With a quick movement of her old head, the Reverend Mother looked up at him. “You didn’t tell us that!” she accused.",
+      "vi": "Với một cử động nhanh nhẹn của cái đầu già nua, Thánh Mẫu ngước nhìn gã. “Các người đã không nói với chúng ta điều đó!” bà buộc tội."
+    },
+    {
+      "id": "c010_p0131",
+      "en": "“You didn’t ask,” Scytale said.",
+      "vi": "“Các người đâu có hỏi,” Scytale đáp."
+    },
+    {
+      "id": "c010_p0132",
+      "en": "“How did you overcome your kwisatz haderach?” Irulan asked.",
+      "vi": "“Làm thế nào các người vượt qua được Kwisatz Haderach của mình?” Irulan hỏi."
+    },
+    {
+      "id": "c010_p0133",
+      "en": "“A creature who has spent his life creating one particular representation of his selfdom will die rather than become the antithesis of that representation,” Scytale said.",
+      "vi": "“Một sinh vật đã dành cả đời để tạo ra một biểu tượng cụ thể về bản ngã của chính mình sẽ chọn cái chết thay vì trở thành sự phản đề của biểu tượng đó,” Scytale nói."
+    },
+    {
+      "id": "c010_p0134",
+      "en": "“I do not understand,” Edric ventured.",
+      "vi": "“Ta không hiểu,” Edric mạo muội lên tiếng."
+    },
+    {
+      "id": "c010_p0135",
+      "en": "“He killed himself,” the Reverend Mother growled.",
+      "vi": "“Hắn đã tự sát,” Thánh Mẫu gầm gừ."
+    },
+    {
+      "id": "c010_p0136",
+      "en": "“Follow me well, Reverend Mother,” Scytale warned, using a voice mode which said: You are not a sex object, have never been a sex object, cannot be a sex object.",
+      "vi": "“Hãy theo sát lời tôi, thưa Thánh Mẫu,” Scytale cảnh báo, sử dụng một tông giọng truyền tải thông điệp: Bà không phải là một món đồ tình dục, chưa bao giờ là một món đồ tình dục, và không thể là một món đồ tình dục."
+    },
+    {
+      "id": "c010_p0137",
+      "en": "The Tleilaxu waited for the blatant emphasis to sink in. She must not mistake his intent. Realization must pass through anger into awareness that the Tleilaxu certainly could not make such an accusation, knowing as he must the breeding requirements of the Sisterhood. His words, though, contained a gutter insult, completely out of character for a Tleilaxu.",
+      "vi": "Gã Tleilaxu chờ đợi sự nhấn mạnh trắng trợn đó thấm vào tâm trí bà. Bà không được phép hiểu lầm ý định của gã. Sự nhận thức phải đi từ cơn giận dữ đến việc hiểu rằng gã Tleilaxu chắc chắn không thể đưa ra một lời buộc tội như vậy, khi gã phải biết rõ các yêu cầu về nhân giống của Hội Chị Em. Tuy nhiên, những lời của gã lại chứa đựng một sự sỉ nhục hạ cấp, hoàn toàn không phù hợp với tính cách của một người Tleilaxu."
+    },
+    {
+      "id": "c010_p0138",
+      "en": "Swiftly, using the mirabhasa placative mode, Edric tried to smooth over the moment. “Scytale, you told us you sold Hayt because you shared our desire on how to use him.”",
+      "vi": "Nhanh chóng, sử dụng phương thức xoa dịu mirabhasa, Edric cố gắng làm dịu khoảnh khắc đó. “Scytale, ngươi đã nói với chúng ta rằng ngươi bán Hayt vì ngươi chia sẻ mong muốn của chúng ta về cách sử dụng hắn.”"
+    },
+    {
+      "id": "c010_p0139",
+      "en": "“Edric, you will remain silent until I give you permission to speak,” Scytale said. And as the Guildsman started to protest, the Reverend Mother snapped: “Shut up, Edric!”",
+      "vi": "“Edric, ngươi sẽ giữ im lặng cho đến khi ta cho phép ngươi nói,” Scytale nói. Và khi gã Hoa tiêu bắt đầu phản đối, Thánh Mẫu quát lên: “Im miệng đi, Edric!”"
+    },
+    {
+      "id": "c010_p0140",
+      "en": "The Guildsman drew back into his tank in flailing agitation.",
+      "vi": "Gã Hoa tiêu lùi lại vào trong bể chứa với vẻ kích động cuống cuồng."
+    },
+    {
+      "id": "c010_p0141",
+      "en": "“Our own transient emotions aren’t pertinent to a solution of the mutual problem,” Scytale said. “They cloud reasoning because the only relevant emotion is the basic fear which brought us to this meeting.”",
+      "vi": "“Những cảm xúc nhất thời của chúng ta không liên quan đến giải pháp cho vấn đề chung,” Scytale nói. “Chúng che mờ lý trí, bởi vì cảm xúc duy nhất có liên quan chính là nỗi sợ hãi căn bản đã đưa chúng ta đến cuộc gặp gỡ này.”"
+    },
+    {
+      "id": "c010_p0142",
+      "en": "“We understand,” Irulan said, glancing at the Reverend Mother.",
+      "vi": "“Chúng tôi hiểu,” Irulan nói, liếc nhìn Thánh Mẫu."
+    },
+    {
+      "id": "c010_p0143",
+      "en": "“You must see the dangerous limitations of our shield,” Scytale said. “The oracle cannot chance upon what it cannot understand.”",
+      "vi": "“Các người phải thấy được những hạn chế nguy hiểm của lá chắn chúng ta,” Scytale nói. “Nhà tiên tri không thể tình cờ bắt gặp những gì hắn không thể thấu hiểu.”"
+    },
+    {
+      "id": "c010_p0144",
+      "en": "“You are devious, Scytale,” Irulan said.",
+      "vi": "“Ngươi thật quanh co, Scytale,” Irulan nói."
+    },
+    {
+      "id": "c010_p0145",
+      "en": "*How devious she must not guess,* Scytale thought. *When this is done, we will possess a kwisatz haderach we can control. These others will possess nothing.*",
+      "vi": "*Nàng không được phép đoán ra ta quanh co đến mức nào,* Scytale nghĩ. *Khi việc này hoàn tất, chúng ta sẽ sở hữu một Kwisatz Haderach mà chúng ta có thể kiểm soát. Những kẻ này sẽ chẳng có gì cả.*"
+    },
+    {
+      "id": "c010_p0146",
+      "en": "“What was the origin of your kwisatz haderach?” the Reverend Mother asked.",
+      "vi": "“Nguồn gốc của Kwisatz Haderach của các ngươi là gì?” Thánh Mẫu hỏi."
+    },
+    {
+      "id": "c010_p0147",
+      "en": "“We’ve dabbled in various pure essences,” Scytale said. “Pure good and pure evil. A pure villain who delights only in creating pain and terror can be quite educational.”",
+      "vi": "“Chúng ta đã thử nghiệm với nhiều loại tinh chất thuần khiết khác nhau,” Scytale nói. “Thiện thuần khiết và ác thuần khiết. Một kẻ phản diện thuần túy chỉ tìm thấy niềm vui trong việc tạo ra nỗi đau và sự kinh hoàng có thể mang tính giáo dục rất cao.”"
+    },
+    {
+      "id": "c010_p0148",
+      "en": "“The old Baron Harkonnen, our Emperor’s grandfather, was he a Tleilaxu creation?” Irulan asked.",
+      "vi": "“Nam tước Harkonnen già, ông nội của Hoàng đế chúng ta, liệu ông ta có phải là một tạo vật của Tleilaxu không?” Irulan hỏi."
+    },
+    {
+      "id": "c010_p0149",
+      "en": "“Not one of ours,” Scytale said. “But then nature often produces creations as deadly as ours. We merely produce them under conditions where we can study them.”",
+      "vi": "“Không phải của chúng ta,” Scytale nói. “Nhưng tự nhiên thường tạo ra những sinh vật chết chóc không kém gì chúng ta. Chúng ta chỉ đơn thuần tạo ra chúng trong những điều kiện mà chúng ta có thể nghiên cứu chúng.”"
+    },
+    {
+      "id": "c010_p0150",
+      "en": "“I will not be passed by and treated this way!” Edric protested. “Who is it hides this meeting from—”",
+      "vi": "“Ta sẽ không để bị phớt lờ và đối xử như thế này!” Edric phản đối. “Kẻ nào đã che giấu cuộc gặp này khỏi—”"
+    },
+    {
+      "id": "c010_p0151",
+      "en": "“You see?” Scytale asked. “Whose best judgment conceals us? What judgment?”",
+      "vi": "“Ngươi thấy chưa?” Scytale hỏi. “Sự phán đoán của ai đã che giấu chúng ta? Sự phán đoán nào cơ chứ?”"
+    },
+    {
+      "id": "c010_p0152",
+      "en": "“I wish to discuss our mode of giving Hayt to the Emperor,” Edric insisted. “It’s my understanding that Hayt reflects the old morality that the Atreides learned on his birthworld. Hayt is supposed to make it easy for the Emperor to enlarge his moral nature, to delineate the positive-negative elements of life and religion.”",
+      "vi": "“Ta muốn thảo luận về phương thức chúng ta trao Hayt cho Hoàng đế,” Edric khăng khăng. “Theo hiểu biết của ta thì Hayt phản ánh nền đạo đức cũ mà Atreides đã học được trên hành tinh quê hương của hắn. Hayt được cho là sẽ giúp Hoàng đế dễ dàng mở rộng bản chất đạo đức của mình, để vạch rõ những yếu tố tích cực-tiêu cực của cuộc sống và tôn giáo.”"
+    },
+    {
+      "id": "c010_p0153",
+      "en": "Scytale smiled, passing a benign gaze over his companions. They were as he’d been led to expect. The old Reverend Mother wielded her emotions like a scythe. Irulan had been well trained for a task at which she had failed, a flawed Bene Gesserit creation. Edric was no more (and no less) than the magician’s hand: he might conceal and distract. For now, Edric relapsed into sullen silence as the others ignored him.",
+      "vi": "Scytale mỉm cười, lướt ánh nhìn ôn hòa qua những người đồng hành. Họ đúng như những gì hắn mong đợi. Thánh Mẫu già sử dụng cảm xúc của bà như một lưỡi hái. Irulan đã được huấn luyện kỹ lưỡng cho một nhiệm vụ mà nàng đã thất bại, một tạo vật lỗi của Bene Gesserit. Edric chẳng hơn (và cũng chẳng kém) gì bàn tay của một ảo thuật gia: hắn có thể che đậy và đánh lạc hướng. Lúc này, Edric rơi vào sự im lặng hậm hực khi những người khác phớt lờ hắn."
+    },
+    {
+      "id": "c010_p0154",
+      "en": "“Do I understand that this Hayt is intended to poison Paul’s psyche?” Irulan asked.",
+      "vi": "“Ta có hiểu đúng không khi Hayt này được dự định để đầu độc tâm trí của Paul?” Irulan hỏi."
+    },
+    {
+      "id": "c010_p0155",
+      "en": "“More or less,” Scytale said.",
+      "vi": "“Ít nhiều là vậy,” Scytale nói."
+    },
+    {
+      "id": "c010_p0156",
+      "en": "“And what of the Qizarate?” Irulan asked.",
+      "vi": "“Còn về Qizarate thì sao?” Irulan hỏi."
+    },
+    {
+      "id": "c010_p0157",
+      "en": "“It requires only the slightest shift in emphasis, a glissade of the emotions, to transform envy into enmity,” Scytale said.",
+      "vi": "“Chỉ cần một sự thay đổi nhỏ nhất trong cách nhấn mạnh, một sự trượt nhẹ của cảm xúc, là đủ để biến lòng đố kỵ thành thù hận,” Scytale nói."
+    },
+    {
+      "id": "c010_p0158",
+      "en": "“And CHOAM?” Irulan asked.",
+      "vi": "“Còn CHOAM thì sao?” Irulan hỏi."
+    },
+    {
+      "id": "c010_p0159",
+      "en": "“They will rally round profit,” Scytale said.",
+      "vi": "“Chúng sẽ tập hợp lại vì lợi nhuận,” Scytale nói."
+    },
+    {
+      "id": "c010_p0160",
+      "en": "“What of the other power groups?”",
+      "vi": "“Thế còn các nhóm quyền lực khác thì sao?”"
+    },
+    {
+      "id": "c010_p0161",
+      "en": "“One invokes the name of government,” Scytale said. “We will annex the less powerful in the name of morality and progress. Our opposition will die of its own entanglements.”",
+      "vi": "“Người ta thường viện dẫn danh nghĩa chính quyền,” Scytale nói. “Chúng ta sẽ sáp nhập những kẻ yếu thế hơn dưới danh nghĩa đạo đức và sự tiến bộ. Đối thủ của chúng ta sẽ tự diệt vong bởi những ràng buộc của chính chúng.”"
+    },
+    {
+      "id": "c010_p0162",
+      "en": "“Alia, too?”",
+      "vi": "“Cả Alia nữa sao?”"
+    },
+    {
+      "id": "c010_p0163",
+      "en": "“Hayt is a multi-purpose ghola,” Scytale said. “The Emperor’s sister is of an age when she can be distracted by a charming male designed for that purpose. She will be attracted by his maleness and by his abilities as a mentat.”",
+      "vi": "“Hayt là một ghola đa năng,” Scytale nói. “Em gái của Hoàng đế đang ở độ tuổi có thể bị xao nhãng bởi một nam nhân quyến rũ được thiết kế cho mục đích đó. Nàng sẽ bị thu hút bởi nam tính của hắn và bởi năng lực của một Mentat.”"
+    },
+    {
+      "id": "c010_p0164",
+      "en": "Mohiam allowed her old eyes to go wide in surprise. “The ghola’s a mentat? That’s a dangerous move.”",
+      "vi": "Mohiam để đôi mắt già nua của bà mở to vì ngạc nhiên. “Ghola đó là một Mentat sao? Đó là một nước đi nguy hiểm.”"
+    },
+    {
+      "id": "c010_p0165",
+      "en": "“To be accurate,” Irulan said, “a mentat must have accurate data. What if Paul asks him to define the purpose behind our gift?”",
+      "vi": "“Để chính xác,” Irulan nói, “một Mentat phải có dữ liệu chính xác. Nếu Paul yêu cầu hắn xác định mục đích đằng sau món quà của chúng ta thì sao?”"
+    },
+    {
+      "id": "c010_p0166",
+      "en": "“Hayt will tell the truth,” Scytale said. “It makes no difference.”",
+      "vi": "“Hayt sẽ nói sự thật,” Scytale nói. “Điều đó chẳng tạo ra khác biệt nào cả.”"
+    },
+    {
+      "id": "c010_p0167",
+      "en": "“So you leave an escape door open for Paul,” Irulan said.",
+      "vi": "“Vậy là ngươi để ngỏ một lối thoát cho Paul,” Irulan nói."
+    },
+    {
+      "id": "c010_p0168",
+      "en": "“A mentat!” Mohiam muttered.",
+      "vi": "“Một Mentat!” Mohiam lầm bầm."
+    },
+    {
+      "id": "c010_p0169",
+      "en": "Scytale glanced at the old Reverend Mother, seeing the ancient hates which colored her responses. From the days of the Butlerian Jihad when “thinking machines” had been wiped from most of the universe, computers had inspired distrust. Old emotions colored the human computer as well.",
+      "vi": "Scytale liếc nhìn vị Thánh Mẫu già, thấy được những mối hận thù cổ xưa đã nhuốm màu lên những phản ứng của bà. Kể từ thời Cuộc Thánh chiến Butlerian khi những “cỗ máy tư duy” bị quét sạch khỏi phần lớn vũ trụ, máy tính đã khơi dậy sự ngờ vực. Những cảm xúc cũ kỹ cũng nhuốm màu lên cả cỗ máy tính bằng xương bằng thịt này."
+    },
+    {
+      "id": "c010_p0170",
+      "en": "“I do not like the way you smile,” Mohiam said abruptly, speaking in the truth mode as she glared up at Scytale.",
+      "vi": "“Ta không thích cách ngươi cười,” Mohiam đột ngột nói, sử dụng chế độ phân định sự thật khi bà trừng mắt nhìn Scytale."
+    },
+    {
+      "id": "c010_p0171",
+      "en": "In the same mode, Scytale said: “And I think less of what pleases you. But we must work together. We all see that.” He glanced at the Guildsman. “Don’t we, Edric?”",
+      "vi": "Trong cùng chế độ đó, Scytale nói: “Và ta cũng chẳng mặn mà gì với những thứ làm bà hài lòng. Nhưng chúng ta phải hợp tác. Tất cả chúng ta đều thấy điều đó.” Hắn liếc nhìn Hoa tiêu Hiệp hội. “Phải không, Edric?”"
+    },
+    {
+      "id": "c010_p0172",
+      "en": "“You teach painful lessons,” Edric said. “I presume you wished to make it plain that I must not assert myself against the combined judgments of my fellow conspirators.”",
+      "vi": "“Ngươi dạy những bài học đau đớn thật,” Edric nói. “Ta cho rằng ngươi muốn làm rõ rằng ta không được phép tự ý hành động trái với phán quyết chung của các đồng minh.”"
+    },
+    {
+      "id": "c010_p0173",
+      "en": "“You see, he can be taught,” Scytale said.",
+      "vi": "“Ngươi thấy đấy, hắn có thể được dạy bảo,” Scytale nói."
+    },
+    {
+      "id": "c010_p0174",
+      "en": "“I see other things as well,” Edric growled. “The Atreides holds a monopoly on the spice. Without it I cannot probe the future. The Bene Gesserit lose their truthsense. We have stockpiles, but these are finite. Melange is a powerful coin.”",
+      "vi": "“Ta cũng thấy những điều khác nữa,” Edric gầm gừ. “Gia tộc Atreides nắm độc quyền về hương liệu. Không có nó, ta không thể dò thấu tương lai. Các Bene Gesserit mất đi khả năng cảm nhận sự thật. Chúng ta có kho dự trữ, nhưng chúng có hạn. Melange là một đồng tiền quyền năng.”"
+    },
+    {
+      "id": "c010_p0175",
+      "en": "“Our civilization has more than one coin,” Scytale said. “Thus, the law of supply and demand fails.”",
+      "vi": "“Nền văn minh của chúng ta có nhiều hơn một loại tiền tệ,” Scytale nói. “Vì vậy, quy luật cung cầu không còn hiệu lực.”"
+    },
+    {
+      "id": "c010_p0176",
+      "en": "“You think to steal the secret of it,” Mohiam wheezed. “And him with a planet guarded by his mad Fremen!”",
+      "vi": "“Ngươi định đánh cắp bí mật của nó,” Mohiam khò khè. “Và hắn thì đang sở hữu một hành tinh được bảo vệ bởi lũ Fremen điên cuồng của hắn!”"
+    },
+    {
+      "id": "c010_p0177",
+      "en": "“The Fremen are civil, educated and ignorant,” Scytale said. “They’re not mad. They’re trained to believe, not to know. Belief can be manipulated. Only knowledge is dangerous.”",
+      "vi": "“Người Fremen văn minh, có giáo dục nhưng lại thiếu hiểu biết,” Scytale nói. “Họ không điên. Họ được huấn luyện để tin tưởng, chứ không phải để biết. Niềm tin có thể bị thao túng. Chỉ có tri thức mới là thứ nguy hiểm.”"
+    },
+    {
+      "id": "c010_p0178",
+      "en": "“But will I be left with something to father a royal dynasty?” Irulan asked.",
+      "vi": "“Nhưng liệu ta có còn lại thứ gì để làm mẹ của một vương triều hoàng gia không?” Irulan hỏi."
+    },
+    {
+      "id": "c010_p0179",
+      "en": "They all heard the commitment in her voice, but only Edric smiled at it.",
+      "vi": "Tất cả bọn họ đều nghe thấy sự cam kết trong giọng nói của nàng, nhưng chỉ có Edric mỉm cười với điều đó."
+    },
+    {
+      "id": "c010_p0180",
+      "en": "“Something,” Scytale said. “Something.”",
+      "vi": "“Một thứ gì đó,” Scytale nói. “Một thứ gì đó.”"
+    },
+    {
+      "id": "c010_p0181",
+      "en": "“It means the end of this Atreides as a ruling force,” Edric said.",
+      "vi": "“Điều đó đồng nghĩa với sự chấm dứt của gia tộc Atreides này với tư cách là một thế lực cầm quyền,” Edric nói."
+    },
+    {
+      "id": "c010_p0182",
+      "en": "“I should imagine that others less gifted as oracles have made that prediction,” Scytale said. “For them, *mektub al mellah*, as the Fremen say.”",
+      "vi": "“Ta cho rằng những kẻ kém cỏi hơn trong việc tiên đoán cũng đã đưa ra dự báo đó rồi,” Scytale nói. “Đối với họ, *mektub al mellah*, như người Fremen thường nói.”"
+    },
+    {
+      "id": "c010_p0183",
+      "en": "“The thing was written with salt,” Irulan translated.",
+      "vi": "“Điều đó đã được viết bằng muối,” Irulan dịch lại."
+    },
+    {
+      "id": "c010_p0184",
+      "en": "As she spoke, Scytale recognized what the Bene Gesserit had arrayed here for him—a beautiful and intelligent female who could never be his. *Ah, well*, he thought, *perhaps I’ll copy her for another.*",
+      "vi": "Khi nàng nói, Scytale nhận ra những gì mà Bene Gesserit đã sắp đặt ở đây cho hắn—một người phụ nữ xinh đẹp và thông tuệ nhưng không bao giờ có thể thuộc về hắn. *À, chà*, hắn nghĩ, *có lẽ mình sẽ sao chép nàng cho một người khác.*"
+    }
+  ]
+}

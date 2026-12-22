@@ -1,0 +1,14 @@
+{
+  "chapter_id": "chapter_006",
+  "source_file": "xhtml/dedication.xhtml",
+  "title_en": "Dedication",
+  "title_vi": "Lời đề tặng",
+  "section_type": "front_matter",
+  "paragraphs": [
+    {
+      "id": "c006_p0001",
+      "en": "*To the people whose labors go beyond ideas into the realm of “real materials”—to the dry-land ecologists, wherever they may be, in whatever time they work, this effort at prediction is dedicated in humility and admiration.*",
+      "vi": "*Dành tặng những con người có công sức vượt qua tầm ý tưởng để bước vào lãnh hạt của “vật chất thực tại” — gửi đến các nhà sinh thái học vùng đất khô hạn, bất kể họ ở đâu, làm việc trong thời đại nào, nỗ lực dự đoán này được kính dâng bằng cả sự khiêm nhường và lòng ngưỡng mộ sâu sắc.*"
+    }
+  ]
+}

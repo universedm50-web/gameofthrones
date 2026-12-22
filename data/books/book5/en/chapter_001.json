@@ -1,0 +1,20 @@
+{
+  "chapter_id": "chapter_001",
+  "source_file": "dummy_split_000.html",
+  "title_en": "Title Page",
+  "section_type": "front_matter",
+  "paragraphs": [
+    {
+      "id": "c001_p0001",
+      "en": "George R. R. Martin"
+    },
+    {
+      "id": "c001_p0002",
+      "en": "A DANCE WITH DRAGONS"
+    },
+    {
+      "id": "c001_p0003",
+      "en": "Book Five of\nA Song of Ice and Fire"
+    }
+  ]
+}

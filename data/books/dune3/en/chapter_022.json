@@ -1,0 +1,604 @@
+{
+  "chapter_id": "chapter_022",
+  "source_file": "xhtml/22_Chapter_14.xhtml",
+  "title_en": "Chapter 14",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c022_p0001",
+      "en": "This was Muad’Dib’s achievement: He saw the subliminal reservoir of each individual as an unconscious bank of memories going back to the primal cell of our common genesis. Each of us, he said, can measure out his distance from that common origin. Seeing this and telling of it, he made the audacious leap of decision. Muad’Dib set himself the task of integrating genetic memory into ongoing evaluation. Thus did he break through Time’s veils, making a single thing of the future and the past. That was Muad’Dib’s creation embodied in his son and his daughter."
+    },
+    {
+      "id": "c022_p0002",
+      "en": "—TESTAMENT OF ARRAKIS"
+    },
+    {
+      "id": "c022_p0003",
+      "en": "BY HARQ AL-ADA"
+    },
+    {
+      "id": "c022_p0004",
+      "en": "Farad’n strode through the garden compound of his grandfather’s royal palace, watching his shadow grow shorter as the sun of Salusa Secundus climbed toward noon. He had to stretch himself a bit to keep step with the tall Bashar who accompanied him."
+    },
+    {
+      "id": "c022_p0005",
+      "en": "“I have doubts, Tyekanik,” he said. “Oh, there’s no denying the attractions of a throne, but—” He drew in a deep breath. “—I have so many interests.”"
+    },
+    {
+      "id": "c022_p0006",
+      "en": "Tyekanik, fresh from a savage argument with Farad’n’s mother, glanced sidelong at the Prince, noting how the lad’s flesh was firming as he approached his eighteenth birthday. There was less and less of Wensicia in him with each passing day and more and more of old Shaddam, who had preferred his private pursuits to the responsibilities of royalty. That was what had cost him the throne in the end, of course. He’d grown soft in the ways of command."
+    },
+    {
+      "id": "c022_p0007",
+      "en": "“You have to make a choice,” Tyekanik said. “Oh, doubtless there’ll be time for some of your interests, but . . .”"
+    },
+    {
+      "id": "c022_p0008",
+      "en": "Farad’n chewed his lower lip. Duty held him here, but he felt frustrated. He would far rather have gone to the rock enclave where the sandtrout experiments were being conducted. Now *there* was a project with enormous potential: wrest the spice monopoly from the Atreides and anything might happen."
+    },
+    {
+      "id": "c022_p0009",
+      "en": "“You’re sure these twins will be . . . eliminated?”"
+    },
+    {
+      "id": "c022_p0010",
+      "en": "“Nothing absolutely certain, My Prince, but the prospects are good.”"
+    },
+    {
+      "id": "c022_p0011",
+      "en": "Farad’n shrugged. Assassination remained a fact of royal life. The language was filled with the subtle permutations of ways to eliminate important personages. By a single word, one could distinguish between poison in drink or poison in food. He presumed the elimination of the Atreides twins would be accomplished by a poison. It was not a pleasant thought. By all accounts the twins were a most interesting pair."
+    },
+    {
+      "id": "c022_p0012",
+      "en": "“Would we have to move to Arrakis?” Farad’n asked."
+    },
+    {
+      "id": "c022_p0013",
+      "en": "“It’s the best choice, put us at the point of greatest pressure.” Farad’n appeared to be avoiding some question and Tyekanik wondered what it might be."
+    },
+    {
+      "id": "c022_p0014",
+      "en": "“I’m troubled, Tyekanik,” Farad’n said, speaking as they rounded a hedge corner and approached a fountain surrounded by giant black roses. Gardeners could be heard snipping beyond the hedges."
+    },
+    {
+      "id": "c022_p0015",
+      "en": "“Yes?” Tyekanik prompted."
+    },
+    {
+      "id": "c022_p0016",
+      "en": "“This, ah, religion which you’ve professed . . .”"
+    },
+    {
+      "id": "c022_p0017",
+      "en": "“Nothing strange about that, My Prince,” Tyekanik said and hoped his voice remained firm. “This religion speaks to the warrior in me. It’s a fitting religion for a Sardaukar.” That, at least, was true."
+    },
+    {
+      "id": "c022_p0018",
+      "en": "“Yesss . . . But my mother seems so pleased by it.” *Damn Wensicia!* he thought. *She’s made her son suspicious.*"
+    },
+    {
+      "id": "c022_p0019",
+      "en": "“I care not what your mother thinks,” Tyekanik said. “A man’s religion is his own affair. Perhaps she sees something in this that may help to put you on the throne.”"
+    },
+    {
+      "id": "c022_p0020",
+      "en": "“That was my thought,” Farad’n said."
+    },
+    {
+      "id": "c022_p0021",
+      "en": "*Ahhh, this is a sharp lad!* Tyekanik thought. He said: “Look into the religion for yourself; you’ll see at once why I chose it.”"
+    },
+    {
+      "id": "c022_p0022",
+      "en": "“Still . . . Muad’Dib’s preachings? He was an Atreides, after all.”"
+    },
+    {
+      "id": "c022_p0023",
+      "en": "“I can only say that the ways of God are mysterious,” Tyekanik said."
+    },
+    {
+      "id": "c022_p0024",
+      "en": "“I see. Tell me, Tyek, why’d you ask me to walk with you just now? It’s almost noon and usually you’re off to someplace or other at my mother’s command this time of day.”"
+    },
+    {
+      "id": "c022_p0025",
+      "en": "Tyekanik stopped at a stone bench which looked upon the fountain and the giant roses beyond. The splashing water soothed him and he kept his attention upon it as he spoke. “My Prince, I’ve done something which your mother may not like.” And he thought: *If he believes that, her damnable scheme will work*. Tyekanik almost hoped Wensicia’s scheme would fail. *Bringing that damnable Preacher here. She was insane. And the cost!*"
+    },
+    {
+      "id": "c022_p0026",
+      "en": "As Tyekanik remained silent, waiting, Farad’n asked: “All right, Tyek, what’ve you done?”"
+    },
+    {
+      "id": "c022_p0027",
+      "en": "“I’ve brought a practitioner of oneiromancy,” Tyekanik said."
+    },
+    {
+      "id": "c022_p0028",
+      "en": "Farad’n shot a sharp glance at his companion. Some of the older Sardaukar played the dream-interpretation game, had done so increasingly since their defeat by that “Supreme Dreamer,” Muad’Dib. Somewhere within their dreams, they reasoned, might lay a way back to power and glory. But Tyekanik had always eschewed this play."
+    },
+    {
+      "id": "c022_p0029",
+      "en": "“This doesn’t sound like you, Tyek,” Farad’n said."
+    },
+    {
+      "id": "c022_p0030",
+      "en": "“Then I can only speak from my new religion,” he said, addressing the fountain. To speak of religion was, of course, why they’d risked bringing The Preacher here."
+    },
+    {
+      "id": "c022_p0031",
+      "en": "“Then speak from this religion,” Farad’n said."
+    },
+    {
+      "id": "c022_p0032",
+      "en": "“As My Prince commands.” He turned, looked at this youthful holder of all the dreams which now were distilled into the path which House Corrino would follow. “Church and state, My Prince, even scientific reason and faith, and even more: progress and tradition—all of these are reconciled in the teachings of Muad’Dib. He taught that there are no intransigent opposites except in the beliefs of men and, sometimes, in their dreams. One discovers the future in the past, and both are part of a whole.”"
+    },
+    {
+      "id": "c022_p0033",
+      "en": "In spite of doubts which he could not dispel, Farad’n found himself impressed by these words. He heard a note of reluctant sincerity in Tyekanik’s voice, as though the man spoke against inner compulsions."
+    },
+    {
+      "id": "c022_p0034",
+      "en": "“And that’s why you bring me this . . . this interpreter of dreams?”"
+    },
+    {
+      "id": "c022_p0035",
+      "en": "“Yes, My Prince. Perhaps your dream penetrates Time. You win back your consciousness of your inner being when you recognize the universe as a coherent whole. Your dreams . . . well . . .”"
+    },
+    {
+      "id": "c022_p0036",
+      "en": "“But I spoke idly of my dreams,” Farad’n protested. “They are a curiosity, no more. I never once suspected that you . . .”"
+    },
+    {
+      "id": "c022_p0037",
+      "en": "“My Prince, nothing you do can be unimportant.”"
+    },
+    {
+      "id": "c022_p0038",
+      "en": "“That’s very flattering, Tyek. Do you really believe this fellow can see into the heart of great mysteries?”"
+    },
+    {
+      "id": "c022_p0039",
+      "en": "“I do, My Prince.”"
+    },
+    {
+      "id": "c022_p0040",
+      "en": "“Then let my mother be displeased.”"
+    },
+    {
+      "id": "c022_p0041",
+      "en": "“You will see him?”"
+    },
+    {
+      "id": "c022_p0042",
+      "en": "“Of course—since you’ve brought him to displease my mother.”"
+    },
+    {
+      "id": "c022_p0043",
+      "en": "*Does he mock me?* Tyekanik wondered. And he said: “I must warn you that the old man wears a mask. It is an Ixian device which enables the sightless to see with their skin.”"
+    },
+    {
+      "id": "c022_p0044",
+      "en": "“He is blind?”"
+    },
+    {
+      "id": "c022_p0045",
+      "en": "“Yes, My Prince.”"
+    },
+    {
+      "id": "c022_p0046",
+      "en": "“Does he know who I am?”"
+    },
+    {
+      "id": "c022_p0047",
+      "en": "“I told him, My Prince.”"
+    },
+    {
+      "id": "c022_p0048",
+      "en": "“Very well. Let us go to him.”"
+    },
+    {
+      "id": "c022_p0049",
+      "en": "“If My Prince will wait a moment here, I will bring the man to him.”"
+    },
+    {
+      "id": "c022_p0050",
+      "en": "Farad’n looked around the fountain garden, smiled. As good a place as any for this foolishness. “Have you told him what I dreamed?”"
+    },
+    {
+      "id": "c022_p0051",
+      "en": "“Only in general terms, My Prince. He will ask you for a personal accounting.”"
+    },
+    {
+      "id": "c022_p0052",
+      "en": "“Oh, very well. I’ll wait here. Bring the fellow.”"
+    },
+    {
+      "id": "c022_p0053",
+      "en": "Farad’n turned his back, heard Tyekanik retire in haste. A gardener could be seen working just beyond the hedge, the top of a brown-capped head, the flashing of shears poking above the greenery. The movement was hypnotic."
+    },
+    {
+      "id": "c022_p0054",
+      "en": "*This dream business is nonsense,* Farad’n thought. *It was wrong of Tyek to do this without consulting me. Strange that Tyek should get religion at his age. And now it’s dreams.*"
+    },
+    {
+      "id": "c022_p0055",
+      "en": "Presently he heard footsteps behind him. Tyekanik’s familiar positive stride and a more dragging gait. Farad’n turned, stared at the approaching dream interpreter. The Ixian mask was a black, gauzy affair which concealed the face from the forehead to below the chin. There were no eye slits in the mask. If one were to believe the Ixian boasts, the entire mask was a single eye."
+    },
+    {
+      "id": "c022_p0056",
+      "en": "Tyekanik stopped two paces from Farad’n, but the masked old man approached to less than a pace."
+    },
+    {
+      "id": "c022_p0057",
+      "en": "“The interpreter of dreams,” Tyekanik said."
+    },
+    {
+      "id": "c022_p0058",
+      "en": "Farad’n nodded."
+    },
+    {
+      "id": "c022_p0059",
+      "en": "The masked old man coughed in a remote grunting fashion, as though trying to bring something up from his stomach."
+    },
+    {
+      "id": "c022_p0060",
+      "en": "Farad’n was acutely conscious of a sour spice smell from the old man. It emanated from the long grey robe which covered his body."
+    },
+    {
+      "id": "c022_p0061",
+      "en": "“Is that mask truly a part of your flesh?” Farad’n asked, realizing he was trying to delay the subject of dreams."
+    },
+    {
+      "id": "c022_p0062",
+      "en": "“While I wear it,” the old man said, and his voice carried a bitter twang and just a suggestion of Fremen accent. “Your dream,” he said. “Tell me.”"
+    },
+    {
+      "id": "c022_p0063",
+      "en": "Farad’n shrugged. *Why not?* That was why Tyek had brought the old man. Or was it? Doubts gripped Farad’n and he asked: “Are you truly a practitioner of oneiromancy?”"
+    },
+    {
+      "id": "c022_p0064",
+      "en": "“I have come to interpret your dream, Puissant Lord.”"
+    },
+    {
+      "id": "c022_p0065",
+      "en": "Again Farad’n shrugged. This masked figure made him nervous and he glanced at Tyekanik, who remained where he had stopped, arms folded, staring at the fountain."
+    },
+    {
+      "id": "c022_p0066",
+      "en": "“Your dream, then,” the old man pressed."
+    },
+    {
+      "id": "c022_p0067",
+      "en": "Farad’n inhaled deeply, began to relate the dream. It became easier to talk as he got fully into it. He told about the water flowing upward in the well, about the worlds which were atoms dancing in his head, about the snake which transformed itself into a sandworm and exploded in a cloud of dust. Telling about the snake, he was surprised to discover, required more effort. A terrible reluctance inhibited him and this made him angry as he spoke."
+    },
+    {
+      "id": "c022_p0068",
+      "en": "The old man remained impassive as Farad’n at last fell silent. The black gauze mask moved slightly to his breathing. Farad’n waited. The silence continued."
+    },
+    {
+      "id": "c022_p0069",
+      "en": "Presently Farad’n asked: “Aren’t you going to interpret my dream?”"
+    },
+    {
+      "id": "c022_p0070",
+      "en": "“I have interpreted it,” he said, his voice seeming to come from a long distance."
+    },
+    {
+      "id": "c022_p0071",
+      "en": "“Well?” Farad’n heard his own voice squeaking, telling him the tension his dream had produced."
+    },
+    {
+      "id": "c022_p0072",
+      "en": "Still the old man remained impassively silent."
+    },
+    {
+      "id": "c022_p0073",
+      "en": "“Tell me, then!” The anger was obvious in his tone."
+    },
+    {
+      "id": "c022_p0074",
+      "en": "“I said I’d interpret,” the old man said. “I did not agree to tell you my interpretation.”"
+    },
+    {
+      "id": "c022_p0075",
+      "en": "Even Tyekanik was moved by this, dropping his arms into balled fists at his sides. “What?” he grated."
+    },
+    {
+      "id": "c022_p0076",
+      "en": "“I did not say I’d reveal my interpretation,” the old man said."
+    },
+    {
+      "id": "c022_p0077",
+      "en": "“You wish more pay?” Farad’n asked."
+    },
+    {
+      "id": "c022_p0078",
+      "en": "“I did not ask pay when I was brought here.” A certain cold pride in the response softened Farad’n’s anger. This was a brave old man, at any rate. He must know death could follow disobedience."
+    },
+    {
+      "id": "c022_p0079",
+      "en": "“Allow me, My Prince,” Tyekanik said as Farad’n started to speak. Then: “Will you tell us why you won’t reveal your interpretation?”"
+    },
+    {
+      "id": "c022_p0080",
+      "en": "“Yes, My Lords. The dream tells me there would be no purpose in explaining these things.”"
+    },
+    {
+      "id": "c022_p0081",
+      "en": "Farad’n could not contain himself. “Are you saying I already know the meaning of my dream?”"
+    },
+    {
+      "id": "c022_p0082",
+      "en": "“Perhaps you do, My Lord, but that is not my gist.”"
+    },
+    {
+      "id": "c022_p0083",
+      "en": "Tyekanik moved up to stand beside Farad’n. Both glared at the old man. “Explain yourself,” Tyekanik said."
+    },
+    {
+      "id": "c022_p0084",
+      "en": "“Indeed,” Farad’n said."
+    },
+    {
+      "id": "c022_p0085",
+      "en": "“If I were to speak of this dream, to explore these matters of water and dust, snakes and worms, to analyze the atoms which dance in your head as they do in mine—ahh, Puissant Lord, my words would only confuse you and you would insist upon misunderstanding.”"
+    },
+    {
+      "id": "c022_p0086",
+      "en": "“Do you fear that your words might anger me?” Farad’n demanded."
+    },
+    {
+      "id": "c022_p0087",
+      "en": "“My Lord! You’re already angry.”"
+    },
+    {
+      "id": "c022_p0088",
+      "en": "“Is it that you don’t trust us?” Tyekanik asked."
+    },
+    {
+      "id": "c022_p0089",
+      "en": "“That is very close to the mark, My Lord. I do not trust either of you and for the simple reason that you do not trust yourselves.”"
+    },
+    {
+      "id": "c022_p0090",
+      "en": "“You walk dangerously close to the edge,” Tyekanik said. “Men have been killed for behavior less abusive than yours.”"
+    },
+    {
+      "id": "c022_p0091",
+      "en": "Farad’n nodded, said: “Don’t tempt us to anger.”"
+    },
+    {
+      "id": "c022_p0092",
+      "en": "“The fatal consequences of Corrino anger are well known, My Lord of Salusa Secundus,” the old man said."
+    },
+    {
+      "id": "c022_p0093",
+      "en": "Tyekanik put a restraining hand on Farad’n’s arm, asked: “Are you trying to goad us into killing you?”"
+    },
+    {
+      "id": "c022_p0094",
+      "en": "Farad’n had not thought of that, felt a chill now as he considered what such behavior might mean. Was this old man who called himself Preacher . . . was he more than he appeared? What might be the consequences of his death? Martyrs could be dangerous creations."
+    },
+    {
+      "id": "c022_p0095",
+      "en": "“I doubt that you’ll kill me no matter what I say,” The Preacher said. “I think you know my value, Bashar, and your Prince now suspects it.”"
+    },
+    {
+      "id": "c022_p0096",
+      "en": "“You absolutely refuse to interpret his dream?” Tyekanik asked."
+    },
+    {
+      "id": "c022_p0097",
+      "en": "“I *have* interpreted it.”"
+    },
+    {
+      "id": "c022_p0098",
+      "en": "“And you will not reveal what you see in it?”"
+    },
+    {
+      "id": "c022_p0099",
+      "en": "“Do you blame me, My Lord?”"
+    },
+    {
+      "id": "c022_p0100",
+      "en": "“How can you be valuable to me?” Farad’n asked."
+    },
+    {
+      "id": "c022_p0101",
+      "en": "The Preacher held out his right hand. “If I but beckon with this hand, Duncan Idaho will come to me and he will obey me.”"
+    },
+    {
+      "id": "c022_p0102",
+      "en": "“What idle boast is this?” Farad’n asked."
+    },
+    {
+      "id": "c022_p0103",
+      "en": "But Tyekanik shook his head, recalling his argument with Wensicia. He said: “My Prince, it could be true. This Preacher has many followers on Dune.”"
+    },
+    {
+      "id": "c022_p0104",
+      "en": "“Why didn’t you tell me he was from that place?” Farad’n asked."
+    },
+    {
+      "id": "c022_p0105",
+      "en": "Before Tyekanik could answer, The Preacher addressed Farad’n: “My Lord, you must not feel guilty about Arrakis. You are but a product of your times. This is a special pleading which any man may make when his guilts assail him.”"
+    },
+    {
+      "id": "c022_p0106",
+      "en": "“Guilts!” Farad’n was outraged."
+    },
+    {
+      "id": "c022_p0107",
+      "en": "The Preacher only shrugged."
+    },
+    {
+      "id": "c022_p0108",
+      "en": "Oddly, this shifted Farad’n from outrage to amusement. He laughed, throwing his head back, drawing a startled glance from Tyekanik. Then: “I like you, Preacher.”"
+    },
+    {
+      "id": "c022_p0109",
+      "en": "“This gratifies me, Prince,” the old man said."
+    },
+    {
+      "id": "c022_p0110",
+      "en": "Suppressing a chuckle, Farad’n said: “We’ll find you an apartment here in the palace. You will be my official interpreter of dreams—even though you never give me a word of interpretation. And you can advise me about Dune. I have a great curiosity about that place.”"
+    },
+    {
+      "id": "c022_p0111",
+      "en": "“This I cannot do, Prince.”"
+    },
+    {
+      "id": "c022_p0112",
+      "en": "An edge of his anger returned. Farad’n glared at the black mask. “And why not, pray tell?”"
+    },
+    {
+      "id": "c022_p0113",
+      "en": "“My Prince,” Tyekanik said, again touching Farad’n’s arm."
+    },
+    {
+      "id": "c022_p0114",
+      "en": "“What is it, Tyek?”"
+    },
+    {
+      "id": "c022_p0115",
+      "en": "“We brought him here under bonded agreement with the Guild. He is to be returned to Dune.”"
+    },
+    {
+      "id": "c022_p0116",
+      "en": "“I am summoned back to Arrakis,” The Preacher said."
+    },
+    {
+      "id": "c022_p0117",
+      "en": "“Who summons you?” Farad’n demanded."
+    },
+    {
+      "id": "c022_p0118",
+      "en": "“A power greater than thine, Prince.”"
+    },
+    {
+      "id": "c022_p0119",
+      "en": "Farad’n shot a questioning glance at Tyekanik. “Is he an Atreides spy?”"
+    },
+    {
+      "id": "c022_p0120",
+      "en": "“Not likely, My Prince. Alia has put a price on his head.”"
+    },
+    {
+      "id": "c022_p0121",
+      "en": "“If it’s not the Atreides, then who summons you?” Farad’n asked, returning his attention to The Preacher."
+    },
+    {
+      "id": "c022_p0122",
+      "en": "“A power greater than the Atreides.”"
+    },
+    {
+      "id": "c022_p0123",
+      "en": "A chuckle escaped Farad’n. This was only mystic nonsense. How could Tyek be fooled by such stuff? This Preacher had been *summoned*—most likely by a dream. Of what importance were dreams?"
+    },
+    {
+      "id": "c022_p0124",
+      "en": "“This has been a waste of time, Tyek,” Farad’n said. “Why did you subject me to this . . . this farce?”"
+    },
+    {
+      "id": "c022_p0125",
+      "en": "“There is a double price here, My Prince,” Tyekanik said. “This interpreter of dreams promised me to deliver Duncan Idaho as an agent of House Corrino. All he asked was to meet you and interpret your dream.” And Tyekanik added to himself: *Or so he told Wensicia!* New doubts assailed the Bashar."
+    },
+    {
+      "id": "c022_p0126",
+      "en": "“Why is my dream so important to you, old man?” Farad’n asked."
+    },
+    {
+      "id": "c022_p0127",
+      "en": "“Your dream tells me that great events move toward a logical conclusion,” The Preacher said. “I must hasten my return.”"
+    },
+    {
+      "id": "c022_p0128",
+      "en": "Mocking, Farad’n said: “And you will remain inscrutable, giving me no advice.”"
+    },
+    {
+      "id": "c022_p0129",
+      "en": "“Advice, Prince, is a dangerous commodity. But I will venture a few words which you may take as advice or in any other way which pleases you.”"
+    },
+    {
+      "id": "c022_p0130",
+      "en": "“By all means,” Farad’n said."
+    },
+    {
+      "id": "c022_p0131",
+      "en": "The Preacher held his masked face rigidly confronting Farad’n. “Governments may rise and fall for reasons which appear insignificant, Prince. What small events! An argument between two women . . . which way the wind blows on a certain day . . . a sneeze, a cough, the length of a garment or the chance collision of a fleck of sand and a courtier’s eye. It is not always the majestic concerns of Imperial ministers which dictate the course of history, nor is it necessarily the pontifications of priests which move the hands of God.”"
+    },
+    {
+      "id": "c022_p0132",
+      "en": "Farad’n found himself profoundly stirred by these words and could not explain his emotion."
+    },
+    {
+      "id": "c022_p0133",
+      "en": "Tyekanik, however, had focused on one phrase. Why did this Preacher speak of a garment? Tyekanik’s mind focused on the Imperial costumes dispatched to the Atreides twins, the tigers trained to attack. Was this old man voicing a subtle warning? How much did he know?"
+    },
+    {
+      "id": "c022_p0134",
+      "en": "“How is this advice?” Farad’n asked."
+    },
+    {
+      "id": "c022_p0135",
+      "en": "“If you would succeed,” The Preacher said, “you must reduce your strategy to its point of application. Where does one apply strategy? At a particular place and with a particular people in mind. But even with the greatest concern for minutiae, some small detail with no significance attached to it will escape you. Can your strategy, Prince, be reduced to the ambitions of a regional governor’s wife?”"
+    },
+    {
+      "id": "c022_p0136",
+      "en": "His voice cold, Tyekanik interrupted: “Why do you harp upon strategy, Preacher? What is it you think My Prince will have?”"
+    },
+    {
+      "id": "c022_p0137",
+      "en": "“He is being led to desire a throne,” The Preacher said. “I wish him good luck, but he will need much more than luck.”"
+    },
+    {
+      "id": "c022_p0138",
+      "en": "“These are dangerous words,” Farad’n said. “How is it you dare such words?”"
+    },
+    {
+      "id": "c022_p0139",
+      "en": "“Ambitions tend to remain undisturbed by realities,” The Preacher said. “I dare such words because you stand at a crossroad. You could become admirable. But now you are surrounded by those who do not seek moral justifications, by advisors who are strategy-oriented. You are young and strong and tough, but you lack a certain advanced training by which your character might evolve. This is sad because you have weaknesses whose dimensions I have described.”"
+    },
+    {
+      "id": "c022_p0140",
+      "en": "“What do you mean?” Tyekanik demanded."
+    },
+    {
+      "id": "c022_p0141",
+      "en": "“Have a care when you speak,” Farad’n said. “What is this weakness?”"
+    },
+    {
+      "id": "c022_p0142",
+      "en": "“You’ve given no thought to the kind of society you might prefer,” The Preacher said. “You do not consider the hopes of your subjects. Even the form of the Imperium which you seek has little shape in your imaginings.” He turned his masked face toward Tyekanik. “Your eye is upon the power, not upon its subtle uses and its perils. Your future is filled, thus, with manifest unknowns: with arguing women, with coughs and windy days. How can you create an epoch when you cannot see every detail? Your tough mind will not serve you. This is where you are weak.”"
+    },
+    {
+      "id": "c022_p0143",
+      "en": "Farad’n studied the old man for a long space, wondering at the deeper issues implied by such thoughts, at the persistence of such discredited concepts. Morality! Social goals! These were myths to put beside belief in an upward movement of evolution."
+    },
+    {
+      "id": "c022_p0144",
+      "en": "Tyekanik said: “We’ve had enough words. What of the price agreed upon, Preacher?”"
+    },
+    {
+      "id": "c022_p0145",
+      "en": "“Duncan Idaho is yours,” The Preacher said. “Have a care how you use him. He is a jewel beyond price.”"
+    },
+    {
+      "id": "c022_p0146",
+      "en": "“Oh, we’ve a suitable mission for him,” Tyekanik said. He glanced at Farad’n. “By your leave, My Prince?”"
+    },
+    {
+      "id": "c022_p0147",
+      "en": "“Send him packing before I change my mind,” Farad’n said. Then, glaring at Tyekanik: “I don’t like the way you’ve used me, Tyek!”"
+    },
+    {
+      "id": "c022_p0148",
+      "en": "“Forgive him, Prince,” The Preacher said. “Your faithful Bashar does God’s will without even knowing it.” Bowing, The Preacher departed, and Tyekanik hurried to see him away."
+    },
+    {
+      "id": "c022_p0149",
+      "en": "Farad’n watched the retreating backs, thought: *I must look into this religion which Tyek espouses.* And he smiled ruefully. *What a dream interpreter! But what matter? My dream was not an important thing.*"
+    }
+  ]
+}

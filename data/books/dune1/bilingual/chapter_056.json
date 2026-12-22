@@ -1,0 +1,759 @@
+{
+  "chapter_id": "chapter_056",
+  "source_file": "xhtml/chapter046.xhtml",
+  "title_en": "Chapter 46",
+  "title_vi": "Chương 46",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c056_p0001",
+      "en": "And that day dawned when Arrakis lay at the hub of the universe with the wheel poised to spin.",
+      "vi": "Và ngày đó đã đến, khi Arrakis nằm ngay tâm điểm của vũ trụ, với bánh xe định mệnh đang chực chờ xoay chuyển."
+    },
+    {
+      "id": "c056_p0002",
+      "en": "—FROM “ARRAKIS AWAKENING”\nBY THE PRINCESS IRULAN",
+      "vi": "—TRÍCH TỪ “ARRAKIS THỨC TỈNH”\nCỦA CÔNG CHÚA IRULAN"
+    },
+    {
+      "id": "c056_p0003",
+      "en": "“Will you look at that thing!” Stilgar whispered.",
+      "vi": "“Ngài có nhìn thấy thứ đó không!” Stilgar thì thầm."
+    },
+    {
+      "id": "c056_p0004",
+      "en": "Paul lay beside him in a slit of rock high on the Shield Wall rim, eye fixed to the collector of a Fremen telescope. The oil lens was focused on a starship lighter exposed by dawn in the basin below them. The tall eastern face of the ship glistened in the flat light of the sun, but the shadow side still showed yellow portholes from glowglobes of the night. Beyond the ship, the city of Arrakeen lay cold and gleaming in the light of the northern sun.",
+      "vi": "Paul nằm cạnh ông trong một khe đá cao trên vành đai Bức tường Khiên, mắt dán chặt vào ống kính thu thập của chiếc kính viễn vọng Fremen. Thấu kính dầu đang tập trung vào một chiếc tàu vận tải hạng nhẹ lộ ra dưới ánh bình minh ở lòng chảo phía dưới họ. Mặt phía đông cao vút của con tàu lấp lánh trong ánh sáng phẳng lặng của mặt trời, nhưng phía bóng râm vẫn còn những ô cửa sổ tròn vàng rực từ những quả cầu sáng của đêm qua. Phía sau con tàu, thành phố Arrakeen nằm đó, lạnh lẽo và sáng bóng dưới ánh mặt trời phương bắc."
+    },
+    {
+      "id": "c056_p0005",
+      "en": "It wasn’t the lighter that excited Stilgar’s awe, Paul knew, but the construction for which the lighter was only the centerpost. A single metal hutment, many stories tall, reached out in a thousand-meter circle from the base of the lighter—a tent composed of interlocking metal leaves—the temporary lodging place for five legions of Sardaukar and His Imperial Majesty, the Padishah Emperor Shaddam IV.",
+      "vi": "Paul biết, thứ khiến Stilgar kinh ngạc không phải là chiếc tàu vận tải, mà là cấu trúc mà chiếc tàu đó chỉ đóng vai trò là cột trụ trung tâm. Một căn lều kim loại đơn lẻ, cao nhiều tầng, vươn ra trong một vòng tròn rộng một ngàn mét từ chân chiếc tàu—một chiếc lều được tạo thành từ các lá kim loại đan xen—nơi trú ngụ tạm thời cho năm quân đoàn Sardaukar và Hoàng đế Padishah Shaddam IV của Ngài."
+    },
+    {
+      "id": "c056_p0006",
+      "en": "From his position squatting at Paul’s left, Gurney Halleck said: “I count nine levels to it. Must be quite a few Sardaukar in there.”",
+      "vi": "Từ vị trí đang ngồi xổm bên trái Paul, Gurney Halleck nói: “Tôi đếm được chín tầng. Chắc hẳn phải có khá nhiều quân Sardaukar trong đó.”"
+    },
+    {
+      "id": "c056_p0007",
+      "en": "“Five legions,” Paul said.",
+      "vi": "“Năm quân đoàn,” Paul đáp."
+    },
+    {
+      "id": "c056_p0008",
+      "en": "“It grows light,” Stilgar hissed. “We like it not, your exposing yourself, Muad’Dib. Let us go back into the rocks now.”",
+      "vi": "“Trời đang sáng dần,” Stilgar rít lên. “Chúng tôi không thích việc ngài cứ phơi mình ra như vậy, Muad’Dib. Hãy quay lại vào trong các hốc đá ngay thôi.”"
+    },
+    {
+      "id": "c056_p0009",
+      "en": "“I’m perfectly safe here,” Paul said.",
+      "vi": "“Tôi hoàn toàn an toàn ở đây mà,” Paul nói."
+    },
+    {
+      "id": "c056_p0010",
+      "en": "“That ship mounts projectile weapons,” Gurney said.",
+      "vi": "“Con tàu đó được trang bị vũ khí đạn đạo,” Gurney nói."
+    },
+    {
+      "id": "c056_p0011",
+      "en": "“They believe us protected by shields,” Paul said. “They wouldn’t waste a shot on an unidentified trio even if they saw us.”",
+      "vi": "“Chúng tin rằng chúng ta được bảo vệ bởi khiên năng lượng,” Paul nói. “Chúng sẽ chẳng lãng phí một phát đạn vào ba kẻ lạ mặt ngay cả khi chúng nhìn thấy chúng ta.”"
+    },
+    {
+      "id": "c056_p0012",
+      "en": "Paul swung the telescope to scan the far wall of the basin, seeing the pockmarked cliffs, the slides that marked the tombs of so many of his father’s troopers. And he had a momentary sense of the fitness of things that the shades of those men should look down on this moment. The Harkonnen forts and towns across the shielded lands lay in Fremen hands or cut away from their source like stalks severed from a plant and left to wither. Only this basin and its city remained to the enemy.",
+      "vi": "Paul xoay kính viễn vọng để quan sát bức tường xa của lòng chảo, nhìn thấy những vách đá đầy vết lõm, những bãi trượt đánh dấu nấm mồ của biết bao binh sĩ của cha anh. Và anh chợt có cảm giác về sự hợp lẽ của vạn vật khi những linh hồn của những người đàn ông đó nhìn xuống khoảnh khắc này. Các pháo đài và thị trấn của Harkonnen trên khắp các vùng đất được che chắn đều đã nằm trong tay người Fremen hoặc bị cắt đứt khỏi nguồn tiếp tế như những thân cây bị chặt lìa khỏi gốc và để mặc cho héo tàn. Chỉ còn lòng chảo này và thành phố của nó là thuộc về kẻ thù."
+    },
+    {
+      "id": "c056_p0013",
+      "en": "“They might try a sortie by ’thopter,” Stilgar said. “If they see us.”",
+      "vi": "“Chúng có thể thử một cuộc xuất kích bằng phi cơ chuồn chuồn,” Stilgar nói. “Nếu chúng nhìn thấy chúng ta.”"
+    },
+    {
+      "id": "c056_p0014",
+      "en": "“Let them,” Paul said. “We’ve ’thopters to burn today…and we know a storm is coming.”",
+      "vi": "“Cứ để chúng làm vậy,” Paul nói. “Hôm nay chúng ta có thừa phi cơ chuồn chuồn để đốt cháy… và chúng ta biết một cơn bão đang kéo đến.”"
+    },
+    {
+      "id": "c056_p0015",
+      "en": "He swung the telescope to the far side of the Arrakeen landing field now, to the Harkonnen frigates lined up there with a CHOAM Company banner waving gently from its staff on the ground beneath them. And he thought of the desperation that had forced the Guild to permit these two groups to land while all the others were held in reserve. The Guild was like a man testing the sand with his toe to gauge its temperature before erecting a tent.",
+      "vi": "Anh xoay kính viễn vọng sang phía xa của bãi đáp Arrakeen, nơi những chiếc tàu khu trục của Harkonnen đang xếp hàng với lá cờ của Công ty CHOAM đang phấp phới nhẹ nhàng trên cột cờ dưới mặt đất. Và anh nghĩ về sự tuyệt vọng đã buộc Hiệp hội Không gian phải cho phép hai nhóm này hạ cánh trong khi tất cả những nhóm khác đều bị giữ lại làm dự bị. Hiệp hội giống như một người đang dùng ngón chân thử cát để đo nhiệt độ trước khi dựng lều."
+    },
+    {
+      "id": "c056_p0016",
+      "en": "“Is there anything new to see from here?” Gurney asked. “We should be getting under cover. The storm *is* coming.”",
+      "vi": "“Có gì mới để nhìn từ đây không?” Gurney hỏi. “Chúng ta nên vào chỗ ẩn nấp thôi. Cơn bão *đang* đến gần rồi.”"
+    },
+    {
+      "id": "c056_p0017",
+      "en": "Paul returned his attention on the giant hutment. “They’ve even brought their women,” he said. “And lackeys and servants. Ah-h-h, my dear Emperor, how confident you are.”",
+      "vi": "Paul quay lại chú ý vào căn lều khổng lồ. “Chúng thậm chí còn mang theo cả phụ nữ,” anh nói. “Và cả lũ tay sai cùng đầy tớ. À này, Hoàng đế thân mến của ta, ngài tự tin quá nhỉ.”"
+    },
+    {
+      "id": "c056_p0018",
+      "en": "“Men are coming up the secret way,” Stilgar said. “It may be Otheym and Korba returning.”",
+      "vi": "“Có người đang đi lên theo lối bí mật,” Stilgar nói. “Có thể là Otheym và Korba đang quay về.”"
+    },
+    {
+      "id": "c056_p0019",
+      "en": "“All right, Stil,” Paul said. “We’ll go back.”",
+      "vi": "“Được rồi, Stil,” Paul nói. “Chúng ta sẽ quay lại.”"
+    },
+    {
+      "id": "c056_p0020",
+      "en": "But he took one final look around through the telescope—studying the plain with its tall ships, the gleaming metal hutment, the silent city, the frigates of the Harkonnen mercenaries. Then he slid backward around a scarp of rock. His place at the telescope was taken by a Fedaykin guardsman.",
+      "vi": "Nhưng anh vẫn nhìn quanh lần cuối qua ống kính viễn vọng—quan sát đồng bằng với những con tàu cao vút, căn lều kim loại lấp lánh, thành phố tĩnh lặng, những chiếc tàu khu trục của lính đánh thuê Harkonnen. Sau đó, anh trượt ngược ra sau một mỏm đá. Vị trí của anh tại kính viễn vọng được thay thế bởi một chiến binh Fedaykin."
+    },
+    {
+      "id": "c056_p0021",
+      "en": "Paul emerged into a shallow depression in the Shield Wall’s surface. It was a place about thirty meters in diameter and some three meters deep, a natural feature of the rock that the Fremen had hidden beneath a translucent camouflage cover. Communications equipment was clustered around a hole in the wall to the right. Fedaykin guards deployed through the depression waited for Muad’Dib’s command to attack.",
+      "vi": "Paul bước ra một vùng trũng nông trên bề mặt Bức Tường Khiên. Đó là một khu vực có đường kính khoảng ba mươi mét và sâu chừng ba mét, một đặc điểm tự nhiên của đá mà người Fremen đã che giấu bên dưới một lớp ngụy trang bán trong suốt. Thiết bị liên lạc được tập trung quanh một cái lỗ trên vách đá ở phía bên phải. Các chiến binh Fedaykin dàn quân khắp vùng trũng, chờ đợi lệnh tấn công của Muad’Dib."
+    },
+    {
+      "id": "c056_p0022",
+      "en": "Two men emerged from the hole by the communications equipment, spoke to the guards there.",
+      "vi": "Hai người đàn ông chui ra từ cái lỗ cạnh thiết bị liên lạc, lên tiếng với những lính canh ở đó."
+    },
+    {
+      "id": "c056_p0023",
+      "en": "Paul glanced at Stilgar, nodded in the direction of the two men. “Get their report, Stil.”",
+      "vi": "Paul liếc nhìn Stilgar, gật đầu về phía hai người đàn ông. “Hãy lấy báo cáo của họ đi, Stil.”"
+    },
+    {
+      "id": "c056_p0024",
+      "en": "Stilgar moved to obey.",
+      "vi": "Stilgar di chuyển để thực hiện mệnh lệnh."
+    },
+    {
+      "id": "c056_p0025",
+      "en": "Paul crouched with his back to the rock, stretching his muscles, straightened. He saw Stilgar sending the two men back into that dark hole in the rock, thought about the long climb down that narrow man-made tunnel to the floor of the basin.",
+      "vi": "Paul ngồi xổm, tựa lưng vào vách đá, duỗi cơ bắp rồi đứng thẳng dậy. Anh nhìn Stilgar đưa hai người đàn ông quay trở lại cái lỗ tối tăm trong vách đá, nghĩ về quãng đường leo xuống dài dằng dặc qua đường hầm hẹp do con người tạo ra để dẫn xuống đáy lòng chảo."
+    },
+    {
+      "id": "c056_p0026",
+      "en": "Stilgar crossed to Paul.",
+      "vi": "Stilgar bước tới chỗ Paul."
+    },
+    {
+      "id": "c056_p0027",
+      "en": "“What was so important that they couldn’t send a cielago with the message?” Paul asked.",
+      "vi": "“Điều gì quan trọng đến mức họ không thể gửi một con cielago mang theo thông điệp?” Paul hỏi."
+    },
+    {
+      "id": "c056_p0028",
+      "en": "“They’re saving their birds for the battle,” Stilgar said. He glanced at the communications equipment, back to Paul. “Even with a tight beam, it is wrong to use those things, Muad’Dib. They can find you by taking a bearing on its emission.”",
+      "vi": "“Họ đang giữ chim để dùng cho trận chiến,” Stilgar nói. Ông liếc nhìn thiết bị liên lạc, rồi quay lại nhìn Paul. “Ngay cả với chùm tia hẹp, việc sử dụng những thứ này cũng không ổn, Muad’Dib. Họ có thể tìm ra ngài bằng cách xác định phương vị từ tín hiệu phát ra.”"
+    },
+    {
+      "id": "c056_p0029",
+      "en": "“They’ll soon be too busy to find me,” Paul said. “What did the men report?”",
+      "vi": "“Chẳng bao lâu nữa họ sẽ quá bận rộn để tìm ta,” Paul nói. “Họ báo cáo những gì?”"
+    },
+    {
+      "id": "c056_p0030",
+      "en": "“Our pet Sardaukar have been released near Old Gap low on the rim and are on their way to their master. The rocket launchers and other projectile weapons are in place. The people are deployed as you ordered. It was all routine.”",
+      "vi": "“Những tên Sardaukar cưng của chúng ta đã được thả gần Old Gap ở phần thấp của vành đai và đang trên đường tới chỗ chủ nhân của chúng. Các bệ phóng tên lửa và những vũ khí đạn đạo khác đã vào vị trí. Quân ta đã dàn trận đúng như ngài ra lệnh. Mọi thứ đều diễn ra theo kế hoạch.”"
+    },
+    {
+      "id": "c056_p0031",
+      "en": "Paul glanced across the shallow bowl, studying his men in the filtered light admitted by the camouflage cover. He felt time creeping like an insect working its way across an exposed rock.",
+      "vi": "Paul liếc nhìn khắp vùng lòng chảo nông, quan sát quân lính của mình trong ánh sáng lọc qua lớp ngụy trang. Anh cảm thấy thời gian đang bò chậm chạp như một con côn trùng đang di chuyển trên tảng đá trơ trọi."
+    },
+    {
+      "id": "c056_p0032",
+      "en": "“It’ll take our Sardaukar a little time afoot before they can signal a troop carrier,” Paul said. “They are being watched?”",
+      "vi": "“Đám Sardaukar của chúng ta sẽ mất chút thời gian đi bộ trước khi có thể ra tín hiệu cho tàu vận tải,” Paul nói. “Chúng có đang bị theo dõi không?”"
+    },
+    {
+      "id": "c056_p0033",
+      "en": "“They are being watched,” Stilgar said.",
+      "vi": "“Chúng đang bị theo dõi,” Stilgar đáp."
+    },
+    {
+      "id": "c056_p0034",
+      "en": "Beside Paul, Gurney Halleck cleared his throat. “Hadn’t we best be getting to a place of safety?”",
+      "vi": "Bên cạnh Paul, Gurney Halleck hắng giọng. “Chẳng phải chúng ta nên đến một nơi an toàn hơn sao?”"
+    },
+    {
+      "id": "c056_p0035",
+      "en": "“There is no such place,” Paul said. “Is the weather report still favorable?”",
+      "vi": "“Không có nơi nào như thế cả,” Paul nói. “Báo cáo thời tiết vẫn thuận lợi chứ?”"
+    },
+    {
+      "id": "c056_p0036",
+      "en": "“A great grandmother of a storm coming,” Stilgar said. “Can you not feel it, Muad’Dib?”",
+      "vi": "“Một cơn bão kinh thiên động địa đang kéo tới,” Stilgar nói. “Ngài không cảm thấy sao, Muad’Dib?”"
+    },
+    {
+      "id": "c056_p0037",
+      "en": "“The air does feel chancy,” Paul agreed. “But I like the certainty of poling the weather.”",
+      "vi": "“Không khí đúng là có vẻ bất ổn,” Paul đồng tình. “Nhưng ta thích sự chắc chắn của việc dự báo thời tiết.”"
+    },
+    {
+      "id": "c056_p0038",
+      "en": "“The storm’ll be here in the hour,” Stilgar said. He nodded toward the gap that looked out on the Emperor’s hutment and the Harkonnen frigates. “They know it there, too. Not a ’thopter in the sky. Everything pulled in and tied down. They’ve had a report on the weather from their friends in space.”",
+      "vi": "“Cơn bão sẽ tới đây trong vòng một giờ nữa,” Stilgar nói. Ông gật đầu về phía khe hở nhìn ra căn lều của Hoàng đế và những chiếc tàu khu trục của quân Harkonnen. “Ở đó họ cũng biết rồi. Không một chiếc phi cơ chuồn chuồn nào trên bầu trời. Mọi thứ đều đã được thu dọn và chằng buộc kỹ càng. Họ đã nhận được báo cáo thời tiết từ những người bạn ngoài không gian của họ.”"
+    },
+    {
+      "id": "c056_p0039",
+      "en": "“Any more probing sorties?” Paul asked.",
+      "vi": "“Có thêm cuộc thăm dò nào không?” Paul hỏi."
+    },
+    {
+      "id": "c056_p0040",
+      "en": "“Nothing since the landing last night,” Stilgar said. “They know we’re here. I think now they wait to choose their own time.”",
+      "vi": "“Không có gì kể từ lần đổ bộ đêm qua,” Stilgar nói. “Họ biết chúng ta ở đây. Ta nghĩ giờ họ đang chờ để chọn thời điểm của riêng mình.”"
+    },
+    {
+      "id": "c056_p0041",
+      "en": "“We choose the time,” Paul said.",
+      "vi": "“Chúng ta mới là người chọn thời điểm,” Paul nói."
+    },
+    {
+      "id": "c056_p0042",
+      "en": "Gurney glanced upward, growled: “If *they* let us.”",
+      "vi": "Gurney liếc nhìn lên trên, gầm gừ: “Nếu *họ* cho phép chúng ta làm vậy.”"
+    },
+    {
+      "id": "c056_p0043",
+      "en": "“That fleet’ll stay in space,” Paul said.",
+      "vi": "“Hạm đội đó sẽ phải ở lại ngoài không gian,” Paul nói."
+    },
+    {
+      "id": "c056_p0044",
+      "en": "Gurney shook his head.",
+      "vi": "Gurney lắc đầu."
+    },
+    {
+      "id": "c056_p0045",
+      "en": "“They have no choice,” Paul said. “We can destroy the spice. The Guild dares not risk that.”",
+      "vi": "“Họ không còn lựa chọn nào khác,” Paul nói. “Chúng ta có thể hủy diệt nguồn hương liệu. Hiệp hội Không gian không dám mạo hiểm điều đó.”"
+    },
+    {
+      "id": "c056_p0046",
+      "en": "“Desperate people are the most dangerous,” Gurney said.",
+      "vi": "“Những kẻ tuyệt vọng là những kẻ nguy hiểm nhất,” Gurney nói."
+    },
+    {
+      "id": "c056_p0047",
+      "en": "“Are we not desperate?” Stilgar asked.",
+      "vi": "“Chẳng phải chúng ta cũng đang tuyệt vọng sao?” Stilgar hỏi."
+    },
+    {
+      "id": "c056_p0048",
+      "en": "Gurney scowled at him.",
+      "vi": "Gurney cau mày nhìn ông."
+    },
+    {
+      "id": "c056_p0049",
+      "en": "“You haven’t lived with the Fremen dream,” Paul cautioned. “Stil is thinking of all the water we’ve spent on bribes, the years of waiting we’ve added before Arrakis can bloom. He’s not—”",
+      "vi": "“Ông chưa từng sống với giấc mơ của người Fremen,” Paul cảnh báo. “Stil đang nghĩ về tất cả lượng nước chúng ta đã tiêu tốn cho những cuộc hối lộ, những năm tháng chờ đợi mà chúng ta đã phải cộng thêm trước khi Arrakis có thể nở hoa. Ông ấy không phải—”"
+    },
+    {
+      "id": "c056_p0050",
+      "en": "“Arrrgh,” Gurney scowled.",
+      "vi": "“Arrrgh,” Gurney càu nhàu."
+    },
+    {
+      "id": "c056_p0051",
+      "en": "“Why’s he so gloomy?” Stilgar asked.",
+      "vi": "“Tại sao ông ta lại ủ rũ thế?” Stilgar hỏi."
+    },
+    {
+      "id": "c056_p0052",
+      "en": "“He’s always gloomy before a battle,” Paul said. “It’s the only form of good humor Gurney allows himself.”",
+      "vi": "“Ông ấy luôn ủ rũ trước mỗi trận đánh,” Paul nói. “Đó là hình thức hài hước duy nhất mà Gurney cho phép bản thân mình.”"
+    },
+    {
+      "id": "c056_p0053",
+      "en": "A slow, wolfish grin spread across Gurney’s face, the teeth showing white above the chip cut of his stillsuit. “It glooms me much to think on all the poor Harkonnen souls we’ll dispatch unshriven,” he said.",
+      "vi": "Một nụ cười chậm rãi, đầy vẻ sói hoang lan tỏa trên gương mặt Gurney, để lộ hàm răng trắng phía trên vết sẹo trên bộ đồ lọc nước của ông. “Tôi thấy ủ rũ quá khi nghĩ về tất cả những linh hồn Harkonnen tội nghiệp mà chúng ta sẽ tiễn đưa mà không kịp xưng tội,” ông nói."
+    },
+    {
+      "id": "c056_p0054",
+      "en": "Stilgar chuckled. “He talks like a Fedaykin.”",
+      "vi": "Stilgar cười khúc khích. “Ông ta nói chuyện hệt như một Fedaykin vậy.”"
+    },
+    {
+      "id": "c056_p0055",
+      "en": "“Gurney was born a death commando,” Paul said. And he thought: *Yes, let them occupy their minds with small talk before we test ourselves against that force on the plain*. He looked to the gap in the rock wall and back to Gurney, found that the troubadour-warrior had resumed a brooding scowl.",
+      "vi": "“Gurney sinh ra đã là một chiến binh tử sĩ,” Paul nói. Và cậu nghĩ: *Phải, hãy để họ bận tâm với những chuyện phiếm trước khi chúng ta thử thách bản thân với lực lượng đó trên bình nguyên*. Cậu nhìn về phía khe hở trên vách đá rồi quay lại nhìn Gurney, nhận ra người chiến binh kiêm thi sĩ kia đã trở lại vẻ cau có trầm ngâm."
+    },
+    {
+      "id": "c056_p0056",
+      "en": "“Worry saps the strength,” Paul murmured. “You told me that once, Gurney.”",
+      "vi": "“Lo lắng sẽ làm tiêu hao sức mạnh,” Paul thì thầm. “Chính ông đã nói với tôi điều đó một lần, Gurney.”"
+    },
+    {
+      "id": "c056_p0057",
+      "en": "“My Duke,” Gurney said, “my chief worry is the atomics. If you use them to blast a hole in the Shield Wall….”",
+      "vi": "“Thưa Công tước của tôi,” Gurney nói, “mối lo lớn nhất của tôi là vũ khí nguyên tử. Nếu ngài dùng chúng để thổi bay một lỗ hổng trên Bức tường Khiên…”"
+    },
+    {
+      "id": "c056_p0058",
+      "en": "“Those people up there won’t use atomics against us,” Paul said. “They don’t dare…and for the same reason that they cannot risk our destroying the source of the spice.”",
+      "vi": "“Những kẻ trên kia sẽ không dùng vũ khí nguyên tử chống lại chúng ta đâu,” Paul nói. “Họ không dám… và cũng vì lý do tương tự như việc họ không thể mạo hiểm để chúng ta hủy diệt nguồn hương liệu.”"
+    },
+    {
+      "id": "c056_p0059",
+      "en": "“But the injunction against—”",
+      "vi": "“Nhưng lệnh cấm đối với—”"
+    },
+    {
+      "id": "c056_p0060",
+      "en": "“The injunction!” Paul barked. “It’s fear, not the injunction that keeps the Houses from hurling atomics against each other. The language of the Great Convention is clear enough: ‘Use of atomics against humans shall be cause for planetary obliteration.’ We’re going to blast the Shield Wall, not humans.”",
+      "vi": "“Lệnh cấm!” Paul gắt lên. “Chính nỗi sợ hãi, chứ không phải lệnh cấm, mới là thứ ngăn cản các Gia tộc ném vũ khí nguyên tử vào nhau. Ngôn từ của Đại Công ước đã đủ rõ ràng: ‘Sử dụng vũ khí nguyên tử chống lại con người sẽ là nguyên nhân dẫn đến sự hủy diệt hành tinh đó.’ Chúng ta sẽ thổi bay Bức tường Khiên, chứ không phải con người.”"
+    },
+    {
+      "id": "c056_p0061",
+      "en": "“It’s too fine a point,” Gurney said.",
+      "vi": "“Đó là một lập luận quá tinh vi,” Gurney nói."
+    },
+    {
+      "id": "c056_p0062",
+      "en": "“The hair-splitters up there will welcome any point,” Paul said. “Let’s talk no more about it.”",
+      "vi": "“Những kẻ thích bắt bẻ trên kia sẽ hoan nghênh bất cứ lập luận nào,” Paul đáp. “Đừng bàn thêm về chuyện đó nữa.”"
+    },
+    {
+      "id": "c056_p0063",
+      "en": "He turned away, wishing he actually felt that confident. Presently, he said: “What about the city people? Are they in position yet?”",
+      "vi": "Cậu quay đi, ước rằng mình thực sự cảm thấy tự tin như vậy. Một lát sau, cậu hỏi: “Còn những người dân thành phố thì sao? Họ đã vào vị trí chưa?”"
+    },
+    {
+      "id": "c056_p0064",
+      "en": "“Yes,” Stilgar muttered.",
+      "vi": "“Rồi, thưa ngài,” Stilgar lầm bầm."
+    },
+    {
+      "id": "c056_p0065",
+      "en": "Paul looked at him. “What’s eating you?”",
+      "vi": "Paul nhìn ông. “Điều gì đang làm ông bận tâm?”"
+    },
+    {
+      "id": "c056_p0066",
+      "en": "“I never knew the city man could be trusted completely,” Stilgar said.",
+      "vi": "“Tôi chưa bao giờ tin rằng người thành phố có thể hoàn toàn đáng tin cậy,” Stilgar nói."
+    },
+    {
+      "id": "c056_p0067",
+      "en": "“I was a city man myself once,” Paul said.",
+      "vi": "“Chính tôi cũng từng là một người thành phố,” Paul nói."
+    },
+    {
+      "id": "c056_p0068",
+      "en": "Stilgar stiffened. His face grew dark with blood. “Muad’Dib knows I did not mean—”",
+      "vi": "Stilgar cứng người lại. Gương mặt ông đỏ bừng. “Muad’Dib biết là tôi không có ý đó—”"
+    },
+    {
+      "id": "c056_p0069",
+      "en": "“I know what you meant, Stil. But the test of a man isn’t what you think he’ll do. It’s what he actually does. These city people have Fremen blood. It’s just that they haven’t yet learned how to escape their bondage. We’ll teach them.”",
+      "vi": "“Tôi hiểu ý ông, Stil. Nhưng thước đo của một con người không nằm ở việc ông nghĩ họ sẽ làm gì, mà là ở những gì họ thực sự làm. Những người dân thành phố này mang dòng máu Fremen. Chỉ là họ chưa học được cách thoát khỏi xiềng xích của mình. Chúng ta sẽ dạy họ.”"
+    },
+    {
+      "id": "c056_p0070",
+      "en": "Stilgar nodded, spoke in a rueful tone: “The habits of a lifetime, Muad’Dib. On the Funeral Plain we learned to despise the men of the communities.”",
+      "vi": "Stilgar gật đầu, giọng đầy vẻ hối lỗi: “Thói quen cả đời đấy, Muad’Dib. Trên Đồng bằng Tang lễ, chúng tôi đã học cách khinh miệt những kẻ sống trong các cộng đồng.”"
+    },
+    {
+      "id": "c056_p0071",
+      "en": "Paul glanced at Gurney, saw him studying Stilgar. “Tell us, Gurney, why were the cityfolk down there driven from their homes by the Sardaukar?”",
+      "vi": "Paul liếc nhìn Gurney, thấy ông đang quan sát Stilgar. “Gurney, hãy nói cho chúng tôi biết, tại sao người dân thành phố dưới kia lại bị quân Sardaukar đuổi khỏi nhà của họ?”"
+    },
+    {
+      "id": "c056_p0072",
+      "en": "“An old trick, my Duke. They thought to burden us with refugees.”",
+      "vi": "“Một thủ đoạn cũ rích, thưa Công tước. Chúng nghĩ rằng sẽ làm chúng ta quá tải với đám người tị nạn.”"
+    },
+    {
+      "id": "c056_p0073",
+      "en": "“It’s been so long since guerrillas were effective that the mighty have forgotten how to fight them,” Paul said. “The Sardaukar have played into our hands. They grabbed some city women for their sport, decorated their battle standards with the heads of the men who objected. And they’ve built up a fever of hate among people who otherwise would’ve looked on the coming battle as no more than a great inconvenience…and the possibility of exchanging one set of masters for another. The Sardaukar recruit for us, Stilgar.”",
+      "vi": "“Đã quá lâu rồi kể từ khi chiến tranh du kích phát huy hiệu quả, khiến những kẻ quyền thế quên mất cách chống lại chúng,” Paul nói. “Quân Sardaukar đã tự rơi vào bẫy của chúng ta. Chúng bắt phụ nữ thành phố để mua vui, cắm đầu những người đàn ông phản kháng lên cờ trận của chúng. Và chúng đã khơi dậy ngọn lửa căm thù trong lòng những người vốn dĩ chỉ coi trận chiến sắp tới như một sự bất tiện lớn… cùng khả năng phải đổi từ chủ nhân này sang chủ nhân khác. Quân Sardaukar đang chiêu mộ quân cho chúng ta đấy, Stilgar.”"
+    },
+    {
+      "id": "c056_p0074",
+      "en": "“The city people do seem eager,” Stilgar said.",
+      "vi": "“Người dân thành phố có vẻ rất hăng hái,” Stilgar nói."
+    },
+    {
+      "id": "c056_p0075",
+      "en": "“Their hate is fresh and clear,” Paul said. “That’s why we use them as shock troops.”",
+      "vi": "“Lòng căm thù của họ rất mới mẻ và rõ ràng,” Paul nói. “Đó là lý do chúng ta sử dụng họ làm lực lượng xung kích.”"
+    },
+    {
+      "id": "c056_p0076",
+      "en": "“The slaughter among them will be fearful,” Gurney said. Stilgar nodded agreement.",
+      "vi": "“Sự hy sinh trong hàng ngũ họ sẽ rất khủng khiếp,” Gurney nói. Stilgar gật đầu đồng tình."
+    },
+    {
+      "id": "c056_p0077",
+      "en": "“They were told the odds,” Paul said. “They know every Sardaukar they kill will be one less for us. You see, gentlemen, they have something to die for. They’ve discovered they’re a people. They’re awakening.”",
+      "vi": "“Họ đã được thông báo về tỷ lệ sống sót,” Paul nói. “Họ biết rằng mỗi tên Sardaukar họ tiêu diệt sẽ là một tên ít đi đối với chúng ta. Các ông thấy đấy, họ có thứ để chiến đấu và hy sinh. Họ đã khám phá ra rằng họ là một dân tộc. Họ đang thức tỉnh.”"
+    },
+    {
+      "id": "c056_p0078",
+      "en": "A muttered exclamation came from the watcher at the telescope. Paul moved to the rock slit, asked: “What is it out there?”",
+      "vi": "Một tiếng thốt lên khe khẽ vang ra từ người đang quan sát qua kính viễn vọng. Paul tiến lại gần khe đá, hỏi: “Có chuyện gì ngoài đó?”"
+    },
+    {
+      "id": "c056_p0079",
+      "en": "“A great commotion, Muad’Dib,” the watcher hissed. “At that monstrous metal tent. A surface car came from Rimwall West and it was like a hawk into a nest of rock partridge.”",
+      "vi": "“Một sự náo động lớn, Muad’Dib,” người quan sát rít lên. “Tại cái lều kim loại quái dị đó. Một chiếc xe mặt đất từ Rimwall West lao đến như một con diều hâu sà vào tổ chim đa đa.”"
+    },
+    {
+      "id": "c056_p0080",
+      "en": "“Our captive Sardaukar have arrived,” Paul said.",
+      "vi": "“Những tên Sardaukar bị bắt của chúng ta đã đến,” Paul nói."
+    },
+    {
+      "id": "c056_p0081",
+      "en": "“They’ve a shield around the entire landing field now,” the watcher said. “I can see the air dancing even to the edge of the storage yard where they kept the spice.”",
+      "vi": "“Chúng đã dựng một lá chắn bao quanh toàn bộ bãi đáp,” người quan sát nói. “Tôi có thể thấy không khí rung động ngay cả ở rìa bãi chứa nơi chúng cất giữ hương liệu.”"
+    },
+    {
+      "id": "c056_p0082",
+      "en": "“Now they know who it is they fight,” Gurney said. “Let the Harkonnen beasts tremble and fret themselves that an Atreides yet lives!”",
+      "vi": "“Giờ thì chúng đã biết kẻ thù của mình là ai,” Gurney nói. “Hãy để lũ quái vật Harkonnen run rẩy và lo sợ khi biết rằng một người nhà Atreides vẫn còn sống!”"
+    },
+    {
+      "id": "c056_p0083",
+      "en": "Paul spoke to the Fedaykin at the telescope. “Watch the flagpole atop the Emperor’s ship. If my flag is raised there—”",
+      "vi": "Paul nói với người lính Fedaykin đang đứng bên kính viễn vọng. “Hãy quan sát cột cờ trên đỉnh tàu của Hoàng đế. Nếu cờ của ta được kéo lên đó—”"
+    },
+    {
+      "id": "c056_p0084",
+      "en": "“It will not be,” Gurney said.",
+      "vi": "“Điều đó sẽ không xảy ra đâu,” Gurney nói."
+    },
+    {
+      "id": "c056_p0085",
+      "en": "Paul saw the puzzled frown on Stilgar’s face, said: “If the Emperor recognized my claim, he’ll signal by restoring the Atreides flag to Arrakis. We’ll use the second plan then, move only against the Harkonnens. The Sardaukar will stand aside and let us settle the issue between ourselves.”",
+      "vi": "Paul nhìn thấy vẻ cau mày khó hiểu trên gương mặt Stilgar, anh nói: “Nếu Hoàng đế công nhận yêu sách của ta, ngài sẽ ra tín hiệu bằng cách khôi phục lá cờ Atreides trên Arrakis. Khi đó chúng ta sẽ thực hiện kế hoạch thứ hai, chỉ tấn công quân Harkonnen. Quân Sardaukar sẽ đứng ngoài và để chúng ta tự giải quyết vấn đề của mình.”"
+    },
+    {
+      "id": "c056_p0086",
+      "en": "“I’ve no experience with these offworld things,” Stilgar said. “I’ve heard of them, but it seems unlikely the—”",
+      "vi": "“Tôi không có kinh nghiệm với những chuyện ngoài hành tinh này,” Stilgar nói. “Tôi đã nghe nói về chúng, nhưng có vẻ không đời nào—”"
+    },
+    {
+      "id": "c056_p0087",
+      "en": "“You don’t need experience to know what they’ll do,” Gurney said.",
+      "vi": "“Ông không cần kinh nghiệm để biết chúng sẽ làm gì đâu,” Gurney nói."
+    },
+    {
+      "id": "c056_p0088",
+      "en": "“They’re sending a new flag up on the tall ship,” the watcher said. “The flag is yellow…with a black and red circle in the center.”",
+      "vi": "“Chúng đang kéo một lá cờ mới lên con tàu cao lớn kia,” người quan sát nói. “Lá cờ màu vàng… với một vòng tròn đen đỏ ở chính giữa.”"
+    },
+    {
+      "id": "c056_p0089",
+      "en": "“There’s a subtle piece of business,” Paul said. “The CHOAM Company flag.”",
+      "vi": "“Đó là một nước cờ tinh vi,” Paul nói. “Lá cờ của Công ty CHOAM.”"
+    },
+    {
+      "id": "c056_p0090",
+      "en": "“It’s the same as the flag at the other ships,” the Fedaykin guard said.",
+      "vi": "“Nó giống hệt lá cờ trên những con tàu khác,” người lính gác Fedaykin nói."
+    },
+    {
+      "id": "c056_p0091",
+      "en": "“I don’t understand,” Stilgar said.",
+      "vi": "“Tôi không hiểu,” Stilgar nói."
+    },
+    {
+      "id": "c056_p0092",
+      "en": "“A subtle piece of business indeed,” Gurney said. “Had he sent up the Atreides banner, he’d have had to live by what that meant. Too many observers about. He could’ve signaled with the Harkonnen flag on his staff—a flat declaration that’d have been. But, no—he sends up the CHOAM rag. He’s telling the people up there….” Gurney pointed toward space. “…where the profit is. He’s saying he doesn’t care if it’s an Atreides here or not.”",
+      "vi": "“Quả là một nước cờ tinh vi,” Gurney nói. “Nếu hắn kéo cờ Atreides lên, hắn sẽ phải hành động theo đúng ý nghĩa của lá cờ đó. Có quá nhiều kẻ đang quan sát. Hắn có thể đã ra tín hiệu bằng cờ Harkonnen—một lời tuyên bố thẳng thừng. Nhưng không—hắn lại kéo lá cờ CHOAM lên. Hắn đang nói với những kẻ ở ngoài kia…” Gurney chỉ tay về phía không gian. “…nơi nào có lợi nhuận. Hắn đang nói rằng hắn chẳng quan tâm liệu có một người Atreides ở đây hay không.”"
+    },
+    {
+      "id": "c056_p0093",
+      "en": "“How long till the storm strikes the Shield Wall?” Paul asked.",
+      "vi": "“Còn bao lâu nữa thì bão sẽ ập vào Bức tường Khiên?” Paul hỏi."
+    },
+    {
+      "id": "c056_p0094",
+      "en": "Stilgar turned away, consulted one of the Fedaykin in the bowl. Presently, he returned, said: “Very soon, Muad’Dib. Sooner than we expected. It’s a great-great grandmother of a storm…perhaps even more than you wished.”",
+      "vi": "Stilgar quay đi, hỏi ý kiến một người trong nhóm Fedaykin dưới lòng chảo. Một lát sau, ông quay lại và nói: “Rất sớm thôi, Muad’Dib. Sớm hơn chúng ta dự kiến. Đó là một cơn bão khủng khiếp… có lẽ còn dữ dội hơn cả những gì ngài mong đợi.”"
+    },
+    {
+      "id": "c056_p0095",
+      "en": "“It’s my storm,” Paul said, and saw the silent awe on the faces of the Fedaykin who heard him. “Though it shook the entire world it could not be more than I wished. Will it strike the Shield Wall full on?”",
+      "vi": "“Đó là cơn bão của ta,” Paul nói, và nhìn thấy vẻ kinh ngạc lặng lẽ trên gương mặt những người Fedaykin đang lắng nghe anh. “Dù nó có làm rung chuyển cả thế giới này thì cũng không thể vượt quá những gì ta mong muốn. Liệu nó có ập thẳng vào Bức tường Khiên không?”"
+    },
+    {
+      "id": "c056_p0096",
+      "en": "“Close enough to make no difference,” Stilgar said.",
+      "vi": "“Đủ gần để không còn khác biệt gì nữa,” Stilgar nói."
+    },
+    {
+      "id": "c056_p0097",
+      "en": "A courier crossed from the hole that led down into the basin, said: “The Sardaukar and Harkonnen patrols are pulling back, Muad’Dib.”",
+      "vi": "Một người đưa tin băng qua lối đi dẫn xuống lòng chảo, nói: “Các đội tuần tra của Sardaukar và Harkonnen đang rút lui, Muad’Dib.”"
+    },
+    {
+      "id": "c056_p0098",
+      "en": "“They expect the storm to spill too much sand into the basin for good visibility,” Stilgar said. “They think we’ll be in the same fix.”",
+      "vi": "“Chúng cho rằng cơn bão sẽ cuốn quá nhiều cát vào lòng chảo khiến tầm nhìn bị hạn chế,” Stilgar nói. “Chúng nghĩ chúng ta cũng sẽ gặp rắc rối tương tự.”"
+    },
+    {
+      "id": "c056_p0099",
+      "en": "“Tell our gunners to set their sights well before visibility drops,” Paul said. “They must knock the nose off every one of those ships as soon as the storm has destroyed the shields.” He stepped to the wall of the bowl, pulled back a fold of the camouflage cover and looked up at the sky. The horsetail twistings of blow sand could be seen against the dark of the sky. Paul restored the cover, said: “Start sending our men down, Stil.”",
+      "vi": "“Hãy bảo các xạ thủ của chúng ta chỉnh tầm ngắm thật chuẩn trước khi tầm nhìn giảm xuống,” Paul nói. “Họ phải bắn hạ phần mũi của tất cả những con tàu đó ngay khi cơn bão phá hủy các lá chắn.” Anh bước tới vách lòng chảo, kéo một góc tấm lưới ngụy trang ra và nhìn lên bầu trời. Những dải cát cuốn như đuôi ngựa đang hiện rõ trên nền trời tối sẫm. Paul đậy tấm lưới lại, nói: “Bắt đầu đưa quân của chúng ta xuống đi, Stil.”"
+    },
+    {
+      "id": "c056_p0100",
+      "en": "“Will you not go with us?” Stilgar asked.",
+      "vi": "“Ngài sẽ không đi cùng chúng tôi sao?” Stilgar hỏi."
+    },
+    {
+      "id": "c056_p0101",
+      "en": "“I’ll wait here a bit with the Fedaykin,” Paul said.",
+      "vi": "“Ta sẽ đợi ở đây một lát cùng đội Fedaykin,” Paul nói."
+    },
+    {
+      "id": "c056_p0102",
+      "en": "Stilgar gave a knowing shrug toward Gurney, moved to the hole in the rock wall, was lost in its shadows.",
+      "vi": "Stilgar nhún vai ra hiệu với Gurney, bước về phía khe hở trên vách đá rồi mất hút vào bóng tối."
+    },
+    {
+      "id": "c056_p0103",
+      "en": "“The trigger that blasts the Shield Wall aside, that I leave in your hands, Gurney,” Paul said. “You will do it?”",
+      "vi": "“Cái chốt kích nổ để thổi bay Bức tường Khiên, ta giao lại cho ông, Gurney,” Paul nói. “Ông sẽ làm chứ?”"
+    },
+    {
+      "id": "c056_p0104",
+      "en": "“I’ll do it.”",
+      "vi": "“Tôi sẽ làm.”"
+    },
+    {
+      "id": "c056_p0105",
+      "en": "Paul gestured to a Fedaykin lieutenant, said: “Otheym, start moving the check patrols out of the blast area. They must be out of there before the storm strikes.”",
+      "vi": "Paul ra hiệu cho một trung úy Fedaykin, nói: “Otheym, bắt đầu di chuyển các đội tuần tra kiểm soát ra khỏi khu vực nổ. Họ phải rời khỏi đó trước khi cơn bão ập đến.”"
+    },
+    {
+      "id": "c056_p0106",
+      "en": "The man bowed, followed Stilgar.",
+      "vi": "Người đàn ông cúi chào rồi đi theo Stilgar."
+    },
+    {
+      "id": "c056_p0107",
+      "en": "Gurney leaned in to the rock slit, spoke to the man at the telescope: “Keep your attention on the south wall. It’ll be completely undefended until we blow it.”",
+      "vi": "Gurney nghiêng người vào khe đá, nói với người đang quan sát qua kính viễn vọng: “Hãy tập trung sự chú ý vào bức tường phía nam. Nó sẽ hoàn toàn không được phòng thủ cho đến khi chúng ta cho nổ tung nó.”"
+    },
+    {
+      "id": "c056_p0108",
+      "en": "“Dispatch a cielago with a time signal,” Paul ordered.",
+      "vi": "“Gửi một con cielago mang tín hiệu thời gian đi,” Paul ra lệnh."
+    },
+    {
+      "id": "c056_p0109",
+      "en": "“Some ground cars are moving toward the south wall,” the man at the telescope said. “Some are using projectile weapons, testing. Our people are using body shields as you commanded. The ground cars have stopped.”",
+      "vi": "“Một vài xe mặt đất đang di chuyển về phía bức tường phía nam,” người quan sát nói. “Một số đang sử dụng vũ khí đạn đạo để thăm dò. Người của chúng ta đang sử dụng khiên cá nhân như ngài đã ra lệnh. Các xe mặt đất đã dừng lại.”"
+    },
+    {
+      "id": "c056_p0110",
+      "en": "In the abrupt silence, Paul heard the wind devils playing overhead—the front of the storm. Sand began to drift down into their bowl through gaps in the cover. A burst of wind caught the cover, whipped it away.",
+      "vi": "Trong sự im lặng đột ngột, Paul nghe thấy tiếng gió rít gào phía trên—tiền thân của cơn bão. Cát bắt đầu đổ xuống lòng chảo qua những khe hở trên tấm lưới che. Một cơn gió mạnh ập đến, cuốn phăng tấm lưới đi."
+    },
+    {
+      "id": "c056_p0111",
+      "en": "Paul motioned his Fedaykin to take shelter, crossed to the men at the communications equipment near the tunnel mouth. Gurney stayed beside him. Paul crouched over the signalmen.",
+      "vi": "Paul ra hiệu cho đội Fedaykin tìm chỗ trú ẩn, rồi bước tới chỗ những người đang vận hành thiết bị liên lạc gần cửa hầm. Gurney vẫn ở bên cạnh anh. Paul cúi người xuống phía các nhân viên tín hiệu."
+    },
+    {
+      "id": "c056_p0112",
+      "en": "One said: “A great-great-*great* grandmother of a storm, Muad’Dib.”",
+      "vi": "Một người nói: “Một cơn bão của những cơn bão, thưa Muad’Dib.”"
+    },
+    {
+      "id": "c056_p0113",
+      "en": "Paul glanced up at the darkening sky, said: “Gurney, have the south wall observers pulled out.” He had to repeat his order, shouting above the growing noise of the storm.",
+      "vi": "Paul liếc nhìn bầu trời đang tối sầm lại, nói: “Gurney, hãy rút những người quan sát ở bức tường phía nam ra.” Anh phải lặp lại mệnh lệnh, hét lên át cả tiếng ồn ào ngày càng lớn của cơn bão."
+    },
+    {
+      "id": "c056_p0114",
+      "en": "Gurney turned to obey.",
+      "vi": "Gurney quay đi để thực hiện mệnh lệnh."
+    },
+    {
+      "id": "c056_p0115",
+      "en": "Paul fastened his face filter, tightened the stillsuit hood.",
+      "vi": "Paul thắt chặt bộ lọc mặt nạ, siết chặt mũ trùm của bộ đồ lọc nước."
+    },
+    {
+      "id": "c056_p0116",
+      "en": "Gurney returned.",
+      "vi": "Gurney quay trở lại."
+    },
+    {
+      "id": "c056_p0117",
+      "en": "Paul touched his shoulder, pointed to the blast trigger set into the tunnel mouth beyond the signalmen. Gurney went into the tunnel, stopped there, one hand at the trigger, his gaze on Paul.",
+      "vi": "Paul chạm vào vai ông, chỉ vào chốt kích nổ được đặt trong cửa hầm phía sau các nhân viên tín hiệu. Gurney đi vào trong hầm, dừng lại ở đó, một tay đặt lên chốt, ánh mắt nhìn chằm chằm vào Paul."
+    },
+    {
+      "id": "c056_p0118",
+      "en": "“We are getting no messages,” the signalman beside Paul said. “Much static.”",
+      "vi": "“Chúng tôi không nhận được thông điệp nào cả,” nhân viên tín hiệu bên cạnh Paul nói. “Nhiễu quá nhiều.”"
+    },
+    {
+      "id": "c056_p0119",
+      "en": "Paul nodded, kept his eye on the time-standard dial in front of the signalman. Presently, Paul looked at Gurney, raised a hand, returned his attention to the dial. The time counter crawled around its final circuit.",
+      "vi": "Paul gật đầu, mắt vẫn dán vào mặt đồng hồ tiêu chuẩn thời gian trước mặt nhân viên tín hiệu. Một lát sau, Paul nhìn Gurney, giơ tay lên, rồi lại quay lại nhìn mặt đồng hồ. Kim đếm thời gian đang bò nốt vòng quay cuối cùng."
+    },
+    {
+      "id": "c056_p0120",
+      "en": "“Now!” Paul shouted, and dropped his hand.",
+      "vi": "“Ngay bây giờ!” Paul hét lên và hạ tay xuống."
+    },
+    {
+      "id": "c056_p0121",
+      "en": "Gurney depressed the blast trigger.",
+      "vi": "Gurney nhấn cò kích nổ."
+    },
+    {
+      "id": "c056_p0122",
+      "en": "It seemed that a full second passed before they felt the ground beneath them ripple and shake. A rumbling sound was added to the storm’s roar.",
+      "vi": "Dường như phải mất trọn một giây trước khi họ cảm nhận được mặt đất dưới chân mình rung chuyển và gợn sóng. Một âm thanh ầm ầm hòa vào tiếng gầm thét của cơn bão."
+    },
+    {
+      "id": "c056_p0123",
+      "en": "The Fedaykin watcher from the telescope appeared beside Paul, the telescope clutched under one arm. “The Shield Wall is breached, Muad’Dib!” he shouted. “The storm is on them and our gunners already are firing.”",
+      "vi": "Người lính Fedaykin đang quan sát qua kính viễn vọng xuất hiện bên cạnh Paul, chiếc kính kẹp dưới cánh tay. “Bức Tường Khiên đã bị phá vỡ, thưa Muad’Dib!” anh ta hét lên. “Cơn bão đang ập vào họ và các pháo thủ của chúng ta đã bắt đầu khai hỏa.”"
+    },
+    {
+      "id": "c056_p0124",
+      "en": "Paul thought of the storm sweeping across the basin, the static charge within the wall of sand that destroyed every shield barrier in the enemy camp.",
+      "vi": "Paul nghĩ đến cơn bão đang quét qua lòng chảo, điện tích tĩnh bên trong bức tường cát đã phá hủy mọi rào chắn khiên năng lượng trong trại địch."
+    },
+    {
+      "id": "c056_p0125",
+      "en": "“The storm!” someone shouted. “We must get under cover, Muad’Dib!”",
+      "vi": "“Cơn bão!” ai đó hét lên. “Chúng ta phải tìm chỗ trú ẩn, thưa Muad’Dib!”"
+    },
+    {
+      "id": "c056_p0126",
+      "en": "Paul came to his senses, feeling the sand needles sting his exposed cheeks. *We are committed,* he thought. He put an arm around the signalman’s shoulder, said: “Leave the equipment! There’s more in the tunnel.” He felt himself being pulled away, Fedaykin pressed around him to protect him. They squeezed into the tunnel mouth, feeling its comparative silence, turned a corner into a small chamber with glowglobes overhead and another tunnel opening beyond.",
+      "vi": "Paul sực tỉnh, cảm thấy những hạt cát như kim châm vào đôi má trần. *Chúng ta đã dấn thân rồi,* ông nghĩ. Ông vòng tay qua vai người nhân viên tín hiệu và nói: “Để lại thiết bị đó! Trong đường hầm còn nhiều thứ khác.” Ông cảm thấy mình bị kéo đi, những chiến binh Fedaykin vây quanh để bảo vệ ông. Họ chen vào cửa hầm, cảm nhận sự tĩnh lặng tương đối bên trong, rồi rẽ vào một căn phòng nhỏ với những cầu sáng treo trên trần và một lối đi khác mở ra phía sau."
+    },
+    {
+      "id": "c056_p0127",
+      "en": "Another signalman sat there at his equipment.",
+      "vi": "Một nhân viên tín hiệu khác đang ngồi đó bên thiết bị của mình."
+    },
+    {
+      "id": "c056_p0128",
+      "en": "“Much static,” the man said.",
+      "vi": "“Nhiễu quá nhiều,” người đàn ông nói."
+    },
+    {
+      "id": "c056_p0129",
+      "en": "A swirl of sand filled the air around them.",
+      "vi": "Một luồng cát xoáy tràn ngập không khí xung quanh họ."
+    },
+    {
+      "id": "c056_p0130",
+      "en": "“Seal off this tunnel!” Paul shouted. A sudden pressure of stillness showed that his command had been obeyed. “Is the way down to the basin still open?” Paul asked.",
+      "vi": "“Phong tỏa đường hầm này lại!” Paul quát lên. Áp lực tĩnh lặng đột ngột cho thấy mệnh lệnh của ông đã được thi hành. “Lối xuống lòng chảo vẫn còn mở chứ?” Paul hỏi."
+    },
+    {
+      "id": "c056_p0131",
+      "en": "A Fedaykin went to look, returned, said: “The explosion caused a little rock to fall, but the engineers say it is still open. They’re cleaning up with lasbeams.”",
+      "vi": "Một chiến binh Fedaykin đi kiểm tra rồi quay lại, nói: “Vụ nổ khiến một ít đá rơi xuống, nhưng các kỹ sư nói rằng lối đi vẫn còn mở. Họ đang dọn dẹp bằng súng laser.”"
+    },
+    {
+      "id": "c056_p0132",
+      "en": "“Tell them to use their hands!” Paul barked. “There are shields active down there!”",
+      "vi": "“Bảo họ dùng tay không!” Paul gắt. “Dưới đó vẫn còn những khiên năng lượng đang hoạt động!”"
+    },
+    {
+      "id": "c056_p0133",
+      "en": "“They are being careful, Muad’Dib,” the man said, but he turned to obey.",
+      "vi": "“Họ đang rất cẩn thận, thưa Muad’Dib,” người lính nói, nhưng anh ta vẫn quay đi để thực hiện mệnh lệnh."
+    },
+    {
+      "id": "c056_p0134",
+      "en": "The signalmen from outside pressed past them carrying their equipment.",
+      "vi": "Những nhân viên tín hiệu từ bên ngoài chen qua họ, mang theo thiết bị của mình."
+    },
+    {
+      "id": "c056_p0135",
+      "en": "“I told those men to leave their equipment!” Paul said.",
+      "vi": "“Ta đã bảo những người đó để lại thiết bị rồi mà!” Paul nói."
+    },
+    {
+      "id": "c056_p0136",
+      "en": "“Fremen do not like to abandon equipment, Muad’Dib,” one of his Fedaykin chided.",
+      "vi": "“Người Fremen không thích bỏ lại thiết bị, thưa Muad’Dib,” một trong những chiến binh Fedaykin của ông nhẹ nhàng nhắc nhở."
+    },
+    {
+      "id": "c056_p0137",
+      "en": "“Men are more important than equipment now,” Paul said. “We’ll have more equipment than we can use soon or have no need for any equipment.”",
+      "vi": "“Con người quan trọng hơn thiết bị lúc này,” Paul nói. “Chẳng bao lâu nữa chúng ta sẽ có nhiều thiết bị hơn mức cần dùng, hoặc chẳng còn cần đến bất cứ thiết bị nào nữa.”"
+    },
+    {
+      "id": "c056_p0138",
+      "en": "Gurney Halleck came up beside him, said: “I heard them say the way down is open. We’re very close to the surface here, m’Lord, should the Harkonnens try to retaliate in kind.”",
+      "vi": "Gurney Halleck tiến lại gần ông và nói: “Tôi nghe họ nói lối xuống vẫn còn mở. Chúng ta đang ở rất gần bề mặt, thưa Ngài, phòng trường hợp quân Harkonnen cố gắng trả đũa theo cách tương tự.”"
+    },
+    {
+      "id": "c056_p0139",
+      "en": "“They’re in no position to retaliate,” Paul said. “They’re just now finding out that they have no shields and are unable to get off Arrakis.”",
+      "vi": "“Chúng không ở vị thế có thể trả đũa đâu,” Paul nói. “Giờ này chúng mới chỉ vừa nhận ra rằng mình không còn khiên năng lượng và không thể rời khỏi Arrakis.”"
+    },
+    {
+      "id": "c056_p0140",
+      "en": "“The new command post is all prepared, though, m’Lord,” Gurney said.",
+      "vi": "“Dù sao thì trạm chỉ huy mới cũng đã được chuẩn bị xong xuôi, thưa Ngài,” Gurney nói."
+    },
+    {
+      "id": "c056_p0141",
+      "en": "“They’ve no need of me in the command post yet,” Paul said. “The plan would go ahead without me. We must wait for the—”",
+      "vi": "“Họ chưa cần đến ta ở trạm chỉ huy đâu,” Paul nói. “Kế hoạch vẫn sẽ tiến hành mà không cần ta. Chúng ta phải chờ đợi—”"
+    },
+    {
+      "id": "c056_p0142",
+      "en": "“I’m getting a message, Muad’Dib,” said the signalman at the communications equipment. The man shook his head, pressed a receiver phone against his ear. “Much static!” He began scribbling on a pad in front of him, shaking his head waiting, writing…waiting.",
+      "vi": "“Tôi đang nhận được một thông điệp, thưa Muad’Dib,” người phụ trách tín hiệu tại thiết bị liên lạc lên tiếng. Anh ta lắc đầu, áp chiếc ống nghe vào tai. “Nhiễu quá!” Anh ta bắt đầu nguệch ngoạc viết lên một tập giấy trước mặt, vừa lắc đầu chờ đợi, vừa viết… rồi lại chờ đợi."
+    },
+    {
+      "id": "c056_p0143",
+      "en": "Paul crossed to the signalman’s side. The Fedaykin stepped back, giving him room. He looked down at what the man had written, read:",
+      "vi": "Paul bước tới bên cạnh người phụ trách tín hiệu. Các chiến binh Fedaykin lùi lại, nhường chỗ cho ông. Ông nhìn xuống những dòng chữ người đó đã viết, đọc:"
+    },
+    {
+      "id": "c056_p0144",
+      "en": "“Raid…on Sietch Tabr…captives…Alia (blank) families of (blank) dead are…they (blank) son of Muad’Dib….”",
+      "vi": "“Cuộc đột kích… vào Sietch Tabr… những người bị bắt… Alia (trống) những gia đình của (trống) đã chết là… họ (trống) con trai của Muad’Dib….”"
+    },
+    {
+      "id": "c056_p0145",
+      "en": "Again, the signalman shook his head.",
+      "vi": "Một lần nữa, người phụ trách tín hiệu lắc đầu."
+    },
+    {
+      "id": "c056_p0146",
+      "en": "Paul looked up to see Gurney staring at him.",
+      "vi": "Paul ngước lên và thấy Gurney đang nhìn chằm chằm vào mình."
+    },
+    {
+      "id": "c056_p0147",
+      "en": "“The message is garbled,” Gurney said. “The static. You don’t know that….”",
+      "vi": "“Thông điệp bị nhiễu rồi,” Gurney nói. “Do tĩnh điện. Ngài không thể biết chắc rằng…”"
+    },
+    {
+      "id": "c056_p0148",
+      "en": "“My son is dead,” Paul said, and knew as he spoke that it was true. “My son is dead…and Alia is a captive…hostage.” He felt emptied, a shell without emotions. Everything he touched brought death and grief. And it was like a disease that could spread across the universe.",
+      "vi": "“Con trai ta đã chết,” Paul nói, và ngay khi thốt ra, ông biết đó là sự thật. “Con trai ta đã chết… và Alia đã bị bắt làm con tin.” Ông cảm thấy trống rỗng, như một cái vỏ không còn cảm xúc. Mọi thứ ông chạm vào đều mang đến cái chết và đau thương. Và nó giống như một căn bệnh có thể lan tràn khắp vũ trụ."
+    },
+    {
+      "id": "c056_p0149",
+      "en": "He could feel the old-man wisdom, the accumulation out of the experiences from countless possible lives. Something seemed to chuckle and rub its hands within him.",
+      "vi": "Ông có thể cảm nhận được sự khôn ngoan của bậc lão niên, sự tích lũy từ những trải nghiệm của vô số cuộc đời khả dĩ. Một thứ gì đó dường như đang cười khúc khích và xoa tay bên trong ông."
+    },
+    {
+      "id": "c056_p0150",
+      "en": "And Paul thought: *How little the universe knows about the nature of real cruelty!*",
+      "vi": "Và Paul nghĩ: *Vũ trụ này mới hiểu biết ít ỏi làm sao về bản chất của sự tàn độc thực sự!*"
+    }
+  ]
+}

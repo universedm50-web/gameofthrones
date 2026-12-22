@@ -1,0 +1,604 @@
+{
+  "chapter_id": "chapter_037",
+  "source_file": "xhtml/chapter028.xhtml",
+  "title_en": "Chapter 28",
+  "title_vi": "Chương 28",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c037_p0001",
+      "en": "We came from Caladan—a paradise world for our form of life. There existed no need on Caladan to build a physical paradise or a paradise of the mind—we could see the actuality all around us. And the price we paid was the price men have always paid for achieving a paradise in this life—we went soft, we lost our edge.",
+      "vi": "Chúng ta đến từ Caladan—một thế giới thiên đường cho hình thái sự sống của chúng ta. Trên Caladan, chẳng có nhu cầu nào phải xây dựng một thiên đường vật chất hay một thiên đường trong tâm tưởng—chúng ta có thể nhìn thấy thực tại ấy hiện hữu khắp mọi nơi. Và cái giá chúng ta phải trả chính là cái giá mà con người vẫn luôn trả để đạt được một cõi thiên đường trong cõi đời này—chúng ta trở nên mềm yếu, chúng ta mất đi sự sắc bén vốn có."
+    },
+    {
+      "id": "c037_p0002",
+      "en": "—FROM “MUAD’DIB: CONVERSATIONS”\nBY THE PRINCESS IRULAN",
+      "vi": "—TRÍCH “MUAD’DIB: NHỮNG CUỘC ĐỐI THOẠI”\nBỞI CÔNG CHÚA IRULAN"
+    },
+    {
+      "id": "c037_p0003",
+      "en": "“So you’re the great Gurney Halleck,” the man said.",
+      "vi": "“Thế ra anh là Gurney Halleck vĩ đại,” người đàn ông nọ lên tiếng."
+    },
+    {
+      "id": "c037_p0004",
+      "en": "Halleck stood staring across the round cavern office at the smuggler seated behind a metal desk. The man wore Fremen robes and had the half-tint blue eyes that told of off-planet foods in his diet. The office duplicated a space frigate’s master control center—communications and viewscreens along a thirty-degree arc of wall, remote arming and firing banks adjoining, and the desk formed as a wall projection—part of the remaining curve.",
+      "vi": "Halleck đứng trân trân nhìn qua căn phòng hang động hình tròn về phía tên buôn lậu đang ngồi sau chiếc bàn kim loại. Hắn mặc y phục của người Fremen và mang đôi mắt xanh pha sắc chàm, dấu hiệu cho thấy chế độ ăn uống của hắn có chứa các thực phẩm từ ngoài hành tinh. Căn phòng mô phỏng trung tâm điều khiển chính của một chiếc tàu khu trục không gian—các thiết bị liên lạc và màn hình quan sát chạy dọc theo một cung tường ba mươi độ, các dãy bảng điều khiển vũ khí và khai hỏa từ xa nằm liền kề, còn chiếc bàn được thiết kế nhô ra từ vách tường—như một phần của đoạn đường cong còn lại."
+    },
+    {
+      "id": "c037_p0005",
+      "en": "“I am Staban Tuek, son of Esmar Tuek,” the smuggler said.",
+      "vi": "“Ta là Staban Tuek, con trai của Esmar Tuek,” tên buôn lậu nói."
+    },
+    {
+      "id": "c037_p0006",
+      "en": "“Then you’re the one I owe thanks for the help we’ve received,” Halleck said.",
+      "vi": "“Vậy ra ông là người mà ta phải mang ơn vì sự giúp đỡ mà chúng ta đã nhận được,” Halleck nói."
+    },
+    {
+      "id": "c037_p0007",
+      "en": "“Ah-h-h, gratitude,” the smuggler said. “Sit down.”",
+      "vi": "“À-h-h, lòng biết ơn,” tên buôn lậu thốt lên. “Ngồi xuống đi.”"
+    },
+    {
+      "id": "c037_p0008",
+      "en": "A ship-type bucket seat emerged from the wall beside the screens and Halleck sank onto it with a sigh, feeling his weariness. He could see his own reflection now in a dark surface beside the smuggler and scowled at the lines of fatigue in his lumpy face. The inkvine scar along his jaw writhed with the scowl.",
+      "vi": "Một chiếc ghế đệm kiểu tàu không gian nhô ra từ bức tường bên cạnh các màn hình và Halleck thả mình xuống đó với một tiếng thở dài, cảm nhận rõ sự mệt mỏi đang bao trùm. Giờ đây, anh có thể nhìn thấy bóng phản chiếu của mình trên một bề mặt tối bên cạnh tên buôn lậu và cau mày trước những nếp nhăn mệt mỏi trên khuôn mặt gồ ghề. Vết sẹo dây leo mực dọc theo quai hàm của anh co giật theo cái cau mày ấy."
+    },
+    {
+      "id": "c037_p0009",
+      "en": "Halleck turned from his reflection, stared at Tuek. He saw the family resemblance in the smuggler now—the father’s heavy, overhanging eyebrows and rock planes of cheeks and nose.",
+      "vi": "Halleck rời mắt khỏi hình phản chiếu của mình, đăm đăm nhìn Tuek. Giờ đây anh đã nhận ra những nét tương đồng gia tộc ở tên buôn lậu này—đôi lông mày rậm, trĩu nặng của người cha cùng những đường nét góc cạnh như đá ở gò má và sống mũi."
+    },
+    {
+      "id": "c037_p0010",
+      "en": "“Your men tell me your father is dead, killed by the Harkonnens,” Halleck said.",
+      "vi": "“Người của ông nói rằng cha ông đã chết, bị bọn Harkonnen sát hại,” Halleck nói."
+    },
+    {
+      "id": "c037_p0011",
+      "en": "“By the Harkonnens or by a traitor among your people,” Tuek said.",
+      "vi": "“Bị bọn Harkonnen hoặc bởi kẻ phản bội trong chính hàng ngũ của các người,” Tuek đáp."
+    },
+    {
+      "id": "c037_p0012",
+      "en": "Anger overcame part of Halleck’s fatigue. He straightened, said: “Can you name the traitor?”",
+      "vi": "Sự giận dữ lấn át một phần sự mệt mỏi của Halleck. Anh thẳng người dậy, nói: “Ông có thể nêu tên kẻ phản bội đó không?”"
+    },
+    {
+      "id": "c037_p0013",
+      "en": "“We are not sure.”",
+      "vi": "“Chúng tôi không chắc chắn.”"
+    },
+    {
+      "id": "c037_p0014",
+      "en": "“Thufir Hawat suspected the Lady Jessica.”",
+      "vi": "“Thufir Hawat từng nghi ngờ Phu nhân Jessica.”"
+    },
+    {
+      "id": "c037_p0015",
+      "en": "“Ah-h-h, the Bene Gesserit witch…perhaps. But Hawat is now a Harkonnen captive.”",
+      "vi": "“À-h-h, mụ phù thủy Bene Gesserit đó… có lẽ vậy. Nhưng Hawat giờ đây đã là tù binh của nhà Harkonnen.”"
+    },
+    {
+      "id": "c037_p0016",
+      "en": "“I heard.” Halleck took a deep breath. “It appears we’ve a deal more killing ahead of us.”",
+      "vi": "“Ta có nghe.” Halleck hít một hơi thật sâu. “Xem ra chúng ta vẫn còn rất nhiều món nợ máu phải trả phía trước.”"
+    },
+    {
+      "id": "c037_p0017",
+      "en": "“We will do nothing to attract attention to us,” Tuek said.",
+      "vi": "“Chúng ta sẽ không làm bất cứ điều gì thu hút sự chú ý về phía mình,” Tuek nói."
+    },
+    {
+      "id": "c037_p0018",
+      "en": "Halleck stiffened. “But—”",
+      "vi": "Halleck cứng người lại. “Nhưng—”"
+    },
+    {
+      "id": "c037_p0019",
+      "en": "“You and those of your men we’ve saved are welcome to sanctuary among us,” Tuek said. “You speak of gratitude. Very well; work off your debt to us. We can always use good men. We’ll destroy you out of hand, though, if you make the slightest open move against the Harkonnens.”",
+      "vi": "“Ngươi và những người của ngươi mà chúng ta cứu được hoàn toàn được chào đón tìm nơi trú ẩn giữa chúng ta,” Tuek nói. “Ngươi nhắc đến lòng biết ơn. Rất tốt; hãy làm việc để trả món nợ cho chúng ta đi. Chúng ta lúc nào cũng cần những người giỏi giang. Tuy nhiên, chúng ta sẽ tiêu diệt ngươi ngay lập tức nếu ngươi có bất kỳ hành động công khai dù là nhỏ nhất chống lại nhà Harkonnen.”"
+    },
+    {
+      "id": "c037_p0020",
+      "en": "“But they killed your father, man!”",
+      "vi": "“Nhưng chúng đã giết cha ông cơ mà, đồ khốn!”"
+    },
+    {
+      "id": "c037_p0021",
+      "en": "“Perhaps. And if so, I’ll give you my father’s answer to those who act without thinking: ‘A stone is heavy and the sand is weighty; but a fool’s wrath is heavier than them both.’”",
+      "vi": "“Có lẽ vậy. Và nếu đúng thế, ta sẽ cho ngươi nghe câu trả lời của cha ta dành cho những kẻ hành động mà không suy nghĩ: ‘Đá thì nặng và cát thì trĩu; nhưng cơn thịnh nộ của kẻ ngu xuẩn còn nặng hơn cả hai thứ đó.’”"
+    },
+    {
+      "id": "c037_p0022",
+      "en": "“You mean to do nothing about it, then?” Halleck sneered.",
+      "vi": "“Vậy là ông định không làm gì cả sao?” Halleck khinh bỉ hỏi."
+    },
+    {
+      "id": "c037_p0023",
+      "en": "“You did not hear me say that. I merely say I will protect our contract with the Guild. The Guild requires that we play a circumspect game. There are other ways of destroying a foe.”",
+      "vi": "“Ngươi không hề nghe ta nói thế. Ta chỉ nói rằng ta sẽ bảo vệ hợp đồng của chúng ta với Hiệp hội. Hiệp hội yêu cầu chúng ta phải chơi một ván cờ thận trọng. Có nhiều cách khác để tiêu diệt kẻ thù.”"
+    },
+    {
+      "id": "c037_p0024",
+      "en": "“Ah-h-h-h-h.”",
+      "vi": "“À-h-h-h-h.”"
+    },
+    {
+      "id": "c037_p0025",
+      "en": "“Ah, indeed. If you’ve a mind to seek out the witch, have at it. But I warn you that you’re probably too late…and we doubt she’s the one you want, anyway.”",
+      "vi": "“Phải, quả thực là vậy. Nếu ngươi có ý định tìm kiếm mụ phù thủy đó, cứ tự nhiên. Nhưng ta cảnh báo ngươi rằng có lẽ đã quá muộn rồi… và dù sao thì chúng ta cũng nghi ngờ mụ ta không phải là người mà ngươi đang tìm kiếm.”"
+    },
+    {
+      "id": "c037_p0026",
+      "en": "“Hawat made few mistakes.”",
+      "vi": "“Hawat hiếm khi mắc sai lầm.”"
+    },
+    {
+      "id": "c037_p0027",
+      "en": "“He allowed himself to fall into Harkonnen hands.”",
+      "vi": "“Ông ta đã để bản thân rơi vào tay nhà Harkonnen.”"
+    },
+    {
+      "id": "c037_p0028",
+      "en": "“You think *he’s* the traitor?”",
+      "vi": "“Ngươi nghĩ *ông ấy* là kẻ phản bội sao?”"
+    },
+    {
+      "id": "c037_p0029",
+      "en": "Tuek shrugged. “This is academic. We think the witch is dead. At least the Harkonnens believe it.”",
+      "vi": "Tuek nhún vai. “Chuyện đó giờ chỉ còn là lý thuyết suông. Chúng ta nghĩ mụ phù thủy đó đã chết rồi. Ít nhất thì nhà Harkonnen cũng tin như vậy.”"
+    },
+    {
+      "id": "c037_p0030",
+      "en": "“You seem to know a great deal about the Harkonnens.”",
+      "vi": "“Có vẻ như ngươi biết rất nhiều về nhà Harkonnen.”"
+    },
+    {
+      "id": "c037_p0031",
+      "en": "“Hints and suggestions…rumors and hunches.”",
+      "vi": "“Chỉ là những gợi ý và ám chỉ… những lời đồn đại và linh cảm.”"
+    },
+    {
+      "id": "c037_p0032",
+      "en": "“We are seventy-four men,” Halleck said. “If you seriously wish us to enlist with you, you must believe our Duke is dead.”",
+      "vi": "“Chúng tôi có bảy mươi bốn người,” Halleck nói. “Nếu ngươi thực sự muốn chúng tôi gia nhập hàng ngũ của ngươi, ngươi phải tin rằng Công tước của chúng tôi đã chết.”"
+    },
+    {
+      "id": "c037_p0033",
+      "en": "“His body has been seen.”",
+      "vi": "“Thi thể của ngài ấy đã được nhìn thấy.”"
+    },
+    {
+      "id": "c037_p0034",
+      "en": "“And the boy, too—young Master Paul?” Halleck tried to swallow, found a lump in his throat.",
+      "vi": "“Còn cậu chủ nhỏ, cậu Paul thì sao?” Halleck cố nuốt khan, cảm thấy một khối nghẹn đắng trong cổ họng."
+    },
+    {
+      "id": "c037_p0035",
+      "en": "“According to the last word we had, he was lost with his mother in a desert storm. Likely not even their bones will ever be found.”",
+      "vi": "“Theo tin tức cuối cùng chúng ta nhận được, cậu ấy đã mất tích cùng mẹ trong một trận bão cát. Nhiều khả năng ngay cả xương cốt của họ cũng sẽ chẳng bao giờ được tìm thấy.”"
+    },
+    {
+      "id": "c037_p0036",
+      "en": "“So the witch is dead then…all dead.”",
+      "vi": "“Vậy là mụ phù thủy đó đã chết… tất cả đều đã chết.”"
+    },
+    {
+      "id": "c037_p0037",
+      "en": "Tuek nodded. “And Beast Rabban, so they say, will sit once more in the seat of power here on Dune.”",
+      "vi": "Tuek gật đầu. “Và Beast Rabban, người ta nói thế, sẽ lại ngồi vào chiếc ghế quyền lực ở đây trên Dune.”"
+    },
+    {
+      "id": "c037_p0038",
+      "en": "“The Count Rabban of Lankiveil?”",
+      "vi": "“Bá tước Rabban xứ Lankiveil sao?”"
+    },
+    {
+      "id": "c037_p0039",
+      "en": "“Yes.”",
+      "vi": "“Phải.”"
+    },
+    {
+      "id": "c037_p0040",
+      "en": "It took Halleck a moment to put down the upsurge of rage that threatened to overcome him. He spoke with panting breath: “I’ve a score of my own against Rabban. I owe him for the lives of my family….” He rubbed at the scar along his jaw. “…and for this….”",
+      "vi": "Halleck mất một lúc mới trấn áp được cơn thịnh nộ đang trào dâng đe dọa nuốt chửng lấy ông. Ông nói với hơi thở dồn dập: “Ta có món nợ riêng với Rabban. Ta nợ hắn mạng sống của gia đình mình….” Ông xoa vết sẹo dọc theo xương hàm. “…và vì điều này….”"
+    },
+    {
+      "id": "c037_p0041",
+      "en": "“One does not risk everything to settle a score prematurely,” Tuek said. He frowned, watching the play of muscles along Halleck’s jaw, the sudden withdrawal in the man’s shed-lidded eyes.",
+      "vi": "“Người ta không mạo hiểm tất cả chỉ để giải quyết một món nợ quá sớm,” Tuek nói. Hắn nhíu mày, quan sát những thớ cơ co bóp dọc theo xương hàm của Halleck, cùng sự thu mình đột ngột trong đôi mắt híp lại của người đàn ông kia."
+    },
+    {
+      "id": "c037_p0042",
+      "en": "“I know…I know.” Halleck took a deep breath.",
+      "vi": "“Ta biết… ta biết chứ.” Halleck hít một hơi thật sâu."
+    },
+    {
+      "id": "c037_p0043",
+      "en": "“You and your men can work out your passage off Arrakis by serving with us. There are many places to—”",
+      "vi": "“Ông và những người của mình có thể làm việc để trả phí rời khỏi Arrakis bằng cách phục vụ chúng tôi. Có rất nhiều nơi để—”"
+    },
+    {
+      "id": "c037_p0044",
+      "en": "“I release my men from any bond to me; they can choose for themselves. With Rabban here—I stay.”",
+      "vi": "“Ta giải phóng cho những người của ta khỏi bất kỳ ràng buộc nào với ta; họ có thể tự lựa chọn. Với việc Rabban đang ở đây—ta sẽ ở lại.”"
+    },
+    {
+      "id": "c037_p0045",
+      "en": "“In your mood, I’m not sure we want you to stay.”",
+      "vi": "“Với tâm trạng hiện tại của ông, ta không chắc mình muốn ông ở lại.”"
+    },
+    {
+      "id": "c037_p0046",
+      "en": "Halleck stared at the smuggler. “You doubt my word?”",
+      "vi": "Halleck nhìn chằm chằm vào gã buôn lậu. “Ngươi nghi ngờ lời nói của ta sao?”"
+    },
+    {
+      "id": "c037_p0047",
+      "en": "“No-o-o….”",
+      "vi": "“Không-ô-ô….”"
+    },
+    {
+      "id": "c037_p0048",
+      "en": "“You’ve saved me from the Harkonnens. I gave loyalty to the Duke Leto for no greater reason. I’ll stay on Arrakis—with you…or with the Fremen.”",
+      "vi": "“Ngươi đã cứu ta khỏi tay nhà Harkonnen. Ta đã từng trung thành với Công tước Leto cũng chỉ vì lý do tương tự. Ta sẽ ở lại Arrakis—cùng với ngươi… hoặc với người Fremen.”"
+    },
+    {
+      "id": "c037_p0049",
+      "en": "“Whether a thought is spoken or not it is a real thing and it has power,” Tuek said. “You might find the line between life and death among the Fremen to be too sharp and quick.”",
+      "vi": "“Dù một ý nghĩ có được thốt ra hay không thì nó vẫn là một thực thể và có sức mạnh riêng,” Tuek nói. “Ông có thể sẽ thấy ranh giới giữa sự sống và cái chết giữa người Fremen quá đỗi mong manh và chóng vánh.”"
+    },
+    {
+      "id": "c037_p0050",
+      "en": "Halleck closed his eyes briefly, feeling the weariness surge up in him. “Where is the Lord who led us through the land of deserts and of pits?” he murmured.",
+      "vi": "Halleck khép mắt lại trong chốc lát, cảm nhận sự mệt mỏi trào dâng trong lòng. “Vị Chúa tể đã dẫn dắt chúng ta qua vùng đất của sa mạc và những hố sâu ấy giờ đang ở đâu?” ông lẩm bẩm."
+    },
+    {
+      "id": "c037_p0051",
+      "en": "“Move slowly and the day of your revenge will come,” Tuek said. “Speed is a device of Shaitan. Cool your sorrow—we’ve the diversions for it; three things there are that ease the heart—water, green grass, and the beauty of woman.”",
+      "vi": "“Hãy hành động chậm rãi và ngày báo thù của ông sẽ đến,” Tuek nói. “Sự vội vàng là mưu kế của Shaitan. Hãy làm dịu nỗi đau của ông đi—chúng ta có những thú tiêu khiển cho việc đó; có ba thứ làm nhẹ lòng người—nước, cỏ xanh, và vẻ đẹp của phụ nữ.”"
+    },
+    {
+      "id": "c037_p0052",
+      "en": "Halleck opened his eyes. “I would prefer the blood of Rabban Harkonnen flowing about my feet.” He stared at Tuek. “You think that day will come?”",
+      "vi": "Halleck mở mắt. “Ta thà chọn nhìn máu của Rabban Harkonnen chảy dưới chân mình còn hơn.” Ông nhìn chằm chằm vào Tuek. “Ngươi nghĩ ngày đó sẽ đến sao?”"
+    },
+    {
+      "id": "c037_p0053",
+      "en": "“I have little to do with how you’ll meet tomorrow, Gurney Halleck. I can only help you meet today.”",
+      "vi": "“Ta chẳng can dự gì đến việc ông sẽ đối mặt với ngày mai ra sao đâu, Gurney Halleck. Ta chỉ có thể giúp ông đối mặt với ngày hôm nay mà thôi.”"
+    },
+    {
+      "id": "c037_p0054",
+      "en": "“Then I’ll accept that help and stay until the day you tell me to revenge your father and all the others who—”",
+      "vi": "“Vậy thì ta sẽ chấp nhận sự giúp đỡ đó và ở lại cho đến ngày ngươi bảo ta hãy báo thù cho cha ngươi và tất cả những người đã—”"
+    },
+    {
+      "id": "c037_p0055",
+      "en": "“Listen to me, *fighting man*,” Tuek said. He leaned forward over his desk, his shoulders level with his ears, eyes intent. The smuggler’s face was suddenly like weathered stone. “My father’s water—I’ll buy that back myself, with my own blade.”",
+      "vi": "“Nghe ta đây, *chiến binh*,” Tuek nói. Hắn nhoài người về phía trước trên bàn làm việc, đôi vai ngang bằng với tai, ánh mắt đầy cương quyết. Gương mặt gã buôn lậu bỗng chốc trở nên cứng cỏi như đá tảng. “Nước của cha ta—ta sẽ tự mình giành lại, bằng chính lưỡi kiếm của ta.”"
+    },
+    {
+      "id": "c037_p0056",
+      "en": "Halleck stared back at Tuek. In that moment, the smuggler reminded him of Duke Leto: a leader of men, courageous, secure in his own position and his own course. He was like the Duke…before Arrakis.",
+      "vi": "Halleck nhìn lại Tuek. Trong khoảnh khắc đó, gã buôn lậu khiến ông nhớ đến Công tước Leto: một người lãnh đạo, dũng cảm, vững vàng trong vị thế và con đường của chính mình. Hắn giống như Công tước… trước khi đến Arrakis."
+    },
+    {
+      "id": "c037_p0057",
+      "en": "“Do you wish my blade beside you?” Halleck asked.",
+      "vi": "“Ngươi có muốn lưỡi kiếm của ta sát cánh cùng ngươi không?” Halleck hỏi."
+    },
+    {
+      "id": "c037_p0058",
+      "en": "Tuek sat back, relaxed, studying Halleck silently.",
+      "vi": "Tuek ngồi dựa lưng ra sau, thả lỏng, lặng lẽ quan sát Halleck."
+    },
+    {
+      "id": "c037_p0059",
+      "en": "“Do you think of me as *fighting man?*” Halleck pressed.",
+      "vi": "“Ngươi coi ta là *chiến binh* sao?” Halleck gặng hỏi."
+    },
+    {
+      "id": "c037_p0060",
+      "en": "“You’re the only one of the Duke’s lieutenants to escape,” Tuek said. “Your enemy was overwhelming, yet you rolled with him…. You defeated him the way we defeat Arrakis.”",
+      "vi": "“Ông là người duy nhất trong số các thuộc hạ của Công tước trốn thoát được,” Tuek nói. “Kẻ thù của ông mạnh hơn gấp bội, vậy mà ông vẫn xoay xở được với hắn…. Ông đã đánh bại hắn theo cách chúng ta đánh bại Arrakis.”"
+    },
+    {
+      "id": "c037_p0061",
+      "en": "“Eh?”",
+      "vi": "“Hửm?”"
+    },
+    {
+      "id": "c037_p0062",
+      "en": "“We live on sufferance down here, Gurney Halleck,” Tuek said. “Arrakis is our enemy.”",
+      "vi": "“Chúng ta sống lay lắt ở nơi này, Gurney Halleck ạ,” Tuek nói. “Arrakis chính là kẻ thù của chúng ta.”"
+    },
+    {
+      "id": "c037_p0063",
+      "en": "“One enemy at a time, is that it?”",
+      "vi": "“Mỗi lần đối đầu với một kẻ thù, ý ông là vậy sao?”"
+    },
+    {
+      "id": "c037_p0064",
+      "en": "“That’s it.”",
+      "vi": "“Đúng thế.”"
+    },
+    {
+      "id": "c037_p0065",
+      "en": "“Is that the way the Fremen make out?”",
+      "vi": "“Đó có phải cách người Fremen tồn tại không?”"
+    },
+    {
+      "id": "c037_p0066",
+      "en": "“Perhaps.”",
+      "vi": "“Có lẽ vậy.”"
+    },
+    {
+      "id": "c037_p0067",
+      "en": "“You said I might find life with the Fremen too tough. They live in the desert, in the open, is that why?”",
+      "vi": "“Ông từng nói tôi có thể thấy cuộc sống với người Fremen quá khắc nghiệt. Họ sống ngoài sa mạc, giữa trời đất, có phải vì thế không?”"
+    },
+    {
+      "id": "c037_p0068",
+      "en": "“Who knows where the Fremen live? For us, the Central Plateau is a no-man’s land. But I wish to talk more about—”",
+      "vi": "“Ai mà biết người Fremen sống ở đâu chứ? Với chúng ta, Cao nguyên Trung tâm là vùng đất không người. Nhưng tôi muốn bàn thêm về—”"
+    },
+    {
+      "id": "c037_p0069",
+      "en": "“I’m told that the Guild seldom routes spice lighters in over the desert,” Halleck said. “But there are rumors that you can see bits of greenery here and there if you know where to look.”",
+      "vi": "“Tôi nghe nói Hiệp hội Không gian hiếm khi cho các tàu chở hương liệu bay qua sa mạc,” Halleck nói. “Nhưng có những lời đồn rằng ông có thể thấy vài mảng xanh ở đây đó nếu biết nơi cần nhìn.”"
+    },
+    {
+      "id": "c037_p0070",
+      "en": "“Rumors!” Tuek sneered. “Do you wish to choose now between me and the Fremen? We have a measure of security, our own sietch carved out of the rock, our own hidden basins. We live the lives of civilized men. The Fremen are a few ragged bands that *we* use as spice-hunters.”",
+      "vi": "“Lời đồn!” Tuek khinh khỉnh. “Ông muốn chọn giữa tôi và người Fremen ngay bây giờ sao? Chúng ta có một mức độ an toàn nhất định, có sietch riêng được đục đẽo trong đá, có những lưu vực ẩn giấu của riêng mình. Chúng ta sống cuộc đời của những con người văn minh. Người Fremen chỉ là vài nhóm người rách rưới mà *chúng ta* sử dụng như những kẻ săn hương liệu.”"
+    },
+    {
+      "id": "c037_p0071",
+      "en": "“But they can kill Harkonnens.”",
+      "vi": "“Nhưng họ có thể giết được quân Harkonnen.”"
+    },
+    {
+      "id": "c037_p0072",
+      "en": "“And do you wish to know the result? Even now they are being hunted down like animals—with lasguns, because they have no shields. They are being exterminated. Why? Because they killed Harkonnens.”",
+      "vi": "“Và ông có muốn biết kết cục không? Ngay lúc này họ đang bị săn đuổi như thú vật—bằng súng laser, vì họ không có khiên năng lượng. Họ đang bị tiêu diệt. Tại sao? Vì họ đã giết quân Harkonnen.”"
+    },
+    {
+      "id": "c037_p0073",
+      "en": "“Was it Harkonnens they killed?” Halleck asked.",
+      "vi": "“Có thực là họ đã giết quân Harkonnen không?” Halleck hỏi."
+    },
+    {
+      "id": "c037_p0074",
+      "en": "“What do you mean?”",
+      "vi": "“Ý ông là sao?”"
+    },
+    {
+      "id": "c037_p0075",
+      "en": "“Haven’t you heard that there may’ve been Sardaukar with the Harkonnens?”",
+      "vi": "“Ông chưa nghe nói rằng có thể đã có quân Sardaukar đi cùng quân Harkonnen sao?”"
+    },
+    {
+      "id": "c037_p0076",
+      "en": "“More rumors.”",
+      "vi": "“Lại thêm những lời đồn.”"
+    },
+    {
+      "id": "c037_p0077",
+      "en": "“But a pogrom—that isn’t like the Harkonnens. A pogrom is wasteful.”",
+      "vi": "“Nhưng một cuộc thảm sát—đó không phải phong cách của quân Harkonnen. Một cuộc thảm sát là quá lãng phí.”"
+    },
+    {
+      "id": "c037_p0078",
+      "en": "“I believe what I see with my own eyes,” Tuek said. “Make your choice, fighting man. Me or the Fremen. I will promise you sanctuary and a chance to draw the blood we both want. Be sure of that. The Fremen will offer you only the life of the hunted.”",
+      "vi": "“Tôi chỉ tin vào những gì mắt mình thấy,” Tuek nói. “Hãy đưa ra lựa chọn đi, chiến binh. Tôi hoặc người Fremen. Tôi hứa sẽ cho ông nơi trú ẩn và cơ hội để đổ máu kẻ thù mà cả hai chúng ta đều muốn. Hãy chắc chắn về điều đó. Người Fremen sẽ chỉ mang đến cho ông cuộc đời của kẻ bị săn đuổi.”"
+    },
+    {
+      "id": "c037_p0079",
+      "en": "Halleck hesitated, sensing wisdom and sympathy in Tuek’s words, yet troubled for no reason he could explain.",
+      "vi": "Halleck ngập ngừng, cảm nhận được sự khôn ngoan và đồng cảm trong lời nói của Tuek, nhưng lòng vẫn bất an vì một lý do mà ông không thể giải thích nổi."
+    },
+    {
+      "id": "c037_p0080",
+      "en": "“Trust your own abilities,” Tuek said. “Whose decisions brought your force through the battle? Yours. Decide.”",
+      "vi": "“Hãy tin vào khả năng của chính mình,” Tuek nói. “Quyết định của ai đã đưa lực lượng của ông vượt qua trận chiến? Là của ông. Hãy quyết định đi.”"
+    },
+    {
+      "id": "c037_p0081",
+      "en": "“It must be,” Halleck said. “The Duke and his son are dead?”",
+      "vi": "“Phải là như vậy,” Halleck nói. “Công tước và con trai ngài đã chết rồi sao?”"
+    },
+    {
+      "id": "c037_p0082",
+      "en": "“The Harkonnens believe it. Where such things are concerned, I incline to trust the Harkonnens.” A grim smile touched Tuek’s mouth. “But it’s about the only trust I give them.”",
+      "vi": "“Gia tộc Harkonnen tin là vậy. Trong những chuyện thế này, tôi thiên về việc tin tưởng nhà Harkonnen.” Một nụ cười nghiệt ngã thoáng qua trên môi Tuek. “Nhưng đó là điều duy nhất tôi tin ở họ.”"
+    },
+    {
+      "id": "c037_p0083",
+      "en": "“Then it must be,” Halleck repeated. He held out his right hand, palm up and thumb folded flat against it in the traditional gesture. “I give you my sword.”",
+      "vi": "“Vậy thì chắc là thế,” Halleck lặp lại. Ông đưa tay phải ra, lòng bàn tay hướng lên trên và ngón cái gập sát vào lòng bàn tay theo nghi thức truyền thống. “Tôi xin dâng thanh kiếm của mình cho ông.”"
+    },
+    {
+      "id": "c037_p0084",
+      "en": "“Accepted.”",
+      "vi": "“Tôi chấp nhận.”"
+    },
+    {
+      "id": "c037_p0085",
+      "en": "“Do you wish me to persuade my men?”",
+      "vi": "“Ông có muốn tôi thuyết phục người của mình không?”"
+    },
+    {
+      "id": "c037_p0086",
+      "en": "“You’d let them make their own decision?”",
+      "vi": "“Ông sẽ để họ tự đưa ra quyết định sao?”"
+    },
+    {
+      "id": "c037_p0087",
+      "en": "“They’ve followed me this far, but most are Caladan-born. Arrakis isn’t what they thought it’d be. Here, they’ve lost everything except their lives. I’d prefer they decided for themselves now.”",
+      "vi": "“Họ đã theo tôi đến tận đây, nhưng phần lớn đều sinh ra ở Caladan. Arrakis không giống như những gì họ từng nghĩ. Ở đây, họ đã mất tất cả ngoại trừ mạng sống. Giờ đây, tôi muốn họ tự quyết định cho chính mình.”"
+    },
+    {
+      "id": "c037_p0088",
+      "en": "“Now is no time for you to falter,” Tuek said. “They’ve followed you this far.”",
+      "vi": "“Bây giờ không phải lúc để ông do dự,” Tuek nói. “Họ đã theo ông đến tận đây rồi.”"
+    },
+    {
+      "id": "c037_p0089",
+      "en": "“You need them, is that it?”",
+      "vi": "“Ông cần họ, phải không?”"
+    },
+    {
+      "id": "c037_p0090",
+      "en": "“We can always use experienced fighting men…in these times more than ever.”",
+      "vi": "“Chúng tôi luôn cần những chiến binh dày dạn kinh nghiệm… nhất là trong thời buổi này.”"
+    },
+    {
+      "id": "c037_p0091",
+      "en": "“You’ve accepted my sword. Do you wish me to persuade them?”",
+      "vi": "“Ông đã chấp nhận thanh kiếm của tôi. Ông có muốn tôi thuyết phục họ không?”"
+    },
+    {
+      "id": "c037_p0092",
+      "en": "“I think they’ll follow you, Gurney Halleck.”",
+      "vi": "“Tôi nghĩ họ sẽ theo ông, Gurney Halleck.”"
+    },
+    {
+      "id": "c037_p0093",
+      "en": "“’Tis to be hoped.”",
+      "vi": "“Hy vọng là vậy.”"
+    },
+    {
+      "id": "c037_p0094",
+      "en": "“Indeed.”",
+      "vi": "“Quả thực.”"
+    },
+    {
+      "id": "c037_p0095",
+      "en": "“I may make my own decision in this, then?”",
+      "vi": "“Vậy tôi có thể tự đưa ra quyết định của mình trong việc này chứ?”"
+    },
+    {
+      "id": "c037_p0096",
+      "en": "“Your own decision.”",
+      "vi": "“Quyết định của chính ông.”"
+    },
+    {
+      "id": "c037_p0097",
+      "en": "Halleck pushed himself up from the bucket seat, feeling how much of his reserve strength even that small effort required. “For now, I’ll see to their quarters and well-being,” he said.",
+      "vi": "Halleck gượng đứng dậy khỏi chiếc ghế, cảm nhận rõ sự tiêu hao sức lực dù chỉ là một nỗ lực nhỏ nhoi. “Trước mắt, tôi sẽ lo liệu chỗ ở và sự an ổn cho họ,” ông nói."
+    },
+    {
+      "id": "c037_p0098",
+      "en": "“Consult my quartermaster,” Tuek said. “Drisq is his name. Tell him it’s my wish that you receive every courtesy. I’ll join you myself presently. I’ve some off-shipments of spice to see to first.”",
+      "vi": "“Hãy tham khảo ý kiến quản lý hậu cần của tôi,” Tuek nói. “Tên anh ta là Drisq. Hãy bảo anh ta rằng tôi muốn ông được tiếp đón chu đáo nhất. Tôi sẽ sớm gặp lại ông. Tôi còn vài chuyến hàng hương liệu cần phải giải quyết trước đã.”"
+    },
+    {
+      "id": "c037_p0099",
+      "en": "“Fortune passes everywhere,” Halleck said.",
+      "vi": "“Vận may luôn xoay vần,” Halleck nói."
+    },
+    {
+      "id": "c037_p0100",
+      "en": "“Everywhere,” Tuek said. “A time of upset is a rare opportunity for our business.”",
+      "vi": "“Luôn xoay vần,” Tuek đáp. “Thời loạn lạc chính là cơ hội hiếm có cho công việc của chúng ta.”"
+    },
+    {
+      "id": "c037_p0101",
+      "en": "Halleck nodded, heard the faint susurration and felt the air shift as a lockport swung open beside him. He turned, ducked through it and out of the office.",
+      "vi": "Halleck gật đầu, nghe thấy tiếng xì xào khẽ khàng và cảm nhận luồng không khí thay đổi khi một cánh cửa khóa kín xoay mở bên cạnh ông. Ông quay người, cúi đầu bước qua đó và rời khỏi văn phòng."
+    },
+    {
+      "id": "c037_p0102",
+      "en": "He found himself in the assembly hall through which he and his men had been led by Tuek’s aides. It was a long, fairly narrow area chewed out of the native rock, its smooth surface betraying the use of cutteray burners for the job. The ceiling stretched away high enough to continue the natural supporting curve of the rock and to permit internal air-convection currents. Weapons racks and lockers lined the walls.",
+      "vi": "Ông thấy mình đang ở trong một đại sảnh, nơi ông và các binh sĩ của mình đã được các phụ tá của Tuek dẫn vào. Đó là một khu vực dài và khá hẹp được đục khoét từ đá nguyên khối, bề mặt nhẵn nhụi cho thấy người ta đã sử dụng máy cắt nhiệt để thực hiện công việc này. Trần nhà vươn cao, duy trì đường cong tự nhiên của đá và cho phép các luồng đối lưu không khí bên trong. Các giá để vũ khí và tủ đồ được xếp dọc theo các bức tường."
+    },
+    {
+      "id": "c037_p0103",
+      "en": "Halleck noted with a touch of pride that those of his men still able to stand were standing—no relaxation in weariness and defeat for them. Smuggler medics were moving among them tending the wounded. Litter cases were assembled in one area down to the left, each wounded man with an Atreides companion.",
+      "vi": "Halleck nhận thấy với một chút tự hào rằng những người lính của ông còn đủ sức đứng vững thì đều đang đứng—không hề có sự buông lơi vì mệt mỏi hay thất bại ở họ. Các quân y của nhóm buôn lậu đang di chuyển giữa họ để chăm sóc những người bị thương. Những người nằm cáng được tập trung ở một khu vực phía dưới bên trái, mỗi người bị thương đều có một đồng đội Atreides đi kèm."
+    },
+    {
+      "id": "c037_p0104",
+      "en": "The Atreides training—*“We care for our own!”*—it held like a core of native rock in them, Halleck noted.",
+      "vi": "Sự huấn luyện của nhà Atreides—*“Chúng ta quan tâm đến người của mình!”*—nó bám rễ sâu như một lõi đá nguyên sinh trong họ, Halleck ghi nhận."
+    },
+    {
+      "id": "c037_p0105",
+      "en": "One of his lieutenants stepped forward carrying Halleck’s nine-string baliset out of its case. The man snapped a salute, said: “Sir, the medics here say there’s no hope for Mattai. They have no bone and organ banks here—only outpost medicine. Mattai can’t last, they say, and he has a request of you.”",
+      "vi": "Một trong những trung úy của ông bước tới, mang theo chiếc đàn baliset chín dây của Halleck ra khỏi hộp. Người lính chào theo nghi thức quân đội rồi nói: “Thưa ngài, các quân y ở đây nói rằng không còn hy vọng cho Mattai. Họ không có ngân hàng xương và nội tạng ở đây—chỉ có y tế tiền tuyến thôi. Họ bảo Mattai không trụ được lâu nữa, và anh ấy có một yêu cầu dành cho ngài.”"
+    },
+    {
+      "id": "c037_p0106",
+      "en": "“What is it?”",
+      "vi": "“Yêu cầu gì?”"
+    },
+    {
+      "id": "c037_p0107",
+      "en": "The lieutenant thrust the baliset forward. “Mattai wants a song to ease his going, sir. He says you’ll know the one…he’s asked it of you often enough.” The lieutenant swallowed. “It’s the one called ‘My Woman,’ sir. If you—”",
+      "vi": "Người trung úy đưa chiếc baliset về phía trước. “Mattai muốn nghe một bài hát để ra đi thanh thản, thưa ngài. Anh ấy nói ngài sẽ biết bài đó… anh ấy đã yêu cầu ngài hát bài này nhiều lần rồi.” Người trung úy nuốt khan. “Đó là bài ‘Người phụ nữ của tôi’, thưa ngài. Nếu ngài…”"
+    },
+    {
+      "id": "c037_p0108",
+      "en": "“I know.” Halleck took the baliset, flicked the multipick out of its catch on the fingerboard. He drew a soft chord from the instrument, found that someone had already tuned it. There was a burning in his eyes, but he drove that out of his thoughts as he strolled forward, strumming the tune, forcing himself to smile casually.",
+      "vi": "“Tôi biết.” Halleck cầm lấy chiếc baliset, gạt chiếc móng gảy đa năng ra khỏi chốt trên cần đàn. Ông khẽ gảy một hợp âm êm dịu từ nhạc cụ, nhận thấy ai đó đã chỉnh dây sẵn cho ông. Mắt ông cay xè, nhưng ông gạt bỏ cảm giác đó ra khỏi tâm trí khi bước tới, vừa gảy giai điệu vừa cố gắng nở một nụ cười tự nhiên."
+    },
+    {
+      "id": "c037_p0109",
+      "en": "Several of his men and a smuggler medic were bent over one of the litters. One of the men began singing softly as Halleck approached, catching the counter-beat with the ease of long familiarity:",
+      "vi": "Vài người lính của ông và một quân y của nhóm buôn lậu đang cúi xuống một trong những chiếc cáng. Một trong số những người lính bắt đầu hát khẽ khi Halleck tiến lại gần, bắt nhịp đối âm với sự quen thuộc lâu ngày:"
+    },
+    {
+      "id": "c037_p0110",
+      "en": "“My woman stands at her window,",
+      "vi": "“Người phụ nữ của tôi đứng bên khung cửa,"
+    },
+    {
+      "id": "c037_p0111",
+      "en": "Curved lines ’gainst square glass.",
+      "vi": "Những đường cong in bóng trên ô kính vuông."
+    },
+    {
+      "id": "c037_p0112",
+      "en": "Uprais’d arms…bent…downfolded.",
+      "vi": "Cánh tay vươn lên… uốn cong… rồi hạ xuống."
+    },
+    {
+      "id": "c037_p0113",
+      "en": "’Gainst sunset red and golded—",
+      "vi": "Dưới ánh hoàng hôn đỏ rực và vàng óng—"
+    },
+    {
+      "id": "c037_p0114",
+      "en": "Come to me…",
+      "vi": "Hãy đến với tôi…"
+    },
+    {
+      "id": "c037_p0115",
+      "en": "Come to me, warm arms of my lass.",
+      "vi": "Hãy đến với tôi, trong vòng tay ấm áp của nàng."
+    },
+    {
+      "id": "c037_p0116",
+      "en": "For me…",
+      "vi": "Vì tôi…"
+    },
+    {
+      "id": "c037_p0117",
+      "en": "For me, the warm arms of my lass.”",
+      "vi": "Vì tôi, vòng tay ấm áp của nàng.”"
+    },
+    {
+      "id": "c037_p0118",
+      "en": "The singer stopped, reached out a bandaged arm and closed the eyelids of the man on the litter.",
+      "vi": "Người hát ngừng lại, đưa cánh tay băng bó ra và khép đôi mắt của người đàn ông trên cáng lại."
+    },
+    {
+      "id": "c037_p0119",
+      "en": "Halleck drew a final soft chord from the baliset, thinking: *Now we are seventy-three*.",
+      "vi": "Halleck gảy một hợp âm cuối cùng thật êm ái trên chiếc baliset, thầm nghĩ: *Giờ chúng ta còn lại bảy mươi ba người*."
+    }
+  ]
+}

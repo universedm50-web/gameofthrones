@@ -1,0 +1,295 @@
+{
+  "book_title": "Dune Messiah",
+  "translated_chapters": 36,
+  "translated_paragraphs": 3197,
+  "chapters": [
+    {
+      "chapter_id": "chapter_001",
+      "source_file": "xhtml/01_Cover.xhtml",
+      "title_en": "Cover",
+      "title_vi": "Bìa sách",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_002",
+      "source_file": "xhtml/02_Praise.xhtml",
+      "title_en": "Praise for the Dune Chronicles",
+      "title_vi": "Lời tán dương dành cho Biên niên sử Dune",
+      "section_type": "front_matter",
+      "paragraph_count": 40
+    },
+    {
+      "chapter_id": "chapter_003",
+      "source_file": "xhtml/03_The_Dune_Chronicles_b.xhtml",
+      "title_en": "Books by Frank Herbert and Brian Herbert",
+      "title_vi": "Các tác phẩm của Frank Herbert và Brian Herbert",
+      "section_type": "front_matter",
+      "paragraph_count": 42
+    },
+    {
+      "chapter_id": "chapter_004",
+      "source_file": "xhtml/04_Title_Page.xhtml",
+      "title_en": "Title Page",
+      "title_vi": "Trang tiêu đề",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_005",
+      "source_file": "xhtml/05_Copyright.xhtml",
+      "title_en": "Copyright",
+      "title_vi": "Bản quyền",
+      "section_type": "front_matter",
+      "paragraph_count": 17
+    },
+    {
+      "chapter_id": "chapter_006",
+      "source_file": "xhtml/06_Contents.xhtml",
+      "title_en": "Contents",
+      "title_vi": "Mục lục",
+      "section_type": "front_matter",
+      "paragraph_count": 0
+    },
+    {
+      "chapter_id": "chapter_007",
+      "source_file": "xhtml/07_Introduction.xhtml",
+      "title_en": "Introduction by Brian Herbert",
+      "title_vi": "Lời giới thiệu của Brian Herbert",
+      "section_type": "front_matter",
+      "paragraph_count": 21
+    },
+    {
+      "chapter_id": "chapter_008",
+      "source_file": "xhtml/08_Excerpts_from_the_Dea.xhtml",
+      "title_en": "Excerpts from the Death Cell Interview with Bronso of Ix",
+      "title_vi": "Các trích đoạn từ buổi thẩm vấn trong xà lim tử tù của Bronso xứ Ix",
+      "section_type": "front_matter",
+      "paragraph_count": 39
+    },
+    {
+      "chapter_id": "chapter_009",
+      "source_file": "xhtml/09_Chapter_1.xhtml",
+      "title_en": "Chapter 1",
+      "title_vi": "Chương 1",
+      "section_type": "chapter",
+      "paragraph_count": 19
+    },
+    {
+      "chapter_id": "chapter_010",
+      "source_file": "xhtml/10_Chapter_2.xhtml",
+      "title_en": "Chapter 2",
+      "title_vi": "Chương 2",
+      "section_type": "chapter",
+      "paragraph_count": 184
+    },
+    {
+      "chapter_id": "chapter_011",
+      "source_file": "xhtml/11_Chapter_3.xhtml",
+      "title_en": "Chapter 3",
+      "title_vi": "Chương 3",
+      "section_type": "chapter",
+      "paragraph_count": 161
+    },
+    {
+      "chapter_id": "chapter_012",
+      "source_file": "xhtml/12_Chapter_4.xhtml",
+      "title_en": "Chapter 4",
+      "title_vi": "Chapter 4",
+      "section_type": "chapter",
+      "paragraph_count": 136
+    },
+    {
+      "chapter_id": "chapter_013",
+      "source_file": "xhtml/13_Chapter_5.xhtml",
+      "title_en": "Chapter 5",
+      "title_vi": "Chương 5",
+      "section_type": "chapter",
+      "paragraph_count": 162
+    },
+    {
+      "chapter_id": "chapter_014",
+      "source_file": "xhtml/14_Chapter_6.xhtml",
+      "title_en": "Chapter 6",
+      "title_vi": "Chương 6",
+      "section_type": "chapter",
+      "paragraph_count": 119
+    },
+    {
+      "chapter_id": "chapter_015",
+      "source_file": "xhtml/15_Chapter_7.xhtml",
+      "title_en": "Chapter 7",
+      "title_vi": "Chương 7",
+      "section_type": "chapter",
+      "paragraph_count": 69
+    },
+    {
+      "chapter_id": "chapter_016",
+      "source_file": "xhtml/16_Chapter_8.xhtml",
+      "title_en": "Chapter 8",
+      "title_vi": "Chương 8",
+      "section_type": "chapter",
+      "paragraph_count": 107
+    },
+    {
+      "chapter_id": "chapter_017",
+      "source_file": "xhtml/17_Chapter_9.xhtml",
+      "title_en": "Chapter 9",
+      "title_vi": "Chương 9",
+      "section_type": "chapter",
+      "paragraph_count": 176
+    },
+    {
+      "chapter_id": "chapter_018",
+      "source_file": "xhtml/18_Chapter_10.xhtml",
+      "title_en": "Chapter 10",
+      "title_vi": "Chương 10",
+      "section_type": "chapter",
+      "paragraph_count": 210
+    },
+    {
+      "chapter_id": "chapter_019",
+      "source_file": "xhtml/19_Chapter_11.xhtml",
+      "title_en": "Chapter 11",
+      "title_vi": "Chương 11",
+      "section_type": "chapter",
+      "paragraph_count": 92
+    },
+    {
+      "chapter_id": "chapter_020",
+      "source_file": "xhtml/20_Chapter_12.xhtml",
+      "title_en": "Chapter 12",
+      "title_vi": "Chương 12",
+      "section_type": "chapter",
+      "paragraph_count": 131
+    },
+    {
+      "chapter_id": "chapter_021",
+      "source_file": "xhtml/21_Chapter_13.xhtml",
+      "title_en": "Chapter 13",
+      "title_vi": "Chương 13",
+      "section_type": "chapter",
+      "paragraph_count": 79
+    },
+    {
+      "chapter_id": "chapter_022",
+      "source_file": "xhtml/22_Chapter_14.xhtml",
+      "title_en": "Chapter 14",
+      "title_vi": "Chương 14",
+      "section_type": "chapter",
+      "paragraph_count": 108
+    },
+    {
+      "chapter_id": "chapter_023",
+      "source_file": "xhtml/23_Chapter_15.xhtml",
+      "title_en": "Chapter 15",
+      "title_vi": "Chương 15",
+      "section_type": "chapter",
+      "paragraph_count": 86
+    },
+    {
+      "chapter_id": "chapter_024",
+      "source_file": "xhtml/24_Chapter_16.xhtml",
+      "title_en": "Chapter 16",
+      "title_vi": "Chương 16",
+      "section_type": "chapter",
+      "paragraph_count": 120
+    },
+    {
+      "chapter_id": "chapter_025",
+      "source_file": "xhtml/25_Chapter_17.xhtml",
+      "title_en": "Chapter 17",
+      "title_vi": "Chương 17",
+      "section_type": "chapter",
+      "paragraph_count": 114
+    },
+    {
+      "chapter_id": "chapter_026",
+      "source_file": "xhtml/26_Chapter_18.xhtml",
+      "title_en": "Chapter 18",
+      "title_vi": "Chương 18",
+      "section_type": "chapter",
+      "paragraph_count": 81
+    },
+    {
+      "chapter_id": "chapter_027",
+      "source_file": "xhtml/27_Chapter_19.xhtml",
+      "title_en": "Chapter 19",
+      "title_vi": "Chương 19",
+      "section_type": "chapter",
+      "paragraph_count": 185
+    },
+    {
+      "chapter_id": "chapter_028",
+      "source_file": "xhtml/28_Chapter_20.xhtml",
+      "title_en": "Chapter 20",
+      "title_vi": "Chương 20",
+      "section_type": "chapter",
+      "paragraph_count": 107
+    },
+    {
+      "chapter_id": "chapter_029",
+      "source_file": "xhtml/29_Chapter_21.xhtml",
+      "title_en": "Chapter 21",
+      "title_vi": "Chương 21",
+      "section_type": "chapter",
+      "paragraph_count": 126
+    },
+    {
+      "chapter_id": "chapter_030",
+      "source_file": "xhtml/30_Chapter_22.xhtml",
+      "title_en": "Chapter 22",
+      "title_vi": "Chương 22",
+      "section_type": "chapter",
+      "paragraph_count": 81
+    },
+    {
+      "chapter_id": "chapter_031",
+      "source_file": "xhtml/31_Chapter_23.xhtml",
+      "title_en": "Chapter 23",
+      "title_vi": "Chương 23",
+      "section_type": "chapter",
+      "paragraph_count": 268
+    },
+    {
+      "chapter_id": "chapter_032",
+      "source_file": "xhtml/32_Chapter_24.xhtml",
+      "title_en": "Chapter 24",
+      "title_vi": "Chương 24",
+      "section_type": "chapter",
+      "paragraph_count": 91
+    },
+    {
+      "chapter_id": "chapter_033",
+      "source_file": "xhtml/33_Epilogue.xhtml",
+      "title_en": "Epilogue",
+      "title_vi": "Phần kết",
+      "section_type": "chapter",
+      "paragraph_count": 20
+    },
+    {
+      "chapter_id": "chapter_034",
+      "source_file": "xhtml/About_the_Author.xhtml",
+      "title_en": "About the Author",
+      "title_vi": "Về tác giả",
+      "section_type": "chapter",
+      "paragraph_count": 2
+    },
+    {
+      "chapter_id": "chapter_035",
+      "source_file": "xhtml/next-reads.xhtml",
+      "title_en": "NEXT-READS",
+      "title_vi": "NEXT-READS",
+      "section_type": "chapter",
+      "paragraph_count": 3
+    },
+    {
+      "chapter_id": "chapter_036",
+      "source_file": "xhtml/34_Footnote.xhtml",
+      "title_en": "34_FOOTNOTE",
+      "title_vi": "Chương 34",
+      "section_type": "chapter",
+      "paragraph_count": 1
+    }
+  ]
+}

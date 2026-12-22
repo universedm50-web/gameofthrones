@@ -1,0 +1,854 @@
+{
+  "chapter_id": "chapter_042",
+  "source_file": "xhtml/41_Chapter_35.xhtml",
+  "title_en": "Chapter 35",
+  "title_vi": "Chương 35",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c042_p0001",
+      "en": "Survival of self, of species, and of environment, these are what drive humans. You can observe how the order of importance changes in a lifetime. What are the things of immediate concern at a given age? Weather? The state of the digestion? Does she (or he) really care? All of those various hungers that flesh can sense and hope to satisfy. What else could possibly matter?",
+      "vi": "Sự sinh tồn của bản thân, của giống loài và của môi trường, đó là những động lực thúc đẩy con người. Ngươi có thể quan sát cách mà thứ tự ưu tiên thay đổi trong suốt một đời người. Những điều gì là mối quan tâm cấp bách ở một độ tuổi nhất định? Thời tiết? Tình trạng tiêu hóa? Liệu cô ta (hay anh ta) có thực sự quan tâm không? Tất cả những cơn đói khát đa dạng mà xác thịt có thể cảm nhận và hy vọng thỏa mãn. Còn điều gì khác có thể quan trọng hơn chứ?"
+    },
+    {
+      "id": "c042_p0002",
+      "en": "—LETO II TO HWI NOREE, HIS VOICE: DAR-ES-BALAT",
+      "vi": "—LETO II GỬI HWI NOREE, GIỌNG NÓI CỦA NGÀI: DAR-ES-BALAT"
+    },
+    {
+      "id": "c042_p0003",
+      "en": "Miles Teg awoke in darkness to find himself being carried on a litter sling supported by suspensors. By their faint energy glow, he could see the tiny suspensor bulbs in an updangling row around him.",
+      "vi": "Miles Teg tỉnh dậy trong bóng tối và nhận ra mình đang được khiêng trên một chiếc cáng treo bằng thiết bị phản trọng lực. Nhờ ánh sáng năng lượng mờ nhạt, ông có thể nhìn thấy những bóng đèn phản trọng lực nhỏ xíu treo lơ lửng thành một hàng xung quanh mình."
+    },
+    {
+      "id": "c042_p0004",
+      "en": "There was a gag in his mouth. His hands were securely tied behind his back. His eyes remained uncovered.",
+      "vi": "Miệng ông bị nhét giẻ. Hai tay bị trói chặt sau lưng. Đôi mắt ông vẫn không bị che lại."
+    },
+    {
+      "id": "c042_p0005",
+      "en": "*So they don’t care what I see.*",
+      "vi": "*Vậy là chúng không quan tâm đến việc ta nhìn thấy gì.*"
+    },
+    {
+      "id": "c042_p0006",
+      "en": "Who *they* were he could not tell. The bobbing motions of the dark shapes around him suggested they were descending uneven terrain. A trail? The litter sling rode smoothly on its suspensors. He could sense the faint humming from the suspensors when his party stopped to negotiate the turn of a difficult passage.",
+      "vi": "Ông không thể biết *chúng* là ai. Những chuyển động nhấp nhô của các bóng đen xung quanh cho thấy họ đang đi xuống một địa hình gồ ghề. Một con đường mòn chăng? Chiếc cáng di chuyển êm ái nhờ các thiết bị phản trọng lực. Ông có thể cảm nhận tiếng vo ve yếu ớt từ chúng mỗi khi nhóm người dừng lại để vượt qua một khúc cua khó khăn."
+    },
+    {
+      "id": "c042_p0007",
+      "en": "Now and then through some intervening obstruction, he saw the flickering of a light ahead. They entered the lighted area presently and stopped. He saw a single glowglobe about three meters off the ground, tethered on a pole and moving gently in a cold breeze. By its yellow glow he discerned a shack in the center of a muddy clearing, many tracks in trampled snow. He saw bushes and a few sparse trees around the clearing. Someone passed a brighter handlight across his face. Nothing was said but Teg saw a hand gesture toward the shack. He had seldom seen such a dilapidated structure. It looked ready to collapse at the slightest touch. He bet himself that the roof leaked.",
+      "vi": "Thỉnh thoảng, qua vài vật cản, ông thấy ánh sáng nhấp nháy phía trước. Họ tiến vào khu vực có ánh sáng và dừng lại. Ông nhìn thấy một quả cầu sáng treo cách mặt đất khoảng ba mét, buộc vào một cái cột và đung đưa nhẹ trong làn gió lạnh. Dưới ánh sáng vàng vọt, ông nhận ra một túp lều nằm giữa bãi đất bùn, đầy những dấu chân trên lớp tuyết bị giẫm nát. Ông thấy những bụi cây và vài cái cây thưa thớt quanh bãi đất. Ai đó lia một chiếc đèn cầm tay sáng hơn ngang qua mặt ông. Không ai nói gì, nhưng Teg thấy một bàn tay ra hiệu về phía túp lều. Ông hiếm khi thấy một cấu trúc nào đổ nát đến thế. Nó trông như thể chực chờ sụp đổ chỉ với một cái chạm nhẹ. Ông tự cá cược với bản thân rằng mái nhà đó chắc chắn sẽ dột."
+    },
+    {
+      "id": "c042_p0008",
+      "en": "Once more, his party lurched into motion, swinging him toward the shack. He studied his escort in the dim light—faces muffled to the eyes in a cover that obscured mouths and chins. Hoods hid their hair. The clothing was bulky and concealed body details except for the general articulation of arms and legs.",
+      "vi": "Một lần nữa, nhóm người lại chuyển động, khiêng ông về phía túp lều. Ông quan sát những kẻ hộ tống trong ánh sáng lờ mờ—gương mặt họ bị che kín đến tận mắt bởi lớp vải che khuất cả miệng và cằm. Những chiếc mũ trùm đầu giấu đi mái tóc. Trang phục của họ cồng kềnh, che giấu các chi tiết cơ thể ngoại trừ sự cử động của tay và chân."
+    },
+    {
+      "id": "c042_p0009",
+      "en": "The pole-tethered glowglobe went dark.",
+      "vi": "Quả cầu sáng buộc trên cột vụt tắt."
+    },
+    {
+      "id": "c042_p0010",
+      "en": "A door opened in the shack, sending a brilliant glare across the clearing. His escort hustled him inside and left him there. He heard the door close behind them.",
+      "vi": "Cánh cửa túp lều mở ra, hắt một luồng sáng chói lòa khắp bãi đất. Những kẻ hộ tống đẩy ông vào trong rồi bỏ mặc ông ở đó. Ông nghe tiếng cửa đóng lại sau lưng."
+    },
+    {
+      "id": "c042_p0011",
+      "en": "It was almost blindingly bright inside after the darkness. Teg blinked until his eyes adapted to the change. With an odd sense of displacement, he looked around him. He had expected the shack’s interior to match its exterior but here was a neat room almost bare of furnishings—only three chairs, a small table and . . . he drew in a sharp breath: an Ixian Probe! Couldn’t they smell the shere on his breath?",
+      "vi": "Bên trong sáng đến mức gần như làm lóa mắt sau khoảng thời gian trong bóng tối. Teg chớp mắt liên tục cho đến khi thị giác thích nghi với sự thay đổi. Với một cảm giác lạc lõng kỳ lạ, ông nhìn quanh. Ông đã mong đợi nội thất của túp lều cũng tồi tàn như bên ngoài, nhưng đây lại là một căn phòng ngăn nắp, gần như trống trơn—chỉ có ba chiếc ghế, một cái bàn nhỏ và... ông hít một hơi thật sâu: một Thiết bị Thăm dò Ixian! Chẳng lẽ chúng không ngửi thấy mùi shere trong hơi thở của ông sao?"
+    },
+    {
+      "id": "c042_p0012",
+      "en": "If they were that unaware, let them use the probe. It would be agony for him but they would get nothing from his mind.",
+      "vi": "Nếu chúng không hề hay biết, cứ để chúng dùng thiết bị thăm dò. Đó sẽ là sự tra tấn đối với ông, nhưng chúng sẽ chẳng lấy được gì từ tâm trí ông."
+    },
+    {
+      "id": "c042_p0013",
+      "en": "Something clicked behind him and he heard motion. Three people came into his field of vision and ranged themselves around the foot of the litter. They stared at him silently. Teg moved his attention across the three. The one on his left wore a dark singlesuit with open lapels. Male. He had the squarish face Teg had seen on some Gammu natives—small, beady eyes that stared straight through Teg. It was the face of an inquisitor, one who would not be moved by your agony. The Harkonnens had imported a lot of those in their day. Single-purpose types who could create pain without the slightest change of expression.",
+      "vi": "Một tiếng lách cách vang lên phía sau và ông nghe thấy tiếng động. Ba người bước vào tầm nhìn của ông và đứng vây quanh chân chiếc cáng. Họ lặng lẽ nhìn ông. Teg chuyển sự chú ý qua cả ba. Người bên trái ông mặc một bộ đồ liền thân màu tối với phần cổ áo mở rộng. Nam giới. Anh ta có khuôn mặt vuông vức mà Teg từng thấy ở một số người bản địa Gammu—đôi mắt nhỏ, ti hí nhìn thẳng xuyên qua Teg. Đó là gương mặt của một kẻ thẩm vấn, người sẽ không hề lay chuyển trước nỗi đau của ngươi. Người Harkonnen đã từng nhập khẩu rất nhiều kẻ như vậy. Những kẻ chỉ biết đến một mục đích, có thể gây ra nỗi đau mà không hề thay đổi nét mặt."
+    },
+    {
+      "id": "c042_p0014",
+      "en": "The one directly at Teg’s feet wore bulky clothing of black and gray similar to that of the escort but the hood was thrown back to reveal a bland face under closely cropped gray hair. The face gave nothing away and the clothing revealed little. No telling if this one was male or female. Teg recorded the face: wide forehead, square chin, large green eyes above a knife-ridged nose; a tiny mouth pursed around a moue of distaste.",
+      "vi": "Người đứng ngay dưới chân Teg mặc trang phục cồng kềnh màu đen và xám tương tự như nhóm hộ tống, nhưng mũ trùm đã được kéo xuống để lộ gương mặt nhạt nhòa dưới mái tóc xám cắt ngắn. Gương mặt đó không biểu lộ điều gì và trang phục cũng chẳng tiết lộ được bao nhiêu. Không thể biết kẻ này là nam hay nữ. Teg ghi nhớ gương mặt đó: trán rộng, cằm vuông, đôi mắt xanh lục to dưới chiếc mũi sống dao; cái miệng nhỏ xíu mím lại trong một vẻ chán ghét."
+    },
+    {
+      "id": "c042_p0015",
+      "en": "The third member of this group held Teg’s attention longest: tall, a tailored black singlesuit with a severe black jacket over it. Perfectly fitted. Expensive. No decorations or insignia. Male definitely. The man affected boredom and this gave Teg a tag for him. Narrow, supercilious face, brown eyes, thin-lipped mouth. Bored, bored, bored! All of this in here was an unwarranted demand on his very important time. He had vital business elsewhere and these other two, these *underlings,* must be made to realize that.",
+      "vi": "Người thứ ba trong nhóm thu hút sự chú ý của Teg lâu nhất: cao lớn, mặc bộ đồ liền thân màu đen được cắt may tinh xảo với chiếc áo khoác đen nghiêm nghị bên ngoài. Vừa vặn hoàn hảo. Đắt tiền. Không trang sức hay phù hiệu. Chắc chắn là nam giới. Gã này tỏ vẻ chán chường và điều đó giúp Teg gắn cho hắn một cái nhãn. Gương mặt hẹp, đầy vẻ khinh khỉnh, đôi mắt nâu, miệng mỏng. Chán, chán, chán! Tất cả những thứ ở đây chỉ là một yêu cầu vô lý đối với quỹ thời gian vô cùng quan trọng của hắn. Hắn còn những công việc trọng yếu ở nơi khác và hai kẻ kia, những *kẻ cấp dưới* này, phải nhận ra điều đó."
+    },
+    {
+      "id": "c042_p0016",
+      "en": "*That one,* Teg thought, *is the official observer.*",
+      "vi": "*Kẻ đó,* Teg nghĩ, *là quan sát viên chính thức.*"
+    },
+    {
+      "id": "c042_p0017",
+      "en": "The bored one had been sent by the masters of this place to watch and report what he saw. Where was his datacase? Ahhhh, yes: There it was, propped against a wall behind him. Those cases were like a badge for such functionaries. On his inspection tour, Teg had seen these people walking the streets of Ysai and other Gammu cities. Small, thin cases. The more important the functionary, the smaller the case. This one’s case would barely contain a few dataspools and a tiny comeye. He would never be without an ’eye to link him with his superiors. Thin case: This was an important functionary.",
+      "vi": "Gã chán chường kia đã được các chủ nhân của nơi này cử đến để theo dõi và báo cáo những gì hắn thấy. Cặp tài liệu của hắn đâu? À, đúng rồi: Nó ở kia, dựa vào bức tường phía sau hắn. Những chiếc cặp đó giống như một tấm huy hiệu cho những viên chức như vậy. Trong chuyến thị sát, Teg đã thấy những người này đi lại trên đường phố Ysai và các thành phố khác của Gammu. Những chiếc cặp nhỏ, mỏng. Viên chức càng quan trọng thì cặp càng nhỏ. Chiếc cặp của gã này chắc chỉ chứa được vài cuộn dữ liệu và một con mắt liên lạc nhỏ xíu. Hắn sẽ không bao giờ rời xa con mắt đó để kết nối với cấp trên. Cặp mỏng: Đây là một viên chức quan trọng."
+    },
+    {
+      "id": "c042_p0018",
+      "en": "Teg found himself wondering what the observer would say if Teg asked: “What will you tell them about my composure?”",
+      "vi": "Teg tự hỏi quan sát viên sẽ nói gì nếu ông hỏi: “Ngươi sẽ báo cáo với chúng thế nào về sự bình thản của ta?”"
+    },
+    {
+      "id": "c042_p0019",
+      "en": "The answer was already there on that bored face. He would not even answer. He was not here to answer. When this one leaves, Teg thought, he will walk with long strides. His attention will be on distances where only he knows what powers await him. He will slap that case against his leg to remind himself of his importance and to call the attention of these others to his badge of authority.",
+      "vi": "Câu trả lời đã hiện rõ trên gương mặt chán chường đó. Hắn thậm chí sẽ không trả lời. Hắn không ở đây để trả lời. Khi kẻ này rời đi, Teg nghĩ, hắn sẽ bước những sải chân dài. Sự chú ý của hắn sẽ đặt vào những khoảng cách xa xôi nơi chỉ mình hắn biết những quyền năng nào đang chờ đợi mình. Hắn sẽ vỗ chiếc cặp đó vào chân để tự nhắc nhở về tầm quan trọng của bản thân và để thu hút sự chú ý của những kẻ khác vào tấm huy hiệu quyền lực đó."
+    },
+    {
+      "id": "c042_p0020",
+      "en": "The bulky figure at Teg’s feet spoke, a compelling voice and definitely female in those vibrant tones.",
+      "vi": "Nhân vật cồng kềnh dưới chân Teg lên tiếng, một giọng nói đầy uy lực và chắc chắn là của một phụ nữ với những âm sắc sống động đó."
+    },
+    {
+      "id": "c042_p0021",
+      "en": "“See how he holds himself and watches us? Silence will not break him. I told you that before we entered. You are wasting our time and we do not have all that much time for such nonsense.”",
+      "vi": "“Hãy nhìn cách hắn giữ mình và quan sát chúng ta xem? Sự im lặng sẽ không khuất phục được hắn đâu. Ta đã nói với ngươi điều đó trước khi chúng ta bước vào đây. Ngươi đang lãng phí thời gian của chúng ta và chúng ta không có quá nhiều thời gian cho những chuyện vô bổ như thế này.”"
+    },
+    {
+      "id": "c042_p0022",
+      "en": "Teg stared at her. Something vaguely familiar in the voice. It had some of that compelling quality found in a Reverend Mother. Was that possible?",
+      "vi": "Teg nhìn chằm chằm vào bà ta. Có điều gì đó mơ hồ quen thuộc trong giọng nói ấy. Nó mang một chút uy lực thường thấy ở một Thánh Mẫu (Reverend Mother). Liệu điều đó có thể xảy ra?"
+    },
+    {
+      "id": "c042_p0023",
+      "en": "The heavy-faced Gammu type nodded. “You are right, Materly. But I do not give the orders here.”",
+      "vi": "Gã có gương mặt nặng nề kiểu Gammu gật đầu. “Bà nói đúng, Materly. Nhưng tôi không phải là người đưa ra mệnh lệnh ở đây.”"
+    },
+    {
+      "id": "c042_p0024",
+      "en": "*Materly?* Teg wondered. *Name or title?*",
+      "vi": "*Materly?* Teg tự hỏi. *Là tên hay là tước hiệu?*"
+    },
+    {
+      "id": "c042_p0025",
+      "en": "Both of them looked at the functionary. That one turned and bent to his datacase. He removed a small comeye from it and stood with the screen concealed from his companions and Teg. The ’eye came alight with a green glow, which cast a sickly illumination over the observer’s features. His self-important smile vanished. He moved his lips silently, words formed only for someone on that ’eye to see.",
+      "vi": "Cả hai người họ nhìn về phía viên chức. Hắn quay người lại và cúi xuống chiếc cặp dữ liệu của mình. Hắn lấy ra một thiết bị liên lạc nhỏ (comeye) và đứng chắn sao cho màn hình khuất tầm nhìn của những kẻ đồng hành và cả Teg. Thiết bị phát ra ánh sáng xanh lục, phủ một lớp sắc thái ốm yếu lên các đường nét trên gương mặt gã quan sát viên. Nụ cười tự mãn của hắn biến mất. Hắn mấp máy môi không thành tiếng, những từ ngữ chỉ dành cho ai đó đang nhìn qua thiết bị kia."
+    },
+    {
+      "id": "c042_p0026",
+      "en": "Teg hid his ability to read lips. Anyone trained by the Bene Gesserit could read lips from almost any angle where they were visible. This man spoke a version of Old Galach.",
+      "vi": "Teg giấu đi khả năng đọc khẩu hình của mình. Bất cứ ai được Bene Gesserit huấn luyện đều có thể đọc khẩu hình từ hầu hết mọi góc độ mà họ có thể nhìn thấy. Gã này đang nói một phiên bản của tiếng Galach Cổ."
+    },
+    {
+      "id": "c042_p0027",
+      "en": "“It is the Bashar Teg for sure,” he said. “I have made identification.”",
+      "vi": "“Chắc chắn đó là Bashar Teg,” hắn nói. “Tôi đã xác nhận danh tính.”"
+    },
+    {
+      "id": "c042_p0028",
+      "en": "The green light danced on the functionary’s face while he stared into the ’eye. Whoever communicated with him was in agitated movement if that light meant anything.",
+      "vi": "Ánh sáng xanh nhảy múa trên gương mặt viên chức trong khi hắn nhìn chằm chằm vào thiết bị. Bất cứ kẻ nào đang liên lạc với hắn hẳn cũng đang trong trạng thái kích động nếu ánh sáng đó có ý nghĩa gì."
+    },
+    {
+      "id": "c042_p0029",
+      "en": "Again, the functionary’s lips moved soundlessly: “None of us doubts that he has been conditioned against pain and I can smell shere on him. He will . . .”",
+      "vi": "Một lần nữa, đôi môi viên chức lại mấp máy không thành tiếng: “Không ai trong chúng ta nghi ngờ việc hắn đã được huấn luyện để chống lại nỗi đau và tôi có thể ngửi thấy mùi shere trên người hắn. Hắn sẽ...”"
+    },
+    {
+      "id": "c042_p0030",
+      "en": "He fell silent as the green light once more danced on his face.",
+      "vi": "Hắn im bặt khi ánh sáng xanh một lần nữa nhảy múa trên gương mặt mình."
+    },
+    {
+      "id": "c042_p0031",
+      "en": "“I do not make excuses.” His lips shaped the Old Galach words with care. “You know we will do our best but I recommend that we pursue with vigor all other means of intercepting the ghola.”",
+      "vi": "“Tôi không đưa ra lời bào chữa nào cả.” Đôi môi hắn cẩn thận tạo hình những từ ngữ Galach Cổ. “Ngài biết chúng tôi sẽ làm hết sức mình nhưng tôi đề nghị chúng ta nên dốc toàn lực vào mọi phương cách khác để chặn đứng gã ghola.”"
+    },
+    {
+      "id": "c042_p0032",
+      "en": "The green light winked off.",
+      "vi": "Ánh sáng xanh vụt tắt."
+    },
+    {
+      "id": "c042_p0033",
+      "en": "The functionary clipped the ’eye to his waist, turned toward his companions and nodded once.",
+      "vi": "Viên chức cài thiết bị liên lạc vào thắt lưng, quay lại phía những người đồng hành và gật đầu một cái."
+    },
+    {
+      "id": "c042_p0034",
+      "en": "“The T-probe,” the woman said.",
+      "vi": "“Dùng T-probe đi,” người phụ nữ nói."
+    },
+    {
+      "id": "c042_p0035",
+      "en": "They swung the probe over Teg’s head.",
+      "vi": "Họ xoay chiếc máy dò (probe) lên trên đầu Teg."
+    },
+    {
+      "id": "c042_p0036",
+      "en": "*She called it a T-probe,* Teg thought. He looked up at the hood as they brought it over him. There was no Ixian stamp on the thing.",
+      "vi": "*Bà ta gọi nó là T-probe,* Teg nghĩ. Ông nhìn lên chiếc mũ trùm khi họ đưa nó xuống phía trên mình. Không có dấu ấn Ix nào trên thiết bị đó cả."
+    },
+    {
+      "id": "c042_p0037",
+      "en": "Teg experienced an odd sense of déjà vu. He had the feeling that his own captivity here had occurred many times before. No single-incident déjà vu, it was a deeply familiar recognition: the captive and the interrogators—these three . . . the probe. He felt emptied. How could he know this moment? He had never personally employed a probe but he had studied their use thoroughly. The Bene Gesserit often used pain but relied mostly on Truthsayers. Even more than that, the Sisterhood believed that some equipment could put them too much under Ixian influence. It was an admission of weakness, a sign that they could not do without such despicable devices. Teg had even suspected there was something in this attitude of a hangover from the Butlerian Jihad, rebellion against machines that could copy out the essence of a human’s thoughts and memories.",
+      "vi": "Teg trải qua một cảm giác déjà vu kỳ lạ. Ông có cảm giác rằng việc mình bị giam cầm ở đây đã từng xảy ra nhiều lần trước đó. Không phải là một sự kiện déjà vu đơn lẻ, mà là một sự nhận diện sâu sắc và quen thuộc: kẻ bị giam cầm và những kẻ thẩm vấn—ba người này... và chiếc máy dò. Ông cảm thấy trống rỗng. Làm sao ông có thể biết khoảnh khắc này? Ông chưa bao giờ đích thân sử dụng một chiếc máy dò nhưng ông đã nghiên cứu kỹ lưỡng cách vận hành của chúng. Bene Gesserit thường sử dụng nỗi đau nhưng chủ yếu dựa vào những Người Phân Định Sự Thật (Truthsayer). Hơn thế nữa, Hội Chị Em tin rằng một số thiết bị có thể khiến họ chịu ảnh hưởng quá mức từ Ix. Đó là một sự thừa nhận yếu kém, một dấu hiệu cho thấy họ không thể thiếu những công cụ đáng khinh đó. Teg thậm chí đã nghi ngờ rằng thái độ này bắt nguồn từ dư âm của Cuộc Thánh chiến Butlerian, sự nổi dậy chống lại những cỗ máy có thể sao chép bản chất suy nghĩ và ký ức của con người."
+    },
+    {
+      "id": "c042_p0038",
+      "en": "*Déjà vu!*",
+      "vi": "*Déjà vu!*"
+    },
+    {
+      "id": "c042_p0039",
+      "en": "Mentat logic demanded of him: *How do I know this moment?* He *knew* that he had never before been a captive. It was such a ridiculous switch of roles. The great Bashar Teg a captive? He could almost smile. But that deep sense of familiarity persisted.",
+      "vi": "Logic Mentat đòi hỏi ông phải tự hỏi: *Làm sao mình biết khoảnh khắc này?* Ông *biết* rằng mình chưa bao giờ bị giam cầm trước đây. Thật là một sự đảo ngược vai trò nực cười. Một Bashar Teg vĩ đại lại là tù nhân sao? Ông gần như muốn mỉm cười. Nhưng cảm giác quen thuộc sâu sắc đó vẫn cứ dai dẳng."
+    },
+    {
+      "id": "c042_p0040",
+      "en": "His captors positioned the hood directly over his head and began releasing the medusa contacts one at a time, fixing them to his scalp. The functionary watched his companions work, producing small signs of impatience on an otherwise emotionless face.",
+      "vi": "Những kẻ bắt giữ ông đặt chiếc mũ trùm ngay phía trên đầu ông và bắt đầu thả từng điểm tiếp xúc medusa xuống, cố định chúng vào da đầu ông. Viên chức quan sát những người đồng hành làm việc, để lộ những dấu hiệu thiếu kiên nhẫn nhỏ nhoi trên gương mặt vốn không chút cảm xúc."
+    },
+    {
+      "id": "c042_p0041",
+      "en": "Teg moved his attention across the three faces. Which one of these would act the part of “friend”? Ahhhh, yes: the one called Materly. Fascinating. Was it a form of Honored Matre? But neither of the others deferred to her as one would expect from what Teg had heard of those returning Lost Ones.",
+      "vi": "Teg chuyển sự chú ý sang ba gương mặt kia. Ai trong số họ sẽ đóng vai “người bạn”? À, phải rồi: kẻ có tên là Materly. Thật thú vị. Liệu đó có phải là một dạng thức của Honored Matre? Nhưng không ai trong hai kẻ còn lại tỏ ra nhún nhường trước bà ta như cách người ta vẫn thường làm theo những gì Teg nghe kể về những Kẻ Lạc Lối trở về."
+    },
+    {
+      "id": "c042_p0042",
+      "en": "These were people from the Scattering, though— except possibly for the square-faced male in the brown singlesuit. Teg studied the woman with care: the mat of gray hair, the quiet composure in those widely spaced green eyes, the slightly protruding chin with its sense of solidity and reliability. She had been chosen well for “friend.” Materly’s face was a map of respectability, someone you could trust. Teg saw a withdrawn quality in her, though. She was one who would also observe carefully to catch the moment when she must become involved. Surely, she was Bene Gesserit–trained at the very least.",
+      "vi": "Tuy nhiên, họ là những người đến từ Cuộc Phân Tán — ngoại trừ có lẽ là gã đàn ông mặt vuông trong bộ đồ đơn sắc màu nâu. Teg quan sát người phụ nữ một cách cẩn trọng: mái tóc xám, vẻ điềm tĩnh lặng lẽ trong đôi mắt xanh lục cách xa nhau, chiếc cằm hơi nhô ra mang lại cảm giác vững chãi và đáng tin cậy. Bà ta đã được chọn rất khéo cho vai “người bạn”. Gương mặt của Materly là một bản đồ của sự đáng kính, một người mà ngươi có thể tin tưởng. Dẫu vậy, Teg nhìn thấy một phẩm chất khép kín trong bà ta. Bà ta là kiểu người cũng sẽ quan sát kỹ lưỡng để nắm bắt thời điểm cần phải can thiệp. Chắc chắn, ít nhất bà ta cũng đã được huấn luyện bởi Bene Gesserit."
+    },
+    {
+      "id": "c042_p0043",
+      "en": "*Or trained by the Honored Matres.*",
+      "vi": "*Hoặc được huấn luyện bởi những Honored Matres.*"
+    },
+    {
+      "id": "c042_p0044",
+      "en": "They finished attaching the contacts to his head. The Gammu type swung the probe’s console into position where all three could watch the display. The probe’s screen was concealed from Teg.",
+      "vi": "Họ hoàn tất việc gắn các điểm tiếp xúc vào đầu ông. Gã kiểu Gammu xoay bảng điều khiển của thiết bị thăm dò vào vị trí để cả ba có thể cùng theo dõi màn hình. Màn hình của thiết bị bị che khuất khỏi tầm mắt của Teg."
+    },
+    {
+      "id": "c042_p0045",
+      "en": "The woman removed Teg’s gag, confirming his judgment. She would be the source of comfort. He moved his tongue around in his mouth, restoring sensation. His face and chest still felt a bit numb from the stunner that had brought him down. How long ago had that been? But if he was to believe the silent words of the functionary, Duncan had escaped.",
+      "vi": "Người phụ nữ tháo miếng bịt miệng của Teg, xác nhận phán đoán của ông. Bà ta sẽ là nguồn an ủi. Ông cử động lưỡi trong miệng để khôi phục cảm giác. Mặt và ngực ông vẫn còn hơi tê liệt do cú sốc từ thiết bị gây mê đã hạ gục ông. Chuyện đó xảy ra bao lâu rồi? Nhưng nếu ông tin vào những lời thầm lặng của viên chức kia, thì Duncan đã trốn thoát."
+    },
+    {
+      "id": "c042_p0046",
+      "en": "The Gammu type looked to the observer.",
+      "vi": "Gã kiểu Gammu nhìn về phía người quan sát."
+    },
+    {
+      "id": "c042_p0047",
+      "en": "“You may begin, Yar,” the functionary said.",
+      "vi": "“Ngươi có thể bắt đầu, Yar,” viên chức nói."
+    },
+    {
+      "id": "c042_p0048",
+      "en": "*Yar?* Teg wondered. *Curious name.* Almost had a Tleilaxu sound. But Yar was not a Face Dancer . . . or a Tleilaxu Master. Too big for one and no stigmata of the other. As one trained by the Sisterhood, Teg felt confident of this.",
+      "vi": "*Yar?* Teg tự hỏi. *Cái tên thật lạ lùng.* Nghe gần như có âm hưởng Tleilaxu. Nhưng Yar không phải là một Face Dancer... hay một Bậc thầy Tleilaxu. Hắn quá to lớn so với kiểu thứ nhất và không có những dấu hiệu đặc trưng của kiểu thứ hai. Là người được Hội Chị Em huấn luyện, Teg cảm thấy tự tin về điều này."
+    },
+    {
+      "id": "c042_p0049",
+      "en": "Yar touched a control on the probe’s console.",
+      "vi": "Yar chạm vào một nút điều khiển trên bảng điều khiển của thiết bị thăm dò."
+    },
+    {
+      "id": "c042_p0050",
+      "en": "Teg heard himself grunt with pain. Nothing had prepared him for that much pain. They must have turned their devil’s machine to maximum for the first thrust. No question about it! They knew he was a Mentat. A Mentat could remove himself from some demands of flesh. But this was excruciating! He could not escape it. Agony shivered through his entire body, threatening to blank out his consciousness. Could shere shield him from this?",
+      "vi": "Teg nghe thấy tiếng chính mình gầm lên vì đau đớn. Không gì có thể chuẩn bị cho ông trước nỗi đau khủng khiếp đến thế. Chắc chắn chúng đã vặn cỗ máy quỷ dữ của chúng lên mức tối đa ngay từ cú thúc đầu tiên. Không còn nghi ngờ gì nữa! Chúng biết ông là một Mentat. Một Mentat có thể tách mình ra khỏi một số đòi hỏi của thể xác. Nhưng nỗi đau này thật quá sức chịu đựng! Ông không thể thoát khỏi nó. Sự thống khổ run rẩy chạy dọc khắp cơ thể ông, đe dọa xóa sạch ý thức của ông. Liệu shere có thể che chở ông khỏi điều này?"
+    },
+    {
+      "id": "c042_p0051",
+      "en": "The pain diminished gradually and went away, leaving only quivering memories.",
+      "vi": "Nỗi đau giảm dần rồi biến mất, chỉ để lại những ký ức run rẩy."
+    },
+    {
+      "id": "c042_p0052",
+      "en": "Again!",
+      "vi": "Lại nữa!"
+    },
+    {
+      "id": "c042_p0053",
+      "en": "He thought suddenly that the spice agony must be like this for a Reverend Mother. Surely, there could be no greater pain. He fought to remain silent but heard himself grunting, moaning. Every ability he had ever learned, Mentat and Bene Gesserit, was called into play, keeping him from forming words, from begging for surcease, from promising to tell them anything if they would only stop.",
+      "vi": "Ông chợt nghĩ rằng nỗi đau hương liệu chắc hẳn cũng giống như thế này đối với một Thánh Mẫu. Chắc chắn, không thể có nỗi đau nào lớn hơn thế. Ông cố gắng giữ im lặng nhưng vẫn nghe thấy tiếng mình đang gầm gừ, rên rỉ. Mọi khả năng ông từng học được, từ Mentat đến Bene Gesserit, đều được huy động để ngăn ông thốt nên lời, ngăn ông cầu xin sự giải thoát, ngăn ông hứa hẹn sẽ khai bất cứ điều gì nếu chúng chịu dừng lại."
+    },
+    {
+      "id": "c042_p0054",
+      "en": "Once more the agony receded and then surged back.",
+      "vi": "Một lần nữa, nỗi thống khổ rút đi rồi lại trào dâng trở lại."
+    },
+    {
+      "id": "c042_p0055",
+      "en": "“Enough!” That was the woman. Teg groped for her name. *Materly?*",
+      "vi": "“Đủ rồi!” Đó là người phụ nữ. Teg cố nhớ lại tên bà ta. *Materly?*"
+    },
+    {
+      "id": "c042_p0056",
+      "en": "Yar spoke in a sullen voice: “He’s loaded with shere, enough to last him a year at least.” He gestured at his console. “Blank.”",
+      "vi": "Yar nói bằng giọng hằn học: “Hắn ta chứa đầy shere, đủ để kéo dài ít nhất một năm.” Hắn chỉ tay vào bảng điều khiển. “Trống rỗng.”"
+    },
+    {
+      "id": "c042_p0057",
+      "en": "Teg breathed in shallow gasps. The agony! It continued to increase despite Materly’s demand.",
+      "vi": "Teg thở hổn hển. Nỗi thống khổ! Nó vẫn tiếp tục gia tăng bất chấp yêu cầu của Materly."
+    },
+    {
+      "id": "c042_p0058",
+      "en": "“I said enough!” Materly snapped.",
+      "vi": "“Ta nói là đủ rồi!” Materly quát lên."
+    },
+    {
+      "id": "c042_p0059",
+      "en": "Such sincerity, Teg thought. He felt the pain recede, withdrawing as though every nerve were being removed from his body, pulled out like threads of the remembered agony.",
+      "vi": "Sự chân thành đến thế sao, Teg nghĩ. Ông cảm thấy nỗi đau rút đi, lùi lại như thể từng dây thần kinh đang bị rút khỏi cơ thể ông, kéo ra như những sợi chỉ của nỗi thống khổ vừa mới trải qua."
+    },
+    {
+      "id": "c042_p0060",
+      "en": "“It is wrong what we’re doing,” Materly said. “This man is—”",
+      "vi": "“Việc chúng ta đang làm là sai trái,” Materly nói. “Người đàn ông này là—”"
+    },
+    {
+      "id": "c042_p0061",
+      "en": "“He is like any other man,” Yar said. “Shall I attach the special contact to his penis?”",
+      "vi": "“Hắn cũng chỉ là một người đàn ông như bao kẻ khác,” Yar nói. “Ta có nên gắn thiết bị tiếp xúc đặc biệt vào cơ quan sinh dục của hắn không?”"
+    },
+    {
+      "id": "c042_p0062",
+      "en": "“Not while I’m here!” Materly said.",
+      "vi": "“Không được khi ta còn ở đây!” Materly nói."
+    },
+    {
+      "id": "c042_p0063",
+      "en": "Teg felt himself almost taken in by her sincerity. The last of the agony threads left his flesh and he lay there with a feeling that he had been suspended off the surface that supported him. The sense of déjà vu remained. He was here and not here. He had been here and he had not.",
+      "vi": "Teg cảm thấy mình gần như bị sự chân thành của ả đánh lừa. Những sợi chỉ thống khổ cuối cùng rời khỏi da thịt ông và ông nằm đó với cảm giác như thể mình đang lơ lửng, không còn chạm vào bề mặt đang đỡ lấy cơ thể. Cảm giác déjà vu vẫn còn đó. Ông đang ở đây mà cũng không phải ở đây. Ông đã từng ở đây và cũng chưa từng."
+    },
+    {
+      "id": "c042_p0064",
+      "en": "“They will not like it if we fail,” Yar said. “Are you prepared to face them with another failure?”",
+      "vi": "“Họ sẽ không hài lòng nếu chúng ta thất bại,” Yar nói. “Ngươi đã sẵn sàng đối mặt với họ sau một thất bại nữa chưa?”"
+    },
+    {
+      "id": "c042_p0065",
+      "en": "Materly shook her head sharply. She bent over to bring her face into Teg’s line of vision through the medusa tangle of probe contacts. “Bashar, I am sorry for what we do. Believe me. This is not of my making. Please, I find all of this disgusting. Tell us what we need to know and let me make you comfortable.”",
+      "vi": "Materly lắc đầu dứt khoát. Ả cúi người xuống để đưa khuôn mặt mình vào tầm nhìn của Teg xuyên qua mớ dây nhợ chằng chịt của các đầu dò. “Thưa Bashar, tôi rất tiếc về những gì chúng tôi đang làm. Hãy tin tôi. Đây không phải là ý muốn của tôi. Làm ơn, tôi thấy tất cả những điều này thật kinh tởm. Hãy nói cho chúng tôi biết những gì cần biết và để tôi giúp ngài cảm thấy dễ chịu hơn.”"
+    },
+    {
+      "id": "c042_p0066",
+      "en": "Teg formed a smile for her. She was good! He shifted his gaze to the watchful functionary. “Tell your masters for me. She is very good at this.”",
+      "vi": "Teg nặn ra một nụ cười cho ả. Ả diễn rất đạt! Ông chuyển ánh nhìn sang gã chức sắc đang quan sát. “Hãy nói với chủ nhân của các ngươi giúp ta. ả ta làm việc này rất giỏi.”"
+    },
+    {
+      "id": "c042_p0067",
+      "en": "Blood darkened the functionary’s face. He scowled. “Give him the maximum, Yar.” His voice was a clipped tenor without any of the deep training apparent in Materly’s voice.",
+      "vi": "Máu dồn lên mặt gã chức sắc. Hắn cau mày. “Tăng lên mức tối đa cho hắn đi, Yar.” Giọng hắn là một chất giọng nam cao cộc lốc, thiếu hẳn sự huấn luyện sâu sắc mà giọng nói của Materly thể hiện."
+    },
+    {
+      "id": "c042_p0068",
+      "en": "“Please!” Materly said. She straightened but kept her attention on Teg’s eyes.",
+      "vi": "“Làm ơn!” Materly nói. Ả đứng thẳng người dậy nhưng vẫn dán mắt vào ánh nhìn của Teg."
+    },
+    {
+      "id": "c042_p0069",
+      "en": "Teg’s Bene Gesserit teachers had taught him that: “Watch the eyes! Observe how they change focus. As the focus moves outward, the awareness moves inward.”",
+      "vi": "Các giáo viên Bene Gesserit của Teg đã dạy ông điều đó: “Hãy quan sát đôi mắt! Để ý cách chúng thay đổi tiêu cự. Khi tiêu cự di chuyển ra ngoài, nhận thức sẽ hướng vào bên trong.”"
+    },
+    {
+      "id": "c042_p0070",
+      "en": "He focused deliberately on her nose. It was not an ugly face. Rather distinctive. He wondered what the figure might be under those bulky clothes.",
+      "vi": "Ông cố tình tập trung vào mũi của ả. Đó không phải là một khuôn mặt xấu xí. Ngược lại còn khá đặc biệt. Ông tự hỏi hình dáng bên dưới lớp áo cồng kềnh kia sẽ như thế nào."
+    },
+    {
+      "id": "c042_p0071",
+      "en": "“Yar!” That was the functionary.",
+      "vi": "“Yar!” Đó là tiếng của gã chức sắc."
+    },
+    {
+      "id": "c042_p0072",
+      "en": "Yar adjusted something on his console and pressed a switch.",
+      "vi": "Yar điều chỉnh thứ gì đó trên bảng điều khiển và nhấn một công tắc."
+    },
+    {
+      "id": "c042_p0073",
+      "en": "The agony that surged through Teg now told him the previous level had, indeed, been lower. With the new pain came an odd clarity. Teg found himself almost capable of removing his awareness from this intrusion. All of that pain was happening to someone else. He had found a haven where little touched him. There was pain. Agony even. He accepted reports about these sensations. That was partly the shere’s doing, of course. He knew that and was thankful.",
+      "vi": "Cơn đau trào dâng qua người Teg lúc này cho ông biết rằng mức độ trước đó quả thực vẫn còn nhẹ. Cùng với nỗi đau mới là một sự minh mẫn kỳ lạ. Teg nhận thấy mình gần như có khả năng tách nhận thức ra khỏi sự xâm nhập này. Tất cả nỗi đau đó đang xảy ra với một người nào đó khác. Ông đã tìm thấy một nơi trú ẩn mà ở đó chẳng có gì chạm tới được mình. Có đau đớn. Thậm chí là thống khổ. Ông chấp nhận các báo cáo về những cảm giác này. Tất nhiên, đó một phần là nhờ công của shere. Ông biết điều đó và cảm thấy biết ơn."
+    },
+    {
+      "id": "c042_p0074",
+      "en": "Materly’s voice intruded: “I think we’re losing him. Better ease off.”",
+      "vi": "Giọng Materly chen vào: “Tôi nghĩ chúng ta sắp mất hắn rồi. Tốt hơn là nên giảm bớt.”"
+    },
+    {
+      "id": "c042_p0075",
+      "en": "Another voice responded but the sound faded into stillness before Teg could identify the words. He realized abruptly that he had no anchor point for his awareness. Stillness! He thought he heard his heart beating rapidly in fear but he was not sure. All was stillness, profound quiet with nothing behind it.",
+      "vi": "Một giọng nói khác đáp lại nhưng âm thanh mờ dần vào sự tĩnh lặng trước khi Teg kịp nhận ra những từ ngữ đó. Ông đột ngột nhận ra mình không còn điểm tựa nào cho nhận thức. Tĩnh lặng! Ông nghĩ mình nghe thấy tiếng tim đập nhanh vì sợ hãi nhưng ông không chắc chắn. Tất cả chỉ là sự tĩnh lặng, một khoảng lặng sâu thẳm không có gì phía sau."
+    },
+    {
+      "id": "c042_p0076",
+      "en": "*Am I still alive?*",
+      "vi": "*Mình còn sống không?*"
+    },
+    {
+      "id": "c042_p0077",
+      "en": "He found a heartbeat then, but no certainty that it was his own. *Thump-thump! Thump-thump!* It was a sensation of movement and no sound. He could not fix the source.",
+      "vi": "Sau đó ông tìm thấy một nhịp tim, nhưng không chắc chắn đó có phải là của mình hay không. *Thình thịch! Thình thịch!* Đó là cảm giác của sự chuyển động mà không có âm thanh. Ông không thể xác định được nguồn gốc."
+    },
+    {
+      "id": "c042_p0078",
+      "en": "*What is happening to me?*",
+      "vi": "*Chuyện gì đang xảy ra với mình vậy?*"
+    },
+    {
+      "id": "c042_p0079",
+      "en": "Words blazoned in brilliant white against a black background played across his visual centers:",
+      "vi": "Những từ ngữ hiện lên rực rỡ sắc trắng trên nền đen chạy ngang qua trung tâm thị giác của ông:"
+    },
+    {
+      "id": "c042_p0080",
+      "en": "“I’m back to one-third.”",
+      "vi": "“Tôi đã quay lại mức một phần ba.”"
+    },
+    {
+      "id": "c042_p0081",
+      "en": "“Leave it at that. See if we can read him through his physical reactions.”",
+      "vi": "“Cứ để như vậy đi. Xem thử chúng ta có thể đọc được hắn thông qua những phản ứng vật lý hay không.”"
+    },
+    {
+      "id": "c042_p0082",
+      "en": "“Can he still hear us?”",
+      "vi": "“Hắn còn nghe thấy chúng ta không?”"
+    },
+    {
+      "id": "c042_p0083",
+      "en": "“Not consciously.”",
+      "vi": "“Không còn nhận thức được nữa.”"
+    },
+    {
+      "id": "c042_p0084",
+      "en": "None of Teg’s instructions had told him a probe could do its evil work in the presence of shere. But they called this a T-probe. Could bodily reactions provide a clue to suppressed thoughts? Were there revelations to be explored by physical means?",
+      "vi": "Không một chỉ dẫn nào của Teg từng đề cập rằng một thiết bị thăm dò có thể thực hiện công việc tàn độc của nó ngay cả khi có sự hiện diện của shere. Nhưng họ gọi đây là một thiết bị thăm dò T. Liệu những phản ứng cơ thể có thể cung cấp manh mối cho những suy nghĩ bị kìm nén? Liệu có những bí mật nào có thể được khai thác bằng các phương tiện vật lý?"
+    },
+    {
+      "id": "c042_p0085",
+      "en": "Again, words played against Teg’s visual centers: “Is he still isolated?”",
+      "vi": "Một lần nữa, những từ ngữ hiện lên trước trung tâm thị giác của Teg: “Hắn đã bị cô lập hoàn toàn chưa?”"
+    },
+    {
+      "id": "c042_p0086",
+      "en": "“Completely.”",
+      "vi": "“Hoàn toàn rồi.”"
+    },
+    {
+      "id": "c042_p0087",
+      "en": "“Make sure. Take him a little deeper.”",
+      "vi": "“Hãy chắc chắn về điều đó. Đẩy hắn sâu hơn một chút nữa.”"
+    },
+    {
+      "id": "c042_p0088",
+      "en": "Teg tried to lift his awareness above his fears.",
+      "vi": "Teg cố gắng nâng cao nhận thức của mình vượt lên trên những nỗi sợ hãi."
+    },
+    {
+      "id": "c042_p0089",
+      "en": "*I must remain in control!*",
+      "vi": "*Ta phải giữ quyền kiểm soát!*"
+    },
+    {
+      "id": "c042_p0090",
+      "en": "What might his body reveal if he had no contact with it? He could imagine what they were doing and his mind registered panic but his flesh could not feel it.",
+      "vi": "Cơ thể ông sẽ tiết lộ điều gì nếu ông không còn kết nối với nó? Ông có thể hình dung ra những gì họ đang làm và tâm trí ông ghi nhận sự hoảng loạn, nhưng da thịt ông lại không thể cảm nhận được điều đó."
+    },
+    {
+      "id": "c042_p0091",
+      "en": "*Isolate the subject. Give him nowhere to seat his identity.*",
+      "vi": "*Cô lập đối tượng. Không để hắn có nơi nào để đặt bản sắc của mình.*"
+    },
+    {
+      "id": "c042_p0092",
+      "en": "Who had said that? Someone. The sense of déjà vu returned in full force.",
+      "vi": "Ai đã nói câu đó? Một kẻ nào đó. Cảm giác déjà vu quay trở lại mạnh mẽ."
+    },
+    {
+      "id": "c042_p0093",
+      "en": "*I am a Mentat,* he reminded himself. *My mind and its workings are my center.* He possessed experiences and memories upon which a center could rely.",
+      "vi": "*Ta là một Mentat,* ông tự nhắc nhở bản thân. *Tâm trí ta và sự vận hành của nó chính là trung tâm của ta.* Ông sở hữu những trải nghiệm và ký ức mà một trung tâm có thể dựa vào."
+    },
+    {
+      "id": "c042_p0094",
+      "en": "Pain returned. Sounds. Loud! Much too loud!",
+      "vi": "Cơn đau quay trở lại. Những âm thanh. Lớn! Quá lớn!"
+    },
+    {
+      "id": "c042_p0095",
+      "en": "“He’s hearing again.” That was Yar.",
+      "vi": "“Hắn đang nghe lại được rồi.” Đó là Yar."
+    },
+    {
+      "id": "c042_p0096",
+      "en": "“How can that be?” The functionary’s tenor.",
+      "vi": "“Sao có thể như vậy được?” Giọng nam cao của viên chức nọ."
+    },
+    {
+      "id": "c042_p0097",
+      "en": "“Perhaps you’ve set it too low.” Materly.",
+      "vi": "“Có lẽ anh đã đặt mức quá thấp.” Materly đáp."
+    },
+    {
+      "id": "c042_p0098",
+      "en": "Teg tried to open his eyes. The lids would not obey. He remembered then. They had called it a T-probe. This was no Ixian device. This was something from the Scattering. He could identify where it took over his muscles and senses. It was like another person sharing his flesh, preempting his own reactive patterns. He allowed himself to follow the workings of this machine’s intrusions. It was a hellish device! It could order him to blink, fart, gasp, shit, piss—anything. It could command his body as though he had no thinking part in his own behavior. He was relegated to the role of observer.",
+      "vi": "Teg cố gắng mở mắt. Đôi mi không chịu tuân lệnh. Lúc đó ông mới nhớ ra. Họ gọi nó là thiết bị thăm dò T. Đây không phải là một thiết bị của người Ix. Đây là thứ gì đó đến từ vùng Phân tán. Ông có thể xác định được nơi nó chiếm quyền điều khiển cơ bắp và các giác quan của mình. Nó giống như một kẻ khác đang chia sẻ da thịt với ông, chiếm đoạt các kiểu phản xạ của chính ông. Ông để mặc bản thân đi theo sự vận hành của những xâm nhập từ cỗ máy này. Thật là một thiết bị địa ngục! Nó có thể ra lệnh cho ông chớp mắt, xì hơi, thở dốc, đại tiện, tiểu tiện—bất cứ thứ gì. Nó có thể điều khiển cơ thể ông như thể ông không hề có phần tư duy trong chính hành vi của mình. Ông bị đẩy xuống vai trò của một kẻ quan sát."
+    },
+    {
+      "id": "c042_p0099",
+      "en": "Odors assailed him—disgusting odors. He would not command himself to frown but he thought of frowning. That was sufficient. These odors had been elicited by the probe. It was playing his senses, learning them.",
+      "vi": "Những mùi hôi thối tấn công ông—những mùi thật kinh tởm. Ông không ra lệnh cho mình cau mày nhưng ông đã nghĩ đến việc cau mày. Thế là đủ. Những mùi này đã bị thiết bị thăm dò khơi gợi ra. Nó đang chơi đùa với các giác quan của ông, đang học hỏi chúng."
+    },
+    {
+      "id": "c042_p0100",
+      "en": "“Do you have enough to read him?” The functionary’s tenor.",
+      "vi": "“Anh đã có đủ dữ liệu để đọc hắn chưa?” Giọng nam cao của viên chức nọ hỏi."
+    },
+    {
+      "id": "c042_p0101",
+      "en": "“He’s still hearing us!” Yar.",
+      "vi": "“Hắn vẫn nghe thấy chúng ta!” Yar nói."
+    },
+    {
+      "id": "c042_p0102",
+      "en": "“Damn all Mentats!” Materly.",
+      "vi": "“Chết tiệt lũ Mentat!” Materly rủa."
+    },
+    {
+      "id": "c042_p0103",
+      "en": "“Dit, Dat, and Dot,” Teg said, naming the puppets of the Winter Show from his childhood on long-ago Lernaeus.",
+      "vi": "“Dit, Dat, và Dot,” Teg lẩm bẩm, gọi tên những con rối trong chương trình Mùa Đông từ thuở ấu thơ của ông trên hành tinh Lernaeus xa xôi."
+    },
+    {
+      "id": "c042_p0104",
+      "en": "“He’s talking!” The functionary.",
+      "vi": "“Hắn đang nói kìa!” Viên chức nọ thốt lên."
+    },
+    {
+      "id": "c042_p0105",
+      "en": "Teg felt his awareness being blocked off by the machine. Yar was doing something at the console. Still, Teg knew his own Mentat logic had told him something vital: These three were puppets. Only the puppet masters were important. How the puppets moved—that told you what the puppet masters were doing.",
+      "vi": "Teg cảm thấy nhận thức của mình đang bị cỗ máy phong tỏa. Yar đang thao tác gì đó trên bảng điều khiển. Dẫu vậy, Teg biết logic Mentat của chính mình đã mách bảo ông một điều sống còn: Ba kẻ này chỉ là những con rối. Chỉ có những kẻ giật dây mới là quan trọng. Cách những con rối di chuyển—điều đó cho ông biết những kẻ giật dây đang làm gì."
+    },
+    {
+      "id": "c042_p0106",
+      "en": "The probe continued to intrude. Despite the force being applied, Teg felt his awareness matching the thing. It was learning him but he was also learning it.",
+      "vi": "Thiết bị thăm dò tiếp tục xâm nhập. Bất chấp lực tác động đang áp đặt lên, Teg cảm thấy nhận thức của mình đang bắt kịp với thứ đó. Nó đang học hỏi ông, nhưng ông cũng đang học hỏi nó."
+    },
+    {
+      "id": "c042_p0107",
+      "en": "He understood now. The whole spectrum of his senses could be copied into this T-probe and identified, tagged for Yar to call up when needed. An organic chain of responses existed within Teg. The machine could trace those out as though it made a duplicate of him. The shere and his Mentat resistance shunted the searchers away from his memories but everything else could be copied.",
+      "vi": "Giờ thì ông đã hiểu. Toàn bộ phổ giác quan của ông có thể được sao chép vào thiết bị thăm dò T này và được nhận diện, gắn thẻ để Yar triệu hồi khi cần. Một chuỗi phản ứng hữu cơ tồn tại bên trong Teg. Cỗ máy có thể lần theo những chuỗi đó như thể nó tạo ra một bản sao của ông. Khả năng tập trung và sự kháng cự Mentat của ông đã đẩy những kẻ tìm kiếm ra xa khỏi các ký ức, nhưng mọi thứ khác đều có thể bị sao chép."
+    },
+    {
+      "id": "c042_p0108",
+      "en": "*It will not think like me,* he reassured himself.",
+      "vi": "*Nó sẽ không thể suy nghĩ giống ta,* ông tự trấn an bản thân."
+    },
+    {
+      "id": "c042_p0109",
+      "en": "The machine would not be the same as his nerves and flesh. It would not have Teg-memories or Teg-experiences. It had not been born of woman. It had never traveled down a birth canal and emerged into this astonishing universe.",
+      "vi": "Cỗ máy sẽ không thể giống như những dây thần kinh và da thịt của ông. Nó sẽ không có những ký ức của Teg hay những trải nghiệm của Teg. Nó không được sinh ra từ người phụ nữ. Nó chưa bao giờ đi qua ống sinh và bước vào vũ trụ kinh ngạc này."
+    },
+    {
+      "id": "c042_p0110",
+      "en": "Part of Teg’s awareness applied a memory marker, telling him that this observation revealed something about the ghola.",
+      "vi": "Một phần nhận thức của Teg đặt một dấu ấn ký ức, nhắc nhở ông rằng quan sát này hé lộ điều gì đó về ghol."
+    },
+    {
+      "id": "c042_p0111",
+      "en": "*Duncan was decanted from an axlotl tank.*",
+      "vi": "*Duncan được chiết xuất từ một bể chứa axlotl.*"
+    },
+    {
+      "id": "c042_p0112",
+      "en": "The observation came to Teg with a sudden sharp biting of acid on his tongue.",
+      "vi": "Quan sát đó ập đến với Teg cùng một cảm giác axit sắc lẹm trên đầu lưỡi."
+    },
+    {
+      "id": "c042_p0113",
+      "en": "*The T-probe again!*",
+      "vi": "*Thiết bị thăm dò T lại tác động!*"
+    },
+    {
+      "id": "c042_p0114",
+      "en": "Teg allowed himself to flow through a multiple simultaneous awareness. He followed the T-probe’s workings and continued to explore this observation about the ghola, all the while listening for Dit, Dat, and Dot. The three puppets were oddly silent. Yes, waiting for their T-probe to complete its task.",
+      "vi": "Teg thả lỏng bản thân để trôi theo một nhận thức đa chiều đồng thời. Ông dõi theo sự vận hành của thiết bị thăm dò T và tiếp tục khám phá quan sát về ghol này, trong khi vẫn lắng nghe Dit, Dat, và Dot. Ba con rối im lặng một cách kỳ lạ. Phải rồi, chúng đang đợi thiết bị thăm dò T hoàn tất nhiệm vụ."
+    },
+    {
+      "id": "c042_p0115",
+      "en": "*The ghola:* Duncan was an extension of cells that *had* been born of a woman impregnated by a man.",
+      "vi": "*Ghol:* Duncan là một phần mở rộng của những tế bào *đã từng* được sinh ra từ một người phụ nữ được thụ thai bởi một người đàn ông."
+    },
+    {
+      "id": "c042_p0116",
+      "en": "*Machine and ghola!*",
+      "vi": "*Máy móc và ghol!*"
+    },
+    {
+      "id": "c042_p0117",
+      "en": "Observation: *The machine cannot share that birth experience except in a remotely vicarious way sure to miss important personal nuances.*",
+      "vi": "Quan sát: *Cỗ máy không thể chia sẻ trải nghiệm sinh nở đó ngoại trừ theo một cách gián tiếp xa vời, chắc chắn sẽ bỏ lỡ những sắc thái cá nhân quan trọng.*"
+    },
+    {
+      "id": "c042_p0118",
+      "en": "Just as it was missing other things in him right now.",
+      "vi": "Cũng giống như cách nó đang bỏ lỡ những điều khác trong ông ngay lúc này."
+    },
+    {
+      "id": "c042_p0119",
+      "en": "The T-probe was replaying smells. With each induced odor, memories revealed their presence in Teg’s mind. He felt the great speed of the T-probe but his own awareness lived outside of that headlong rushing search, able to entangle him for as long as he desired in the memories being called up here.",
+      "vi": "Thiết bị thăm dò T đang phát lại những mùi hương. Với mỗi mùi hương được gợi lên, các ký ức lại lộ diện trong tâm trí Teg. Ông cảm nhận được tốc độ kinh khủng của thiết bị thăm dò T, nhưng nhận thức của chính ông lại sống bên ngoài cuộc tìm kiếm vội vã đó, có khả năng níu giữ ông lâu bao nhiêu tùy thích trong những ký ức đang được triệu hồi tại đây."
+    },
+    {
+      "id": "c042_p0120",
+      "en": "*There!*",
+      "vi": "*Đó rồi!*"
+    },
+    {
+      "id": "c042_p0121",
+      "en": "That was the hot wax he had spilled on his left hand when only fourteen and a student in the Bene Gesserit school. He recalled school and laboratory as though his only existence were there at this moment. *The school is attached to Chapter House.* By being admitted here, Teg knew he had the blood of Siona in his veins. No prescient could track him here.",
+      "vi": "Đó là giọt sáp nóng ông từng làm đổ lên bàn tay trái khi mới mười bốn tuổi và còn là một học viên tại trường Bene Gesserit. Ông hồi tưởng lại ngôi trường và phòng thí nghiệm như thể toàn bộ sự tồn tại của mình lúc này chỉ gói gọn ở đó. *Ngôi trường này gắn liền với Chapter House.* Bằng cách được nhận vào đây, Teg biết mình mang dòng máu của Siona trong huyết quản. Không một kẻ tiên tri nào có thể lần ra dấu vết ông tại nơi này."
+    },
+    {
+      "id": "c042_p0122",
+      "en": "He saw the lab and smelled the wax—a compound of artificial esters and the natural product of bees kept by failed Sisters and their helpers. He turned his memory to a moment when he watched bees and people at their labors in the apple orchards.",
+      "vi": "Ông nhìn thấy phòng thí nghiệm và ngửi thấy mùi sáp—một hợp chất của các este nhân tạo và sản phẩm tự nhiên từ những đàn ong do các Nữ tu thất bại cùng những người giúp việc của họ nuôi dưỡng. Ông hướng ký ức về khoảnh khắc mình quan sát lũ ong và con người làm việc trong các vườn táo."
+    },
+    {
+      "id": "c042_p0123",
+      "en": "The workings of the Bene Gesserit social structure appeared so complicated until you saw through to the necessities: food, clothing, warmth, communication, learning, protection from enemies (a subset of the survival drive). Bene Gesserit survival took some adjustments before it could be understood. They did not procreate for the sake of humankind in general. No unmonitored racial involvement! They procreated to extend their own powers, to continue the Bene Gesserit, deeming that a sufficient service to humankind. Perhaps it was. Procreative motivation went deep and the Sisterhood was so thorough.",
+      "vi": "Cách vận hành cấu trúc xã hội của Bene Gesserit trông có vẻ phức tạp cho đến khi bạn nhìn thấu được những nhu cầu thiết yếu: thực phẩm, quần áo, sự ấm áp, giao tiếp, học tập, và sự bảo vệ khỏi kẻ thù (một nhánh của bản năng sinh tồn). Sự sinh tồn của Bene Gesserit cần một vài điều chỉnh trước khi có thể được thấu hiểu. Họ không sinh sản vì lợi ích của nhân loại nói chung. Không có sự can thiệp chủng tộc nào mà không được giám sát! Họ sinh sản để mở rộng quyền năng của chính mình, để duy trì Bene Gesserit, coi đó là sự phục vụ đủ đầy cho nhân loại. Có lẽ là vậy. Động cơ sinh sản ăn sâu vào tiềm thức và Hội Nữ tu vốn dĩ vô cùng thấu đáo."
+    },
+    {
+      "id": "c042_p0124",
+      "en": "A new smell assailed him.",
+      "vi": "Một mùi hương mới ập đến tấn công ông."
+    },
+    {
+      "id": "c042_p0125",
+      "en": "He recognized the wet wool of his clothing as he came into the command pod after the Battle of Ponciard. The smell filled his nostrils and elicited the ozone of the pod’s instruments, the sweat of the other occupants. *Wool!* The Sisterhood had always thought it a bit odd of him, the way he preferred natural fabrics and shunned the synthetics turned out in captive factories.",
+      "vi": "Ông nhận ra mùi len ẩm trên quần áo mình khi bước vào khoang chỉ huy sau Trận Ponciard. Mùi hương tràn ngập trong cánh mũi và gợi lên mùi ozone từ các thiết bị trong khoang, cùng mùi mồ hôi của những người khác. *Len!* Hội Nữ tu luôn nghĩ cách ông ưa chuộng vải tự nhiên và xa lánh các loại vải tổng hợp được sản xuất trong các nhà máy tù túng là một điều gì đó khá kỳ quặc."
+    },
+    {
+      "id": "c042_p0126",
+      "en": "No more did he care for chairdogs.",
+      "vi": "Ông cũng chẳng còn mặn mà gì với những chiếc ghế sinh học chairdog."
+    },
+    {
+      "id": "c042_p0127",
+      "en": "*I don’t like the smells of oppression in any form.*",
+      "vi": "*Ta không thích mùi vị của sự áp bức dưới bất kỳ hình thức nào.*"
+    },
+    {
+      "id": "c042_p0128",
+      "en": "Did these puppets—Dit, Dat, and Dot—know how oppressed they were?",
+      "vi": "Liệu những con rối này—Dit, Dat và Dot—có biết chúng đang bị áp bức đến nhường nào không?"
+    },
+    {
+      "id": "c042_p0129",
+      "en": "Mentat logic sneered at him. Were not wool fabrics also a product of captive factories?",
+      "vi": "Logic Mentat nhếch mép cười nhạo ông. Chẳng phải vải len cũng là sản phẩm của các nhà máy tù túng đó sao?"
+    },
+    {
+      "id": "c042_p0130",
+      "en": "It was different.",
+      "vi": "Nó khác biệt."
+    },
+    {
+      "id": "c042_p0131",
+      "en": "Part of him argued otherwise. Synthetics could be stored almost indefinitely. Look how long they had endured in the nullentropy bins of the Harkonnen no-globe.",
+      "vi": "Một phần trong ông phản bác điều đó. Các loại vải tổng hợp có thể được lưu trữ gần như vô thời hạn. Hãy nhìn xem chúng đã tồn tại bao lâu trong các thùng chứa entropy bằng không của no-globe nhà Harkonnen."
+    },
+    {
+      "id": "c042_p0132",
+      "en": "“I still prefer woolens and cottons!”",
+      "vi": "“Tôi vẫn thích đồ len và đồ cotton hơn!”"
+    },
+    {
+      "id": "c042_p0133",
+      "en": "*So be it!*",
+      "vi": "*Cứ như vậy đi!*"
+    },
+    {
+      "id": "c042_p0134",
+      "en": "“But how did I come by such a preference?”",
+      "vi": "“Nhưng làm sao tôi lại có sở thích như thế này?”"
+    },
+    {
+      "id": "c042_p0135",
+      "en": "*It is an Atreides prejudice. You inherited it.*",
+      "vi": "*Đó là một định kiến của nhà Atreides. Ngươi đã thừa hưởng nó.*"
+    },
+    {
+      "id": "c042_p0136",
+      "en": "Teg shunted the smells aside and concentrated on the total movement of the intrusive probe. He found presently that he could anticipate the thing. It was a new muscle. He allowed himself to flex it while he continued to examine the induced memories for valuable insights.",
+      "vi": "Teg gạt những mùi hương sang một bên và tập trung vào chuyển động tổng thể của thiết bị thăm dò đang xâm nhập. Ông nhận ra mình có thể tiên liệu được thứ đó. Đó là một cơ bắp mới. Ông cho phép mình vận dụng nó trong khi tiếp tục kiểm tra các ký ức được gợi lên để tìm kiếm những hiểu biết giá trị."
+    },
+    {
+      "id": "c042_p0137",
+      "en": "*I sit outside my mother’s door on Lernaeus.*",
+      "vi": "*Ta đang ngồi bên ngoài cửa phòng mẹ trên hành tinh Lernaeus.*"
+    },
+    {
+      "id": "c042_p0138",
+      "en": "Teg removed part of his awareness and watched the scene: age eleven. He is talking to a small Bene Gesserit acolyte who came as part of the escort for Somebody Important. The acolyte is a tiny thing with red-blond hair and a doll’s face. Upturned nose, green-gray eyes. The SI is a black-robed Reverend Mother of truly ancient appearance. She has gone behind that nearby door with Teg’s mother. The acolyte, who is named Carlana, is trying her fledgling skills on the young son of the house.",
+      "vi": "Teg tách một phần nhận thức ra và quan sát cảnh tượng: năm ông mười một tuổi. Ông đang nói chuyện với một nữ tu tập sự nhỏ tuổi của Bene Gesserit, người đi cùng trong đoàn hộ tống cho một Nhân vật Quan trọng. Cô bé là một sinh vật nhỏ nhắn với mái tóc vàng đỏ và khuôn mặt như búp bê. Chiếc mũi hếch, đôi mắt màu xanh xám. Nhân vật Quan trọng kia là một Thánh Mẫu (Reverend Mother) mặc áo choàng đen với vẻ ngoài thực sự cổ kính. Bà đã đi vào sau cánh cửa gần đó cùng với mẹ của Teg. Cô nữ tu tập sự, tên là Carlana, đang cố gắng thử nghiệm những kỹ năng non nớt của mình lên cậu con trai nhỏ của gia đình."
+    },
+    {
+      "id": "c042_p0139",
+      "en": "Before Carlana utters twenty words, Miles Teg recognizes the pattern. She is trying to pry information out of him! This was one of the first lessons in delicate dissembling taught by his mother. There were, after all, people who might question a young boy about a Reverend Mother’s household, hoping thereby to gain salable information. There is always a market for data about Reverend Mothers.",
+      "vi": "Trước khi Carlana kịp thốt ra hai mươi từ, Miles Teg đã nhận ra mô thức đó. Cô bé đang cố gắng moi thông tin từ ông! Đây là một trong những bài học đầu tiên về sự che đậy tinh vi mà mẹ ông đã dạy. Suy cho cùng, luôn có những kẻ có thể chất vấn một cậu bé về gia đình của một Thánh Mẫu, với hy vọng thu thập được thông tin có giá trị trao đổi. Luôn có một thị trường cho những dữ liệu về các Thánh Mẫu."
+    },
+    {
+      "id": "c042_p0140",
+      "en": "His mother explained: “You judge the questioner and fit your responses according to the susceptibilities.” None of this would have served against a full Reverend Mother, but against an acolyte, especially this one!",
+      "vi": "Mẹ ông từng giải thích: “Con hãy đánh giá kẻ đặt câu hỏi và điều chỉnh câu trả lời của mình cho phù hợp với những điểm yếu của họ.” Chẳng có bài học nào trong số đó có tác dụng trước một Thánh Mẫu thực thụ, nhưng đối với một nữ tu tập sự, đặc biệt là cô bé này, thì lại khác!"
+    },
+    {
+      "id": "c042_p0141",
+      "en": "For Carlana, he produces an appearance of coy reluctance. Carlana has an inflated view of her own attractions. He allows her to overcome his reluctance after a suitable marshaling of her forces. What she gets is a handful of lies, which, if she ever repeats them to the SI behind that closed door, are sure to win Carlana a severe censuring if not something more painful.",
+      "vi": "Đối với Carlana, ông giả vờ tỏ ra e dè một cách ngượng ngùng. Carlana vốn có cái nhìn quá cao về sức hút của bản thân. Ông để cho cô bé vượt qua sự e dè của mình sau khi cô đã huy động đủ các chiêu trò. Thứ mà cô bé nhận được chỉ là một nắm những lời nói dối, và nếu cô bé đem chúng kể lại cho Nhân vật Quan trọng đằng sau cánh cửa đóng kín kia, chắc chắn Carlana sẽ phải nhận một sự khiển trách nghiêm khắc, nếu không muốn nói là một hình phạt đau đớn hơn."
+    },
+    {
+      "id": "c042_p0142",
+      "en": "*Words from Dit, Dat, and Dot:* “I think we have him now.”",
+      "vi": "*Những lời từ Dit, Dat và Dot:* “Tôi nghĩ chúng ta đã tóm được hắn rồi.”"
+    },
+    {
+      "id": "c042_p0143",
+      "en": "Teg recognized Yar’s voice yanking him out of old memories. *“Fit your responses according to the susceptibilities.”* Teg heard the words in his mother’s voice.",
+      "vi": "Teg nhận ra giọng của Yar đang lôi ông ra khỏi những ký ức xa xưa. *“Điều chỉnh câu trả lời của mình cho phù hợp với những điểm yếu của họ.”* Teg nghe thấy những lời đó bằng chính giọng nói của mẹ mình."
+    },
+    {
+      "id": "c042_p0144",
+      "en": "*Puppets.*",
+      "vi": "*Những con rối.*"
+    },
+    {
+      "id": "c042_p0145",
+      "en": "*Puppet masters.*",
+      "vi": "*Những kẻ giật dây.*"
+    },
+    {
+      "id": "c042_p0146",
+      "en": "The functionary speaks: “Ask the simulation where they have taken the ghola.”",
+      "vi": "Viên chức lên tiếng: “Hãy hỏi mô phỏng xem chúng đã mang ghola đi đâu.”"
+    },
+    {
+      "id": "c042_p0147",
+      "en": "Silence and then a faint humming.",
+      "vi": "Sự im lặng bao trùm, rồi tiếp đó là một tiếng vo ve yếu ớt."
+    },
+    {
+      "id": "c042_p0148",
+      "en": "“I’m not getting anything.” Yar.",
+      "vi": "“Tôi chẳng thu được gì cả.” Yar nói."
+    },
+    {
+      "id": "c042_p0149",
+      "en": "Teg hears their voices with painful sensitivity. He forces his eyes to open against the opposing commands of the probe.",
+      "vi": "Teg nghe thấy giọng nói của chúng với sự nhạy cảm đau đớn. Ông cố gắng mở mắt bất chấp những mệnh lệnh trái ngược từ thiết bị thăm dò."
+    },
+    {
+      "id": "c042_p0150",
+      "en": "“Look!” Yar says.",
+      "vi": "“Nhìn kìa!” Yar nói."
+    },
+    {
+      "id": "c042_p0151",
+      "en": "Three sets of eyes stare back at Teg. How slowly they move. Dit, Dat, and Dot: the eyes go blink . . . blink . . . at least a minute between blinks. Yar is reaching for something on his console. His fingers will take a week to reach their destination.",
+      "vi": "Ba cặp mắt trân trân nhìn lại Teg. Chúng di chuyển chậm chạp làm sao. Dit, Dat và Dot: đôi mắt chớp... rồi chớp... ít nhất một phút mới chớp một lần. Yar đang với tay tới thứ gì đó trên bảng điều khiển. Những ngón tay của hắn chắc phải mất cả tuần mới chạm tới đích."
+    },
+    {
+      "id": "c042_p0152",
+      "en": "Teg explores the bindings on his hands and arms. Ordinary rope! Taking his time, he squirms his fingers into contact with the knots. They loosen, slowly at first, and then flying apart. He moves on to the straps holding him to the sling litter. These are easier: simple slip locks. Yar’s hand is not even a fourth of the way to the console.",
+      "vi": "Teg thăm dò những sợi dây trói trên tay và cánh tay mình. Dây thừng bình thường! Không vội vã, ông cựa quậy các ngón tay để chạm vào các nút thắt. Chúng nới lỏng ra, ban đầu chậm chạp, rồi sau đó tuột hẳn ra. Ông chuyển sang những dây đai giữ mình trên cáng cứu thương. Những cái này dễ hơn: chỉ là khóa trượt đơn giản. Bàn tay của Yar thậm chí còn chưa đi được một phần tư quãng đường tới bảng điều khiển."
+    },
+    {
+      "id": "c042_p0153",
+      "en": "Blink . . . blink . . . blink . . .",
+      "vi": "Chớp... chớp... chớp..."
+    },
+    {
+      "id": "c042_p0154",
+      "en": "The three sets of eyes show faint surprise.",
+      "vi": "Ba cặp mắt lộ vẻ ngạc nhiên yếu ớt."
+    },
+    {
+      "id": "c042_p0155",
+      "en": "Teg releases himself from the medusa tangle of probe contacts. *Pop-pop-pop!* The grippers fly away from him. He is surprised to notice a slow start of bleeding on the back of his right hand where it has brushed the probe contacts aside.",
+      "vi": "Teg tự giải thoát mình khỏi mớ dây nhợ chằng chịt của các đầu dò. *Phựt-phựt-phựt!* Các kẹp giữ văng ra khỏi người ông. Ông ngạc nhiên khi thấy một vệt máu bắt đầu rỉ ra chậm chạp trên mu bàn tay phải, nơi ông đã gạt các đầu dò sang một bên."
+    },
+    {
+      "id": "c042_p0156",
+      "en": "Mentat projection: *I am moving with dangerous speed.*",
+      "vi": "Dự phóng Mentat: *Mình đang di chuyển với tốc độ nguy hiểm.*"
+    },
+    {
+      "id": "c042_p0157",
+      "en": "But now he is off the litter. Functionary is reaching a slow-slow hand toward a bulge in a side pocket. Teg’s hand crushes the functionary’s throat. Functionary will never again touch that little lasgun he always carries. Yar’s outstretched hand is still not a third of the way to the probe console. There is definite surprise in his eyes, though. Teg doubts that the man even sees the hand that breaks his neck. Materly is moving a bit faster. Her left foot is coming toward where Teg had been just the flick of an instant previously. Still too slow! Materly’s head is thrown back, the throat exposed for Teg’s down-chopping hand.",
+      "vi": "Nhưng giờ ông đã rời khỏi cáng. Viên chức đang đưa bàn tay chậm-chậm tới chỗ phồng lên trong túi áo bên. Bàn tay của Teg nghiền nát cổ họng của gã. Viên chức sẽ không bao giờ còn có thể chạm vào khẩu súng laser nhỏ mà gã luôn mang theo nữa. Bàn tay đang vươn ra của Yar vẫn chưa đi được một phần ba quãng đường tới bảng điều khiển dò tìm. Tuy nhiên, trong mắt hắn hiện rõ sự ngạc nhiên. Teg nghi ngờ rằng gã thậm chí còn không nhìn thấy bàn tay đã bẻ gãy cổ mình. Materly đang di chuyển nhanh hơn một chút. Bàn chân trái của ả đang hướng về nơi Teg vừa đứng chỉ một khoảnh khắc trước đó. Vẫn quá chậm! Đầu của Materly bị hất ngược ra sau, để lộ cổ họng cho cú chặt tay từ trên xuống của Teg."
+    },
+    {
+      "id": "c042_p0158",
+      "en": "How slowly they fall to the floor!",
+      "vi": "Chúng ngã xuống sàn chậm chạp làm sao!"
+    },
+    {
+      "id": "c042_p0159",
+      "en": "Teg became aware of perspiration pouring from him but he could not spare time to worry about this.",
+      "vi": "Teg nhận ra mồ hôi đang tuôn ra như tắm nhưng ông không thể dành thời gian để bận tâm về điều đó."
+    },
+    {
+      "id": "c042_p0160",
+      "en": "*I knew every move they would make before they made it! What has happened to me?*",
+      "vi": "*Mình biết trước mọi cử động của chúng trước khi chúng thực hiện! Chuyện gì đã xảy ra với mình vậy?*"
+    },
+    {
+      "id": "c042_p0161",
+      "en": "Mentat projection: *The probe agony has lifted me to a new level of ability.*",
+      "vi": "Sự suy tính của một Mentat: *Nỗi thống khổ từ thiết bị dò tìm đã nâng ta lên một tầm cao năng lực mới.*"
+    },
+    {
+      "id": "c042_p0162",
+      "en": "Intense hunger pangs made him aware of the energy drain. He pushed the sensation aside, feeling himself return to a normal time-beat. Three dull sounds: bodies falling to the floor.",
+      "vi": "Những cơn đói cồn cào khiến ông nhận ra nguồn năng lượng của mình đã cạn kiệt. Ông gạt bỏ cảm giác đó sang một bên, cảm nhận nhịp thời gian của bản thân đang trở lại bình thường. Ba tiếng động trầm đục vang lên: những cái xác đổ xuống sàn."
+    },
+    {
+      "id": "c042_p0163",
+      "en": "Teg examined the probe console. Definitely not Ixian. Similar controls, though. He shorted out the data storage system, erasing it.",
+      "vi": "Teg kiểm tra bảng điều khiển của thiết bị dò tìm. Chắc chắn không phải đồ của người Ix. Tuy nhiên, các nút điều khiển lại tương tự. Ông làm chập mạch hệ thống lưu trữ dữ liệu, xóa sạch mọi thứ."
+    },
+    {
+      "id": "c042_p0164",
+      "en": "*Room lights?*",
+      "vi": "*Đèn phòng?*"
+    },
+    {
+      "id": "c042_p0165",
+      "en": "Controls beside the door from the outside. He extinguished the lights, took three deep breaths. A whirling blur of motion erupted into the night.",
+      "vi": "Các nút điều khiển nằm cạnh cửa ở phía bên ngoài. Ông tắt đèn, hít ba hơi thật sâu. Một bóng hình xoay chuyển mờ ảo lao vút vào màn đêm."
+    },
+    {
+      "id": "c042_p0166",
+      "en": "The ones who had brought him here, clad in their bulky clothing against the winter chill, barely had time to turn toward the odd sound before the whirling blur struck them down.",
+      "vi": "Những kẻ đã đưa ông đến đây, trong lớp trang phục cồng kềnh chống lại cái lạnh mùa đông, hầu như không kịp xoay người về phía âm thanh lạ trước khi bóng hình mờ ảo kia quật ngã chúng."
+    },
+    {
+      "id": "c042_p0167",
+      "en": "Teg returned to normal time-beat more quickly. Starlight showed him a trail leading downslope through thick brush. He slipped and slid on the snow-churned mud for a space and then found the way to balance himself, anticipating the terrain. Each step went where he knew it must go. He found himself presently in an open space that looked out across a valley.",
+      "vi": "Teg trở lại nhịp thời gian bình thường nhanh hơn. Ánh sao dẫn lối cho ông một con đường mòn chạy xuống dốc xuyên qua những bụi rậm dày đặc. Ông trượt chân trên lớp bùn tuyết một đoạn rồi tìm được cách lấy lại thăng bằng, tiên liệu trước địa hình. Mỗi bước chân đều đặt đúng nơi ông biết là phải đến. Chẳng bao lâu sau, ông thấy mình đang đứng ở một khoảng đất trống nhìn ra thung lũng."
+    },
+    {
+      "id": "c042_p0168",
+      "en": "The lights of a city and a great black rectangle of building near the center. He knew this place: Ysai. The puppet masters were there.",
+      "vi": "Ánh đèn của một thành phố và một khối kiến trúc đen ngòm to lớn nằm gần trung tâm. Ông biết nơi này: Ysai. Những kẻ giật dây đang ở đó."
+    },
+    {
+      "id": "c042_p0169",
+      "en": "*I am free!*",
+      "vi": "*Ta được tự do rồi!*"
+    }
+  ]
+}

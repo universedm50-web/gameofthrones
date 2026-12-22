@@ -1,0 +1,509 @@
+{
+  "chapter_id": "chapter_025",
+  "source_file": "xhtml/24_Chapter_14.xhtml",
+  "title_en": "Chapter 14",
+  "title_vi": "Chương 14",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c025_p0001",
+      "en": "The female sense of sharing originated as familial sharing—care of the young, the gathering and preparation of food, sharing joys, love and sorrows. Funeral lamentation originated with women. Religion began as a female monopoly, wrested from them only after its social power became too dominant. Women were the first medical researchers and practitioners. There has never been any clear balance between the sexes because power goes with certain roles as it certainly goes with knowledge.",
+      "vi": "Cảm thức chia sẻ của phụ nữ bắt nguồn từ sự sẻ chia trong gia đình—chăm sóc trẻ nhỏ, thu lượm và chuẩn bị thực phẩm, cùng chia sẻ niềm vui, nỗi đau và tình yêu. Những lời than khóc trong tang lễ bắt nguồn từ phụ nữ. Tôn giáo khởi thủy là đặc quyền của phụ nữ, chỉ bị tước đoạt sau khi quyền lực xã hội của nó trở nên quá áp đảo. Phụ nữ là những người nghiên cứu và thực hành y học đầu tiên. Chưa bao giờ có sự cân bằng rõ rệt giữa hai giới bởi quyền lực luôn đi đôi với những vai trò nhất định, cũng như nó chắc chắn luôn đi đôi với tri thức."
+    },
+    {
+      "id": "c025_p0002",
+      "en": "—THE STOLEN JOURNALS",
+      "vi": "—NHỮNG NHẬT KÝ BỊ ĐÁNH CẮP"
+    },
+    {
+      "id": "c025_p0003",
+      "en": "For the Reverend Mother Tertius Eileen Anteac, this had been a disastrous morning. She had arrived on Arrakis with her fellow Truthsayer, Marcus Claire Luyseyal, both of them coming down with their official party less than three hours ago aboard the first shuttle from the Guild heighliner hanging in stationary orbit. First, they had been assigned rooms at the absolute edge of the Festival City’s Embassy Quarter. The rooms were small and not quite clean.",
+      "vi": "Đối với Thánh Mẫu (Reverend Mother) Tertius Eileen Anteac, đây là một buổi sáng thảm họa. Bà đã đến Arrakis cùng với người đồng sự, Người Phân Định Sự Thật (Truthsayer) Marcus Claire Luyseyal. Cả hai đã cùng phái đoàn chính thức của mình hạ cánh xuống đây chưa đầy ba giờ trước trên chuyến tàu con thoi đầu tiên từ chiếc Heighliner của Hiệp hội Không gian (Spacing Guild) đang treo mình trên quỹ đạo tĩnh. Đầu tiên, họ bị xếp vào những căn phòng nằm tận cùng rìa Khu Đại sứ của Thành phố Lễ hội. Những căn phòng đó nhỏ hẹp và chẳng lấy gì làm sạch sẽ."
+    },
+    {
+      "id": "c025_p0004",
+      "en": "“Any farther out and we’d be camping in the slums,” Luyseyal had said.",
+      "vi": "“Nếu còn xa hơn nữa thì chúng ta chỉ có nước cắm trại ngoài khu ổ chuột thôi,” Luyseyal nói."
+    },
+    {
+      "id": "c025_p0005",
+      "en": "Next they had been denied communications facilities. All of the screens remained blank no matter how many switches were toggled and palm-dials turned.",
+      "vi": "Tiếp theo, họ bị từ chối quyền sử dụng các phương tiện liên lạc. Tất cả các màn hình đều tối đen bất kể họ đã gạt bao nhiêu công tắc và xoay bao nhiêu mặt số cầm tay."
+    },
+    {
+      "id": "c025_p0006",
+      "en": "Anteac had addressed herself sharply to the heavyset officer commanding the Fish Speaker escort, a glowering woman with low brows and the muscles of a manual laborer.",
+      "vi": "Anteac đã gay gắt chất vấn viên sĩ quan to con đang chỉ huy đội hộ tống Fish Speaker, một người đàn bà có đôi lông mày thấp, ánh mắt hung dữ và cơ bắp cuồn cuộn như một lao công chân tay."
+    },
+    {
+      "id": "c025_p0007",
+      "en": "“I wish to complain to your commander!”",
+      "vi": "“Ta muốn khiếu nại với chỉ huy của ngươi!”"
+    },
+    {
+      "id": "c025_p0008",
+      "en": "“No complaints allowed at Festival Time,” the amazon had rasped.",
+      "vi": "“Không được phép khiếu nại trong Thời gian Lễ hội,” người đàn bà vạm vỡ rít lên."
+    },
+    {
+      "id": "c025_p0009",
+      "en": "Anteac had glared at the officer, a look which in Anteac’s old and seamed face had been known to make even her fellow Reverend Mothers hesitate.",
+      "vi": "Anteac trừng mắt nhìn viên sĩ quan, một ánh nhìn mà trên khuôn mặt già nua và đầy nếp nhăn của bà đã từng khiến ngay cả những Thánh Mẫu đồng sự cũng phải e dè."
+    },
+    {
+      "id": "c025_p0010",
+      "en": "The amazon had merely smiled and said: “I have a message. I am to tell you that your audience with the God Emperor has been moved to the last position.”",
+      "vi": "Người đàn bà vạm vỡ chỉ mỉm cười và nói: “Tôi có một thông điệp. Tôi phải báo với bà rằng buổi diện kiến của bà với Hoàng đế Thần thánh đã bị dời xuống vị trí cuối cùng.”"
+    },
+    {
+      "id": "c025_p0011",
+      "en": "Most of the Bene Gesserit party had heard this and even the lowliest attendant-postulate had recognized the significance. All of the spice allotments would be fixed or *(The Gods protect us!)* even gone by that time.",
+      "vi": "Hầu hết phái đoàn Bene Gesserit đều nghe thấy điều này và ngay cả những người tập sự thấp kém nhất cũng nhận ra tầm quan trọng của nó. Tất cả hạn ngạch hương liệu sẽ được ấn định hoặc *(Các vị thần bảo vệ chúng ta!)* thậm chí đã cạn kiệt vào thời điểm đó."
+    },
+    {
+      "id": "c025_p0012",
+      "en": "“We were to have been third,” Anteac had said, her voice remarkably mild in the circumstances.",
+      "vi": "“Lẽ ra chúng ta phải là lượt thứ ba,” Anteac nói, giọng bà bình thản một cách lạ thường trong hoàn cảnh này."
+    },
+    {
+      "id": "c025_p0013",
+      "en": "“It is the God Emperor’s command!”",
+      "vi": "“Đó là mệnh lệnh của Hoàng đế Thần thánh!”"
+    },
+    {
+      "id": "c025_p0014",
+      "en": "Anteac knew that tone in a Fish Speaker. To defy it risked violence.",
+      "vi": "Anteac biết rõ tông giọng đó của một Fish Speaker. Chống lại nó đồng nghĩa với việc đối mặt với bạo lực."
+    },
+    {
+      "id": "c025_p0015",
+      "en": "*A morning of disasters and now this!*",
+      "vi": "*Một buổi sáng đầy thảm họa và giờ lại đến chuyện này!*"
+    },
+    {
+      "id": "c025_p0016",
+      "en": "Anteac occupied a low stool against one wall of a tiny, almost empty room near the center of their inadequate quarters. Beside her there was a low pallet, no more than you would assign to an acolyte! The walls were a pale, scabrous green and there was but one aging glowglobe so defective it could not be tuned out of the yellow. The room gave signs of having been a storage chamber. It smelled musty. Dents and scratches marred the black plastic of the floor.",
+      "vi": "Anteac ngồi trên một chiếc ghế đẩu thấp dựa vào một bức tường trong căn phòng nhỏ, gần như trống rỗng ở trung tâm khu ở tồi tàn của họ. Bên cạnh bà là một tấm nệm thấp, chẳng hơn gì thứ dành cho một người tập sự! Những bức tường có màu xanh xám xịt, loang lổ và chỉ có duy nhất một chiếc cầu sáng cũ kỹ bị hỏng đến mức không thể điều chỉnh ra khỏi ánh vàng vọt. Căn phòng có dấu hiệu từng là một kho chứa đồ. Nó bốc mùi ẩm mốc. Những vết lõm và trầy xước làm hỏng lớp nhựa đen trên sàn nhà."
+    },
+    {
+      "id": "c025_p0017",
+      "en": "Smoothing her black aba robe across her knees, Anteac leaned close to the postulate messenger who knelt, head bowed, directly in front of the Reverend Mother. The messenger was a doe-eyed blonde creature with the perspiration of fear and excitement on her face and neck. She wore a dusty tan robe with the dirt of the streets along its hem.",
+      "vi": "Vuốt phẳng chiếc áo choàng aba đen trên đầu gối, Anteac nghiêng người về phía người đưa tin tập sự đang quỳ, đầu cúi thấp ngay trước mặt Thánh Mẫu. Người đưa tin là một cô gái tóc vàng có đôi mắt nai, gương mặt và cổ lấm tấm mồ hôi vì sợ hãi và phấn khích. Cô mặc một chiếc áo choàng màu nâu rám bụi bặm với vệt đất đường phố dọc theo gấu áo."
+    },
+    {
+      "id": "c025_p0018",
+      "en": "“You are certain, absolutely certain?” Anteac spoke softly to soothe the poor girl, who still trembled with the gravity of her message.",
+      "vi": "“Con chắc chứ, hoàn toàn chắc chắn chứ?” Anteac nói khẽ để trấn an cô gái tội nghiệp, người vẫn đang run rẩy vì sức nặng của thông điệp mà mình mang tới."
+    },
+    {
+      "id": "c025_p0019",
+      "en": "“Yes, Reverend Mother.” She kept her gaze lowered.",
+      "vi": "“Vâng, thưa Thánh Mẫu.” Cô vẫn giữ ánh mắt nhìn xuống."
+    },
+    {
+      "id": "c025_p0020",
+      "en": "“Go through it once more,” Anteac said, and she thought: *I’m sparring for time. I heard her correctly.*",
+      "vi": "“Hãy thuật lại một lần nữa,” Anteac nói, và bà thầm nghĩ: *Ta đang câu giờ. Ta đã nghe rõ lời nó rồi.*"
+    },
+    {
+      "id": "c025_p0021",
+      "en": "The messenger lifted her gaze to Anteac and looked directly into the totally blue eyes as all the postulates and acolytes were taught to do.",
+      "vi": "Cô gái đưa tin ngước nhìn Anteac và nhìn thẳng vào đôi mắt xanh thẳm của bà, đúng như cách mà mọi môn sinh và tín đồ đều được dạy phải làm."
+    },
+    {
+      "id": "c025_p0022",
+      "en": "“As I was commanded, I made contact with the Ixians at their Embassy and presented your greetings. I then inquired if they had any messages for me to bring back.”",
+      "vi": "“Đúng như mệnh lệnh, con đã liên lạc với người Ix tại Đại sứ quán của họ và chuyển lời chào của ngài. Sau đó con đã hỏi xem họ có thông điệp nào muốn con mang về hay không.”"
+    },
+    {
+      "id": "c025_p0023",
+      "en": "“Yes, yes, girl! I know. Get to the heart of it.”",
+      "vi": "“Được rồi, được rồi, cô gái! Ta biết rồi. Hãy đi thẳng vào vấn đề chính đi.”"
+    },
+    {
+      "id": "c025_p0024",
+      "en": "The messenger gulped. “The spokesman identified himself as Othwi Yake, temporary superior in the Embassy and assistant to the former Ambassador.”",
+      "vi": "Cô gái đưa tin nuốt khan. “Người phát ngôn tự xưng là Othwi Yake, cấp trên tạm quyền tại Đại sứ quán và là trợ lý của cựu Đại sứ.”"
+    },
+    {
+      "id": "c025_p0025",
+      "en": "“You’re sure he was not a Face Dancer substitute?”",
+      "vi": "“Ngươi có chắc hắn không phải là một kẻ thay thế thuộc tộc Face Dancer không?”"
+    },
+    {
+      "id": "c025_p0026",
+      "en": "“None of the signs were there, Reverend Mother.”",
+      "vi": "“Không có bất kỳ dấu hiệu nào như vậy, thưa Thánh Mẫu.”"
+    },
+    {
+      "id": "c025_p0027",
+      "en": "“Very well. We know this Yake. You may continue.”",
+      "vi": "“Rất tốt. Chúng ta biết Yake này. Ngươi có thể tiếp tục.”"
+    },
+    {
+      "id": "c025_p0028",
+      "en": "“Yake said they were awaiting the arrival of the new . . .”",
+      "vi": "“Yake nói rằng họ đang chờ đợi sự xuất hiện của vị . . .”"
+    },
+    {
+      "id": "c025_p0029",
+      "en": "“Hwi Noree, the new Ambassador, yes. She’s due here today.”",
+      "vi": "“Hwi Noree, vị Đại sứ mới, phải rồi. Cô ta sẽ đến đây hôm nay.”"
+    },
+    {
+      "id": "c025_p0030",
+      "en": "The messenger wet her lips with her tongue.",
+      "vi": "Cô gái đưa tin liếm đôi môi khô khốc."
+    },
+    {
+      "id": "c025_p0031",
+      "en": "Anteac made a mental note to return this poor creature to a more elementary training schedule. Messengers should have better self-control, although some allowance had to be made for the seriousness of this message.",
+      "vi": "Anteac tự nhủ phải đưa sinh vật tội nghiệp này trở lại chương trình huấn luyện cơ bản hơn. Những người đưa tin cần phải có khả năng tự kiểm soát tốt hơn, mặc dù cũng cần phải thông cảm phần nào vì tính chất nghiêm trọng của thông điệp này."
+    },
+    {
+      "id": "c025_p0032",
+      "en": "“He then asked me to wait,” the messenger said. “He left the room and returned shortly with a Tleilaxu, a Face Dancer, I’m sure of it. There were the certain signs of the . . .”",
+      "vi": "“Sau đó hắn bảo con chờ,” cô gái đưa tin nói. “Hắn rời phòng và quay lại ngay sau đó cùng với một người Tleilaxu, một Face Dancer, con chắc chắn là vậy. Có những dấu hiệu đặc trưng của . . .”"
+    },
+    {
+      "id": "c025_p0033",
+      "en": "“I’m sure you’re correct, girl,” Anteac said. “Now, get to the . . .” Anteac broke off as Luyseyal entered.",
+      "vi": "“Ta tin là con đúng, cô gái,” Anteac nói. “Giờ thì, hãy đi thẳng vào . . .” Anteac ngắt lời khi Luyseyal bước vào."
+    },
+    {
+      "id": "c025_p0034",
+      "en": "“What’s this I hear about messages from the Ixians and Tleilaxu?” Luyseyal asked.",
+      "vi": "“Ta nghe thấy gì về những thông điệp từ người Ix và Tleilaxu thế này?” Luyseyal hỏi."
+    },
+    {
+      "id": "c025_p0035",
+      "en": "“The girl’s repeating it now,” Anteac said.",
+      "vi": "“Con bé đang thuật lại đây,” Anteac nói."
+    },
+    {
+      "id": "c025_p0036",
+      "en": "“Why wasn’t I summoned?” Anteac looked up at her fellow Truthsayer, thinking that Luyseyal might be one of the finest practitioners of the *art* but she remained too conscious of rank. Luyseyal was young, however, with the sensuous oval features of the Jessica-type, and those genes tended to carry a headstrong nature.",
+      "vi": "“Tại sao tôi không được triệu tập?” Anteac nhìn lên người đồng nghiệp Phân Định Sự Thật của mình, thầm nghĩ rằng Luyseyal có thể là một trong những người thực hành *nghệ thuật* xuất sắc nhất nhưng cô ta vẫn quá coi trọng thứ bậc. Tuy nhiên, Luyseyal còn trẻ, với những đường nét khuôn mặt hình bầu dục đầy gợi cảm kiểu như Jessica, và những gen đó thường mang theo bản tính cứng đầu."
+    },
+    {
+      "id": "c025_p0037",
+      "en": "Anteac spoke softly: “Your acolyte said you were meditating.”",
+      "vi": "Anteac nói khẽ: “Môn sinh của cô nói rằng cô đang tĩnh tâm.”"
+    },
+    {
+      "id": "c025_p0038",
+      "en": "Luyseyal nodded, sat down on the pallet and spoke to the messenger. “Continue.”",
+      "vi": "Luyseyal gật đầu, ngồi xuống tấm đệm và nói với cô gái đưa tin. “Tiếp tục đi.”"
+    },
+    {
+      "id": "c025_p0039",
+      "en": "“The Face Dancer said he had a message for the Reverend Mothers. He used the plural,” the messenger said.",
+      "vi": "“Tên Face Dancer đó nói rằng hắn có một thông điệp dành cho các Thánh Mẫu. Hắn dùng số nhiều,” cô gái đưa tin nói."
+    },
+    {
+      "id": "c025_p0040",
+      "en": "“He knew there were two of us this time,” Anteac said.",
+      "vi": "“Hắn biết lần này chúng ta có hai người,” Anteac nói."
+    },
+    {
+      "id": "c025_p0041",
+      "en": "“Everyone knows it,” Luyseyal said.",
+      "vi": "“Ai cũng biết điều đó,” Luyseyal nói."
+    },
+    {
+      "id": "c025_p0042",
+      "en": "Anteac returned her full attention to the messenger. “Would you enter memory-trance now, girl, and give us the Face Dancer’s words verbatim.”",
+      "vi": "Anteac dồn toàn bộ sự chú ý vào cô gái đưa tin. “Giờ thì hãy nhập định đi, cô gái, và thuật lại nguyên văn lời của tên Face Dancer đó cho chúng ta.”"
+    },
+    {
+      "id": "c025_p0043",
+      "en": "The messenger nodded, sat back onto her heels and clasped her hands in her lap. She took three deep breaths, closed her eyes and let her shoulders sag. When she spoke, her voice had a high-pitched, nasal twang.",
+      "vi": "Cô gái đưa tin gật đầu, ngồi xếp bằng trên gót chân và đan tay vào lòng. Cô hít ba hơi thật sâu, nhắm mắt lại và thả lỏng đôi vai. Khi cô cất tiếng, giọng nói của cô mang âm hưởng cao và hơi nghẹt mũi."
+    },
+    {
+      "id": "c025_p0044",
+      "en": "“Tell the Reverend Mothers that by tonight the Empire will be rid of its God Emperor. We will strike him today before he reaches Onn. We cannot fail.”",
+      "vi": "“Hãy nói với các Thánh Mẫu rằng trước đêm nay, Đế Quốc sẽ thoát khỏi gã Hoàng đế Thần linh của nó. Chúng ta sẽ tấn công hắn hôm nay trước khi hắn đến Onn. Chúng ta không thể thất bại.”"
+    },
+    {
+      "id": "c025_p0045",
+      "en": "A deep breath shook the messenger. Her eyes opened and she looked up at Anteac.",
+      "vi": "Một hơi thở sâu khiến cô gái đưa tin run lên. Cô mở mắt và nhìn lên Anteac."
+    },
+    {
+      "id": "c025_p0046",
+      "en": "“The Ixian, Yake, told me to hurry back with this message. He then touched the back of my left hand in that particular way, further convincing me that he was not . . .”",
+      "vi": "“Người Ixian, Yake, đã bảo tôi phải vội vã mang thông điệp này về. Sau đó hắn chạm vào mu bàn tay trái của tôi theo một cách đặc biệt, càng khiến tôi tin rằng hắn không phải là . . .”"
+    },
+    {
+      "id": "c025_p0047",
+      "en": "“Yake is one of ours,” Anteac said. “Tell Luyseyal the message of the fingers.”",
+      "vi": "“Yake là người của chúng ta,” Anteac nói. “Hãy nói cho Luyseyal biết thông điệp từ những ngón tay đó.”"
+    },
+    {
+      "id": "c025_p0048",
+      "en": "The messenger looked at Luyseyal. “We have been invaded by Face Dancers and cannot move.”",
+      "vi": "Cô gái đưa tin nhìn Luyseyal. “Chúng ta đã bị những Face Dancer xâm nhập và không thể di chuyển.”"
+    },
+    {
+      "id": "c025_p0049",
+      "en": "As Luyseyal started and began to rise from the pallet, Anteac said: “I already have taken the appropriate steps to guard our doors.” Anteac looked at the messenger. “You may go now, girl. You have been adequate to your task.”",
+      "vi": "Khi Luyseyal giật mình và bắt đầu đứng dậy khỏi tấm đệm, Anteac nói: “Ta đã thực hiện các bước cần thiết để canh giữ các cửa ra vào của chúng ta.” Anteac nhìn cô gái đưa tin. “Cô có thể đi được rồi, cô gái. Cô đã hoàn thành nhiệm vụ ở mức độ vừa đủ.”"
+    },
+    {
+      "id": "c025_p0050",
+      "en": "“Yes, Reverend Mother.” The messenger lifted her lithe body with a certain amount of grace, but there was no doubt in her movements that she knew the import of Anteac’s words. *Adequate* was not *well done.*",
+      "vi": "“Vâng, thưa Thánh Mẫu.” Cô gái đưa tin nâng thân hình mảnh khảnh của mình lên với một vẻ duyên dáng nhất định, nhưng không có chút nghi ngờ nào trong cử động của cô cho thấy cô hiểu rõ ngụ ý trong lời của Anteac. *Vừa đủ* không có nghĩa là *làm tốt*."
+    },
+    {
+      "id": "c025_p0051",
+      "en": "When the messenger had gone, Luyseyal said: “She should’ve made some excuse to study the Embassy and find out how many of the Ixians have been replaced.”",
+      "vi": "Khi cô gái đưa tin đã đi khuất, Luyseyal nói: “Lẽ ra con bé nên tìm một cái cớ để quan sát Đại sứ quán và tìm hiểu xem có bao nhiêu người Ixian đã bị thay thế.”"
+    },
+    {
+      "id": "c025_p0052",
+      "en": "“I think not,” Anteac said. “In that respect, she performed well. No, but it would have been better had she found a way to get a more detailed report from Yake. I fear we have lost him.”",
+      "vi": "“Ta không nghĩ vậy,” Anteac nói. “Về khía cạnh đó, con bé đã làm tốt. Không, nhưng sẽ tốt hơn nếu con bé tìm cách lấy được một bản báo cáo chi tiết hơn từ Yake. Ta e rằng chúng ta đã mất hắn rồi.”"
+    },
+    {
+      "id": "c025_p0053",
+      "en": "“The reason the Tleilaxu sent us that message is obvious, of course,” Luyseyal said.",
+      "vi": "“Lý do bọn Tleilaxu gửi thông điệp đó cho chúng ta thật hiển nhiên,” Luyseyal nói."
+    },
+    {
+      "id": "c025_p0054",
+      "en": "“They are really going to attack him,” Anteac said.",
+      "vi": "“Chúng thực sự định tấn công hắn,” Anteac nói."
+    },
+    {
+      "id": "c025_p0055",
+      "en": "“Naturally. It’s what the *fools* would do. But I address myself to why they sent the message to us.”",
+      "vi": "“Tất nhiên rồi. Đó là điều mà những kẻ *ngu ngốc* sẽ làm. Nhưng ta đang tự hỏi tại sao chúng lại gửi thông điệp đó cho chúng ta.”"
+    },
+    {
+      "id": "c025_p0056",
+      "en": "Anteac nodded. “They think we now have no choice except to join them.”",
+      "vi": "Anteac gật đầu. “Chúng nghĩ rằng giờ đây chúng ta không còn lựa chọn nào khác ngoài việc đứng về phía chúng.”"
+    },
+    {
+      "id": "c025_p0057",
+      "en": "“And if we try to warn the Lord Leto, the Tleilaxu will learn our messengers and their contacts.”",
+      "vi": "“Và nếu chúng ta cố gắng cảnh báo cho Lãnh chúa Leto, bọn Tleilaxu sẽ biết được các sứ giả của chúng ta và những mối liên lạc của họ.”"
+    },
+    {
+      "id": "c025_p0058",
+      "en": "“What if the Tleilaxu succeed?” Anteac asked.",
+      "vi": "“Nếu bọn Tleilaxu thành công thì sao?” Anteac hỏi."
+    },
+    {
+      "id": "c025_p0059",
+      "en": "“Not likely.”",
+      "vi": "“Khó có khả năng đó.”"
+    },
+    {
+      "id": "c025_p0060",
+      "en": "“We do not know their actual plan, only its general timing.”",
+      "vi": "“Chúng ta không biết kế hoạch thực sự của chúng, chỉ biết thời điểm chung của nó mà thôi.”"
+    },
+    {
+      "id": "c025_p0061",
+      "en": "“What if this girl, this Siona, has a part in it?” Luyseyal asked.",
+      "vi": "“Nếu cô gái này, Siona này, có vai trò trong đó thì sao?” Luyseyal hỏi."
+    },
+    {
+      "id": "c025_p0062",
+      "en": "“I have asked myself that same question. Have you heard the full report from the Guild?”",
+      "vi": "“Ta cũng đã tự hỏi câu đó. Ngươi đã nghe báo cáo đầy đủ từ Hiệp hội chưa?”"
+    },
+    {
+      "id": "c025_p0063",
+      "en": "“Only the summary. Is that enough?”",
+      "vi": "“Chỉ là bản tóm tắt thôi. Như vậy có đủ không?”"
+    },
+    {
+      "id": "c025_p0064",
+      "en": "“Yes, with high probability.”",
+      "vi": "“Đủ, với xác suất rất cao.”"
+    },
+    {
+      "id": "c025_p0065",
+      "en": "“You should be careful with terms such as *high probability,*” Luyseyal said. “We don’t want anyone thinking you’re a Mentat.”",
+      "vi": "“Ngài nên cẩn thận với những thuật ngữ như *xác suất cao*,” Luyseyal nói. “Chúng ta không muốn bất cứ ai nghĩ rằng ngài là một Mentat đâu.”"
+    },
+    {
+      "id": "c025_p0066",
+      "en": "Anteac’s tone was dry. “I presume you will not give me away.”",
+      "vi": "Giọng Anteac khô khốc. “Ta cho rằng ngươi sẽ không tố cáo ta chứ.”"
+    },
+    {
+      "id": "c025_p0067",
+      "en": "“Do you think the Guild is right about this Siona?” Luyseyal asked.",
+      "vi": "“Ngài có nghĩ Hiệp hội đã đúng về Siona này không?” Luyseyal hỏi."
+    },
+    {
+      "id": "c025_p0068",
+      "en": "“I do not have enough information. If they are right, she is something extraordinary.”",
+      "vi": "“Ta không có đủ thông tin. Nếu họ đúng, thì cô ta là một người phi thường.”"
+    },
+    {
+      "id": "c025_p0069",
+      "en": "“As the Lord Leto’s father was extraordinary?”",
+      "vi": "“Phi thường như cha của Chúa tể Leto sao?”"
+    },
+    {
+      "id": "c025_p0070",
+      "en": "“A Guild navigator could conceal himself from the oracular eye of the Lord Leto’s father.”",
+      "vi": "“Một Hoa tiêu Hiệp hội có thể che giấu bản thân khỏi con mắt tiên tri của cha Chúa tể Leto.”"
+    },
+    {
+      "id": "c025_p0071",
+      "en": "“But not from the Lord Leto.”",
+      "vi": "“Nhưng không thể che giấu khỏi Chúa tể Leto.”"
+    },
+    {
+      "id": "c025_p0072",
+      "en": "“I have read the full Guild report with care. She does not so much conceal herself and the actions around her as, well . . .”",
+      "vi": "“Ta đã đọc kỹ bản báo cáo đầy đủ của Hiệp hội. Cô ta không hẳn là che giấu bản thân và những hành động xung quanh mình, mà là, chà...”"
+    },
+    {
+      "id": "c025_p0073",
+      "en": "“She fades,” Luyseyal said. “She fades from their *sight.*”",
+      "vi": "“Cô ta mờ dần,” Luyseyal nói. “Cô ta mờ dần khỏi *tầm nhìn* của họ.”"
+    },
+    {
+      "id": "c025_p0074",
+      "en": "“She alone,” Anteac said.",
+      "vi": "“Chỉ mình cô ta thôi,” Anteac nói."
+    },
+    {
+      "id": "c025_p0075",
+      "en": "“And from the *sight* of the Lord Leto as well?”",
+      "vi": "“Và cũng mờ dần khỏi *tầm nhìn* của Chúa tể Leto nữa sao?”"
+    },
+    {
+      "id": "c025_p0076",
+      "en": "“They do not know.”",
+      "vi": "“Họ không biết.”"
+    },
+    {
+      "id": "c025_p0077",
+      "en": "“Do we dare make contact with her?”",
+      "vi": "“Chúng ta có dám liên lạc với cô ta không?”"
+    },
+    {
+      "id": "c025_p0078",
+      "en": "“Do we dare not?” Anteac asked.",
+      "vi": "“Chúng ta có dám không làm thế không?” Anteac hỏi."
+    },
+    {
+      "id": "c025_p0079",
+      "en": "“This all may be moot if the Tleilaxu . . . Anteac, we should at least make the attempt to warn him.”",
+      "vi": "“Tất cả điều này có thể trở nên vô nghĩa nếu bọn Tleilaxu... Anteac, ít nhất chúng ta nên cố gắng cảnh báo ngài ấy.”"
+    },
+    {
+      "id": "c025_p0080",
+      "en": "“We have no communications devices and there now are Fish Speaker guards at the door. They permit our people to enter, but not to leave.”",
+      "vi": "“Chúng ta không có thiết bị liên lạc và hiện tại có lính gác Fish Speaker ở ngoài cửa. Họ cho phép người của chúng ta vào, nhưng không cho phép rời đi.”"
+    },
+    {
+      "id": "c025_p0081",
+      "en": "“Should we speak to one of them?”",
+      "vi": "“Chúng ta có nên nói chuyện với một trong số họ không?”"
+    },
+    {
+      "id": "c025_p0082",
+      "en": "“I have thought about that. We can always say we feared they were Face Dancer substitutes.”",
+      "vi": "“Ta đã nghĩ đến điều đó. Chúng ta luôn có thể nói rằng mình lo sợ họ là những kẻ giả dạng Face Dancer.”"
+    },
+    {
+      "id": "c025_p0083",
+      "en": "“Guards at the door,” Luyseyal muttered. “Is it possible that he knows?”",
+      "vi": "“Lính gác ở ngoài cửa,” Luyseyal lầm bầm. “Liệu có khả năng ngài ấy đã biết không?”"
+    },
+    {
+      "id": "c025_p0084",
+      "en": "“Anything is possible.”",
+      "vi": "“Mọi thứ đều có thể xảy ra.”"
+    },
+    {
+      "id": "c025_p0085",
+      "en": "“With the Lord Leto that’s the only thing you can say for sure,” Luyseyal said.",
+      "vi": "“Với Chúa tể Leto, đó là điều duy nhất cô có thể khẳng định chắc chắn,” Luyseyal nói."
+    },
+    {
+      "id": "c025_p0086",
+      "en": "Anteac permitted herself a small sigh as she lifted herself from the stool. “How I long for the old days when we had all of the spice we could ever need.”",
+      "vi": "Anteac khẽ thở dài khi đứng dậy khỏi ghế. “Ta khao khát biết bao những ngày xưa cũ, khi chúng ta có tất cả lượng hương liệu mà mình từng cần.”"
+    },
+    {
+      "id": "c025_p0087",
+      "en": "“*Ever* was just another illusion,” Luyseyal said. “I hope we have learned our lesson well, no matter how the Tleilaxu make out today.”",
+      "vi": "“*Từng cần* chỉ là một ảo tưởng khác mà thôi,” Luyseyal nói. “Ta hy vọng chúng ta đã học được bài học của mình, bất kể bọn Tleilaxu xoay xở ra sao vào hôm nay.”"
+    },
+    {
+      "id": "c025_p0088",
+      "en": "“They will do it clumsily whatever the outcome,” Anteac grumbled. “Gods! There are no good assassins to be found anymore.”",
+      "vi": "“Dù kết quả thế nào, bọn chúng cũng sẽ hành động vụng về thôi,” Anteac càu nhàu. “Lạy các vị thần! Chẳng còn tìm đâu ra những sát thủ giỏi nữa cả.”"
+    },
+    {
+      "id": "c025_p0089",
+      "en": "“There are always the ghola Idahos,” Luyseyal said.",
+      "vi": "“Vẫn còn những ghola Idaho mà,” Luyseyal nói."
+    },
+    {
+      "id": "c025_p0090",
+      "en": "“What did you say?” Anteac stared at her companion.",
+      "vi": "“Cô vừa nói gì?” Anteac nhìn chằm chằm vào người đồng hành của mình."
+    },
+    {
+      "id": "c025_p0091",
+      "en": "“There are always . . .”",
+      "vi": "“Vẫn còn những...”"
+    },
+    {
+      "id": "c025_p0092",
+      "en": "“Yes!”",
+      "vi": "“Đúng vậy!”"
+    },
+    {
+      "id": "c025_p0093",
+      "en": "“The gholas are too slow in the body,” Luyseyal said.",
+      "vi": "“Cơ thể của những ghola đó quá chậm chạp,” Luyseyal nói."
+    },
+    {
+      "id": "c025_p0094",
+      "en": "“But not in the head.”",
+      "vi": "“Nhưng trí óc thì không.”"
+    },
+    {
+      "id": "c025_p0095",
+      "en": "“What’re you thinking?”",
+      "vi": "“Cô đang nghĩ gì vậy?”"
+    },
+    {
+      "id": "c025_p0096",
+      "en": "“Is it possible that the Tleilaxu . . . No, not even they could be that . . .”",
+      "vi": "“Liệu có khả năng bọn Tleilaxu... Không, ngay cả bọn chúng cũng không thể nào...”"
+    },
+    {
+      "id": "c025_p0097",
+      "en": "“An Idaho Face Dancer?” Luyseyal whispered.",
+      "vi": "“Một Face Dancer mang hình hài Idaho sao?” Luyseyal thì thầm."
+    },
+    {
+      "id": "c025_p0098",
+      "en": "Anteac nodded mutely.",
+      "vi": "Anteac lặng lẽ gật đầu."
+    },
+    {
+      "id": "c025_p0099",
+      "en": "“Put it out of your mind,” Luyseyal said. “They could not be that stupid.”",
+      "vi": "“Hãy gạt ý nghĩ đó ra khỏi đầu đi,” Luyseyal nói. “Bọn chúng không thể ngu ngốc đến mức đó được.”"
+    },
+    {
+      "id": "c025_p0100",
+      "en": "“That’s a dangerous judgment to make about Tleilaxu,” Anteac said. “We must prepare ourselves for the worst. Get one of those Fish Speaker guards in here!”",
+      "vi": "“Đó là một nhận định nguy hiểm khi nói về bọn Tleilaxu,” Anteac nói. “Chúng ta phải chuẩn bị cho tình huống xấu nhất. Hãy gọi một trong những tên lính gác Fish Speaker đó vào đây!”"
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "chapter_id": "chapter_016",
+  "source_file": "xhtml/16_Chapter_8.xhtml",
+  "title_en": "Chapter 8",
+  "title_vi": "Chương 8",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c016_p0001",
+      "en": "The Fremen see her as the Earth Figure, a demi-goddess whose special charge is to protect the tribes through her powers of violence. She is Reverend Mother to their Reverend Mothers. To pilgrims who seek her out with demands that she restore virility or make the barren fruitful, she is a form of antimentat. She feeds on that proof that the “analytic” has limits. She represents ultimate tension. She is the virgin-harlot—witty, vulgar, cruel, as destructive in her whims as a coriolis storm.",
+      "vi": "Người Fremen xem nàng là Biểu Tượng Đất Mẹ, một nữ bán thần có sứ mệnh đặc biệt là bảo vệ các bộ tộc bằng sức mạnh bạo lực của mình. Nàng là Thánh Mẫu của các Thánh Mẫu người Fremen. Đối với những người hành hương tìm đến nàng với yêu cầu khôi phục khả năng sinh sản hay ban phước cho những vùng đất cằn cỗi, nàng là một dạng phản Mentat. Nàng nuôi sống bản thân bằng minh chứng rằng tính “phân tích” cũng có giới hạn của nó. Nàng đại diện cho sự căng thẳng tuyệt đối. Nàng là hiện thân của trinh nữ kiêm kỹ nữ—hóm hỉnh, thô tục, tàn nhẫn, phá hoại theo những hứng chí thất thường chẳng khác nào một cơn bão coriolis."
+    },
+    {
+      "id": "c016_p0002",
+      "en": "—ST. ALIA OF THE KNIFE",
+      "vi": "—THÁNH ALIA CÂY DAO"
+    },
+    {
+      "id": "c016_p0003",
+      "en": "AS TAKEN FROM THE IRULAN REPORT",
+      "vi": "TRÍCH TỪ BÁO CÁO CỦA IRULAN"
+    },
+    {
+      "id": "c016_p0004",
+      "en": "Alia stood like a black-robed sentinel figure on the south platform of her temple, the Fane of the Oracle which Paul’s Fremen cohorts had built for her against a wall of his stronghold.",
+      "vi": "Alia đứng như một bức tượng lính canh mặc áo choàng đen trên đài phía nam của ngôi đền, Đền Thờ Nhà Tiên Tri mà các đạo quân Fremen của Paul đã xây dựng cho nàng tựa vào bức tường thành của pháo đài."
+    },
+    {
+      "id": "c016_p0005",
+      "en": "She hated this part of her life, but knew no way to evade the temple without bringing down destruction upon them all. The pilgrims (damn them!) grew more numerous every day. The temple’s lower porch was crowded with them. Vendors moved among the pilgrims, and there were minor sorcerers, haruspices, diviners, all working their trade in pitiful imitation of Paul Muad’Dib and his sister.",
+      "vi": "Nàng căm ghét phần này trong cuộc đời mình, nhưng lại chẳng biết cách nào để tránh né ngôi đền mà không giáng họa diệt vong xuống đầu tất cả bọn họ. Những người hành hương (đáng nguyền rủa thay!) ngày càng đông đúc hơn. Hiên dưới của ngôi đền chật cứng bóng người. Những kẻ bán hàng rong luồn lách giữa dòng người hành hương, cùng với những pháp sư hạng xoàng, thầy bói nội tạng, nhà chiêm tinh, tất cả đều hành nghề trong sự bắt chước thảm hại Paul Muad’Dib và người em gái của ông."
+    },
+    {
+      "id": "c016_p0006",
+      "en": "Red and green packages containing the new Dune Tarot were prominent among the vendors’ wares, Alia saw. She wondered about the tarot. Who was feeding this device into the Arrakeen market? Why had the tarot sprung to prominence at this particular time and place? Was it to muddy Time? Spice addiction always conveyed some sensitivity to prediction. Fremen were notoriously fey. Was it an accident that so many of them dabbled in portents and omens here and now? She decided to seek an answer at the first opportunity.",
+      "vi": "Những gói hàng màu đỏ và xanh lá chứa bộ Bài Tarot Xứ Cát mới xuất hiện nổi bật giữa các mặt hàng của người bán rong, Alia nhìn thấy. Nàng tự hỏi về bộ bài tarot ấy. Ai đang tuồn công cụ này vào thị trường Arrakeen? Tại sao bộ bài tarot lại nổi bật lên vào đúng thời điểm và địa điểm cụ thể này? Phải chăng là để làm mờ nhòe Thời Gian? Việc nghiện hương liệu luôn mang lại một mức độ nhạy cảm nhất định đối với khả năng tiên tri. Người Fremen vốn nổi tiếng là mang tâm lý u uất, định mệnh. Liệu có phải là ngẫu nhiên khi có quá nhiều người trong số họ lại mải mê với những điềm gở và điềm báo ngay tại đây và vào lúc này không? Nàng quyết định sẽ tìm kiếm câu trả lời ngay khi có cơ hội đầu tiên."
+    },
+    {
+      "id": "c016_p0007",
+      "en": "There was a wind from the southeast, a small leftover wind blunted by the scarp of the Shield Wall which loomed high in these northern reaches. The rim glowed orange through a thin dust haze underlighted by the late afternoon sun. It was a hot wind against her cheeks and it made her homesick for the sand, for the security of open spaces.",
+      "vi": "Có một cơn gió thổi từ hướng đông nam, một ngọn gió nhỏ sót lại bị làm cho suy yếu bởi vách đá của Bức Tường Khiên sừng sững ở những vùng cực bắc này. Vành đai tỏa ánh sáng cam mờ ảo qua một lớp bụi mỏng được soi sáng từ ánh mặt trời buổi chiều muộn. Đó là một ngọn gió nóng phả vào má nàng và khiến nàng nhớ quê hương da diết, nhớ những bãi cát, nhớ sự an toàn của những không gian rộng mở."
+    },
+    {
+      "id": "c016_p0008",
+      "en": "The last of the day’s mob began descending the broad greenstone steps of the lower porch, singly and in groups, a few pausing to stare at the keepsakes and holy amulets on the street vendors’ racks, some consulting one last minor sorcerer. Pilgrims, supplicants, townfolk, Fremen, vendors closing up for the day—they formed a straggling line that trailed off into the palm-lined avenue which led to the heart of the city.",
+      "vi": "Đám đông cuối cùng trong ngày bắt đầu bước xuống những bậc thang đá xanh rộng lớn của hiên dưới, đi lẻ tẻ hoặc theo nhóm, một vài kẻ dừng lại để ngắm nghía những món đồ lưu niệm và bùa hộ mệnh trên các quầy hàng rong, vài kẻ khác thì tham vấn một thầy bói hạng xoàng lần cuối. Người hành hương, kẻ cầu xin, dân thị thành, người Fremen, những người bán hàng đang dọn dẹp để kết thúc ngày làm việc—họ tạo thành một hàng người lếu thếch kéo dài đến tận đại lộ rợp bóng cọ dẫn vào trung tâm thành phố."
+    },
+    {
+      "id": "c016_p0009",
+      "en": "Alia’s eyes picked out the Fremen, marking the frozen looks of superstitious awe on their faces, the half-wild way they kept their distance from the others. They were her strength and her peril. They still captured giant worms for transport, for sport and for sacrifice. They resented the offworld pilgrims, barely tolerated the townfolk of graben and *pan*, hated the cynicism they saw in the street vendors. One did not jostle a wild Fremen, even in a mob such as the ones which swarmed to Alia’s Fane. There were no knifings in the Sacred Precincts, but bodies had been found . . . later.",
+      "vi": "Ánh mắt Alia chọn ra những người Fremen, ghi nhận vẻ mặt chết cứng vì kinh sợ mang tính mê tín dị đoan của họ, cách họ giữ khoảng cách mang vẻ hoang dã với những kẻ khác. Họ vừa là sức mạnh vừa là mối nguy hiểm của nàng. Họ vẫn bắt những con giun cát khổng lồ để làm phương tiện di chuyển, làm trò thể thao và để hiến tế. Họ oán giận những kẻ hành hương ngoài hành tinh, miễn cưỡng dung thứ cho dân thị thành từ các vùng hào trũng và thung lũng *pan*, và căm ghét sự hoài nghi mà họ nhìn thấy ở những kẻ bán hàng rong. Không ai dám xô đẩy một tên Fremen hoang dã, ngay cả trong một đám đông như những kẻ đang đổ xô đến Điện Thờ của Alia. Không có án mạng bằng dao nào xảy ra ở Vùng Đất Thánh, nhưng người ta vẫn tìm thấy xác chết... sau đó."
+    },
+    {
+      "id": "c016_p0010",
+      "en": "The departing swarm had stirred up dust. The flinty odor came to Alia’s nostrils, ignited another pang of longing for the open *bled.* Her sense of the past, she realized, had been sharpened by the coming of the ghola. There’d been much pleasure in those untrammeled days before her brother had mounted the throne—time for joking, time for small things, time to enjoy a cool morning or a sunset, time . . . time . . . time . . . Even danger had been good in those days—clean danger from known sources. No need then to strain the limits of prescience, to peer through murky veils for frustrating glimpses of the future.",
+      "vi": "Đám đông đang rời đi đã cuốn lên một lớp bụi. Mùi đá lửa xộc vào mũi Alia, khơi dậy thêm một nỗi nhớ nhung cồn cào về vùng sa mạc *bled* rộng mở. Nàng nhận thức rõ rằng, cảm giác về quá khứ của mình đã trở nên sắc bén hơn bởi sự xuất hiện của tên ghola. Đã từng có rất nhiều niềm vui trong những ngày tháng tự do đó trước khi người anh trai của nàng bước lên ngai vàng—thời gian dành cho những câu đùa, thời gian cho những điều nhỏ nhặt, thời gian để tận hưởng một buổi sáng mát mẻ hay một buổi hoàng hôn, thời gian... thời gian... thời gian... Ngay cả sự nguy hiểm vào những ngày đó cũng thật tuyệt vời—sự nguy hiểm trong sáng từ những nguồn gốc rõ ràng. Lúc đó chẳng có nhu cầu gì phải vắt kiệt giới hạn của khả năng tiên đoán, phải dòm ngó qua những lớp màn mờ đục để có những cái nhìn bực dọc về tương lai."
+    },
+    {
+      "id": "c016_p0011",
+      "en": "Wild Fremen said it well: “Four things cannot be hidden—love, smoke, a pillar of fire and a man striding across the open bled.”",
+      "vi": "Những người Fremen hoang dã đã nói rất đúng: “Bốn thứ không thể che giấu—tình yêu, khói, một cột lửa và một người đàn ông sải bước trên vùng *bled* rộng mở.”"
+    },
+    {
+      "id": "c016_p0012",
+      "en": "With an abrupt feeling of revulsion, Alia retreated from the platform into the shadows of the Fane, strode along the balcony which looked down into the glistening opalescence of her Hall of Oracles. Sand on the tiles rasped beneath her feet. *Supplicants always tracked sand into the Sacred Chambers!* She ignored attendants, guards, postulants, the Qizarate’s omnipresent priest-sycophants, plunged into the spiral passage which twisted upward to her private quarters. There, amidst divans, deep rugs, tent hangings and mementos of the desert, she dismissed the Fremen amazons Stilgar had assigned as her personal guardians. *Watchdogs, more likely!* When they had gone, muttering and objecting, but more fearful of her than they were of Stilgar, she stripped off her robe, leaving only the sheathed crysknife on its thong around her neck, strewed garments behind as she made for the bath.",
+      "vi": "Với một cảm giác ghê tởm bất chợt, Alia lùi bước khỏi đài quan sát để vào phần bóng râm của Điện Thờ, sải bước dọc theo hành lang nhìn xuống vẻ lấp lánh ánh xà cừ của Sảnh Đền Tiên Tri của nàng. Cát trên những viên gạch kêu sột soạt dưới chân nàng. *Lũ kẻ cầu xin luôn mang cát vào trong các Căn Phòng Thánh!* Nàng phớt lờ những người hầu, lính canh, các tu sinh, đám tư tế nịnh hót có mặt ở khắp nơi của Qizarate, lao thẳng vào lối đi xoắn ốc uốn lượn ngược lên tư thất của mình. Ở đó, giữa những chiếc ghế dài, thảm dày, màn treo lều và những kỷ vật sa mạc, nàng sa thải các nữ chiến binh Amazon người Fremen mà Stilgar đã cắt cử làm hộ vệ riêng cho mình. *Chó canh nhà thì đúng hơn!* Khi họ đã rời đi, vừa lầm bầm phản đối vừa run sợ trước nàng hơn là sợ Stilgar, nàng cởi phăng tấm áo choàng, chỉ để lại thanh dao răng giun nằm trong bao đeo trên sợi dây thừng quanh cổ, vứt vãi quần áo lại phía sau khi tiến thẳng về phía phòng tắm."
+    },
+    {
+      "id": "c016_p0013",
+      "en": "He was near, she knew—that shadow-figure of a man she could sense in her future, but could not see. It angered her that no power of prescience could put flesh on that figure. He could be sensed only at unexpected moments while she scanned the lives of others. Or she came upon a smoky outline in solitary darkness when innocence lay coupled with desire. He stood just beyond an unfixed horizon, and she felt that if she strained her talents to an unexpected intensity she might see him. He was *there*—a constant assault on her awareness: fierce, dangerous, immoral.",
+      "vi": "Hắn ở gần, nàng biết điều đó—hình bóng mờ ảo của một người đàn ông mà nàng có thể cảm nhận được trong tương lai của mình, nhưng lại không thể nhìn thấy. Nàng cảm thấy tức giận vì không có quyền năng tiên tri nào có thể thổi hồn bằng da bằng thịt vào hình bóng đó. Hắn chỉ có thể được cảm nhận trong những khoảnh khắc bất ngờ khi nàng đang quét qua cuộc đời của những kẻ khác. Hoặc nàng bắt gặp một bóng hình mờ ảo trong màn đêm cô độc khi sự ngây thơ quấn quýt cùng khát vọng. Hắn đứng ngay bên kia một đường chân trời chưa được định hình, và nàng cảm thấy nếu mình dồn hết tài năng đến một cường độ bất ngờ, nàng có thể nhìn thấy hắn. Hắn ở *đó*—một sự tấn công liên tục vào nhận thức của nàng: mãnh liệt, nguy hiểm, phi đạo đức."
+    },
+    {
+      "id": "c016_p0014",
+      "en": "Moist warm air surrounded her in the tub. Here was a habit she had learned from the memory-entities of the uncounted Reverend Mothers who were strung out in her awareness like pearls on a glowing necklace. Water, warm water in a sunken tub, accepted her skin as she slid into it. Green tiles with figures of red fish worked into a sea pattern surrounded the water. Such an abundance of water occupied this space that a Fremen of old would have been outraged to see it used merely for washing human flesh.",
+      "vi": "Hơi nước ấm áp bao trùm lấy nàng trong bồn tắm. Đây là một thói quen nàng học được từ những thực thể ký ức của vô số các Thánh Mẫu đang xâu chuỗi trong nhận thức của nàng như những viên ngọc trai trên một chiếc vòng cổ phát sáng. Nước, nước ấm trong một chiếc bồn chìm, đón lấy làn da nàng khi nàng trượt mình vào đó. Những viên gạch màu xanh lá với hình những con cá đỏ được chạm khắc theo họa tiết biển bao quanh làn nước. Sự dồi dào nước chiếm giữ không gian này đến mức một người Fremen thời xưa chắc chắn sẽ phẫn nộ khi thấy nó chỉ được dùng để rửa trôi da thịt con người."
+    },
+    {
+      "id": "c016_p0015",
+      "en": "*He* was near.",
+      "vi": "*Hắn* đang ở gần."
+    },
+    {
+      "id": "c016_p0016",
+      "en": "It was lust in tension with chastity, she thought. Her flesh desired a mate. Sex held no casual mystery for a Reverend Mother who had presided at the sietch orgies. The *tau* awareness of her *other-selves* could supply any detail her curiosity required. This feeling of nearness could be nothing other than flesh reaching for flesh.",
+      "vi": "Đó là sự thèm muốn song hành cùng sự trinh bạch, nàng nghĩ vậy. Thể xác nàng khao khát một người bạn đời. Tình dục không chứa đựng bất kỳ điều kỳ bí thông thường nào đối với một Thánh Mẫu từng chủ trì các buổi hoan lạc tại sietch. Nhận thức *tau* của những *người-thừa-tự-khác-trong-nàng* có thể cung cấp bất kỳ chi tiết nào mà sự tò mò của nàng đòi hỏi. Cảm giác gần gũi này không gì khác ngoài da thịt đang vươn tới da thịt."
+    },
+    {
+      "id": "c016_p0017",
+      "en": "Need for action fought lethargy in the warm water.",
+      "vi": "Nhu cầu hành động chiến đấu với sự rệu rã trong làn nước ấm."
+    },
+    {
+      "id": "c016_p0018",
+      "en": "Abruptly, Alia climbed dripping from the bath, strode wet and naked into the training chamber which adjoined her bedroom. The chamber, oblong and skylighted, contained the gross and subtle instruments which toned a Bene Gesserit adept into ultimate physical and mental awareness/preparedness. There were mnemonic amplifiers, digit mills from Ix to strengthen and sensitize fingers and toes, odor synthesizers, tactility sensitizers, temperature gradient fields, pattern betrayers to prevent her falling into detectable habits, alpha-wave-response trainers, blink-synchronizers to tone abilities in light/dark/spectrum analysis . . .",
+      "vi": "Đột ngột, Alia bước ra khỏi bồn tắm trong dòng nước nhỏ giọt, sải bước ướt át và trần truồng vào phòng tập luyện liền kề phòng ngủ của mình. Căn phòng, hình chữ nhật và có giếng trời, chứa những công cụ thô sơ và tinh vi dùng để rèn luyện một bậc thầy Bene Gesserit đạt đến sự nhận thức và chuẩn bị tối ưu về thể chất lẫn tinh thần. Có các thiết bị khuếch đại trí nhớ, máy luyện ngón từ Ix để tăng cường và làm nhạy bén các ngón tay và ngón chân, máy tổng hợp mùi hương, máy làm nhạy cảm xúc giác, các trường gradient nhiệt độ, các thiết bị đánh lừa mẫu hình để ngăn chặn nàng rơi vào những thói quen có thể bị phát hiện, các thiết bị huấn luyện phản ứng sóng alpha, bộ đồng bộ hóa chớp mắt để mài giũa khả năng phân tích ánh sáng/bóng tối/quang phổ..."
+    },
+    {
+      "id": "c016_p0019",
+      "en": "In ten-centimeter letters along one wall, written by her own hand in mnemonic paint, stood the key reminder from the Bene Gesserit Creed:",
+      "vi": "Trên bức tường dài mười xentimét, do chính tay nàng viết bằng sơn ký ức, là lời nhắc nhở cốt lõi từ Tín Điều Bene Gesserit:"
+    },
+    {
+      "id": "c016_p0020",
+      "en": "“Before us, all methods of learning were tainted by instinct. We learned how to learn. Before us, instinct-ridden researchers possessed a limited attention span—often no longer than a single lifetime. Projects stretching across fifty or more lifetimes never occurred to them. The concept of total muscle/nerve training had not entered awareness.”",
+      "vi": "“Trước chúng ta, mọi phương pháp học tập đều bị vấy bẩn bởi bản năng. Chúng ta đã học cách để học. Trước chúng ta, những nhà nghiên cứu bị bản năng chi phối có khoảng chú ý vô cùng hạn chế—thường không quá một đời người. Những dự án kéo dài qua năm mươi đời người hoặc hơn thế chưa bao giờ xuất hiện trong tâm trí họ. Khái niệm rèn luyện toàn diện cơ bắp/thần kinh vẫn chưa bước vào nhận thức của họ.”"
+    },
+    {
+      "id": "c016_p0021",
+      "en": "As she moved into the training room, Alia caught her own reflection multiplied thousands of times in the crystal prisms of a fencing mirror swinging in the heart of a target dummy. She saw the long sword waiting on its brackets against the target, and she thought: *Yes! I’ll work myself to exhaustion—drain the flesh and clear the mind.*",
+      "vi": "Khi bước vào phòng tập, Alia bắt gặp hình ảnh phản chiếu của chính mình nhân lên hàng ngàn lần trong các lăng kính thủy tinh của một chiếc gương đấu kiếm đang xoay tròn ở tâm của một hình nộm mục tiêu. Nàng nhìn thấy thanh kiếm dài đang đợi trên giá đỡ cạnh tấm mục tiêu, và nàng thầm nghĩ: *Phải rồi! Ta sẽ tập luyện đến kiệt sức—vắt kiệt thể xác và làm trong sạch tâm trí.*"
+    },
+    {
+      "id": "c016_p0022",
+      "en": "The sword felt right in her hand. She slipped the crysknife from its sheath at her neck, held it sinister, tapped the activating stud with the sword tip. Resistance came alive as the aura of the target shield built up, pushing her weapon slowly and firmly away.",
+      "vi": "Thanh kiếm nằm gọn gàng trong tay nàng. Nàng rút con dao răng giun khỏi bao ở cổ, cầm ngược tay, chạm nhẹ mũi kiếm vào nút kích hoạt. Sức kháng cự bừng tỉnh khi hào quang của chiếc khiên mục tiêu hình thành, từ từ và kiên quyết đẩy vũ khí của nàng ra xa."
+    },
+    {
+      "id": "c016_p0023",
+      "en": "Prisms glittered. The target slipped to her left.",
+      "vi": "Các lăng kính lấp lánh. Tấm mục tiêu trượt sang bên trái nàng."
+    },
+    {
+      "id": "c016_p0024",
+      "en": "Alia followed with the tip of the long blade, thinking as she often did that the thing could almost be alive. But it was only servomotors and complex reflector circuits designed to lure the eyes away from danger, to confuse and teach. It was an instrument geared to react as she reacted, an anti-self which moved as she moved, balancing light on its prisms, shifting its target, offering its counter-blade.",
+      "vi": "Alia theo sát bằng mũi kiếm dài, thầm nghĩ như bao lần rằng cỗ máy này suýt chút nữa là có sự sống. Nhưng nó chỉ gồm các động cơ phản hồi và các mạch phản xạ phức tạp được thiết kế để đánh lạc hướng thị giác khỏi hiểm nguy, để gây rối trí và giảng dạy. Nó là một công cụ được chế tạo để phản ứng đúng như nàng phản ứng, một bản ngã đối lập di chuyển theo từng nhịp di chuyển của nàng, cân bằng ánh sáng trên các lăng kính của nó, thay đổi mục tiêu, và tung ra lưỡi kiếm phản đòn."
+    },
+    {
+      "id": "c016_p0025",
+      "en": "Many blades appeared to lunge at her from the prisms, but only one was real. She countered the real one, slipped the sword past shield resistance to tap the target. A marker light came alive: red and glistening among the prisms . . . more distraction.",
+      "vi": "Nhiều lưỡi kiếm dường như lao vào nàng từ các lăng kính, nhưng chỉ có một lưỡi là thật. Nàng đỡ đòn thật, lách thanh kiếm vượt qua sức kháng của khiên để chạm vào mục tiêu. Một ngọn đèn báo bật sáng: đỏ và lấp lánh giữa những lăng kính... lại thêm một yếu tố gây xao lãng."
+    },
+    {
+      "id": "c016_p0026",
+      "en": "Again the thing attacked, moving at one-marker speed now, just a bit faster than it had at the beginning.",
+      "vi": "Cỗ máy lại tấn công, di chuyển ở tốc độ một đèn báo lúc này, nhanh hơn một chút so với lúc khởi đầu."
+    },
+    {
+      "id": "c016_p0027",
+      "en": "She parried and, against all caution, moved into the danger zone, scored with the crysknife.",
+      "vi": "Nàng gạt đỡ và, bất chấp mọi thận trọng, lao vào vùng nguy hiểm, ghi điểm bằng con dao răng giun."
+    },
+    {
+      "id": "c016_p0028",
+      "en": "Two lights glowed from the prisms.",
+      "vi": "Hai ngọn đèn tỏa sáng từ các lăng kính."
+    },
+    {
+      "id": "c016_p0029",
+      "en": "Again, the thing increased speed, moving out on its rollers, drawn like a magnet to the motions of her body and the tip of her sword.",
+      "vi": "Một lần nữa, cỗ máy tăng tốc, dịch chuyển trên các bánh xe lăn của nó, bị hút như nam châm vào từng chuyển động cơ thể nàng và mũi kiếm của nàng."
+    },
+    {
+      "id": "c016_p0030",
+      "en": "Attack—parry—counter.",
+      "vi": "Tấn công—đỡ—phản đòn."
+    },
+    {
+      "id": "c016_p0031",
+      "en": "Attack—parry—counter . . .",
+      "vi": "Tấn công—đỡ—phản đòn..."
+    },
+    {
+      "id": "c016_p0032",
+      "en": "She had four lights alive in there now, and the thing was becoming more dangerous, moving faster with each light, offering more areas of confusion.",
+      "vi": "Nàng đã bật sáng bốn ngọn đèn ở trỏng lúc này, và cỗ máy trở nên nguy hiểm hơn, di chuyển nhanh hơn với mỗi ngọn đèn, tạo ra nhiều vùng gây bối rối hơn."
+    },
+    {
+      "id": "c016_p0033",
+      "en": "Five lights.",
+      "vi": "Năm ngọn đèn."
+    },
+    {
+      "id": "c016_p0034",
+      "en": "Sweat glistened on her naked skin. She existed now in a universe whose dimensions were outlined by the threatening blade, the target, bare feet against the practice floor, senses/nerves/muscles—motion against motion.",
+      "vi": "Mồ hôi lấp lánh trên làn da trần trụi của nàng. Giờ đây nàng tồn tại trong một vũ trụ mà các chiều không gian được phác họa bởi lưỡi kiếm đầy đe dọa, mục tiêu, đôi chân trần trên sàn tập, các giác quan/thần kinh/cơ bắp—sự chuyển động đối đầu với chuyển động."
+    },
+    {
+      "id": "c016_p0035",
+      "en": "Attack—parry—counter.",
+      "vi": "Tấn công—đỡ—phản đòn."
+    },
+    {
+      "id": "c016_p0036",
+      "en": "Six lights . . . seven . . .",
+      "vi": "Sáu ngọn đèn... bảy..."
+    },
+    {
+      "id": "c016_p0037",
+      "en": "Eight!",
+      "vi": "Tám!"
+    },
+    {
+      "id": "c016_p0038",
+      "en": "She had never before risked eight.",
+      "vi": "Chưa bao giờ trước đây nàng dám mạo hiểm đến mức tám ngọn đèn."
+    },
+    {
+      "id": "c016_p0039",
+      "en": "In a recess of her mind there grew a sense of urgency, a crying out against such wildness as this. The instrument of prisms and target could not think, feel caution or remorse. And it carried a real blade. To go against less defeated the purpose of such training. That attacking blade could maim and it could kill. But the finest swordsmen in the Imperium never went against more than seven lights.",
+      "vi": "Trong một góc khuất tâm trí nàng nảy sinh cảm giác cấp bách, một tiếng kêu phản đối sự điên rồ này. Cỗ máy gồm các lăng kính và mục tiêu không thể suy nghĩ, cảm thấy thận trọng hay hối hận. Và nó mang một lưỡi kiếm thật. Đấu với thứ kém hơn sẽ làm mất đi mục đích của kiểu luyện tập này. Lưỡi kiếm tấn công đó có thể gây thương tật và có thể tước đoạt mạng sống. Thế nhưng những kiếm sĩ xuất sắc nhất trong Đế Quốc chưa bao giờ đấu với nhiều hơn bảy ngọn đèn."
+    },
+    {
+      "id": "c016_p0040",
+      "en": "Nine!",
+      "vi": "Chín!"
+    },
+    {
+      "id": "c016_p0041",
+      "en": "Alia experienced a sense of supreme exaltation. Attacking blade and target became blurs among blurs. She felt that the sword in her hand had come alive. She was an anti-target. She did not move the blade; it moved her.",
+      "vi": "Alia trải qua một cảm giác phấn khích tột độ. Lưỡi kiếm tấn công và mục tiêu biến thành những vệt mờ hòa vào nhau. Nàng cảm thấy thanh gươm trong tay mình đã trở nên sống động. Nàng là một thực thể phản-mục tiêu. Nàng không di chuyển lưỡi kiếm; chính nó di chuyển nàng."
+    },
+    {
+      "id": "c016_p0042",
+      "en": "Ten!",
+      "vi": "Mười!"
+    },
+    {
+      "id": "c016_p0043",
+      "en": "Eleven!",
+      "vi": "Mười một!"
+    },
+    {
+      "id": "c016_p0044",
+      "en": "Something flashed past her shoulder, slowed at the shield aura around the target, slid through and tripped the deactivating stud. The lights darkened. Prisms and target twisted their way to stillness.",
+      "vi": "Một vật gì đó vút qua vai nàng, chậm lại tại lớp hào quang khiên năng lượng xung quanh mục tiêu, lướt xuyên qua và kích hoạt nút tắt. Những ngọn đèn tối đi. Các lăng kính và mục tiêu xoay vòng cho đến khi đứng im."
+    },
+    {
+      "id": "c016_p0045",
+      "en": "Alia whirled, angered by the intrusion, but her reaction was thrown into tension by awareness of the supreme ability which had hurled that knife. It had been a throw timed to exquisite nicety—just fast enough to get through the shield zone and not too fast to be deflected.",
+      "vi": "Alia xoay phắt người lại, tức giận vì sự quấy rầy, nhưng phản ứng của nàng lại bị kìm hãm bởi nhận thức về kỹ năng tuyệt đỉnh đã phóng ra con dao đó. Đó là một cú ném được căn thời gian cực kỳ chuẩn xác — vừa đủ nhanh để vượt qua vùng khiên năng lượng và không quá nhanh để bị chệch hướng."
+    },
+    {
+      "id": "c016_p0046",
+      "en": "And it had touched a one-millimeter spot within an eleven-light target.",
+      "vi": "Và nó đã chạm trúng một điểm rộng một milimet nằm giữa mục tiêu mười một ngọn đèn."
+    },
+    {
+      "id": "c016_p0047",
+      "en": "Alia found her own emotions and tensions running down in a manner not unlike that of the target dummy. She was not at all surprised to see who had thrown the knife.",
+      "vi": "Alia nhận thấy cảm xúc và sự căng thẳng của chính mình đang chùng xuống theo cách không khác mấy so với con ma-nơ-canh mục tiêu. Nàng hoàn toàn không ngạc nhiên khi thấy ai là kẻ đã phóng con dao."
+    },
+    {
+      "id": "c016_p0048",
+      "en": "Paul stood just inside the training room doorway, Stilgar three steps behind him. Her brother’s eyes were squinted in anger.",
+      "vi": "Paul đứng ngay sát cửa phòng tập, Stilgar đứng sau anh ba bước. Đôi mắt người anh trai nheo lại vì giận dữ."
+    },
+    {
+      "id": "c016_p0049",
+      "en": "Alia, growing conscious of her nudity, thought to cover herself, found the idea amusing. What the eyes had seen could not be erased. Slowly, she replaced the crysknife in its sheath at her neck.",
+      "vi": "Alia, khi ý thức được cơ thể khỏa thân của mình, định che giấu nhưng rồi lại thấy ý nghĩ đó thật buồn cười. Những gì đôi mắt đã nhìn thấy thì không thể xóa nhòa. Nàng chậm rãi đút lại chiếc dao răng giun vào vỏ dao đeo trước cổ."
+    },
+    {
+      "id": "c016_p0050",
+      "en": "“I might’ve known,” she said.",
+      "vi": "“Em đáng lẽ phải đoán ra chứ,” nàng nói."
+    },
+    {
+      "id": "c016_p0051",
+      "en": "“I presume you know how dangerous that was,” Paul said. He took his time reading the reactions on her face and body: the flush of her exertions coloring her skin, the wet fullness of her lips. There was a disquieting femaleness about her that he had never considered in his sister. He found it odd that he could look at a person who was this close to him and no longer recognize her in the identity framework which had seemed so fixed and familiar.",
+      "vi": "“Anh đoán là em biết việc đó nguy hiểm thế nào chứ,” Paul nói. Anh thong thả quan sát những biểu cảm trên khuôn mặt và cơ thể nàng: làn da ửng đỏ vì vận động, đôi môi căng mọng ướt át. Có một vẻ nữ tính đầy bứt rứt ở em gái mình mà trước đây anh chưa từng nghĩ tới. Anh thấy thật kỳ lạ khi có thể nhìn một người vốn vô cùng gần gũi với mình mà không còn nhận ra nàng trong khung hình nhận dạng vốn đã rất quen thuộc và cố định."
+    },
+    {
+      "id": "c016_p0052",
+      "en": "“That was madness,” Stilgar rasped, coming up to stand beside Paul.",
+      "vi": "“Thế thì thật điên rồ,” Stilgar càu nhàu, bước lên đứng cạnh Paul."
+    },
+    {
+      "id": "c016_p0053",
+      "en": "The words were angry, but Alia heard awe in his voice, saw it in his eyes.",
+      "vi": "Những lời nói thì giận dữ, nhưng Alia nghe thấy sự kinh ngạc trong giọng nói của ông, nhìn thấy nó trong ánh mắt ông."
+    },
+    {
+      "id": "c016_p0054",
+      "en": "“Eleven lights,” Paul said, shaking his head.",
+      "vi": "“Mười một ngọn đèn,” Paul nói, lắc đầu."
+    },
+    {
+      "id": "c016_p0055",
+      "en": "“I’d have made it twelve if you hadn’t interfered,” she said. She began to pale under his close regard, added: “And why do the damned things have that many lights if we’re not supposed to try for them?”",
+      "vi": "“Em đã đạt tới mười hai nếu anh không nhúng tay vào,” nàng nói. Nàng bắt đầu tái mặt dưới ánh nhìn chăm chú của anh, nói thêm: “Và tại sao những cỗ máy khốn kiếp đó lại có từng ấy ngọn đèn nếu chúng ta không được phép thử thách với chúng chứ?”"
+    },
+    {
+      "id": "c016_p0056",
+      "en": "“A Bene Gesserit should ask the reasoning behind an open-ended system?” Paul asked.",
+      "vi": "“Một nữ tu Bene Gesserit lại đi thắc mắc về lý lẽ đằng sau một hệ thống mở sao?” Paul hỏi."
+    },
+    {
+      "id": "c016_p0057",
+      "en": "“I suppose you never tried for more than seven!” she said, anger returning. His attentive posture began to annoy her.",
+      "vi": "“Chắc là anh chưa bao giờ dám thử thách với nhiều hơn bảy ngọn đèn rồi!” nàng nói, cơn giận trỗi dậy. Tư thế chăm chú của anh bắt đầu làm nàng khó chịu."
+    },
+    {
+      "id": "c016_p0058",
+      "en": "“Just once,” Paul said. “Gurney Halleck caught me on ten. My punishment was sufficiently embarrassing that I won’t tell you what he did. And speaking of embarrassment . . .”",
+      "vi": "“Chỉ một lần duy nhất,” Paul nói. “Gurney Halleck đã tóm được anh ở mức mười. Hình phạt dành cho anh đủ xấu hổ để anh không đời nào kể lại lão đã làm gì đâu. Và nhắc đến chuyện xấu hổ thì...”"
+    },
+    {
+      "id": "c016_p0059",
+      "en": "“Next time, perhaps you’ll have yourselves announced,” she said. She brushed past Paul into the bedroom, found a loose gray robe, slipped into it, began brushing her hair before a wall mirror. She felt sweaty, sad, a post-coitum kind of sadness that left her with a desire to bathe once more . . . and to sleep. “Why’re you here?” she asked.",
+      "vi": "“Lần sau, có lẽ hai người nên cho người thông báo trước,” nàng nói. Nàng lướt qua người Paul vào phòng ngủ, tìm một chiếc áo choàng rộng màu xám, mặc vào, rồi bắt đầu chải tóc trước tấm gương gắn tường. Nàng cảm thấy đẫm mồ hôi, buồn bã, một thứ nỗi buồn tựa như dư âm sau cuộc mây mưa khiến nàng thèm được tắm lại lần nữa... và muốn được chìm vào giấc ngủ. “Sao hai người lại ở đây?” nàng hỏi."
+    },
+    {
+      "id": "c016_p0060",
+      "en": "“My Lord,” Stilgar said. There was an odd inflection in his voice that brought Alia around to stare at him.",
+      "vi": "“Thưa Ngài,” Stilgar lên tiếng. Có một âm điệu kỳ lạ trong giọng nói của ông khiến Alia quay lại nhìn chằm chằm."
+    },
+    {
+      "id": "c016_p0061",
+      "en": "“We’re here at Irulan’s suggestion,” Paul said, “as strange as that may seem. She believes, and information in Stil’s possession appears to confirm it, that our enemies are about to make a major try for—”",
+      "vi": "“Chúng ta đến đây theo gợi ý của Irulan,” Paul nói, “dù nghe có vẻ lạ lùng. Cô ấy tin rằng — và thông tin trong tay Stil dường như cũng xác nhận điều đó — kẻ thù của chúng ta sắp tung ra một đòn quyết định nhằm—”"
+    },
+    {
+      "id": "c016_p0062",
+      "en": "“My Lord!” Stilgar said, his voice sharper.",
+      "vi": "“Thưa Ngài!” Stilgar cất lời, giọng đanh lại."
+    },
+    {
+      "id": "c016_p0063",
+      "en": "As her brother turned, questioning, Alia continued to look at the old Fremen Naib. Something about him now made her intensely aware that he was one of the primitives. Stilgar believed in a supernatural world very near him. It spoke to him in a simple pagan tongue dispelling all doubts. The natural universe in which he stood was fierce, unstoppable, and it lacked the common morality of the Imperium.",
+      "vi": "Khi người anh quay lại với vẻ thắc mắc, Alia vẫn tiếp tục nhìn vị Naib người Fremen lớn tuổi. Có gì đó ở ông lúc này khiến cô nhận thức sâu sắc rằng ông là một kẻ thuộc thế giới nguyên thủy. Stilgar tin vào một thế giới siêu nhiên nằm ngay gần mình. Thế giới ấy trò chuyện với ông bằng một thứ ngôn ngữ ngoại giáo mộc mạc, xua tan mọi hoài nghi. Vũ trụ tự nhiên mà ông đang đứng bên trong thật dữ dội, không gì cản nổi, và nó thiếu đi thứ đạo đức thông thường của Đế Quốc."
+    },
+    {
+      "id": "c016_p0064",
+      "en": "“Yes, Stil,” Paul said. “Do you want to tell her why we came?”",
+      "vi": "“Phải, Stil,” Paul nói. “Ông có muốn nói cho con bé biết lý do chúng ta đến đây không?”"
+    },
+    {
+      "id": "c016_p0065",
+      "en": "“This isn’t the time to talk of why we came,” Stilgar said.",
+      "vi": "“Bây giờ không phải là lúc để bàn về lý do chúng ta đến,” Stilgar đáp."
+    },
+    {
+      "id": "c016_p0066",
+      "en": "“What’s wrong, Stil?”",
+      "vi": "“Có chuyện gì vậy, Stil?”"
+    },
+    {
+      "id": "c016_p0067",
+      "en": "Stilgar continued to stare at Alia. “Sire, are you blind?”",
+      "vi": "Stilgar tiếp tục nhìn chằm chằm vào Alia. “Thưa Bệ hạ, ngài mù lòa rồi sao?”"
+    },
+    {
+      "id": "c016_p0068",
+      "en": "Paul turned back to his sister, a feeling of unease beginning to fill him. Of all his aides, only Stilgar dared speak to him in that tone, but even Stilgar measured the occasion by its need.",
+      "vi": "Paul quay lại nhìn em gái, một cảm giác bất an bắt đầu dâng ngập trong lòng. Trong số các cận thần của anh, chỉ có Stilgar mới dám dùng giọng điệu đó với anh, nhưng ngay cả Stilgar cũng phải cân nhắc hoàn cảnh trước khi lên tiếng."
+    },
+    {
+      "id": "c016_p0069",
+      "en": "“This one must have a mate!” Stilgar blurted. “There’ll be trouble if she’s not wed, and that soon.”",
+      "vi": "“Con bé này phải có một người chồng!” Stilgar bỗng thốt lên. “Sẽ có rắc rối lớn nếu nó không kết hôn, và chuyện đó phải diễn ra sớm.”"
+    },
+    {
+      "id": "c016_p0070",
+      "en": "Alia whirled away, her face suddenly hot. *How did he touch me?* she wondered. Bene Gesserit self-control had been powerless to prevent her reaction. How had Stilgar done that? He hadn’t the power of the Voice. She felt dismayed and angry.",
+      "vi": "Alia quay phắt đi, mặt bỗng nóng bừng lên. *Lão đã chạm đến mình bằng cách nào chứ?* cô tự hỏi. Khả năng tự kiểm soát theo lối Bene Gesserit đã bất lực trong việc ngăn chặn phản ứng của cô. Làm sao Stilgar lại làm được điều đó? Lão đâu có khả năng của Giọng Nói. Cô cảm thấy vừa hoang mang vừa tức giận."
+    },
+    {
+      "id": "c016_p0071",
+      "en": "“Listen to the great Stilgar!” Alia said, keeping her back to them, aware of a shrewish quality in her voice and unable to hide it. “Advice to maidens from Stilgar, the Fremen!”",
+      "vi": "“Hãy lắng nghe đại nhân Stilgar đây!” Alia nói, vẫn quay lưng về phía họ, nhận ra giọng mình có vẻ đanh đá nhưng không tài nào giấu được. “Lời khuyên dành cho các thiếu nữ từ Stilgar, người Fremen!”"
+    },
+    {
+      "id": "c016_p0072",
+      "en": "“As I love you both, I must speak,” Stilgar said, a profound dignity in his tone. “I did not become a chieftain among the Fremen by being blind to what moves men and women together. One needs no mysterious powers for this.”",
+      "vi": "“Vì ta yêu thương cả hai người, ta buộc phải lên tiếng,” Stilgar nói, giọng ngập tràn vẻ uy nghiêm sâu sắc. “Ta đã không trở thành một tù trưởng giữa lòng người Fremen nếu ta mù lòa trước những rung động giữa nam và nữ. Người ta chẳng cần đến thứ sức mạnh huyền bí nào cho chuyện này cả.”"
+    },
+    {
+      "id": "c016_p0073",
+      "en": "Paul weighed Stilgar’s meaning, reviewed what they had seen here and his own undeniable male reaction to his own sister. Yes—there’d been a ruttish air about Alia, something wildly wanton. What had made her enter the practice floor in the nude? And risking her life in that foolhardy way! Eleven lights in the fencing prisms! That brainless automaton loomed in his mind with all the aspects of an ancient horror creature. Its possession was the shibboleth of this age, but it carried also the taint of old immorality. Once, they’d been guided by an artificial intelligence, computer brains. The Butlerian Jihad had ended that, but it hadn’t ended the aura of aristocratic vice which enclosed such things.",
+      "vi": "Paul cân nhắc ý tứ của Stilgar, hồi tưởng lại những gì họ vừa chứng kiến ở đây và phản ứng nam tính không thể chối cãi của chính anh đối với người em gái ruột thịt. Đúng vậy — ở Alia tỏa ra một nét hoang dã đượm vẻ tình dục, thứ gì đó vô cùng buông thả. Điều gì đã khiến cô bước vào sàn tập trong tình trạng khỏa thân cơ chứ? Lại còn liều lĩnh đặt mạng sống vào trò đùa dại dột đó nữa! Mười một chùm sáng trong lăng kính đấu kiếm! Cỗ máy vô tri đó hiện lên trong tâm trí anh mang đầy đủ dáng dấp của một sinh vật kinh dị cổ xưa. Việc sở hữu nó là chiếc chìa khóa của thời đại này, nhưng nó đồng thời cũng mang theo vết nhơ của thói hư tật xấu thời cổ đại. Đã có lúc, họ bị dẫn dắt bởi trí tuệ nhân tạo, những bộ não máy tính. Cuộc Thánh chiến Butlerian đã chấm dứt điều đó, nhưng nó không thể xóa sạch hào quang của sự đồi trụy quý tộc vẫn bao trùm lấy những thứ như vậy."
+    },
+    {
+      "id": "c016_p0074",
+      "en": "Stilgar was right, of course. They must find a mate for Alia.",
+      "vi": "Stilgar nói đúng, tất nhiên rồi. Họ phải tìm một người chồng cho Alia."
+    },
+    {
+      "id": "c016_p0075",
+      "en": "“I will see to it,” Paul said. “Alia and I will discuss this later—privately.”",
+      "vi": "“Ta sẽ lo việc này,” Paul nói. “Alia và ta sẽ bàn chuyện này sau — một cách riêng tư.”"
+    },
+    {
+      "id": "c016_p0076",
+      "en": "Alia turned around, focused on Paul. Knowing how his mind worked, she realized she’d been the subject of a mentat decision, uncounted bits falling together in that human-computer analysis. There was an inexorable quality to this realization—a movement like the movement of planets. It carried something of the order of the universe in it, inevitable and terrifying.",
+      "vi": "Alia quay lại, dồn ánh nhìn vào Paul. Thấu hiểu cách tư duy của anh, cô nhận ra mình vừa trở thành đối tượng cho một quyết định mang tính mentat, những mảnh thông tin vô số kể được ghép lại với nhau trong bộ máy phân tích hình người đó. Có một sự không thể lay chuyển trong nhận thức này — một sự dịch chuyển tựa như quỹ đạo của các hành tinh. Nó mang theo thứ trật tự của vũ trụ bên trong mình, vừa tất yếu lại vừa đáng sợ."
+    },
+    {
+      "id": "c016_p0077",
+      "en": "“Sire,” Stilgar said, “perhaps we’d—”",
+      "vi": "“Thưa Ngài,” Stilgar nói, “có lẽ chúng ta nên—”"
+    },
+    {
+      "id": "c016_p0078",
+      "en": "“Not now!” Paul snapped. “We’ve other problems at the moment.”",
+      "vi": "“Không phải bây giờ!” Paul cụt ngủn đáp. “Lúc này chúng ta còn những vấn đề khác.”"
+    },
+    {
+      "id": "c016_p0079",
+      "en": "Aware that she dared not try to match logic with her brother, Alia put the past few moments aside, Bene Gesserit fashion, said: “Irulan sent you?” She found herself experiencing menace in that thought.",
+      "vi": "Hiểu rõ rằng mình không dám đấu lý với anh trai, Alia gạt những khoảnh khắc vừa rồi sang một bên theo phong cách Bene Gesserit, rồi cất lời: “Irulan đã sai anh đến sao?” Cô chợt nhận ra mối hiểm họa ẩn chứa trong ý nghĩ đó."
+    },
+    {
+      "id": "c016_p0080",
+      "en": "“Indirectly,” Paul said. “The information she gives us confirms our suspicion that the Guild is about to try for a sandworm.”",
+      "vi": "“Gián tiếp thôi,” Paul nói. “Những thông tin cô ta cung cấp đã củng cố mối nghi ngờ của chúng ta rằng Hiệp hội Không gian sắp ra tay bắt một con giun cát.”"
+    },
+    {
+      "id": "c016_p0081",
+      "en": "“They’ll try to capture a small one and attempt to start the spice cycle on some other world,” Stilgar said. “It means they’ve found a world they consider suitable.”",
+      "vi": "“Họ sẽ cố bắt một con nhỏ và mưu toan khởi động chu kỳ hương liệu trên một thế giới nào đó khác,” Stilgar nói. “Điều đó có nghĩa là họ đã tìm thấy một thế giới mà họ cho là phù hợp.”"
+    },
+    {
+      "id": "c016_p0082",
+      "en": "“It means they have Fremen accomplices!” Alia argued. “No offworlder could capture a worm!”",
+      "vi": "“Nó có nghĩa là họ có những kẻ đồng lõa người Fremen!” Alia tranh luận. “Không một kẻ ngoài hành tinh nào có thể bắt được một con giun!”"
+    },
+    {
+      "id": "c016_p0083",
+      "en": "“That goes without saying,” Stilgar said.",
+      "vi": "“Điều đó là hiển nhiên,” Stilgar nói."
+    },
+    {
+      "id": "c016_p0084",
+      "en": "“No, it doesn’t,” Alia said. She was outraged by such obtuseness. “Paul, certainly you . . .”",
+      "vi": "“Không, không hề hiển nhiên,” Alia nói. Cô cảm thấy phẫn nộ trước sự chậm hiểu đó. “Paul, chắc chắn anh cũng…”"
+    },
+    {
+      "id": "c016_p0085",
+      "en": "“The rot is setting in,” Paul said. “We’ve known that for quite some time. I’ve never *seen* this other world, though, and that bothers me. If they—”",
+      "vi": "“Sự mục ruỗng đang bén rễ,” Paul nói. “Chúng ta đã biết điều đó từ khá lâu rồi. Tuy nhiên, anh chưa từng *nhìn thấy* thế giới khác đó, và điều đó làm anh bận tâm. Nếu họ—”"
+    },
+    {
+      "id": "c016_p0086",
+      "en": "“*That* bothers you?” Alia demanded. “It means only that they’ve clouded its location with Steersmen the way they hide their sanctuaries.”",
+      "vi": "“*Điều đó* làm anh bận tâm ư?” Alia gặng hỏi. “Nó chỉ có nghĩa là họ đã che giấu vị trí đó bằng các Hoa tiêu điều hướng dòng chảy (Steersmen) giống cách họ che giấu những chánh điện của mình.”"
+    },
+    {
+      "id": "c016_p0087",
+      "en": "Stilgar opened his mouth, closed it without speaking. He had the overwhelming sensation that his idols had admitted blasphemous weakness.",
+      "vi": "Stilgar há miệng, rồi ngậm lại mà không nói gì. Ông có cảm giác ngợp thở rằng những thần tượng của mình vừa thừa nhận một sự yếu kém đầy phạm thượng."
+    },
+    {
+      "id": "c016_p0088",
+      "en": "Paul, sensing Stilgar’s disquiet, said: “We’ve an immediate problem! I want your opinion, Alia. Stilgar suggests we expand our patrols in the open bled and reinforce the sietch watch. It’s just possible we could spot a landing party and prevent the—”",
+      "vi": "Paul, cảm nhận được sự bất an của Stilgar, liền nói: “Chúng ta đang có một vấn đề cấp bách! Anh muốn nghe ý kiến của em, Alia. Stilgar đề xuất chúng ta mở rộng các đội tuần tra ở vùng bled trống trải và tăng cường cảnh gác sietch. Rất có thể chúng ta sẽ phát hiện ra một đội đổ bộ và ngăn chặn—”"
+    },
+    {
+      "id": "c016_p0089",
+      "en": "“With a Steersman guiding them?” Alia asked.",
+      "vi": "“Với một Hoa tiêu điều hướng dẫn đường cho họ ư?” Alia hỏi."
+    },
+    {
+      "id": "c016_p0090",
+      "en": "“They *are* desperate, aren’t they?” Paul agreed. “*That* is why I’m here.”",
+      "vi": "“Họ *đang* lâm vào cảnh đường cùng, phải không nào?” Paul đồng tình. “*Đó* là lý do tại sao anh có mặt ở đây.”"
+    },
+    {
+      "id": "c016_p0091",
+      "en": "“What’ve they *seen* that we haven’t?” Alia asked.",
+      "vi": "“Họ đã *nhìn thấy* điều gì mà chúng ta chưa thấy?” Alia hỏi."
+    },
+    {
+      "id": "c016_p0092",
+      "en": "“Precisely.”",
+      "vi": "“Chính xác là vậy.”"
+    },
+    {
+      "id": "c016_p0093",
+      "en": "Alia nodded, remembering her thoughts about the new Dune Tarot. Quickly, she recounted her fears.",
+      "vi": "Alia gật đầu, nhớ lại những suy nghĩ của mình về cỗ Bài Tarot Dune mới. Nhanh chóng, cô kể lại những nỗi sợ hãi của mình."
+    },
+    {
+      "id": "c016_p0094",
+      "en": "“Throwing a blanket over us,” Paul said.",
+      "vi": "“Ném một tấm chăn trùm lên chúng ta,” Paul nói."
+    },
+    {
+      "id": "c016_p0095",
+      "en": "“With adequate patrols,” Stilgar ventured, “we might prevent the—”",
+      "vi": "“Với các đội tuần tra đầy đủ,” Stilgar ngập ngừng góp ý, “chúng ta có thể ngăn chặn—”"
+    },
+    {
+      "id": "c016_p0096",
+      "en": "“We prevent nothing . . . forever,” Alia said. She didn’t like the *feel* of the way Stilgar’s mind was working now. He had narrowed his scope, eliminated obvious essentials. This was not the Stilgar she remembered.",
+      "vi": "“Chúng ta chẳng ngăn chặn được gì... mãi mãi cả,” Alia nói. Cô không thích cái *cảm giác* về cách tư duy của Stilgar lúc này. Ông đã thu hẹp tầm nhìn của mình, loại bỏ những yếu tố cốt lõi hiển nhiên. Đây không phải là Stilgar mà cô từng nhớ."
+    },
+    {
+      "id": "c016_p0097",
+      "en": "“We must count on their getting a worm,” Paul said. “Whether they can start the melange cycle on another planet is a different question. They’ll need more than a worm.”",
+      "vi": "“Chúng ta phải tính đến khả năng họ bắt được một con giun,” Paul nói. “Liệu họ có thể khởi động chu kỳ melange trên một hành tinh khác hay không lại là một vấn đề khác. Họ sẽ cần nhiều hơn là một con giun.”"
+    },
+    {
+      "id": "c016_p0098",
+      "en": "Stilgar looked from brother to sister. Out of ecological thinking that had been ground into him by sietch life, he grasped their meaning. A captive worm couldn’t live except within a bit of Arrakis—sand plankton, Little Makers and all. The Guild’s problem was large, but not impossible. His own growing uncertainty lay in a different area.",
+      "vi": "Stilgar nhìn người anh rồi lại nhìn người em. Từ tư duy sinh thái đã được khắc sâu vào tâm trí ông qua cuộc sống chốn sietch, ông hiểu được ý nghĩa của họ. Một con giun bị bắt giữ không thể sống được nếu thiếu một mảnh của Arrakis—phù du cát, Tiểu Tạo Hóa và tất cả những thứ khác. Vấn đề của Hiệp hội rất lớn, nhưng không phải là bất khả thi. Sự bất định ngày càng lớn của ông lại nằm ở một lĩnh vực khác."
+    },
+    {
+      "id": "c016_p0099",
+      "en": "“Then your visions do not detect the Guild at its work?” he asked.",
+      "vi": "“Vậy những điềm báo của ngài không phát hiện ra Hiệp hội đang hành sự sao?” ông hỏi."
+    },
+    {
+      "id": "c016_p0100",
+      "en": "“Damnation!” Paul exploded.",
+      "vi": "“Chết tiệt thật!” Paul bùng nổ."
+    },
+    {
+      "id": "c016_p0101",
+      "en": "Alia studied Stilgar, sensing the savage sideshow of ideas taking place in his mind. He was hung on a rack of enchantment. Magic! Magic! To glimpse the future was to steal terrifying fire from a sacred flame. It held the attraction of ultimate peril, souls ventured and lost. One brought back from the formless, dangerous distances something with form and power. But Stilgar was beginning to sense other forces, perhaps greater powers beyond that unknown horizon. His Queen Witch and Sorcerer Friend betrayed dangerous weaknesses.",
+      "vi": "Alia quan sát Stilgar, cảm nhận được mớ ý niệm hoang dã đang cuồn cuộn trong tâm trí ông. Ông đang bị trói buộc trên giá tra tấn của sự mê hoặc. Phép thuật! Phép thuật! Thoáng nhìn thấy tương lai chẳng khác nào đánh cắp ngọn lửa kinh hoàng từ ngọn lửa thiêng. Nó mang sức hút của hiểm họa chí mạng, nơi những linh hồn dấn thân và chuốc lấy diệt vong. Người ta mang về từ những cõi vô định, hiểm nguy một thực thể có hình hài và quyền năng. Nhưng Stilgar đang bắt đầu cảm nhận được những thế lực khác, có lẽ là những quyền năng vĩ đại hơn vượt ngoài chân trời vô định kia. Nữ Phù thủy và người Bạn Phù thủy của ông đã bộc lộ những điểm yếu chết người."
+    },
+    {
+      "id": "c016_p0102",
+      "en": "“Stilgar,” Alia said, fighting to hold him, “you stand in a valley between dunes. I stand on the crest. I see where you do not see. And, among other things, I see mountains which conceal the distances.”",
+      "vi": "“Stilgar,” Alia cất lời, cố gắng giữ lấy sự tập trung của ông, “ngài đang đứng ở thung lũng giữa các cồn cát. Em đứng trên đỉnh cồn. Em nhìn thấy những gì ngài không thấy. Và, trong số đó, em nhìn thấy những ngọn núi che khuất tầm nhìn xa.”"
+    },
+    {
+      "id": "c016_p0103",
+      "en": "“There are things hidden from you,” Stilgar said. “This you’ve always said.”",
+      "vi": "“Có những thứ bị che giấu khỏi các người,” Stilgar nói. “Đây là điều các người vẫn luôn nói.”"
+    },
+    {
+      "id": "c016_p0104",
+      "en": "“All power is limited,” Alia said.",
+      "vi": "“Mọi quyền năng đều có giới hạn,” Alia nói."
+    },
+    {
+      "id": "c016_p0105",
+      "en": "“And danger may come from behind the mountains,” Stilgar said.",
+      "vi": "“Và hiểm họa có thể đến từ sau những ngọn núi,” Stilgar nói."
+    },
+    {
+      "id": "c016_p0106",
+      "en": "“It’s *something* on that order,” Alia said.",
+      "vi": "“Đại loại *là thế*,” Alia đáp."
+    },
+    {
+      "id": "c016_p0107",
+      "en": "Stilgar nodded, his gaze fastened on Paul’s face. “But whatever comes from behind the mountains must cross the dunes.”",
+      "vi": "Stilgar gật đầu, ánh mắt dán chặt vào gương mặt Paul. “Nhưng bất cứ thứ gì đến từ sau ngọn núi đều phải vượt qua những cồn cát.”"
+    }
+  ]
+}

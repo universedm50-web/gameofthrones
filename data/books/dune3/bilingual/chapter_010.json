@@ -1,0 +1,504 @@
+{
+  "chapter_id": "chapter_010",
+  "source_file": "xhtml/10_Chapter_2.xhtml",
+  "title_en": "Chapter 2",
+  "title_vi": "Chương 2",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c010_p0001",
+      "en": "CHALLENGE: “Have you seen The Preacher?”",
+      "vi": "THỬ THÁCH: “Ngươi đã thấy Nhà truyền giáo chưa?”"
+    },
+    {
+      "id": "c010_p0002",
+      "en": "RESPONSE: “I have seen a sandworm.”",
+      "vi": "ĐÁP LỜI: “Ta đã thấy một con giun cát.”"
+    },
+    {
+      "id": "c010_p0003",
+      "en": "CHALLENGE: “What about that sandworm?”",
+      "vi": "THỬ THÁCH: “Con giun cát đó thì sao?”"
+    },
+    {
+      "id": "c010_p0004",
+      "en": "RESPONSE: “It gives us the air we breathe.”",
+      "vi": "ĐÁP LỜI: “Nó ban cho chúng ta bầu không khí để thở.”"
+    },
+    {
+      "id": "c010_p0005",
+      "en": "CHALLENGE: “Then why do we destroy its land?”",
+      "vi": "THỬ THÁCH: “Vậy tại sao chúng ta lại tàn phá vùng đất của nó?”"
+    },
+    {
+      "id": "c010_p0006",
+      "en": "RESPONSE: “Because Shai-Hulud [*sandworm deified*] orders it.”",
+      "vi": "ĐÁP LỜI: “Bởi vì Shai-Hulud [*giun cát được tôn làm thần*] đã ra lệnh như vậy.”"
+    },
+    {
+      "id": "c010_p0007",
+      "en": "—RIDDLES OF ARRAKIS",
+      "vi": "—CÂU ĐỐ VỀ ARRAKIS"
+    },
+    {
+      "id": "c010_p0008",
+      "en": "BY HARQ AL-ADA",
+      "vi": "BỞI HARQ AL-ADA"
+    },
+    {
+      "id": "c010_p0009",
+      "en": "As was the Fremen custom, the Atreides twins arose an hour before dawn. They yawned and stretched in secret unison in their adjoining chambers, feeling the activity of the cave-warren around them. They could hear attendants in the antechamber preparing breakfast, a simple gruel with dates and nuts blended in liquid skimmed from partially fermented spice. There were glowglobes in the antechamber and a soft yellow light entered through the open archways of the bedchambers. The twins dressed swiftly in the soft light, each hearing the other nearby. As they had agreed, they donned stillsuits against the desert’s parching winds.",
+      "vi": "Theo phong tục của người Fremen, cặp song sinh nhà Atreides thức dậy trước bình minh một tiếng. Cả hai ngáp và vươn vai trong sự đồng điệu thầm kín tại hai căn phòng ngủ liền kề, cảm nhận nhịp sống nhộn nhịp của hang động ngầm xung quanh. Họ có thể nghe thấy các gia nhân trong tiền sảnh đang chuẩn bị bữa sáng, một món cháo đơn giản pha với chà lổ và các loại hạt trong lớp chất lỏng gạn ra từ hương liệu lên men một phần. Có những chiếc cầu sáng trong tiền sảnh và một thứ ánh sáng vàng dịu chiếu qua các ô cửa vòm để ngỏ của phòng ngủ. Cặp song sinh nhanh chóng mặc trang phục trong ánh sáng dịu nhẹ, mỗi người đều nghe thấy tiếng động của người kia ở gần bên. Như đã thỏa thuận, họ khoác lên mình những bộ đồ lọc nước để chống lại những cơn gió khô cằn của sa mạc."
+    },
+    {
+      "id": "c010_p0010",
+      "en": "Presently the royal pair met in the antechamber, noting the sudden stillness of the attendants. Leto, it was observed, wore a black-edged tan cape over his stillsuit’s grey slickness. His sister wore a green cape. The neck of each cape was held by a clasp in the form of an Atreides hawk—gold with red jewels for eyes.",
+      "vi": "Chẳng mấy chốc, cặp đôi hoàng gia gặp nhau ở tiền sảnh, nhận thấy sự tĩnh lặng đột ngột của các gia nhân. Người ta quan sát thấy Leto khoác một chiếc áo choàng màu nâu có viền đen bên ngoài bộ đồ lọc nước màu xám trơn bóng của mình. Em gái cậu khoác chiếc áo choàng màu xanh lá. Cổ của mỗi chiếc áo choàng được giữ bằng một chiếc trâm cài có hình chú chim ưng Atreides — bằng vàng với đôi mắt nạm đá đỏ."
+    },
+    {
+      "id": "c010_p0011",
+      "en": "Seeing this finery, Harah, who was one of Stilgar’s wives, said: “I see you have dressed to honor your grandmother.” Leto picked up his breakfast bowl before looking at Harah’s dark and wind-creased face. He shook his head. Then: “How do you know it’s not ourselves we honor?”",
+      "vi": "Nhìn thấy bộ trang phục lộng lẫy này, Harah, một trong những người vợ của Stilgar, liền cất lời: “Ta thấy các con ăn mặc để tôn kính người bà của mình đấy chứ.” Leto cầm bát điểm tâm lên trước khi nhìn vào khuôn mặt sạm đen vì gió của Harah. Cậu lắc đầu. Rồi cậu đáp: “Sao cô biết là chúng cháu không tự tôn kính chính mình?”"
+    },
+    {
+      "id": "c010_p0012",
+      "en": "Harah met his taunting stare without flinching, said: “My eyes are just as blue as yours!”",
+      "vi": "Harah đối diện với cái nhìn khiêu khích của cậu mà không hề nao núng, nói rằng: “Đôi mắt của ta cũng xanh ngắt chẳng kém gì các con!”"
+    },
+    {
+      "id": "c010_p0013",
+      "en": "Ghanima laughed aloud. Harah was always an adept at the Fremen challenge-game. In one sentence, she had said: “Don’t taunt me, boy. You may be royalty, but we both bear the stigma of melange-addiction—eyes without whites. What Fremen needs more finery or more honor than that?”",
+      "vi": "Ghanima bật cười lớn. Harah luôn rất thành thạo trò chơi thử thách của người Fremen. Chỉ trong một câu, bà đã ngầm nói rằng: “Đừng có khiêu khích ta, cậu nhóc. Các người có thể là hoàng tộc, nhưng cả hai chúng ta đều mang dấu ấn của chứng nghiện melange — đôi mắt không có tròng trắng. Người Fremen nào lại cần xiêm y lộng lẫy hay danh dự nào hơn thế nữa chứ?”"
+    },
+    {
+      "id": "c010_p0014",
+      "en": "Leto smiled, shook his head ruefully. “Harah, my love, if you were but younger and not already Stilgar’s, I’d make you my own.”",
+      "vi": "Leto mỉm cười, ái ngại lắc đầu. “Harah tình yêu của ta, nếu cô trẻ hơn một chút và chưa thuộc về Stilgar, ta đã biến cô thành người của riêng mình rồi.”"
+    },
+    {
+      "id": "c010_p0015",
+      "en": "Harah accepted the small victory easily, signaling the other attendants to continue preparing the chambers for this day’s important activities. “Eat your breakfasts,” she said. “You’ll need the energy today.”",
+      "vi": "Harah nhẹ nhàng chấp nhận thắng lợi nhỏ nhặt đó, ra hiệu cho các gia nhân khác tiếp tục chuẩn bị các phòng ốc cho những hoạt động quan trọng trong ngày. “Ăn sáng đi,” bà bảo. “Hôm nay các con sẽ cần rất nhiều thể lực đấy.”"
+    },
+    {
+      "id": "c010_p0016",
+      "en": "“Then you agree that we’re not too fine for our grandmother?” Ghanima asked, speaking around a mouthful of gruel.",
+      "vi": "“Vậy là cô đồng ý rằng chúng cháu không quá trang trọng đối với bà của mình chứ?” Ghanima hỏi, vừa nói vừa ngậm một miếng cháo đầy miệng."
+    },
+    {
+      "id": "c010_p0017",
+      "en": "“Don’t fear her, Ghani,” Harah said.",
+      "vi": "“Đừng sợ bà ấy, Ghani,” Harah nói."
+    },
+    {
+      "id": "c010_p0018",
+      "en": "Leto gulped a mouthful of gruel, sent a probing stare at Harah. The woman was infernally folk-wise, seeing through the game of finery so quickly. “Will she believe we fear her?” Leto asked.",
+      "vi": "Leto nuốt vội một miếng cháo, ném một cái nhìn thăm dò về phía Harah. Người phụ nữ này thông tuệ phong tục đến cùng cực, nhìn thấu trò chơi trang phục nhanh đến thế cơ chứ. “Bà ấy có tin là chúng cháu sợ bà ấy không?” Leto hỏi."
+    },
+    {
+      "id": "c010_p0019",
+      "en": "“Like as not,” Harah said. “She was our Reverend Mother, remember. I know her ways.”",
+      "vi": "“Khả năng cao là có,” Harah đáp. “Bà ấy từng là Thánh Mẫu của chúng ta, hãy nhớ lấy. Ta thừa hiểu tính cách của bà ấy.”"
+    },
+    {
+      "id": "c010_p0020",
+      "en": "“How was Alia dressed?” Ghanima asked.",
+      "vi": "“Alia ăn mặc thế nào?” Ghanima hỏi."
+    },
+    {
+      "id": "c010_p0021",
+      "en": "“I’ve not seen her.” Harah spoke shortly, turning away.",
+      "vi": "“Ta chưa gặp nó lần nào.” Harah đáp cụt ngủn, rồi quay đi."
+    },
+    {
+      "id": "c010_p0022",
+      "en": "Leto and Ghanima exchanged a look of shared secrets, bent quickly to their breakfast. Presently they went out into the great central passage.",
+      "vi": "Leto và Ghanima trao nhau một ánh nhìn đầy bí mật, rồi cúi đầu ăn nhanh bữa sáng. Chẳng mấy chốc, cả hai bước ra hành lang trung tâm lớn."
+    },
+    {
+      "id": "c010_p0023",
+      "en": "Ghanima spoke in one of the ancient languages they shared in genetic memory: “So today we have a grandmother.”",
+      "vi": "Ghanima cất lời bằng một trong những ngôn ngữ cổ mà họ cùng chia sẻ trong ký ức di truyền: “Vậy là hôm nay chúng ta có thêm một người bà.”"
+    },
+    {
+      "id": "c010_p0024",
+      "en": "“It bothers Alia greatly,” Leto said.",
+      "vi": "“Chuyện đó làm Alia vô cùng bứt rứt,” Leto nói."
+    },
+    {
+      "id": "c010_p0025",
+      "en": "“Who likes to give up such authority?” Ghanima asked.",
+      "vi": "“Mấy ai lại đành lòng từ bỏ thứ quyền lực ấy?” Ghanima hỏi."
+    },
+    {
+      "id": "c010_p0026",
+      "en": "Leto laughed softly, an oddly adult sound from flesh so young. “It’s more than that.”",
+      "vi": "Leto khẽ cười, một tiếng cười mang âm hưởng già dặn đến kỳ lạ phát ra từ một thân xác hãy còn non trẻ. “Còn hơn thế nữa cơ.”"
+    },
+    {
+      "id": "c010_p0027",
+      "en": "“Will her mother’s eyes observe what we have observed?”",
+      "vi": "“Liệu đôi mắt của người mẹ có nhận ra những gì chúng ta đã nhận ra không?”"
+    },
+    {
+      "id": "c010_p0028",
+      "en": "“And why not?” Leto asked.",
+      "vi": "“Và tại sao lại không chứ?” Leto hỏi."
+    },
+    {
+      "id": "c010_p0029",
+      "en": "“Yes. . . . That could be what Alia fears.”",
+      "vi": "“Ừm. . . . Có thể đó mới chính là điều Alia đang sợ hãi.”"
+    },
+    {
+      "id": "c010_p0030",
+      "en": "“Who knows Abomination better than Abomination?” Leto asked.",
+      "vi": "“Còn ai thấu hiểu Kẻ Ghê Tởm hơn chính một Kẻ Ghê Tởm?” Leto hỏi."
+    },
+    {
+      "id": "c010_p0031",
+      "en": "“We could be wrong, you know,” Ghanima said.",
+      "vi": "“Biết đâu chúng ta đã nhầm, anh biết đấy,” Ghanima nói."
+    },
+    {
+      "id": "c010_p0032",
+      "en": "“But we’re not.” And he quoted from the Bene Gesserit Azhar Book: “It is with reason and terrible experience that we call the pre-born *Abomination.* For who knows what lost and damned persona out of our evil past may take over the living flesh?”",
+      "vi": "“Nhưng chúng ta không nhầm.” Và cậu trích dẫn từ cuốn Sách Azhar của phái Bene Gesserit: “Chính bằng lý trí và những trải nghiệm kinh hoàng, chúng ta mới gọi những kẻ sinh ra từ trong trứng nước là *Kẻ Ghê Tởm*. Bởi nào ai biết được nhân cách lầm lạc và bị đày đọa nào từ quá khứ tội lỗi của chúng ta sẽ chiếm đoạt lấy thể xác phàm trần này?”"
+    },
+    {
+      "id": "c010_p0033",
+      "en": "“I know the history of it,” Ghanima said. “But if that’s true, why don’t we suffer from this inner assault?”",
+      "vi": "“Em thừa biết lịch sử của chuyện đó,” Ghanima nói. “Nhưng nếu điều đó là thật, sao chúng ta lại không phải hứng chịu cuộc tấn công nội tâm này?”"
+    },
+    {
+      "id": "c010_p0034",
+      "en": "“Perhaps our parents stand guard within us,” Leto said.",
+      "vi": "“Có lẽ cha mẹ chúng ta đang đứng canh gác trong tâm trí chúng ta,” Leto nói."
+    },
+    {
+      "id": "c010_p0035",
+      "en": "“Then why not guardians for Alia as well?”",
+      "vi": "“Vậy sao không có những người canh gác cho cả Alia?”"
+    },
+    {
+      "id": "c010_p0036",
+      "en": "“I don’t know. It could be because one of her parents remains among the living. It could be simply that we are still young and strong. Perhaps when we’re older and more cynical . . .”",
+      "vi": "“Anh không biết. Có thể là vì một trong số những bậc sinh thành của cô ấy vẫn còn sống. Cũng có thể đơn giản là vì chúng ta hãy còn trẻ và mạnh mẽ. Có lẽ khi chúng ta già hơn và hoài nghi hơn . . .”"
+    },
+    {
+      "id": "c010_p0037",
+      "en": "“We must take great care with this grandmother,” Ghanima said.",
+      "vi": "“Chúng ta phải hết sức cẩn trọng với người bà này,” Ghanima nói."
+    },
+    {
+      "id": "c010_p0038",
+      "en": "“And not discuss this Preacher who wanders our planet speaking heresy?”",
+      "vi": "“Và không bàn tán về vị Giả Thuyết Sư đang lang thang khắp hành tinh của chúng ta để truyền bá những lời tà giáo ư?”"
+    },
+    {
+      "id": "c010_p0039",
+      "en": "“You don’t really think he’s our father!”",
+      "vi": "“Anh không thực sự nghĩ ông ta là cha chúng ta đấy chứ!”"
+    },
+    {
+      "id": "c010_p0040",
+      "en": "“I make no judgment on it, but Alia fears him.”",
+      "vi": "“Anh không đưa ra phán xét nào về chuyện đó, nhưng Alia đang sợ hãi ông ta.”"
+    },
+    {
+      "id": "c010_p0041",
+      "en": "Ghanima shook her head sharply. “I don’t believe this Abomination nonsense!”",
+      "vi": "Ghanima lắc đầu dứt khoát. “Em không tin cái trò nhảm nhí về Kẻ Ghê Tởm đó!”"
+    },
+    {
+      "id": "c010_p0042",
+      "en": "“You’ve just as many memories as I have,” Leto said. “You can believe what you want to believe.”",
+      "vi": "“Em cũng có từng ấy ký ức như anh,” Leto nói. “Em muốn tin gì thì tùy.”"
+    },
+    {
+      "id": "c010_p0043",
+      "en": "“You think it’s because we haven’t dared the spice trance and Alia has,” Ghanima said.",
+      "vi": "“Anh nghĩ đó là vì chúng ta chưa dám bước vào cơn mê hương liệu còn Alia thì rồi,” Ghanima nói."
+    },
+    {
+      "id": "c010_p0044",
+      "en": "“That’s exactly what I think.”",
+      "vi": "“Đúng là anh nghĩ thế đấy.”"
+    },
+    {
+      "id": "c010_p0045",
+      "en": "They fell silent, moving out into the flow of people in the central passage. It was cool in Sietch Tabr, but the stillsuits were warm and the twins kept their condenser hoods thrown back from their red hair. Their faces betrayed the stamp of shared genes: generous mouths, widely set eyes of spice addict blue-on-blue.",
+      "vi": "Họ im lặng, hòa mình vào dòng người trên lối đi chính. Trong Sietch Tabr trời khá mát mẻ, nhưng những bộ đồ lọc nước lại ấm áp và cặp song sinh đã kéo mũ trùm lọc nước ra sau mái tóc đỏ của chúng. Khuôn mặt họ mang dấu ấn của những gene được chia sẻ: bờ môi rộng, đôi mắt xanh trong xanh của người nghiện hương liệu. Leto là người đầu tiên nhận ra sự xuất hiện của người cô Alia."
+    },
+    {
+      "id": "c010_p0046",
+      "en": "Leto was first to note the approach of their Aunt Alia.",
+      "vi": "Leto là người đầu tiên nhận ra sự tiếp cận của người cô Alia."
+    },
+    {
+      "id": "c010_p0047",
+      "en": "“Here she comes now,” he said, shifting to Atreides battle language as a warning.",
+      "vi": "“Cô ấy đang đến kìa,” cậu nói, chuyển sang ngôn ngữ chiến trận của nhà Atreides như một lời cảnh báo."
+    },
+    {
+      "id": "c010_p0048",
+      "en": "Ghanima nodded to her aunt as Alia stopped in front of them, said: “*A spoil of war* greets her illustrious relative.” Using the same Chakobsa language, Ghanima emphasized the meaning of her own name—*Spoil of War*.",
+      "vi": "Ghanima gật đầu chào người cô khi Alia dừng lại trước mặt họ, nói: “*Một chiến lợi phẩm chiến tranh* kính chào vị thân nhân lừng lẫy.” Dùng thứ tiếng Chakobsa tương tự, Ghanima nhấn mạnh ý nghĩa của chính cái tên mình—*Chiến Lợi Phẩm Chiến Tranh*."
+    },
+    {
+      "id": "c010_p0049",
+      "en": "“You see, Beloved Aunt,” Leto said, “we prepare ourselves for today’s encounter with your mother.”",
+      "vi": "“Cô thấy đấy, thưa Người Cô Yêu Quý,” Leto nói, “chúng cháu đang chuẩn bị tinh thần cho cuộc hội ngộ hôm nay với mẹ của cô.”"
+    },
+    {
+      "id": "c010_p0050",
+      "en": "Alia, the one person in the teeming royal household who harbored not the faintest surprise at adult behavior from these children, glared from one to the other. Then: “Hold your tongues, both of you!”",
+      "vi": "Alia, người duy nhất trong hoàng tộc đông đúc không hề biểu lộ chút ngạc nhiên nào trước cách cư xử như người lớn của những đứa trẻ này, trừng mắt nhìn người này rồi sang người kia. Đoạn: “Cả hai đứa câm miệng lại!”"
+    },
+    {
+      "id": "c010_p0051",
+      "en": "Alia’s bronze hair was pulled back into two golden water rings. Her oval face held a frown, the wide mouth with its downturned hint of self-indulgence was held in a tight line. Worry wrinkles fanned the corners of her blue-on-blue eyes.",
+      "vi": "Mái tóc đồng của Alia được vén gọn vào hai chiếc vòng nước bằng vàng. Khuôn mặt trái xoan cau lại, bờ môi rộng với nét nuông chiều bản thân thấp thoáng mím chặt thành một đường thẳng. Những nếp nhăn lo âu quạt ra ở khóe đôi mắt xanh thẳm."
+    },
+    {
+      "id": "c010_p0052",
+      "en": "“I’ve warned both of you how to behave today,” Alia said. “You know the reasons as well as I.”",
+      "vi": "“Ta đã cảnh báo cả hai đứa cách cư xử trong ngày hôm nay rồi,” Alia nói. “Các cháu rõ lý do cũng tường tận như ta vậy.”"
+    },
+    {
+      "id": "c010_p0053",
+      "en": "“We know your reasons, but you may not know ours,” Ghanima said.",
+      "vi": "“Bọn cháu rõ lý do của cô, nhưng có thể cô chưa rõ lý do của chúng cháu,” Ghanima nói."
+    },
+    {
+      "id": "c010_p0054",
+      "en": "“Ghani!” Alia growled.",
+      "vi": "“Ghani!” Alia gầm gừ."
+    },
+    {
+      "id": "c010_p0055",
+      "en": "Leto glared at his aunt, said: “Today of all days, we will not pretend to be simpering infants!”",
+      "vi": "Leto trừng mắt nhìn người cô, nói: “Vào ngày này trên hết mọi ngày, chúng cháu sẽ không giả vờ làm những đứa trẻ ngây ngô đâu!”"
+    },
+    {
+      "id": "c010_p0056",
+      "en": "“No one wants you to simper,” Alia said. “But we think it unwise for you to provoke dangerous thoughts in my mother. Irulan agrees with me. Who knows what role the Lady Jessica will choose? She is, after all, Bene Gesserit.”",
+      "vi": "“Không ai muốn các cháu ngây ngô cả,” Alia nói. “Nhưng ta thấy việc các cháu khiêu khích những ý nghĩ nguy hiểm trong đầu mẹ ta là điều không khôn ngoan. Irulan đồng ý với ta. Ai mà biết Phu nhân Jessica sẽ chọn đóng vai trò gì? Rốt cuộc, bà ấy vẫn là một người thuộc phái Bene Gesserit.”"
+    },
+    {
+      "id": "c010_p0057",
+      "en": "Leto shook his head, wondering: *Why does Alia not see what we suspect? Is she too far gone?* And he made special note of the subtle gene-markers on Alia’s face which betrayed the presence of her maternal grandfather. The Baron Vladimir Harkonnen had not been a pleasant person. At this observation, Leto felt the vague stirrings of his own disquiet, thinking: *My own ancestor, too.*",
+      "vi": "Leto lắc đầu, tự hỏi: *Tại sao Alia không nhận ra điều chúng ta đang nghi ngờ? Chị ấy đã lún sâu quá rồi sao?* Và cậu đặc biệt lưu ý đến những dấu hiệu gene tinh vi trên khuôn mặt Alia, thứ đã tố cáo sự hiện diện của người ông ngoại. Nam tước Vladimir Harkonnen vốn chẳng phải là một kẻ dễ chịu gì. Qua quan sát đó, Leto cảm thấy sự xao động mơ hồ trong nỗi bất an của chính mình, thầm nghĩ: *Đó cũng là tổ tiên của chính ta.*"
+    },
+    {
+      "id": "c010_p0058",
+      "en": "He said: “The Lady Jessica was trained to rule.”",
+      "vi": "Cậu nói: “Phu nhân Jessica được huấn luyện để cai trị.”"
+    },
+    {
+      "id": "c010_p0059",
+      "en": "Ghanima nodded. “Why does she choose this time to come back?”",
+      "vi": "Ghanima gật đầu. “Tại sao bà ấy lại chọn thời điểm này để quay về?”"
+    },
+    {
+      "id": "c010_p0060",
+      "en": "Alia scowled. Then: “Is it possible she merely wants to see her grandchildren?”",
+      "vi": "Alia cau mày. Đoạn: “Có khả năng nào bà ấy đơn giản chỉ muốn gặp lại các cháu của mình không?”"
+    },
+    {
+      "id": "c010_p0061",
+      "en": "Ghanima thought: *That’s what you hope, my dear aunt. But it’s damned well not likely.*",
+      "vi": "Ghanima thầm nghĩ: *Đó là điều mà dì hy vọng, thưa người dì thân mến của con. Nhưng khỉ thật, chuyện đó chẳng đời nào xảy ra đâu.*"
+    },
+    {
+      "id": "c010_p0062",
+      "en": "“She cannot rule here,” Alia said. “She has Caladan. That should be enough.”",
+      "vi": "“Bà ấy không thể cai trị ở đây,” Alia nói. “Bà ấy có Caladan. Thế là đủ rồi.”"
+    },
+    {
+      "id": "c010_p0063",
+      "en": "Ghanima spoke placatingly: “When our father went into the desert to die, he left you as Regent. He . . .”",
+      "vi": "Ghanima cất lời xoa dịu: “Khi cha chúng ta đi vào sa mạc để tìm cái chết, ngài đã để lại cho dì chức Nhiếp chính. Ngài. . .”"
+    },
+    {
+      "id": "c010_p0064",
+      "en": "“Have you any complaint?” Alia demanded.",
+      "vi": "“Các cháu có bất mãn gì sao?” Alia chất vấn."
+    },
+    {
+      "id": "c010_p0065",
+      "en": "“It was a reasonable choice,” Leto said, following his sister’s lead. “You were the one person who knew what it was like to be born as we were born.”",
+      "vi": "“Đó là một lựa chọn hợp lý,” Leto nói, hùa theo lời chị gái. “Dì là người duy nhất thấu hiểu cảm giác sinh ra mang phận giống như chúng con.”"
+    },
+    {
+      "id": "c010_p0066",
+      "en": "“It’s rumored that my mother has returned to the Sisterhood,” Alia said, “and you both know what the Bene Gesserit think about. . . .”",
+      "vi": "“Có lời đồn rằng mẹ ta đã quay lại với Hội Chị em,” Alia nói, “và cả hai đứa đều biết Bene Gesserit nghĩ gì về. . .”"
+    },
+    {
+      "id": "c010_p0067",
+      "en": "“Abomination,” Leto said.",
+      "vi": "“Thứ ô uế,” Leto nói."
+    },
+    {
+      "id": "c010_p0068",
+      "en": "“Yes!” Alia bit the word off.",
+      "vi": "“Phải!” Alia hằn học thốt lên."
+    },
+    {
+      "id": "c010_p0069",
+      "en": "“Once a witch, always a witch—so it’s said,” Ghanima said.",
+      "vi": "“Một khi đã là phù thủy, muôn đời vẫn là phù thủy—người ta vẫn thường nói vậy,” Ghanima nói."
+    },
+    {
+      "id": "c010_p0070",
+      "en": "*Sister, you play a dangerous game,* Leto thought, but he followed her lead, saying: “Our grandmother was a woman of greater simplicity than others of her kind. You share her memories, Alia; surely you must know what to expect.”",
+      "vi": "*Chị ơi, chị đang chơi một canh bạc nguy hiểm đấy,* Leto thầm nghĩ, nhưng cậu vẫn theo đuôi chị, nói: “Bà nội của chúng ta là một người phụ nữ chất phác hơn những kẻ cùng hội với bà. Dì mang theo ký ức của bà; chắc chắn dì phải biết mình cần mong đợi điều gì.”"
+    },
+    {
+      "id": "c010_p0071",
+      "en": "“Simplicity!” Alia said, shaking her head, looking around her at the thronged passage, then back to the twins. “If my mother were less complex, neither of you would be here—nor I. I would have been her firstborn and none of this. . . .” A shrug, half shudder, moved her shoulders. “I warn you two, be very careful what you do today.” Alia looked up. “Here comes my guard.”",
+      "vi": "“Chất phác!” Alia thốt lên, lắc đầu, đưa mắt nhìn quanh hành lang đông đúc rồi quay lại nhìn hai đứa trẻ. “Nếu mẹ ta bớt phức tạp hơn, thì cả hai đứa—hay cả ta—đã chẳng có mặt ở đây. Ta đáng lẽ đã là đứa con đầu lòng của bà và tất cả những chuyện này. . .” Một cái nhún vai, tựa như một cái rùng mình thoáng qua, chuyển động trên đôi vai cô. “Ta cảnh báo hai đứa đấy, hãy cực kỳ cẩn trọng với những việc các đứa làm hôm nay.” Alia ngẩng đầu lên. “Lực lượng hộ vệ của ta đến rồi.”"
+    },
+    {
+      "id": "c010_p0072",
+      "en": "“And you still don’t think it safe for us to accompany you to the spaceport?” Leto asked.",
+      "vi": "“Và dì vẫn thấy không an toàn nếu chúng con đi cùng dì ra sân bay không gian sao?” Leto hỏi."
+    },
+    {
+      "id": "c010_p0073",
+      "en": "“Wait here,” Alia said. “I’ll bring her back.”",
+      "vi": "“Hãy đợi ở đây,” Alia nói. “Ta sẽ đưa bà ấy về.”"
+    },
+    {
+      "id": "c010_p0074",
+      "en": "Leto exchanged a look with his sister, said: “You’ve told us many times that the memories we hold from those who’ve passed before us lack a certain usefulness until we’ve experienced enough with our own flesh to make them reality. My sister and I believe this. We anticipate dangerous changes with the arrival of our grandmother.”",
+      "vi": "Leto trao đổi ánh mắt với chị gái, rồi nói: “Dì đã bảo chúng con nhiều lần rằng những ký ức chúng con mang từ những người đi trước thiếu đi một sự hữu dụng nhất định cho đến khi chúng ta tự mình trải nghiệm bằng da bằng thịt để biến chúng thành hiện thực. Chị em chúng con tin điều đó. Chúng con đang lường trước những thay đổi nguy hiểm khi bà nội đến.”"
+    },
+    {
+      "id": "c010_p0075",
+      "en": "“Don’t stop believing that,” Alia said. She turned away to be enclosed by her guards and they moved swiftly down the passage toward the State Entrance where ornithopters awaited them.",
+      "vi": "“Đừng bao giờ ngừng tin vào điều đó,” Alia nói. Cô quay người đi để bị vây bọc bởi đám cận vệ và họ nhanh chóng bước đi dọc theo hành lang hướng về Cổng chính nơi các phi cơ chuồn chuồn đang chờ sẵn."
+    },
+    {
+      "id": "c010_p0076",
+      "en": "Ghanima wiped a tear from her right eye.",
+      "vi": "Ghanima lau một giọt nước mắt ở mắt phải."
+    },
+    {
+      "id": "c010_p0077",
+      "en": "“Water for the dead?” Leto whispered, taking his sister’s arm.",
+      "vi": "“Nước dâng cho người chết ư?” Leto thì thầm, nắm lấy cánh tay chị gái."
+    },
+    {
+      "id": "c010_p0078",
+      "en": "Ghanima drew in a deep, sighing breath, thinking of how she had observed her aunt, using the way she knew best from her own accumulation of ancestral experiences. “Spice trance did it?” she asked, knowing what Leto would say.",
+      "vi": "Ghanima hít một hơi thật sâu, thở dài, nhớ lại cách cô quan sát người dì của mình, sử dụng phương thức mà cô biết rõ nhất từ kho tàng kinh nghiệm tổ tiên tích lũy của chính mình. “Do trạng thái xuất thần vì hương liệu ư?” cô hỏi, thừa biết Leto sẽ trả lời thế nào."
+    },
+    {
+      "id": "c010_p0079",
+      "en": "“Do you have a better suggestion?”",
+      "vi": "“Em có gợi ý nào hay hơn không?”"
+    },
+    {
+      "id": "c010_p0080",
+      "en": "“For the sake of argument, why didn’t our father . . . or even our grandmother succumb?”",
+      "vi": "“Cứ cho là vậy đi, sao cha chúng ta. . . hay thậm chí là bà nội lại không bị quật ngã?”"
+    },
+    {
+      "id": "c010_p0081",
+      "en": "He studied her a moment. Then: “You know the answer as well as I do. They had secure personalities by the time they came to Arrakis. The spice trance—well . . .” He shrugged. “They weren’t born into this world already possessed of their ancestors. Alia, though . . .”",
+      "vi": "Cậu nhìn cô một lát. Rồi: “Em rõ câu trả lời chẳng kém gì anh. Họ đã có một nhân cách vững vàng trước khi đặt chân lên Arrakis. Trạng thái xuất thần vì hương liệu—chà . . .” Cậu nhún vai. “Họ đâu có sinh ra trên cõi đời này với ý thức đã bị tổ tiên chiếm hữu sẵn. Còn Alia thì . . .”"
+    },
+    {
+      "id": "c010_p0082",
+      "en": "“Why didn’t she believe the Bene Gesserit warnings?” Ghanima chewed her lower lip. “Alia had the same information to draw upon that we do.”",
+      "vi": "“Sao dì ấy lại không tin những lời cảnh báo của Bene Gesserit?” Ghanima cắn nhẹ môi dưới. “Alia cũng có trong tay lượng thông tin giống hệt chúng ta.”"
+    },
+    {
+      "id": "c010_p0083",
+      "en": "“They already were calling her Abomination,” Leto said. “Don’t you find it tempting to find out if you’re stronger than all of those . . .”",
+      "vi": "“Họ đã gọi dì ấy là Kẻ Ghê Tởm rồi,” Leto nói. “Chẳng lẽ em không thấy cám dỗ khi muốn biết liệu mình có mạnh hơn tất cả bọn họ hay không . . .”"
+    },
+    {
+      "id": "c010_p0084",
+      "en": "“No, I don’t!” Ghanima looked away from her brother’s probing stare, shuddered. She had only to consult her genetic memories and the Sisterhood’s warnings took on vivid shape. The pre-born observably tended to become adults of nasty habits. And the likely cause . . . Again she shuddered.",
+      "vi": "“Không, em không thấy vậy!” Ghanima quay mặt đi trước cái nhìn dò xét của anh trai, rùng mình. Cô chỉ cần truy cập vào ký ức di truyền của mình là những lời cảnh báo của Hội Chị em lập tức hiện lên sống động. Những đứa trẻ chào đời khi đã mang ý thức tiền kiếp thường có xu hướng trở thành người lớn với những thói hư tật xấu. Và nguyên nhân có khả năng cao là . . . Cô lại rùng mình."
+    },
+    {
+      "id": "c010_p0085",
+      "en": "“Pity we don’t have a few pre-born in our ancestry,” Leto said.",
+      "vi": "“Thật tiếc là trong dòng dõi của chúng ta lại chẳng có vài kẻ chào đời mang sẵn ý thức tiền kiếp,” Leto nói."
+    },
+    {
+      "id": "c010_p0086",
+      "en": "“Perhaps we do.”",
+      "vi": "“Biết đâu là có.”"
+    },
+    {
+      "id": "c010_p0087",
+      "en": "“But we’d . . . Ahh, yes, the old unanswered question: Do we really have open access to every ancestor’s total file of experiences?”",
+      "vi": "“Nhưng chúng ta sẽ . . . À, phải rồi, câu hỏi muôn thuở chưa có lời đáp: Liệu chúng ta có thực sự được toàn quyền truy cập vào toàn bộ hồ sơ kinh nghiệm của mọi tổ tiên không?”"
+    },
+    {
+      "id": "c010_p0088",
+      "en": "From his own inner turmoil, Leto knew how this conversation must be disturbing his sister. They’d considered this question many times, always without conclusion. He said: “We must delay and delay and delay every time she urges the trance upon us. Extreme caution with a spice overdose; that’s our best course.”",
+      "vi": "Từ chính những giằng xé nội tâm của mình, Leto biết cuộc trò chuyện này đang làm phiền lòng em gái đến nhường nào. Họ đã ngẫm nghĩ về câu hỏi này rất nhiều lần, mà lần nào cũng chẳng có kết luận. Cậu nói: “Chúng ta phải trì hoãn, trì hoãn và trì hoãn mỗi khi dì giục chúng ta chìm vào trạng thái xuất thần. Cực kỳ thận trọng trước việc dùng quá liều hương liệu; đó là sách lược tối ưu của chúng ta.”"
+    },
+    {
+      "id": "c010_p0089",
+      "en": "“An overdose would have to be pretty large,” Ghanima said.",
+      "vi": "“Dùng quá liều thì chắc phải lượng lớn lắm,” Ghanima nói."
+    },
+    {
+      "id": "c010_p0090",
+      "en": "“Our tolerance is probably high,” he agreed. “Look how much Alia requires.”",
+      "vi": "“Sức chịu đựng của chúng ta có lẽ rất cao,” cậu đồng tình. “Nhìn lượng mà Alia phải dùng thì biết.”"
+    },
+    {
+      "id": "c010_p0091",
+      "en": "“I pity her,” Ghanima said. “The lure of it must’ve been subtle and insidious, creeping up on her until . . .”",
+      "vi": "“Em thấy thương dì ấy,” Ghanima nói. “Sự cám dỗ của nó chắc hẳn rất tinh vi và hiểm độc, cứ len lỏi bám lấy dì cho đến khi . . .”"
+    },
+    {
+      "id": "c010_p0092",
+      "en": "“She’s a victim, yes,” Leto said. “Abomination.”",
+      "vi": "“Dì ấy là một nạn nhân, phải,” Leto nói. “Kẻ Ghê Tởm.”"
+    },
+    {
+      "id": "c010_p0093",
+      "en": "“We could be wrong.”",
+      "vi": "“Biết đâu chúng ta đã nhầm.”"
+    },
+    {
+      "id": "c010_p0094",
+      "en": "“True.”",
+      "vi": "“Đúng thế.”"
+    },
+    {
+      "id": "c010_p0095",
+      "en": "“I always wonder,” Ghanima mused, “if the next ancestral memory I seek will be the one which . . .”",
+      "vi": "“Em cứ tự hỏi,” Ghanima trầm ngâm, “liệu ký ức tổ tiên tiếp theo mà em tìm kiếm có phải là thứ sẽ . . .”"
+    },
+    {
+      "id": "c010_p0096",
+      "en": "“The past is no farther away than your pillow,” Leto said.",
+      "vi": "“Quá khứ cũng chẳng cách xa chiếc gối của em là mấy,” Leto nói."
+    },
+    {
+      "id": "c010_p0097",
+      "en": "“We must make the opportunity to discuss this with our grandmother.”",
+      "vi": "“Chúng ta phải tìm cơ hội để bàn chuyện này với bà nội.”"
+    },
+    {
+      "id": "c010_p0098",
+      "en": "“So her memory within me urges,” Leto said.",
+      "vi": "“Ký ức của bà trong anh cũng đang giục giã như vậy,” Leto nói."
+    },
+    {
+      "id": "c010_p0099",
+      "en": "Ghanima met his gaze. Then: “Too much knowledge never makes for simple decisions.”",
+      "vi": "Ghanima nhìn thẳng vào mắt cậu. Rồi: “Quá nhiều hiểu biết chẳng bao giờ đem lại những quyết định đơn giản cả.”"
+    }
+  ]
+}

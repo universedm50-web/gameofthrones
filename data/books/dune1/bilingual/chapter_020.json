@@ -1,0 +1,1164 @@
+{
+  "chapter_id": "chapter_020",
+  "source_file": "xhtml/chapter012.xhtml",
+  "title_en": "Chapter 12",
+  "title_vi": "Chương 12",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c020_p0001",
+      "en": "Over the exit of the Arrakeen landing field, crudely carved as though with a poor instrument, there was an inscription that Muad’Dib was to repeat many times. He saw it that first night on Arrakis, having been brought to the ducal command post to participate in his father’s first full staff conference. The words of the inscription were a plea to those leaving Arrakis, but they fell with dark import on the eyes of a boy who had just escaped a close brush with death. They said: “O you who know what we suffer here, do not forget us in your prayers.”",
+      "vi": "Ngay trên lối ra của bãi đáp Arrakeen, được chạm khắc thô sơ như thể bằng một công cụ kém chất lượng, có một câu đề khắc mà Muad’Dib sẽ lặp lại rất nhiều lần. Cậu nhìn thấy nó ngay trong đêm đầu tiên trên Arrakis, khi được đưa đến sở chỉ huy của công tước để tham gia phiên họp hội đồng đầy đủ đầu tiên của cha mình. Những lời khắc ấy là một lời khẩn cầu gửi đến những ai rời khỏi Arrakis, nhưng chúng lại rơi xuống đầy u ám trong mắt một cậu bé vừa thoát chết trong gang tấc. Chúng viết rằng: “Hỡi những ai thấu hiểu nỗi thống khổ của chúng tôi chốn này, xin đừng quên chúng tôi trong những lời nguyện cầu.”"
+    },
+    {
+      "id": "c020_p0002",
+      "en": "—FROM “MANUAL OF MUAD’DIB”\nBY THE PRINCESS IRULAN",
+      "vi": "—TRÍCH “CẨM NANG MUAD’DIB”\nBỞI CÔNG CHÚA IRULAN"
+    },
+    {
+      "id": "c020_p0003",
+      "en": "“The whole theory of warfare is calculated risk,” the Duke said, “but when it comes to risking your own family, the element of *calculation* gets submerged in…other things.”",
+      "vi": "“Toàn bộ học thuyết chiến tranh là sự tính toán rủi ro,” Công tước nói, “nhưng khi đến lúc phải mạo hiểm với chính gia đình mình, yếu tố *tính toán* ấy lại bị nhấn chìm vào... những thứ khác.”"
+    },
+    {
+      "id": "c020_p0004",
+      "en": "He knew he wasn’t holding in his anger as well as he should, and he turned, strode down the length of the long table and back.",
+      "vi": "Ông biết mình không kìm nén cơn giận tốt như lẽ ra nên thế, bèn quay người, sải bước dọc theo chiếc bàn dài rồi quay lại."
+    },
+    {
+      "id": "c020_p0005",
+      "en": "The Duke and Paul were alone in the conference room at the landing field. It was an empty-sounding room, furnished only with the long table, old-fashioned three-legged chairs around it, and a map board and projector at one end. Paul sat at the table near the map board. He had told his father the experience with the hunter-seeker and given the reports that a traitor threatened him.",
+      "vi": "Công tước và Paul chỉ có một mình trong phòng họp tại bãi đáp. Đó là một căn phòng có âm vang trống trải, chỉ được bài trí một chiếc bàn dài, những chiếc ghế ba chân kiểu cũ xung quanh, cùng một bảng bản đồ và máy chiếu ở một đầu. Paul ngồi cạnh bàn gần bảng bản đồ. Cậu đã kể cho cha mình nghe về vụ việc với sát thủ tầm nhiệt và báo cáo rằng có kẻ phản bội đang đe dọa cậu."
+    },
+    {
+      "id": "c020_p0006",
+      "en": "The Duke stopped across from Paul, pounded the table: “Hawat told me that house was secure!”",
+      "vi": "Công tước dừng bước đối diện Paul, đấm mạnh xuống bàn: “Hawat đã nói với ta là ngôi nhà đó hoàn toàn an toàn cơ mà!”"
+    },
+    {
+      "id": "c020_p0007",
+      "en": "Paul spoke hesitantly: “I was angry, too—at first. And I blamed Hawat. But the threat came from outside the house. It was simple, clever, and direct. And it would’ve succeeded were it not for the training given me by you and many others—including Hawat.”",
+      "vi": "Paul ngập ngừng lên tiếng: “Con cũng đã giận — lúc đầu. Và con đã đổ lỗi cho Hawat. Nhưng mối đe dọa đến từ bên ngoài ngôi nhà. Nó đơn giản, tinh vi và trực diện. Và nó đã thành công nếu không nhờ sự huấn luyện mà con nhận được từ cha và nhiều người khác — trong đó có cả Hawat.”"
+    },
+    {
+      "id": "c020_p0008",
+      "en": "“Are you defending him?” the Duke demanded.",
+      "vi": "“Con đang bênh vực ông ta đấy à?” Công tước gặng hỏi."
+    },
+    {
+      "id": "c020_p0009",
+      "en": "“Yes.”",
+      "vi": "“Vâng.”"
+    },
+    {
+      "id": "c020_p0010",
+      "en": "“He’s getting old. That’s it. He should be—”",
+      "vi": "“Ông ta đang già đi. Chỉ vậy thôi. Ông ta nên—”"
+    },
+    {
+      "id": "c020_p0011",
+      "en": "“He’s wise with much experience,” Paul said. “How many of Hawat’s mistakes can you recall?”",
+      "vi": "“Ông ấy khôn ngoan và giàu kinh nghiệm,” Paul nói. “Cha có thể nhớ được bao nhiêu lần Hawat mắc sai lầm?”"
+    },
+    {
+      "id": "c020_p0012",
+      "en": "“I should be the one defending him,” the Duke said. “Not you.”",
+      "vi": "“Lẽ ra ta mới là người bênh vực ông ấy,” Công tước nói. “Chứ không phải con.”"
+    },
+    {
+      "id": "c020_p0013",
+      "en": "Paul smiled.",
+      "vi": "Paul mỉm cười."
+    },
+    {
+      "id": "c020_p0014",
+      "en": "Leto sat down at the head of the table, put a hand over his son’s. “You’ve…matured lately, Son.” He lifted his hand. “It gladdens me.” He matched his son’s smile. “Hawat will punish himself. He’ll direct more anger against himself over this than both of us together could pour on him.”",
+      "vi": "Leto ngồi xuống đầu bàn, đặt một tay lên bàn tay con trai. “Con đã... trưởng thành hơn dạo gần đây, con trai ạ.” Ông nhấc tay lên. “Cha rất đỗi vui mừng.” Ông mỉm cười đáp lại nụ cười của con. “Hawat sẽ tự trừng phạt chính mình. Ông ấy sẽ trút giận lên bản thân vì chuyện này nhiều hơn cả hai cha con ta cộng lại trút lên ông ấy.”"
+    },
+    {
+      "id": "c020_p0015",
+      "en": "Paul glanced toward the darkened windows beyond the map board, looked at the night’s blackness. Room lights reflected from a balcony railing out there. He saw movement and recognized the shape of a guard in Atreides uniform. Paul looked back at the white wall behind his father, then down to the shiny surface of the table, seeing his own hands clenched into fists there.",
+      "vi": "Paul liếc nhìn ra những ô cửa sổ tối đen phía sau bảng bản đồ, ngắm nhìn màn đêm đen kịt. Ánh đèn trong phòng hắt bóng lên lan can ban công ngoài kia. Cậu thấy có chuyển động và nhận ra bóng dáng của một lính canh mặc đồng phục Atreides. Paul quay lại nhìn bức tường trắng phía sau cha, rồi nhìn xuống mặt bàn sáng bóng, nhận ra đôi tay mình đang siết chặt thành nắm đấm."
+    },
+    {
+      "id": "c020_p0016",
+      "en": "The door opposite the Duke banged open. Thufir Hawat strode through it looking older and more leathery than ever. He paced down the length of the table, stopped at attention facing Leto.",
+      "vi": "Cánh cửa đối diện Công tước bật mở tung. Thufir Hawat sải bước đi vào, trông già nua và sạm nắng hơn bao giờ hết. Ông rảo bước dọc theo chiều dài chiếc bàn, dừng lại ở tư thế nghiêm hướng về phía Leto."
+    },
+    {
+      "id": "c020_p0017",
+      "en": "“My Lord,” he said, speaking to a point over Leto’s head, “I have just learned how I failed you. It becomes necessary that I tender my resig—”",
+      "vi": "“Thưa Ngài,” ông nói, hướng ánh nhìn về một điểm phía trên đầu Leto, “thần vừa hay tin mình đã phụ sự tín nhiệm của Ngài ra sao. Thần buộc phải đệ đơn xin từ—”"
+    },
+    {
+      "id": "c020_p0018",
+      "en": "“Oh, sit down and stop acting the fool,” the Duke said. He waved to the chair across from Paul. “If you made a mistake, it was in *over*estimating the Harkonnens. Their simple minds came up with a simple trick. We didn’t count on simple tricks. And my son has been at great pains to point out to me that he came through this largely because of your training. You didn’t fail there!” He tapped the back of the empty chair. “Sit down, I say!”",
+      "vi": "“Ồ, ngồi xuống đi và đừng có cư xử ngốc nghếch nữa,” Công tước nói. Ông ra hiệu về chiếc ghế đối diện Paul. “Nếu ngươi có mắc sai lầm, thì đó là việc đã *đánh giá quá cao* nhà Harkonnes. Bộ óc đơn giản của chúng chỉ nghĩ ra một mưu mẹo đơn giản. Chúng ta đã không tính đến những mưu mẹo đơn giản ấy. Và con trai ta đã phải tốn rất nhiều công sức để chỉ ra cho ta thấy rằng nó vượt qua được phần lớn là nhờ sự huấn luyện của ngươi. Ngươi đã không hề thất bại ở đó!” Ông vỗ vào lưng chiếc ghế trống. “Ta bảo ngồi xuống cơ mà!”"
+    },
+    {
+      "id": "c020_p0019",
+      "en": "Hawat sank into the chair. “But—”",
+      "vi": "Hawat sụp xuống ghế. “Nhưng—”"
+    },
+    {
+      "id": "c020_p0020",
+      "en": "“I’ll hear no more of it,” the Duke said. “The incident is past. We have more pressing business. Where are the others?”",
+      "vi": "“Ta không muốn nghe thêm lời nào nữa,” Công tước nói. “Sự việc đã qua rồi. Chúng ta còn những vấn đề cấp bách hơn. Những người khác đâu rồi?”"
+    },
+    {
+      "id": "c020_p0021",
+      "en": "“I asked them to wait outside while I—”",
+      "vi": "“Thần đã bảo họ chờ bên ngoài trong lúc thần—”"
+    },
+    {
+      "id": "c020_p0022",
+      "en": "“Call them in.”",
+      "vi": "“Gọi họ vào đi.”"
+    },
+    {
+      "id": "c020_p0023",
+      "en": "Hawat looked into Leto’s eyes. “Sire, I—”",
+      "vi": "Hawat nhìn thẳng vào đôi mắt của Leto. “Thưa ngài, thần—”"
+    },
+    {
+      "id": "c020_p0024",
+      "en": "“I know who my true friends are, Thufir,” the Duke said. “Call in the men.”",
+      "vi": "“Ta biết ai mới là những người bạn thực sự của mình, Thufir,” Công tước nói. “Hãy gọi họ vào đây.”"
+    },
+    {
+      "id": "c020_p0025",
+      "en": "Hawat swallowed. “At once, my Lord.” He swiveled in the chair, called to the open door: “Gurney, bring them in.”",
+      "vi": "Hawat nuốt khan. “Lập tức, thưa Công tước.” Ông quay người trên ghế, cất giọng gọi hướng về cánh cửa đang mở: “Gurney, đưa họ vào.”"
+    },
+    {
+      "id": "c020_p0026",
+      "en": "Halleck led the file of men into the room, the staff officers looking grimly serious followed by the younger aides and specialists, an air of eagerness among them. Brief scuffing sounds echoed around the room as the men took seats. A faint smell of rachag stimulant wafted down the table.",
+      "vi": "Halleck dẫn đầu đoàn người bước vào phòng, các sĩ quan tham mưu với vẻ mặt nghiêm nghị bước theo sau là các phụ tá trẻ tuổi và chuyên viên, bầu không khí sục sôi sự háo hức bao trùm lấy họ. Những tiếng bước chân khẽ khàng vang vọng khắp căn phòng khi mọi người tìm chỗ ngồi. Mùi hương kích thích rachag thoang thoảng bay dọc theo bàn họp."
+    },
+    {
+      "id": "c020_p0027",
+      "en": "“There’s coffee for those who want it,” the Duke said.",
+      "vi": "“Có cà phê cho những ai muốn dùng,” Công tước nói."
+    },
+    {
+      "id": "c020_p0028",
+      "en": "He looked over his men, thinking: *They’re a good crew. A man could do far worse for this kind of war.* He waited while coffee was brought in from the adjoining room and served, noting the tiredness in some of the faces.",
+      "vi": "Ông đảo mắt nhìn các thuộc hạ của mình, thầm nghĩ: *Họ là một đội ngũ tuyệt vời. Một người khó lòng tìm được những bề tôi tốt hơn cho cuộc chiến kiểu này.* Ông kiên nhẫn chờ đợi trong lúc cà phê được mang từ phòng bên cạnh sang và phục vụ, nhận thấy sự mệt mỏi hằn rõ trên một số khuôn mặt."
+    },
+    {
+      "id": "c020_p0029",
+      "en": "Presently, he put on his mask of quiet efficiency, stood up and commanded their attention with a knuckle rap against the table.",
+      "vi": "Chẳng mấy chốc, ông khoác lên mình vẻ điềm tĩnh quen thuộc của một nhà lãnh đạo hiệu quả, đứng dậy và gõ nhẹ khớp ngón tay lên mặt bàn để thu hút sự chú ý của mọi người."
+    },
+    {
+      "id": "c020_p0030",
+      "en": "“Well, gentlemen,” he said, “our civilization appears to’ve fallen so deeply into the habit of invasion that we cannot even obey a simple order of the Imperium without the old ways cropping up.”",
+      "vi": "“Này các thưa ngài,” ông cất lời, “nền văn minh của chúng ta dường như đã lún sâu vào thói quen xâm chiếm đến mức chúng ta thậm chí không thể tuân theo một mệnh lệnh đơn giản từ Đế Quốc mà không để những lề thói cũ trỗi dậy.”"
+    },
+    {
+      "id": "c020_p0031",
+      "en": "Dry chuckles sounded around the table, and Paul realized that his father had said the precisely correct thing in precisely the correct tone to lift the mood here. Even the hint of fatigue in his voice was right.",
+      "vi": "Những tiếng cười khúc khích khô khốc vang lên quanh bàn họp, và Paul nhận ra rằng cha mình đã nói đúng từng câu chữ với một âm điệu hoàn hảo để vực dậy tinh thần ở đây. Ngay cả chút mệt mỏi phảng phất trong giọng nói của ông cũng thật vừa vặn."
+    },
+    {
+      "id": "c020_p0032",
+      "en": "“I think first we’d better learn if Thufir has anything to add to his report on the Fremen,” the Duke said. “Thufir?”",
+      "vi": "“Ta nghĩ trước tiên chúng ta nên nghe Thufir bổ sung gì vào bản báo cáo về người Fremen,” Công tước nói. “Thufir?”"
+    },
+    {
+      "id": "c020_p0033",
+      "en": "Hawat glanced up. “I’ve some economic matters to go into after my general report, Sire, but I can say now that the Fremen appear more and more to be the allies we need. They’re waiting now to see if they can trust us, but they appear to be dealing openly. They’ve sent us a gift—stillsuits of their own manufacture…maps of certain desert areas surrounding strongpoints the Harkonnens left behind….” He glanced down at the table. “Their intelligence reports have proved completely reliable and have helped us considerably in our dealings with the Judge of the Change. They’ve also sent some incidental things—jewelry for the Lady Jessica, spice liquor, candy, medicinals. My men are processing the lot right now. There appears to be no trickery.”",
+      "vi": "Hawat ngước lên. “Thần có một số vấn đề kinh tế cần trình bày sau bản báo cáo chung, thưa Công tước, nhưng bây giờ thần có thể khẳng định rằng người Fremen ngày càng tỏ ra là những đồng minh mà chúng ta cần. Họ đang quan sát xem có thể tin tưởng chúng ta hay không, nhưng họ có vẻ đang hành động rất cởi mở. Họ đã gửi cho chúng ta một món quà—những bộ đồ lọc nước do chính họ chế tạo… bản đồ của một số vùng sa mạc quanh các cứ điểm mà nhà Harkonnen đã bỏ lại….” Ông cúi xuống nhìn mặt bàn. “Các báo cáo tình báo của họ đã tỏ ra hoàn toàn đáng tin cậy và giúp ích rất nhiều cho chúng ta trong việc giao thiệp với vị Quan tòa Đại diện của sự Chuyển giao. Họ cũng gửi kèm một số thứ nhỏ nhặt khác—trang sức dành cho Phu nhân Jessica, rượu hương liệu, kẹo bánh, và dược phẩm. Người của thần đang xử lý toàn bộ số quà đó ngay lúc này. Có vẻ như không có âm mưu thủ đoạn nào cả.”"
+    },
+    {
+      "id": "c020_p0034",
+      "en": "“You like these people, Thufir?” asked a man down the table.",
+      "vi": "“Ngươi có thiện cảm với những con người này chứ, Thufir?” một người ngồi phía cuối bàn lên tiếng hỏi."
+    },
+    {
+      "id": "c020_p0035",
+      "en": "Hawat turned to face his questioner. “Duncan Idaho says they’re to be admired.”",
+      "vi": "Hawat quay sang nhìn người vừa đặt câu hỏi. “Duncan Idaho nói rằng họ là những kẻ rất đáng ngưỡng mộ.”"
+    },
+    {
+      "id": "c020_p0036",
+      "en": "Paul glanced at his father, back to Hawat, ventured a question: “Have you any new information on how many Fremen there are?”",
+      "vi": "Paul liếc nhìn cha mình, rồi quay lại nhìn Hawat, dè dặt hỏi: “Ngài có thông tin mới nào về số lượng người Fremen không?”"
+    },
+    {
+      "id": "c020_p0037",
+      "en": "Hawat looked at Paul. “From food processing and other evidence, Idaho estimates the cave complex he visited consisted of some ten thousand people, all told. Their leader said he ruled a sietch of two thousand hearths. We’ve reason to believe there are a great many such sietch communities. All seem to give their allegiance to someone called Liet.”",
+      "vi": "Hawat nhìn Paul. “Dựa trên việc xử lý thực phẩm và các bằng chứng khác, Idaho ước tính khu phức hợp hang động mà cậu ấy ghé thăm có khoảng mười nghìn người, tính tổng cộng. Thủ lĩnh của họ cho biết ông ta cai quản một sietch có hai nghìn mái ấm. Chúng ta có lý do để tin rằng có rất nhiều cộng đồng sietch như vậy. Tất cả dường như đều quy phục một nhân vật tên là Liet.”"
+    },
+    {
+      "id": "c020_p0038",
+      "en": "“That’s something new,” Leto said.",
+      "vi": "“Đó là một chi tiết mới,” Leto nói."
+    },
+    {
+      "id": "c020_p0039",
+      "en": "“It could be an error on my part, Sire. There are things to suggest this Liet may be a local deity.”",
+      "vi": "“Cũng có thể đó là một sai sót từ phía thần, thưa Công tước. Có những dấu hiệu cho thấy nhân vật Liet này có thể là một vị thần linh bản địa.”"
+    },
+    {
+      "id": "c020_p0040",
+      "en": "Another man down the table cleared his throat, asked: “Is it certain they deal with the smugglers?”",
+      "vi": "Một người khác ở cuối bàn hắng giọng và hỏi: “Liệu có chắc chắn là họ có giao thương với những kẻ buôn lậu không?”"
+    },
+    {
+      "id": "c020_p0041",
+      "en": "“A smuggler caravan left this sietch while Idaho was there, carrying a heavy load of spice. They used pack beasts and indicated they faced an eighteen-day journey.”",
+      "vi": "“Một đoàn xe buôn lậu đã rời sietch này khi Idaho còn ở đó, mang theo một lượng lớn hương liệu. Họ dùng thú thồ và cho biết họ sẽ phải đối mặt với chuyến hành trình dài mười tám ngày.”"
+    },
+    {
+      "id": "c020_p0042",
+      "en": "“It appears,” the Duke said, “that the smugglers have redoubled their operations during this period of unrest. This deserves some careful thought. We shouldn’t worry too much about unlicensed frigates working off our planet—it’s always done. But to have them completely outside our observation—that’s not good.”",
+      "vi": "“Có vẻ như,” Công tước nói, “lũ buôn lậu đã gia tăng gấp đôi hoạt động trong giai đoạn bất ổn này. Điều này xứng đáng nhận được sự cân nhắc cẩn trọng. Ta không nên quá lo lắng về những chiếc tàu không phép hoạt động ngoài hành tinh của chúng ta — điều đó vẫn luôn diễn ra. Nhưng việc để chúng hoàn toàn nằm ngoài tầm quan sát của ta — thì không ổn chút nào.”"
+    },
+    {
+      "id": "c020_p0043",
+      "en": "“You have a plan, Sire,” Hawat asked.",
+      "vi": "“Ngài đã có kế hoạch rồi phải không, thưa Công tước,” Hawat hỏi."
+    },
+    {
+      "id": "c020_p0044",
+      "en": "The Duke looked at Halleck. “Gurney, I want you to head a delegation, an embassy if you will, to contact these romantic businessmen. Tell them I’ll ignore their operations as long as they give me a ducal tithe. Hawat here estimates that graft and extra fighting men heretofore required in their operations have been costing them four times that amount.”",
+      "vi": "Công tước nhìn sang Halleck. “Gurney, ta muốn anh dẫn đầu một phái đoàn, một sứ mệnh ngoại giao nếu anh muốn, để liên lạc với những thương nhân lãng mạn này. Hãy nói với họ rằng ta sẽ bỏ qua các hoạt động của họ miễn là họ nộp thuế công quốc cho ta. Hawat ước tính rằng hối lộ và số chiến binh phụ trợ mà trước đây họ buộc phải duy trì trong các hoạt động của mình đang ngốn của họ gấp bốn lần con số đó.”"
+    },
+    {
+      "id": "c020_p0045",
+      "en": "“What if the Emperor gets wind of this?” Halleck asked. “He’s very jealous of his CHOAM profits, m’Lord.”",
+      "vi": "“Nhưng nếu Hoàng đế đánh hơi được chuyện này thì sao?” Halleck hỏi. “Ngài ấy rất nhạy cảm với lợi nhuận CHOAM của mình, thưa ngài.”"
+    },
+    {
+      "id": "c020_p0046",
+      "en": "Leto smiled. “We’ll bank the entire tithe openly in the name of Shaddam IV and deduct it legally from our levy support costs. Let the Harkonnens fight that! And we’ll be ruining a few more of the locals who grew fat under the Harkonnen system. No more graft!”",
+      "vi": "Leto mỉm cười. “Chúng ta sẽ công khai gửi toàn bộ khoản thuế đó dưới tên của Shaddam IV và khấu trừ hợp pháp vào chi phí hỗ trợ nghĩa vụ của chúng ta. Cứ để nhà Harkonnen tranh cãi chuyện đó! Và chúng ta sẽ triệt hạ thêm vài kẻ bản địa từng béo bở dưới hệ thống của nhà Harkonnen. Sẽ không còn chuyện hối lộ nữa!”"
+    },
+    {
+      "id": "c020_p0047",
+      "en": "A grin twisted Halleck’s face. “Ahh, m’Lord, a beautiful low blow. Would that I could see the Baron’s face when he learns of this.”",
+      "vi": "Một nụ cười nhếch mép hiện trên khuôn mặt Halleck. “À, thưa ngài, một cú đánh hiểm hóc tuyệt vời. Ước gì thần có thể thấy nét mặt của Nam tước khi hắn biết chuyện này.”"
+    },
+    {
+      "id": "c020_p0048",
+      "en": "The Duke turned to Hawat. “Thufir, did you get those account books you said you could buy?”",
+      "vi": "Công tước quay sang Hawat. “Thufir, anh đã lấy được những cuốn sổ sách kế toán mà anh bảo có thể mua được chưa?”"
+    },
+    {
+      "id": "c020_p0049",
+      "en": "“Yes, my Lord. They’re being examined in detail even now. I’ve skimmed them, though, and can give a first approximation.”",
+      "vi": "“Rồi, thưa ngài. Thần đang cho kiểm tra chi tiết ngay lúc này. Tuy nhiên, thần đã lướt qua và có thể đưa ra một ước tính sơ bộ.”"
+    },
+    {
+      "id": "c020_p0050",
+      "en": "“Give it, then.”",
+      "vi": "“Hãy đưa ra đi.”"
+    },
+    {
+      "id": "c020_p0051",
+      "en": "“The Harkonnens took ten billion solaris out of here every three hundred and thirty Standard days.”",
+      "vi": "“Nhà Harkonnen đã vơ vét mười tỷ solaris khỏi nơi này mỗi ba trăm ba mươi ngày Tiêu chuẩn.”"
+    },
+    {
+      "id": "c020_p0052",
+      "en": "A muted gasp ran around the table. Even the younger aides, who had been betraying some boredom, sat up straighter and exchanged wide-eyed looks.",
+      "vi": "Một tiếng thở dốc lặng lẽ lan quanh bàn. Ngay cả những phụ tá trẻ tuổi, những kẻ nãy giờ vẫn tỏ ra chán nản, cũng ngồi thẳng người hơn và trao nhau những ánh mắt trân trối."
+    },
+    {
+      "id": "c020_p0053",
+      "en": "Halleck murmured: “‘For they shall suck of the abundance of the seas and of the treasure hid in the sand.’”",
+      "vi": "Halleck lẩm bẩm: *“Bởi vì chúng sẽ hút sự phong phú của đại dương và kho báu ẩn giấu trong cát.”*"
+    },
+    {
+      "id": "c020_p0054",
+      "en": "“You see, gentlemen,” Leto said. “Is there anyone here so naive he believes the Harkonnens have quietly packed up and walked away from all this merely because the Emperor ordered it?”",
+      "vi": "“Các anh thấy đấy, thưa các quý ông,” Leto nói. “Có ai ở đây ngây thơ đến mức tin rằng nhà Harkonnen đã lặng lẽ thu dọn và rời bỏ tất cả những điều này chỉ vì Hoàng đế ra lệnh không?”"
+    },
+    {
+      "id": "c020_p0055",
+      "en": "There was a general shaking of heads, murmurous agreement.",
+      "vi": "Có những tiếng lắc đầu chung, những tiếng thì thầm đồng tình."
+    },
+    {
+      "id": "c020_p0056",
+      "en": "“We will have to take it at the point of the sword,” Leto said. He turned to Hawat. “This’d be a good point to report on equipment. How many sandcrawlers, harvesters, spice factories, and supporting equipment have they left us?”",
+      "vi": "“Chúng ta sẽ phải chiếm lấy nó bằng mũi gươm,” Leto nói. Ông quay sang Hawat. “Đây sẽ là thời điểm thích hợp để báo cáo về trang thiết bị. Còn lại bao nhiêu xe cào cát, máy khai thác, nhà máy hương liệu và thiết bị hỗ trợ mà chúng để lại cho chúng ta?”"
+    },
+    {
+      "id": "c020_p0057",
+      "en": "“A full complement, as it says in the Imperial inventory audited by the Judge of the Change, my Lord,” Hawat said. He gestured for an aide to pass him a folder, opened the folder on the table in front of him. “They neglect to mention that less than half the crawlers are operable, that only about a third have carryalls to fly them to spice sands—that everything the Harkonnens left us is ready to break down and fall apart. We’ll be lucky to get half the equipment into operation and luckier yet if a fourth of it’s still working six months from now.”",
+      "vi": "“Một biên chế đầy đủ, đúng như ghi chép trong bản kiểm kê của Đế Quốc được kiểm toán bởi Quan tòa Thay đổi, thưa ngài,” Hawat nói. Ông ra hiệu cho một phụ tá đưa cho mình một tập tài liệu, mở tập tài liệu ra trên bàn trước mặt. “Họ quên không đề cập rằng chưa đến một nửa số xe cào có thể hoạt động, rằng chỉ có khoảng một phần ba có phi cơ vận tải để chở chúng đến các vùng cát hương liệu — rằng mọi thứ nhà Harkonnen để lại cho chúng ta đều chực chờ hỏng hóc và sụp đổ. Chúng ta sẽ gặp may nếu đưa được một nửa số thiết bị vào hoạt động và còn may mắn hơn nữa nếu một phần tư trong số đó vẫn còn chạy được sau sáu tháng nữa.”"
+    },
+    {
+      "id": "c020_p0058",
+      "en": "“Pretty much as we expected,” Leto said. “What’s the firm estimate on basic equipment?”",
+      "vi": "“Khá đúng với dự tính của chúng ta,” Leto nói. “Ước tính chính xác về thiết bị cơ bản là gì?”"
+    },
+    {
+      "id": "c020_p0059",
+      "en": "Hawat glanced at his folder. “About nine hundred and thirty harvester factories that can be sent out in a few days. About sixty-two hundred and fifty ornithopters for survey, scouting, and weather observation…carryalls, a little under a thousand.”",
+      "vi": "Hawat liếc nhìn tập tài liệu của mình. “Khoảng chín trăm ba mươi nhà máy khai thác có thể được đưa ra chiến trường trong vài ngày tới. Khoảng sáu nghìn hai trăm năm mươi chiếc phi cơ chuồn chuồn dùng để khảo sát, trinh sát và quan sát thời tiết… phi cơ vận tải, chưa đầy một nghìn chiếc.”"
+    },
+    {
+      "id": "c020_p0060",
+      "en": "Halleck said: “Wouldn’t it be cheaper to reopen negotiations with the Guild for permission to orbit a frigate as a weather satellite?”",
+      "vi": "Halleck nói: “Chẳng phải sẽ rẻ hơn nếu mở lại các cuộc đàm phán với Hiệp hội để xin phép đưa một tàu chiến vào quỹ đạo làm vệ tinh thời tiết sao?”"
+    },
+    {
+      "id": "c020_p0061",
+      "en": "The Duke looked at Hawat. “Nothing new there, eh, Thufir?”",
+      "vi": "Công tước nhìn Hawat. “Chẳng có gì mới mẻ cả phải không, Thufir?”"
+    },
+    {
+      "id": "c020_p0062",
+      "en": "“We must pursue other avenues for now,” Hawat said. “The Guild agent wasn’t really negotiating with us. He was merely making it plain—one Mentat to another—that the price was out of our reach and would remain so no matter how long a reach we develop. Our task is to find out why before we approach him again.”",
+      "vi": "“Hiện tại chúng ta phải tìm con đường khác,” Hawat nói. “Đại diện của Hiệp hội không thực sự đàm phán với chúng ta. Hắn chỉ vạch trần rõ ràng — với tư cách là một Mentat nói chuyện với một Mentat — rằng mức giá đó vượt quá tầm với và sẽ mãi mãi ngoài tầm với cho dù chúng ta có vươn tay dài đến đâu đi nữa. Nhiệm vụ của chúng ta là tìm hiểu nguyên nhân trước khi tiếp cận hắn lần nữa.”"
+    },
+    {
+      "id": "c020_p0063",
+      "en": "One of Halleck’s aides down the table swiveled in his chair, snapped: “There’s no justice in this!”",
+      "vi": "Một trong những phụ tá của Halleck ngồi cuối bàn xoay người lại, cộc lốc nói: “Chẳng có công lý nào trong chuyện này cả!”"
+    },
+    {
+      "id": "c020_p0064",
+      "en": "“Justice?” The Duke looked at the man. “Who asks for justice? We make our own justice. We make it here on Arrakis—win or die. Do you regret casting your lot with us, sir?”",
+      "vi": "“Công lý ư?” Công tước nhìn người đàn ông. “Ai đòi hỏi công lý? Chúng ta tự tạo ra công lý cho chính mình. Chúng ta tạo ra nó ngay tại đây trên Arrakis — chiến thắng hoặc chết. Anh có hối hận khi đã gắn kết vận mệnh của mình với chúng ta không, thưa anh?”"
+    },
+    {
+      "id": "c020_p0065",
+      "en": "The man stared at the Duke, then: “No, Sire. You couldn’t turn and I could do nought but follow you. Forgive the outburst, but….” He shrugged. “…we must all feel bitter at times.”",
+      "vi": "Người đàn ông trân trân nhìn Công tước, rồi đáp: “Không, thưa Bệ hạ. Ngài không thể quay đầu và thần cũng không thể làm gì khác ngoài việc tuân theo ngài. Xin tha thứ cho lời bộc phát, nhưng mà…” Anh ta nhún vai. “…tất cả chúng ta thỉnh thoảng đều cảm thấy cay đắng.”"
+    },
+    {
+      "id": "c020_p0066",
+      "en": "“Bitterness I understand,” the Duke said. “But let us not rail about justice as long as we have arms and the freedom to use them. Do any of the rest of you harbor bitterness? If so, let it out. This is friendly council where any man may speak his mind.”",
+      "vi": "“Ta hiểu sự cay đắng,” Công tước nói. “Nhưng chúng ta đừng than vãn về công lý chừng nào còn có vũ khí trong tay và quyền tự do sử dụng chúng. Có ai trong số các ngươi còn giữ nỗi cay đắng nào không? Nếu có, hãy trút nó ra. Đây là buổi hội ý thân tình nơi mọi người đều có thể bày tỏ suy nghĩ của mình.”"
+    },
+    {
+      "id": "c020_p0067",
+      "en": "Halleck stirred, said: “I think what rankles, Sire, is that we’ve had no volunteers from the other Great Houses. They address you as ‘Leto the Just’ and promise eternal friendship, but only as long as it doesn’t cost them anything.”",
+      "vi": "Halleck cựa mình, nói: “Thưa Bệ hạ, điều khiến chúng ta bứt rứt, thần nghĩ, là chúng ta chẳng nhận được sự tình nguyện nào từ các Đại Gia tộc khác. Họ gọi ngài là ‘Leto Công Chính’ và hứa hẹn tình hữu nghị vĩnh cửu, nhưng chỉ khi điều đó không tốn kém gì đối với họ.”"
+    },
+    {
+      "id": "c020_p0068",
+      "en": "“They don’t know yet who’s going to win this exchange,” the Duke said. “Most of the Houses have grown fat by taking few risks. One cannot truly blame them for this; one can only despise them.” He looked at Hawat. “We were discussing equipment. Would you care to project a few examples to familiarize the men with this machinery?”",
+      "vi": "“Họ vẫn chưa biết ai sẽ là kẻ chiến thắng trong cuộc đấu này,” Công tước nói. “Hầu hết các Gia tộc đều trở nên trì trệ vì ít khi chịu mạo hiểm. Người ta không thực sự trách họ vì điều này; người ta chỉ có thể khinh bỉ họ.” Ông nhìn sang Hawat. “Chúng ta đang bàn về trang thiết bị. Anh có muốn chiếu một vài ví dụ để mọi người làm quen với cỗ máy này không?”"
+    },
+    {
+      "id": "c020_p0069",
+      "en": "Hawat nodded, gestured to an aide at the projector.",
+      "vi": "Hawat gật đầu, ra hiệu cho một phụ tá ở máy chiếu."
+    },
+    {
+      "id": "c020_p0070",
+      "en": "A solido tri-D projection appeared on the table surface about a third of the way down from the Duke. Some of the men farther along the table stood up to get a better look at it.",
+      "vi": "Một hình chiếu không gian ba chiều xuất hiện trên mặt bàn, cách vị trí của Công tước khoảng một phần ba chiều dài chiếc bàn. Một số người ngồi xa hơn dọc theo bàn đứng dậy để nhìn cho rõ hơn."
+    },
+    {
+      "id": "c020_p0071",
+      "en": "Paul leaned forward, staring at the machine.",
+      "vi": "Paul chồm người về phía trước, đăm đăm nhìn vào cỗ máy."
+    },
+    {
+      "id": "c020_p0072",
+      "en": "Scaled against the tiny projected human figures around it, the thing was about one hundred and twenty meters long and about forty meters wide. It was basically a long, buglike body moving on independent sets of wide tracks.",
+      "vi": "Nếu so sánh với những hình người nhỏ bé được chiếu xung quanh, vật thể này dài khoảng một trăm hai mươi mét và rộng khoảng bốn mươi mét. Về cơ bản, nó là một thân tàu dài giống như côn trùng di chuyển trên các dãy bánh xích rộng hoạt động độc lập."
+    },
+    {
+      "id": "c020_p0073",
+      "en": "“This is a harvester factory,” Hawat said. “We chose one in good repair for this projection. There’s one dragline outfit that came in with the first team of Imperial ecologists, though, and it’s still running…although I don’t know how…or why.”",
+      "vi": "“Đây là một nhà máy khai thác,” Hawat nói. “Chúng ta đã chọn một chiếc còn hoạt động tốt cho buổi chiếu này. Tuy nhiên, có một chiếc máy xúc kéo cáp từng đi cùng nhóm sinh thái học Đế Quốc đầu tiên, và nó vẫn đang chạy… mặc dù thần không biết bằng cách nào… hay tại sao.”"
+    },
+    {
+      "id": "c020_p0074",
+      "en": "“If that’s the one they call ‘Old Maria,’ it belongs in a museum,” an aide said. “I think the Harkonnens kept it as a punishment job, a threat hanging over their workers’ heads. Be good or you’ll be assigned to Old Maria.”",
+      "vi": "“Nếu đó là chiếc họ gọi là ‘Old Maria,’ thì nó thuộc về bảo tàng,” một phụ tá nói. “Thần nghĩ gia tộc Harkonnen giữ nó như một hình phạt, một mối đe dọa lơ lửng trên đầu công nhân của họ. Hãy ngoan ngoãn nếu không ngươi sẽ bị phân công đến làm việc với Old Maria.”"
+    },
+    {
+      "id": "c020_p0075",
+      "en": "Chuckles sounded around the table.",
+      "vi": "Tiếng cười khúc khích vang lên quanh bàn."
+    },
+    {
+      "id": "c020_p0076",
+      "en": "Paul held himself apart from the humor, his attention focused on the projection and the question that filled his mind. He pointed to the image on the table, said: “Thufir, are there sandworms big enough to swallow that whole?”",
+      "vi": "Paul đứng tách biệt khỏi bầu không khí vui vẻ ấy, sự tập trung của cậu dồn vào hình chiếu và câu hỏi đang ngập tràn trong tâm trí. Cậu chỉ vào hình ảnh trên bàn, nói: “Thufir, có những con giun cát đủ lớn để nuốt chửng toàn bộ thứ đó không?”"
+    },
+    {
+      "id": "c020_p0077",
+      "en": "Quick silence settled on the table. The Duke cursed under his breath, then thought: *No—they have to face the realities here.*",
+      "vi": "Sự im lặng bao trùm nhanh chóng lên bàn họp. Công tước thầm nguyền rủa trong cổ họng, rồi nghĩ: *Không — chúng phải đối mặt với thực tế ở nơi này.*"
+    },
+    {
+      "id": "c020_p0078",
+      "en": "“There’re worms in the deep desert could take this entire factory in one gulp,” Hawat said. “Up here closer to the Shield Wall where most of the spicing’s done there are plenty of worms that could cripple this factory and devour it at their leisure.”",
+      "vi": "“Có những con giun ở vùng sa mạc sâu có thể nuốt chửng toàn bộ nhà máy này chỉ trong một cú táp,” Hawat nói. “Lên đây gần Bức Tường Khiên hơn, nơi diễn ra phần lớn hoạt động khai thác hương liệu, có rất nhiều con giun đủ sức làm tê liệt nhà máy này và nghiền nát nó bất cứ lúc nào chúng muốn.”"
+    },
+    {
+      "id": "c020_p0079",
+      "en": "“Why don’t we shield them?” Paul asked.",
+      "vi": "“Tại sao chúng ta không dùng khiên năng lượng bảo vệ chúng?” Paul hỏi."
+    },
+    {
+      "id": "c020_p0080",
+      "en": "“According to Idaho’s report,” Hawat said, “shields are dangerous in the desert. A body-size shield will call every worm for hundreds of meters around. It appears to drive them into a killing frenzy. We’ve the Fremen word on this and no reason to doubt it. Idaho saw no evidence of shield equipment at the sietch.”",
+      "vi": "“Theo báo cáo của Idaho,” Hawat nói, “khiên năng lượng rất nguy hiểm ở ngoài sa mạc. Một chiếc khiên kích cỡ bằng cơ thể người sẽ thu hút mọi con giun trong phạm vi hàng trăm mét xung quanh. Nó dường như đẩy lũ giun vào cơn khát máu điên cuồng. Chúng ta có lời cam kết của người Fremen về điều này và không có lý do gì để nghi ngờ nó. Idaho không thấy dấu hiệu nào về thiết bị khiên tại các sietch.”"
+    },
+    {
+      "id": "c020_p0081",
+      "en": "“None at all?” Paul asked.",
+      "vi": "“Hoàn toàn không có sao?” Paul hỏi."
+    },
+    {
+      "id": "c020_p0082",
+      "en": "“It’d be pretty hard to conceal that kind of thing among several thousand people,” Hawat said. “Idaho had free access to every part of the sietch. He saw no shields or any indication of their use.”",
+      "vi": "“Sẽ rất khó để che giấu một thứ như vậy giữa hàng ngàn con người,” Hawat nói. “Idaho có quyền tự do tiếp cận mọi ngóc ngách của sietch. Cậu ta không thấy chiếc khiên nào hay bất kỳ dấu hiệu nào cho thấy chúng được sử dụng.”"
+    },
+    {
+      "id": "c020_p0083",
+      "en": "“It’s a puzzle,” the Duke said.",
+      "vi": "“Thật là một câu đố,” Công tước nói."
+    },
+    {
+      "id": "c020_p0084",
+      "en": "“The Harkonnens certainly used plenty of shields here,” Hawat said. “They had repair depots in every garrison village, and their accounts show a heavy expenditure for shield replacements and parts.”",
+      "vi": "“Nhà Harkonnen chắc chắn đã dùng rất nhiều khiên năng lượng ở đây,” Hawat nói. “Họ có các trạm sửa chữa ở mọi ngôi làng đồn trú, và sổ sách của họ cho thấy một khoản chi phí khổng lồ để thay thế và mua linh kiện khiên.”"
+    },
+    {
+      "id": "c020_p0085",
+      "en": "“Could the Fremen have a way of nullifying shields?” Paul asked.",
+      "vi": "“Liệu người Fremen có cách nào vô hiệu hóa khiên năng lượng không?” Paul hỏi."
+    },
+    {
+      "id": "c020_p0086",
+      "en": "“It doesn’t seem likely,” Hawat said. “It’s theoretically possible, of course—a shire-sized static counter charge is supposed to do the trick, but no one’s ever been able to put it to the test.”",
+      "vi": "“Điều đó có vẻ không khả thi,” Hawat nói. “Về mặt lý thuyết thì có thể — một điện tích tĩnh phản kháng cỡ một quận được cho là sẽ phát huy tác dụng, nhưng chưa ai từng có thể đưa nó ra thử nghiệm thực tế.”"
+    },
+    {
+      "id": "c020_p0087",
+      "en": "“We’d have heard about it before now,” Halleck said. “The smugglers have close contact with the Fremen and would’ve acquired such a device if it were available. And they’d have had no inhibitions against marketing it off planet.”",
+      "vi": "“Chúng ta đã nghe về nó từ trước rồi,” Halleck nói. “Bọn buôn lậu giữ liên hệ mật thiết với người Fremen và chắc chắn đã có được một thiết bị như vậy nếu nó tồn tại. Và họ sẽ chẳng có chút e dè nào trong việc đem bán nó ra ngoài hành tinh.”"
+    },
+    {
+      "id": "c020_p0088",
+      "en": "“I don’t like an unanswered question of this importance,” Leto said. “Thufir, I want you to give top priority to solution of this problem.”",
+      "vi": "“Ta không thích một câu hỏi còn bỏ ngỏ có tầm quan trọng nhường này,” Leto nói. “Thufir, ta muốn ông ưu tiên hàng đầu cho việc giải quyết vấn đề này.”"
+    },
+    {
+      "id": "c020_p0089",
+      "en": "“We’re already working on it, my Lord.” He cleared his throat. “Ah-h, Idaho did say one thing: he said you couldn’t mistake the Fremen attitude toward shields. He said they were mostly amused by them.”",
+      "vi": "“Chúng tôi đã đang nghiên cứu rồi, thưa Ngài.” Ông hắng giọng. “À-hư, Idaho có nói một điều: cậu ấy bảo ngài không thể nhầm lẫn thái độ của người Fremen đối với khiên năng lượng được. Cậu ấy nói họ hầu như cảm thấy buồn cười trước những chiếc khiên đó.”"
+    },
+    {
+      "id": "c020_p0090",
+      "en": "The Duke frowned, then: “The subject under discussion is spicing equipment.”",
+      "vi": "Công tước cau mày, đoạn nói: “Chủ đề đang được thảo luận là thiết bị khai thác hương liệu.”"
+    },
+    {
+      "id": "c020_p0091",
+      "en": "Hawat gestured to his aide at the projector.",
+      "vi": "Hawat ra hiệu cho phụ tá bên máy chiếu."
+    },
+    {
+      "id": "c020_p0092",
+      "en": "The solido-image of the harvester factory was replaced by a projection of a winged device that dwarfed the images of human figures around it. “This is a carryall,” Hawat said. “It’s essentially a large ’thopter, whose sole function is to deliver a factory to spice-rich sands, then to rescue the factory when a sandworm appears. They always appear. Harvesting the spice is a process of getting in and getting out with as much as possible.”",
+      "vi": "Hình ảnh không gian ba chiều của nhà máy khai thác đã được thay thế bằng hình chiếu của một thiết bị có cánh làm lu mờ cả những hình ảnh con người xung quanh nó. “Đây là một chiếc phi cơ vận tải,” Hawat nói. “Về cơ bản nó là một chiếc ’thopter lớn, có chức năng duy nhất là đưa nhà máy đến các vùng cát giàu hương liệu, sau đó giải cứu nhà máy khi giun cát xuất hiện. Chúng luôn luôn xuất hiện. Khai thác hương liệu là một quá trình lao vào và rút lui thật nhanh với lượng tài nguyên lớn nhất có thể.”"
+    },
+    {
+      "id": "c020_p0093",
+      "en": "“Admirably suited to Harkonnen morality,” the Duke said.",
+      "vi": "“Quả là hoàn toàn phù hợp với đạo đức của nhà Harkonnen,” Công tước nói."
+    },
+    {
+      "id": "c020_p0094",
+      "en": "Laughter was abrupt and too loud.",
+      "vi": "Tiếng cười bật lên đột ngột và có phần quá lớn."
+    },
+    {
+      "id": "c020_p0095",
+      "en": "An ornithopter replaced the carryall in the projection focus.",
+      "vi": "Một chiếc phi cơ chuồn chuồn thay thế chiếc phi cơ vận tải ở tâm điểm máy chiếu."
+    },
+    {
+      "id": "c020_p0096",
+      "en": "“These ’thopters are fairly conventional,” Hawat said. “Major modifications give them extended range. Extra care has been used in sealing essential areas against sand and dust. Only about one in thirty is shielded—possibly discarding the shield generator’s weight for greater range.”",
+      "vi": "“Những chiếc ’thopter này khá thông dụng,” Hawat nói. “Các cải tiến lớn giúp mở rộng tầm hoạt động của chúng. Người ta đặc biệt chú trọng việc bị kín các khu vực trọng yếu để chống cát và bụi. Chỉ khoảng một trong ba mươi chiếc được lắp khiên năng lượng — có lẽ họ đã bỏ bớt trọng lượng của bộ tạo khiên để đổi lấy tầm bay xa hơn.”"
+    },
+    {
+      "id": "c020_p0097",
+      "en": "“I don’t like this de-emphasis on shields,” the Duke muttered. And he thought: *Is this the Harkonnen secret? Does it mean we won’t even be able to escape on shielded frigates if all goes against us?* He shook his head sharply to drive out such thoughts, said: “Let’s get to the working estimate. What’ll our profit figure be?”",
+      "vi": "“Ta không thích việc coi nhẹ khiên năng lượng thế này,” Công tước lầm bầm. Và ông nghĩ: *Đây có phải là bí mật của nhà Harkonnen không? Phải chăng nó có nghĩa là chúng ta thậm chí sẽ không thể trốn thoát trên những chiếc khinh hạm có khiên nếu mọi chuyện chống lại chúng ta?* Ông lắc mạnh đầu để xua đi những suy nghĩ đó, nói: “Hãy chuyển sang bản dự toán hoạt động đi. Tỉ lệ lợi nhuận của chúng ta sẽ là bao nhiêu?”"
+    },
+    {
+      "id": "c020_p0098",
+      "en": "Hawat turned two pages in his notebook. “After assessing the repairs and operable equipment, we’ve worked out a first estimate on operating costs. It’s based naturally on a depreciated figure for a clear safety margin.” He closed his eyes in Mentat semitrance, said: “Under the Harkonnens, maintenance and salaries were held to fourteen per cent. We’ll be lucky to make it at thirty per cent at first. With reinvestment and growth factors accounted for, including the CHOAM percentage and military costs, our profit margin will be reduced to a very narrow six or seven per cent until we can replace worn-out equipment. We then should be able to boost it up to twelve or fifteen per cent where it belongs.” He opened his eyes. “Unless my Lord wishes to adopt Harkonnen methods.”",
+      "vi": "Hawat lật hai trang trong sổ tay của mình. “Sau khi đánh giá các khoản sửa chữa và thiết bị còn hoạt động được, chúng tôi đã tính toán xong bản dự toán đầu tiên về chi phí vận hành. Nó dĩ nhiên dựa trên con số khấu hao để đảm bảo biên độ an toàn.” Ông nhắm mắt lại trong trạng thái bán xuất thần của Mentat, nói: “Dưới thời nhà Harkonnen, chi phí bảo trì và lương bổng được kìm giữ ở mức mười bốn phần trăm. Ban đầu chúng ta sẽ phải rất may mắn mới giữ nó ở mức ba/mươi phần trăm. Khi tính đến các yếu tố tái đầu tư và tăng trưởng, bao gồm cả phần trăm của CHOAM và chi phí quân sự, biên độ lợi nhuận của chúng ta sẽ bị thu hẹp xuống còn sáu hoặc bảy phần trăm rất mong manh cho đến khi chúng ta có thể thay thế các thiết bị đã mòn hỏng. Sau đó, chúng ta mới có thể đẩy nó lên mức mười hai hoặc mười lăm phần trăm như đáng lẽ phải thế.” Ông mở mắt ra. “Trừ khi thưa Ngài muốn áp dụng các phương pháp của nhà Harkonnen.”"
+    },
+    {
+      "id": "c020_p0099",
+      "en": "“We’re working for a solid and permanent planetary base,” the Duke said. “We have to keep a large percentage of the people happy—especially the Fremen.”",
+      "vi": "“Chúng ta đang nỗ lực gầy dựng một nền móng vững chắc và lâu dài cho hành tinh này,” Công tước nói. “Chúng ta phải giữ cho phần lớn người dân cảm thấy hạnh phúc — đặc biệt là người Fremen.”"
+    },
+    {
+      "id": "c020_p0100",
+      "en": "“Most especially the Fremen,” Hawat agreed.",
+      "vi": "“Đặc biệt nhất là người Fremen,” Hawat đồng tình."
+    },
+    {
+      "id": "c020_p0101",
+      "en": "“Our supremacy on Caladan,” the Duke said, “depended on sea and air power. Here, we must develop something I choose to call *desert* power. This may include air power, but it’s possible it may not. I call your attention to the lack of ’thopter shields.” He shook his head. “The Harkonnens relied on turnover from off planet for some of their key personnel. We don’t dare. Each new lot would have its quota of provocateurs.”",
+      "vi": "“Ưu thế của chúng ta trên Caladan,” Công tước nói, “phụ thuộc vào sức mạnh hải quân và không quân. Ở đây, chúng ta phải phát triển thứ mà ta chọn gọi là sức mạnh *sa mạc*. Điều này có thể bao gồm sức mạnh không quân, nhưng cũng có thể không. Ta xin lưu ý các ngươi về việc thiếu vắng các khiên năng lượng trên phi cơ chuồn chuồn.” Ông lắc đầu. “Nhà Harkonnen phụ thuộc vào nguồn nhân sự luân chuyển từ ngoài hành tinh cho một số vị trí then chốt của họ. Chúng ta không dám làm vậy. Mỗi đợt nhân sự mới đến đều sẽ mang theo một tỷ lệ gián điệp trá hình.”"
+    },
+    {
+      "id": "c020_p0102",
+      "en": "“Then we’ll have to be content with far less profit and a reduced harvest,” Hawat said. “Our output the first two seasons should be down a third from the Harkonnen average.”",
+      "vi": "“Vậy chúng ta sẽ phải hài lòng với mức lợi nhuận thấp hơn nhiều và một vụ thu hoạch bị thu hẹp,” Hawat nói. “Sản lượng của chúng ta trong hai mùa vụ đầu tiên có lẽ sẽ thấp hơn một phần ba so với mức trung bình của nhà Harkonnen.”"
+    },
+    {
+      "id": "c020_p0103",
+      "en": "“There it is,” the Duke said, “exactly as we expected. We’ll have to move fast with the Fremen. I’d like five full battalions of Fremen troops before the first CHOAM audit.”",
+      "vi": "“Thế đấy,” Công tước nói, “đúng như những gì chúng ta đã dự liệu. Chúng ta sẽ phải hành động thật nhanh với người Fremen. Ta muốn có năm tiểu đoàn quân Fremen hoàn chỉnh trước cuộc kiểm toán CHOAM đầu tiên.”"
+    },
+    {
+      "id": "c020_p0104",
+      "en": "“That’s not much time, Sire,” Hawat said.",
+      "vi": "“Thời gian đó không nhiều đâu, thưa Ngài,” Hawat nói."
+    },
+    {
+      "id": "c020_p0105",
+      "en": "“We don’t have much time, as you well know. They’ll be here with Sardaukar disguised as Harkonnens at the first opportunity. How many do you think they’ll ship in, Thufir?”",
+      "vi": "“Chúng ta không có nhiều thời gian, như ông thừa biết. Bọn chúng sẽ xuất hiện ở đây cùng với quân Sardaukar trá hình thành quân Harkonnen ngay khi có cơ hội đầu tiên. Thufir, ông nghĩ chúng sẽ vận chuyển vào đây bao nhiêu tên?”"
+    },
+    {
+      "id": "c020_p0106",
+      "en": "“Four or five battalions all told, Sire. No more, Guild troop-transport costs being what they are.”",
+      "vi": "“Tính tổng cộng thì chừng bốn hoặc năm tiểu đoàn, thưa Ngài. Không hơn đâu, xét đến chi phí thuê tàu vận tải của Hiệp hội Không gian.”"
+    },
+    {
+      "id": "c020_p0107",
+      "en": "“Then five battalions of Fremen plus our own forces ought to do it. Let us have a few captive Sardaukar to parade in front of the Landsraad Council and matters will be much different—profits or no profits.”",
+      "vi": "“Vậy thì năm tiểu đoàn quân Fremen cộng với lực lượng của chính chúng ta hẳn sẽ làm nên chuyện. Hãy bắt lấy một vài tên quân Sardaukar làm tù binh để diễu hành trước mặt Hội đồng Landsraad, và mọi chuyện sẽ xoay chuyển hoàn toàn — dù có lợi nhuận hay không.”"
+    },
+    {
+      "id": "c020_p0108",
+      "en": "“We’ll do our best, Sire.”",
+      "vi": "“Chúng thần sẽ làm hết sức mình, thưa Ngài.”"
+    },
+    {
+      "id": "c020_p0109",
+      "en": "Paul looked at his father, back to Hawat, suddenly conscious of the Mentat’s great age, aware that the old man had served three generations of Atreides. *Aged.* It showed in the rheumy shine of the brown eyes, in the cheeks cracked and burned by exotic weathers, in the rounded curve of the shoulders and the thin set of his lips with the cranberry-colored stain of sapho juice.",
+      "vi": "Paul nhìn cha mình, rồi quay sang Hawat, chợt nhận thức được tuổi tác lớn lao của vị Mentat, nhận ra rằng cụ ông này đã phục vụ ba thế hệ nhà Atreides. *Già cỗi.* Điều đó hằn lên ánh mắt đỏ hoe ngấn nước, lên đôi má nứt nẻ và rám cháy vì những điều kiện thời tiết khắc nghiệt xa lạ, lên đường cong trĩu nặng của đôi vai và đôi môi mím mỏng vương sắc đỏ thẫm của nước ép sapho."
+    },
+    {
+      "id": "c020_p0110",
+      "en": "*So much depends on one aged man*, Paul thought.",
+      "vi": "*Biết bao trọng trách lại đặt lên vai một cụ già*, Paul nghĩ."
+    },
+    {
+      "id": "c020_p0111",
+      "en": "“We’re presently in a war of assassins,” the Duke said, “but it has not achieved full scale. Thufir, what’s the condition of the Harkonnen machine here?”",
+      "vi": "“Hiện tại chúng ta đang ở trong một cuộc chiến sát thủ,” Công tước nói, “nhưng nó vẫn chưa đạt đến quy mô toàn diện. Thufir, tình hình của cỗ máy nhà Harkonnen ở đây ra sao rồi?”"
+    },
+    {
+      "id": "c020_p0112",
+      "en": "“We’ve eliminated two hundred and fifty-nine of their key people, my Lord. No more than three Harkonnen cells remain—perhaps a hundred people in all.”",
+      "vi": "“Chúng ta đã quét sạch hai trăm năm mươi chín nhân vật cốt cán của chúng, thưa Ngài. Không còn quá ba ổ nhóm Harkonnen nào sót lại — tính ra có lẽ khoảng một trăm người.”"
+    },
+    {
+      "id": "c020_p0113",
+      "en": "“These Harkonnen creatures you eliminated,” the Duke said, “were they propertied?”",
+      "vi": "“Những kẻ thuộc hạ nhà Harkonnen mà ông vừa tiêu diệt,” Công tước nói, “bọn chúng có tài sản không?”"
+    },
+    {
+      "id": "c020_p0114",
+      "en": "“Most were well situated, my Lord—in the entrepreneur class.”",
+      "vi": "“Hầu hết đều có cơ ngơi khấm khá, thưa Ngài — thuộc tầng lớp thương gia tự lập.”"
+    },
+    {
+      "id": "c020_p0115",
+      "en": "“I want you to forge certificates of allegiance over the signatures of each of them,” the Duke said. “File copies with the Judge of the Change. We’ll take the legal position that they stayed under false allegiance. Confiscate their property, take everything, turn out their families, strip them. And make sure the Crown gets its ten per cent. It must be entirely legal.”",
+      "vi": "“Ta muốn ông làm giả các giấy tờ tuyên thệ trung thành có chữ ký của từng kẻ trong số chúng,” Công tước nói. “Hãy nộp các bản sao cho Thẩm phán Chuyển giao Quyền lực. Chúng ta sẽ áp dụng lập luận pháp lý rằng chúng vẫn ở lại dưới danh nghĩa trung thành giả tạo. Tịch thu tài sản của chúng, lấy sạch mọi thứ, đuổi cổ gia đình chúng ra đường, tước đoạt tất cả. Và hãy đảm bảo Hoàng gia nhận được mười phần trăm của mình. Mọi việc phải hoàn toàn hợp pháp.”"
+    },
+    {
+      "id": "c020_p0116",
+      "en": "Thufir smiled, revealing red-stained teeth beneath the carmine lips. “A move worthy of your grandsire, my Lord. It shames me I didn’t think of it first.”",
+      "vi": "Thufir mỉm cười, để lộ hàm răng vấy đỏ bên dưới đôi môi son hồng. “Một bước đi xứng tầm với ông nội của ngài, thưa Ngài. Thần thật hổ thẹn vì đã không nghĩ ra điều đó trước.”"
+    },
+    {
+      "id": "c020_p0117",
+      "en": "Halleck frowned across the table, noticing a deep scowl on Paul’s face. The others were smiling and nodding.",
+      "vi": "Halleck cau mày nhìn qua chiếc bàn, nhận thấy một nét mặt đăm chiêu sâu sắc trên gương mặt Paul. Những người khác thì đang mỉm cười và gật đầu."
+    },
+    {
+      "id": "c020_p0118",
+      "en": "*It’s wrong*, Paul thought. *This’ll only make the others fight all the harder. They’ve nothing to gain by surrendering.*",
+      "vi": "*Thật sai lầm*, Paul nghĩ. *Điều này chỉ khiến những kẻ khác càng quyết chiến dữ dội hơn mà thôi. Bọn chúng chẳng còn gì để mất nếu đầu hàng.*"
+    },
+    {
+      "id": "c020_p0119",
+      "en": "He knew the actual no-holds-barred convention that ruled in kanly, but this was the sort of move that could destroy them even as it gave them victory.",
+      "vi": "Cậu thừa biết luật lệ không khoan nhượng thực tế chi phối kanly, nhưng đây lại là kiểu nước đi có thể hủy hoại họ ngay cả khi nó mang lại cho họ chiến thắng."
+    },
+    {
+      "id": "c020_p0120",
+      "en": "“‘I have been a stranger in a strange land,’” Halleck quoted.",
+      "vi": "“*‘Ta từng là một kẻ xa lạ trên một vùng đất xa lạ,’*” Halleck dẫn lời."
+    },
+    {
+      "id": "c020_p0121",
+      "en": "Paul stared at him, recognizing the quotation from the O.C. Bible, wondering: *Does Gurney, too, wish an end to devious plots?*",
+      "vi": "Paul đăm đăm nhìn ông, nhận ra câu trích dẫn từ Kinh Thánh O.C., và tự hỏi: *Chẳng lẽ Gurney cũng muốn chấm dứt những mưu đồ gian xảo hay sao?*"
+    },
+    {
+      "id": "c020_p0122",
+      "en": "The Duke glanced at the darkness out the windows, looked back at Halleck. “Gurney, how many of those sandworkers did you persuade to stay with us?”",
+      "vi": "Công tước liếc nhìn bóng đêm ngoài cửa sổ, rồi quay lại nhìn Halleck. “Gurney, anh đã thuyết phục được bao nhiêu công nhân mỏ cát ở lại với chúng ta?”"
+    },
+    {
+      "id": "c020_p0123",
+      "en": "“Two hundred eighty-six in all, Sire. I think we should take them and consider ourselves lucky. They’re all in useful categories.”",
+      "vi": "“Thưa Công tước, tổng cộng là hai trăm tám mươi sáu người. Tôi nghĩ chúng ta nên nhận họ và tự coi mình là may mắn. Tất cả bọn họ đều thuộc các nhóm ngành nghề hữu dụng.”"
+    },
+    {
+      "id": "c020_p0124",
+      "en": "“No more?” The Duke pursed his lips, then: “Well, pass the word along to—”",
+      "vi": "“Không còn ai nữa sao?” Công tước mím môi, rồi nói: “Thôi được, hãy truyền đạt lời này đến—”"
+    },
+    {
+      "id": "c020_p0125",
+      "en": "A disturbance at the door interrupted him. Duncan Idaho came through the guard there, hurried down the length of the table and bent over the Duke’s ear.",
+      "vi": "Một tiếng động ở cửa đã cắt ngang lời ông. Duncan Idaho vượt qua tốp lính gác ở đó, sải bước thật nhanh dọc theo chiếc bàn dài và cúi người ghé sát tai Công tước."
+    },
+    {
+      "id": "c020_p0126",
+      "en": "Leto waved him back, said: “Speak out, Duncan. You can see this is strategy staff.”",
+      "vi": "Leto ra hiệu cho anh lùi lại, nói: “Cứ nói to lên, Duncan. Anh có thể thấy đây đều là các thành viên ban chiến lược.”"
+    },
+    {
+      "id": "c020_p0127",
+      "en": "Paul studied Idaho, marking the feline movements, the swiftness of reflex that made him such a difficult weapons teacher to emulate. Idaho’s dark round face turned toward Paul, the cave-sitter eyes giving no hint of recognition, but Paul recognized the mask of serenity over excitement.",
+      "vi": "Paul chăm chú quan sát Idaho, để ý những chuyển động uyển chuyển như loài mèo, tốc độ phản xạ chớp nhoáng khiến anh trở thành một giáo viên huấn luyện vũ khí rất khó bắt chước. Gương mặt tròn sậm màu của Idaho quay về phía Paul, đôi mắt mang dáng vẻ của kẻ quen sống trong hang không lộ chút dấu hiệu nhận biết nào, nhưng Paul vẫn nhận ra chiếc mặt nạ bình thản đang che đậy sự phấn khích bên trong."
+    },
+    {
+      "id": "c020_p0128",
+      "en": "Idaho looked down the length of the table, said: “We’ve taken a force of Harkonnen mercenaries disguised as Fremen. The Fremen themselves sent us a courier to warn of the false band. In the attack, however, we found the Harkonnens had waylaid the Fremen courier—badly wounded him. We were bringing him here for treatment by our medics when he died. I’d seen how badly off the man was and stopped to do what I could. I surprised him in the attempt to throw something away.” Idaho glanced down at Leto. “A knife, m’Lord, a knife the like of which you’ve never seen.”",
+      "vi": "Idaho nhìn dọc xuống chiếc bàn dài, nói: “Chúng ta vừa tóm gọn một nhóm lính đánh thuê nhà Harkonnen giả trang thành người Fremen. Bản thân người Fremen đã cử một sứ giả đến cảnh báo chúng ta về nhóm giả mạo đó. Tuy nhiên, trong cuộc giao tranh, chúng ta phát hiện bọn Harkonnen đã mai phục vị sứ giả người Fremen và hạ sát thương nặng anh ta. Chúng ta đang đưa anh ta về đây để các y bác sĩ chữa trị thì anh ta qua đời. Tôi thấy tình trạng của người đàn ông ấy quá nguy kịch nên đã dừng lại để làm những gì có thể. Tôi bất ngờ bắt gặp anh ta đang cố ném thứ gì đó đi.” Idaho liếc nhìn Leto. “Một con dao, thưa ngài, một con dao mà ngài chưa từng thấy bao giờ.”"
+    },
+    {
+      "id": "c020_p0129",
+      "en": "“Crysknife?” someone asked.",
+      "vi": "“Dao răng giun?” một người lên tiếng hỏi."
+    },
+    {
+      "id": "c020_p0130",
+      "en": "“No doubt of it,” Idaho said. “Milky white and glowing with a light of its own like.” He reached into his tunic, brought out a sheath with a black-ridged handle protruding from it.",
+      "vi": "“Chắc chắn là nó rồi,” Idaho nói. “Trắng muốt và tự tỏa ra một thứ ánh sáng mờ ảo.” Anh thò tay vào trong vạt áo, rút ra một cái bao dao với phần chuôi có các đường gờ màu đen nhô lên."
+    },
+    {
+      "id": "c020_p0131",
+      "en": "“Keep that blade in its sheath!”",
+      "vi": "“Hãy giữ cho lưỡi dao đó nằm trong bao!”"
+    },
+    {
+      "id": "c020_p0132",
+      "en": "The voice came from the open door at the end of the room, a vibrant and penetrating voice that brought them all up, staring.",
+      "vi": "Giọng nói ấy cất lên từ cánh cửa đang mở ở đầu phòng, một giọng nói vang dội và sắc bén khiến tất cả bọn họ đều giật mình ngẩng lên trân trân nhìn."
+    },
+    {
+      "id": "c020_p0133",
+      "en": "A tall, robed figure stood in the door, barred by the crossed swords of the guard. A light tan robe completely enveloped the man except for a gap in the hood and black veil that exposed eyes of total blue—no white in them at all.",
+      "vi": "Một bóng người cao lớn khoác áo choàng đang đứng ở ngưỡng cửa, bị chặn lại bởi đôi thanh kiếm đan chéo của lực lượng gác cổng. Một chiếc áo choàng màu nâu nhạt bao trùm hoàn toàn thân hình người đó, ngoại trừ một khoảng hở ở phần mũ trùm và tấm khăn che mặt màu đen để lộ đôi mắt xanh thẳm hoàn toàn — hoàn toàn không có chút lòng trắng nào."
+    },
+    {
+      "id": "c020_p0134",
+      "en": "“Let him enter,” Idaho whispered.",
+      "vi": "“Hãy để ông ấy vào,” Idaho thì thầm."
+    },
+    {
+      "id": "c020_p0135",
+      "en": "“Pass that man,” the Duke said.",
+      "vi": "“Cho người đó qua,” Công tước lệnh."
+    },
+    {
+      "id": "c020_p0136",
+      "en": "The guards hesitated, then lowered their swords.",
+      "vi": "Lính gác chần chừ giây lát rồi hạ kiếm xuống."
+    },
+    {
+      "id": "c020_p0137",
+      "en": "The man swept into the room, stood across from the Duke.",
+      "vi": "Người đàn ông bước thẳng vào phòng, dừng lại đối diện với Công tước."
+    },
+    {
+      "id": "c020_p0138",
+      "en": "“This is Stilgar, chief of the sietch I visited, leader of those who warned us of the false band,” Idaho said.",
+      "vi": "“Đây là Stilgar, tù trưởng của sietch mà tôi từng ghé thăm, là thủ lĩnh của những người đã cảnh báo chúng ta về nhóm giả mạo,” Idaho giới thiệu."
+    },
+    {
+      "id": "c020_p0139",
+      "en": "“Welcome, sir,” Leto said. “And why shouldn’t we unsheath this blade?”",
+      "vi": "“Chào mừng ông, thưa ngài,” Leto nói. “Và tại sao chúng ta lại không được rút lưỡi dao này ra?”"
+    },
+    {
+      "id": "c020_p0140",
+      "en": "Stilgar glanced at Idaho, said: “You observed the customs of cleanliness and honor among us. I would permit you to see the blade of the man you befriended.” His gaze swept the others in the room. “But I do not know these others. Would you have them defile an honorable weapon?”",
+      "vi": "Stilgar liếc nhìn Idaho, nói: “Anh đã tuân thủ các phong tục về sự thanh sạch và lòng danh dự của chúng tôi. Ta sẵn sàng cho phép các người nhìn thấy lưỡi dao của người mà anh đã đối xử tử tế.” Ánh mắt ông ta quét qua những người khác trong phòng. “Nhưng ta không quen biết những kẻ này. Các người lại muốn để họ làm uế tạp một thứ vũ khí danh dự sao?”"
+    },
+    {
+      "id": "c020_p0141",
+      "en": "“I am the Duke Leto,” the Duke said. “Would you permit me to see this blade?”",
+      "vi": "“Ta là Công tước Leto,” Công tước nói. “Ngài có cho phép ta xem lưỡi dao này không?”"
+    },
+    {
+      "id": "c020_p0142",
+      "en": "“I’ll permit you to earn the right to unsheath it,” Stilgar said, and, as a mutter of protest sounded around the table, he raised a thin, darkly veined hand. “I remind you this is the blade of one who befriended you.”",
+      "vi": "“Ta sẽ cho phép ngươi giành lấy quyền được rút nó ra,” Stilgar nói, và khi một tiếng lầm bầm phản đối vang lên quanh bàn, ông giơ một bàn tay gầy gò, nổi những đường gân sẫm màu lên. “Ta nhắc lại rằng đây là lưỡi dao của một người đã đối xử tử tế với các ngươi.”"
+    },
+    {
+      "id": "c020_p0143",
+      "en": "In the waiting silence, Paul studied the man, sensing the aura of power that radiated from him. He was a leader—a *Fremen* leader.",
+      "vi": "Trong sự im lặng chờ đợi, Paul chăm chú quan sát người đàn ông, cảm nhận luồng uy quyền tỏa ra từ ông ta. Ông ta là một thủ lĩnh—một thủ lĩnh *Fremen*."
+    },
+    {
+      "id": "c020_p0144",
+      "en": "A man near the center of the table across from Paul muttered: “Who’s he to tell us what rights we have on Arrakis?”",
+      "vi": "Một người ngồi gần giữa bàn đối diện Paul lầm bầm: “Hắn là cái thá gì mà dám bảo chúng ta có quyền gì trên Arrakis chứ?”"
+    },
+    {
+      "id": "c020_p0145",
+      "en": "“It is said that the Duke Leto Atreides rules with the consent of the governed,” the Fremen said. “Thus I must tell you the way it is with us: a certain responsibility falls on those who have seen a crysknife.” He passed a dark glance across Idaho. “They are ours. They may never leave Arrakis without our consent.”",
+      "vi": "“Người ta nói rằng Công tước Leto Atreides cai trị với sự đồng thuận của thần dân,” người Fremen nói. “Vì thế ta phải nói cho các ngươi biết luật của chúng tôi: một trách nhiệm lớn lao thuộc về những kẻ từng nhìn thấy dao răng giun.” Ông ta liếc một cái sắc lạnh sang Idaho. “Chúng là của chúng tôi. Chúng không bao giờ được rời khỏi Arrakis nếu không có sự đồng ý của chúng tôi.”"
+    },
+    {
+      "id": "c020_p0146",
+      "en": "Halleck and several of the others started to rise, angry expressions on their faces. Halleck said: “The Duke Leto determines whether—”",
+      "vi": "Halleck và một vài người khác định đứng dậy, trên mặt hiện rõ vẻ giận dữ. Halleck nói: “Công tước Leto là người quyết định xem—”"
+    },
+    {
+      "id": "c020_p0147",
+      "en": "“One moment, please,” Leto said, and the very mildness of his voice held them. *This must not get out of hand*, he thought. He addressed himself to the Fremen: “Sir, I honor and respect the personal dignity of any man who respects my dignity. I am indeed indebted to you. And I *always* pay my debts. If it is your custom that this knife remain sheathed here, then it is so ordered—by *me*. And if there is any other way we may honor the man who died in our service, you have but to name it.”",
+      "vi": "“Xin đợi một lát,” Leto nói, và chính giọng điệu ôn tồn của ông đã giữ chân họ lại. *Việc này không được để vượt ngoài tầm kiểm soát*, ông nghĩ. Ông hướng về phía người Fremen: “Thưa ngài, ta tôn trọng nhân phẩm của bất cứ ai tôn trọng nhân phẩm của ta. Ta thực sự mang ơn ngài. Và ta *luôn luôn* trả nợ của mình. Nếu theo phong tục của các ngươi mà con dao này phải được giữ trong vỏ ở đây, thì cứ theo đó mà làm—do chính *ta* ra lệnh. Và nếu còn cách nào khác để chúng ta tỏ lòng tôn kính với người đã ngã xuống vì chúng ta, ngài cứ việc lên tiếng.”"
+    },
+    {
+      "id": "c020_p0148",
+      "en": "The Fremen stared at the Duke, then slowly pulled aside his veil, revealing a thin nose and full-lipped mouth in a glistening black beard. Deliberately he bent over the end of the table, spat on its polished surface.",
+      "vi": "Người Fremen trân trân nhìn Công tước, rồi chậm rãi kéo chiếc khăn che mặt sang một bên, để lộ chiếc mũi thon và đôi môi dày ẩn sau bộ râu đen lấp lánh. Cố tình cúi người xuống đầu bàn, ông ta khạc nhổ lên bề mặt được đánh bóng."
+    },
+    {
+      "id": "c020_p0149",
+      "en": "As the men around the table started to surge to their feet, Idaho’s voice boomed across the room: “Hold!”",
+      "vi": "Khi những người quanh bàn chồm dậy, giọng Idaho vang dội khắp căn phòng: “Dừng lại!”"
+    },
+    {
+      "id": "c020_p0150",
+      "en": "Into the sudden charged stillness, Idaho said: “We thank you, Stilgar, for the gift of your body’s moisture. We accept it in the spirit with which it is given.” And Idaho spat on the table in front of the Duke.",
+      "vi": "Giữa bầu không khí tĩnh lặng bất chợt đầy căng thẳng, Idaho nói: “Chúng tôi cảm ơn ngài, Stilgar, vì món quà là độ ẩm trong cơ thể ngài. Chúng tôi đón nhận nó với tinh thần như khi nó được trao.” Và Idaho nhổ nước bọt lên chiếc bàn ngay trước mặt Công tước."
+    },
+    {
+      "id": "c020_p0151",
+      "en": "Aside to the Duke, he said: “Remember how precious water is here, Sire. That was a token of respect.”",
+      "vi": "Nói nhỏ với Công tước, anh thưa: “Xin ngài nhớ nước ở đây quý giá đến nhường nào, thưa Bệ hạ. Đó là một cử chỉ biểu thị sự tôn trọng.”"
+    },
+    {
+      "id": "c020_p0152",
+      "en": "Leto sank back into his own chair, caught Paul’s eye, a rueful grin on his son’s face, sensed the slow relaxation of tension around the table as understanding came to his men.",
+      "vi": "Leto ngả người ra sau ghế, bắt gặp ánh mắt của Paul với một nụ cười khổ trên môi cậu con trai, và cảm nhận sự căng thẳng quanh bàn đang dần dịu xuống khi thuộc hạ của ông đã hiểu ra vấn đề."
+    },
+    {
+      "id": "c020_p0153",
+      "en": "The Fremen looked at Idaho, said: “You measured well in my sietch, Duncan Idaho. Is there a bond on your allegiance to your Duke?”",
+      "vi": "Người Fremen nhìn Idaho, nói: “Anh đã thể hiện rất tốt ở sietch của ta, Duncan Idaho. Lòng trung thành của anh đối với Công tước có bị ràng buộc gì không?”"
+    },
+    {
+      "id": "c020_p0154",
+      "en": "“He’s asking me to enlist with him, Sire,” Idaho said.",
+      "vi": "“Hắn đang đề nghị tôi gia nhập hàng ngũ của họ, thưa Ngài,” Idaho nói."
+    },
+    {
+      "id": "c020_p0155",
+      "en": "“Would he accept a dual allegiance?” Leto asked.",
+      "vi": "“Liệu ông ta có chấp nhận một lòng trung thành kép không?” Leto hỏi."
+    },
+    {
+      "id": "c020_p0156",
+      "en": "“You wish me to go with him, Sire?”",
+      "vi": "“Ngài muốn tôi đi cùng ông ấy sao, thưa Ngài?”"
+    },
+    {
+      "id": "c020_p0157",
+      "en": "“I wish you to make your own decision in the matter,” Leto said, and he could not keep the urgency out of his voice.",
+      "vi": "“Ta muốn tự em đưa ra quyết định trong chuyện này,” Leto nói, và ông không tài nào giấu được vẻ khẩn thiết trong giọng nói của mình."
+    },
+    {
+      "id": "c020_p0158",
+      "en": "Idaho studied the Fremen. “Would you have me under these conditions, Stilgar? There’d be times when I’d have to return to serve my Duke.”",
+      "vi": "Idaho đăm đăm nhìn người Fremen. “Stilgar, ông có chấp nhận tôi với những điều kiện đó không? Sẽ có những lúc tôi phải quay về phục vụ Công tước của mình.”"
+    },
+    {
+      "id": "c020_p0159",
+      "en": "“You fight well and you did your best for our friend,” Stilgar said. He looked at Leto. “Let it be thus: the man Idaho keeps the crysknife he holds as a mark of his allegiance to us. He must be cleansed, of course, and the rites observed, but this can be done. He will be Fremen and soldier of the Atreides. There is precedent for this: Liet serves two masters.”",
+      "vi": "“Anh chiến đấu giỏi và anh đã làm hết sức mình vì người bạn của chúng ta,” Stilgar nói. Ông nhìn sang Leto. “Hãy quyết định thế này: tráng sĩ Idaho sẽ giữ thanh dao răng giun mà anh ta đang cầm như một dấu hiệu cho thấy lòng trung thành của anh ta với chúng ta. Tất nhiên anh ta phải được tẩy uế và tuân thủ các nghi lễ, nhưng điều này có thể thực hiện được. Anh ta sẽ vừa là người Fremen vừa là chiến binh của nhà Atreides. Tiền lệ cho việc này đã có sẵn: Liet phục vụ hai vị chủ nhân.”"
+    },
+    {
+      "id": "c020_p0160",
+      "en": "“Duncan?” Leto asked.",
+      "vi": "“Duncan?” Leto gọi."
+    },
+    {
+      "id": "c020_p0161",
+      "en": "“I understand, Sire,” Idaho said.",
+      "vi": "“Thần hiểu rồi, thưa Công tước,” Idaho đáp."
+    },
+    {
+      "id": "c020_p0162",
+      "en": "“It is agreed, then,” Leto said.",
+      "vi": "“Vậy là đã thỏa thuận xong,” Leto nói."
+    },
+    {
+      "id": "c020_p0163",
+      "en": "“Your water is ours, Duncan Idaho,” Stilgar said. “The body of our friend remains with your Duke. His water is Atreides water. It is a bond between us.”",
+      "vi": "“Nước của anh thuộc về chúng ta, Duncan Idaho,” Stilgar nói. “Thi hài của người bạn chúng ta sẽ ở lại với Công tước của anh. Nước của cậu ấy là nước của nhà Atreides. Đó là mối liên kết giữa chúng ta.”"
+    },
+    {
+      "id": "c020_p0164",
+      "en": "Leto sighed, glanced at Hawat, catching the old Mentat’s eye. Hawat nodded, his expression pleased.",
+      "vi": "Leto thở dài, liếc nhìn Hawat và bắt gặp ánh mắt của vị lão Mentat. Hawat gật đầu, nét mặt tỏ vẻ hài lòng."
+    },
+    {
+      "id": "c020_p0165",
+      "en": "“I will await below,” Stilgar said, “while Idaho makes farewell with his friends. Turok was the name of our dead friend. Remember that when it comes time to release his spirit. You are friends of Turok.”",
+      "vi": "“Tôi sẽ đợi ở dưới,” Stilgar nói, “trong lúc Idaho chào tạm biệt những người bạn của mình. Turok là tên của người bạn đã khuất của chúng tôi. Hãy ghi nhớ điều đó khi đến lúc tiễn đưa linh hồn cậu ấy. Các vị đều là bạn của Turok.”"
+    },
+    {
+      "id": "c020_p0166",
+      "en": "Stilgar started to turn away.",
+      "vi": "Stilgar quay người bước đi."
+    },
+    {
+      "id": "c020_p0167",
+      "en": "“Will you not stay a while?” Leto asked.",
+      "vi": "“Ông không ở lại một lát sao?” Leto hỏi."
+    },
+    {
+      "id": "c020_p0168",
+      "en": "The Fremen turned back, whipping his veil into place with a casual gesture, adjusting something beneath it. Paul glimpsed what looked like a thin tube before the veil settled into place.",
+      "vi": "Gã người Fremen quay lại, thong thả kéo tấm khăn che mặt lên bằng một động tác quen thuộc, chỉnh lại thứ gì đó bên dưới. Paul thoáng thấy một vật giống như chiếc ống mỏng trước khi chiếc khăn che mặt phủ kín."
+    },
+    {
+      "id": "c020_p0169",
+      "en": "“Is there reason to stay?” the Fremen asked.",
+      "vi": "“Có lý do gì để ở lại không?” người Fremen hỏi."
+    },
+    {
+      "id": "c020_p0170",
+      "en": "“We would honor you,” the Duke said.",
+      "vi": "“Chúng tôi muốn bày tỏ lòng kính trọng với ông,” Công tước nói."
+    },
+    {
+      "id": "c020_p0171",
+      "en": "“Honor requires that I be elsewhere soon,” the Fremen said. He shot another glance at Idaho, whirled, and strode out past the door guards.",
+      "vi": "“Sự kính trọng đòi hỏi ta phải có mặt ở nơi khác sớm hơn,” người Fremen nói. Gã liếc nhìn Idaho lần nữa, quay ngoắt người rồi sải bước đi qua lính gác cửa."
+    },
+    {
+      "id": "c020_p0172",
+      "en": "“If the other Fremen match him, we’ll serve each other well,” Leto said.",
+      "vi": "“Nếu những người Fremen khác cũng được như hắn, chúng ta sẽ hợp tác rất ăn ý,” Leto nói."
+    },
+    {
+      "id": "c020_p0173",
+      "en": "Idaho spoke in a dry voice: “He’s a fair sample, Sire.”",
+      "vi": "Idaho cất giọng khô khan: “Hắn là một mẫu hình tiêu biểu đấy, thưa Công tước.”"
+    },
+    {
+      "id": "c020_p0174",
+      "en": "“You understand what you’re to do, Duncan?”",
+      "vi": "“Cậu đã hiểu mình phải làm gì chưa, Duncan?”"
+    },
+    {
+      "id": "c020_p0175",
+      "en": "“I’m your ambassador to the Fremen, Sire.”",
+      "vi": "“Thần sẽ là đại sứ của ngài bên phía người Fremen, thưa Công tước.”"
+    },
+    {
+      "id": "c020_p0176",
+      "en": "“Much depends on you, Duncan. We’re going to need at least five battalions of those people before the Sardaukar descend on us.”",
+      "vi": "“Mọi việc phụ thuộc rất nhiều vào cậu, Duncan. Chúng ta sẽ cần ít nhất năm tiểu đoàn những con người đó trước khi quân Sardaukar giáng xuống đầu chúng ta.”"
+    },
+    {
+      "id": "c020_p0177",
+      "en": "“This is going to take some doing, Sire. The Fremen are a pretty independent bunch.” Idaho hesitated, then: “And, Sire, there’s one other thing. One of the mercenaries we knocked over was trying to get this blade from our dead Fremen friend. The mercenary says there’s a Harkonnen reward of a million solaris for anyone who’ll bring in a single crysknife.”",
+      "vi": "“Việc này sẽ tốn không ít công sức đây, thưa Công tước. Người Fremen là một lũ khá bất kham.” Idaho ngập ngừng, rồi nói tiếp: “Và thưa Công tước, còn một chuyện nữa. Một trong số những tên lính đánh thuê mà chúng ta vừa triệt hạ đã cố cướp thanh dao này từ thi hài người bạn Fremen quá cố của chúng ta. Tên lính đánh thuê đó nói rằng có một khoản tiền thưởng một triệu solaris từ nhà Harkonnen cho bất cứ ai mang về được dù chỉ một thanh dao răng giun.”"
+    },
+    {
+      "id": "c020_p0178",
+      "en": "Leto’s chin came up in a movement of obvious surprise. “Why do they want one of those blades so badly?”",
+      "vi": "Cằm Leto ngẩng lên với một cử động đầy ngạc nhiên. “Tại sao chúng lại thèm khát một trong những con dao đó đến vậy?”"
+    },
+    {
+      "id": "c020_p0179",
+      "en": "“The knife is ground from a sandworm’s tooth; it’s the mark of the Fremen, Sire. With it, a blue-eyed man could penetrate any sietch in the land. They’d question me unless I were known. I don’t look Fremen. But….”",
+      "vi": "“Con dao được mài từ chiếc răng của một con giun cát; nó là biểu tượng của người Fremen, thưa Công tước. Với nó, một gã mắt xanh có thể thâm nhập vào bất kỳ sietch nào trên xứ sở này. Họ sẽ thẩm vấn thần trừ phi thần là người quen mặt. Thần trông không giống người Fremen. Nhưng…”"
+    },
+    {
+      "id": "c020_p0180",
+      "en": "“Piter de Vries,” the Duke said.",
+      "vi": "“Piter de Vries,” Công tước nói."
+    },
+    {
+      "id": "c020_p0181",
+      "en": "“A man of devilish cunning, my Lord,” Hawat said.",
+      "vi": "“Một kẻ xảo quyệt như quỷ dữ, thưa Ngài,” Hawat nói."
+    },
+    {
+      "id": "c020_p0182",
+      "en": "Idaho slipped the sheathed knife beneath his tunic.",
+      "vi": "Idaho nhét con dao nằm trong vỏ xuống dưới lớp áo tunic."
+    },
+    {
+      "id": "c020_p0183",
+      "en": "“Guard that knife,” the Duke said.",
+      "vi": "“Hãy giữ gìn con dao đó,” Công tước nói."
+    },
+    {
+      "id": "c020_p0184",
+      "en": "“I understand, m’Lord.” He patted the transceiver on his belt kit. “I’ll report soon as possible. Thufir has my call code. Use battle language.” He saluted, spun about, and hurried after the Fremen.",
+      "vi": "“Thần hiểu, thưa Ngài.” Anh vỗ nhẹ vào chiếc máy thu phát trên bộ đai. “Thần sẽ báo cáo ngay khi có thể. Thufir nắm mã gọi của thần. Hãy dùng ngôn ngữ chiến trận.” Anh chào, quay người và rảo bước đuổi theo người Fremen."
+    },
+    {
+      "id": "c020_p0185",
+      "en": "They heard his footsteps drumming down the corridor.",
+      "vi": "Họ nghe thấy tiếng bước chân anh nện vang dội xuống hành lang."
+    },
+    {
+      "id": "c020_p0186",
+      "en": "A look of understanding passed between Leto and Hawat. They smiled.",
+      "vi": "Một cái nhìn thấu hiểu lướt qua giữa Leto và Hawat. Họ mỉm cười."
+    },
+    {
+      "id": "c020_p0187",
+      "en": "“We’ve much to do, Sire,” Halleck said.",
+      "vi": "“Chúng ta còn rất nhiều việc phải làm, thưa Công tước,” Halleck nói."
+    },
+    {
+      "id": "c020_p0188",
+      "en": "“And I keep you from your work,” Leto said.",
+      "vi": "“Và ta lại đang cản trở công việc của ngươi,” Leto nói."
+    },
+    {
+      "id": "c020_p0189",
+      "en": "“I have the report on the advance bases,” Hawat said. “Shall I give it another time, Sire?”",
+      "vi": "“Thần đang giữ bản báo cáo về các căn cứ tiền tiêu,” Hawat nói. “Thần có nên trình bày vào lúc khác không, thưa Công tước?”"
+    },
+    {
+      "id": "c020_p0190",
+      "en": "“Will it take long?”",
+      "vi": "“Nó có mất nhiều thời gian không?”"
+    },
+    {
+      "id": "c020_p0191",
+      "en": "“Not for a briefing. It’s said among the Fremen that there were more than two hundred of these advance bases built here on Arrakis during the Desert Botanical Testing Station period. All supposedly have been abandoned, but there are reports they were sealed off before being abandoned.”",
+      "vi": "“Không tốn nhiều thời gian tóm tắt đâu. Người ta đồn đại trong số người Fremen rằng có hơn hai trăm căn cứ tiền tiêu như vậy được xây dựng ở đây trên Arrakis trong thời kỳ của Trạm Thử nghiệm Thực vật Sa mạc. Tất cả đều phỏng đoán là đã bị bỏ hoang, nhưng có những báo cáo cho rằng chúng đã được niêm phong trước khi bị bỏ hoang.”"
+    },
+    {
+      "id": "c020_p0192",
+      "en": "“Equipment in them?” the Duke asked.",
+      "vi": "“Có thiết bị bên trong chứ?” Công tước hỏi."
+    },
+    {
+      "id": "c020_p0193",
+      "en": "“According to the reports I have from Duncan.”",
+      "vi": "“Theo các báo cáo thần nhận được từ Duncan thì có.”"
+    },
+    {
+      "id": "c020_p0194",
+      "en": "“Where are they located?” Halleck asked.",
+      "vi": "“Chúng nằm ở đâu?” Halleck hỏi."
+    },
+    {
+      "id": "c020_p0195",
+      "en": "“The answer to that question,” Hawat said, “is invariably: ‘Liet knows.’”",
+      "vi": "“Câu trả lời cho câu hỏi đó,” Hawat nói, “luôn luôn là: ‘Liet biết.’”"
+    },
+    {
+      "id": "c020_p0196",
+      "en": "“God knows,” Leto muttered.",
+      "vi": "“Chúa mới biết,” Leto lầm bầm."
+    },
+    {
+      "id": "c020_p0197",
+      "en": "“Perhaps not, Sire,” Hawat said. “You heard this Stilgar use the name. Could he have been referring to a real person?”",
+      "vi": "“Có lẽ là không, thưa Công tước,” Hawat nói. “Ngài đã nghe Stilgar dùng cái tên đó. Liệu hắn có đang ám chỉ một con người bằng xương bằng thịt không?”"
+    },
+    {
+      "id": "c020_p0198",
+      "en": "“Serving two masters,” Halleck said. “It sounds like a religious quotation.”",
+      "vi": "“Phụng sự hai ông chủ,” Halleck nói. “Nghe giống như một câu trích dẫn tôn giáo.”"
+    },
+    {
+      "id": "c020_p0199",
+      "en": "“And you should know,” the Duke said. Halleck smiled.",
+      "vi": "“Và ngươi thì phải rành điều đó rồi,” Công tước nói. Halleck mỉm cười."
+    },
+    {
+      "id": "c020_p0200",
+      "en": "“This Judge of the Change,” Leto said, “the Imperial ecologist—Kynes…. Wouldn’t he know where those bases are?”",
+      "vi": "“Vị Quan tòa của Sự Thay Đổi này,” Leto nói, “nhà sinh thái học Đế Quốc—Kynes…. Chẳng lẽ hắn không biết những căn cứ đó nằm ở đâu sao?”"
+    },
+    {
+      "id": "c020_p0201",
+      "en": "“Sire,” Hawat cautioned, “this Kynes is an Imperial servant.”",
+      "vi": "“Thưa Công tước,” Hawat cảnh giác, “kẻ tên Kynes này là một bề tôi của Hoàng đế.”"
+    },
+    {
+      "id": "c020_p0202",
+      "en": "“And he’s a long way from the Emperor,” Leto said. “I want those bases. They’d be loaded with materials we could salvage and use for repair of our working equipment.”",
+      "vi": "“Và hắn đang ở rất xa Hoàng đế,” Leto nói. “Ta muốn những căn cứ đó. Chúng hẳn chứa đầy vật liệu mà chúng ta có thể tận dụng và dùng để sửa chữa các thiết bị vận hành của mình.”"
+    },
+    {
+      "id": "c020_p0203",
+      "en": "“Sire!” Hawat said. “Those bases are still legally His Majesty’s fief.”",
+      "vi": "“Thưa Công tước!” Hawat nói. “Những căn cứ đó theo luật pháp vẫn là lãnh địa của Hoàng thượng.”"
+    },
+    {
+      "id": "c020_p0204",
+      "en": "“The weather here’s savage enough to destroy anything,” the Duke said. “We can always blame the weather. Get this Kynes and at least find out if the bases exist.”",
+      "vi": "“Thời tiết ở đây đủ khắc nghiệt để phá hủy mọi thứ,” Công tước nói. “Chúng ta luôn có thể đổ lỗi cho thời tiết. Hãy tìm tên Kynes này và ít nhất hãy xác định xem những căn cứ đó có tồn tại hay không.”"
+    },
+    {
+      "id": "c020_p0205",
+      "en": "“’Twere dangerous to commandeer them,” Hawat said. “Duncan was clear on one thing: those bases or the idea of them hold some deep significance for the Fremen. We might alienate the Fremen if we took those bases.”",
+      "vi": "“Sẽ rất nguy hiểm nếu chiếm đoạt chúng,” Hawat nói. “Duncan đã nói rõ một điều: những căn cứ đó hoặc ý niệm về chúng mang một ý nghĩa sâu sắc đối với người Fremen. Chúng ta có thể làm mất lòng người Fremen nếu chiếm lấy những căn cứ ấy.”"
+    },
+    {
+      "id": "c020_p0206",
+      "en": "Paul looked at the faces of the men around them, saw the intensity of the way they followed every word. They appeared deeply disturbed by his father’s attitude.",
+      "vi": "Paul quan sát nét mặt của những người xung quanh, nhận ra sự căng thẳng trong cách họ theo dõi từng lời nói. Họ có vẻ vô cùng bất an trước thái độ của cha cậu."
+    },
+    {
+      "id": "c020_p0207",
+      "en": "“Listen to him, Father,” Paul said in a low voice. “He speaks truth.”",
+      "vi": "“Xin hãy nghe lời ngài ấy, thưa cha,” Paul cất giọng trầm thấp. “Ngài ấy nói phải.”"
+    },
+    {
+      "id": "c020_p0208",
+      "en": "“Sire,” Hawat said, “those bases could give us material to repair every piece of equipment left us, yet be beyond reach for strategic reasons. It’d be rash to move without greater knowledge. This Kynes has arbiter authority from the Imperium. We mustn’t forget that. And the Fremen defer to him.”",
+      "vi": "“Thưa Công tước,” Hawat nói, “những căn cứ đó có thể cung cấp vật liệu để sửa chữa mọi thiết bị còn sót lại của chúng ta, nhưng mặt khác lại là thứ không thể chạm tới vì lý do chiến lược. Thật liều lĩnh nếu hành động khi chưa nắm rõ thông tin. Kynes này có thẩm quyền phân xử từ Đế Quốc. Chúng ta không được quên điều đó. Và người Fremen nể trọng hắn.”"
+    },
+    {
+      "id": "c020_p0209",
+      "en": "“Do it gently, then,” the Duke said. “I wish to know only if those bases exist.”",
+      "vi": "“Vậy thì hãy làm một cách khéo léo,” Công tước nói. “Ta chỉ muốn biết liệu những căn cứ đó có tồn tại hay không.”"
+    },
+    {
+      "id": "c020_p0210",
+      "en": "“As you will, Sire.” Hawat sat back, lowered his eyes.",
+      "vi": "“Tùy ngài định đoạt, thưa Công tước.” Hawat ngả người ra sau, hạ mắt xuống."
+    },
+    {
+      "id": "c020_p0211",
+      "en": "“All right, then,” the Duke said. “We know what we have ahead of us—work. We’ve been trained for it. We’ve some experience in it. We know what the rewards are and the alternatives are clear enough. You all have your assignments.” He looked at Halleck. “Gurney, take care of that smuggler situation first.”",
+      "vi": "“Được rồi,” Công tước nói. “Chúng ta đều biết những gì đang chờ đợi phía trước—công việc. Chúng ta đã được huấn luyện cho việc đó. Chúng ta có chút kinh nghiệm trong đó. Chúng ta biết phần thưởng là gì và các lựa chọn thay thế cũng đã rõ ràng. Tất cả các ngươi đều đã có phần việc của mình.” Ông nhìn sang Halleck. “Gurney, hãy giải quyết tình hình đám buôn lậu trước tiên.”"
+    },
+    {
+      "id": "c020_p0212",
+      "en": "“‘I shall go unto the rebellious that dwell in the dry land,’” Halleck intoned.",
+      "vi": "“‘Ta sẽ đi đến với những kẻ nổi loạn đang sinh sống trên vùng đất khô cằn,’” Halleck ngâm nga."
+    },
+    {
+      "id": "c020_p0213",
+      "en": "“Someday I’ll catch that man without a quotation and he’ll look undressed,” the Duke said.",
+      "vi": "“Có ngày ta sẽ bắt gặp gã đó mà không có lấy một câu trích dẫn nào, và lúc ấy trông gã sẽ giống như đang khỏa thân,” Công tước nói."
+    },
+    {
+      "id": "c020_p0214",
+      "en": "Chuckles echoed around the table, but Paul heard the effort in them.",
+      "vi": "Tiếng cười khúc khích vang lên quanh bàn hội đồng, nhưng Paul nghe rõ sự gượng gạo trong đó."
+    },
+    {
+      "id": "c020_p0215",
+      "en": "The Duke turned to Hawat. “Set up another command post for intelligence and communications on this floor, Thufir. When you have them ready, I’ll want to see you.”",
+      "vi": "Công tước quay sang Hawat. “Hãy lập một trạm chỉ huy khác dành cho tình báo và thông tin liên lạc ở tầng này, Thufir. Khi nào chuẩn bị xong, ta muốn gặp ông.”"
+    },
+    {
+      "id": "c020_p0216",
+      "en": "Hawat arose, glancing around the room as though seeking support. He turned away, led the procession out of the room. The others moved hurriedly, scraping their chairs on the floor, balling up in little knots of confusion.",
+      "vi": "Hawat đứng dậy, đưa mắt nhìn quanh phòng như thể đang tìm kiếm sự đồng tình. Ông quay người bước đi, dẫn đầu đoàn người rời khỏi phòng. Những người khác vội vã di chuyển, kéo lê ghế trên sàn, tụm lại thành những nhóm nhỏ đầy bối rối."
+    },
+    {
+      "id": "c020_p0217",
+      "en": "*It ended up in confusion*, Paul thought, staring at the backs of the last men to leave. Always before, Staff had ended on an incisive air. This meeting had just seemed to trickle out, worn down by its own inadequacies, and with an argument to top it off.",
+      "vi": "*Mọi chuyện kết thúc trong sự mơ hồ*, Paul thầm nghĩ khi nhìn theo bóng những người cuối cùng rời đi. Trước đây, các cuộc họp của Bộ tham mưu luôn kết thúc trong bầu không khí dứt khoát. Cuộc họp này dường như lại chìm dần vào quên lãng, bị mài mòn bởi chính những thiếu sót của nó, và khép lại bằng một cuộc tranh cãi."
+    },
+    {
+      "id": "c020_p0218",
+      "en": "For the first time, Paul allowed himself to think about the real possibility of defeat—not thinking about it out of fear or because of warnings such as that of the old Reverend Mother, but facing up to it because of his own assessment of the situation.",
+      "vi": "Lần đầu tiên, Paul cho phép bản thân suy nghĩ về khả năng thất bại rành rành trước mắt—không phải suy nghĩ vì sợ hãi hay vì những lời cảnh báo như của vị Thánh Mẫu già, mà là đối mặt với nó dựa trên chính sự đánh giá của cậu về tình hình thực tế."
+    },
+    {
+      "id": "c020_p0219",
+      "en": "*My father is desperate*, he thought. *Things aren’t going well for us at all.*",
+      "vi": "*Cha ta đang ở đường cùng*, cậu nghĩ. *Mọi chuyện chẳng hề suôn sẻ chút nào với chúng ta.*"
+    },
+    {
+      "id": "c020_p0220",
+      "en": "And Hawat—Paul recalled how the old Mentat had acted during the conference—subtle hesitations, signs of unrest.",
+      "vi": "Và Hawat—Paul nhớ lại cách vị Mentat già đã hành xử trong suốt cuộc họp—những sự ngập ngừng đầy ẩn ý, những dấu hiệu bất an."
+    },
+    {
+      "id": "c020_p0221",
+      "en": "Hawat was deeply troubled by something.",
+      "vi": "Hawat đang bị điều gì đó làm cho vô cùng trăn trở."
+    },
+    {
+      "id": "c020_p0222",
+      "en": "“Best you remain here the rest of the night, Son,” the Duke said. “It’ll be dawn soon, anyway. I’ll inform your mother.” He got to his feet, slowly, stiffly. “Why don’t you pull a few of these chairs together and stretch out on them for some rest.”",
+      "vi": "“Tốt nhất con nên ở lại đây trong suốt phần đêm còn lại, con trai,” Công tước nói. “Dù sao thì trời cũng sắp sáng rồi. Cha sẽ báo cho mẹ con biết.” Ông đứng dậy, chậm rãi và cứng nhắc. “Sao con không kéo mấy chiếc ghế này lại với nhau rồi ngả lưng nghỉ ngơi chút ít.”"
+    },
+    {
+      "id": "c020_p0223",
+      "en": "“I’m not very tired, sir.”",
+      "vi": "“Con không mệt lắm đâu, thưa cha.”"
+    },
+    {
+      "id": "c020_p0224",
+      "en": "“As you will.”",
+      "vi": "“Tùy con.”"
+    },
+    {
+      "id": "c020_p0225",
+      "en": "The Duke folded his hands behind him, began pacing up and down the length of the table.",
+      "vi": "Công tước chắp hai tay sau lưng, bắt đầu đi qua đi lại dọc theo chiếc bàn dài."
+    },
+    {
+      "id": "c020_p0226",
+      "en": "*Like a caged animal*, Paul thought.",
+      "vi": "*Giống như một con thú trong lồng*, Paul nghĩ."
+    },
+    {
+      "id": "c020_p0227",
+      "en": "“Are you going to discuss the traitor possibility with Hawat?” Paul asked.",
+      "vi": "“Cha có định bàn về khả năng xuất hiện kẻ phản bội với Hawat không?” Paul hỏi."
+    },
+    {
+      "id": "c020_p0228",
+      "en": "The Duke stopped across from his son, spoke to the dark windows. “We’ve discussed the possibility many times.”",
+      "vi": "Công tước dừng bước ở phía đối diện con trai, hướng mắt ra những ô cửa sổ tối đen. “Chúng ta đã bàn về khả năng đó rất nhiều lần rồi.”"
+    },
+    {
+      "id": "c020_p0229",
+      "en": "“The old woman seemed so sure of herself,” Paul said. “And the message Mother—”",
+      "vi": "“Bà lão đó có vẻ rất chắc chắn,” Paul nói. “Và lời nhắn của mẹ—”"
+    },
+    {
+      "id": "c020_p0230",
+      "en": "“Precautions have been taken,” the Duke said. He looked around the room, and Paul marked the hunted wildness in his father’s eyes. “Remain here. There are some things about the command posts I want to discuss with Thufir.” He turned, strode out of the room, nodding shortly to the door guards.",
+      "vi": "“Mọi biện pháp phòng ngừa đã được thực hiện,” Công tước nói. Ông đưa mắt nhìn quanh căn phòng, và Paul nhận ra vẻ hoang dã như thú rừng bị săn đuổi trong ánh mắt của cha mình. “Hãy ở lại đây. Có một vài điều về các trạm chỉ huy cha muốn thảo luận với Thufir.” Ông quay người, sải bước ra khỏi phòng, gật đầu ngắn gọn với những lính canh cửa."
+    },
+    {
+      "id": "c020_p0231",
+      "en": "Paul stared at the place where his father had stood. The space had been empty even before the Duke left the room. And he recalled the old woman’s warning: “…for the father, nothing.”",
+      "vi": "Paul đăm đăm nhìn vào khoảng không nơi cha mình vừa đứng. Không gian ấy vốn đã trống rỗng ngay cả trước khi Công tước rời khỏi phòng. Và cậu sực nhớ đến lời cảnh báo của bà lão: *“...cho người cha, chẳng còn gì.”*"
+    }
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "chapter_id": "chapter_027",
+  "source_file": "xhtml/26_Chapter_20.xhtml",
+  "title_en": "Chapter 20",
+  "title_vi": "Chương 20",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c027_p0001",
+      "en": "To know a thing well, know its limits. Only when pushed beyond its tolerances will true nature be seen.",
+      "vi": "Muốn thấu hiểu một sự vật, hãy biết giới hạn của nó. Chỉ khi bị đẩy đến tận cùng khả năng chịu đựng, bản chất thực sự mới lộ diện."
+    },
+    {
+      "id": "c027_p0002",
+      "en": "—THE AMTAL RULE",
+      "vi": "—QUY TẮC AMTAL"
+    },
+    {
+      "id": "c027_p0003",
+      "en": "Do not depend only on theory if your life is at stake.",
+      "vi": "Đừng chỉ dựa vào lý thuyết nếu tính mạng ngươi đang bị đe dọa."
+    },
+    {
+      "id": "c027_p0004",
+      "en": "—BENE GESSERIT COMMENTARY",
+      "vi": "—BÌNH LUẬN CỦA BENE GESSERIT"
+    },
+    {
+      "id": "c027_p0005",
+      "en": "Duncan Idaho stood almost in the center of the no-ship’s practice floor and three paces from the ghola-child. Sophisticated training instruments were near at hand, some exhausting, some dangerous.",
+      "vi": "Duncan Idaho đứng gần như ngay chính giữa sàn tập của con tàu no-ship, cách đứa trẻ ghola ba bước chân. Những thiết bị huấn luyện tinh vi nằm ngay gần đó, một số gây kiệt sức, một số khác đầy nguy hiểm."
+    },
+    {
+      "id": "c027_p0006",
+      "en": "The child looked admiring and trusting this morning.",
+      "vi": "Sáng nay, đứa trẻ nhìn ông với vẻ ngưỡng mộ và tin tưởng."
+    },
+    {
+      "id": "c027_p0007",
+      "en": "*Do I understand him better because I, too, am a ghola? A questionable assumption. This one has been brought up in a way much different from the one they designed for me. Designed! The precise term.*",
+      "vi": "*Liệu ta có hiểu nó hơn vì bản thân ta cũng là một ghola? Một giả định đáng ngờ. Đứa trẻ này đã được nuôi dạy theo một cách khác xa so với cách họ thiết kế cho ta. Thiết kế! Một thuật ngữ thật chính xác.*"
+    },
+    {
+      "id": "c027_p0008",
+      "en": "The Sisterhood had copied as much of Teg’s original childhood as possible. Even to an adoring younger companion standing in for the long-lost brother. And Odrade giving him the deep teaching! As Teg’s birth-mother did.",
+      "vi": "Hội Chị Em đã sao chép lại nhiều nhất có thể thời thơ ấu nguyên bản của Teg. Thậm chí còn có cả một người bạn đồng hành nhỏ tuổi đầy ngưỡng mộ thay thế cho người anh trai đã mất từ lâu. Và Odrade đang truyền dạy cho nó những kiến thức chuyên sâu! Giống như mẹ ruột của Teg đã từng làm."
+    },
+    {
+      "id": "c027_p0009",
+      "en": "Idaho remembered the aged Bashar whose cells had produced this child. A thoughtful man whose comments were to be heeded. With only a slight effort, Idaho recalled the man’s manner and words.",
+      "vi": "Idaho nhớ về vị Bashar già nua, người mà các tế bào của ông ta đã tạo ra đứa trẻ này. Một người đàn ông thâm trầm với những lời nhận xét đáng để suy ngẫm. Chỉ cần một chút cố gắng, Idaho đã hồi tưởng lại phong thái và lời nói của người đó."
+    },
+    {
+      "id": "c027_p0010",
+      "en": "“The true warrior often understands his enemy better than he understands his friends. A dangerous pitfall if you let understanding lead to sympathy as it will naturally do when left unguided.”",
+      "vi": "“Một chiến binh thực thụ thường hiểu kẻ thù của mình hơn là hiểu bạn bè. Đó là một cái bẫy nguy hiểm nếu ngươi để sự thấu hiểu dẫn đến lòng trắc ẩn, điều vốn dĩ sẽ xảy ra một cách tự nhiên nếu không được kiểm soát.”"
+    },
+    {
+      "id": "c027_p0011",
+      "en": "Difficult to think of the mind behind those words as latent somewhere in this child. The Bashar had been so insightful, teaching about sympathies on that long-ago day in the Gammu Keep.",
+      "vi": "Thật khó để nghĩ rằng tâm trí đằng sau những lời nói đó đang tiềm ẩn đâu đó trong đứa trẻ này. Vị Bashar đó đã thật sâu sắc khi dạy về lòng trắc ẩn vào cái ngày xa xưa ấy tại pháo đài Gammu."
+    },
+    {
+      "id": "c027_p0012",
+      "en": "*“Sympathy for the enemy—a weakness of police and armies alike. Most perilous are the unconscious sympathies directing you to preserve your enemy intact because the enemy is your justification for existence.”*",
+      "vi": "*“Lòng trắc ẩn dành cho kẻ thù—một điểm yếu của cả cảnh sát lẫn quân đội. Nguy hiểm nhất chính là những sự đồng cảm vô thức khiến ngươi muốn giữ kẻ thù còn nguyên vẹn, bởi vì kẻ thù chính là lý do tồn tại của ngươi.”*"
+    },
+    {
+      "id": "c027_p0013",
+      "en": "“Sir?”",
+      "vi": "“Thưa ngài?”"
+    },
+    {
+      "id": "c027_p0014",
+      "en": "How could that piping voice become the commanding tones of the old Bashar?",
+      "vi": "Làm sao cái giọng nói trong trẻo ấy có thể trở thành tông giọng uy nghiêm của vị Bashar già năm xưa?"
+    },
+    {
+      "id": "c027_p0015",
+      "en": "“What is it?”",
+      "vi": "“Chuyện gì vậy?”"
+    },
+    {
+      "id": "c027_p0016",
+      "en": "“Why are you just standing there looking at me?”",
+      "vi": "“Tại sao ngài cứ đứng đó nhìn cháu?”"
+    },
+    {
+      "id": "c027_p0017",
+      "en": "“They called the Bashar ‘Old Reliability.’ Did you know that?”",
+      "vi": "“Họ gọi vị Bashar đó là 'Lão Đáng Tin Cậy'. Cháu có biết điều đó không?”"
+    },
+    {
+      "id": "c027_p0018",
+      "en": "“Yes, sir. I’ve studied the story of his life.”",
+      "vi": "“Vâng, thưa ngài. Cháu đã nghiên cứu về cuộc đời của ông ấy.”"
+    },
+    {
+      "id": "c027_p0019",
+      "en": "Was it “Young Reliability” now? Why did Odrade want his original memories restored so quickly?",
+      "vi": "Giờ đây liệu có phải là “Tiểu Đáng Tin Cậy” không? Tại sao Odrade lại muốn những ký ức nguyên bản của nó được khôi phục nhanh chóng đến vậy?"
+    },
+    {
+      "id": "c027_p0020",
+      "en": "“Because of the Bashar, the entire Sisterhood has been digging into Other Memory, revising their views of history. Did they tell you that?”",
+      "vi": "“Chính vì vị Bashar đó, toàn bộ Hội Chị Em đã phải đào sâu vào Ký Ức Khác, sửa đổi lại quan điểm của họ về lịch sử. Họ đã nói với cháu điều đó chưa?”"
+    },
+    {
+      "id": "c027_p0021",
+      "en": "“No, sir. Is it important for me to know? Mother Superior said you would train my muscles.”",
+      "vi": "“Chưa, thưa ngài. Cháu có cần phải biết điều đó không? Mẹ Bề trên nói ngài sẽ huấn luyện cơ bắp cho cháu.”"
+    },
+    {
+      "id": "c027_p0022",
+      "en": "“You liked to drink Danian Marinete, a very fine brandy, I recall.”",
+      "vi": "“Ta nhớ là ngươi từng rất thích uống Danian Marinete, một loại rượu brandy hảo hạng.”"
+    },
+    {
+      "id": "c027_p0023",
+      "en": "“I’m too young to drink, sir.”",
+      "vi": "“Cháu còn quá nhỏ để uống rượu, thưa ngài.”"
+    },
+    {
+      "id": "c027_p0024",
+      "en": "“You were a Mentat. Do you know what that means?”",
+      "vi": "“Ngươi từng là một Mentat. Ngươi có biết điều đó nghĩa là gì không?”"
+    },
+    {
+      "id": "c027_p0025",
+      "en": "“I’ll know when you restore my memories, won’t I?”",
+      "vi": "“Cháu sẽ biết khi ngài khôi phục ký ức cho cháu, đúng không ạ?”"
+    },
+    {
+      "id": "c027_p0026",
+      "en": "No respectful *sir.* Calling the teacher to task for unwanted delays.",
+      "vi": "Không còn từ *thưa ngài* đầy kính trọng nữa. Nó đang thúc giục người thầy vì những trì hoãn không mong muốn."
+    },
+    {
+      "id": "c027_p0027",
+      "en": "Idaho smiled and got a grin in response. An engaging child. Easy to show him natural affection.",
+      "vi": "Idaho mỉm cười và nhận lại một cái cười toe toét. Một đứa trẻ thật lôi cuốn. Thật dễ dàng để dành cho nó sự yêu mến tự nhiên."
+    },
+    {
+      "id": "c027_p0028",
+      "en": "“Watch out for him,” Odrade had said. “He’s a charmer.”",
+      "vi": "“Hãy cẩn thận với nó,” Odrade đã nói. “Nó là một kẻ quyến rũ đấy.”"
+    },
+    {
+      "id": "c027_p0029",
+      "en": "Idaho recalled Odrade’s briefing before bringing the child.",
+      "vi": "Idaho nhớ lại buổi họp ngắn của Odrade trước khi đưa đứa trẻ đến."
+    },
+    {
+      "id": "c027_p0030",
+      "en": "“Since every individual is accountable ultimately to the self,” she said, “the formation of that self demands our utmost care and attention.”",
+      "vi": "“Vì mỗi cá nhân cuối cùng đều phải chịu trách nhiệm với chính bản thân mình,” bà nói, “nên việc hình thành cái tôi đó đòi hỏi sự chăm sóc và chú tâm cao nhất của chúng ta.”"
+    },
+    {
+      "id": "c027_p0031",
+      "en": "“Is that necessary with a ghola?”",
+      "vi": "“Điều đó có cần thiết với một ghola không?”"
+    },
+    {
+      "id": "c027_p0032",
+      "en": "They had been in Idaho’s sitting room that night, Murbella a fascinated listener.",
+      "vi": "Họ đã ở trong phòng khách của Idaho đêm đó, Murbella là một người lắng nghe đầy say mê."
+    },
+    {
+      "id": "c027_p0033",
+      "en": "“He will remember everything you teach him.”",
+      "vi": "“Nó sẽ nhớ tất cả những gì ngươi dạy nó.”"
+    },
+    {
+      "id": "c027_p0034",
+      "en": "“So we do a little editing of the original.”",
+      "vi": "“Vậy là chúng ta sẽ chỉnh sửa đôi chút bản gốc.”"
+    },
+    {
+      "id": "c027_p0035",
+      "en": "“Careful, Duncan! Give a bad time to an impressionable child, teach that child not to trust anyone, and you create a suicide—slow or fast suicide, doesn’t make any difference.”",
+      "vi": "“Cẩn thận đấy, Duncan! Nếu gây ra những tổn thương cho một đứa trẻ dễ bị tác động, dạy cho đứa trẻ đó không tin tưởng bất cứ ai, thì ngươi đang tạo ra một kẻ tự sát—tự sát chậm hay nhanh, cũng chẳng có gì khác biệt cả.”"
+    },
+    {
+      "id": "c027_p0036",
+      "en": "“Are you forgetting that I knew the Bashar?”",
+      "vi": "“Cô quên rằng tôi đã từng biết vị Bashar đó sao?”"
+    },
+    {
+      "id": "c027_p0037",
+      "en": "“Don’t you remember, Duncan, how it was before your memories were restored?”",
+      "vi": "“Duncan, anh không nhớ cảm giác trước khi ký ức của anh được khôi phục như thế nào sao?”"
+    },
+    {
+      "id": "c027_p0038",
+      "en": "“I knew the Bashar could do it and I thought of him as my salvation.”",
+      "vi": "“Tôi biết vị Bashar có thể làm được điều đó và tôi đã coi ông ấy như đấng cứu rỗi của mình.”"
+    },
+    {
+      "id": "c027_p0039",
+      "en": "“And that’s how he sees you. It’s a special kind of trust.”",
+      "vi": "“Và đó chính là cách nó nhìn anh. Đó là một kiểu tin tưởng đặc biệt.”"
+    },
+    {
+      "id": "c027_p0040",
+      "en": "“I’ll treat him honestly.”",
+      "vi": "“Tôi sẽ đối xử với nó một cách chân thành.”"
+    },
+    {
+      "id": "c027_p0041",
+      "en": "“You may think you act from honesty but I advise you to look deeply into yourself every time you come face to face with his trust.”",
+      "vi": "“Ngươi có thể nghĩ rằng mình hành động từ sự chân thành, nhưng ta khuyên ngươi hãy nhìn sâu vào bản thân mỗi khi đối diện với sự tin tưởng của nó.”"
+    },
+    {
+      "id": "c027_p0042",
+      "en": "“And if I make a mistake?”",
+      "vi": "“Và nếu tôi phạm sai lầm thì sao?”"
+    },
+    {
+      "id": "c027_p0043",
+      "en": "“We will correct it if possible.” She glanced up at the comeyes and back to him.",
+      "vi": "“Chúng ta sẽ sửa chữa nếu có thể.” Bà liếc nhìn lên những con mắt camera rồi quay lại nhìn anh."
+    },
+    {
+      "id": "c027_p0044",
+      "en": "“I know you’ll be watching us!”",
+      "vi": "“Tôi biết bà sẽ theo dõi chúng tôi!”"
+    },
+    {
+      "id": "c027_p0045",
+      "en": "“Don’t let it inhibit you. I’m not trying to make you self-conscious. Just cautious. And remember that my Sisterhood has efficient methods of healing.”",
+      "vi": "“Đừng để điều đó làm ngươi gò bó. Ta không cố làm ngươi mất tự nhiên. Chỉ là cần thận trọng thôi. Và hãy nhớ rằng Hội chị em của ta có những phương pháp chữa lành rất hiệu quả.”"
+    },
+    {
+      "id": "c027_p0046",
+      "en": "“I’ll be cautious.”",
+      "vi": "“Tôi sẽ thận trọng.”"
+    },
+    {
+      "id": "c027_p0047",
+      "en": "“You might remember it was the Bashar who said: ‘The ferocity we display to our foes is always tempered by the lesson we hope to teach.’”",
+      "vi": "“Ngươi có thể nhớ rằng chính vị Bashar đã nói: ‘Sự hung tàn mà ta thể hiện với kẻ thù luôn được tiết chế bởi bài học mà ta hy vọng sẽ truyền dạy.’”"
+    },
+    {
+      "id": "c027_p0048",
+      "en": "“I can’t think of him as a foe. The Bashar was one of the finest men I’ve ever known.”",
+      "vi": "“Tôi không thể coi ông ấy là kẻ thù. Vị Bashar là một trong những người đàn ông tuyệt vời nhất mà tôi từng biết.”"
+    },
+    {
+      "id": "c027_p0049",
+      "en": "“Excellent. I place him in your hands.”",
+      "vi": "“Tuyệt vời. Ta giao ông ấy vào tay ngươi.”"
+    },
+    {
+      "id": "c027_p0050",
+      "en": "And here the child was on the practice floor getting more than a little impatient with his teacher’s hesitations.",
+      "vi": "Và giờ đây, đứa trẻ đang đứng trên sàn tập, tỏ ra không mấy kiên nhẫn trước sự do dự của người thầy."
+    },
+    {
+      "id": "c027_p0051",
+      "en": "“Sir, is this part of a lesson, just standing here? I know sometimes—”",
+      "vi": "“Thưa ngài, chỉ đứng đây thôi cũng là một phần của bài học sao? Tôi biết đôi khi—”"
+    },
+    {
+      "id": "c027_p0052",
+      "en": "“Be still.”",
+      "vi": "“Đứng yên.”"
+    },
+    {
+      "id": "c027_p0053",
+      "en": "Teg came to military attention. No one had taught him that. This was from his original memories. Idaho was suddenly fascinated by this glimpse of the Bashar.",
+      "vi": "Teg đứng nghiêm theo tư thế quân đội. Không ai dạy cậu điều đó cả. Đây là phản xạ từ những ký ức nguyên thủy của cậu. Idaho bất chợt cảm thấy bị cuốn hút bởi cái nhìn thoáng qua này về vị Bashar."
+    },
+    {
+      "id": "c027_p0054",
+      "en": "*They knew he would catch me this way!*",
+      "vi": "*Họ biết nó sẽ bắt được mình theo cách này!*"
+    },
+    {
+      "id": "c027_p0055",
+      "en": "Never underestimate Bene Gesserit persuasiveness. You could find yourself doing things for them without knowing pressures had been applied. Subtle and damnable! There were compensations, of course. You lived in interesting times, as the ancient curse/benison had it. All in all, Idaho decided, he preferred interesting times, even these times.",
+      "vi": "Đừng bao giờ đánh giá thấp khả năng thuyết phục của Bene Gesserit. Ngươi có thể thấy mình đang làm những việc cho họ mà chẳng hề hay biết những áp lực đã được áp đặt lên mình. Thật tinh vi và đáng nguyền rủa! Tất nhiên, vẫn có những sự bù đắp. Ngươi được sống trong những thời đại thú vị, như lời nguyền/lời chúc cổ xưa đã nói. Suy cho cùng, Idaho quyết định, anh thích những thời đại thú vị, ngay cả trong thời đại này."
+    },
+    {
+      "id": "c027_p0056",
+      "en": "He took a deep breath. “Restoring your original memories will cause pain—physical and mental. In some ways, the mental pains are worse. I am to prepare you for that.”",
+      "vi": "Anh hít một hơi thật sâu. “Việc khôi phục những ký ức nguyên thủy của ngươi sẽ gây ra đau đớn—cả về thể xác lẫn tinh thần. Ở một vài khía cạnh, nỗi đau tinh thần còn tồi tệ hơn. Ta phải chuẩn bị cho ngươi đối mặt với điều đó.”"
+    },
+    {
+      "id": "c027_p0057",
+      "en": "Still at attention. No comment.",
+      "vi": "Vẫn đứng nghiêm. Không một lời bình luận."
+    },
+    {
+      "id": "c027_p0058",
+      "en": "“We will begin without weapons, using an imaginary blade in your right hand. This is a variation on the ‘five attitudes.’ Each response arises before the need. Drop your arms to your sides and relax.”",
+      "vi": "“Chúng ta sẽ bắt đầu mà không cần vũ khí, sử dụng một lưỡi kiếm tưởng tượng trong tay phải của ngươi. Đây là một biến thể của ‘năm tư thế’. Mỗi phản ứng đều nảy sinh trước khi cần thiết. Hãy thả lỏng tay xuống hai bên và thư giãn.”"
+    },
+    {
+      "id": "c027_p0059",
+      "en": "Moving behind Teg, Idaho grasped the child’s right arm below the elbow and demonstrated the first movements.",
+      "vi": "Di chuyển ra phía sau Teg, Idaho nắm lấy cánh tay phải của đứa trẻ dưới khuỷu tay và thị phạm những động tác đầu tiên."
+    },
+    {
+      "id": "c027_p0060",
+      "en": "“Each attacker is a feather floating on an infinite path. As the feather approaches, it is diverted and removed. Your response is like a puff of air blowing the feather away.”",
+      "vi": "“Mỗi kẻ tấn công đều là một chiếc lông vũ trôi nổi trên con đường vô tận. Khi chiếc lông vũ tiến lại gần, nó sẽ bị làm chệch hướng và loại bỏ. Phản ứng của ngươi giống như một hơi thở thổi bay chiếc lông vũ đó đi.”"
+    },
+    {
+      "id": "c027_p0061",
+      "en": "Idaho stepped aside and observed as Teg repeated the movements, correcting occasionally with a sharp blow to an offending muscle.",
+      "vi": "Idaho bước sang một bên và quan sát khi Teg lặp lại các động tác, thỉnh thoảng lại chỉnh sửa bằng một cú đập mạnh vào nhóm cơ đang thực hiện sai."
+    },
+    {
+      "id": "c027_p0062",
+      "en": "“Let your body do the learning!” When Teg asked why he did that.",
+      "vi": "“Hãy để cơ thể ngươi tự học hỏi!” Khi Teg hỏi tại sao ông lại làm thế."
+    },
+    {
+      "id": "c027_p0063",
+      "en": "In a rest period, Teg wanted to know what Idaho meant by “mental pains.”",
+      "vi": "Trong một khoảng nghỉ, Teg muốn biết Idaho có ý gì khi nói về “những nỗi đau tinh thần”."
+    },
+    {
+      "id": "c027_p0064",
+      "en": "“You have ghola-imposed walls around your original memories. At the proper moment, some of those memories will come flooding back. Not all memories will be pleasant.”",
+      "vi": "“Ngươi có những bức tường do bản chất ghola dựng lên xung quanh những ký ức nguyên thủy của mình. Vào đúng thời điểm, một vài trong số những ký ức đó sẽ ùa về. Không phải ký ức nào cũng dễ chịu đâu.”"
+    },
+    {
+      "id": "c027_p0065",
+      "en": "“Mother Superior says the Bashar restored your memories.”",
+      "vi": "“Thánh Mẫu nói rằng Bashar đã khôi phục ký ức cho ngài.”"
+    },
+    {
+      "id": "c027_p0066",
+      "en": "“Gods of the deep, child! Why do you keep saying ‘the Bashar’? That was you!”",
+      "vi": "“Lạy thần linh nơi vực thẳm, đứa trẻ này! Tại sao ngươi cứ gọi là ‘Bashar’? Chính ngươi là người đó!”"
+    },
+    {
+      "id": "c027_p0067",
+      "en": "“But I don’t know that yet.”",
+      "vi": "“Nhưng tôi vẫn chưa biết điều đó.”"
+    },
+    {
+      "id": "c027_p0068",
+      "en": "“You present a special problem. For a ghola to reawaken, there should be memory of death. But the cells for you do not carry death memory.”",
+      "vi": "“Ngươi là một trường hợp đặc biệt. Để một ghola thức tỉnh, cần phải có ký ức về cái chết. Nhưng những tế bào tạo nên ngươi lại không mang theo ký ức về cái chết đó.”"
+    },
+    {
+      "id": "c027_p0069",
+      "en": "“But the . . . Bashar is dead.”",
+      "vi": "“Nhưng . . . Bashar đã chết rồi.”"
+    },
+    {
+      "id": "c027_p0070",
+      "en": "“The Bashar! Yes, he’s dead. You must feel that where it hurts most and know that *you* are the Bashar.”",
+      "vi": "“Bashar! Đúng, ông ta đã chết. Ngươi phải cảm nhận được điều đó ở nơi đau đớn nhất và biết rằng *ngươi* chính là Bashar.”"
+    },
+    {
+      "id": "c027_p0071",
+      "en": "“Can you really give me back that memory?”",
+      "vi": "“Ngài thực sự có thể trả lại cho tôi ký ức đó sao?”"
+    },
+    {
+      "id": "c027_p0072",
+      "en": "“If you can stand the pain. Do you know what I said to you when *you* restored my memories? I said: ‘Atreides! You’re all so damned alike!’”",
+      "vi": "“Nếu ngươi có thể chịu đựng được nỗi đau. Ngươi có biết ta đã nói gì với ngươi khi *ngươi* khôi phục ký ức cho ta không? Ta đã nói: ‘Atreides! Các người ai cũng đáng nguyền rủa như nhau cả!’”"
+    },
+    {
+      "id": "c027_p0073",
+      "en": "“You hated . . . me?”",
+      "vi": "“Ngài đã ghét . . . tôi sao?”"
+    },
+    {
+      "id": "c027_p0074",
+      "en": "“Yes, and you were disgusted with yourself for what you did to me. Does that give you any idea of what I must do?”",
+      "vi": "“Phải, và ngươi đã ghê tởm chính mình vì những gì đã làm với ta. Điều đó có cho ngươi biết ta phải làm gì không?”"
+    },
+    {
+      "id": "c027_p0075",
+      "en": "“Yes, sir.” Very low.",
+      "vi": "“Vâng, thưa ngài.” Giọng cậu rất thấp."
+    },
+    {
+      "id": "c027_p0076",
+      "en": "“Mother Superior says I must not betray your trust . . . yet you betrayed my trust.”",
+      "vi": "“Thánh Mẫu nói tôi không được phản bội sự tin tưởng của ngài . . . nhưng chính ngài đã phản bội sự tin tưởng của tôi.”"
+    },
+    {
+      "id": "c027_p0077",
+      "en": "“But I restored your memories?”",
+      "vi": "“Nhưng chẳng phải tôi đã khôi phục ký ức cho ngài sao?”"
+    },
+    {
+      "id": "c027_p0078",
+      "en": "“See how easy it is to think of yourself as Bashar? You were shocked. And yes, you restored my memories.”",
+      "vi": "“Thấy chưa, thật dễ dàng để tự coi mình là Bashar đúng không? Ngươi đã bị sốc. Và đúng, ngươi đã khôi phục ký ức cho ta.”"
+    },
+    {
+      "id": "c027_p0079",
+      "en": "“That’s all I want.”",
+      "vi": "“Đó là tất cả những gì tôi muốn.”"
+    },
+    {
+      "id": "c027_p0080",
+      "en": "“So you say.”",
+      "vi": "“Ngươi nói vậy thôi.”"
+    },
+    {
+      "id": "c027_p0081",
+      "en": "“Mother . . . Superior says you’re a Mentat. Will that help . . . that I was a Mentat, too?”",
+      "vi": "“Thưa Mẹ... Bề trên nói rằng ngài là một Mentat. Liệu điều đó có giúp ích gì không... khi tôi cũng từng là một Mentat?”"
+    },
+    {
+      "id": "c027_p0082",
+      "en": "“Logic says ‘Yes.’ But we Mentats have a saying, that logic moves blindly. And we’re aware there’s a logic that kicks you out of the nest into chaos.”",
+      "vi": "“Logic bảo rằng ‘Có’. Nhưng chúng ta, những Mentat, có một câu ngạn ngữ rằng logic vận hành một cách mù quáng. Và chúng ta nhận thức được rằng có một loại logic sẽ đá ngươi ra khỏi tổ, rơi vào cảnh hỗn loạn.”"
+    },
+    {
+      "id": "c027_p0083",
+      "en": "“I know what chaos means!” Very proud of himself.",
+      "vi": "“Tôi biết hỗn loạn nghĩa là gì!” Cậu tự hào về bản thân."
+    },
+    {
+      "id": "c027_p0084",
+      "en": "“So you think.”",
+      "vi": "“Ngươi nghĩ vậy thôi.”"
+    },
+    {
+      "id": "c027_p0085",
+      "en": "“And I trust you!”",
+      "vi": "“Và tôi tin ngài!”"
+    },
+    {
+      "id": "c027_p0086",
+      "en": "“Listen to me! We are servants of the Bene Gesserit. Reverend Mothers did not build their order on trust.”",
+      "vi": "“Nghe ta đây! Chúng ta là những tôi tớ của Bene Gesserit. Các Thánh Mẫu không xây dựng trật tự của họ dựa trên niềm tin.”"
+    },
+    {
+      "id": "c027_p0087",
+      "en": "“Shouldn’t I trust Mother . . . Superior?”",
+      "vi": "“Chẳng lẽ tôi không nên tin Mẹ... Bề trên sao?”"
+    },
+    {
+      "id": "c027_p0088",
+      "en": "“Within limits you will learn and appreciate. For now, I warn you the Bene Gesserit work under a system of organized *distrust.* Have they taught you about democracy?”",
+      "vi": "“Trong những giới hạn mà ngươi sẽ học và thấu hiểu. Còn bây giờ, ta cảnh báo ngươi rằng Bene Gesserit vận hành theo một hệ thống *hoài nghi* có tổ chức. Họ đã dạy ngươi về dân chủ chưa?”"
+    },
+    {
+      "id": "c027_p0089",
+      "en": "“Yes, sir. That’s where you vote for—”",
+      "vi": "“Rồi ạ, thưa ngài. Đó là nơi ngài bỏ phiếu cho—”"
+    },
+    {
+      "id": "c027_p0090",
+      "en": "“That’s where you distrust anyone with power over you! The Sisters know it well. Don’t trust too much.”",
+      "vi": "“Đó là nơi ngươi phải hoài nghi bất cứ ai có quyền lực trên ngươi! Các Chị em hiểu rất rõ điều đó. Đừng tin tưởng quá nhiều.”"
+    },
+    {
+      "id": "c027_p0091",
+      "en": "“Then I should not trust you, either?”",
+      "vi": "“Vậy tôi cũng không nên tin ngài sao?”"
+    },
+    {
+      "id": "c027_p0092",
+      "en": "“The only trust you can place in me is that I will do my best to restore your original memories.”",
+      "vi": "“Sự tin tưởng duy nhất ngươi có thể đặt vào ta là việc ta sẽ cố gắng hết sức để khôi phục những ký ức nguyên bản của ngươi.”"
+    },
+    {
+      "id": "c027_p0093",
+      "en": "“Then I don’t care how much it hurts.” He looked up at the comeyes, knowledge of their purpose in his expression. “Do they mind that you say these things about them?”",
+      "vi": "“Vậy thì tôi không quan tâm nó đau đớn đến mức nào.” Cậu nhìn lên những con mắt điện tử, vẻ mặt cho thấy cậu hiểu rõ mục đích của chúng. “Họ có bận tâm khi ngài nói những điều này về họ không?”"
+    },
+    {
+      "id": "c027_p0094",
+      "en": "“Their feelings don’t concern a Mentat except as data.”",
+      "vi": "“Cảm xúc của họ không phải là mối bận tâm của một Mentat, ngoại trừ việc coi đó là dữ liệu.”"
+    },
+    {
+      "id": "c027_p0095",
+      "en": "“Does that mean fact?”",
+      "vi": "“Điều đó có nghĩa là sự thật sao?”"
+    },
+    {
+      "id": "c027_p0096",
+      "en": "“Facts are fragile. A Mentat can get tangled in them. Too much *reliable* data. It’s like diplomacy. You need a few good lies to get at your projections.”",
+      "vi": "“Sự thật rất mong manh. Một Mentat có thể bị vướng vào chúng. Quá nhiều dữ liệu *đáng tin cậy*. Nó giống như ngoại giao vậy. Ngươi cần một vài lời nói dối khéo léo để đạt được những dự đoán của mình.”"
+    },
+    {
+      "id": "c027_p0097",
+      "en": "“I’m . . . confused.” He used the word hesitantly, not sure it was what he meant.",
+      "vi": "“Tôi... bối rối.” Cậu dùng từ này một cách ngập ngừng, không chắc đó có phải là điều mình muốn nói hay không."
+    },
+    {
+      "id": "c027_p0098",
+      "en": "“I said that once to Mother Superior. She said: ‘I’ve been behaving badly.’”",
+      "vi": "“Ta đã từng nói điều đó với Mẹ Bề trên. Bà ấy đáp: ‘Ta đang cư xử tệ hại đấy.’”"
+    },
+    {
+      "id": "c027_p0099",
+      "en": "“You’re not supposed to . . . confuse me?”",
+      "vi": "“Ngài không được phép... làm tôi bối rối sao?”"
+    },
+    {
+      "id": "c027_p0100",
+      "en": "“Unless it teaches.” And when Teg still looked puzzled, Idaho said: “Let me tell you a story.”",
+      "vi": "“Trừ khi điều đó mang lại bài học.” Và khi Teg vẫn còn vẻ bối rối, Idaho nói: “Để ta kể cho ngươi nghe một câu chuyện.”"
+    },
+    {
+      "id": "c027_p0101",
+      "en": "Teg immediately sat on the floor, an action revealing that Odrade often used the same technique. Good. Teg already was receptive.",
+      "vi": "Teg lập tức ngồi xuống sàn, một hành động cho thấy Odrade thường xuyên sử dụng cùng một kỹ thuật này. Tốt. Teg đã bắt đầu tiếp thu."
+    },
+    {
+      "id": "c027_p0102",
+      "en": "“In one of my lives I had a dog that hated clams,” Idaho said.",
+      "vi": "“Trong một kiếp sống của ta, ta từng có một con chó rất ghét loài nghêu,” Idaho nói."
+    },
+    {
+      "id": "c027_p0103",
+      "en": "“I’ve had clams. They come from the Great Sea.”",
+      "vi": "“Tôi biết nghêu. Chúng đến từ Đại dương.”"
+    },
+    {
+      "id": "c027_p0104",
+      "en": "“Yes, well, my dog hated clams because one of them had the temerity to spit in his eye. That stings. But even worse, it was an innocent hole in the sand that did the spitting. No clam visible.”",
+      "vi": "“Đúng vậy, chà, con chó của ta ghét nghêu vì một con trong số đó đã cả gan phun nước vào mắt nó. Điều đó rất rát. Nhưng tệ hơn nữa, chính cái lỗ vô hại trên cát đã phun ra thứ đó. Chẳng thấy bóng dáng con nghêu nào cả.”"
+    },
+    {
+      "id": "c027_p0105",
+      "en": "“What’d your dog do?” Leaning forward, chin on fist.",
+      "vi": "“Con chó của ngài đã làm gì?” Teg nghiêng người về phía trước, cằm chống lên nắm tay."
+    },
+    {
+      "id": "c027_p0106",
+      "en": "“He dug up the offender and brought it to me.” Idaho grinned. “Lesson one: Don’t let the unknown spit in your eye.”",
+      "vi": "“Nó đào kẻ phạm tội lên và mang đến cho ta.” Idaho cười toe toét. “Bài học thứ nhất: Đừng để những điều chưa biết phun vào mắt ngươi.”"
+    },
+    {
+      "id": "c027_p0107",
+      "en": "Teg laughed and clapped his hands.",
+      "vi": "Teg cười lớn và vỗ tay."
+    },
+    {
+      "id": "c027_p0108",
+      "en": "“But look at it from the dog’s viewpoint. Go after the spitter! Then—glorious reward: Master is pleased.”",
+      "vi": "“Nhưng hãy nhìn từ góc độ của con chó xem. Hãy truy đuổi kẻ phun nước! Sau đó—phần thưởng vinh quang: Chủ nhân hài lòng.”"
+    },
+    {
+      "id": "c027_p0109",
+      "en": "“Did your dog dig more clams?”",
+      "vi": "“Con chó của ngài có đào thêm nghêu không?”"
+    },
+    {
+      "id": "c027_p0110",
+      "en": "“Every time we went to the beach. He went growling after spitters and Master took them away never to be seen again except as empty shells with bits of meat still clinging to the insides.”",
+      "vi": "“Mỗi lần chúng ta ra bãi biển. Nó gầm gừ đuổi theo những kẻ phun nước và Chủ nhân lấy chúng đi, không bao giờ còn thấy lại nữa ngoại trừ những vỏ rỗng với vài mảnh thịt còn bám lại bên trong.”"
+    },
+    {
+      "id": "c027_p0111",
+      "en": "“You ate them.”",
+      "vi": "“Ngài đã ăn chúng.”"
+    },
+    {
+      "id": "c027_p0112",
+      "en": "“See it as the dog did. Spitters get their just punishment. He has a way to rid his world of offensive things and Master is pleased with him.”",
+      "vi": "“Hãy nhìn theo cách con chó đã thấy. Những kẻ phun nước nhận lấy sự trừng phạt đích đáng. Nó có cách để loại bỏ những thứ khó chịu khỏi thế giới của mình và Chủ nhân thì hài lòng với nó.”"
+    },
+    {
+      "id": "c027_p0113",
+      "en": "Teg demonstrated his brightness. “Do the Sisters think of us as dogs?”",
+      "vi": "Teg thể hiện sự thông tuệ của mình. “Các Thánh Mẫu có coi chúng tôi là những con chó không?”"
+    },
+    {
+      "id": "c027_p0114",
+      "en": "“In a way. Never forget it. When you get back to your rooms, look up ‘lèse majesté.’ It helps place our relationship to our Masters.”",
+      "vi": "“Theo một cách nào đó. Đừng bao giờ quên điều đó. Khi ngươi trở về phòng, hãy tra cứu từ ‘lèse majesté’ (tội khi quân). Nó giúp xác định mối quan hệ của chúng ta với các Chủ nhân của mình.”"
+    },
+    {
+      "id": "c027_p0115",
+      "en": "Teg looked up at the comeyes and back to Idaho but said nothing.",
+      "vi": "Teg ngước nhìn những con mắt điện tử rồi quay lại nhìn Idaho nhưng không nói gì."
+    },
+    {
+      "id": "c027_p0116",
+      "en": "Idaho lifted his attention to the door behind Teg and said: “That story was for you, too.”",
+      "vi": "Idaho chuyển sự chú ý về phía cánh cửa sau lưng Teg và nói: “Câu chuyện đó cũng dành cho cả cô nữa.”"
+    },
+    {
+      "id": "c027_p0117",
+      "en": "Teg jumped to his feet, turning and expecting to see Mother Superior. But it was only Murbella.",
+      "vi": "Teg bật dậy, quay người lại, mong đợi được nhìn thấy Mẹ Bề trên. Nhưng đó chỉ là Murbella."
+    },
+    {
+      "id": "c027_p0118",
+      "en": "She was leaning against the wall near the door.",
+      "vi": "Cô đang tựa lưng vào bức tường gần cửa."
+    },
+    {
+      "id": "c027_p0119",
+      "en": "“Bell won’t like you talking about the Sisterhood that way,” she said.",
+      "vi": "“Bell sẽ không thích việc ngài nói về Hội Bene Gesserit theo cách đó đâu,” cô nói."
+    },
+    {
+      "id": "c027_p0120",
+      "en": "“Odrade told me I have a free hand.” He looked at Teg. “We’ve wasted enough time on stories! Let me see if your body has learned anything.”",
+      "vi": "“Odrade đã bảo ta rằng ta có toàn quyền hành động.” Hắn nhìn Teg. “Chúng ta đã lãng phí đủ thời gian cho những câu chuyện rồi! Để ta xem cơ thể ngươi đã học được gì nào.”"
+    },
+    {
+      "id": "c027_p0121",
+      "en": "An odd feeling of excitement had come over Murbella as she entered the training area and saw Duncan with the child. She watched for a time, aware that she was seeing him in a new and almost Bene Gesserit light. Mother Superior’s briefing came out in Duncan’s candor with Teg. Extremely odd sensation, this new awareness, as though she had come a full step away from her former associates. The feeling was poignant with loss.",
+      "vi": "Một cảm giác phấn khích kỳ lạ dâng trào trong Murbella khi cô bước vào khu vực huấn luyện và nhìn thấy Duncan cùng đứa trẻ. Cô đứng quan sát một lúc, nhận ra mình đang nhìn hắn dưới một góc độ mới mẻ, gần như là góc độ của một Bene Gesserit. Những lời chỉ dẫn của Thánh Mẫu đã được Duncan thể hiện qua sự thẳng thắn của hắn với Teg. Một cảm giác cực kỳ lạ lẫm, sự nhận thức mới này khiến cô cảm thấy như mình đã tách biệt hoàn toàn khỏi những đồng môn cũ. Cảm giác đó nhói lên nỗi mất mát."
+    },
+    {
+      "id": "c027_p0122",
+      "en": "Murbella found herself missing strange things in her former life. Not the hunting in the streets, seeking new males to captivate and bring under Honored Matre control. The powers that came from creating sexual addicts had lost their savor under Bene Gesserit teaching and her experiences with Duncan. She admitted to missing one element of that power, though: the sense of belonging to a force nothing could stop.",
+      "vi": "Murbella nhận ra mình đang nhớ những điều kỳ lạ trong cuộc sống trước đây. Không phải là những cuộc săn đuổi trên đường phố, tìm kiếm những người đàn ông mới để quyến rũ và đặt dưới sự kiểm soát của Honored Matre. Những quyền năng có được từ việc tạo ra những kẻ nghiện tình dục đã mất đi sức hấp dẫn dưới sự giáo huấn của Bene Gesserit và những trải nghiệm của cô với Duncan. Tuy nhiên, cô thừa nhận mình vẫn nhớ một yếu tố của quyền năng đó: cảm giác thuộc về một thế lực không gì có thể ngăn cản."
+    },
+    {
+      "id": "c027_p0123",
+      "en": "It was both abstract and specific. Not the recurrent conquests but the expectation of inevitable victory that came in part from the drug she shared with Honored Matre Sisters. As the need waned in the shift to melange, she saw the old addiction from a different perspective. Bene Gesserit chemists, tracing the adrenaline substitute from samples of her blood, held it ready if she required it. She knew she did not. Another withdrawal plagued her. Not the captivated males but the flow of them. Something within her said this was gone forever. She would never re-experience it. New knowledge had changed her past.",
+      "vi": "Nó vừa trừu tượng vừa cụ thể. Không phải là những cuộc chinh phục lặp đi lặp lại, mà là sự kỳ vọng vào chiến thắng tất yếu, một phần đến từ loại thuốc mà cô từng chia sẻ với các chị em Honored Matre. Khi nhu cầu đó nhạt dần trong quá trình chuyển sang dùng hương liệu, cô nhìn nhận cơn nghiện cũ từ một góc độ khác. Các nhà hóa học Bene Gesserit, sau khi truy vết chất thay thế adrenaline từ các mẫu máu của cô, đã giữ nó sẵn sàng nếu cô cần. Cô biết mình không cần đến nó nữa. Một sự cai nghiện khác lại đang dày vò cô. Không phải là những người đàn ông bị quyến rũ, mà là dòng chảy của họ. Một điều gì đó bên trong cô mách bảo rằng điều này đã mất đi mãi mãi. Cô sẽ không bao giờ trải nghiệm lại nó. Kiến thức mới đã thay đổi quá khứ của cô."
+    },
+    {
+      "id": "c027_p0124",
+      "en": "She had prowled the corridors between her quarters and the practice floor this morning, wanting to watch Duncan with the child, afraid her presence might interfere. This prowling was a thing she often did these days after the more strenuous of her morning lessons with a Reverend Mother teacher. Thoughts of Honored Matres were much with her at these times.",
+      "vi": "Sáng nay, cô đã lang thang qua những hành lang giữa khu nhà của mình và sàn tập, muốn quan sát Duncan cùng đứa trẻ nhưng lại sợ sự hiện diện của mình có thể gây cản trở. Việc lang thang này là điều cô thường làm những ngày gần đây sau những bài học căng thẳng nhất với một Thánh Mẫu giáo viên. Những suy nghĩ về các Honored Matre thường chiếm lấy tâm trí cô vào những lúc như thế này."
+    },
+    {
+      "id": "c027_p0125",
+      "en": "She could not escape this feeling of loss. It was an emptiness such that she wondered if anything could possibly fill it. The sensation was worse than that of growing old. Growing old as an Honored Matre had offered its compensations. Powers gathered in *that* Sisterhood had a tendency to grow rapidly with age. Not that. It was an *absolute* loss.",
+      "vi": "Cô không thể thoát khỏi cảm giác mất mát này. Đó là một sự trống rỗng khiến cô tự hỏi liệu có thứ gì có thể lấp đầy nó hay không. Cảm giác này còn tồi tệ hơn cả việc già đi. Việc già đi với tư cách là một Honored Matre từng mang lại những sự bù đắp nhất định. Quyền năng tích lũy trong *tổ chức* đó có xu hướng tăng nhanh theo tuổi tác. Không phải là điều đó. Đây là một sự mất mát *tuyệt đối*."
+    },
+    {
+      "id": "c027_p0126",
+      "en": "*I have been defeated.*",
+      "vi": "*Ta đã bị đánh bại.*"
+    },
+    {
+      "id": "c027_p0127",
+      "en": "Honored Matres never contemplated defeat. Murbella felt herself forced to it. She knew Honored Matres were sometimes slain by enemies. Those enemies always paid. It was the law: whole planets blackened to get one offender.",
+      "vi": "Các Honored Matre không bao giờ nghĩ đến thất bại. Murbella cảm thấy mình bị buộc phải chấp nhận điều đó. Cô biết các Honored Matre đôi khi bị kẻ thù sát hại. Những kẻ thù đó luôn phải trả giá. Đó là luật lệ: cả những hành tinh bị thiêu rụi chỉ để trừng phạt một kẻ xúc phạm."
+    },
+    {
+      "id": "c027_p0128",
+      "en": "Murbella knew Honored Matres hunted for Chapterhouse. As a matter of former loyalties, she was aware she should be assisting those hunters. The poignancy of her personal defeat lay in the fact that she did not want the Bene Gesserit to pay the remembered price.",
+      "vi": "Murbella biết các Honored Matre đang săn lùng Chapterhouse. Với tư cách là người từng có lòng trung thành cũ, cô biết mình lẽ ra phải hỗ trợ những kẻ săn lùng đó. Nỗi đau đớn trong thất bại cá nhân của cô nằm ở chỗ cô không muốn Bene Gesserit phải trả cái giá mà cô từng biết."
+    },
+    {
+      "id": "c027_p0129",
+      "en": "*The Bene Gesserit are too valuable.*",
+      "vi": "*Bene Gesserit quá giá trị.*"
+    },
+    {
+      "id": "c027_p0130",
+      "en": "They were infinitely valuable to Honored Matres. Murbella doubted that any other Honored Matre even suspected this.",
+      "vi": "Họ vô cùng giá trị đối với các Honored Matre. Murbella nghi ngờ rằng không một Honored Matre nào khác thậm chí còn nghi ngờ điều này."
+    },
+    {
+      "id": "c027_p0131",
+      "en": "Vanity.",
+      "vi": "Sự phù phiếm."
+    },
+    {
+      "id": "c027_p0132",
+      "en": "That was the judgment she attached to her former Sisters. *And to myself as I was.* A terrible pride. It had grown out of being subjugated so many generations before they gained their own ascendancy. Murbella had tried to convey this to Odrade, recounting from history taught by Honored Matres.",
+      "vi": "Đó là phán xét mà cô dành cho các chị em cũ của mình. *Và cho chính bản thân ta ngày trước.* Một niềm kiêu hãnh khủng khiếp. Nó đã nảy sinh từ việc bị khuất phục suốt nhiều thế hệ trước khi họ giành được quyền lực tối cao. Murbella đã cố gắng truyền đạt điều này cho Odrade, kể lại từ lịch sử mà các Honored Matre đã dạy."
+    },
+    {
+      "id": "c027_p0133",
+      "en": "“The slave makes an awful master,” Odrade said.",
+      "vi": "“Kẻ nô lệ thường trở thành một ông chủ tồi tệ,” Odrade nói."
+    },
+    {
+      "id": "c027_p0134",
+      "en": "There was an Honored Matre pattern, Murbella realized. She had accepted it once but now rejected it and could not give all of her reasons for this change.",
+      "vi": "Murbella nhận ra có một khuôn mẫu của Honored Matre. Cô từng chấp nhận nó nhưng giờ đây cô chối bỏ và không thể giải thích hết mọi lý do cho sự thay đổi này."
+    },
+    {
+      "id": "c027_p0135",
+      "en": "*I have grown out of those things. They would be childish to me now.*",
+      "vi": "*Ta đã vượt qua những điều đó. Giờ đây chúng thật trẻ con đối với ta.*"
+    },
+    {
+      "id": "c027_p0136",
+      "en": "Duncan once more had stopped the practice session. Perspiration poured from both teacher and student. They stood panting, regaining breath, an odd exchange of looks between them. *Conspiracy?* The child looked strangely mature.",
+      "vi": "Duncan một lần nữa dừng buổi tập. Mồ hôi tuôn rơi từ cả người thầy lẫn học trò. Họ đứng thở dốc, lấy lại hơi, một cái nhìn trao đổi kỳ lạ giữa hai người. *Âm mưu chăng?* Đứa trẻ trông già dặn một cách kỳ lạ."
+    },
+    {
+      "id": "c027_p0137",
+      "en": "Murbella recalled Odrade’s comment: “Maturity imposes its own behavior. One of our lessons—make those imperatives available to consciousness. Modify instincts.”",
+      "vi": "Murbella nhớ lại nhận xét của Odrade: “Sự trưởng thành áp đặt những hành vi riêng của nó. Một trong những bài học của chúng ta—hãy đưa những mệnh lệnh đó vào ý thức. Điều chỉnh bản năng.”"
+    },
+    {
+      "id": "c027_p0138",
+      "en": "*They have modified me and will do so even more.*",
+      "vi": "*Họ đã điều chỉnh ta và sẽ còn làm thế nhiều hơn nữa.*"
+    },
+    {
+      "id": "c027_p0139",
+      "en": "She could see the same thing at work in Duncan’s behavior with the ghola-child.",
+      "vi": "Cô có thể thấy điều tương tự đang diễn ra trong cách cư xử của Duncan với đứa trẻ ghola."
+    },
+    {
+      "id": "c027_p0140",
+      "en": "“This is an activity that creates many stresses in the societies we influence,” Odrade had said. “That forces us to constant adjustments.”",
+      "vi": "“Đây là một hoạt động tạo ra nhiều căng thẳng trong các xã hội mà chúng ta gây ảnh hưởng,” Odrade từng nói. “Điều đó buộc chúng ta phải liên tục điều chỉnh.”"
+    },
+    {
+      "id": "c027_p0141",
+      "en": "*But how can they adjust to my former Sisters?*",
+      "vi": "*Nhưng làm sao họ có thể điều chỉnh để thích nghi với những người Chị em cũ của ta?*"
+    },
+    {
+      "id": "c027_p0142",
+      "en": "Odrade revealed characteristic sangfroid when braced with this question.",
+      "vi": "Odrade bộc lộ sự điềm tĩnh đặc trưng khi đối mặt với câu hỏi này."
+    },
+    {
+      "id": "c027_p0143",
+      "en": "“We face major adjustments because of our past activities. It was the same during the reign of the Tyrant.”",
+      "vi": "“Chúng ta đang đối mặt với những điều chỉnh lớn vì các hoạt động trong quá khứ của mình. Điều đó cũng từng xảy ra dưới thời trị vì của Bạo chúa.”"
+    },
+    {
+      "id": "c027_p0144",
+      "en": "*Adjustments?*",
+      "vi": "*Điều chỉnh ư?*"
+    },
+    {
+      "id": "c027_p0145",
+      "en": "Duncan was talking to the child. Murbella moved closer to listen.",
+      "vi": "Duncan đang trò chuyện với đứa trẻ. Murbella tiến lại gần hơn để lắng nghe."
+    },
+    {
+      "id": "c027_p0146",
+      "en": "“You’ve been exposed to the story of Muad’Dib? Good. You’re an Atreides and that includes flaws.”",
+      "vi": "“Cháu đã được tiếp cận với câu chuyện về Muad’Dib rồi chứ? Tốt. Cháu là một người thuộc gia tộc Atreides, và điều đó bao gồm cả những khiếm khuyết.”"
+    },
+    {
+      "id": "c027_p0147",
+      "en": "“Does that mean mistakes, sir?”",
+      "vi": "“Thưa ngài, điều đó có nghĩa là những sai lầm ạ?”"
+    },
+    {
+      "id": "c027_p0148",
+      "en": "“You’re damned right it does! Never choose a course just because it offers the opportunity for a dramatic gesture.”",
+      "vi": "“Cháu nói đúng đấy! Đừng bao giờ chọn một con đường chỉ vì nó mang lại cơ hội cho một cử chỉ đầy kịch tính.”"
+    },
+    {
+      "id": "c027_p0149",
+      "en": "“Is that how I died?”",
+      "vi": "“Đó có phải là cách tôi đã chết không?”"
+    },
+    {
+      "id": "c027_p0150",
+      "en": "*He had the child thinking of his former self in the first person.*",
+      "vi": "*Ông ấy đã khiến đứa trẻ suy nghĩ về bản thể cũ của mình ở ngôi thứ nhất.*"
+    },
+    {
+      "id": "c027_p0151",
+      "en": "“You be the judge. But it was always an Atreides weakness. Attractive things, gestures. Die on the horns of a great bull as Muad’Dib’s grandfather did. A grand spectacle for his people. The stuff of stories for generations! You can even hear bits of it around after all of these eons.”",
+      "vi": "“Cháu hãy tự mình phán xét. Nhưng đó luôn là một điểm yếu của gia tộc Atreides. Những thứ hào nhoáng, những cử chỉ phô trương. Chết trên cặp sừng của một con bò tót khổng lồ như ông nội của Muad’Dib đã làm. Một cảnh tượng vĩ đại cho thần dân của ông ấy. Chất liệu cho những câu chuyện qua bao thế hệ! Cháu thậm chí vẫn có thể nghe thấy những mảnh vụn của nó đâu đó sau ngần ấy kỷ nguyên.”"
+    },
+    {
+      "id": "c027_p0152",
+      "en": "“Mother Superior told me that story.”",
+      "vi": "“Thánh Mẫu đã kể cho tôi nghe câu chuyện đó.”"
+    },
+    {
+      "id": "c027_p0153",
+      "en": "“Your birth-mother probably told it to you, too.”",
+      "vi": "“Có lẽ mẹ ruột của cháu cũng đã kể cho cháu nghe rồi.”"
+    },
+    {
+      "id": "c027_p0154",
+      "en": "The child shuddered. “It gives me a funny feeling when you say birth-mother.” Awe in his young voice.",
+      "vi": "Đứa trẻ rùng mình. “Tôi cảm thấy là lạ khi ngài nói mẹ ruột.” Sự kinh ngạc hiện rõ trong giọng nói non nớt của cậu bé."
+    },
+    {
+      "id": "c027_p0155",
+      "en": "“Funny feelings are one thing; this lesson is another. I’m talking about something with a persistent label: *The Desian Gesture.* It used to be *Atreidesian* but that’s too cumbersome.”",
+      "vi": "“Cảm giác là lạ là một chuyện; bài học này lại là chuyện khác. Ta đang nói về một thứ có cái tên dai dẳng: *Cử chỉ Desian.* Trước đây nó là *Cử chỉ Atreides* nhưng cái tên đó quá rườm rà.”"
+    },
+    {
+      "id": "c027_p0156",
+      "en": "Once more the child touched that core of mature awareness. “Even a dog’s life has its price.”",
+      "vi": "Một lần nữa, đứa trẻ chạm vào cốt lõi của sự nhận thức trưởng thành. “Ngay cả cuộc đời của một con chó cũng có cái giá của nó.”"
+    },
+    {
+      "id": "c027_p0157",
+      "en": "Murbella caught her breath, glimpsing how it would be—an adult mind in that child’s body. Disconcerting.",
+      "vi": "Murbella nín thở, thoáng thấy viễn cảnh đó sẽ như thế nào—một tâm trí người lớn trong cơ thể đứa trẻ đó. Thật đáng lo ngại."
+    },
+    {
+      "id": "c027_p0158",
+      "en": "“Your birth-mother was Janet Roxbrough of the Lernaeus Roxbroughs,” Idaho said. “She was Bene Gesserit. Your father was Loschy Teg, a CHOAM station factor. In a few minutes I’m going to show you the Bashar’s favorite picture of his home on Lernaeus. I want you to keep it with you and study it. Think of it as your favorite place.”",
+      "vi": "“Mẹ ruột của cháu là Janet Roxbrough thuộc dòng họ Lernaeus Roxbrough,” Idaho nói. “Bà ấy là người của Bene Gesserit. Cha cháu là Loschy Teg, một nhân viên trạm CHOAM. Trong vài phút nữa, ta sẽ cho cháu xem bức ảnh yêu thích của Bashar về ngôi nhà của ông ấy trên Lernaeus. Ta muốn cháu giữ nó bên mình và nghiên cứu nó. Hãy coi đó là nơi chốn yêu thích của cháu.”"
+    },
+    {
+      "id": "c027_p0159",
+      "en": "Teg nodded but the expression on his face said he was afraid.",
+      "vi": "Teg gật đầu nhưng biểu cảm trên khuôn mặt cậu cho thấy cậu đang sợ hãi."
+    },
+    {
+      "id": "c027_p0160",
+      "en": "Was it possible the great Mentat Warrior had known fear? Murbella shook her head. She had an intellectual knowledge of what Duncan was doing but felt gaps in the accounts. This was something she might never experience. What would the feeling be—reawakening to new life with the memories of another lifetime intact? Much different from a Reverend Mother’s Other Memory, she suspected.",
+      "vi": "Liệu có khả năng vị Mentat Chiến binh vĩ đại đã từng biết đến nỗi sợ? Murbella lắc đầu. Cô có kiến thức lý thuyết về những gì Duncan đang làm nhưng cảm thấy vẫn còn những khoảng trống trong các ghi chép. Đây là điều cô có thể không bao giờ trải nghiệm được. Cảm giác đó sẽ như thế nào—tái sinh vào một cuộc đời mới với những ký ức của một kiếp sống khác vẫn còn nguyên vẹn? Cô nghi ngờ rằng nó khác xa với Ký ức Khác của một Thánh Mẫu."
+    },
+    {
+      "id": "c027_p0161",
+      "en": "“Mind at its beginning,” Duncan called it. “Awakening of your True Self. I felt I had been plunged into a magic universe. My awareness was a circle and then a globe. Arbitrary forms became transient. The table was not a table. Then I fell into a trance—everything around me had a shimmering quality. Nothing was real. This passed and I felt I had lost the one reality. My table was a table once more.”",
+      "vi": "“Tâm trí lúc khởi nguyên,” Duncan gọi nó như vậy. “Sự thức tỉnh của Bản Ngã Đích Thực của cháu. Ta cảm thấy như mình vừa bị nhấn chìm vào một vũ trụ ma thuật. Nhận thức của ta ban đầu là một vòng tròn, rồi trở thành một quả cầu. Những hình thái tùy ý trở nên phù du. Cái bàn không còn là cái bàn nữa. Sau đó ta rơi vào trạng thái xuất thần—mọi thứ xung quanh ta đều mang một vẻ lung linh huyền ảo. Không có gì là thực cả. Cảm giác đó qua đi và ta cảm thấy mình đã đánh mất thực tại duy nhất. Cái bàn của ta lại trở về là cái bàn như trước.”"
+    },
+    {
+      "id": "c027_p0162",
+      "en": "She had studied the Bene Gesserit manual “On Awakening a Ghola’s Original Memories.” Duncan was diverging from those instructions. Why?",
+      "vi": "Cô đã nghiên cứu cuốn cẩm nang của Bene Gesserit có tựa đề “Về việc Đánh thức Ký ức Nguyên thủy của một Ghola.” Duncan đang đi chệch khỏi những chỉ dẫn đó. Tại sao?"
+    },
+    {
+      "id": "c027_p0163",
+      "en": "He left the child and approached Murbella.",
+      "vi": "Anh rời khỏi đứa trẻ và tiến về phía Murbella."
+    },
+    {
+      "id": "c027_p0164",
+      "en": "“I have to talk to Sheeana,” he said as he passed her. “There’s got to be a better way.”",
+      "vi": "“Tôi phải nói chuyện với Sheeana,” anh nói khi đi ngang qua cô. “Chắc chắn phải có một cách tốt hơn.”"
+    }
+  ]
+}

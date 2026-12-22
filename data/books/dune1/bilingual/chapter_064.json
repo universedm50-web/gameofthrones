@@ -1,0 +1,84 @@
+{
+  "chapter_id": "chapter_064",
+  "source_file": "xhtml/notes.xhtml",
+  "title_en": "Cartographic Notes",
+  "title_vi": "Phụ lục: Ghi chú về bản đồ",
+  "section_type": "appendix",
+  "paragraphs": [
+    {
+      "id": "c064_p0001",
+      "en": "Baseline for altitude determination: the Great Bled.",
+      "vi": "Điểm chuẩn để xác định độ cao: Great Bled."
+    },
+    {
+      "id": "c064_p0002",
+      "en": "Basis for latitude: meridian through Observatory Mountain.",
+      "vi": "Cơ sở xác định vĩ độ: kinh tuyến đi qua Núi Đài Thiên Văn."
+    },
+    {
+      "id": "c064_p0003",
+      "en": "Polar Sink: 500 m. below Bled level.",
+      "vi": "Vùng Trũng Cực (Polar Sink): 500 mét dưới mực nước biển của Bled."
+    },
+    {
+      "id": "c064_p0004",
+      "en": "Carthag: about 200 km. northeast of Arrakeen.",
+      "vi": "Carthag: cách Arrakeen khoảng 200 km về phía đông bắc."
+    },
+    {
+      "id": "c064_p0005",
+      "en": "Cave of Birds: in Habbanya Ridge.",
+      "vi": "Hang Chim (Cave of Birds): nằm trong Dãy Habbanya."
+    },
+    {
+      "id": "c064_p0006",
+      "en": "Funeral Plain: open erg.",
+      "vi": "Đồng Bằng Tang Lễ (Funeral Plain): vùng sa mạc cát mở."
+    },
+    {
+      "id": "c064_p0007",
+      "en": "Great Bled: open, flat desert, as opposed to the erg-dune area. Open desert runs from about 60° north to 70° south. It is mostly sand and rock, with occasional outcroppings of basement complex.",
+      "vi": "Great Bled: vùng sa mạc bằng phẳng, rộng mở, trái ngược với khu vực cồn cát erg. Sa mạc mở trải dài từ khoảng 60 độ vĩ bắc đến 70 độ vĩ nam. Địa hình chủ yếu là cát và đá, với những mỏm đá nền lộ thiên xuất hiện rải rác."
+    },
+    {
+      "id": "c064_p0008",
+      "en": "Great Flat: an open depression of rock blending into erg. It lies about 100 m. above the Bled. Somewhere in the Flat is the salt pan which Pardot Kynes (father of Liet-Kynes) discovered. There are rock outcroppings rising to 200 m. from Sietch Tabr south to the indicated sietch communities.",
+      "vi": "Great Flat: một vùng trũng đá rộng mở hòa vào khu vực cồn cát erg. Nó nằm cao hơn Bled khoảng 100 mét. Đâu đó trong vùng Flat là chảo muối mà Pardot Kynes (cha của Liet-Kynes) đã khám phá ra. Có những mỏm đá nhô cao tới 200 mét từ Sietch Tabr về phía nam đến các cộng đồng sietch được chỉ định."
+    },
+    {
+      "id": "c064_p0009",
+      "en": "Harg Pass: the Shrine of Leto’s skull overlooks this pass.",
+      "vi": "Đèo Harg: Đền thờ hộp sọ của Leto nhìn xuống con đèo này."
+    },
+    {
+      "id": "c064_p0010",
+      "en": "Old Gap: a crevasse in the Arrakeen Shield Wall down to 2240 m.; blasted out by Paul-Muad’Dib.",
+      "vi": "Old Gap: một khe nứt trong Bức Tường Khiên Arrakeen sâu xuống 2240 mét; được Paul-Muad’Dib phá mở bằng thuốc nổ."
+    },
+    {
+      "id": "c064_p0011",
+      "en": "Palmaries of the South: do not appear on this map. They lie at about 40° south latitude.",
+      "vi": "Các ốc đảo phía Nam (Palmaries of the South): không xuất hiện trên bản đồ này. Chúng nằm ở khoảng vĩ độ 40 độ nam."
+    },
+    {
+      "id": "c064_p0012",
+      "en": "Red Chasm: 1582 m. below Bled level.",
+      "vi": "Khe Núi Đỏ (Red Chasm): 1582 mét dưới mực nước biển của Bled."
+    },
+    {
+      "id": "c064_p0013",
+      "en": "Rimwall West: a high scarp (4600 m.) rising out of the Arrakeen Shield Wall.",
+      "vi": "Rimwall West: một vách đá cao (4600 mét) nhô lên từ Bức Tường Khiên Arrakeen."
+    },
+    {
+      "id": "c064_p0014",
+      "en": "Wind Pass: cliff-walled, this opens into the sink villages.",
+      "vi": "Đèo Gió (Wind Pass): được bao bọc bởi các vách đá, con đèo này mở ra lối vào các ngôi làng vùng trũng."
+    },
+    {
+      "id": "c064_p0015",
+      "en": "Wormline: indicating farthest north points where worms have been recorded. (Moisture, not cold, is determining factor.)",
+      "vi": "Đường Giun (Wormline): biểu thị những điểm cực bắc nơi giun cát từng được ghi nhận. (Độ ẩm, chứ không phải nhiệt độ lạnh, mới là yếu tố quyết định.)"
+    }
+  ]
+}

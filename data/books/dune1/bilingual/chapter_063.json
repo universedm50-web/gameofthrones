@@ -1,0 +1,1644 @@
+{
+  "chapter_id": "chapter_063",
+  "source_file": "xhtml/terminology.xhtml",
+  "title_en": "Terminology of the Imperium",
+  "title_vi": "Terminology of the Imperium",
+  "section_type": "appendix",
+  "paragraphs": [
+    {
+      "id": "c063_p0001",
+      "en": "In studying the Imperium, Arrakis, and the whole culture which produced Muad’Dib, many unfamiliar terms occur. To increase understanding is a laudable goal, hence the definitions and explanations given below.",
+      "vi": "Trong quá trình nghiên cứu về Đế Quốc, Arrakis và toàn bộ nền văn hóa đã sản sinh ra Muad’Dib, nhiều thuật ngữ xa lạ sẽ xuất hiện. Việc nâng cao hiểu biết là một mục tiêu đáng tán dương, do đó các định nghĩa và giải thích được đưa ra dưới đây."
+    },
+    {
+      "id": "c063_p0002",
+      "en": "A",
+      "vi": "A"
+    },
+    {
+      "id": "c063_p0003",
+      "en": "ABA: loose robe worn by Fremen women; usually black.",
+      "vi": "ABA: loại áo choàng rộng của phụ nữ Fremen; thường có màu đen."
+    },
+    {
+      "id": "c063_p0004",
+      "en": "ACH: left turn: a worm steersman’s call.",
+      "vi": "ACH: rẽ trái: hiệu lệnh của người điều khiển giun cát."
+    },
+    {
+      "id": "c063_p0005",
+      "en": "ADAB: the demanding memory that comes upon you of itself.",
+      "vi": "ADAB: ký ức đòi hỏi xuất hiện trong tâm trí một cách tự nhiên."
+    },
+    {
+      "id": "c063_p0006",
+      "en": "AKARSO: a plant native to Sikun (of 70 Ophiuchi A) characterized by almost oblong leaves. Its green and white stripes indicate the constant multiple condition of parallel active and dormant chlorophyll regions.",
+      "vi": "AKARSO: một loài thực vật bản địa của Sikun (thuộc hệ 70 Ophiuchi A), đặc trưng bởi những chiếc lá gần như hình chữ nhật. Các sọc xanh và trắng của nó biểu thị trạng thái đa điều kiện liên tục của các vùng diệp lục đang hoạt động và đang ngủ đông."
+    },
+    {
+      "id": "c063_p0007",
+      "en": "ALAM AL-MITHAL: the mystical world of similitudes where all physical limitations are removed.",
+      "vi": "ALAM AL-MITHAL: thế giới huyền bí của những sự tương đồng, nơi mọi giới hạn vật lý đều bị xóa bỏ."
+    },
+    {
+      "id": "c063_p0008",
+      "en": "AL-LAT: mankind’s original sun; by usage: any planet’s primary.",
+      "vi": "AL-LAT: mặt trời nguyên thủy của nhân loại; theo cách dùng: ngôi sao chủ của bất kỳ hành tinh nào."
+    },
+    {
+      "id": "c063_p0009",
+      "en": "AMPOLIROS: the legendary “Flying Dutchman” of space.",
+      "vi": "AMPOLIROS: “Người Hà Lan bay” huyền thoại trong không gian."
+    },
+    {
+      "id": "c063_p0010",
+      "en": "AMTAL or AMTAL RULE: a common rule on primitive worlds under which something is tested to determine its limits or defects. Commonly: testing to destruction.",
+      "vi": "AMTAL hoặc QUY TẮC AMTAL: một quy tắc phổ biến trên các thế giới nguyên thủy, theo đó một vật thể được thử nghiệm để xác định giới hạn hoặc khiếm khuyết của nó. Thường hiểu là: thử nghiệm cho đến khi phá hủy."
+    },
+    {
+      "id": "c063_p0011",
+      "en": "AQL: the test of reason. Originally, the “Seven Mystic Questions” beginning: “Who is it that thinks?”",
+      "vi": "AQL: bài kiểm tra lý trí. Ban đầu là “Bảy câu hỏi huyền bí” bắt đầu bằng: “Ai là kẻ đang suy nghĩ?”"
+    },
+    {
+      "id": "c063_p0012",
+      "en": "ARRAKEEN: first settlement on Arrakis; long-time seat of planetary government.",
+      "vi": "ARRAKEEN: khu định cư đầu tiên trên Arrakis; trụ sở lâu đời của chính quyền hành tinh."
+    },
+    {
+      "id": "c063_p0013",
+      "en": "ARRAKIS: the planet known as Dune; third planet of Canopus.",
+      "vi": "ARRAKIS: hành tinh được biết đến với tên gọi Dune; hành tinh thứ ba của Canopus."
+    },
+    {
+      "id": "c063_p0014",
+      "en": "ASSASSINS’ HANDBOOK: Third-century compilation of poisons commonly used in a War of Assassins. Later expanded to include those deadly devices permitted under the Guild Peace and Great Convention.",
+      "vi": "SỔ TAY SÁT THỦ: Tuyển tập các loại độc dược thường dùng trong Chiến tranh Sát thủ từ thế kỷ thứ ba. Sau này được mở rộng để bao gồm cả những thiết bị chết người được cho phép theo Hòa ước Hiệp hội và Công ước Đại đế."
+    },
+    {
+      "id": "c063_p0015",
+      "en": "AULIYA: In the Zensunni Wanderers’ religion, the female at the left hand of God; God’s handmaiden.",
+      "vi": "AULIYA: Trong tôn giáo của những người Zensunni lãng du, là người phụ nữ bên tay trái của Chúa; nữ tỳ của Chúa."
+    },
+    {
+      "id": "c063_p0016",
+      "en": "AUMAS: poison administered in food. (Specifically: poison in solid food.) In some dialects: Chaumas.",
+      "vi": "AUMAS: chất độc được đưa vào thức ăn. (Cụ thể là: chất độc trong thức ăn rắn.) Trong một số phương ngữ: Chaumas."
+    },
+    {
+      "id": "c063_p0017",
+      "en": "AYAT: the signs of life. (*See* Burhan.)",
+      "vi": "AYAT: những dấu hiệu của sự sống. (*Xem* Burhan.)"
+    },
+    {
+      "id": "c063_p0018",
+      "en": "B",
+      "vi": "B"
+    },
+    {
+      "id": "c063_p0019",
+      "en": "BAKKA: in Fremen legend, the weeper who mourns for all mankind.",
+      "vi": "BAKKA: trong truyền thuyết Fremen, người than khóc cho toàn thể nhân loại."
+    },
+    {
+      "id": "c063_p0020",
+      "en": "BAKLAWA: a heavy pastry made with date syrup.",
+      "vi": "BAKLAWA: một loại bánh ngọt đậm đà làm từ siro chà là."
+    },
+    {
+      "id": "c063_p0021",
+      "en": "BALISET: a nine-stringed musical instrument, lineal descendant of the zithra, tuned to the Chusuk scale and played by strumming. Favorite instrument of Imperial troubadors.",
+      "vi": "BALISET: một nhạc cụ chín dây, hậu duệ trực hệ của đàn zithra, được chỉnh âm theo thang âm Chusuk và chơi bằng cách gảy. Đây là nhạc cụ ưa thích của các nghệ sĩ hát rong Đế Quốc."
+    },
+    {
+      "id": "c063_p0022",
+      "en": "BARADYE PISTOL: a static-charge dust gun developed on Arrakis for laying down a large dye marker area on sand.",
+      "vi": "SÚNG BARADYE: một loại súng phun bụi tích điện tĩnh, được phát triển trên Arrakis để đánh dấu một vùng diện tích lớn trên cát bằng thuốc nhuộm."
+    },
+    {
+      "id": "c063_p0023",
+      "en": "BARAKA: a living holy man of magical powers.",
+      "vi": "BARAKA: một vị thánh sống sở hữu những quyền năng huyền bí."
+    },
+    {
+      "id": "c063_p0024",
+      "en": "BASHAR (often Colonel Bashar): an officer of the Sardaukar a fractional point above Colonel in the standardized military classification. Rank created for military ruler of a planetary subdistrict. (Bashar of the Corps is a title reserved strictly for military use.)",
+      "vi": "BASHAR (thường gọi là Đại tá Bashar): một sĩ quan của quân Sardaukar, có cấp bậc cao hơn một chút so với Đại tá trong hệ thống phân loại quân sự tiêu chuẩn. Cấp bậc này được tạo ra cho người cai trị quân sự của một phân khu hành tinh. (Bashar của Quân đoàn là một tước hiệu chỉ dành riêng cho mục đích quân sự.)"
+    },
+    {
+      "id": "c063_p0025",
+      "en": "BATTLE LANGUAGE: any special language of restricted etymology developed for clear-speech communication in warfare.",
+      "vi": "NGÔN NGỮ CHIẾN TRẬN: bất kỳ ngôn ngữ đặc biệt nào có từ nguyên hạn chế, được phát triển để giao tiếp rõ ràng trong chiến tranh."
+    },
+    {
+      "id": "c063_p0026",
+      "en": "BEDWINE: *see* Ichwan Bedwine.",
+      "vi": "BEDWINE: *xem* Ichwan Bedwine."
+    },
+    {
+      "id": "c063_p0027",
+      "en": "BELA TEGEUSE: fifth planet of Kuentsing: third stopping place of the Zensunni (Fremen) forced migration.",
+      "vi": "BELA TEGEUSE: hành tinh thứ năm của Kuentsing: điểm dừng chân thứ ba trong cuộc di cư cưỡng bức của người Zensunni (Fremen)."
+    },
+    {
+      "id": "c063_p0028",
+      "en": "BENE GESSERIT: the ancient school of mental and physical training established primarily for female students after the Butlerian Jihad destroyed the so-called “thinking machines” and robots.",
+      "vi": "BENE GESSERIT: trường phái rèn luyện tinh thần và thể chất cổ xưa, được thành lập chủ yếu cho các học viên nữ sau khi Cuộc Thánh chiến Butlerian tiêu diệt cái gọi là “máy móc tư duy” và robot."
+    },
+    {
+      "id": "c063_p0029",
+      "en": "B.G.: idiomatic for Bene Gesserit except when used with a date. With a date it signifies Before Guild and identifies the Imperial dating system based on the genesis of the Spacing Guild’s monopoly.",
+      "vi": "B.G.: từ viết tắt thông dụng cho Bene Gesserit, ngoại trừ khi được dùng kèm với một ngày tháng. Khi đi kèm ngày tháng, nó có nghĩa là Trước Hiệp hội (Before Guild) và xác định hệ thống định ngày của Đế Quốc dựa trên sự khởi đầu của sự độc quyền từ Hiệp hội Không gian (Spacing Guild)."
+    },
+    {
+      "id": "c063_p0030",
+      "en": "BHOTANI JIB: *see* Chakobsa.",
+      "vi": "BHOTANI JIB: *xem* Chakobsa."
+    },
+    {
+      "id": "c063_p0031",
+      "en": "BI-LA KAIFA: Amen. (Literally: “Nothing further need be explained.”)",
+      "vi": "BI-LA KAIFA: Amen. (Nghĩa đen: “Không cần giải thích gì thêm.”)"
+    },
+    {
+      "id": "c063_p0032",
+      "en": "BINDU: relating to the human nervous system, especially to nerve training. Often expressed as Bindu-nervature. (*See* Prana.)",
+      "vi": "BINDU: liên quan đến hệ thần kinh con người, đặc biệt là việc rèn luyện thần kinh. Thường được diễn đạt là hệ thần kinh Bindu. (*Xem* Prana.)"
+    },
+    {
+      "id": "c063_p0033",
+      "en": "BINDU SUSPENSION: a special form of catalepsis, self-induced.",
+      "vi": "BINDU SUSPENSION: một dạng đặc biệt của trạng thái co cứng cơ thể, do tự thân tạo ra."
+    },
+    {
+      "id": "c063_p0034",
+      "en": "BLED: flat, open desert.",
+      "vi": "BLED: vùng sa mạc bằng phẳng, trống trải."
+    },
+    {
+      "id": "c063_p0035",
+      "en": "BOURKA: insulated mantle worn by Fremen in the open desert.",
+      "vi": "BOURKA: chiếc áo choàng cách nhiệt được người Fremen mặc khi ở ngoài sa mạc."
+    },
+    {
+      "id": "c063_p0036",
+      "en": "BURHAN: the proofs of life. (Commonly: the ayat and burhan of life. *See* Ayat.)",
+      "vi": "BURHAN: những bằng chứng của sự sống. (Thông thường: ayat và burhan của sự sống. *Xem* Ayat.)"
+    },
+    {
+      "id": "c063_p0037",
+      "en": "BURSEG: a commanding general of the Sardaukar.",
+      "vi": "BURSEG: một vị tướng chỉ huy của quân Sardaukar."
+    },
+    {
+      "id": "c063_p0038",
+      "en": "BUTLERIAN JIHAD: *see* Jihad, Butlerian (*also* Great Revolt).",
+      "vi": "CUỘC THÁNH CHIẾN BUTLERIAN: *xem* Jihad, Butlerian (*còn gọi là* Cuộc Đại Khởi Nghĩa)."
+    },
+    {
+      "id": "c063_p0039",
+      "en": "C",
+      "vi": "C"
+    },
+    {
+      "id": "c063_p0040",
+      "en": "CAID: Sardaukar officer rank given to a military official whose duties call mostly for dealings with civilians; a military governorship over a full planetary district; above the rank of Bashar but not equal to a Burseg.",
+      "vi": "CAID: cấp bậc sĩ quan Sardaukar dành cho một quan chức quân sự có nhiệm vụ chủ yếu là giao thiệp với dân thường; một chức thống đốc quân sự cai quản toàn bộ một phân khu hành tinh; cao hơn cấp Bashar nhưng không ngang hàng với Burseg."
+    },
+    {
+      "id": "c063_p0041",
+      "en": "CALADAN: third planet of Delta Pavonis; birthworld of Paul-Muad’Dib.",
+      "vi": "CALADAN: hành tinh thứ ba của hệ Delta Pavonis; quê hương của Paul-Muad’Dib."
+    },
+    {
+      "id": "c063_p0042",
+      "en": "CANTO and RESPONDU: an invocation rite, part of the panoplia propheticus of the Missionaria Protectiva.",
+      "vi": "CANTO và RESPONDU: một nghi thức khấn nguyện, một phần trong bộ panoplia propheticus của Missionaria Protectiva."
+    },
+    {
+      "id": "c063_p0043",
+      "en": "CARRYALL: a flying wing (commonly “wing”), the aerial workhorse of Arrakis, used to transport large spice mining, hunting, and refining equipment.",
+      "vi": "CARRYALL: một loại phi cơ cánh bay (thường gọi là \"cánh\"), phương tiện vận tải chủ lực trên không của Arrakis, dùng để vận chuyển các thiết bị khai thác, săn tìm và tinh chế hương liệu quy mô lớn."
+    },
+    {
+      "id": "c063_p0044",
+      "en": "CATCHPOCKET: any stillsuit pocket where filtered water is caught and stored.",
+      "vi": "CATCHPOCKET: bất kỳ túi chứa nào trên bộ đồ lọc nước (stillsuit) nơi nước đã lọc được thu gom và lưu trữ."
+    },
+    {
+      "id": "c063_p0045",
+      "en": "CHAKOBSA: the so-called “magnetic language” derived in part from the ancient Bhotani (Bhotani Jib—jib meaning dialect). A collection of ancient dialects modified by needs of secrecy, but chiefly the hunting language of the Bhotani, the hired assassins of the first Wars of Assassins.",
+      "vi": "CHAKOBSA: cái gọi là \"ngôn ngữ từ tính\" bắt nguồn một phần từ tiếng Bhotani cổ (Bhotani Jib—jib nghĩa là phương ngữ). Một tập hợp các phương ngữ cổ được sửa đổi theo nhu cầu giữ bí mật, nhưng chủ yếu là ngôn ngữ săn bắn của người Bhotani, những sát thủ được thuê trong các cuộc Chiến tranh Sát thủ đầu tiên."
+    },
+    {
+      "id": "c063_p0046",
+      "en": "CHAUMAS: (Aumas in some dialects): poison in solid food as distinguished from poison administered in some other way.",
+      "vi": "CHAUMAS: (Aumas trong một số phương ngữ): chất độc trong thức ăn rắn, khác với chất độc được đưa vào cơ thể bằng các cách khác."
+    },
+    {
+      "id": "c063_p0047",
+      "en": "CHAUMURKY (Musky or Murky in some dialects): poison administered in a drink.",
+      "vi": "CHAUMURKY (Musky hoặc Murky trong một số phương ngữ): chất độc được đưa vào cơ thể qua đồ uống."
+    },
+    {
+      "id": "c063_p0048",
+      "en": "CHEOPS: pyramid chess; nine-level chess with the double object of putting your queen at the apex and the opponent’s king in check.",
+      "vi": "CHEOPS: cờ vua kim tự tháp; loại cờ vua chín tầng với mục tiêu kép là đưa quân hậu lên đỉnh và chiếu tướng quân vua của đối phương."
+    },
+    {
+      "id": "c063_p0049",
+      "en": "CHEREM: a brotherhood of hate (usually for revenge).",
+      "vi": "CHEREM: một hội huynh đệ thù hận (thường là để trả thù)."
+    },
+    {
+      "id": "c063_p0050",
+      "en": "CHOAM: acronym for Combine Honnete Ober Advancer Mercantiles—the universal development corporation controlled by the Emperor and Great Houses with the Guild and Bene Gesserit as silent partners.",
+      "vi": "CHOAM: từ viết tắt của Combine Honnete Ober Advancer Mercantiles—tập đoàn phát triển toàn cầu do Hoàng đế và các Đại gia tộc kiểm soát, với Hiệp hội Không gian (Spacing Guild) và Bene Gesserit là các đối tác thầm lặng."
+    },
+    {
+      "id": "c063_p0051",
+      "en": "CHUSUK: fourth planet of Theta Shalish; the so-called “Music Planet” noted for the quality of its musical instruments. (*See* Varota.)",
+      "vi": "CHUSUK: hành tinh thứ tư của hệ Theta Shalish; cái gọi là \"Hành tinh Âm nhạc\" nổi tiếng với chất lượng các nhạc cụ của nó. (*Xem* Varota.)"
+    },
+    {
+      "id": "c063_p0052",
+      "en": "CIELAGO: any modified *Chiroptera* of Arrakis adapted to carry distrans messages.",
+      "vi": "CIELAGO: bất kỳ loài *Chiroptera* (dơi) nào trên Arrakis đã được biến đổi để mang các thông điệp distrans."
+    },
+    {
+      "id": "c063_p0053",
+      "en": "CONE OF SILENCE: the field of a distorter that limits the carrying power of the voice or any other vibrator by damping the vibrations with an image-vibration 180 degrees out of phase.",
+      "vi": "CONE OF SILENCE: trường của một thiết bị làm nhiễu, giới hạn khả năng truyền âm của giọng nói hoặc bất kỳ nguồn rung động nào bằng cách triệt tiêu các rung động đó với một rung động hình ảnh lệch pha 180 độ."
+    },
+    {
+      "id": "c063_p0054",
+      "en": "CORIOLIS STORM: any major sandstorm on Arrakis where winds across the open flatlands are amplified by the planet’s own revolutionary motion to reach speeds up to 700 kilometers per hour.",
+      "vi": "CORIOLIS STORM: bất kỳ cơn bão cát lớn nào trên Arrakis, nơi gió thổi qua các vùng bình nguyên trống trải được khuếch đại bởi chuyển động tự quay của hành tinh, đạt tốc độ lên tới 700 km/giờ."
+    },
+    {
+      "id": "c063_p0055",
+      "en": "CORRIN, BATTLE OF: the space battle from which the Imperial House Corrino took its name. The battle fought near Sigma Draconis in the year 88 B.G. settled the ascendancy of the ruling House from Salusa Secundus.",
+      "vi": "CORRIN, TRẬN CHIẾN: trận chiến không gian mà từ đó Gia tộc Hoàng gia Corrino lấy tên. Trận chiến diễn ra gần Sigma Draconis vào năm 88 B.G. đã định đoạt sự thống trị của Gia tộc cai trị đến từ Salusa Secundus."
+    },
+    {
+      "id": "c063_p0056",
+      "en": "COUSINES: blood relations beyond cousins.",
+      "vi": "COUSINES: quan hệ huyết thống xa hơn anh em họ."
+    },
+    {
+      "id": "c063_p0057",
+      "en": "CRUSHERS: military space vessels composed of many smaller vessels locked together and designed to fall on an enemy position, crushing it.",
+      "vi": "CRUSHERS: các tàu không gian quân sự bao gồm nhiều tàu nhỏ hơn liên kết lại với nhau, được thiết kế để rơi xuống vị trí của kẻ thù nhằm nghiền nát chúng."
+    },
+    {
+      "id": "c063_p0058",
+      "en": "CRYSKNIFE: the sacred knife of the Fremen on Arrakis. It is manufactured in two forms from teeth taken from dead sandworms. The two forms are “fixed” and “unfixed.” An unfixed knife requires proximity to a human body’s electrical field to prevent disintegration. Fixed knives are treated for storage. All are about 20 centimeters long.",
+      "vi": "CRYSKNIFE: con dao thiêng liêng của người Fremen trên Arrakis. Nó được chế tạo theo hai dạng từ răng của những con giun cát đã chết. Hai dạng đó là \"cố định\" và \"không cố định\". Một con dao không cố định đòi hỏi phải ở gần trường điện từ của cơ thể người để tránh bị phân rã. Dao cố định đã được xử lý để lưu trữ. Tất cả đều dài khoảng 20 cm."
+    },
+    {
+      "id": "c063_p0059",
+      "en": "CUTTERAY: short-range version of lasgun used mostly as a cutting tool and surgeon’s scalpel.",
+      "vi": "CUTTERAY: phiên bản tầm ngắn của súng laser (lasgun), chủ yếu được sử dụng như một công cụ cắt và dao mổ của bác sĩ phẫu thuật."
+    },
+    {
+      "id": "c063_p0060",
+      "en": "D",
+      "vi": "D"
+    },
+    {
+      "id": "c063_p0061",
+      "en": "DAR AL-HIKMAN: school of religious translation or interpretation.",
+      "vi": "DAR AL-HIKMAN: trường phái dịch thuật hoặc diễn giải tôn giáo."
+    },
+    {
+      "id": "c063_p0062",
+      "en": "DARK THINGS: idiomatic for the infectious superstitions taught by the Missionaria Protectiva to susceptible civilizations.",
+      "vi": "DARK THINGS (NHỮNG THỨ TỐI TĂM): thuật ngữ chỉ những mê tín dị đoan mang tính lây nhiễm do Missionaria Protectiva gieo rắc vào các nền văn minh dễ bị thao túng."
+    },
+    {
+      "id": "c063_p0063",
+      "en": "DEATH TRIPOD: originally, the tripod upon which desert executioners hanged their victims. By usage: the three members of a Cherem sworn to the same revenge.",
+      "vi": "DEATH TRIPOD (KIỀNG BA CHÂN TỬ THẦN): nguyên gốc là cái giá ba chân mà những kẻ hành quyết trên sa mạc dùng để treo cổ nạn nhân. Theo cách dùng thông thường: chỉ ba thành viên của một Cherem cùng thề thực hiện một mối thù."
+    },
+    {
+      "id": "c063_p0064",
+      "en": "DEMIBROTHERS: sons of concubines in the same household and certified as having the same father.",
+      "vi": "DEMIBROTHERS (BÁN HUYNH ĐỆ): những người con của các phi tần trong cùng một gia đình và được xác nhận là có cùng cha."
+    },
+    {
+      "id": "c063_p0065",
+      "en": "DERCH: right turn; a worm steersman’s call.",
+      "vi": "DERCH: rẽ phải; hiệu lệnh của người điều khiển giun cát."
+    },
+    {
+      "id": "c063_p0066",
+      "en": "DEW COLLECTORS or DEW PRECIPITATORS: not to be confused with dew gatherers. Collectors or precipitators are egg-shaped devices about four centimeters on the long axis. They are made of chromoplastic that turns a reflecting white when subjected to light, and reverts to transparency in darkness. The collector forms a markedly cold surface upon which dawn dew will precipitate. They are used by Fremen to line concave planting depressions where they provide a small but reliable source of water.",
+      "vi": "DEW COLLECTORS (THIẾT BỊ THU SƯƠNG) hoặc DEW PRECIPITATORS (THIẾT BỊ NGƯNG TỤ SƯƠNG): không nên nhầm lẫn với người thu gom sương. Thiết bị này có hình quả trứng, dài khoảng bốn centimet. Chúng được làm từ nhựa crom có khả năng phản chiếu màu trắng khi tiếp xúc với ánh sáng và trở nên trong suốt trong bóng tối. Thiết bị tạo ra một bề mặt cực lạnh để sương sớm ngưng tụ lại. Người Fremen sử dụng chúng để lót các hố trồng cây lõm xuống, tạo thành một nguồn nước nhỏ nhưng đáng tin cậy."
+    },
+    {
+      "id": "c063_p0067",
+      "en": "DEW GATHERERS: workers who reap dew from the plants of Arrakis, using a scythelike dew reaper.",
+      "vi": "DEW GATHERERS (NGƯỜI THU GOM SƯƠNG): những công nhân thu hoạch sương từ các loài thực vật trên Arrakis bằng cách sử dụng một loại liềm thu sương."
+    },
+    {
+      "id": "c063_p0068",
+      "en": "DICTUM FAMILIA: that rule of the Great Convention which prohibits the slaying of a royal person or member of a Great House by informal treachery. The rule sets up the formal outline and limits the means of assassination.",
+      "vi": "DICTUM FAMILIA: quy tắc của Đại Công ước nghiêm cấm việc sát hại một nhân vật hoàng gia hoặc thành viên của một Gia tộc lớn bằng các thủ đoạn phản trắc không chính thức. Quy tắc này thiết lập khuôn khổ chính thức và giới hạn các phương thức ám sát."
+    },
+    {
+      "id": "c063_p0069",
+      "en": "DISTRANS: a device for producing a temporary neural imprint on the nervous system of *Chiroptera* or birds. The creature’s normal cry then carries the message imprint which can be sorted from that carrier wave by another distrans.",
+      "vi": "DISTRANS: một thiết bị dùng để tạo dấu ấn thần kinh tạm thời lên hệ thần kinh của loài *Chiroptera* (dơi) hoặc các loài chim. Tiếng kêu tự nhiên của sinh vật đó sau đó sẽ mang theo thông điệp đã được ghi dấu, thông điệp này có thể được giải mã từ sóng mang đó bởi một thiết bị distrans khác."
+    },
+    {
+      "id": "c063_p0070",
+      "en": "DOORSEAL: a portable plastic hermetic seal used for moisture security in Fremen overday cave camps.",
+      "vi": "DOORSEAL (CỬA KÍN): một loại gioăng nhựa di động dùng để bảo vệ độ ẩm trong các hang trại của người Fremen vào ban ngày."
+    },
+    {
+      "id": "c063_p0071",
+      "en": "DRUM SAND: impaction of sand in such a way that any sudden blow against its surface produces a distinct drum sound.",
+      "vi": "DRUM SAND (CÁT TRỐNG): hiện tượng cát bị nén chặt đến mức bất kỳ cú va đập đột ngột nào lên bề mặt của nó cũng tạo ra âm thanh như tiếng trống."
+    },
+    {
+      "id": "c063_p0072",
+      "en": "DUMP BOXES: the general term for any cargo container of irregular shape and equipped with ablation surfaces and suspensor damping system. They are used to dump material from space onto a planet’s surface.",
+      "vi": "DUMP BOXES (THÙNG THẢ HÀNG): thuật ngữ chung cho bất kỳ thùng chứa hàng hóa nào có hình dạng bất thường, được trang bị bề mặt chịu nhiệt và hệ thống giảm chấn phản trọng lực. Chúng được sử dụng để thả vật liệu từ không gian xuống bề mặt hành tinh."
+    },
+    {
+      "id": "c063_p0073",
+      "en": "DUNE MEN: idiomatic for open sand workers, spice hunters and the like on Arrakis. Sandworkers. Spiceworkers.",
+      "vi": "DUNE MEN (NGƯỜI XỨ CÁT): thuật ngữ chỉ những người làm việc trên sa mạc, thợ săn hương liệu và những người tương tự trên Arrakis. Công nhân sa mạc. Công nhân hương liệu."
+    },
+    {
+      "id": "c063_p0074",
+      "en": "DUST CHASM: any deep crevasse or depression on the desert of Arrakis that has been filled with dust not apparently different from the surrounding surface; a deadly trap because human or animal will sink in it and smother. (*See* Tidal Dust Basin.)",
+      "vi": "DUST CHASM (VỰC BỤI): bất kỳ khe nứt hoặc chỗ trũng sâu nào trên sa mạc Arrakis đã bị lấp đầy bởi lớp bụi trông không khác biệt với bề mặt xung quanh; một cái bẫy chết người vì con người hoặc động vật sẽ lún xuống và bị ngạt thở. (*Xem* Tidal Dust Basin.)"
+    },
+    {
+      "id": "c063_p0075",
+      "en": "E",
+      "vi": "E"
+    },
+    {
+      "id": "c063_p0076",
+      "en": "ECAZ: fourth planet of Alpha Centauri B; the sculptors’ paradise, so called because it is the home of *fogwood,* the plant growth capable of being shaped in situ solely by the power of human thought.",
+      "vi": "ECAZ: hành tinh thứ tư của Alpha Centauri B; thiên đường của các nhà điêu khắc, được gọi như vậy vì đây là quê hương của *fogwood*, loài thực vật có khả năng được định hình tại chỗ chỉ bằng sức mạnh tư duy của con người."
+    },
+    {
+      "id": "c063_p0077",
+      "en": "EGO-LIKENESS: portraiture reproduced through a shigawire projector that is capable of reproducing subtle movements said to convey the ego essence.",
+      "vi": "EGO-LIKENESS (CHÂN DUNG CÁI TÔI): bức chân dung được tái tạo thông qua máy chiếu shigawire, có khả năng tái hiện những cử động tinh tế được cho là truyền tải được bản chất cái tôi của chủ thể."
+    },
+    {
+      "id": "c063_p0078",
+      "en": "ELACCA DRUG: narcotic formed by burning blood-grained elacca wood of Ecas. Its effect is to remove most of the will to self-preservation. Druggee skin shows a characteristic carrot color. Commonly used to prepare slave-gladiators for the ring.",
+      "vi": "ELACCA DRUG: loại ma túy được tạo ra bằng cách đốt gỗ elacca có vân máu của hành tinh Ecas. Tác dụng của nó là loại bỏ hầu hết ý chí sinh tồn. Da của người sử dụng thuốc có màu cà rốt đặc trưng. Thường được dùng để chuẩn bị cho các nô lệ đấu sĩ trước khi bước vào võ đài."
+    },
+    {
+      "id": "c063_p0079",
+      "en": "EL-SAYAL: the “rain of sand.” A fall of dust which has been carried to medium altitude (around 2,000 meters) by a coriolis storm. El-sayals frequently bring moisture to ground level.",
+      "vi": "EL-SAYAL: \"cơn mưa cát\". Một đợt bụi rơi xuống sau khi bị bão coriolis cuốn lên độ cao trung bình (khoảng 2.000 mét). El-sayal thường mang theo độ ẩm xuống đến mặt đất."
+    },
+    {
+      "id": "c063_p0080",
+      "en": "ERG: an extensive dune area, a sea of sand.",
+      "vi": "ERG: một vùng cồn cát rộng lớn, một biển cát."
+    },
+    {
+      "id": "c063_p0081",
+      "en": "F",
+      "vi": "F"
+    },
+    {
+      "id": "c063_p0082",
+      "en": "FAI: the water tribute, chief specie of tax on Arrakis.",
+      "vi": "FAI: thuế nước, loại thuế chính trên Arrakis."
+    },
+    {
+      "id": "c063_p0083",
+      "en": "FANMETAL: metal formed by the growing of jasmium crystals in duraluminum; noted for extreme tensile strength in relationship to weight. Name derives from its common use in collapsible structures that are opened by “fanning” them out.",
+      "vi": "FANMETAL: kim loại được tạo ra bằng cách nuôi cấy các tinh thể jasmium trong duralumin; nổi tiếng vì độ bền kéo cực cao so với trọng lượng. Tên gọi bắt nguồn từ việc nó thường được dùng trong các cấu trúc có thể gấp gọn bằng cách \"xòe\" (fan) ra."
+    },
+    {
+      "id": "c063_p0084",
+      "en": "FAUFRELUCHES: the rigid rule of class distinction enforced by the Imperium. “A place for every man and every man in his place.”",
+      "vi": "FAUFRELUCHES: quy tắc phân chia giai cấp cứng nhắc do Đế Quốc áp đặt. \"Mỗi người một vị trí và mỗi người ở đúng vị trí của mình.\""
+    },
+    {
+      "id": "c063_p0085",
+      "en": "FEDAYKIN: Fremen death commandos; historically: a group formed and pledged to give their lives to right a wrong.",
+      "vi": "FEDAYKIN: biệt đội cảm tử của người Fremen; theo lịch sử: một nhóm được thành lập và thề hiến dâng mạng sống để đòi lại công lý."
+    },
+    {
+      "id": "c063_p0086",
+      "en": "FILMBOOK: any shigawire imprint used in training and carrying a mnemonic pulse.",
+      "vi": "FILMBOOK: bất kỳ bản in shigawire nào được sử dụng trong huấn luyện và mang theo xung ghi nhớ."
+    },
+    {
+      "id": "c063_p0087",
+      "en": "FILT-PLUG: a nose filter unit worn with a stillsuit to capture moisture from the exhaled breath.",
+      "vi": "FILT-PLUG: bộ lọc mũi được đeo cùng với bộ đồ lọc nước (stillsuit) để giữ lại độ ẩm từ hơi thở ra."
+    },
+    {
+      "id": "c063_p0088",
+      "en": "FIQH: knowledge, religious law; one of the half-legendary origins of the Zensunni Wanderers’ religion.",
+      "vi": "FIQH: tri thức, luật tôn giáo; một trong những nguồn gốc nửa huyền thoại của tôn giáo những Người Lữ Hành Zensunni."
+    },
+    {
+      "id": "c063_p0089",
+      "en": "FIRE, PILLAR OF: a simple pyrocket for signaling across the open desert.",
+      "vi": "FIRE, PILLAR OF: một loại tên lửa pháo hoa đơn giản dùng để phát tín hiệu trên sa mạc."
+    },
+    {
+      "id": "c063_p0090",
+      "en": "FIRST MOON: the major satellite of Arrakis, first to rise in the night; notable for a distinct human fist pattern on its surface.",
+      "vi": "FIRST MOON: vệ tinh lớn của Arrakis, mặt trăng mọc đầu tiên vào ban đêm; nổi bật với hình dạng giống bàn tay người trên bề mặt."
+    },
+    {
+      "id": "c063_p0091",
+      "en": "FREE TRADERS: idiomatic for smugglers.",
+      "vi": "FREE TRADERS: thuật ngữ thông tục chỉ những kẻ buôn lậu."
+    },
+    {
+      "id": "c063_p0092",
+      "en": "FREMEN: the free tribes of Arrakis, dwellers in the desert, remnants of the Zensunni Wanderers. (“Sand Pirates” according to the Imperial Dictionary.)",
+      "vi": "FREMEN: các bộ lạc tự do trên Arrakis, những cư dân sa mạc, hậu duệ của những Người Lữ Hành Zensunni. (\"Cướp biển cát\" theo Từ điển Đế Quốc.)"
+    },
+    {
+      "id": "c063_p0093",
+      "en": "FREMKIT: desert survival kit of Fremen manufacture.",
+      "vi": "FREMKIT: bộ dụng cụ sinh tồn trên sa mạc do người Fremen chế tạo."
+    },
+    {
+      "id": "c063_p0094",
+      "en": "FRIGATE: largest spaceship that can be grounded on a planet and taken off in one piece.",
+      "vi": "FRIGATE: loại tàu vũ trụ lớn nhất có thể hạ cánh xuống hành tinh và cất cánh nguyên vẹn."
+    },
+    {
+      "id": "c063_p0095",
+      "en": "G",
+      "vi": "G"
+    },
+    {
+      "id": "c063_p0096",
+      "en": "GALACH: official language of the Imperium. Hybrid Inglo-Slavic with strong traces of cultural-specialization terms adopted during the long chain of human migrations.",
+      "vi": "GALACH: ngôn ngữ chính thức của Đế Quốc. Một dạng lai giữa tiếng Anh-Slavic với những dấu vết đậm nét của các thuật ngữ chuyên biệt về văn hóa được tiếp nhận trong suốt chuỗi di cư dài đằng đẵng của nhân loại."
+    },
+    {
+      "id": "c063_p0097",
+      "en": "GAMONT: third planet of Niushe; noted for its hedonistic culture and exotic sexual practices.",
+      "vi": "GAMONT: hành tinh thứ ba của Niushe; nổi tiếng với nền văn hóa hưởng lạc và các thực hành tình dục kỳ lạ."
+    },
+    {
+      "id": "c063_p0098",
+      "en": "GARE: butte.",
+      "vi": "GARE: đồi đá cô lập (butte)."
+    },
+    {
+      "id": "c063_p0099",
+      "en": "GATHERING: distinguished from Council Gathering. It is a formal convocation of Fremen leaders to witness a combat that determines tribal leadership. (A Council Gathering is an assembly to arrive at decisions involving all the tribes.)",
+      "vi": "GATHERING: phân biệt với Hội đồng Gathering. Đây là một cuộc triệu tập chính thức của các thủ lĩnh Fremen để chứng kiến một trận chiến quyết định quyền lãnh đạo bộ lạc. (Hội đồng Gathering là một cuộc họp để đưa ra các quyết định liên quan đến tất cả các bộ lạc.)"
+    },
+    {
+      "id": "c063_p0100",
+      "en": "GEYRAT: straight ahead; a worm steersman’s call.",
+      "vi": "GEYRAT: đi thẳng; một hiệu lệnh của người điều khiển giun cát."
+    },
+    {
+      "id": "c063_p0101",
+      "en": "GHAFLA: giving oneself up to gadfly distractions. Thus: a changeable person, one not to be trusted.",
+      "vi": "GHAFLA: sự buông thả bản thân vào những xao nhãng vụn vặt. Do đó: chỉ một người hay thay đổi, không đáng tin cậy."
+    },
+    {
+      "id": "c063_p0102",
+      "en": "GHANIMA: something acquired in battle or single combat. Commonly, a memento of combat kept only to stir the memory.",
+      "vi": "GHANIMA: thứ đoạt được trong chiến trận hoặc đấu tay đôi. Thường là một kỷ vật chiến đấu được giữ lại chỉ để khơi gợi ký ức."
+    },
+    {
+      "id": "c063_p0103",
+      "en": "GIEDI PRIME: the planet of Ophiuchi B (36), homeworld of House Harkonnen. A median-viable planet with a low active-photosynthesis range.",
+      "vi": "GIEDI PRIME: hành tinh của hệ Ophiuchi B (36), quê hương của Gia tộc Harkonnen. Một hành tinh có khả năng duy trì sự sống ở mức trung bình với phạm vi quang hợp hoạt động thấp."
+    },
+    {
+      "id": "c063_p0104",
+      "en": "GINAZ, HOUSE OF: one-time allies of Duke Leto Atreides. They were defeated in the War of Assassins with Grumman.",
+      "vi": "GINAZ, GIA TỘC: từng là đồng minh của Công tước Leto Atreides. Họ đã bị đánh bại trong Cuộc chiến Sát thủ với Grumman."
+    },
+    {
+      "id": "c063_p0105",
+      "en": "GIUDICHAR: a holy truth. (Commonly seen in the expression Giudichar mantene: an original and supporting truth.)",
+      "vi": "GIUDICHAR: một sự thật thánh thiêng. (Thường thấy trong cụm từ Giudichar mantene: một sự thật nguyên thủy và mang tính xác thực)."
+    },
+    {
+      "id": "c063_p0106",
+      "en": "GLOWGLOBE: suspensor-buoyed illuminating device, self-powered (usually by organic batteries).",
+      "vi": "GLOWGLOBE: thiết bị chiếu sáng được nâng bằng thiết bị phản trọng lực, tự cấp năng lượng (thường bằng pin hữu cơ)."
+    },
+    {
+      "id": "c063_p0107",
+      "en": "GOM JABBAR: the high-handed enemy; that specific poison needle tipped with meta-cyanide used by Bene Gesserit Proctors in the death-alternative test of human awareness.",
+      "vi": "GOM JABBAR: kẻ thù cao tay; chính là chiếc kim độc tẩm meta-cyanide được các Thánh Mẫu (Reverend Mother) của Bene Gesserit sử dụng trong bài kiểm tra nhận thức con người, một lựa chọn thay thế cho cái chết."
+    },
+    {
+      "id": "c063_p0108",
+      "en": "GRABEN: a long geological ditch formed when the ground sinks because of movements in the underlying crustal layers.",
+      "vi": "GRABEN: một rãnh địa chất dài hình thành khi mặt đất sụt xuống do sự chuyển động của các lớp vỏ bên dưới."
+    },
+    {
+      "id": "c063_p0109",
+      "en": "GREAT CONVENTION: the universal truce enforced under the power balance maintained by the Guild, the Great Houses, and the Imperium. Its chief rule prohibits the use of atomic weapons against human targets. Each rule of the Great Convention begins: “The forms must be obeyed….”",
+      "vi": "ĐẠI CÔNG ƯỚC (GREAT CONVENTION): thỏa ước chung được thực thi dưới sự cân bằng quyền lực duy trì bởi Hiệp hội Không gian (Spacing Guild), các Đại Gia tộc và Đế Quốc. Quy tắc chính của nó nghiêm cấm sử dụng vũ khí nguyên tử chống lại các mục tiêu là con người. Mỗi quy tắc của Đại Công ước đều bắt đầu bằng: “Các hình thức phải được tuân thủ…”"
+    },
+    {
+      "id": "c063_p0110",
+      "en": "GREAT MOTHER: the horned goddess, the feminine principle of space (commonly: Mother Space), the feminine face of the male-female-neuter trinity accepted as Supreme Being by many religions within the Imperium.",
+      "vi": "ĐẠI MẪU (GREAT MOTHER): nữ thần có sừng, nguyên lý nữ tính của không gian (thường gọi: Mẹ Không gian), gương mặt nữ tính của bộ ba nam-nữ-trung tính được chấp nhận là Đấng Tối Cao bởi nhiều tôn giáo trong Đế Quốc."
+    },
+    {
+      "id": "c063_p0111",
+      "en": "GREAT REVOLT: common term for the Butlerian Jihad. (*See* Jihad, Butlerian.)",
+      "vi": "ĐẠI NỔI DẬY (GREAT REVOLT): thuật ngữ phổ biến cho Cuộc Thánh chiến Butlerian. (*Xem* Jihad, Butlerian.)"
+    },
+    {
+      "id": "c063_p0112",
+      "en": "GRIDEX PLANE: a differential-charge separator used to remove sand from the melange spice mass; a device of the second stage in spice refining.",
+      "vi": "GRIDEX PLANE: một thiết bị tách điện tích vi sai được sử dụng để loại bỏ cát khỏi khối hương liệu (Melange); một thiết bị thuộc giai đoạn hai trong quá trình tinh chế hương liệu."
+    },
+    {
+      "id": "c063_p0113",
+      "en": "GRUMMAN: second planet of Niushe, noted chiefly for the feud of its ruling House (Moritani) with House Ginaz.",
+      "vi": "GRUMMAN: hành tinh thứ hai của Niushe, nổi tiếng chủ yếu vì mối thù của Gia tộc cai trị nó (Moritani) với Gia tộc Ginaz."
+    },
+    {
+      "id": "c063_p0114",
+      "en": "GUILD: the Spacing Guild, one leg of the political tripod maintaining the Great Convention. The Guild was the second mental-physical training school (*see* Bene Gesserit) after the Butlerian Jihad. The Guild monopoly on space travel and transport and upon international banking is taken as the beginning point of the Imperial Calendar.",
+      "vi": "HIỆP HỘI (GUILD): Hiệp hội Không gian (Spacing Guild), một chân kiềng của thế chân vạc chính trị duy trì Đại Công ước. Hiệp hội là trường đào tạo tinh thần-thể chất thứ hai (*xem* Bene Gesserit) sau Cuộc Thánh chiến Butlerian. Sự độc quyền của Hiệp hội đối với việc du hành và vận chuyển không gian cùng với hệ thống ngân hàng quốc tế được coi là điểm khởi đầu của Lịch Đế Quốc."
+    },
+    {
+      "id": "c063_p0115",
+      "en": "H",
+      "vi": "H"
+    },
+    {
+      "id": "c063_p0116",
+      "en": "HAGAL: the “Jewel Planet” (II Theta Shaowei), mined out in the time of Shaddam I.",
+      "vi": "HAGAL: “Hành tinh Trang sức” (II Theta Shaowei), đã bị khai thác cạn kiệt vào thời Shaddam I."
+    },
+    {
+      "id": "c063_p0117",
+      "en": "HAIIIII-YOH!: command to action; worm steersman’s call.",
+      "vi": "HAIIIII-YOH!: mệnh lệnh hành động; hiệu lệnh của người điều khiển giun cát."
+    },
+    {
+      "id": "c063_p0118",
+      "en": "HAJJ: holy journey.",
+      "vi": "HAJJ: hành trình thánh thiêng."
+    },
+    {
+      "id": "c063_p0119",
+      "en": "HAJRA: journey of seeking.",
+      "vi": "HAJRA: hành trình tìm kiếm."
+    },
+    {
+      "id": "c063_p0120",
+      "en": "HAL YAWM: “Now! At last!” a Fremen exclamation.",
+      "vi": "HAL YAWM: “Ngay bây giờ! Cuối cùng thì cũng đến!” một câu cảm thán của người Fremen."
+    },
+    {
+      "id": "c063_p0121",
+      "en": "HARJ: desert journey, migration.",
+      "vi": "HARJ: hành trình trên sa mạc, cuộc di cư."
+    },
+    {
+      "id": "c063_p0122",
+      "en": "HARMONTHEP: Ingsley gives this as the planet name for the sixth stop in the Zensunni migration. It is supposed to have been a no longer existent satellite of Delta Pavonis.",
+      "vi": "HARMONTHEP: Ingsley ghi chép đây là tên hành tinh dừng chân thứ sáu trong cuộc di cư của người Zensunni. Nó được cho là một vệ tinh không còn tồn tại của Delta Pavonis."
+    },
+    {
+      "id": "c063_p0123",
+      "en": "HARVESTER or HARVESTER FACTORY: a large (often 120 meters by 40 meters) spice mining machine commonly employed on rich, uncontaminated melange blows. (Often called a “crawler” because of buglike body on independent tracks.)",
+      "vi": "MÁY KHAI THÁC hoặc NHÀ MÁY KHAI THÁC: một cỗ máy khai thác hương liệu khổng lồ (thường có kích thước 120 mét x 40 mét) thường được sử dụng tại các mỏ hương liệu (Melange) phong phú và không bị nhiễm bẩn. (Thường được gọi là “cỗ máy bò” vì thân hình giống côn trùng di chuyển trên các dải xích độc lập.)"
+    },
+    {
+      "id": "c063_p0124",
+      "en": "HEIGHLINER: major cargo carrier of the Spacing Guild’s transportation system.",
+      "vi": "HEIGHLINER: tàu vận tải hàng hóa chủ lực trong hệ thống vận chuyển của Hiệp hội Không gian (Spacing Guild)."
+    },
+    {
+      "id": "c063_p0125",
+      "en": "HIEREG: temporary Fremen desert camp on open sand.",
+      "vi": "HIEREG: trại sa mạc tạm thời của người Fremen trên cát mở."
+    },
+    {
+      "id": "c063_p0126",
+      "en": "HIGH COUNCIL: the Landsraad inner circle empowered to act as supreme tribunal in House to House disputes.",
+      "vi": "HỘI ĐỒNG CẤP CAO (HIGH COUNCIL): vòng tròn nội bộ của Hội đồng Landsraad được trao quyền hành động như tòa án tối cao trong các tranh chấp giữa các Gia tộc."
+    },
+    {
+      "id": "c063_p0127",
+      "en": "HOLTZMAN EFFECT: the negative repelling effect of a shield generator.",
+      "vi": "HIỆU ỨNG HOLTZMAN: hiệu ứng đẩy tiêu cực của một máy phát khiên năng lượng."
+    },
+    {
+      "id": "c063_p0128",
+      "en": "HOOKMAN: Fremen with maker hooks prepared to catch a sandworm.",
+      "vi": "HOOKMAN: người Fremen mang theo móc Đấng Tạo Hóa (Maker) được chuẩn bị để bắt một con giun cát."
+    },
+    {
+      "id": "c063_p0129",
+      "en": "HOUSE: idiomatic for Ruling Clan of a planet or planetary system.",
+      "vi": "GIA TỘC (HOUSE): thuật ngữ chỉ Gia tộc Cầm quyền của một hành tinh hoặc một hệ hành tinh."
+    },
+    {
+      "id": "c063_p0130",
+      "en": "HOUSES MAJOR: holders of planetary fiefs; interplanetary entrepreneurs. (*See* House *above*.)",
+      "vi": "CÁC GIA TỘC LỚN (HOUSES MAJOR): những người nắm giữ thái ấp hành tinh; các doanh nhân liên hành tinh. (*Xem* Gia tộc *ở trên*.)"
+    },
+    {
+      "id": "c063_p0131",
+      "en": "HOUSES MINOR: planet-bound entrepreneur class (Galach: “Richece”).",
+      "vi": "CÁC GIA TỘC NHỎ (HOUSES MINOR): tầng lớp doanh nhân bị ràng buộc vào một hành tinh (tiếng Galach: “Richece”)."
+    },
+    {
+      "id": "c063_p0132",
+      "en": "HUNTER-SEEKER: a ravening sliver of suspensor-buoyed metal guided as a weapon by a nearby control console; common assassination device.",
+      "vi": "SÁT THỦ TẦM NHIỆT (HUNTER-SEEKER): một mảnh kim loại sắc bén được nâng đỡ bằng thiết bị phản trọng lực, được điều khiển như một vũ khí từ bảng điều khiển gần đó; thiết bị ám sát phổ biến."
+    },
+    {
+      "id": "c063_p0133",
+      "en": "I",
+      "vi": "I"
+    },
+    {
+      "id": "c063_p0134",
+      "en": "IBAD, EYES OF: characteristic effect of a diet high in melange wherein the whites and pupils of the eyes turn a deep blue (indicative of deep melange addiction).",
+      "vi": "IBAD, ĐÔI MẮT CỦA (EYES OF IBAD): hiệu ứng đặc trưng của chế độ ăn giàu hương liệu (Melange), trong đó lòng trắng và đồng tử của mắt chuyển sang màu xanh thẫm (dấu hiệu của việc nghiện hương liệu nặng)."
+    },
+    {
+      "id": "c063_p0135",
+      "en": "IBN QIRTAIBA: “Thus go the holy words….” Formal beginning to Fremen religious incantation (derived from panoplia propheticus).",
+      "vi": "IBN QIRTAIBA: “Vậy là những lời thánh thiêng đã truyền đi…” Lời mở đầu trang trọng cho các bài tụng kinh tôn giáo của người Fremen (bắt nguồn từ panoplia propheticus)."
+    },
+    {
+      "id": "c063_p0136",
+      "en": "ICHWAN BEDWINE: the brotherhood of all Fremen on Arrakis.",
+      "vi": "ICHWAN BEDWINE: tình anh em của tất cả người Fremen trên Arrakis."
+    },
+    {
+      "id": "c063_p0137",
+      "en": "IJAZ: prophecy that by its very nature cannot be denied; immutable prophecy.",
+      "vi": "IJAZ: lời tiên tri mà tự bản chất của nó không thể bị phủ nhận; lời tiên tri bất biến."
+    },
+    {
+      "id": "c063_p0138",
+      "en": "IKHUT-EIGH!: cry of the water-seller on Arrakis (etymology uncertain). (*See* Soo-Soo Sook!)",
+      "vi": "IKHUT-EIGH!: tiếng rao của người bán nước trên Arrakis (từ nguyên không chắc chắn). (*Xem* Soo-Soo Sook!)"
+    },
+    {
+      "id": "c063_p0139",
+      "en": "ILM: theology; science of religious tradition; one of the half-legendary origins of the Zensunni Wanderers’ faith.",
+      "vi": "ILM: thần học; khoa học về truyền thống tôn giáo; một trong những nguồn gốc nửa huyền thoại về đức tin của những Người Lữ hành Zensunni."
+    },
+    {
+      "id": "c063_p0140",
+      "en": "IMPERIAL CONDITIONING: a development of the Suk Medical Schools: the highest conditioning against taking human life. Initiates are marked by a diamond tattoo on the forehead and are permitted to wear their hair long and bound by a silver Suk ring.",
+      "vi": "KHẮC ẤN ĐẾ QUỐC (IMPERIAL CONDITIONING): một sự phát triển của các Trường Y Suk: sự khắc ấn cao nhất chống lại việc tước đoạt mạng sống con người. Những người được khai tâm được đánh dấu bằng một hình xăm kim cương trên trán và được phép để tóc dài, buộc bằng một chiếc nhẫn bạc Suk."
+    },
+    {
+      "id": "c063_p0141",
+      "en": "INKVINE: a creeping plant native to Giedi Prime and frequently used as a whip in the slave cribs. Victims are marked by beet-colored tattoos that cause residual pain for many years.",
+      "vi": "INKVINE: một loài cây leo bản địa của Giedi Prime, thường được dùng làm roi da trong các khu nô lệ. Những nạn nhân bị đánh bởi loại roi này sẽ mang những vết sẹo màu củ cải, gây ra những cơn đau âm ỉ kéo dài nhiều năm."
+    },
+    {
+      "id": "c063_p0142",
+      "en": "ISTISLAH: a rule for the general welfare; usually a preface to brutal necessity.",
+      "vi": "ISTISLAH: một quy tắc vì phúc lợi chung; thường là lời mở đầu cho một sự tàn bạo cần thiết."
+    },
+    {
+      "id": "c063_p0143",
+      "en": "IX: *see* Richese.",
+      "vi": "IX: *xem* Richese."
+    },
+    {
+      "id": "c063_p0144",
+      "en": "J",
+      "vi": "J"
+    },
+    {
+      "id": "c063_p0145",
+      "en": "JIHAD: a religious crusade; fanatical crusade.",
+      "vi": "JIHAD: một cuộc thánh chiến tôn giáo; cuộc thập tự chinh cuồng tín."
+    },
+    {
+      "id": "c063_p0146",
+      "en": "JIHAD, BUTLERIAN: (*see also* Great Revolt)—the crusade against computers, thinking machines, and conscious robots begun in 201 B.G. and concluded in 108 B.G. Its chief commandment remains in the O.C. Bible as “Thou shalt not make a machine in the likeness of a human mind.”",
+      "vi": "JIHAD, BUTLERIAN: (*xem thêm* Cuộc Đại Nổi Dậy)—cuộc thánh chiến chống lại máy tính, máy móc biết tư duy và robot có ý thức, bắt đầu vào năm 201 B.G. và kết thúc vào năm 108 B.G. Điều răn chính của nó vẫn được lưu giữ trong Kinh Thánh Công giáo Cam: “Ngươi không được tạo ra máy móc mô phỏng tâm trí con người.”"
+    },
+    {
+      "id": "c063_p0147",
+      "en": "JUBBA CLOAK: the all-purpose cloak (it can be set to reflect or admit radiant heat, converts to a hammock or shelter) commonly worn over a stillsuit on Arrakis.",
+      "vi": "JUBBA CLOAK: loại áo choàng đa năng (có thể điều chỉnh để phản xạ hoặc hấp thụ nhiệt bức xạ, biến thành võng hoặc nơi trú ẩn) thường được mặc bên ngoài bộ đồ lọc nước (stillsuit) trên Arrakis."
+    },
+    {
+      "id": "c063_p0148",
+      "en": "JUDGE OF THE CHANGE: an official appointed by the Landsraad High Council and the Emperor to monitor a change of fief, a kanly negotiation, or formal battle in a War of Assassins. The Judge’s arbitral authority may be challenged only before the High Council with the Emperor present.",
+      "vi": "JUDGE OF THE CHANGE: một quan chức do Hội đồng Landsraad và Hoàng đế bổ nhiệm để giám sát việc thay đổi lãnh địa, đàm phán Kanly, hoặc các trận chiến chính thức trong Chiến tranh Sát thủ. Thẩm quyền phân xử của Thẩm phán chỉ có thể bị thách thức trước Hội đồng cấp cao khi có sự hiện diện của Hoàng đế."
+    },
+    {
+      "id": "c063_p0149",
+      "en": "K",
+      "vi": "K"
+    },
+    {
+      "id": "c063_p0150",
+      "en": "KANLY: formal feud or vendetta under the rules of the Great Convention carried on according to the strictest limitations. (*See* Judge of the Change.) Originally the rules were designed to protect innocent bystanders.",
+      "vi": "KANLY: mối thù máu chính thức hoặc sự trả thù theo các quy tắc của Công ước Đại Đế, được thực hiện theo những giới hạn nghiêm ngặt nhất. (*Xem* Judge of the Change.) Ban đầu, các quy tắc này được thiết kế để bảo vệ những người ngoài cuộc vô tội."
+    },
+    {
+      "id": "c063_p0151",
+      "en": "KARAMA: a miracle; an action initiated by the spirit world.",
+      "vi": "KARAMA: một phép màu; một hành động được khởi xướng bởi thế giới tâm linh."
+    },
+    {
+      "id": "c063_p0152",
+      "en": "KHALA: traditional invocation to still the angry spirits of a place whose name you mention.",
+      "vi": "KHALA: lời khẩn cầu truyền thống để trấn an những linh hồn giận dữ tại một nơi chốn mà bạn vừa nhắc tên."
+    },
+    {
+      "id": "c063_p0153",
+      "en": "KINDJAL: double-bladed short sword (or long knife) with about 20 centimeters of slightly curved blade.",
+      "vi": "KINDJAL: thanh kiếm ngắn hai lưỡi (hoặc dao dài) với phần lưỡi hơi cong dài khoảng 20 cm."
+    },
+    {
+      "id": "c063_p0154",
+      "en": "KISWA: any figure or design from Fremen mythology.",
+      "vi": "KISWA: bất kỳ hình tượng hoặc thiết kế nào từ thần thoại người Fremen."
+    },
+    {
+      "id": "c063_p0155",
+      "en": "KITAB AL-IBAR: the combined survival handbook-religious manual developed by the Fremen on Arrakis.",
+      "vi": "KITAB AL-IBAR: cuốn cẩm nang sinh tồn kết hợp với sách hướng dẫn tôn giáo do người Fremen trên Arrakis biên soạn."
+    },
+    {
+      "id": "c063_p0156",
+      "en": "KRIMSKELL FIBER or KRIMSKELL ROPE: the “claw fiber” woven from strands of the *hufuf* from Ecaz. Knots tied in krimskell will claw tighter and tighter to preset limits when the knot-lines are pulled. (For a more detailed study, see Holjance Vohnbrook’s “The Strangler Vines of Ecaz.”)",
+      "vi": "KRIMSKELL FIBER hoặc KRIMSKELL ROPE: “sợi vuốt” được dệt từ các sợi của cây *hufuf* từ Ecaz. Các nút thắt trên dây krimskell sẽ càng siết chặt hơn theo những giới hạn định sẵn khi các đầu dây bị kéo căng. (Để nghiên cứu chi tiết hơn, xem tác phẩm “Những dây leo siết cổ của Ecaz” của Holjance Vohnbrook.)"
+    },
+    {
+      "id": "c063_p0157",
+      "en": "KULL WAHAD!: “I am profoundly stirred!” A sincere exclamation of surprise common in the Imperium. Strict interpretation depends on context. (It is said of Muad’Dib that once he watched a desert hawk chick emerge from its shell and whispered: “Kull wahad!”)",
+      "vi": "KULL WAHAD!: “Ta vô cùng xúc động!” Một câu cảm thán chân thành về sự ngạc nhiên phổ biến trong Đế Quốc. Cách hiểu chính xác phụ thuộc vào ngữ cảnh. (Người ta kể rằng Muad’Dib từng nhìn một chú chim ưng sa mạc chui ra khỏi vỏ trứng và thì thầm: “Kull wahad!”)"
+    },
+    {
+      "id": "c063_p0158",
+      "en": "KULON: wild ass of Terra’s Asiatic steppes adapted for Arrakis.",
+      "vi": "KULON: loài lừa hoang từ các thảo nguyên châu Á của Terra đã được thích nghi để sống trên Arrakis."
+    },
+    {
+      "id": "c063_p0159",
+      "en": "KWISATZ HADERACH: “Shortening of the Way.” This is the label applied by the Bene Gesserit to the *unknown* for which they sought a genetic solution: a male Bene Gesserit whose organic mental powers would bridge space and time.",
+      "vi": "KWISATZ HADERACH: “Con đường tắt.” Đây là danh xưng mà Bene Gesserit đặt cho *ẩn số* mà họ tìm kiếm một giải pháp di truyền: một nam Bene Gesserit có năng lực tâm trí hữu cơ có thể bắc cầu qua không gian và thời gian."
+    },
+    {
+      "id": "c063_p0160",
+      "en": "L",
+      "vi": "L"
+    },
+    {
+      "id": "c063_p0161",
+      "en": "LA, LA, LA: Fremen cry of grief. (La translates as ultimate denial, a “no” from which you cannot appeal.)",
+      "vi": "LA, LA, LA: Tiếng khóc than của người Fremen. (La được dịch là sự phủ nhận tuyệt đối, một lời “không” mà ngươi không thể kháng cáo.)"
+    },
+    {
+      "id": "c063_p0162",
+      "en": "LASGUN: continuous-wave laser projector. Its use as a weapon is limited in a field-generator-shield culture because of the explosive pyrotechnics (technically, subatomic fusion) created when its beam intersects a shield.",
+      "vi": "SÚNG LASGUN: Máy chiếu tia laser sóng liên tục. Việc sử dụng nó làm vũ khí bị hạn chế trong một nền văn hóa sử dụng khiên năng lượng vì hiệu ứng pháo hoa nổ (về mặt kỹ thuật là phản ứng hợp hạch hạ nguyên tử) được tạo ra khi tia laser chạm vào khiên."
+    },
+    {
+      "id": "c063_p0163",
+      "en": "LEGION, IMPERIAL: ten brigades (about 30,000 men).",
+      "vi": "QUÂN ĐOÀN ĐẾ QUỐC: Mười lữ đoàn (khoảng 30.000 quân)."
+    },
+    {
+      "id": "c063_p0164",
+      "en": "LIBAN: Fremen liban is spice water infused with yucca flour. Originally a sour milk drink.",
+      "vi": "LIBAN: Liban của người Fremen là nước hương liệu pha với bột sắn. Ban đầu là một loại đồ uống từ sữa chua."
+    },
+    {
+      "id": "c063_p0165",
+      "en": "LISAN AL-GAIB: “The Voice from the Outer World.” In Fremen messianic legends, an offworld prophet. Sometimes translated as “Giver of Water.” (*See* Mahdi.)",
+      "vi": "LISAN AL-GAIB: “Giọng Nói từ Thế giới Bên ngoài.” Trong các huyền thoại cứu thế của người Fremen, đây là một nhà tiên tri đến từ ngoài hành tinh. Đôi khi được dịch là “Người Ban Phát Nước.” (*Xem thêm* Mahdi.)"
+    },
+    {
+      "id": "c063_p0166",
+      "en": "LITERJON: a one-liter container for transporting water on Arrakis; made of high-density, shatterproof plastic with positive seal.",
+      "vi": "LITERJON: Một vật chứa dung tích một lít dùng để vận chuyển nước trên Arrakis; được làm bằng nhựa mật độ cao, chống vỡ với nắp đậy kín."
+    },
+    {
+      "id": "c063_p0167",
+      "en": "LITTLE MAKER: the half-plant-half-animal deep-sand vector of the Arrakis sandworm. The Little Maker’s excretions form the pre-spice mass.",
+      "vi": "ĐẤNG TẠO HÓA NHỎ (LITTLE MAKER): Sinh vật nửa thực vật nửa động vật sống ở tầng cát sâu, là giai đoạn ấu trùng của giun cát Arrakis. Chất bài tiết của Đấng Tạo Hóa Nhỏ tạo thành khối tiền hương liệu."
+    },
+    {
+      "id": "c063_p0168",
+      "en": "M",
+      "vi": "M"
+    },
+    {
+      "id": "c063_p0169",
+      "en": "MAHDI: in the Fremen messianic legend, “The One Who Will Lead Us to Paradise.”",
+      "vi": "MAHDI: Trong huyền thoại cứu thế của người Fremen, “Người sẽ dẫn dắt chúng ta đến thiên đường.”"
+    },
+    {
+      "id": "c063_p0170",
+      "en": "MAKER: *see* Shai-hulud.",
+      "vi": "ĐẤNG TẠO HÓA (MAKER): *Xem* Shai-Hulud."
+    },
+    {
+      "id": "c063_p0171",
+      "en": "MAKER HOOKS: the hooks used for capturing, mounting, and steering a sandworm of Arrakis.",
+      "vi": "MÓC CƯỠI GIUN (MAKER HOOKS): Những chiếc móc dùng để bắt, leo lên và điều khiển giun cát trên Arrakis."
+    },
+    {
+      "id": "c063_p0172",
+      "en": "MANTENE: underlying wisdom, supporting argument, first principle. (*See* Giudichar.)",
+      "vi": "MANTENE: Trí tuệ nền tảng, lập luận hỗ trợ, nguyên lý đầu tiên. (*Xem thêm* Giudichar.)"
+    },
+    {
+      "id": "c063_p0173",
+      "en": "MATING INDEX: the Bene Gesserit master record of its human breeding program aimed at producing the Kwisatz Haderach.",
+      "vi": "CHỈ SỐ GIA PHỐI: Hồ sơ chính của Bene Gesserit về chương trình nhân giống con người nhằm tạo ra Kwisatz Haderach."
+    },
+    {
+      "id": "c063_p0174",
+      "en": "MAULA: slave.",
+      "vi": "MAULA: Nô lệ."
+    },
+    {
+      "id": "c063_p0175",
+      "en": "MAULA PISTOL: spring-loaded gun for firing poison darts; range about forty meters.",
+      "vi": "SÚNG MAULA: Súng lò xo dùng để bắn phi tiêu độc; tầm bắn khoảng bốn mươi mét."
+    },
+    {
+      "id": "c063_p0176",
+      "en": "MELANGE: the “spice of spices,” the crop for which Arrakis is the unique source. The spice, chiefly noted for its geriatric qualities, is mildly addictive when taken in small quantities, severely addictive when imbibed in quantities above two grams daily per seventy kilos of body weight. (*See* Ibad, Eyes of; Water of Life; *and* Pre-spice Mass.) Muad’Dib claimed the spice as a key to his prophetic powers. Guild navigators make similar claims. Its price on the Imperial market has ranged as high as 620,000 solaris the decagram.",
+      "vi": "MELANGE: “Hương liệu của các loại hương liệu,” loại nông sản mà Arrakis là nguồn cung duy nhất. Hương liệu, nổi tiếng nhất với đặc tính kéo dài tuổi thọ, gây nghiện nhẹ khi dùng với số lượng nhỏ, và gây nghiện nặng khi tiêu thụ quá hai gram mỗi ngày trên mỗi bảy mươi ký trọng lượng cơ thể. (*Xem thêm* Ibad, Đôi mắt; Nước Sự Sống; *và* Khối tiền hương liệu.) Muad'Dib khẳng định hương liệu là chìa khóa cho năng lực tiên tri của mình. Các Hoa tiêu Hiệp hội cũng đưa ra những tuyên bố tương tự. Giá của nó trên thị trường Đế Quốc từng lên tới 620.000 solaris mỗi decagram."
+    },
+    {
+      "id": "c063_p0177",
+      "en": "MENTAT: that class of Imperial citizens trained for supreme accomplishments of logic. “Human computers.”",
+      "vi": "MENTAT: Tầng lớp công dân Đế Quốc được đào tạo để đạt đến những thành tựu logic tối thượng. “Máy tính con người.”"
+    },
+    {
+      "id": "c063_p0178",
+      "en": "METAGLASS: glass grown as a high-temperature gas infusion in sheets of jasmium quartz. Noted for extreme tensile strength (about 450,000 kilos per square centimeter at two centimeters’ thickness) and capacity as a selective radiation filter.",
+      "vi": "METAGLASS: Loại thủy tinh được tạo ra bằng cách truyền khí nhiệt độ cao vào các tấm thạch anh jasmium. Nổi tiếng với độ bền kéo cực cao (khoảng 450.000 kg trên mỗi cm vuông với độ dày hai cm) và khả năng làm bộ lọc bức xạ chọn lọc."
+    },
+    {
+      "id": "c063_p0179",
+      "en": "MIHNA: the season for testing Fremen youths who wish admittance to manhood.",
+      "vi": "MIHNA: Mùa thử thách dành cho các thanh niên Fremen muốn được công nhận là người trưởng thành."
+    },
+    {
+      "id": "c063_p0180",
+      "en": "MINIMIC FILM: shigawire of one-micron diameter often used to transmit espionage and counterespionage data.",
+      "vi": "PHIM MINIMIC: Sợi shigawire đường kính một micron thường được sử dụng để truyền dữ liệu gián điệp và phản gián."
+    },
+    {
+      "id": "c063_p0181",
+      "en": "MISH-MISH: apricots.",
+      "vi": "MISH-MISH: Quả mơ."
+    },
+    {
+      "id": "c063_p0182",
+      "en": "MISR: the historical Zensunni (Fremen) term for themselves: “The People.”",
+      "vi": "MISR: Thuật ngữ lịch sử của người Zensunni (người Fremen) dùng để chỉ chính họ: “Dân tộc của ta.”"
+    },
+    {
+      "id": "c063_p0183",
+      "en": "MISSIONARIA PROTECTIVA: the arm of the Bene Gesserit order charged with sowing infectious superstitions on primitive worlds, thus opening those regions to exploitation by the Bene Gesserit. (*See* Panoplia propheticus.)",
+      "vi": "MISSIONARIA PROTECTIVA: Một nhánh của hội Bene Gesserit được giao nhiệm vụ gieo rắc những niềm tin mê tín dị đoan vào các thế giới sơ khai, từ đó mở đường cho sự khai thác của Bene Gesserit tại những vùng đất này. (*Xem* Panoplia propheticus.)"
+    },
+    {
+      "id": "c063_p0184",
+      "en": "MONITOR: a ten-section space warcraft mounting heavy armor and shield protection. It is designed to be separated into its component sections for lift-off after planet-fall.",
+      "vi": "MONITOR: Một loại tàu chiến không gian mười khoang được trang bị lớp giáp dày và hệ thống khiên năng lượng bảo vệ. Nó được thiết kế để có thể tách rời thành các bộ phận cấu thành nhằm phục vụ việc cất cánh sau khi đã hạ cánh xuống hành tinh."
+    },
+    {
+      "id": "c063_p0185",
+      "en": "MUAD’DIB: the adapted kangaroo mouse of Arrakis, a creature associated in the Fremen earth-spirit mythology with a design visible on the planet’s second moon. This creature is admired by Fremen for its ability to survive in the open desert.",
+      "vi": "MUAD’DIB: Loài chuột túi đã thích nghi trên Arrakis, một sinh vật gắn liền với thần thoại về linh hồn đất của người Fremen thông qua hình ảnh có thể nhìn thấy trên mặt trăng thứ hai của hành tinh. Sinh vật này được người Fremen ngưỡng mộ vì khả năng sinh tồn giữa sa mạc hoang dã."
+    },
+    {
+      "id": "c063_p0186",
+      "en": "MUDIR NAHYA: the Fremen name for Beast Rabban (Count Rabban of Lankiveil), the Harkonnen cousin who was siridar governor on Arrakis for many years. The name is often translated as “Demon Ruler.”",
+      "vi": "MUDIR NAHYA: Danh xưng của người Fremen dành cho Beast Rabban (Bá tước Rabban xứ Lankiveil), người anh em họ của gia tộc Harkonnen, kẻ từng giữ chức thống đốc siridar trên Arrakis trong nhiều năm. Cái tên này thường được dịch là “Kẻ Cai Trị Quỷ Dữ.”"
+    },
+    {
+      "id": "c063_p0187",
+      "en": "MUSHTAMAL: a small garden annex or garden courtyard.",
+      "vi": "MUSHTAMAL: Một khu vườn phụ hoặc sân vườn nhỏ."
+    },
+    {
+      "id": "c063_p0188",
+      "en": "MUSKY: poison in a drink. (*See* Chaumurky.)",
+      "vi": "MUSKY: Chất độc trong đồ uống. (*Xem* Chaumurky.)"
+    },
+    {
+      "id": "c063_p0189",
+      "en": "MU ZEIN WALLAH!: Mu zein literally means “nothing good,” and wallah is a reflexive terminal exclamation. In this traditional opening for a Fremen curse against an enemy, Wallah turns the emphasis back upon the words Mu zein, producing the meaning: “Nothing good, never good, good for nothing.”",
+      "vi": "MU ZEIN WALLAH!: Mu zein theo nghĩa đen là “không có gì tốt,” và wallah là một từ cảm thán phản thân ở cuối câu. Trong câu mở đầu truyền thống của một lời nguyền rủa mà người Fremen dành cho kẻ thù, Wallah nhấn mạnh ngược lại vào các từ Mu zein, tạo ra ý nghĩa: “Không có gì tốt, chẳng bao giờ tốt, đồ vô dụng.”"
+    },
+    {
+      "id": "c063_p0190",
+      "en": "N",
+      "vi": "N"
+    },
+    {
+      "id": "c063_p0191",
+      "en": "NA-: a prefix meaning “nominated” or “next in line.” Thus: na-Baron means heir apparent to a barony.",
+      "vi": "NA-: Một tiền tố có nghĩa là “được đề cử” hoặc “người kế vị.” Ví dụ: na-Baron nghĩa là người thừa kế hiển nhiên của một tước vị Nam tước."
+    },
+    {
+      "id": "c063_p0192",
+      "en": "NAIB: one who has sworn never to be taken alive by the enemy; traditional oath of a Fremen leader.",
+      "vi": "NAIB: Người đã thề không bao giờ để kẻ thù bắt sống; lời thề truyền thống của một thủ lĩnh người Fremen."
+    },
+    {
+      "id": "c063_p0193",
+      "en": "NEZHONI SCARF: the scarf-pad worn at the forehead beneath the stillsuit hood by married or “associated” Fremen women after birth of a son.",
+      "vi": "NEZHONI SCARF: Chiếc khăn đệm được phụ nữ Fremen đã kết hôn hoặc “có bạn đời” đeo trên trán bên dưới mũ trùm của bộ đồ lọc nước (stillsuit) sau khi sinh con trai."
+    },
+    {
+      "id": "c063_p0194",
+      "en": "NOUKKERS: officers of the Imperial bodyguard who are related to the Emperor by blood. Traditional rank for sons of royal concubines.",
+      "vi": "NOUKKERS: Các sĩ quan thuộc đội cận vệ Hoàng gia có quan hệ huyết thống với Hoàng đế. Đây là cấp bậc truyền thống dành cho con trai của các phi tần hoàng gia."
+    },
+    {
+      "id": "c063_p0195",
+      "en": "O",
+      "vi": "O"
+    },
+    {
+      "id": "c063_p0196",
+      "en": "OIL LENS: hufuf oil held in static tension by an enclosing force field within a viewing tube as part of a magnifying or other light-manipulation system. Because each lens element can be adjusted individually one micron at a time, the oil lens is considered the ultimate in accuracy for manipulating visible light.",
+      "vi": "OIL LENS: Dầu hufuf được giữ trong trạng thái căng tĩnh bởi một trường lực bao quanh bên trong ống ngắm, là một phần của hệ thống phóng đại hoặc các hệ thống điều khiển ánh sáng khác. Vì mỗi thành phần thấu kính có thể được điều chỉnh riêng biệt từng micron một, thấu kính dầu được coi là đỉnh cao của độ chính xác trong việc điều khiển ánh sáng khả kiến."
+    },
+    {
+      "id": "c063_p0197",
+      "en": "OPAFIRE: one of the rare opaline jewels of Hagal.",
+      "vi": "OPAFIRE: Một trong những loại đá quý opal quý hiếm của hành tinh Hagal."
+    },
+    {
+      "id": "c063_p0198",
+      "en": "ORANGE CATHOLIC BIBLE: the “Accumulated Book,” the religious text produced by the Commission of Ecumenical Translators. It contains elements of most ancient religions, including the Maometh Saari, Mahayana Christianity, Zensunni Catholicism and Buddislamic traditions. Its supreme commandment is considered to be: “Thou shalt not disfigure the soul.”",
+      "vi": "ORANGE CATHOLIC BIBLE: “Cuốn Sách Tập Hợp,” văn bản tôn giáo được tạo ra bởi Ủy ban Dịch thuật Đại kết. Nó chứa đựng các yếu tố của hầu hết các tôn giáo cổ xưa, bao gồm Maometh Saari, Cơ đốc giáo Mahayana, Công giáo Zensunni và các truyền thống Buddislamic. Điều răn tối cao của nó được coi là: “Ngươi không được làm hoen ố linh hồn.”"
+    },
+    {
+      "id": "c063_p0199",
+      "en": "ORNITHOPTER (commonly: ’thopter): any aircraft capable of sustained wing-beat flight in the manner of birds.",
+      "vi": "ORNITHOPTER (thường gọi: ’thopter): Bất kỳ loại phi cơ nào có khả năng bay nhờ cơ chế đập cánh giống như loài chim."
+    },
+    {
+      "id": "c063_p0200",
+      "en": "OUT-FREYN: Galach for “immediately foreign,” that is: not of your immediate community, not of the select.",
+      "vi": "OUT-FREYN: Từ trong tiếng Galach có nghĩa là “người ngoại tộc ngay lập tức,” tức là: không thuộc cộng đồng của bạn, không thuộc nhóm được chọn."
+    },
+    {
+      "id": "c063_p0201",
+      "en": "P",
+      "vi": "P"
+    },
+    {
+      "id": "c063_p0202",
+      "en": "PALM LOCK: any lock or seal which may be opened on contact with the palm of the human hand to which it has been keyed.",
+      "vi": "PALM LOCK: Bất kỳ loại khóa hoặc niêm phong nào có thể mở ra khi tiếp xúc với lòng bàn tay của người đã được thiết lập mã khóa."
+    },
+    {
+      "id": "c063_p0203",
+      "en": "PAN: on Arrakis, any low-lying region or depression created by the subsiding of the underlying basement complex. (On planets with sufficient water, a pan indicates a region once covered by open water. Arrakis is believed to have at least one such area, although this remains open to argument.)",
+      "vi": "PAN: Trên Arrakis, bất kỳ vùng trũng hoặc lòng chảo nào được tạo ra do sự sụt lún của lớp nền địa chất bên dưới. (Trên các hành tinh có đủ nước, một vùng pan biểu thị khu vực từng bị nước bao phủ. Arrakis được cho là có ít nhất một khu vực như vậy, mặc dù điều này vẫn còn là chủ đề tranh cãi.)"
+    },
+    {
+      "id": "c063_p0204",
+      "en": "PANOPLIA PROPHETICUS: term covering the infectious superstitions used by the Bene Gesserit to exploit primitive regions. (*See* Missionaria Protectiva.)",
+      "vi": "PANOPLIA PROPHETICUS: Thuật ngữ bao hàm những mê tín dị đoan có tính lây lan được Bene Gesserit sử dụng để khai thác các vùng nguyên thủy. (*Xem* Missionaria Protectiva.)"
+    },
+    {
+      "id": "c063_p0205",
+      "en": "PARACOMPASS: any compass that determines direction by local magnetic anomaly; used where relevant charts are available and where a planet’s total magnetic field is unstable or subject to masking by severe magnetic storms.",
+      "vi": "PARACOMPASS: Bất kỳ loại la bàn nào xác định phương hướng bằng dị thường từ tính cục bộ; được sử dụng ở những nơi có sẵn biểu đồ liên quan và nơi từ trường tổng thể của hành tinh không ổn định hoặc bị che khuất bởi các cơn bão từ dữ dội."
+    },
+    {
+      "id": "c063_p0206",
+      "en": "PENTASHIELD: a five-layer shield-generator field suitable for small areas such as doorways or passages (large reinforcing shields become increasingly unstable with each successive layer) and virtually impassable to anyone not wearing a dissembler tuned to the shield codes. (*See* Prudence Door.)",
+      "vi": "PENTASHIELD: Một trường máy phát khiên năm lớp phù hợp cho các khu vực nhỏ như cửa ra vào hoặc lối đi (các khiên gia cố lớn sẽ ngày càng trở nên không ổn định với mỗi lớp bổ sung) và gần như không thể vượt qua đối với bất kỳ ai không đeo thiết bị giải mã được điều chỉnh theo mã khiên. (*Xem* Prudence Door.)"
+    },
+    {
+      "id": "c063_p0207",
+      "en": "PLASTEEL: steel which has been stabilized with stravidium fibers grown into its crystal structure.",
+      "vi": "PLASTEEL: Thép đã được ổn định bằng các sợi stravidium phát triển trong cấu trúc tinh thể của nó."
+    },
+    {
+      "id": "c063_p0208",
+      "en": "PLENISCENTA: an exotic green bloom of Ecaz noted for its sweet aroma.",
+      "vi": "PLENISCENTA: Một loài hoa màu xanh kỳ lạ của Ecaz, nổi tiếng với hương thơm ngọt ngào."
+    },
+    {
+      "id": "c063_p0209",
+      "en": "POLING THE SAND: the art of placing plastic and fiber poles in the open desert wastes of Arrakis and reading the patterns etched on the poles by sandstorms as a clue to weather prediction.",
+      "vi": "POLING THE SAND: Nghệ thuật cắm các cọc nhựa và sợi trên những vùng sa mạc hoang vu của Arrakis và đọc các hoa văn do bão cát khắc trên cọc như một manh mối để dự báo thời tiết."
+    },
+    {
+      "id": "c063_p0210",
+      "en": "PORITRIN: third planet of Epsilon Alangue, considered by many Zensunni Wanderers as their planet of origin, although clues in their language and mythology show far more ancient planetary roots.",
+      "vi": "PORITRIN: Hành tinh thứ ba của Epsilon Alangue, được nhiều người Zensunni Wanderers coi là hành tinh quê hương của họ, mặc dù các manh mối trong ngôn ngữ và thần thoại của họ cho thấy những gốc rễ hành tinh cổ xưa hơn nhiều."
+    },
+    {
+      "id": "c063_p0211",
+      "en": "PORTYGULS: oranges.",
+      "vi": "PORTYGULS: Cam."
+    },
+    {
+      "id": "c063_p0212",
+      "en": "PRANA (Prana-musculature): the body’s muscles when considered as units for ultimate training. (*See* Bindu.)",
+      "vi": "PRANA (Prana-musculature): Các cơ bắp của cơ thể khi được coi là những đơn vị cho quá trình huấn luyện tối thượng. (*Xem* Bindu.)"
+    },
+    {
+      "id": "c063_p0213",
+      "en": "PRE-SPICE MASS: the stage of fungusoid wild growth achieved when water is flooded into the excretions of Little Makers. At this stage, the spice of Arrakis forms a characteristic “blow,” exchanging the material from deep underground for the matter on the surface above it. This mass, after exposure to sun and air, becomes melange. (*See also* Melange *and* Water of Life.)",
+      "vi": "PRE-SPICE MASS: Giai đoạn phát triển hoang dã dạng nấm đạt được khi nước tràn vào các chất bài tiết của các Little Makers. Ở giai đoạn này, hương liệu của Arrakis tạo thành một đợt “phun trào” đặc trưng, hoán đổi vật chất từ sâu dưới lòng đất với vật chất trên bề mặt phía trên nó. Khối vật chất này, sau khi tiếp xúc với nắng và gió, sẽ trở thành hương liệu (Melange). (*Xem thêm* Melange *và* Nước Sự Sống.)"
+    },
+    {
+      "id": "c063_p0214",
+      "en": "PROCES VERBAL: a semiformal report alleging a crime against the Imperium. Legally: an action falling between a loose verbal allegation and a formal charge of crime.",
+      "vi": "PROCES VERBAL: Một báo cáo bán chính thức cáo buộc một tội ác chống lại Đế Quốc. Về mặt pháp lý: một hành động nằm giữa cáo buộc bằng lời nói thông thường và một cáo buộc tội phạm chính thức."
+    },
+    {
+      "id": "c063_p0215",
+      "en": "PROCTOR SUPERIOR: a Bene Gesserit Reverend Mother who is also regional director of a B.G. school. (Commonly: Bene Gesserit-with-the-Sight.)",
+      "vi": "PROCTOR SUPERIOR: Một Thánh Mẫu (Reverend Mother) thuộc Bene Gesserit, đồng thời là giám đốc khu vực của một trường đào tạo B.G. (Thường gọi: Bene Gesserit-với-Nhãn-Quan.)"
+    },
+    {
+      "id": "c063_p0216",
+      "en": "PRUDENCE DOOR or PRUDENCE BARRIER (idiomatically: pru-door or pru-barrier): any pentashield situated for the escape of selected persons under conditions of pursuit. (*See* Pentashield.)",
+      "vi": "PRUDENCE DOOR hoặc PRUDENCE BARRIER (thành ngữ: pru-door hoặc pru-barrier): Bất kỳ pentashield nào được đặt để phục vụ việc thoát thân của những cá nhân được chọn trong điều kiện bị truy đuổi. (*Xem* Pentashield.)"
+    },
+    {
+      "id": "c063_p0217",
+      "en": "PUNDI RICE: a mutated rice whose grains, high in natural sugar, achieve lengths up to four centimeters; chief export of Caladan.",
+      "vi": "PUNDI RICE: Một loại gạo đột biến có hạt chứa lượng đường tự nhiên cao, đạt chiều dài lên tới bốn centimet; mặt hàng xuất khẩu chính của Caladan."
+    },
+    {
+      "id": "c063_p0218",
+      "en": "PYONS: planet-bound peasants or laborers, one of the base classes under the Faufreluches. Legally: wards of the planet.",
+      "vi": "PYONS: Những nông dân hoặc người lao động bị ràng buộc vào hành tinh, một trong những tầng lớp cơ bản dưới hệ thống Faufreluches. Về mặt pháp lý: những người được bảo hộ của hành tinh."
+    },
+    {
+      "id": "c063_p0219",
+      "en": "PYRETIC CONSCIENCE: so-called “conscience of fire”; that inhibitory level touched by Imperial conditioning. (*See* Imperial conditioning.)",
+      "vi": "PYRETIC CONSCIENCE: Cái gọi là “lương tâm lửa”; mức độ ức chế được chạm tới bởi sự khắc ấn Đế Quốc. (*Xem* Khắc ấn Đế Quốc.)"
+    },
+    {
+      "id": "c063_p0220",
+      "en": "Q",
+      "vi": "Q"
+    },
+    {
+      "id": "c063_p0221",
+      "en": "QANAT: an open canal for carrying irrigation water under controlled conditions through a desert.",
+      "vi": "QANAT: Một con kênh lộ thiên dùng để dẫn nước tưới tiêu trong các điều kiện kiểm soát qua vùng sa mạc."
+    },
+    {
+      "id": "c063_p0222",
+      "en": "QIRTAIBA: *see* Ibn Qirtaiba.",
+      "vi": "QIRTAIBA: *Xem* Ibn Qirtaiba."
+    },
+    {
+      "id": "c063_p0223",
+      "en": "QUIZARA TAFWID: Fremen priests (after Muad’Dib).",
+      "vi": "QUIZARA TAFWID: Các giáo sĩ người Fremen (sau thời Muad’Dib)."
+    },
+    {
+      "id": "c063_p0224",
+      "en": "R",
+      "vi": "R"
+    },
+    {
+      "id": "c063_p0225",
+      "en": "RACHAG: a caffeine-type stimulant from the yellow berries of akarso. (*See* Akarso.)",
+      "vi": "RACHAG: Một loại chất kích thích chứa caffeine chiết xuất từ quả mọng vàng của cây akarso. (*Xem* Akarso.)"
+    },
+    {
+      "id": "c063_p0226",
+      "en": "RAMADHAN: ancient religious period marked by fasting and prayer; traditionally, the ninth month of the solar-lunar calendar. Fremen mark the observance according to the ninth meridian-crossing cycle of the first moon.",
+      "vi": "RAMADHAN: Thời kỳ tôn giáo cổ xưa được đánh dấu bằng việc ăn chay và cầu nguyện; theo truyền thống, đây là tháng thứ chín trong lịch mặt trời-mặt trăng. Người Fremen thực hiện nghi lễ này dựa theo chu kỳ vượt kinh tuyến lần thứ chín của mặt trăng đầu tiên."
+    },
+    {
+      "id": "c063_p0227",
+      "en": "RAZZIA: a semipiratical guerrilla raid.",
+      "vi": "RAZZIA: Một cuộc đột kích du kích mang tính bán hải tặc."
+    },
+    {
+      "id": "c063_p0228",
+      "en": "RECATHS: body-function tubes linking the human waste disposal system to the cycling filters of a stillsuit.",
+      "vi": "RECATHS: Các ống dẫn chức năng cơ thể nối hệ thống bài tiết của con người với các bộ lọc tuần hoàn của bộ đồ lọc nước (stillsuit)."
+    },
+    {
+      "id": "c063_p0229",
+      "en": "REPKIT: repair and replacement essentials for a stillsuit.",
+      "vi": "REPKIT: Các vật dụng thiết yếu để sửa chữa và thay thế cho bộ đồ lọc nước (stillsuit)."
+    },
+    {
+      "id": "c063_p0230",
+      "en": "RESIDUAL POISON: an innovation attributed to the Mentat Piter de Vries whereby the body is impregnated with a substance for which repeated antidotes must be administered. Withdrawal of the antidote at any time brings death.",
+      "vi": "RESIDUAL POISON: Một sự đổi mới được cho là của Mentat Piter de Vries, trong đó cơ thể bị tiêm nhiễm một loại chất mà người đó phải liên tục dùng thuốc giải. Việc ngừng dùng thuốc giải vào bất cứ lúc nào cũng sẽ dẫn đến cái chết."
+    },
+    {
+      "id": "c063_p0231",
+      "en": "REVEREND MOTHER: originally, a proctor of the Bene Gesserit, one who has transformed an “illuminating poison” within her body, raising herself to a higher state of awareness. Title adopted by Fremen for their own religious leaders who accomplished a similar “illumination.” (*See also* Bene Gesserit *and* Water of Life.)",
+      "vi": "THÁNH MẪU (REVEREND MOTHER): Ban đầu là một giám sát viên của Bene Gesserit, người đã chuyển hóa một loại “chất độc khai sáng” trong cơ thể mình, nâng bản thân lên một trạng thái nhận thức cao hơn. Danh hiệu này được người Fremen áp dụng cho các nhà lãnh đạo tôn giáo của chính họ, những người đã đạt được sự “khai sáng” tương tự. (*Xem thêm* Bene Gesserit *và* Nước Sự Sống.)"
+    },
+    {
+      "id": "c063_p0232",
+      "en": "RICHESE: fourth planet of Eridani A, classed with Ix as supreme in machine culture. Noted for miniaturization. (For a detailed study on how Richese and Ix escaped the more severe effects of the Butlerian Jihad, see *The Last Jihad* by Sumer and Kautman.)",
+      "vi": "RICHESE: Hành tinh thứ tư của Eridani A, được xếp cùng với Ix là những nơi tối thượng trong nền văn hóa máy móc. Nổi tiếng với công nghệ thu nhỏ. (Để có nghiên cứu chi tiết về cách Richese và Ix thoát khỏi những ảnh hưởng nghiêm trọng nhất của Cuộc Thánh chiến Butlerian, xem *Cuộc Thánh chiến Cuối cùng* của Sumer và Kautman.)"
+    },
+    {
+      "id": "c063_p0233",
+      "en": "RIMWALL: second upper step of the protecting bluffs on the Shield Wall of Arrakis. (*See* Shield Wall.)",
+      "vi": "RIMWALL: Bậc trên thứ hai của các vách đá bảo vệ trên Bức tường Khiên (Shield Wall) của Arrakis. (*Xem* Bức tường Khiên.)"
+    },
+    {
+      "id": "c063_p0234",
+      "en": "RUH-SPIRIT: in Fremen belief, that part of the individual which is always rooted in (and capable of sensing) the metaphysical world. (*See* Alam al-Mithal.)",
+      "vi": "RUH-SPIRIT: Trong tín ngưỡng Fremen, đó là phần của cá nhân luôn bắt rễ vào (và có khả năng cảm nhận) thế giới siêu hình. (*Xem* Alam al-Mithal.)"
+    },
+    {
+      "id": "c063_p0235",
+      "en": "S",
+      "vi": "S"
+    },
+    {
+      "id": "c063_p0236",
+      "en": "SADUS: judges. The Fremen title refers to holy judges, equivalent to saints.",
+      "vi": "SADUS: Các thẩm phán. Danh hiệu này của người Fremen dùng để chỉ những thẩm phán thánh thiện, tương đương với các vị thánh."
+    },
+    {
+      "id": "c063_p0237",
+      "en": "SALUSA SECUNDUS: third planet of Gamma Waiping; designated Imperial Prison Planet after removal of the Royal Court to Kaitain. Salusa Secundus is homeworld of House Corrino, and the second stopping point in migrations of the Wandering Zensunni. Fremen tradition says they were slaves on S.S. for nine generations.",
+      "vi": "SALUSA SECUNDUS: Hành tinh thứ ba của Gamma Waiping; được chỉ định làm Hành tinh Nhà tù của Đế Quốc sau khi Hoàng gia dời đô đến Kaitain. Salusa Secundus là quê hương của Gia tộc Corrino, và là điểm dừng chân thứ hai trong các cuộc di cư của người Zensunni lang thang. Truyền thống Fremen kể rằng họ từng là nô lệ trên S.S. trong chín thế hệ."
+    },
+    {
+      "id": "c063_p0238",
+      "en": "SANDCRAWLER: general term for machinery designed to operate on the Arrakis surface in hunting and collecting melange.",
+      "vi": "SANDCRAWLER: Thuật ngữ chung cho các loại máy móc được thiết kế để vận hành trên bề mặt Arrakis nhằm săn tìm và thu thập hương liệu (melange)."
+    },
+    {
+      "id": "c063_p0239",
+      "en": "SANDMASTER: general superintendent of spice operations.",
+      "vi": "SANDMASTER: Tổng giám sát các hoạt động khai thác hương liệu."
+    },
+    {
+      "id": "c063_p0240",
+      "en": "SANDRIDER: Fremen term for one who is capable of capturing and riding a sandworm.",
+      "vi": "SANDRIDER: Thuật ngữ của người Fremen dành cho một người có khả năng bắt và cưỡi giun cát."
+    },
+    {
+      "id": "c063_p0241",
+      "en": "SANDSNORk: breathing device for pumping surface air into a sand-covered stilltent.",
+      "vi": "SANDSNORK: Thiết bị thở dùng để bơm không khí bề mặt vào trong lều lọc nước (stilltent) bị cát vùi lấp."
+    },
+    {
+      "id": "c063_p0242",
+      "en": "SANDTIDE: idiomatic for a dust tide: the variation in level within certain dust-filled basins on Arrakis due to gravitational effects of sun and satellites. (*See* Tidal Dust Basin.)",
+      "vi": "SANDTIDE: Thuật ngữ chỉ thủy triều bụi: sự thay đổi mực bụi trong các lòng chảo nhất định trên Arrakis do tác động trọng trường của mặt trời và các vệ tinh. (*Xem* Tidal Dust Basin.)"
+    },
+    {
+      "id": "c063_p0243",
+      "en": "SANDWALKER: any Fremen trained to survive in the open desert.",
+      "vi": "SANDWALKER: Bất kỳ người Fremen nào được huấn luyện để sinh tồn trên sa mạc mở."
+    },
+    {
+      "id": "c063_p0244",
+      "en": "SANDWORM: *see* Shai-hulud.",
+      "vi": "SANDWORM: *Xem* Shai-Hulud."
+    },
+    {
+      "id": "c063_p0245",
+      "en": "SAPHO: high-energy liquid extracted from barrier roots of Ecaz. Commonly used by Mentats who claim it amplifies mental powers. Users develop deep ruby stains on mouth and lips.",
+      "vi": "SAPHO: Chất lỏng năng lượng cao được chiết xuất từ rễ cây rào chắn ở Ecaz. Thường được các Mentat sử dụng vì họ cho rằng nó giúp khuếch đại năng lực trí tuệ. Người sử dụng thường xuất hiện những vết ố màu đỏ ruby đậm trên miệng và môi."
+    },
+    {
+      "id": "c063_p0246",
+      "en": "SARDAUKAR: the soldier-fanatics of the Padishah Emperor. They were men from an environmental background of such ferocity that it killed six out of thirteen persons before the age of eleven. Their military training emphasized ruthlessness and a near-suicidal disregard for personal safety. They were taught from infancy to use cruelty as a standard weapon, weakening opponents with terror. At the apex of their sway over the affairs of the universe, their swordsmanship was said to match that of the Ginaz tenth level and their cunning abilities at in-fighting were reputed to approach those of a Bene Gesserit adept. Any one of them was rated a match for any ten ordinary Landsraad military conscripts. By the time of Shaddam IV, while they were still formidable, their strength had been sapped by overconfidence, and the sustaining mystique of their warrior religion had been deeply undermined by cynicism.",
+      "vi": "SARDAUKAR: Những chiến binh cuồng tín của Hoàng đế Padishah. Họ là những người xuất thân từ một môi trường khắc nghiệt đến mức cứ mười ba người thì sáu người đã chết trước khi lên mười một tuổi. Quá trình huấn luyện quân sự của họ nhấn mạnh sự tàn nhẫn và thái độ gần như tự sát, không màng đến an nguy bản thân. Từ thuở ấu thơ, họ đã được dạy dùng sự tàn bạo như một vũ khí tiêu chuẩn để làm suy yếu đối phương bằng nỗi kinh hoàng. Ở thời kỳ đỉnh cao quyền lực của họ đối với các vấn đề của vũ trụ, kỹ năng kiếm thuật của họ được cho là ngang hàng với cấp độ mười của Ginaz, và khả năng cận chiến xảo quyệt của họ được đồn đại là gần bằng các chuyên gia của Bene Gesserit. Bất kỳ ai trong số họ cũng được đánh giá là đối thủ xứng tầm với mười lính nghĩa vụ thông thường của Hội đồng Landsraad. Đến thời của Shaddam IV, dù vẫn còn đáng gờm, sức mạnh của họ đã bị suy giảm do sự tự mãn, và niềm tin huyền bí vốn là chỗ dựa cho tôn giáo chiến binh của họ đã bị sự hoài nghi làm cho lung lay tận gốc rễ."
+    },
+    {
+      "id": "c063_p0247",
+      "en": "SARFA: the act of turning away from God.",
+      "vi": "SARFA: Hành động quay lưng lại với Chúa."
+    },
+    {
+      "id": "c063_p0248",
+      "en": "SAYYADINA: feminine acolyte in the Fremen religious hierarchy.",
+      "vi": "SAYYADINA: Nữ tín đồ tập sự trong hệ thống tôn giáo của người Fremen."
+    },
+    {
+      "id": "c063_p0249",
+      "en": "SCHLAG: animal native to Tupile once hunted almost to extinction for its thin, tough hide.",
+      "vi": "SCHLAG: Loài động vật bản địa của Tupile, từng bị săn đuổi đến mức gần như tuyệt chủng vì lớp da mỏng và dai."
+    },
+    {
+      "id": "c063_p0250",
+      "en": "SECOND MOON: the smaller of the two satellites of Arrakis, noteworthy for the kangaroo mouse figure in its surface markings.",
+      "vi": "SECOND MOON: Vệ tinh nhỏ hơn trong hai vệ tinh của Arrakis, đáng chú ý với hình dáng con chuột túi trên các dấu vết bề mặt của nó."
+    },
+    {
+      "id": "c063_p0251",
+      "en": "SELAMLIK: Imperial audience chamber.",
+      "vi": "SELAMLIK: Phòng tiếp kiến của Hoàng gia."
+    },
+    {
+      "id": "c063_p0252",
+      "en": "SEMUTA: the second narcotic derivative (by crystal extraction) from burned residue of elacca wood. The effect (described as timeless, sustained ecstasy) is elicited by certain atonal vibrations referred to as semuta music.",
+      "vi": "SEMUTA: Loại ma túy phái sinh thứ hai (bằng phương pháp chiết xuất tinh thể) từ tàn dư cháy của gỗ elacca. Tác dụng (được mô tả là sự ngây ngất kéo dài, vượt thời gian) được kích hoạt bởi những rung động phi âm nhạc được gọi là nhạc semuta."
+    },
+    {
+      "id": "c063_p0253",
+      "en": "SERVOK: clock-set mechanism to perform simple tasks; one of the limited “automatic” devices permitted after the Butlerian Jihad.",
+      "vi": "SERVOK: Cơ chế cài đặt đồng hồ để thực hiện các nhiệm vụ đơn giản; một trong những thiết bị \"tự động\" hạn chế được cho phép sau Cuộc Thánh chiến Butlerian."
+    },
+    {
+      "id": "c063_p0254",
+      "en": "SHADOUT: well-dipper, a Fremen honorific.",
+      "vi": "SHADOUT: Người múc nước, một danh xưng tôn kính của người Fremen."
+    },
+    {
+      "id": "c063_p0255",
+      "en": "SHAH-NAMA: the half-legendary First Book of the Zensunni Wanderers.",
+      "vi": "SHAH-NAMA: Quyển sách đầu tiên mang tính bán huyền thoại của những người Zensunni lang thang."
+    },
+    {
+      "id": "c063_p0256",
+      "en": "SHAI-HULUD: Sandworm of Arrakis, the “Old Man of the Desert,” “Old Father Eternity,” and “Grandfather of the Desert.” Significantly, this name, when referred to in a certain tone or written with capital letters, designates the earth deity of Fremen hearth superstitions. Sandworms grow to enormous size (specimens longer than 400 meters have been seen in the deep desert) and live to great age unless slain by one of their fellows or drowned in water, which is poisonous to them. Most of the sand on Arrakis is credited to sandworm action. (*See* Little Maker.)",
+      "vi": "SHAI-HULUD: Giun cát của Arrakis, \"Ông già Sa mạc,\" \"Cha già Vĩnh cửu,\" và \"Ông nội của Sa mạc.\" Điều quan trọng là cái tên này, khi được nhắc đến với một tông giọng nhất định hoặc viết hoa, sẽ chỉ vị thần đất trong các tín ngưỡng dân gian của người Fremen. Giun cát lớn lên đến kích thước khổng lồ (những cá thể dài hơn 400 mét đã được nhìn thấy ở sa mạc sâu) và sống rất thọ trừ khi bị đồng loại giết chết hoặc bị dìm trong nước, vốn là chất độc đối với chúng. Hầu hết cát trên Arrakis đều được cho là do hoạt động của giun cát tạo ra. (*Xem* Little Maker.)"
+    },
+    {
+      "id": "c063_p0257",
+      "en": "SHAITAN: Satan.",
+      "vi": "SHAITAN: Satan."
+    },
+    {
+      "id": "c063_p0258",
+      "en": "SHARI-A: that part of the panoplia propheticus which sets forth the superstitious ritual. (*See* Missionaria Protectiva.)",
+      "vi": "SHARI-A: Phần thuộc về panoplia propheticus (bộ công cụ tiên tri) quy định các nghi lễ mê tín. (*Xem* Missionaria Protectiva.)"
+    },
+    {
+      "id": "c063_p0259",
+      "en": "SHIELD, DEFENSIVE: the protective field produced by a Holtzman generator. This field derives from Phase One of the suspensor-nullification effect. A shield will permit entry only to objects moving at slow speeds (depending on setting, this speed ranges from six to nine centimeters per second) and can be shorted out only by a shire-sized electric field. (*See* Lasgun.)",
+      "vi": "SHIELD, DEFENSIVE: Trường bảo vệ được tạo ra bởi máy phát Holtzman. Trường này bắt nguồn từ Giai đoạn Một của hiệu ứng triệt tiêu trọng lực (suspensor-nullification). Khiên chỉ cho phép các vật thể di chuyển ở tốc độ chậm đi qua (tùy thuộc vào cài đặt, tốc độ này dao động từ sáu đến chín centimet mỗi giây) và chỉ có thể bị đoản mạch bởi một trường điện có kích thước tương đương shire. (*Xem* Lasgun.)"
+    },
+    {
+      "id": "c063_p0260",
+      "en": "SHIELD WALL: a mountainous geographic feature in the northern reaches of Arrakis which protects a small area from the full force of the planet’s coriolis storms.",
+      "vi": "SHIELD WALL: Một đặc điểm địa lý núi non ở vùng phía bắc của Arrakis, giúp bảo vệ một khu vực nhỏ khỏi toàn bộ sức mạnh của các cơn bão coriolis trên hành tinh."
+    },
+    {
+      "id": "c063_p0261",
+      "en": "SHIGAWIRE: metallic extrusion of a ground vine *(Narvi narviium)* grown only on Salusa Secundus and III Delta Kaising. It is noted for extreme tensile strength.",
+      "vi": "SHIGAWIRE: Sợi kim loại được chiết xuất từ một loại dây leo mặt đất *(Narvi narviium)* chỉ mọc trên Salusa Secundus và III Delta Kaising. Nó nổi tiếng với độ bền kéo cực cao."
+    },
+    {
+      "id": "c063_p0262",
+      "en": "SIETCH: Fremen: “Place of assembly in time of danger.” Because the Fremen lived so long in peril, the term came by general usage to designate any cave warren inhabited by one of their tribal communities.",
+      "vi": "SIETCH: Thuật ngữ của người Fremen: “Nơi tập hợp trong thời khắc nguy nan.” Vì người Fremen đã sống trong hiểm nguy quá lâu, thuật ngữ này dần được sử dụng phổ biến để chỉ bất kỳ hang động ngầm nào là nơi cư ngụ của một cộng đồng bộ lạc của họ."
+    },
+    {
+      "id": "c063_p0263",
+      "en": "SIHAYA: Fremen: the desert springtime with religious overtones implying the time of fruitfulness and “the paradise to come.”",
+      "vi": "SIHAYA: Thuật ngữ của người Fremen: Mùa xuân trên sa mạc, mang sắc thái tôn giáo hàm ý thời kỳ trù phú và “thiên đường sắp tới.”"
+    },
+    {
+      "id": "c063_p0264",
+      "en": "SINK: a habitable lowland area on Arrakis surrounded by high ground that protects it from the prevailing storms.",
+      "vi": "SINK: Một vùng đất thấp có thể sinh sống được trên Arrakis, được bao quanh bởi địa hình cao giúp bảo vệ nó khỏi những cơn bão thịnh hành."
+    },
+    {
+      "id": "c063_p0265",
+      "en": "SINKCHART: map of the Arrakis surface laid out with reference to the most reliable paracompass routes between places of refuge. (*See* Paracompass.)",
+      "vi": "SINKCHART: Bản đồ bề mặt Arrakis được thiết lập dựa trên các tuyến đường la bàn song song (paracompass) đáng tin cậy nhất giữa những nơi trú ẩn. (*Xem* Paracompass.)"
+    },
+    {
+      "id": "c063_p0266",
+      "en": "SIRAT: the passage in the O.C. Bible that describes human life as a journey across a narrow bridge (the Sirat) with “Paradise on my right, Hell on my left, and the Angel of Death behind.”",
+      "vi": "SIRAT: Đoạn văn trong Kinh Thánh Công giáo Cam mô tả cuộc đời con người như một hành trình băng qua cây cầu hẹp (cầu Sirat) với “Thiên đường bên phải ta, Địa ngục bên trái ta, và Thiên thần Cái chết ở phía sau.”"
+    },
+    {
+      "id": "c063_p0267",
+      "en": "SLIP-TIP: any thin, short blade (often poison-tipped) for left-hand use in shield fighting.",
+      "vi": "SLIP-TIP: Bất kỳ loại lưỡi dao mỏng, ngắn nào (thường có tẩm độc) dùng cho tay trái trong cận chiến có sử dụng khiên năng lượng."
+    },
+    {
+      "id": "c063_p0268",
+      "en": "SNOOPER, POISON: radiation analyzer within the olfactory spectrum and keyed to detect poisonous substances.",
+      "vi": "SNOOPER, POISON: Thiết bị phân tích bức xạ trong phổ khứu giác, được thiết lập để phát hiện các chất độc hại."
+    },
+    {
+      "id": "c063_p0269",
+      "en": "SOLARI: official monetary unit of the Imperium, its purchasing power set at quatricentennial negotiations between the Guild, the Landsraad, and the Emperor.",
+      "vi": "SOLARI: Đơn vị tiền tệ chính thức của Đế Quốc, sức mua của nó được ấn định qua các cuộc đàm phán bốn trăm năm một lần giữa Hiệp hội Không gian, Hội đồng Landsraad và Hoàng đế."
+    },
+    {
+      "id": "c063_p0270",
+      "en": "SOLIDO: the three-dimensional image from a solido projector using 360-degree reference signals imprinted on a shigawire reel. Ixian solido projectors are commonly considered the best.",
+      "vi": "SOLIDO: Hình ảnh ba chiều từ máy chiếu solido, sử dụng các tín hiệu tham chiếu 360 độ được ghi trên cuộn dây shigawire. Máy chiếu solido của Ix thường được coi là loại tốt nhất."
+    },
+    {
+      "id": "c063_p0271",
+      "en": "SONDAGI: the fern tulip of Tupali.",
+      "vi": "SONDAGI: Loài hoa tulip dương xỉ của hành tinh Tupali."
+    },
+    {
+      "id": "c063_p0272",
+      "en": "SOO-SOO SOOK!: water-seller’s cry on Arrakis. Sook is a market place. (*See* Ikhut-eigh!)",
+      "vi": "SOO-SOO SOOK!: Tiếng rao của người bán nước trên Arrakis. Sook nghĩa là chợ. (*Xem* Ikhut-eigh!)"
+    },
+    {
+      "id": "c063_p0273",
+      "en": "SPACING GUILD: *see* Guild.",
+      "vi": "SPACING GUILD: *Xem* Guild."
+    },
+    {
+      "id": "c063_p0274",
+      "en": "SPICE: *see* Melange.",
+      "vi": "SPICE: *Xem* Melange."
+    },
+    {
+      "id": "c063_p0275",
+      "en": "SPICE DRIVER: any Dune man who controls and directs movable machinery on the desert surface of Arrakis.",
+      "vi": "SPICE DRIVER: Bất kỳ người Dune nào điều khiển và chỉ huy các loại máy móc di động trên bề mặt sa mạc của Arrakis."
+    },
+    {
+      "id": "c063_p0276",
+      "en": "SPICE FACTORY: *see* Sandcrawler.",
+      "vi": "SPICE FACTORY: *Xem* Sandcrawler."
+    },
+    {
+      "id": "c063_p0277",
+      "en": "SPOTTER CONTROL: the light ornithopter in a spice-hunting group charged with control of watch and protection.",
+      "vi": "SPOTTER CONTROL: Chiếc phi cơ chuồn chuồn (ornithopter) hạng nhẹ trong nhóm săn tìm hương liệu, chịu trách nhiệm giám sát và bảo vệ."
+    },
+    {
+      "id": "c063_p0278",
+      "en": "STILLSUIT: body-enclosing garment invented on Arrakis. Its fabric is a micro-sandwich performing functions of heat dissipation and filter for bodily wastes. Reclaimed moisture is made available by tube from catchpockets.",
+      "vi": "STILLSUIT: Bộ trang phục bao kín cơ thể được phát minh trên Arrakis. Chất liệu của nó là một lớp vi cấu trúc thực hiện chức năng tản nhiệt và lọc chất thải cơ thể. Độ ẩm được thu hồi và cung cấp qua ống dẫn từ các túi chứa."
+    },
+    {
+      "id": "c063_p0279",
+      "en": "STILLTENT: small, sealable enclosure of micro-sandwich fabric designed to reclaim as potable water the ambient moisture discharged within it by the breath of its occupants.",
+      "vi": "STILLTENT: Một không gian nhỏ có thể đóng kín, được làm từ vải vi cấu trúc, thiết kế để thu hồi hơi ẩm từ hơi thở của người bên trong thành nước uống."
+    },
+    {
+      "id": "c063_p0280",
+      "en": "STUNNER: slow-pellet projectile weapon throwing a poison- or drug-tipped dart. Effectiveness limited by variations in shield settings and relative motion between target and projectile.",
+      "vi": "STUNNER: Vũ khí phóng đạn tốc độ chậm, bắn ra các mũi tên tẩm độc hoặc thuốc gây mê. Hiệu quả bị hạn chế bởi sự thay đổi trong cài đặt khiên năng lượng và chuyển động tương đối giữa mục tiêu và đạn."
+    },
+    {
+      "id": "c063_p0281",
+      "en": "SUBAKH UL KUHAR: “Are you well?”: a Fremen greeting.",
+      "vi": "SUBAKH UL KUHAR: “Bạn có khỏe không?”: một lời chào của người Fremen."
+    },
+    {
+      "id": "c063_p0282",
+      "en": "SUBAKH UN NAR: “I am well. And you?”: traditional reply.",
+      "vi": "SUBAKH UN NAR: “Tôi khỏe. Còn bạn?”: câu trả lời truyền thống."
+    },
+    {
+      "id": "c063_p0283",
+      "en": "SUSPENSOR: secondary (low-drain) phase of a Holtzman field generator. It nullifies gravity within certain limits prescribed by relative mass and energy consumption.",
+      "vi": "SUSPENSOR: Pha thứ cấp (tiêu thụ năng lượng thấp) của máy tạo trường Holtzman. Nó triệt tiêu trọng lực trong những giới hạn nhất định được quy định bởi khối lượng tương đối và mức tiêu thụ năng lượng."
+    },
+    {
+      "id": "c063_p0284",
+      "en": "T",
+      "vi": "T"
+    },
+    {
+      "id": "c063_p0285",
+      "en": "TAHADDI AL-BURHAN: an ultimate test from which there can be no appeal (usually because it brings death or destruction).",
+      "vi": "TAHADDI AL-BURHAN: Một thử thách tối thượng mà không thể kháng cáo (thường vì nó dẫn đến cái chết hoặc sự hủy diệt)."
+    },
+    {
+      "id": "c063_p0286",
+      "en": "TAHADDI CHALLENGE: Fremen challenge to mortal combat, usually to test some primal issue.",
+      "vi": "TAHADDI CHALLENGE: Lời thách đấu tử chiến của người Fremen, thường dùng để kiểm chứng một vấn đề nguyên thủy nào đó."
+    },
+    {
+      "id": "c063_p0287",
+      "en": "TAQWA: literally: “The price of freedom.” Something of great value. That which a deity demands of a mortal (and the fear provoked by the demand).",
+      "vi": "TAQWA: Nghĩa đen là: “Cái giá của tự do.” Một thứ gì đó có giá trị to lớn. Điều mà một vị thần đòi hỏi ở người phàm (và nỗi sợ hãi nảy sinh từ đòi hỏi đó)."
+    },
+    {
+      "id": "c063_p0288",
+      "en": "TAU, THE: in Fremen terminology, that *oneness* of a sietch community enhanced by spice diet and especially the tau orgy of oneness elicited by drinking the Water of Life.",
+      "vi": "TAU, THE: Trong thuật ngữ Fremen, đó là *sự hợp nhất* của một cộng đồng Sietch, được tăng cường nhờ chế độ ăn hương liệu và đặc biệt là nghi lễ tau của sự hợp nhất được khơi dậy bằng cách uống Nước Sự Sống."
+    },
+    {
+      "id": "c063_p0289",
+      "en": "TEST-MASHAD: any test in which honor (defined as spiritual standing) is at stake.",
+      "vi": "TEST-MASHAD: Bất kỳ thử thách nào mà danh dự (được định nghĩa là vị thế tâm linh) bị đặt vào vòng nguy hiểm."
+    },
+    {
+      "id": "c063_p0290",
+      "en": "THUMPER: short stake with spring-driven clapper at one end. The purpose: to be driven into the sand and set “thumping” to summon shai-hulud. (*See* Maker hooks.)",
+      "vi": "THUMPER: Một chiếc cọc ngắn với bộ phận đập bằng lò xo ở một đầu. Mục đích: cắm xuống cát và tạo ra tiếng “đập” để triệu hồi Shai-Hulud. (*Xem thêm* Đấng Tạo Hóa (Maker) móc.)"
+    },
+    {
+      "id": "c063_p0291",
+      "en": "TIDAL DUST BASIN: any of the extensive depressions in the surface of Arrakis which have been filled with dust over the centuries and in which actual dust tides (*see* Sandtide) have been measured.",
+      "vi": "TIDAL DUST BASIN: Bất kỳ vùng trũng rộng lớn nào trên bề mặt Arrakis đã bị lấp đầy bởi bụi qua nhiều thế kỷ và nơi mà các đợt thủy triều bụi thực sự (*xem thêm* Sandtide) đã được đo đạc."
+    },
+    {
+      "id": "c063_p0292",
+      "en": "TLEILAX: lone planet of Thalim, noted as renegade training center for Mentats; source of “twisted” Mentats.",
+      "vi": "TLEILAX: Hành tinh đơn độc của Thalim, được biết đến là trung tâm huấn luyện phản loạn cho các Mentat; nguồn gốc của những Mentat “vặn vẹo”."
+    },
+    {
+      "id": "c063_p0293",
+      "en": "T-P: idiomatic for telepathy.",
+      "vi": "T-P: Thuật ngữ thông tục chỉ thần giao cách cảm."
+    },
+    {
+      "id": "c063_p0294",
+      "en": "TRAINING: when applied to Bene Gesserit, this otherwise common term assumes special meaning, referring to that conditioning of nerve and muscle (*see* Bindu *and* Prana) which is carried to the last possible notch permitted by natural function.",
+      "vi": "TRAINING: Khi áp dụng cho Bene Gesserit, thuật ngữ thông thường này mang ý nghĩa đặc biệt, ám chỉ quá trình rèn luyện thần kinh và cơ bắp (*xem thêm* Bindu *và* Prana) được thực hiện đến mức giới hạn cuối cùng mà chức năng tự nhiên cho phép."
+    },
+    {
+      "id": "c063_p0295",
+      "en": "TROOP CARRIER: any Guild ship designed specifically for transport of troops between planets.",
+      "vi": "TROOP CARRIER: Bất kỳ con tàu nào của Hiệp hội Không gian được thiết kế chuyên dụng để vận chuyển quân đội giữa các hành tinh."
+    },
+    {
+      "id": "c063_p0296",
+      "en": "TRUTHSAYER: a Reverend Mother qualified to enter truthtrance and detect insincerity or falsehood.",
+      "vi": "TRUTHSAYER: Một Thánh Mẫu (Reverend Mother) đủ điều kiện để tiến vào trạng thái xuất thần phân định sự thật và phát hiện sự không thành thật hoặc dối trá."
+    },
+    {
+      "id": "c063_p0297",
+      "en": "TRUTHTRANCE: semihypnotic trance induced by one of several “awareness spectrum” narcotics in which the petit betrayals of deliberate falsehood are apparent to the truthtrance observer. (Note: “awareness spectrum” narcotics are frequently fatal except to desensitized individuals capable of transforming the poison-configuration within their own bodies.)",
+      "vi": "TRUTHTRANCE: Trạng thái xuất thần bán thôi miên do một trong số các loại ma túy “phổ nhận thức” gây ra, trong đó những dấu hiệu phản bội nhỏ nhặt của sự dối trá cố ý sẽ hiện rõ trước người quan sát. (Lưu ý: các loại ma túy “phổ nhận thức” thường gây tử vong trừ khi dùng cho những cá nhân đã được giải mẫn cảm, có khả năng chuyển hóa cấu trúc độc tố trong cơ thể chính họ.)"
+    },
+    {
+      "id": "c063_p0298",
+      "en": "TUPILE: so-called “sanctuary planet” (probably several planets) for defeated Houses of the Imperium. Location(s) known only to the Guild and maintained inviolate under the Guild Peace.",
+      "vi": "TUPILE: Cái gọi là “hành tinh ẩn náu” (có lẽ là nhiều hành tinh) dành cho các Gia tộc bị đánh bại trong Đế Quốc. Vị trí được biết đến duy nhất bởi Hiệp hội Không gian và được giữ bất khả xâm phạm dưới sự bảo hộ của Hòa bình Hiệp hội."
+    },
+    {
+      "id": "c063_p0299",
+      "en": "U",
+      "vi": "U"
+    },
+    {
+      "id": "c063_p0300",
+      "en": "ULEMA: a Zensunni doctor of theology.",
+      "vi": "ULEMA: Một học giả thần học trường phái Zensunni."
+    },
+    {
+      "id": "c063_p0301",
+      "en": "UMMA: one of the brotherhood of prophets. (A term of scorn in the Imperium, meaning any “wild” person given to fanatical prediction.)",
+      "vi": "UMMA: Một thành viên trong hội những nhà tiên tri. (Một thuật ngữ mang tính khinh miệt trong Đế Quốc, dùng để chỉ bất kỳ kẻ “hoang dã” nào có khuynh hướng đưa ra những lời tiên đoán cuồng tín.)"
+    },
+    {
+      "id": "c063_p0302",
+      "en": "UROSHNOR: one of several sounds empty of general meaning and which Bene Gesserit implant within the psyches of selected victims for purposes of control. The sensitized person, hearing the sound, is temporarily immobilized.",
+      "vi": "UROSHNOR: Một trong những âm thanh vô nghĩa được các Bene Gesserit cấy vào tâm trí của những nạn nhân được chọn nhằm mục đích kiểm soát. Người bị tác động khi nghe thấy âm thanh này sẽ tạm thời bị tê liệt."
+    },
+    {
+      "id": "c063_p0303",
+      "en": "USUL: Fremen: “The base of the pillar.”",
+      "vi": "USUL: Tiếng Fremen: “Chân trụ của cột.”"
+    },
+    {
+      "id": "c063_p0304",
+      "en": "V",
+      "vi": "V"
+    },
+    {
+      "id": "c063_p0305",
+      "en": "VAROTA: famed maker of balisets; a native of Chusuk.",
+      "vi": "VAROTA: Nghệ nhân chế tác đàn baliset lừng danh; người bản xứ hành tinh Chusuk."
+    },
+    {
+      "id": "c063_p0306",
+      "en": "VERITE: one of the Ecaz will-destroying narcotics. It renders a person incapable of falsehood.",
+      "vi": "VERITE: Một trong những loại ma túy làm suy yếu ý chí của người Ecaz. Nó khiến con người không thể nói dối."
+    },
+    {
+      "id": "c063_p0307",
+      "en": "VOICE: that combined training originated by the Bene Gesserit which permits an adept to control others merely by selected tone shadings of the voice.",
+      "vi": "GIỌNG NÓI (THE VOICE): Kỹ thuật huấn luyện kết hợp do các Bene Gesserit khởi xướng, cho phép một người đã thông thạo có thể kiểm soát người khác chỉ bằng cách điều chỉnh tông giọng một cách tinh tế."
+    },
+    {
+      "id": "c063_p0308",
+      "en": "W",
+      "vi": "W"
+    },
+    {
+      "id": "c063_p0309",
+      "en": "WALI: an untried Fremen youth.",
+      "vi": "WALI: Một thanh thiếu niên người Fremen chưa qua thử thách."
+    },
+    {
+      "id": "c063_p0310",
+      "en": "WALLACH IX: ninth planet of Laoujin, site of the Mother School of the Bene Gesserit.",
+      "vi": "WALLACH IX: Hành tinh thứ chín của hệ Laoujin, nơi đặt Trường Mẹ của các Bene Gesserit."
+    },
+    {
+      "id": "c063_p0311",
+      "en": "WAR OF ASSASSINS: the limited form of warfare permitted under the Great Convention and the Guild Peace. The aim is to reduce involvement of innocent bystanders. Rules prescribe formal declaration of intent and restrict permissible weapons.",
+      "vi": "CHIẾN TRANH SÁT THỦ (WAR OF ASSASSINS): Hình thức chiến tranh hạn chế được cho phép theo Công ước Đại hội và Hòa bình Hiệp hội. Mục đích là giảm thiểu sự liên đới của những người ngoài cuộc vô tội. Các quy tắc quy định việc tuyên bố ý định chính thức và hạn chế các loại vũ khí được phép sử dụng."
+    },
+    {
+      "id": "c063_p0312",
+      "en": "WATER BURDEN: Fremen: a mortal obligation.",
+      "vi": "GÁNH NẶNG NƯỚC (WATER BURDEN): Tiếng Fremen: Một nghĩa vụ sinh tử."
+    },
+    {
+      "id": "c063_p0313",
+      "en": "WATERCOUNTERS: metal rings of different size, each designating a specific amount of water payable out of Fremen stores. Watercounters have profound significance (far beyond the idea of money) especially in birth, death, and courtship ritual.",
+      "vi": "THẺ ĐẾM NƯỚC (WATERCOUNTERS): Những chiếc vòng kim loại với kích cỡ khác nhau, mỗi chiếc đại diện cho một lượng nước cụ thể có thể rút ra từ kho dự trữ của người Fremen. Thẻ đếm nước mang ý nghĩa sâu sắc (vượt xa khái niệm tiền bạc thông thường), đặc biệt là trong các nghi lễ sinh, tử và cầu hôn."
+    },
+    {
+      "id": "c063_p0314",
+      "en": "WATER DISCIPLINE: that harsh training which fits the inhabitants of Arrakis for existence there without wasting moisture.",
+      "vi": "KỶ LUẬT NƯỚC (WATER DISCIPLINE): Quá trình huấn luyện khắc nghiệt giúp cư dân trên Arrakis có thể tồn tại mà không lãng phí hơi ẩm."
+    },
+    {
+      "id": "c063_p0315",
+      "en": "WATERMAN: a Fremen consecrated for and charged with the ritual duties surrounding water and the Water of Life.",
+      "vi": "NGƯỜI GIỮ NƯỚC (WATERMAN): Một người Fremen được thánh hóa và giao phó các nhiệm vụ nghi lễ liên quan đến nước và Nước Sự Sống."
+    },
+    {
+      "id": "c063_p0316",
+      "en": "WATER OF LIFE: an “illuminating” poison (*see* Reverend Mother). Specifically, that liquid exhalation of a sandworm (*see* Shai-hulud) produced at the moment of its death from drowning which is changed within the body of a Reverend Mother to become the narcotic used in the sietch tau orgy. An “awareness spectrum” narcotic.",
+      "vi": "NƯỚC SỰ SỐNG (WATER OF LIFE): Một loại độc dược “khai sáng” (*xem* Thánh Mẫu). Cụ thể hơn, đó là chất lỏng tiết ra từ một con giun cát (*xem* Shai-Hulud) vào thời điểm nó chết vì bị chết đuối, được biến đổi bên trong cơ thể của một Thánh Mẫu để trở thành loại ma túy được sử dụng trong các buổi lễ hội tại sietch tau. Một loại ma túy thuộc nhóm “phổ nhận thức”."
+    },
+    {
+      "id": "c063_p0317",
+      "en": "WATERTUBE: any tube within a stillsuit or stilltent that carries reclaimed water into a catchpocket or from the catchpocket to the wearer.",
+      "vi": "ỐNG DẪN NƯỚC (WATERTUBE): Bất kỳ ống dẫn nào bên trong bộ đồ lọc nước (stillsuit) hoặc lều lọc nước (stilltent) có nhiệm vụ dẫn nước đã được tái chế vào túi chứa hoặc từ túi chứa đến người mặc."
+    },
+    {
+      "id": "c063_p0318",
+      "en": "WAY, BENE GESSERIT: use of the minutiae of observation.",
+      "vi": "CON ĐƯỜNG BENE GESSERIT (WAY, BENE GESSERIT): Việc sử dụng những chi tiết nhỏ nhất trong quan sát."
+    },
+    {
+      "id": "c063_p0319",
+      "en": "WEATHER SCANNER: a person trained in the special methods of predicting weather on Arrakis, including ability to pole the sand and read the wind patterns.",
+      "vi": "MÁY QUÉT THỜI TIẾT (WEATHER SCANNER): Một người được đào tạo các phương pháp đặc biệt để dự báo thời tiết trên Arrakis, bao gồm khả năng thăm dò cát và đọc các mô hình gió."
+    },
+    {
+      "id": "c063_p0320",
+      "en": "WEIRDING: idiomatic: that which partakes of the mystical or of witchcraft.",
+      "vi": "WEIRDING: Thuật ngữ thành ngữ: Những gì mang tính huyền bí hoặc phù thủy."
+    },
+    {
+      "id": "c063_p0321",
+      "en": "WINDTRAP: a device placed in the path of a prevailing wind and capable of precipitating moisture from the air caught within it, usually by a sharp and distinct drop in temperature within the trap.",
+      "vi": "BẪY GIÓ (WINDTRAP): Một thiết bị được đặt trên đường đi của luồng gió chủ đạo, có khả năng ngưng tụ hơi ẩm từ không khí bị giữ bên trong, thường bằng cách tạo ra sự sụt giảm nhiệt độ đột ngột và rõ rệt bên trong bẫy."
+    },
+    {
+      "id": "c063_p0322",
+      "en": "Y",
+      "vi": "Y"
+    },
+    {
+      "id": "c063_p0323",
+      "en": "YA HYA CHOUHADA: “Long live the fighters!” The Fedaykin battle cry. Ya (now) in this cry is augmented by the hya form (the ever-extended now). Chouhada (fighters) carries this added meaning of fighters *against* injustice. There is a distinction in this word that specifies the fighters are not struggling *for* anything, but are consecrated *against* a specific thing—that alone.",
+      "vi": "YA HYA CHOUHADA: \"Các chiến binh trường tồn!\" Tiếng thét xung trận của lực lượng Fedaykin. Từ Ya (bây giờ) trong tiếng thét này được tăng cường bởi hình thái hya (cái bây giờ vĩnh cửu). Chouhada (các chiến binh) mang thêm ý nghĩa là những chiến binh *chống lại* sự bất công. Có một sự phân biệt trong từ này, chỉ rõ rằng các chiến binh không đấu tranh *vì* điều gì, mà là được hiến dâng để *chống lại* một thứ cụ thể—chỉ riêng điều đó mà thôi."
+    },
+    {
+      "id": "c063_p0324",
+      "en": "YALI: a Fremen’s personal quarters within the sietch.",
+      "vi": "YALI: Khu vực sinh hoạt cá nhân của một người Fremen bên trong Sietch."
+    },
+    {
+      "id": "c063_p0325",
+      "en": "YA! YA! YAWM!: Fremen chanting cadence used in time of deep ritual significance. Ya carries the root meaning of “Now pay attention!” The yawm form is a modified term calling for urgent immediacy. The chant is usually translated as “Now, hear this!”",
+      "vi": "YA! YA! YAWM!: Nhịp điệu tụng niệm của người Fremen được sử dụng trong những thời điểm có ý nghĩa nghi lễ sâu sắc. Ya mang nghĩa gốc là \"Hãy chú ý ngay!\" Hình thái yawm là một thuật ngữ biến thể kêu gọi sự khẩn cấp tức thì. Bài tụng này thường được dịch là \"Nghe đây, ngay lúc này!\""
+    },
+    {
+      "id": "c063_p0326",
+      "en": "Z",
+      "vi": "Z"
+    },
+    {
+      "id": "c063_p0327",
+      "en": "ZENSUNNI: followers of a schismatic sect that broke away from the teachings of Maometh (the so-called “Third Muhammed”) about 1381 B.G. The Zensunni religion is noted chiefly for its emphasis on the mystical and a reversion to “the ways of the fathers.” Most scholars name Ali Ben Ohashi as leader of the original schism but there is some evidence that Ohashi may have been merely the male spokesman for his second wife, Nisai.",
+      "vi": "ZENSUNNI: Những tín đồ của một giáo phái ly khai tách ra khỏi giáo lý của Maometh (được gọi là \"Muhammad thứ ba\") vào khoảng năm 1381 trước Công nguyên (B.G.). Tôn giáo Zensunni nổi tiếng chủ yếu nhờ việc nhấn mạnh vào tính huyền bí và sự quay trở lại với \"những con đường của tổ tiên\". Hầu hết các học giả đều gọi Ali Ben Ohashi là thủ lĩnh của cuộc ly khai ban đầu, nhưng có một số bằng chứng cho thấy Ohashi có thể chỉ là người phát ngôn nam giới cho người vợ thứ hai của ông, Nisai."
+    }
+  ]
+}

@@ -1,0 +1,994 @@
+{
+  "chapter_id": "chapter_017",
+  "source_file": "xhtml/16_Chapter_10.xhtml",
+  "title_en": "Chapter 10",
+  "title_vi": "Chương 10",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c017_p0001",
+      "en": "The writing of history is largely a process of diversion. Most historical accounts distract attention from the secret influences behind great events.",
+      "vi": "Việc ghi chép lịch sử phần lớn là một quá trình đánh lạc hướng. Hầu hết các bản tường thuật lịch sử đều làm xao nhãng sự chú ý khỏi những ảnh hưởng thầm kín đằng sau các sự kiện trọng đại."
+    },
+    {
+      "id": "c017_p0002",
+      "en": "—THE BASHAR TEG",
+      "vi": "—BASHAR TEG"
+    },
+    {
+      "id": "c017_p0003",
+      "en": "When left to his own devices, Idaho often explored his no-ship prison. So much to see and learn about this Ixian artifact. It was a cave of wonders.",
+      "vi": "Khi được để mặc cho tự do, Idaho thường khám phá nhà tù no-ship của mình. Có quá nhiều điều để thấy và học hỏi về tạo tác Ixian này. Nó giống như một hang động chứa đầy những kỳ quan."
+    },
+    {
+      "id": "c017_p0004",
+      "en": "He paused on this afternoon’s restless walk through his quarters and looked at the tiny comeyes built into the glittering surface of a doorway. They were watching him. He had the odd sensation of seeing himself through those prying eyes. What did the Sisters think when they looked at him? The blocky ghola-child from Gammu’s long-dead Keep had become a lanky man: dark skin and hair. The hair was longer than when he had entered this no-ship on the last day of Dune.",
+      "vi": "Anh dừng bước trong chuyến đi dạo đầy bồn chồn chiều nay qua các khu nhà của mình và nhìn vào những con mắt điện tử nhỏ xíu được gắn trong bề mặt lấp lánh của một ô cửa. Chúng đang dõi theo anh. Anh có cảm giác kỳ lạ khi thấy chính mình qua những ánh mắt tò mò đó. Các Thánh Mẫu nghĩ gì khi nhìn anh? Đứa trẻ ghola vạm vỡ từ Pháo đài đã chết từ lâu trên hành tinh Gammu giờ đã trở thành một người đàn ông cao gầy: da và tóc sẫm màu. Mái tóc dài hơn so với ngày anh bước vào con tàu no-ship này vào ngày cuối cùng trên Dune."
+    },
+    {
+      "id": "c017_p0005",
+      "en": "Bene Gesserit eyes peered below the skin. He was sure they suspected he was a Mentat and he feared how they might interpret that. How could a Mentat expect to hide the fact from Reverend Mothers indefinitely? Foolishness! He knew they already suspected him of Truthsay.",
+      "vi": "Đôi mắt của Bene Gesserit nhìn thấu dưới lớp da thịt. Anh chắc chắn họ nghi ngờ anh là một Mentat và anh sợ cách họ có thể diễn giải điều đó. Làm sao một Mentat có thể hy vọng che giấu sự thật đó với các Thánh Mẫu mãi mãi? Thật ngu ngốc! Anh biết họ đã nghi ngờ anh có khả năng Phân định Sự thật."
+    },
+    {
+      "id": "c017_p0006",
+      "en": "He waved at the comeyes and said: “I’m restless. I think I’ll explore.”",
+      "vi": "Anh vẫy tay về phía những con mắt điện tử và nói: “Tôi thấy bồn chồn. Tôi nghĩ mình sẽ đi khám phá.”"
+    },
+    {
+      "id": "c017_p0007",
+      "en": "Bellonda hated it when he took that jocular attitude toward surveillance. She did not like him to roam the ship. She did not try to hide it from him. He could see the unspoken question in her glowering features whenever she came to confront him: *“Is he looking for a way to escape?”*",
+      "vi": "Bellonda ghét thái độ cợt nhả của anh đối với việc giám sát. Bà không thích anh đi lang thang trên tàu. Bà cũng chẳng buồn che giấu điều đó với anh. Anh có thể thấy câu hỏi không lời trong những nét mặt cau có của bà mỗi khi bà đến đối mặt với anh: *“Hắn ta đang tìm đường trốn thoát sao?”*"
+    },
+    {
+      "id": "c017_p0008",
+      "en": "*Exactly what I’m doing, Bell, but not in the way you suspect.*",
+      "vi": "*Chính xác là những gì tôi đang làm, Bell, nhưng không phải theo cách bà nghi ngờ.*"
+    },
+    {
+      "id": "c017_p0009",
+      "en": "The no-ship presented him with fixed limits: the exterior forcefield he could not penetrate, certain machinery areas where the drive (so he was told) had been temporarily disabled, guard quarters (he could see into some of them but not enter), the armory, the section reserved to the captive Tleilaxu, Scytale. He occasionally met Scytale at one of the barriers and they peered at each other across the silencing field that held them apart. Then there was the information barrier—sections of Shiprecords that would not respond to his questions, answers his warders would not give.",
+      "vi": "Con tàu no-ship đặt ra cho anh những giới hạn cố định: trường lực bên ngoài mà anh không thể xuyên qua, một số khu vực máy móc nơi hệ thống truyền động (theo như anh được biết) đã bị vô hiệu hóa tạm thời, khu nhà của lính canh (anh có thể nhìn vào một số nơi nhưng không thể bước vào), kho vũ khí, và khu vực dành riêng cho tù nhân Tleilaxu, Scytale. Thỉnh thoảng anh gặp Scytale tại một trong những rào chắn và họ nhìn nhau qua trường tĩnh lặng ngăn cách họ. Sau đó là rào cản thông tin—những phần của Hồ sơ Tàu không phản hồi các câu hỏi của anh, những câu trả lời mà những người canh giữ anh không chịu tiết lộ."
+    },
+    {
+      "id": "c017_p0010",
+      "en": "Within these limits lay a lifetime of things to see and learn, even the lifetime of some three hundred Standard Years he could reasonably expect.",
+      "vi": "Trong những giới hạn này là cả một đời người để nhìn ngắm và học hỏi, thậm chí là quãng đời khoảng ba trăm năm tiêu chuẩn mà anh có thể hy vọng đạt được."
+    },
+    {
+      "id": "c017_p0011",
+      "en": "*If Honored Matres do not find us.*",
+      "vi": "*Nếu các Honored Matres không tìm ra chúng ta.*"
+    },
+    {
+      "id": "c017_p0012",
+      "en": "Idaho saw himself as the game they sought, wanting him even more than they wanted the women of Chapterhouse. He had no illusions about what the hunters would do to him. They knew he was here. The men he trained in sexual bonding and sent out to plague the Honored Matres—those men taunted the hunters.",
+      "vi": "Idaho coi mình là con mồi mà họ săn đuổi, họ khao khát anh còn hơn cả những người phụ nữ ở Chapterhouse. Anh không hề ảo tưởng về những gì những kẻ săn lùng sẽ làm với mình. Họ biết anh ở đây. Những người đàn ông mà anh huấn luyện về sự gắn kết tình dục và gửi đi để quấy nhiễu các Honored Matres—những người đó đã khiêu khích những kẻ săn lùng."
+    },
+    {
+      "id": "c017_p0013",
+      "en": "When the Sisters learned of his Mentat ability they would know immediately that his mind carried the memories of more than one ghola lifetime. *The original did not have that talent.* They would suspect he was a latent Kwisatz Haderach. Look how they rationed his melange. They were clearly terrified of repeating the mistake they had made with Paul Atreides and his Tyrant son. *Thirty-five hundred years of bondage!*",
+      "vi": "Khi các Thánh Mẫu biết về khả năng Mentat của anh, họ sẽ biết ngay rằng tâm trí anh mang theo ký ức của nhiều hơn một kiếp ghola. *Bản gốc không có tài năng đó.* Họ sẽ nghi ngờ anh là một Kwisatz Haderach tiềm ẩn. Hãy nhìn cách họ phân phát hương liệu cho anh mà xem. Họ rõ ràng rất sợ lặp lại sai lầm đã mắc phải với Paul Atreides và đứa con Bạo chúa của ngài. *Ba ngàn năm trăm năm bị xiềng xích!*"
+    },
+    {
+      "id": "c017_p0014",
+      "en": "But dealing with Murbella required Mentat awareness. He entered every encounter with her not expecting to achieve answers then or later. It was a typical Mentat approach: concentrate on the questions. Mentats accumulated questions the way others accumulated answers. Questions created their own patterns and systems. This produced the most important *shapes.* You looked at your universe through self-created patterns—all composed of images, words, and labels (everything temporary), all mingled in sensory impulses, that reflected off his internal constructs the way light bounced from bright surfaces.",
+      "vi": "Nhưng đối phó với Murbella đòi hỏi sự tỉnh táo của một Mentat. Anh bước vào mỗi cuộc chạm trán với bà mà không mong đợi đạt được câu trả lời ngay lúc đó hay sau này. Đó là cách tiếp cận điển hình của Mentat: tập trung vào các câu hỏi. Các Mentat tích lũy câu hỏi giống như cách người khác tích lũy câu trả lời. Các câu hỏi tạo ra các mô hình và hệ thống của riêng chúng. Điều này tạo ra những *hình thái* quan trọng nhất. Bạn nhìn vũ trụ của mình thông qua các mô hình tự tạo—tất cả đều bao gồm hình ảnh, từ ngữ và nhãn dán (mọi thứ đều tạm thời), tất cả hòa quyện trong các xung cảm giác, phản chiếu lên các cấu trúc nội tại của anh giống như ánh sáng phản chiếu từ các bề mặt sáng bóng."
+    },
+    {
+      "id": "c017_p0015",
+      "en": "Idaho’s original Mentat instructor had formed the temporary words for that first tentative construct: “Watch for consistent movements against your internal screen.”",
+      "vi": "Người hướng dẫn Mentat ban đầu của Idaho đã hình thành những từ ngữ tạm thời cho cấu trúc thử nghiệm đầu tiên đó: “Hãy quan sát những chuyển động nhất quán trên màn hình nội tại của ngươi.”"
+    },
+    {
+      "id": "c017_p0016",
+      "en": "From that first hesitant dip into Mentat powers, Idaho could trace the growth of a sensitivity to changes in his own observations, always *becoming* Mentat.",
+      "vi": "Từ lần thử nghiệm đầu tiên đầy do dự đó vào sức mạnh Mentat, Idaho có thể lần theo sự phát triển của một sự nhạy bén đối với những thay đổi trong quan sát của chính mình, luôn luôn *trở thành* Mentat."
+    },
+    {
+      "id": "c017_p0017",
+      "en": "Bellonda was his most severe trial. He dreaded her penetrating gaze and slashing questions. Mentat probing Mentat. He met her forays delicately, with reserve and patience. *Now, what are you after?*",
+      "vi": "Bellonda là thử thách khắc nghiệt nhất của anh. Anh sợ hãi cái nhìn thấu suốt và những câu hỏi sắc bén của bà. Mentat dò xét Mentat. Anh đối mặt với những cuộc tấn công của bà một cách tinh tế, bằng sự dè dặt và kiên nhẫn. *Nào, bà đang tìm kiếm điều gì?*"
+    },
+    {
+      "id": "c017_p0018",
+      "en": "As if he didn’t know.",
+      "vi": "Như thể anh không biết vậy."
+    },
+    {
+      "id": "c017_p0019",
+      "en": "He wore patience as a mask. But fear came naturally and there was no harm in showing it. Bellonda did not hide her wish to see him dead.",
+      "vi": "Anh đeo chiếc mặt nạ kiên nhẫn. Nhưng nỗi sợ hãi đến một cách tự nhiên và chẳng có hại gì khi thể hiện nó. Bellonda không che giấu mong muốn nhìn thấy anh chết."
+    },
+    {
+      "id": "c017_p0020",
+      "en": "Idaho accepted the fact that soon the watchers would see only one possible source for the skills he was forced to use.",
+      "vi": "Idaho chấp nhận thực tế rằng chẳng bao lâu nữa những kẻ canh giữ sẽ chỉ thấy một nguồn gốc duy nhất cho những kỹ năng mà anh buộc phải sử dụng."
+    },
+    {
+      "id": "c017_p0021",
+      "en": "A Mentat’s real skills lay in that mental *construct* they called “the great synthesis.” It required a patience that non-Mentats did not even imagine possible. Mentat schools defined it as perseverance. You were a primitive tracker, able to read minuscule signs, tiny disturbances in the environment, and follow where these led. At the same time, you remained open to broad motions all around and within. This produced naivete, the basic Mentat posture, akin to that of Truthsayers but far more sweeping.",
+      "vi": "Kỹ năng thực thụ của một Mentat nằm ở *cấu trúc* tinh thần mà họ gọi là “sự tổng hợp vĩ đại”. Nó đòi hỏi một sự kiên nhẫn mà những người không phải Mentat thậm chí không thể hình dung nổi. Các trường đào tạo Mentat định nghĩa đó là sự bền bỉ. Ngươi là một kẻ dò dấu nguyên thủy, có khả năng đọc được những dấu hiệu nhỏ nhặt, những xáo trộn li ti trong môi trường, và lần theo nơi chúng dẫn đến. Đồng thời, ngươi vẫn giữ tâm trí cởi mở với những chuyển động bao quát xung quanh và bên trong. Điều này tạo ra sự ngây thơ, tư thế cơ bản của một Mentat, tương tự như các Người Phân Định Sự Thật nhưng mang tính bao quát hơn nhiều."
+    },
+    {
+      "id": "c017_p0022",
+      "en": "“You are open to whatever the universe may do,” his first instructor had said. “Your mind is not a computer; it is a response-tool keyed to whatever your senses display.”",
+      "vi": "“Ngươi cởi mở với bất cứ điều gì vũ trụ có thể thực hiện,” người thầy đầu tiên của anh đã nói. “Tâm trí ngươi không phải là một cỗ máy; nó là một công cụ phản hồi được điều chỉnh theo bất cứ thứ gì mà các giác quan của ngươi hiển thị.”"
+    },
+    {
+      "id": "c017_p0023",
+      "en": "Idaho always recognized when Bellonda’s senses were open. She stood there, gaze slightly withdrawn, and he knew few preconceptions cluttered her mind. His defense lay in her basic flaw: Opening the senses required an idealism that was foreign to Bellonda. She did not ask the best questions and he wondered at this. Would Odrade use a flawed Mentat? It went against her other performances.",
+      "vi": "Idaho luôn nhận ra khi nào các giác quan của Bellonda đang mở. Bà đứng đó, ánh nhìn hơi xa xăm, và anh biết rất ít những định kiến che lấp tâm trí bà. Sự phòng thủ của anh nằm ở chính khiếm khuyết cơ bản của bà: Việc mở các giác quan đòi hỏi một chủ nghĩa lý tưởng xa lạ với Bellonda. Bà không đặt ra những câu hỏi tốt nhất và anh tự hỏi về điều này. Liệu Odrade có sử dụng một Mentat khiếm khuyết? Điều đó đi ngược lại với những màn trình diễn khác của bà."
+    },
+    {
+      "id": "c017_p0024",
+      "en": "*I seek the questions that form the best images.*",
+      "vi": "*Ta tìm kiếm những câu hỏi tạo nên những hình ảnh tốt nhất.*"
+    },
+    {
+      "id": "c017_p0025",
+      "en": "Doing this, you never thought of yourself as clever, that you had *the* formula to provide *the* solution. You remained as responsive to new questions as you did to new patterns. Testing, re-testing, shaping and re-shaping. A constant process, never stopping, never satisfied. It was your own private pavane, similar to that of other Mentats but it carried always your own unique posture and steps.",
+      "vi": "Khi làm điều này, ngươi không bao giờ nghĩ mình thông minh, rằng ngươi nắm giữ công thức để đưa ra giải pháp duy nhất. Ngươi vẫn phản ứng với những câu hỏi mới cũng như với những khuôn mẫu mới. Kiểm tra, kiểm tra lại, định hình và định hình lại. Một quá trình liên tục, không bao giờ dừng lại, không bao giờ thỏa mãn. Đó là điệu pavane riêng tư của chính ngươi, tương tự như của các Mentat khác nhưng luôn mang tư thế và những bước chân độc nhất của riêng ngươi."
+    },
+    {
+      "id": "c017_p0026",
+      "en": "*“You are never truly a Mentat. That is why we call it ‘The Endless Goal.’”* The words of his teachers were burned into his awareness.",
+      "vi": "*“Ngươi không bao giờ thực sự là một Mentat. Đó là lý do tại sao chúng ta gọi nó là ‘Mục tiêu Vô tận.’”* Những lời của các thầy giáo đã khắc sâu vào nhận thức của anh."
+    },
+    {
+      "id": "c017_p0027",
+      "en": "As he accumulated observations of Bellonda, he came to appreciate a viewpoint of those great Mentat Masters who had taught him. “Reverend Mothers do not make the best Mentats.”",
+      "vi": "Khi tích lũy những quan sát về Bellonda, anh bắt đầu đánh giá cao quan điểm của những bậc thầy Mentat vĩ đại đã dạy mình. “Các Thánh Mẫu không phải là những Mentat giỏi nhất.”"
+    },
+    {
+      "id": "c017_p0028",
+      "en": "No Bene Gesserit appeared capable of completely removing herself from that binding absolute she achieved in the Spice Agony: loyalty to her Sisterhood.",
+      "vi": "Không một Bene Gesserit nào có vẻ đủ khả năng để hoàn toàn tách mình ra khỏi sự ràng buộc tuyệt đối mà bà đạt được trong Cơn đau Hương liệu: lòng trung thành với Hội chị em của mình."
+    },
+    {
+      "id": "c017_p0029",
+      "en": "His teachers had warned against absolutes. They created a serious flaw in a Mentat.",
+      "vi": "Các thầy giáo của anh đã cảnh báo về những điều tuyệt đối. Chúng tạo ra một khiếm khuyết nghiêm trọng ở một Mentat."
+    },
+    {
+      "id": "c017_p0030",
+      "en": "“Everything you do, everything you sense and say is experiment. No deduction final. Nothing stops until dead and perhaps not even then, because each life creates endless ripples. Induction bounces within and you sensitize yourself to it. Deduction conveys illusions of absolutes. Kick the truth and shatter it!”",
+      "vi": "“Mọi thứ ngươi làm, mọi thứ ngươi cảm nhận và nói đều là thử nghiệm. Không có suy luận nào là cuối cùng. Không gì dừng lại cho đến khi chết và có lẽ ngay cả khi đó cũng chưa dừng, bởi vì mỗi cuộc đời tạo ra những gợn sóng vô tận. Quy nạp dội lại bên trong và ngươi làm cho bản thân nhạy cảm với nó. Suy diễn mang lại những ảo tưởng về sự tuyệt đối. Hãy đá bay sự thật và đập tan nó!”"
+    },
+    {
+      "id": "c017_p0031",
+      "en": "When Bellonda’s questions touched on the relationship between himself and Murbella, he saw vague emotional responses. *Amusement? Jealousy?* He could accept amusement (and even jealousy) about the compelling sexual demands of this mutual addiction. *Is the ecstasy truly that great?*",
+      "vi": "Khi những câu hỏi của Bellonda chạm đến mối quan hệ giữa anh và Murbella, anh thấy những phản ứng cảm xúc mơ hồ. *Sự thích thú? Ghen tuông?* Anh có thể chấp nhận sự thích thú (và thậm chí cả sự ghen tuông) về những nhu cầu tình dục mãnh liệt của sự nghiện ngập lẫn nhau này. *Liệu sự cực khoái có thực sự lớn đến thế?*"
+    },
+    {
+      "id": "c017_p0032",
+      "en": "He wandered through his quarters this afternoon feeling displaced, as though newly here and not yet accepting these rooms as home. *That is emotion talking to me.*",
+      "vi": "Anh lang thang qua các phòng của mình vào buổi chiều nay, cảm thấy lạc lõng, như thể mới đến đây và chưa chấp nhận những căn phòng này là nhà. *Đó là cảm xúc đang nói với mình.*"
+    },
+    {
+      "id": "c017_p0033",
+      "en": "Over the years of his confinement, these quarters had taken on a lived-in appearance. This was his cave, the former supercargo suite: large rooms with slightly curved walls—bedroom, library-workroom, sitting room, a green-tiled bath with dry and wet cleansing systems, and a long practice hall he shared with Murbella for exercise.",
+      "vi": "Trong suốt những năm bị giam cầm, những căn phòng này đã mang vẻ ngoài của một nơi chốn đã được sống. Đây là hang ổ của anh, dãy phòng siêu hàng cũ: những căn phòng lớn với các bức tường hơi cong—phòng ngủ, phòng làm việc kiêm thư viện, phòng khách, một phòng tắm lát gạch xanh với hệ thống làm sạch khô và ướt, và một phòng tập dài mà anh chia sẻ với Murbella để rèn luyện."
+    },
+    {
+      "id": "c017_p0034",
+      "en": "The rooms bore a unique collection of artifacts and marks of his presence: that slingchair placed at just the right angle to the console and projector linking him to Shipsystems, those ridulian records on that low side table. And there were stains of occupancy—that dark brown blot on the worktable. Spilled food had left its indelible mark.",
+      "vi": "Các căn phòng chứa một bộ sưu tập độc đáo các hiện vật và dấu ấn về sự hiện diện của anh: chiếc ghế treo được đặt ở góc độ hoàn hảo so với bảng điều khiển và máy chiếu kết nối anh với Hệ thống Tàu, những bản ghi ridulian trên chiếc bàn thấp bên cạnh. Và còn có những vết bẩn của sự cư ngụ—vệt nâu sẫm trên bàn làm việc. Thức ăn rơi vãi đã để lại dấu vết không thể xóa nhòa."
+    },
+    {
+      "id": "c017_p0035",
+      "en": "He moved restlessly into his sleeping quarters. The light was dimmer. His ability to identify the familiar held true for odors. There was a saliva-like smell to the bed—the residue of last night’s sexual collision.",
+      "vi": "Anh bồn chồn bước vào phòng ngủ của mình. Ánh sáng mờ hơn. Khả năng nhận diện những thứ quen thuộc của anh vẫn đúng với mùi hương. Có một mùi giống như nước bọt trên giường—tàn dư của cuộc va chạm tình dục đêm qua."
+    },
+    {
+      "id": "c017_p0036",
+      "en": "*That is the proper word: collision.*",
+      "vi": "*Đó là từ ngữ thích hợp: va chạm.*"
+    },
+    {
+      "id": "c017_p0037",
+      "en": "The no-ship’s air—filtered, recycled, and sweetened—often bored him. No break in the no-ship maze to the exterior world ever remained open long. He sometimes sat silently sniffing, hoping for a faint trace of air that had not been adjusted to the prison’s demands.",
+      "vi": "Không khí của con tàu không-gian—được lọc, tái chế và làm ngọt—thường khiến anh chán ngán. Không có lối thoát nào trong mê cung của con tàu không-gian dẫn ra thế giới bên ngoài mà lại mở lâu. Đôi khi anh ngồi lặng lẽ hít hà, hy vọng tìm thấy một dấu vết mờ nhạt của không khí chưa bị điều chỉnh theo yêu cầu của nhà tù."
+    },
+    {
+      "id": "c017_p0038",
+      "en": "*There is a way to escape!*",
+      "vi": "*Có một cách để trốn thoát!*"
+    },
+    {
+      "id": "c017_p0039",
+      "en": "He wandered out of his quarters and down the corridor, took the dropchute at the end of the passage and emerged in the ship’s lowest level.",
+      "vi": "Anh lang thang ra khỏi phòng và đi dọc hành lang, dùng ống trượt ở cuối lối đi và xuất hiện ở tầng thấp nhất của con tàu."
+    },
+    {
+      "id": "c017_p0040",
+      "en": "*What is really happening out there in that world open to the sky?*",
+      "vi": "*Điều gì thực sự đang xảy ra ngoài kia, trong thế giới mở ra dưới bầu trời đó?*"
+    },
+    {
+      "id": "c017_p0041",
+      "en": "The bits Odrade told him about events filled him with dread and a trapped feeling. *No place to run! Am I wise to share my fears with Sheeana? Murbella merely laughed. “I will protect you, love. Honored Matres won’t hurt me.” Another false dream.*",
+      "vi": "Những mảnh thông tin Odrade kể cho anh về các sự kiện khiến anh tràn ngập nỗi sợ hãi và cảm giác bị giam cầm. *Chẳng còn nơi nào để chạy! Liệu mình có khôn ngoan khi chia sẻ nỗi sợ với Sheeana không? Murbella chỉ cười. “Em sẽ bảo vệ anh, tình yêu của em. Những Honored Matres sẽ không làm hại em đâu.” Lại một giấc mơ hão huyền khác.*"
+    },
+    {
+      "id": "c017_p0042",
+      "en": "*But Sheeana .* *. . how quickly she had picked up the hand-language and entered the spirit of his conspiracy. Conspiracy? No . . . I doubt that any Reverend Mother will act against her Sisters. Even the Lady Jessica went back to them in the end. But I don’t ask Sheeana to act against the Sisterhood, only that she protect us from Murbella’s folly.*",
+      "vi": "*Nhưng Sheeana... cô ấy đã nắm bắt ngôn ngữ thủ hiệu nhanh đến thế nào và hòa nhập vào tinh thần âm mưu của anh. Âm mưu ư? Không... mình nghi ngờ rằng bất kỳ Thánh Mẫu (Reverend Mother) nào cũng sẽ hành động chống lại các Chị em của mình. Ngay cả Phu nhân Jessica cuối cùng cũng quay về với họ. Nhưng mình không yêu cầu Sheeana hành động chống lại Hội Chị em, chỉ là cô ấy hãy bảo vệ chúng ta khỏi sự ngu ngốc của Murbella.*"
+    },
+    {
+      "id": "c017_p0043",
+      "en": "The enormous powers of the hunters made only the destruction predictable. A Mentat had but to look at their disruptive violence. They brought something else as well, something hinting at matters out there in the Scattering. What were these Futars Odrade mentioned with such casualness? *Part human, part beast?* That had been Lucilla’s guess. *And where is Lucilla?*",
+      "vi": "Quyền năng to lớn của những kẻ săn đuổi chỉ khiến sự hủy diệt trở nên dễ đoán. Một Mentat chỉ cần nhìn vào sự bạo lực hỗn loạn của họ là đủ hiểu. Họ còn mang đến một thứ gì đó khác, một thứ gợi ý về những vấn đề ngoài kia trong vùng Phân tán (Scattering). Những sinh vật Futars mà Odrade nhắc đến với vẻ thản nhiên đó là gì? *Một nửa là người, một nửa là thú?* Đó là phỏng đoán của Lucilla. *Và Lucilla đang ở đâu?*"
+    },
+    {
+      "id": "c017_p0044",
+      "en": "He found himself presently in the Great Hold, the kilometer-long cargo space where they had carried the last giant sandworm of Dune, bringing it to Chapterhouse. The area still smelled of spice and sand, filling his mind with long-ago and the dead far away. He knew why he came so often to the Great Hold, doing it sometimes without even thinking, as he had just done. It both attracted and repelled. The illusion of unlimited space with traces of dust, sand, and spice carried the nostalgia of lost freedoms. But there was another side. This is where it always happened to him.",
+      "vi": "Anh thấy mình hiện đang ở trong Khoang chứa Lớn, không gian chở hàng dài cả cây số nơi họ đã vận chuyển con giun cát khổng lồ cuối cùng của Dune, đưa nó đến Chapterhouse. Khu vực này vẫn còn mùi hương liệu (Melange) và cát, lấp đầy tâm trí anh bằng những ký ức xa xưa và những người đã khuất ở phương xa. Anh biết tại sao mình lại thường xuyên đến Khoang chứa Lớn như vậy, đôi khi làm điều đó mà chẳng cần suy nghĩ, giống như vừa rồi. Nơi này vừa thu hút vừa xua đuổi anh. Ảo giác về một không gian vô tận với những dấu vết của bụi, cát và hương liệu mang theo nỗi hoài niệm về những tự do đã mất. Nhưng còn một khía cạnh khác. Đây là nơi điều đó luôn xảy ra với anh."
+    },
+    {
+      "id": "c017_p0045",
+      "en": "*Will it happen today?*",
+      "vi": "*Liệu hôm nay nó có xảy ra không?*"
+    },
+    {
+      "id": "c017_p0046",
+      "en": "Without warning, the sense of being in the Great Hold would vanish. Then . . . the net shimmering in a molten sky. He was aware when the vision came that he was not really *seeing* a net. His mind translated what the senses could not define.",
+      "vi": "Không một lời báo trước, cảm giác đang ở trong Khoang chứa Lớn biến mất. Sau đó... một tấm lưới lung linh dưới bầu trời rực lửa. Khi ảo ảnh ập đến, anh nhận thức được rằng mình không thực sự *nhìn thấy* một tấm lưới. Tâm trí anh đã chuyển dịch những gì mà các giác quan không thể định nghĩa."
+    },
+    {
+      "id": "c017_p0047",
+      "en": "*A shimmering net undulating like an infinite borealis.*",
+      "vi": "*Một tấm lưới lung linh gợn sóng như cực quang vô tận.*"
+    },
+    {
+      "id": "c017_p0048",
+      "en": "Then the net would part and he would see two people—man and woman. How ordinary they appeared and yet extraordinary. A grandmother and grandfather in antique clothing: bib coveralls for the man and a long dress with headscarf for the woman. Working in a flower garden! He thought it must be more of the illusion. *I am seeing this but it is not really what I see.*",
+      "vi": "Rồi tấm lưới rẽ ra và anh nhìn thấy hai người—một nam một nữ. Họ trông thật bình thường nhưng lại vô cùng phi thường. Một ông nội và bà nội trong trang phục cổ xưa: người đàn ông mặc bộ yếm và người phụ nữ mặc váy dài với khăn trùm đầu. Họ đang làm việc trong một vườn hoa! Anh nghĩ đó hẳn chỉ là ảo ảnh. *Mình đang nhìn thấy điều này nhưng đây không thực sự là những gì mình thấy.*"
+    },
+    {
+      "id": "c017_p0049",
+      "en": "They always noticed him eventually. He heard their voices. “There he is again, Marty,” the man would say, calling the woman’s attention to Idaho.",
+      "vi": "Cuối cùng họ luôn nhận ra anh. Anh nghe thấy giọng họ. “Lại là anh ta kìa, Marty,” người đàn ông nói, hướng sự chú ý của người phụ nữ về phía Idaho."
+    },
+    {
+      "id": "c017_p0050",
+      "en": "“I wonder how it is he can look through?” Marty asked once. “Doesn’t seem possible.”",
+      "vi": "“Tôi tự hỏi làm thế nào mà anh ta có thể nhìn xuyên qua được?” Marty hỏi một lần. “Có vẻ không thể nào.”"
+    },
+    {
+      "id": "c017_p0051",
+      "en": "“He’s spread pretty thin, I think. Wonder if he knows the danger?”",
+      "vi": "“Tôi nghĩ anh ta đang bị kéo căng quá mức. Tự hỏi liệu anh ta có biết nguy hiểm không?”"
+    },
+    {
+      "id": "c017_p0052",
+      "en": "*Danger.* That was the word that always jerked him out of the vision.",
+      "vi": "*Nguy hiểm.* Đó là từ luôn giật anh ra khỏi ảo ảnh."
+    },
+    {
+      "id": "c017_p0053",
+      "en": "“Not at your console today?”",
+      "vi": "“Hôm nay không ở bên bảng điều khiển của anh sao?”"
+    },
+    {
+      "id": "c017_p0054",
+      "en": "For just an instant, Idaho thought it was the vision, the voice of that odd woman, then he realized it was Odrade. Her voice came from close behind. He whirled and saw he had failed to close the hatch. She had followed him into the Hold, stalking him quietly, avoiding the scattered patches of sand that might have grated underfoot and betrayed her approach.",
+      "vi": "Chỉ trong một khoảnh khắc, Idaho tưởng đó là ảo ảnh, giọng nói của người phụ nữ kỳ lạ kia, rồi anh nhận ra đó là Odrade. Giọng bà vang lên từ ngay phía sau. Anh quay phắt lại và thấy mình đã quên đóng cửa sập. Bà đã theo anh vào Khoang chứa, lặng lẽ bám theo, tránh những mảng cát rải rác có thể kêu lạo xạo dưới chân và làm lộ sự hiện diện của bà."
+    },
+    {
+      "id": "c017_p0055",
+      "en": "She looked tired and impatient. *Why did she think I would be at my console?*",
+      "vi": "Bà trông mệt mỏi và thiếu kiên nhẫn. *Tại sao bà ấy lại nghĩ mình sẽ ở bên bảng điều khiển?*"
+    },
+    {
+      "id": "c017_p0056",
+      "en": "As though answering his unspoken question, she said: “I find you at your console so often lately. For what do you search, Duncan?”",
+      "vi": "Như thể trả lời câu hỏi chưa thốt ra của anh, bà nói: “Dạo này tôi thấy anh ở bên bảng điều khiển của mình thường xuyên quá. Anh đang tìm kiếm điều gì vậy, Duncan?”"
+    },
+    {
+      "id": "c017_p0057",
+      "en": "He shook his head without speaking. *Why do I suddenly feel in peril?*",
+      "vi": "Anh lắc đầu không nói. *Tại sao đột nhiên mình lại cảm thấy nguy hiểm thế này?*"
+    },
+    {
+      "id": "c017_p0058",
+      "en": "It was a rare feeling in Odrade’s company. He could remember other occasions, though. Once when she had stared suspiciously at his hands in the field of his console. *Fear associated with my console. Do I reveal my Mentat hunger for data? Do they guess that I have hidden my private self there?*",
+      "vi": "Đó là một cảm giác hiếm hoi khi ở cùng Odrade. Tuy nhiên, anh có thể nhớ những dịp khác. Một lần khi bà nhìn chằm chằm đầy nghi ngờ vào đôi tay anh trên bảng điều khiển. *Nỗi sợ liên quan đến bảng điều khiển của mình. Phải chăng mình đã bộc lộ cơn đói dữ liệu của một Mentat? Họ có đoán ra rằng mình đã giấu kín bản thân ở đó không?*"
+    },
+    {
+      "id": "c017_p0059",
+      "en": "“Do I get no privacy at all?” Anger and attack.",
+      "vi": "“Tôi không có chút riêng tư nào sao?” Sự tức giận và tấn công."
+    },
+    {
+      "id": "c017_p0060",
+      "en": "She shook her head slowly from side to side as much to say, “You can do better than that.”",
+      "vi": "Bà chậm rãi lắc đầu như muốn nói, “Anh có thể làm tốt hơn thế.”"
+    },
+    {
+      "id": "c017_p0061",
+      "en": "“This is your second visit today,” he accused.",
+      "vi": "“Đây là lần thứ hai bà đến đây hôm nay,” anh buộc tội."
+    },
+    {
+      "id": "c017_p0062",
+      "en": "“I must say you’re looking well, Duncan.” More circumlocution.",
+      "vi": "“Tôi phải nói rằng trông anh rất khỏe mạnh, Duncan.” Lại là lối nói vòng vo."
+    },
+    {
+      "id": "c017_p0063",
+      "en": "“Is that what your watchers say?”",
+      "vi": "“Đó là điều những kẻ theo dõi bà nói sao?”"
+    },
+    {
+      "id": "c017_p0064",
+      "en": "“Don’t be petty. I came for a chat with Murbella. She said you’d be down here.”",
+      "vi": "“Đừng nhỏ nhen như vậy. Tôi đến để trò chuyện với Murbella. Cô ấy nói anh sẽ ở dưới này.”"
+    },
+    {
+      "id": "c017_p0065",
+      "en": "“I suppose you know Murbella’s pregnant again.” Was that trying to placate her?",
+      "vi": "“Tôi cho là bà đã biết Murbella lại mang thai.” Liệu đó có phải là cách để xoa dịu bà?"
+    },
+    {
+      "id": "c017_p0066",
+      "en": "“For which we are grateful. I came to tell you that Sheeana wants to visit you again.”",
+      "vi": "“Điều đó khiến chúng ta cảm thấy biết ơn. Tôi đến để nói với anh rằng Sheeana muốn đến thăm anh lần nữa.”"
+    },
+    {
+      "id": "c017_p0067",
+      "en": "*Why would Odrade announce that?*",
+      "vi": "*Tại sao Odrade lại thông báo điều đó?*"
+    },
+    {
+      "id": "c017_p0068",
+      "en": "Her words filled him with images of the Dune waif who had become a full Reverend Mother (the youngest ever, so they said). Sheeana, his confidante, out there watching over that last great sandworm. Had it finally perpetuated itself? Why should Odrade interest herself in Sheeana’s visit?",
+      "vi": "Lời bà khiến tâm trí anh tràn ngập hình ảnh về cô bé mồ côi từ Dune, người đã trở thành một Thánh Mẫu (Reverend Mother) thực thụ (người trẻ tuổi nhất từ trước đến nay, họ nói vậy). Sheeana, người bạn tâm giao của anh, kẻ đang ở ngoài kia canh giữ con giun cát vĩ đại cuối cùng. Liệu nó đã tự duy trì nòi giống được chưa? Tại sao Odrade lại quan tâm đến việc Sheeana đến thăm anh?"
+    },
+    {
+      "id": "c017_p0069",
+      "en": "“Sheeana wants to discuss the Tyrant with you.”",
+      "vi": "“Sheeana muốn thảo luận với anh về Bạo chúa.”"
+    },
+    {
+      "id": "c017_p0070",
+      "en": "She saw the surprise this produced.",
+      "vi": "Bà nhìn thấy vẻ ngạc nhiên mà điều này tạo ra."
+    },
+    {
+      "id": "c017_p0071",
+      "en": "“What could I possibly add to Sheeana’s knowledge of Leto II?” he demanded. “She’s a Reverend Mother.”",
+      "vi": "“Tôi có thể đóng góp gì vào kiến thức của Sheeana về Leto II chứ?” anh chất vấn. “Cô ấy là một Thánh Mẫu (Reverend Mother).”"
+    },
+    {
+      "id": "c017_p0072",
+      "en": "“You knew the Atreides intimately.”",
+      "vi": "“Anh đã biết rõ gia tộc Atreides.”"
+    },
+    {
+      "id": "c017_p0073",
+      "en": "*Ahhhhh. She’s hunting for the Mentat.*",
+      "vi": "*À... Bà ta đang săn lùng gã Mentat.*"
+    },
+    {
+      "id": "c017_p0074",
+      "en": "“But you said she wanted to discuss Leto and it’s not safe to think of him as Atreides.”",
+      "vi": "“Nhưng bà nói cô ấy muốn thảo luận về Leto, và việc nghĩ về ông ta như một người Atreides là không an toàn.”"
+    },
+    {
+      "id": "c017_p0075",
+      "en": "“Oh, but he was. Refined into something more elemental than anyone before him, but one of us, nonetheless.”",
+      "vi": "“Ồ, nhưng ông ta đúng là như vậy. Được tinh luyện thành một thứ gì đó mang tính nguyên thủy hơn bất kỳ ai trước đó, nhưng dù sao thì ông ta vẫn là một trong số chúng ta.”"
+    },
+    {
+      "id": "c017_p0076",
+      "en": "*One of us!* She reminded him that she, too, was Atreides. Calling in his never-ending debt to the family!",
+      "vi": "*Một trong số chúng ta!* Bà nhắc nhở anh rằng chính bà cũng là người Atreides. Đang khơi gợi món nợ không bao giờ trả hết của anh đối với gia tộc!"
+    },
+    {
+      "id": "c017_p0077",
+      "en": "“So you say.”",
+      "vi": "“Đó là lời bà nói.”"
+    },
+    {
+      "id": "c017_p0078",
+      "en": "“Shouldn’t we stop playing this foolish game?”",
+      "vi": "“Chúng ta không nên dừng trò chơi ngớ ngẩn này lại sao?”"
+    },
+    {
+      "id": "c017_p0079",
+      "en": "Caution gripped him. He knew she saw it. Reverend Mothers were so damnably sensitive. He stared at her, not daring to speak, knowing even this told her too much.",
+      "vi": "Sự thận trọng bao trùm lấy anh. Anh biết bà đã nhìn thấy điều đó. Các Thánh Mẫu (Reverend Mother) thật đáng sợ vì sự nhạy bén của họ. Anh nhìn chằm chằm vào bà, không dám lên tiếng, biết rằng ngay cả việc này cũng đã tiết lộ quá nhiều với bà."
+    },
+    {
+      "id": "c017_p0080",
+      "en": "“We believe you remember more than one ghola lifetime.” And when he still did not respond, “Come, come, Duncan! Are you a Mentat?”",
+      "vi": "“Chúng tôi tin rằng anh nhớ nhiều hơn một kiếp sống ghola.” Và khi anh vẫn không phản hồi, bà nói tiếp, “Nào, nào, Duncan! Anh có phải là một Mentat không?”"
+    },
+    {
+      "id": "c017_p0081",
+      "en": "The way she spoke, as much accusation as question, he knew concealment had ended. It was almost a relief.",
+      "vi": "Cách bà nói, vừa như một lời buộc tội vừa như một câu hỏi, khiến anh biết rằng việc che giấu đã kết thúc. Cảm giác đó gần như là một sự nhẹ nhõm."
+    },
+    {
+      "id": "c017_p0082",
+      "en": "“And if I am?”",
+      "vi": "“Và nếu tôi là Mentat thì sao?”"
+    },
+    {
+      "id": "c017_p0083",
+      "en": "“The Tleilaxu mixed the cells from more than one Idaho ghola when they grew you.”",
+      "vi": "“Người Tleilaxu đã trộn lẫn các tế bào từ nhiều hơn một Idaho ghola khi họ tạo ra anh.”"
+    },
+    {
+      "id": "c017_p0084",
+      "en": "*Idaho-ghola!* He refused to think of himself in that abstraction. “Why is Leto suddenly so important to you?” No escaping the admission in that reponse.",
+      "vi": "*Idaho-ghola!* Anh từ chối nghĩ về bản thân bằng cái khái niệm trừu tượng đó. “Tại sao Leto đột nhiên lại trở nên quan trọng với bà đến vậy?” Không thể chối bỏ sự thừa nhận trong câu trả lời đó."
+    },
+    {
+      "id": "c017_p0085",
+      "en": "“Our worm has become sandtrout.”",
+      "vi": "“Giun cát của chúng ta đã biến thành ấu trùng cát.”"
+    },
+    {
+      "id": "c017_p0086",
+      "en": "“Are they growing and propagating?”",
+      "vi": "“Chúng đang lớn lên và sinh sôi sao?”"
+    },
+    {
+      "id": "c017_p0087",
+      "en": "“Apparently.”",
+      "vi": "“Có vẻ là vậy.”"
+    },
+    {
+      "id": "c017_p0088",
+      "en": "“Unless you contain them or eliminate them, Chapterhouse may become another Dune.”",
+      "vi": "“Trừ khi bà ngăn chặn hoặc tiêu diệt chúng, Chapterhouse có thể sẽ trở thành một Dune thứ hai.”"
+    },
+    {
+      "id": "c017_p0089",
+      "en": "“You figured that out, did you?”",
+      "vi": "“Anh đã nhận ra điều đó sao?”"
+    },
+    {
+      "id": "c017_p0090",
+      "en": "“Leto and I together.”",
+      "vi": "“Leto và tôi cùng nhận ra.”"
+    },
+    {
+      "id": "c017_p0091",
+      "en": "“So you remember many lives. Fascinating. It makes you somewhat like us.” How unswerving her stare!",
+      "vi": "“Vậy là anh nhớ được nhiều kiếp sống. Thật hấp dẫn. Điều đó khiến anh phần nào giống chúng tôi.” Ánh nhìn của bà thật kiên định!"
+    },
+    {
+      "id": "c017_p0092",
+      "en": "“Very different, I think.” *Have to get her off that track!*",
+      "vi": "“Tôi nghĩ là rất khác biệt.” *Phải lái bà ấy ra khỏi hướng suy nghĩ này!*"
+    },
+    {
+      "id": "c017_p0093",
+      "en": "“You acquired the memories during your first encounter with Murbella?”",
+      "vi": "“Anh có được những ký ức đó trong lần đầu tiên chạm trán với Murbella sao?”"
+    },
+    {
+      "id": "c017_p0094",
+      "en": "*Who guessed it? Lucilla? She was there and might have guessed, confiding her suspicions to her Sisters.* He had to bring the deadly issue into the open. “I’m not another Kwisatz Haderach!”",
+      "vi": "*Ai đã đoán ra điều đó? Lucilla ư? Bà ấy đã ở đó và có thể đã đoán được, rồi đem những nghi ngờ của mình tâm sự với các Chị em.* Anh phải đưa vấn đề chết người này ra ánh sáng. “Tôi không phải là một Kwisatz Haderach khác!”"
+    },
+    {
+      "id": "c017_p0095",
+      "en": "“You’re not?” Studied objectivity. She allowed this to reveal itself, a cruelty, he thought.",
+      "vi": "“Anh không phải sao?” Một sự khách quan đầy toan tính. Bà để mặc cho điều này tự bộc lộ, một sự tàn nhẫn, anh nghĩ vậy."
+    },
+    {
+      "id": "c017_p0096",
+      "en": "“You know I’m not!” He was fighting for his life and knew it. Not so much with Odrade as with those others who watched and reviewed the comeye records.",
+      "vi": "“Bà biết là tôi không phải!” Anh đang chiến đấu cho mạng sống của mình và anh biết điều đó. Không phải với Odrade mà là với những kẻ khác đang theo dõi và xem xét các bản ghi hình."
+    },
+    {
+      "id": "c017_p0097",
+      "en": "“Tell me about your serial memories.” That was a command from the Mother Superior. No escaping it.",
+      "vi": "“Hãy kể cho ta nghe về những ký ức nối tiếp của anh.” Đó là mệnh lệnh từ Mẹ Bề trên. Không thể trốn tránh."
+    },
+    {
+      "id": "c017_p0098",
+      "en": "“I know those . . . lives. It’s like one lifetime.”",
+      "vi": "“Tôi biết những... kiếp sống đó. Nó giống như một cuộc đời duy nhất vậy.”"
+    },
+    {
+      "id": "c017_p0099",
+      "en": "“That accumulation could be very valuable to us, Duncan. Do you also remember the axlotl tanks?”",
+      "vi": "“Sự tích lũy đó có thể rất giá trị với chúng tôi, Duncan. Anh có nhớ cả những bể axlotl không?”"
+    },
+    {
+      "id": "c017_p0100",
+      "en": "Her question sent his thoughts into the misty probings that caused him to imagine strange things about the Tleilaxu—great mounds of human flesh softly visible to the imperfect newborn eyes, blurred and unfocused images, almost-memories of emerging from birth canals. How could that accord with *tanks*?",
+      "vi": "Câu hỏi của bà đẩy tư duy anh vào những thăm dò mờ mịt, khiến anh tưởng tượng ra những điều kỳ lạ về người Tleilaxu—những khối thịt người khổng lồ hiện ra lờ mờ trước đôi mắt trẻ sơ sinh chưa hoàn thiện, những hình ảnh nhòe nhoẹt, không rõ nét, những ký ức chập chờn về việc thoát ra từ các ống sinh sản. Làm sao điều đó có thể khớp với những *bể chứa*?"
+    },
+    {
+      "id": "c017_p0101",
+      "en": "“Scytale has provided us with the knowledge to make our own axlotl system,” Odrade said.",
+      "vi": "“Scytale đã cung cấp cho chúng ta kiến thức để tự tạo ra hệ thống axlotl của riêng mình,” Odrade nói."
+    },
+    {
+      "id": "c017_p0102",
+      "en": "System? Interesting word. “Does that mean you also duplicate Tleilaxu spice production?”",
+      "vi": "Hệ thống? Một từ thú vị. “Điều đó có nghĩa là các bà cũng sao chép cả việc sản xuất hương liệu của người Tleilaxu sao?”"
+    },
+    {
+      "id": "c017_p0103",
+      "en": "“Scytale bargains for more than we will give. But spice will come in time, one way or another.”",
+      "vi": "“Scytale mặc cả nhiều hơn những gì chúng ta sẵn lòng trao đổi. Nhưng hương liệu rồi sẽ đến đúng lúc, bằng cách này hay cách khác.”"
+    },
+    {
+      "id": "c017_p0104",
+      "en": "Odrade heard herself speak firmly and wondered if he detected uncertainty. *We might not have the time to do it.*",
+      "vi": "Odrade nghe thấy giọng mình vang lên đầy quả quyết và tự hỏi liệu anh có nhận ra sự bất định trong đó không. *Có lẽ chúng ta không đủ thời gian để làm điều đó.*"
+    },
+    {
+      "id": "c017_p0105",
+      "en": "“The Sisters you Scatter are hobbled,” he said, giving her a small taste of Mentat awareness. “You’re drawing on your spice stockpiles to supply them and those must be finite.”",
+      "vi": "“Những người chị em mà bà phân tán đi đều đang bị kìm hãm,” anh nói, hé lộ cho bà một chút nhận thức của Mentat. “Bà đang rút từ kho dự trữ hương liệu để cung cấp cho họ, và nguồn đó chắc chắn là hữu hạn.”"
+    },
+    {
+      "id": "c017_p0106",
+      "en": "“They have our axlotl knowledge and sandtrout.”",
+      "vi": "“Họ đã có kiến thức về axlotl và ấu trùng giun cát của chúng ta.”"
+    },
+    {
+      "id": "c017_p0107",
+      "en": "He was shocked to silence by the possibility of countless Dunes being reproduced in an infinite universe.",
+      "vi": "Anh bàng hoàng đến lặng người trước khả năng vô số hành tinh Dune có thể được tái tạo trong một vũ trụ vô tận."
+    },
+    {
+      "id": "c017_p0108",
+      "en": "“They will solve the problem of melange supply with tanks or worms or both,” she said. This she could say sincerely. It came from statistical expectation. One among those Scattered bands of Reverend Mothers should accomplish it.",
+      "vi": "“Họ sẽ giải quyết vấn đề nguồn cung hương liệu bằng các bể chứa, bằng giun cát, hoặc cả hai,” bà nói. Điều này bà có thể khẳng định một cách chân thành. Nó xuất phát từ kỳ vọng thống kê. Một trong những nhóm Thánh Mẫu bị phân tán đó chắc chắn sẽ thực hiện được."
+    },
+    {
+      "id": "c017_p0109",
+      "en": "“The tanks,” he said. “I have strange . . . dreams.” He had almost said “musings.”",
+      "vi": "“Những bể chứa,” anh nói. “Tôi có những... giấc mơ kỳ lạ.” Anh suýt nữa đã nói là “những suy ngẫm”."
+    },
+    {
+      "id": "c017_p0110",
+      "en": "“And well you should.” Briefly, she told him how female flesh was incorporated.",
+      "vi": "“Và anh nên như vậy.” Bà kể ngắn gọn cho anh nghe cách thức xác thịt phụ nữ được kết hợp vào đó."
+    },
+    {
+      "id": "c017_p0111",
+      "en": "“For making the spice, too?”",
+      "vi": "“Để tạo ra cả hương liệu nữa sao?”"
+    },
+    {
+      "id": "c017_p0112",
+      "en": "“We think so.”",
+      "vi": "“Chúng tôi nghĩ là vậy.”"
+    },
+    {
+      "id": "c017_p0113",
+      "en": "“Disgusting!”",
+      "vi": "“Thật kinh tởm!”"
+    },
+    {
+      "id": "c017_p0114",
+      "en": "“That’s juvenile,” she chided.",
+      "vi": "“Thật là trẻ con,” bà quở trách."
+    },
+    {
+      "id": "c017_p0115",
+      "en": "In such moments, he disliked her intensely. Once, he had reproached her for the way Reverend Mothers removed themselves from “the common stream of human emotions,” and she had given him that identical answer.",
+      "vi": "Trong những khoảnh khắc như vậy, anh vô cùng ghét bà. Đã từng có lần, anh trách móc bà về cách các Thánh Mẫu tự tách mình ra khỏi “dòng chảy chung của cảm xúc nhân loại”, và bà cũng đã đưa ra câu trả lời y hệt như thế."
+    },
+    {
+      "id": "c017_p0116",
+      "en": "*Juvenile!*",
+      "vi": "*Trẻ con!*"
+    },
+    {
+      "id": "c017_p0117",
+      "en": "“For which there probably is no remedy,” he said. “A disgraceful flaw in my character.”",
+      "vi": "“Thứ mà có lẽ chẳng có phương thuốc nào chữa trị được,” anh nói. “Một khiếm khuyết đáng xấu hổ trong tính cách của tôi.”"
+    },
+    {
+      "id": "c017_p0118",
+      "en": "“Were you thinking to debate morality with me?”",
+      "vi": "“Anh đang định tranh luận về đạo đức với tôi sao?”"
+    },
+    {
+      "id": "c017_p0119",
+      "en": "He thought he heard anger. “Not even ethics. We work by different rules.”",
+      "vi": "Anh nghĩ mình nghe thấy sự giận dữ. “Thậm chí không phải là luân lý. Chúng ta làm việc theo những quy tắc khác nhau.”"
+    },
+    {
+      "id": "c017_p0120",
+      "en": "“Rules are often an excuse to ignore compassion.”",
+      "vi": "“Quy tắc thường chỉ là cái cớ để phớt lờ lòng trắc ẩn.”"
+    },
+    {
+      "id": "c017_p0121",
+      "en": "“Do I hear a faint echo of conscience in a Reverend Mother?”",
+      "vi": "“Ta đang nghe thấy một dư âm yếu ớt của lương tâm từ một Thánh Mẫu sao?”"
+    },
+    {
+      "id": "c017_p0122",
+      "en": "“Deplorable. My Sisters would exile me if they thought conscience ruled me.”",
+      "vi": "“Thật đáng trách. Các Chị em của ta sẽ trục xuất ta nếu họ nghĩ rằng lương tâm đang điều khiển ta.”"
+    },
+    {
+      "id": "c017_p0123",
+      "en": "“You can be prodded, but not ruled.”",
+      "vi": "“Bà có thể bị thúc ép, nhưng không thể bị điều khiển.”"
+    },
+    {
+      "id": "c017_p0124",
+      "en": "“Very good, Duncan! I like you much better when you’re openly Mentat.”",
+      "vi": "“Rất tốt, Duncan! Ta thích ngươi hơn nhiều khi ngươi bộc lộ rõ bản chất Mentat của mình.”"
+    },
+    {
+      "id": "c017_p0125",
+      "en": "“I distrust your liking.”",
+      "vi": "“Tôi không tin vào sự yêu thích của bà.”"
+    },
+    {
+      "id": "c017_p0126",
+      "en": "She laughed aloud. “How like Bell!”",
+      "vi": "Bà cười lớn. “Thật giống Bell làm sao!”"
+    },
+    {
+      "id": "c017_p0127",
+      "en": "He stared at her dumbly, plunged by her laughter into sudden knowledge of the way to escape his warders, remove himself from the constant Bene Gesserit manipulations and live his own life. The way out lay not in machinery but in the Sisterhood’s flaws. The absolutes by which they thought they surrounded and held him—there was the way out!",
+      "vi": "Anh nhìn bà trân trối, tiếng cười của bà khiến anh chợt nhận ra cách để thoát khỏi những kẻ canh giữ mình, tách bản thân ra khỏi những sự thao túng không ngừng nghỉ của Bene Gesserit và sống cuộc đời của riêng mình. Lối thoát không nằm ở máy móc mà nằm ở chính những khiếm khuyết của Hội Chị em. Những quy tắc tuyệt đối mà họ nghĩ rằng đã bao vây và giam giữ anh—đó chính là lối thoát!"
+    },
+    {
+      "id": "c017_p0128",
+      "en": "*And Sheeana knows! That’s the bait she dangles in front of me.*",
+      "vi": "*Và Sheeana biết điều đó! Đó là miếng mồi mà cô ta treo trước mặt mình.*"
+    },
+    {
+      "id": "c017_p0129",
+      "en": "When Idaho did not speak, Odrade said: “Tell me about those other lives.”",
+      "vi": "Khi Idaho không nói gì, Odrade lên tiếng: “Hãy kể cho ta nghe về những cuộc đời khác đó.”"
+    },
+    {
+      "id": "c017_p0130",
+      "en": "“Wrong. I think of them as one continuous life.”",
+      "vi": "“Sai rồi. Tôi coi chúng là một cuộc đời liên tục.”"
+    },
+    {
+      "id": "c017_p0131",
+      "en": "“No deaths?”",
+      "vi": "“Không có cái chết nào sao?”"
+    },
+    {
+      "id": "c017_p0132",
+      "en": "He let a response form silently. Serial memories: the deaths were as informative as the lives. Killed so many times by Leto himself!",
+      "vi": "Anh để một câu trả lời hình thành trong im lặng. Những ký ức nối tiếp nhau: những cái chết cũng cung cấp thông tin nhiều như những cuộc đời. Đã bao nhiêu lần bị chính Leto giết chết!"
+    },
+    {
+      "id": "c017_p0133",
+      "en": "“The deaths do not interrupt my memories.”",
+      "vi": "“Những cái chết không làm gián đoạn ký ức của tôi.”"
+    },
+    {
+      "id": "c017_p0134",
+      "en": "“An odd kind of immortality,” she said. “You know, don’t you, that Tleilaxu Masters recreated themselves? But you—what did they hope to achieve, mixing different gholas in one flesh?”",
+      "vi": "“Một kiểu bất tử kỳ lạ,” bà nói. “Ngươi biết đấy, các Bậc thầy Tleilaxu đã tự tái tạo chính mình, phải không? Nhưng còn ngươi—họ hy vọng đạt được điều gì khi trộn lẫn những ghola khác nhau vào trong một cơ thể?”"
+    },
+    {
+      "id": "c017_p0135",
+      "en": "“Ask Scytale.”",
+      "vi": "“Hãy hỏi Scytale.”"
+    },
+    {
+      "id": "c017_p0136",
+      "en": "“Bell felt sure you were a Mentat. She will be delighted.”",
+      "vi": "“Bell cảm thấy chắc chắn rằng ngươi là một Mentat. Cô ấy sẽ rất vui mừng.”"
+    },
+    {
+      "id": "c017_p0137",
+      "en": "“I think not.”",
+      "vi": "“Tôi nghĩ là không.”"
+    },
+    {
+      "id": "c017_p0138",
+      "en": "“I will see to it that she is delighted. My! I have so many questions I’m not sure where to begin.” She studied him, left hand to her chin.",
+      "vi": "“Ta sẽ đảm bảo rằng cô ấy vui mừng. Chà! Ta có quá nhiều câu hỏi đến mức không biết phải bắt đầu từ đâu.” Bà quan sát anh, tay trái đặt lên cằm."
+    },
+    {
+      "id": "c017_p0139",
+      "en": "*Questions?* Mentat demands flowed through Idaho’s mind. He let the questions he had asked himself so many times move of themselves, forming their patterns. *What did the Tleilaxu seek in me?* They could not have included cells from all of his ghola-selves for this incarnation. Yet . . . he had all of the memories. What cosmic linkage accumulated all of those lives in this one self? Was that the clue to the visions that beset him in the Great Hold? Half-memories formed in his mind: his body in warm fluid, fed by tubes, massaged by machines, probed and questioned by Tleilaxu observers. He sensed murmurous responses from semi-dormant selves. The words had no meaning. It was as though he listened to a foreign language coming from his own lips but he knew it was ordinary Galach.",
+      "vi": "*Câu hỏi ư?* Những yêu cầu Mentat tuôn chảy trong tâm trí Idaho. Anh để những câu hỏi mà chính mình đã tự đặt ra bao lần tự vận động, tạo thành những khuôn mẫu. *Người Tleilaxu đã tìm kiếm điều gì ở mình?* Họ không thể nào đưa tế bào từ tất cả các phiên bản ghola của anh vào hiện thân này. Tuy nhiên . . . anh lại có tất cả ký ức đó. Mối liên kết vũ trụ nào đã tích tụ tất cả những cuộc đời đó vào trong một bản thể này? Đó có phải là manh mối cho những viễn cảnh đã bủa vây anh trong Đại Sảnh không? Những ký ức nửa vời hình thành trong tâm trí anh: cơ thể anh trong chất lỏng ấm áp, được nuôi dưỡng bằng các ống dẫn, được máy móc mát-xa, được các quan sát viên Tleilaxu thăm dò và chất vấn. Anh cảm nhận được những phản hồi lầm rầm từ những bản thể đang ngủ đông. Những từ ngữ đó không có nghĩa lý gì. Cứ như thể anh đang nghe một ngôn ngữ xa lạ phát ra từ chính đôi môi mình, dù anh biết đó là tiếng Galach thông thường."
+    },
+    {
+      "id": "c017_p0140",
+      "en": "The scope of what he sensed in Tleilaxu actions awed him. They investigated a cosmos no one but the Bene Gesserit had ever dared touch. That the Bene Tleilax did this for selfish reasons did not subtract from it. The endless rebirths of Tleilaxu Masters were a reward worthy of daring.",
+      "vi": "Tầm vóc của những gì anh cảm nhận được trong các hành động của người Tleilaxu khiến anh kinh ngạc. Họ đã điều tra một vũ trụ mà chưa ai ngoài Bene Gesserit dám chạm vào. Việc Bene Tleilax làm điều này vì mục đích ích kỷ cũng không làm giảm đi tầm quan trọng của nó. Những lần tái sinh bất tận của các Bậc thầy Tleilaxu là một phần thưởng xứng đáng cho sự táo bạo."
+    },
+    {
+      "id": "c017_p0141",
+      "en": "Face Dancer servants to copy any life, any mind. The scope of the Tleilaxu dream was as awesome as Bene Gesserit achievements.",
+      "vi": "Những tôi tớ Vũ công Mặt (Face Dancer) có thể sao chép bất kỳ cuộc đời nào, bất kỳ tâm trí nào. Tầm vóc giấc mơ của người Tleilaxu cũng đáng kinh ngạc như những thành tựu của Bene Gesserit vậy."
+    },
+    {
+      "id": "c017_p0142",
+      "en": "“Scytale admits to memories of Muad’Dib’s times,” Odrade said. “You might compare notes with him someday.”",
+      "vi": "“Scytale thừa nhận có ký ức về thời đại của Muad’Dib,” Odrade nói. “Có lẽ một ngày nào đó anh nên trao đổi với hắn.”"
+    },
+    {
+      "id": "c017_p0143",
+      "en": "“That kind of immortality is a bargaining chip,” he warned. “Could he sell it to the Honored Matres?”",
+      "vi": "“Loại bất tử đó là một con bài mặc cả,” anh cảnh báo. “Liệu hắn có thể bán nó cho các Mẫu thân Tôn kính (Honored Matres) không?”"
+    },
+    {
+      "id": "c017_p0144",
+      "en": "“He might. Come. Let’s go back to your quarters.”",
+      "vi": "“Có thể lắm. Đi thôi. Chúng ta hãy trở về phòng của anh.”"
+    },
+    {
+      "id": "c017_p0145",
+      "en": "In his workroom, she gestured him to the chair at his console and he wondered if she was still hunting for his secrets. She bent over him to manipulate the controls. The overhead projector produced a scene of desert to a horizon of rolling dunes.",
+      "vi": "Trong phòng làm việc của anh, bà ra hiệu cho anh ngồi vào chiếc ghế trước bảng điều khiển, và anh tự hỏi liệu bà có còn đang săn tìm những bí mật của mình hay không. Bà cúi người qua vai anh để thao tác các nút điều khiển. Máy chiếu phía trên tạo ra một khung cảnh sa mạc với đường chân trời là những cồn cát nhấp nhô."
+    },
+    {
+      "id": "c017_p0146",
+      "en": "“Chapterhouse?” she said. “A wide band along our equator.”",
+      "vi": "“Chapterhouse đấy ư?” bà nói. “Một dải đất rộng dọc theo đường xích đạo của chúng ta.”"
+    },
+    {
+      "id": "c017_p0147",
+      "en": "Excitement gripped him. “Sandtrout, you said. But are there any new worms?”",
+      "vi": "Sự phấn khích bủa vây lấy anh. “Bà nói là ấu trùng giun cát (sandtrout). Nhưng liệu có con giun trưởng thành nào mới xuất hiện không?”"
+    },
+    {
+      "id": "c017_p0148",
+      "en": "“Sheeana expects them soon.”",
+      "vi": "“Sheeana hy vọng chúng sẽ sớm xuất hiện.”"
+    },
+    {
+      "id": "c017_p0149",
+      "en": "“They require a large amount of spice as catalyst.”",
+      "vi": "“Chúng cần một lượng lớn hương liệu làm chất xúc tác.”"
+    },
+    {
+      "id": "c017_p0150",
+      "en": "“We’ve gambled a great deal of melange out there. Leto told you about the catalyst, didn’t he? What else do you remember of him?”",
+      "vi": "“Chúng ta đã đánh cược rất nhiều hương liệu (melange) ngoài đó. Leto đã nói với anh về chất xúc tác, phải không? Anh còn nhớ gì về ngài ấy nữa?”"
+    },
+    {
+      "id": "c017_p0151",
+      "en": "“He killed me so many times it’s an ache when I think about it.”",
+      "vi": "“Ngài ấy đã giết tôi nhiều lần đến mức mỗi khi nghĩ về điều đó, tôi lại thấy nhói đau.”"
+    },
+    {
+      "id": "c017_p0152",
+      "en": "She had the records of Dar-es-Balat on Dune to confirm this. “Killed you himself, I know. Did he just throw you away when you were used up?”",
+      "vi": "Bà đã có các ghi chép từ Dar-es-Balat trên Dune để xác nhận điều này. “Ta biết, chính ngài ấy đã giết anh. Khi anh không còn giá trị sử dụng, ngài ấy chỉ đơn giản vứt bỏ anh thôi sao?”"
+    },
+    {
+      "id": "c017_p0153",
+      "en": "“I sometimes performed up to expectations and was allowed a natural death.”",
+      "vi": "“Đôi khi tôi hoàn thành tốt kỳ vọng và được phép chết một cái chết tự nhiên.”"
+    },
+    {
+      "id": "c017_p0154",
+      "en": "“Was his Golden Path worth it?”",
+      "vi": "“Con đường Vàng của ngài ấy có đáng giá không?”"
+    },
+    {
+      "id": "c017_p0155",
+      "en": "*We don’t understand his Golden Path nor the fermentations that produced it.* He said this.",
+      "vi": "*Chúng ta không hiểu Con đường Vàng của ngài ấy cũng như những sự lên men đã tạo ra nó.* Anh nói điều này."
+    },
+    {
+      "id": "c017_p0156",
+      "en": "“Interesting choice of word. A Mentat thinks of the Tyrant’s eons as fermentation.”",
+      "vi": "“Một cách dùng từ thú vị. Một Mentat lại coi những kỷ nguyên của Bạo chúa như là sự lên men.”"
+    },
+    {
+      "id": "c017_p0157",
+      "en": "“That erupted in the Scattering.”",
+      "vi": "“Thứ đã bùng nổ trong cuộc Phân tán (Scattering).”"
+    },
+    {
+      "id": "c017_p0158",
+      "en": "“Driven also by the Famine Times.”",
+      "vi": "“Cũng bị thúc đẩy bởi những Thời kỳ Đói kém.”"
+    },
+    {
+      "id": "c017_p0159",
+      "en": "“You think he didn’t anticipate famines?”",
+      "vi": "“Anh nghĩ ngài ấy không lường trước được những nạn đói sao?”"
+    },
+    {
+      "id": "c017_p0160",
+      "en": "She did not reply, held to silence by his Mentat view. *Golden Path: humankind “erupting” into the universe . . . never again confined to any single planet and susceptible to a singular fate. All of our eggs no longer in one basket.*",
+      "vi": "Bà không trả lời, sự im lặng bị giữ lại bởi cái nhìn Mentat của anh. *Con đường Vàng: nhân loại “bùng nổ” vào vũ trụ . . . không bao giờ còn bị giam hãm trên bất kỳ hành tinh đơn lẻ nào và dễ bị tổn thương trước một số phận duy nhất. Tất cả trứng của chúng ta không còn nằm trong một chiếc giỏ nữa.*"
+    },
+    {
+      "id": "c017_p0161",
+      "en": "“Leto thought of all humankind as a single organism,” he said.",
+      "vi": "“Leto coi toàn thể nhân loại như một cơ thể duy nhất,” anh nói."
+    },
+    {
+      "id": "c017_p0162",
+      "en": "“But he enlisted us in his dream against our will.”",
+      "vi": "“Nhưng ngài ấy đã lôi kéo chúng ta vào giấc mơ của mình mà không hề hỏi ý kiến.”"
+    },
+    {
+      "id": "c017_p0163",
+      "en": "“You Atreides always do that.”",
+      "vi": "“Các người, dòng dõi Atreides, lúc nào cũng làm vậy.”"
+    },
+    {
+      "id": "c017_p0164",
+      "en": "*You Atreides!* “Then you’ve paid your debt to us?”",
+      "vi": "*Các người, dòng dõi Atreides!* “Vậy là bà đã trả xong món nợ cho chúng tôi rồi sao?”"
+    },
+    {
+      "id": "c017_p0165",
+      "en": "“I didn’t say that.”",
+      "vi": "“Tôi đâu có nói vậy.”"
+    },
+    {
+      "id": "c017_p0166",
+      "en": "“Do you appreciate my present dilemma, Mentat?”",
+      "vi": "“Bà có hiểu được tình thế tiến thoái lưỡng nan hiện tại của tôi không, Mentat?”"
+    },
+    {
+      "id": "c017_p0167",
+      "en": "“How long have the sandtrout been at work?”",
+      "vi": "“Lũ ấu trùng giun cát (sandtrout) đã bắt đầu hoạt động được bao lâu rồi?”"
+    },
+    {
+      "id": "c017_p0168",
+      "en": "“More than eight Standard Years.”",
+      "vi": "“Hơn tám Năm Tiêu chuẩn.”"
+    },
+    {
+      "id": "c017_p0169",
+      "en": "“How fast is our desert growing?”",
+      "vi": "“Sa mạc của chúng ta đang mở rộng nhanh đến mức nào?”"
+    },
+    {
+      "id": "c017_p0170",
+      "en": "*Our desert!* She gestured at the projection. “That’s more than three times larger than it was before the sandtrout.”",
+      "vi": "*Sa mạc của chúng ta!* Bà chỉ tay vào hình chiếu. “Nó đã lớn gấp ba lần so với trước khi có lũ ấu trùng giun cát.”"
+    },
+    {
+      "id": "c017_p0171",
+      "en": "“So fast!”",
+      "vi": "“Nhanh thật!”"
+    },
+    {
+      "id": "c017_p0172",
+      "en": "“Sheeana expects to see small worms any day.”",
+      "vi": "“Sheeana mong đợi sẽ thấy những con giun nhỏ bất cứ ngày nào.”"
+    },
+    {
+      "id": "c017_p0173",
+      "en": "“They tend not to surface until they reach about two meters.”",
+      "vi": "“Chúng thường không trồi lên mặt đất cho đến khi đạt kích thước khoảng hai mét.”"
+    },
+    {
+      "id": "c017_p0174",
+      "en": "“So she says.”",
+      "vi": "“Cô ấy nói vậy.”"
+    },
+    {
+      "id": "c017_p0175",
+      "en": "He spoke in a musing tone. “Each with a pearl of Leto’s awareness in his ‘endless dream.’”",
+      "vi": "Anh nói bằng giọng trầm ngâm. “Mỗi con đều mang một viên ngọc ý thức của Leto trong ‘giấc mơ bất tận’ của ngài.”"
+    },
+    {
+      "id": "c017_p0176",
+      "en": "“So he said and he never lied about such things.”",
+      "vi": "“Ngài ấy đã nói thế, và ngài ấy không bao giờ nói dối về những chuyện như vậy.”"
+    },
+    {
+      "id": "c017_p0177",
+      "en": "“His lies were more subtle. Like a Reverend Mother’s.”",
+      "vi": "“Những lời nói dối của ngài ấy tinh vi hơn nhiều. Giống như của một Thánh Mẫu vậy.”"
+    },
+    {
+      "id": "c017_p0178",
+      "en": "“You accuse us of lying?”",
+      "vi": "“Anh đang buộc tội chúng tôi nói dối sao?”"
+    },
+    {
+      "id": "c017_p0179",
+      "en": "“Why does Sheeana want to see me?”",
+      "vi": "“Tại sao Sheeana lại muốn gặp tôi?”"
+    },
+    {
+      "id": "c017_p0180",
+      "en": "“Mentats! You think your questions are answers.” Odrade shook her head in mock dismay. “She must learn as much as possible about the Tyrant as the center of religious adoration.”",
+      "vi": "“Mentat! Các người cứ nghĩ câu hỏi của mình chính là câu trả lời.” Odrade lắc đầu vẻ thất vọng giả tạo. “Cô ấy phải học hỏi càng nhiều càng tốt về Bạo chúa với tư cách là trung tâm của sự sùng bái tôn giáo.”"
+    },
+    {
+      "id": "c017_p0181",
+      "en": "“Gods below! Why?”",
+      "vi": "“Lạy các vị thần bên dưới! Tại sao chứ?”"
+    },
+    {
+      "id": "c017_p0182",
+      "en": "“The cult of Sheeana has spread. It’s all over the Old Empire and beyond, carried by surviving priests from Rakis.”",
+      "vi": "“Giáo phái của Sheeana đã lan rộng. Nó bao trùm khắp Đế Quốc Cũ và xa hơn nữa, được truyền bá bởi những giáo sĩ còn sống sót từ Rakis.”"
+    },
+    {
+      "id": "c017_p0183",
+      "en": "“From Dune,” he corrected her. “Don’t think of it as Arrakis or Rakis. It fogs your mind.”",
+      "vi": "“Từ Dune,” anh đính chính. “Đừng nghĩ về nó như Arrakis hay Rakis. Điều đó làm mờ mịt tâm trí cô đấy.”"
+    },
+    {
+      "id": "c017_p0184",
+      "en": "She accepted his correction. He was fully Mentat now and she waited patiently.",
+      "vi": "Cô chấp nhận lời đính chính của anh. Anh giờ đây hoàn toàn là một Mentat và cô kiên nhẫn chờ đợi."
+    },
+    {
+      "id": "c017_p0185",
+      "en": "“Sheeana talked to the sandworms on Dune,” he said. “They responded.” He met her questioning stare. “Up to your old tricks with your Missionaria Protectiva, eh?”",
+      "vi": "“Sheeana đã trò chuyện với những con giun cát trên Dune,” anh nói. “Và chúng đã đáp lại.” Anh đối diện với ánh nhìn dò hỏi của cô. “Lại giở mấy trò cũ của Missionaria Protectiva ra sao?”"
+    },
+    {
+      "id": "c017_p0186",
+      "en": "“The Tyrant is known as Dur and Guldur in the Scattering,” she said, feeding his Mentat naivete.",
+      "vi": "“Bạo chúa được biết đến với tên gọi Dur và Guldur trong cuộc Phân tán,” cô nói, nuôi dưỡng sự ngây thơ kiểu Mentat của anh."
+    },
+    {
+      "id": "c017_p0187",
+      "en": "“You have a dangerous assignment for her. Does she know?”",
+      "vi": "“Cô có một nhiệm vụ nguy hiểm dành cho cô ấy. Cô ấy có biết không?”"
+    },
+    {
+      "id": "c017_p0188",
+      "en": "“She knows and you could make it less dangerous.”",
+      "vi": "“Cô ấy biết, và anh có thể làm cho nó bớt nguy hiểm hơn.”"
+    },
+    {
+      "id": "c017_p0189",
+      "en": "“Then open your data systems to me.”",
+      "vi": "“Vậy thì hãy mở hệ thống dữ liệu của cô cho tôi.”"
+    },
+    {
+      "id": "c017_p0190",
+      "en": "“No limits?” She knew what Bell would say to that!",
+      "vi": "“Không giới hạn sao?” Cô biết Bell sẽ nói gì về điều đó!"
+    },
+    {
+      "id": "c017_p0191",
+      "en": "He nodded, unable to allow himself the hope that she might agree. *Does she suspect how desperately I want this?* It was an ache where he held his knowledge of how he might escape. *Unimpeded access to information! She will think I want the illusion of freedom.*",
+      "vi": "Anh gật đầu, không cho phép bản thân hy vọng rằng cô có thể đồng ý. *Liệu cô ấy có nghi ngờ mình khao khát điều này đến nhường nào không?* Đó là một nỗi đau nhức nhối nơi anh lưu giữ kiến thức về cách mình có thể trốn thoát. *Quyền truy cập thông tin không bị cản trở! Cô ấy sẽ nghĩ mình muốn ảo tưởng về sự tự do.*"
+    },
+    {
+      "id": "c017_p0192",
+      "en": "“Will you be my Mentat, Duncan?”",
+      "vi": "“Anh sẽ làm Mentat của tôi chứ, Duncan?”"
+    },
+    {
+      "id": "c017_p0193",
+      "en": "“What choice do I have?”",
+      "vi": "“Tôi còn lựa chọn nào khác sao?”"
+    },
+    {
+      "id": "c017_p0194",
+      "en": "“I will discuss your request in Council and give you our answer.”",
+      "vi": "“Tôi sẽ thảo luận yêu cầu của anh trong Hội đồng và đưa ra câu trả lời cho anh.”"
+    },
+    {
+      "id": "c017_p0195",
+      "en": "*Is the escape door opening?*",
+      "vi": "*Cánh cửa thoát hiểm đang mở ra sao?*"
+    },
+    {
+      "id": "c017_p0196",
+      "en": "“I must think like an Honored Matre,” he said, arguing for the comeyes and the watchdogs who would review his request.",
+      "vi": "“Tôi phải suy nghĩ như một Honored Matre,” anh nói, lập luận cho những con mắt điện tử và những kẻ canh gác sẽ xem xét yêu cầu của anh."
+    },
+    {
+      "id": "c017_p0197",
+      "en": "“Who could do it better than the one who lives with Murbella?” she asked.",
+      "vi": "“Ai có thể làm tốt hơn người đang sống cùng Murbella chứ?” cô hỏi."
+    }
+  ]
+}

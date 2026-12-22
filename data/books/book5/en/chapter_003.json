@@ -1,0 +1,432 @@
+{
+  "chapter_id": "chapter_003",
+  "source_file": "dummy_split_002.html",
+  "title_en": "Dedication",
+  "section_type": "front_matter",
+  "paragraphs": [
+    {
+      "id": "c003_p0001",
+      "en": "Contents"
+    },
+    {
+      "id": "c003_p0002",
+      "en": "Cover"
+    },
+    {
+      "id": "c003_p0003",
+      "en": "Title Page"
+    },
+    {
+      "id": "c003_p0004",
+      "en": "Dedication"
+    },
+    {
+      "id": "c003_p0005",
+      "en": "A CAVIL ON CHRONOLOGY"
+    },
+    {
+      "id": "c003_p0006",
+      "en": "PROLOGUE"
+    },
+    {
+      "id": "c003_p0007",
+      "en": "TYRION"
+    },
+    {
+      "id": "c003_p0008",
+      "en": "DAENERYS"
+    },
+    {
+      "id": "c003_p0009",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0010",
+      "en": "BRAN"
+    },
+    {
+      "id": "c003_p0011",
+      "en": "TYRION"
+    },
+    {
+      "id": "c003_p0012",
+      "en": "THE MERCHANT’S MAN"
+    },
+    {
+      "id": "c003_p0013",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0014",
+      "en": "TYRION"
+    },
+    {
+      "id": "c003_p0015",
+      "en": "DAVOS"
+    },
+    {
+      "id": "c003_p0016",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0017",
+      "en": "DAENERYS"
+    },
+    {
+      "id": "c003_p0018",
+      "en": "REEK"
+    },
+    {
+      "id": "c003_p0019",
+      "en": "BRAN"
+    },
+    {
+      "id": "c003_p0020",
+      "en": "TYRION"
+    },
+    {
+      "id": "c003_p0021",
+      "en": "DAVOS"
+    },
+    {
+      "id": "c003_p0022",
+      "en": "DAENERYS"
+    },
+    {
+      "id": "c003_p0023",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0024",
+      "en": "TYRION"
+    },
+    {
+      "id": "c003_p0025",
+      "en": "DAVOS"
+    },
+    {
+      "id": "c003_p0026",
+      "en": "REEK"
+    },
+    {
+      "id": "c003_p0027",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0028",
+      "en": "TYRION"
+    },
+    {
+      "id": "c003_p0029",
+      "en": "DAENERYS"
+    },
+    {
+      "id": "c003_p0030",
+      "en": "THE LOST LORD"
+    },
+    {
+      "id": "c003_p0031",
+      "en": "THE WINDBLOWN"
+    },
+    {
+      "id": "c003_p0032",
+      "en": "THE WAYWARD BRIDE"
+    },
+    {
+      "id": "c003_p0033",
+      "en": "TYRION"
+    },
+    {
+      "id": "c003_p0034",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0035",
+      "en": "DAVOS"
+    },
+    {
+      "id": "c003_p0036",
+      "en": "DAENERYS"
+    },
+    {
+      "id": "c003_p0037",
+      "en": "MELISANDRE"
+    },
+    {
+      "id": "c003_p0038",
+      "en": "REEK"
+    },
+    {
+      "id": "c003_p0039",
+      "en": "TYRION"
+    },
+    {
+      "id": "c003_p0040",
+      "en": "BRAN"
+    },
+    {
+      "id": "c003_p0041",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0042",
+      "en": "DAENERYS"
+    },
+    {
+      "id": "c003_p0043",
+      "en": "THE PRINCE OF WINTERFELL"
+    },
+    {
+      "id": "c003_p0044",
+      "en": "THE WATCHER"
+    },
+    {
+      "id": "c003_p0045",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0046",
+      "en": "TYRION"
+    },
+    {
+      "id": "c003_p0047",
+      "en": "THE TURNCLOAK"
+    },
+    {
+      "id": "c003_p0048",
+      "en": "THE KING’S PRIZE"
+    },
+    {
+      "id": "c003_p0049",
+      "en": "DAENERYS"
+    },
+    {
+      "id": "c003_p0050",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0051",
+      "en": "THE BLIND GIRL"
+    },
+    {
+      "id": "c003_p0052",
+      "en": "A GHOST IN WINTERFELL"
+    },
+    {
+      "id": "c003_p0053",
+      "en": "TYRION"
+    },
+    {
+      "id": "c003_p0054",
+      "en": "JAIME"
+    },
+    {
+      "id": "c003_p0055",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0056",
+      "en": "DAENERYS"
+    },
+    {
+      "id": "c003_p0057",
+      "en": "THEON"
+    },
+    {
+      "id": "c003_p0058",
+      "en": "DAENERYS"
+    },
+    {
+      "id": "c003_p0059",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0060",
+      "en": "CERSEI"
+    },
+    {
+      "id": "c003_p0061",
+      "en": "THE QUEENSGUARD"
+    },
+    {
+      "id": "c003_p0062",
+      "en": "THE IRON SUITOR"
+    },
+    {
+      "id": "c003_p0063",
+      "en": "TYRION"
+    },
+    {
+      "id": "c003_p0064",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0065",
+      "en": "THE DISCARDED KNIGHT"
+    },
+    {
+      "id": "c003_p0066",
+      "en": "THE SPURNED SUITOR"
+    },
+    {
+      "id": "c003_p0067",
+      "en": "THE GRIFFIN REBORN"
+    },
+    {
+      "id": "c003_p0068",
+      "en": "THE SACRIFICE"
+    },
+    {
+      "id": "c003_p0069",
+      "en": "VICTARION"
+    },
+    {
+      "id": "c003_p0070",
+      "en": "THE UGLY LITTLE GIRL"
+    },
+    {
+      "id": "c003_p0071",
+      "en": "CERSEI"
+    },
+    {
+      "id": "c003_p0072",
+      "en": "TYRION"
+    },
+    {
+      "id": "c003_p0073",
+      "en": "THE KINGBREAKER"
+    },
+    {
+      "id": "c003_p0074",
+      "en": "THE DRAGONTAMER"
+    },
+    {
+      "id": "c003_p0075",
+      "en": "JON"
+    },
+    {
+      "id": "c003_p0076",
+      "en": "THE QUEEN’S HAND"
+    },
+    {
+      "id": "c003_p0077",
+      "en": "DAENERYS"
+    },
+    {
+      "id": "c003_p0078",
+      "en": "EPILOGUE"
+    },
+    {
+      "id": "c003_p0079",
+      "en": "WESTEROS"
+    },
+    {
+      "id": "c003_p0080",
+      "en": "THE BOY KING"
+    },
+    {
+      "id": "c003_p0081",
+      "en": "THE KING AT THE WALL"
+    },
+    {
+      "id": "c003_p0082",
+      "en": "KING OF THE ISLES AND THE NORTH"
+    },
+    {
+      "id": "c003_p0083",
+      "en": "OTHER HOUSES GREAT AND SMALL"
+    },
+    {
+      "id": "c003_p0084",
+      "en": "HOUSE ARRYN"
+    },
+    {
+      "id": "c003_p0085",
+      "en": "HOUSE BARATHEON"
+    },
+    {
+      "id": "c003_p0086",
+      "en": "HOUSE FREY"
+    },
+    {
+      "id": "c003_p0087",
+      "en": "HOUSE LANNISTER"
+    },
+    {
+      "id": "c003_p0088",
+      "en": "HOUSE MARTELL"
+    },
+    {
+      "id": "c003_p0089",
+      "en": "HOUSE STARK"
+    },
+    {
+      "id": "c003_p0090",
+      "en": "HOUSE TULLY"
+    },
+    {
+      "id": "c003_p0091",
+      "en": "HOUSE TYRELL"
+    },
+    {
+      "id": "c003_p0092",
+      "en": "THE SWORN BROTHERS OF THE NIGHT’S WATCH"
+    },
+    {
+      "id": "c003_p0093",
+      "en": "the WILDLINGS, or THE FREE FOLK"
+    },
+    {
+      "id": "c003_p0094",
+      "en": "BEYOND THE WALL"
+    },
+    {
+      "id": "c003_p0095",
+      "en": "ESSOS BEYOND THE NARROW SEA"
+    },
+    {
+      "id": "c003_p0096",
+      "en": "IN BRAAVOS"
+    },
+    {
+      "id": "c003_p0097",
+      "en": "IN OLD VOLANTIS"
+    },
+    {
+      "id": "c003_p0098",
+      "en": "ON SLAVER’S BAY"
+    },
+    {
+      "id": "c003_p0099",
+      "en": "THE QUEEN ACROSS THE WATER"
+    },
+    {
+      "id": "c003_p0100",
+      "en": "THE SELLSWORDS MEN AND WOMEN OF THE FREE COMPANIES"
+    },
+    {
+      "id": "c003_p0101",
+      "en": "ACKNOWLEDGMENTS"
+    },
+    {
+      "id": "c003_p0102",
+      "en": "About the Author"
+    },
+    {
+      "id": "c003_p0103",
+      "en": "About the Type"
+    },
+    {
+      "id": "c003_p0104",
+      "en": "By George R. R. Martin"
+    },
+    {
+      "id": "c003_p0105",
+      "en": "Copyright"
+    },
+    {
+      "id": "c003_p0106",
+      "en": "About the Publisher"
+    }
+  ]
+}

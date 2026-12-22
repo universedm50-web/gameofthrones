@@ -1,0 +1,394 @@
+{
+  "chapter_id": "chapter_048",
+  "source_file": "xhtml/48_Chapter_40.xhtml",
+  "title_en": "Chapter 40",
+  "title_vi": "Chương 40",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c048_p0001",
+      "en": "O Paul, thou Muad’Dib,",
+      "vi": "Ôi Paul, người là Muad’Dib,"
+    },
+    {
+      "id": "c048_p0002",
+      "en": "Mahdi of all men,",
+      "vi": "Đấng Mahdi của muôn loài,"
+    },
+    {
+      "id": "c048_p0003",
+      "en": "Thy breath exhaled",
+      "vi": "Hơi thở người trút ra"
+    },
+    {
+      "id": "c048_p0004",
+      "en": "Sent forth the huricen.",
+      "vi": "Đã khơi dậy cơn bão cuồng phong."
+    },
+    {
+      "id": "c048_p0005",
+      "en": "—SONGS OF MUAD’DIB",
+      "vi": "—NHỮNG BÀI CA CỦA MUAD’DIB"
+    },
+    {
+      "id": "c048_p0006",
+      "en": "“Never!” Ghanima said. “I’d kill him on our wedding night.” She spoke with a barbed stubbornness which thus far had resisted all blandishments. Alia and her advisors had been at it half the night, keeping the royal quarters in a state of unrest, sending out for new advisors, for food and drink. The entire Temple and its adjoining Keep seethed with the frustrations of unmade decisions.",
+      "vi": "“Không bao giờ!” Ghanima nói. “Con sẽ giết hắn ngay trong đêm tân hôn.” Cô bé nói với sự bướng bỉnh đầy gai góc, điều mà cho đến giờ đã chống lại mọi lời dụ dỗ. Alia và các cố vấn của bà đã làm việc suốt nửa đêm, giữ cho khu vực hoàng gia trong trạng thái bất ổn, sai người đi tìm thêm cố vấn mới, tìm thức ăn và đồ uống. Toàn bộ Đền thờ và Pháo đài liền kề sôi sục với sự thất vọng vì những quyết định chưa được đưa ra."
+    },
+    {
+      "id": "c048_p0007",
+      "en": "Ghanima sat composedly on a green floater chair in her own quarters, a large room with rough tan walls to simulate sietch rock. The ceiling, however, was imbar crystal which flickered with blue light, and the floor was black tile. The furnishings were sparse: a small writing table, five floater chairs and a narrow cot set into an alcove, Fremen fashion. Ghanima wore a robe of yellow mourning.",
+      "vi": "Ghanima ngồi điềm tĩnh trên một chiếc ghế nổi màu xanh lục trong phòng riêng, một căn phòng lớn với những bức tường màu nâu nhám mô phỏng đá trong sietch. Tuy nhiên, trần nhà được làm bằng pha lê imbar lấp lánh ánh sáng xanh, và sàn nhà lát gạch đen. Nội thất đơn sơ: một chiếc bàn viết nhỏ, năm chiếc ghế nổi và một chiếc giường hẹp đặt trong hốc tường, theo phong cách người Fremen. Ghanima mặc một chiếc áo choàng tang màu vàng."
+    },
+    {
+      "id": "c048_p0008",
+      "en": "“You are not a free person who can settle every aspect of her own life,” Alia said for perhaps the hundredth time. *The little fool must come to realize this sooner or later! She must approve the betrothal to Farad’n. She must! Let her kill him later, but the betrothal requires open acknowledgment by the Fremen affianced.*",
+      "vi": "“Cháu không phải là một người tự do có thể tự quyết định mọi khía cạnh trong cuộc đời mình,” Alia nói, có lẽ là lần thứ một trăm. *Con bé ngốc nghếch này sớm muộn gì cũng phải nhận ra điều đó! Nó phải chấp thuận hôn ước với Farad’n. Nó phải làm vậy! Cứ để nó giết hắn sau cũng được, nhưng hôn ước đòi hỏi sự thừa nhận công khai từ phía người Fremen đã đính ước.*"
+    },
+    {
+      "id": "c048_p0009",
+      "en": "“He killed my brother,” Ghanima said, holding to the single note which sustained her. “Everyone knows this. Fremen would spit at the mention of my name were I to consent to this betrothal.”",
+      "vi": "“Hắn đã giết anh trai con,” Ghanima nói, bám lấy ý nghĩ duy nhất giúp cô trụ vững. “Ai cũng biết điều đó. Người Fremen sẽ nhổ nước bọt khi nghe đến tên con nếu con đồng ý với hôn ước này.”"
+    },
+    {
+      "id": "c048_p0010",
+      "en": "*And that is one of the reasons why you must consent,* Alia thought. She said: “His mother did it. He has banished her for it. What more do you want of him?”",
+      "vi": "*Và đó chính là một trong những lý do tại sao cháu phải đồng ý,* Alia nghĩ. Bà nói: “Mẹ hắn đã làm điều đó. Hắn đã trục xuất bà ta vì tội ác ấy. Cháu còn muốn gì ở hắn nữa?”"
+    },
+    {
+      "id": "c048_p0011",
+      "en": "“His blood,” Ghanima said. “He’s a Corrino.”",
+      "vi": "“Máu của hắn,” Ghanima đáp. “Hắn là một kẻ thuộc dòng họ Corrino.”"
+    },
+    {
+      "id": "c048_p0012",
+      "en": "“He has denounced his own mother,” Alia protested. “And why should you worry about the Fremen rabble? They’ll accept whatever we tell them to accept. Ghani, the peace of the Empire demands that—”",
+      "vi": "“Hắn đã công khai lên án chính mẹ mình,” Alia phản đối. “Và tại sao cháu phải bận tâm đến đám đông Fremen đó? Họ sẽ chấp nhận bất cứ điều gì chúng ta bảo họ chấp nhận. Ghani, hòa bình của Đế Quốc đòi hỏi rằng—”"
+    },
+    {
+      "id": "c048_p0013",
+      "en": "“I will not consent,” Ghanima said. “You cannot announce the betrothal without me.”",
+      "vi": "“Con sẽ không đồng ý,” Ghanima nói. “Người không thể công bố hôn ước mà không có con.”"
+    },
+    {
+      "id": "c048_p0014",
+      "en": "Irulan, entering the room as Ghanima spoke, glanced inquiringly at Alia and the two female advisors who stood dejectedly beside her. Irulan saw Alia throw up her arms in disgust and drop into a chair facing Ghanima.",
+      "vi": "Irulan, bước vào phòng đúng lúc Ghanima đang nói, nhìn Alia và hai nữ cố vấn đang đứng ủ rũ bên cạnh bà với vẻ dò hỏi. Irulan thấy Alia vung tay lên đầy chán nản rồi thả mình xuống chiếc ghế đối diện Ghanima."
+    },
+    {
+      "id": "c048_p0015",
+      "en": "“You speak to her, Irulan,” Alia said.",
+      "vi": "“Cô hãy nói chuyện với con bé đi, Irulan,” Alia nói."
+    },
+    {
+      "id": "c048_p0016",
+      "en": "Irulan pulled a floater into place, sat down beside Alia.",
+      "vi": "Irulan kéo một chiếc ghế nổi lại gần và ngồi xuống bên cạnh Alia."
+    },
+    {
+      "id": "c048_p0017",
+      "en": "“You’re a Corrino, Irulan,” Ghanima said. “Don’t press your luck with me.” Ghanima got up, crossed to her cot and sat on it cross-legged, glaring back at the women. Irulan, she saw, had dressed in a black aba to match Alia’s, the hood thrown back to reveal her golden hair. It was mourning hair under the yellow glow of the floating globes which illuminated the room.",
+      "vi": "“Cô là người Corrino, Irulan,” Ghanima nói. “Đừng thử thách lòng kiên nhẫn của con.” Ghanima đứng dậy, bước tới chiếc giường và ngồi xếp bằng trên đó, trừng mắt nhìn những người phụ nữ. Cô nhận thấy Irulan đã mặc một chiếc áo aba đen giống hệt Alia, chiếc mũ trùm đầu được kéo ra sau để lộ mái tóc vàng. Đó là mái tóc của người chịu tang dưới ánh sáng vàng vọt của những quả cầu sáng đang lơ lửng trong phòng."
+    },
+    {
+      "id": "c048_p0018",
+      "en": "Irulan glanced at Alia, stood up and crossed to stand facing Ghanima. “Ghani, I’d kill him myself if that were the way to solve matters. And Farad’n’s my own blood, as you so kindly emphasized. But you have duties far higher than your commitment to Fremen . . .”",
+      "vi": "Irulan liếc nhìn Alia, đứng dậy và bước tới đối diện với Ghanima. “Ghani, chính cô cũng sẽ giết hắn nếu đó là cách để giải quyết vấn đề. Và Farad’n là máu mủ của cô, như cháu đã nhấn mạnh một cách tử tế. Nhưng cháu có những nghĩa vụ cao cả hơn nhiều so với cam kết với người Fremen . . .”"
+    },
+    {
+      "id": "c048_p0019",
+      "en": "“That doesn’t sound any better coming from you than it does from my precious aunt,” Ghanima said. “The blood of a brother cannot be washed off. That’s more than some little Fremen aphorism.”",
+      "vi": "“Những lời đó nghe chẳng hay ho hơn chút nào khi phát ra từ miệng cô so với khi dì quý hóa của con nói,” Ghanima nói. “Máu của người anh trai không thể rửa sạch được. Đó không chỉ là một câu châm ngôn nhỏ nhặt của người Fremen đâu.”"
+    },
+    {
+      "id": "c048_p0020",
+      "en": "Irulan pressed her lips together. Then: “Farad’n holds your grandmother captive. He holds Duncan and if we don’t—”",
+      "vi": "Irulan mím chặt môi. Sau đó cô nói: “Farad’n đang giam giữ bà của cháu. Hắn đang giữ Duncan và nếu chúng ta không—”"
+    },
+    {
+      "id": "c048_p0021",
+      "en": "“I’m not satisfied with your stories of how all this happened,” Ghanima said, peering past Irulan at Alia. “Once Duncan died rather than let enemies take my father. Perhaps this new ghola-flesh is no longer the same as—”",
+      "vi": "“Ta không hài lòng với những câu chuyện của cô về việc tất cả chuyện này đã xảy ra như thế nào,” Ghanima nói, nhìn xuyên qua Irulan để hướng về phía Alia. “Ngày trước Duncan đã chọn cái chết thay vì để kẻ thù bắt cha ta. Có lẽ cái xác ghola mới này không còn giống với—”"
+    },
+    {
+      "id": "c048_p0022",
+      "en": "“Duncan was charged with protecting your grandmother’s life!” Alia said, whirling in her chair. “I’m confident he chose the only way to do that.” And she thought: *Duncan! Duncan! You weren’t supposed to do it this way*.",
+      "vi": "“Duncan được giao trọng trách bảo vệ mạng sống của bà cháu!” Alia nói, xoay người trên ghế. “Ta tin chắc rằng hắn đã chọn cách duy nhất để làm điều đó.” Và cô nghĩ: *Duncan! Duncan! Ngươi không được phép làm theo cách này*."
+    },
+    {
+      "id": "c048_p0023",
+      "en": "Ghanima, reading the overtones of contrivance in Alia’s voice, stared across at her aunt. “You’re lying, O Womb of Heaven. I’ve heard about your fight with my grandmother. What is it you fear to tell us about her and your precious Duncan?”",
+      "vi": "Ghanima, đọc được những âm hưởng của sự dàn dựng trong giọng nói của Alia, nhìn chằm chằm vào người dì. “Cô đang nói dối, ôi Tử Cung của Thiên Đường. Ta đã nghe về cuộc tranh cãi của cô với bà ta. Cô sợ phải nói cho chúng ta biết điều gì về bà ấy và Duncan quý hóa của cô?”"
+    },
+    {
+      "id": "c048_p0024",
+      "en": "“You’ve heard it all,” Alia said, but she felt a stab of fear at this bald accusation and what it implied. Fatigue had made her careless, she realized. She arose, said: “Everything I know, you know.” Turning to Irulan: “You work on her. She must be made to—”",
+      "vi": "“Cháu đã nghe tất cả rồi,” Alia nói, nhưng cô cảm thấy một nỗi sợ nhói lên trước lời buộc tội thẳng thừng này và những ẩn ý đằng sau nó. Cô nhận ra rằng sự mệt mỏi đã khiến mình trở nên bất cẩn. Cô đứng dậy và nói: “Mọi điều ta biết, cháu đều biết.” Quay sang Irulan: “Cô hãy thuyết phục con bé đi. Nó phải được làm cho—”"
+    },
+    {
+      "id": "c048_p0025",
+      "en": "Ghanima interrupted with a coarse Fremen expletive which came shockingly from the immature lips. Into the quick silence she said: “You think me just a mere child, that you have years in which to work on me, that eventually I’ll accept. Think again, O Heavenly Regent. You know better than anyone the years I have within me. I’ll listen to them, not to you.”",
+      "vi": "Ghanima ngắt lời bằng một từ chửi thề thô tục của người Fremen, thứ âm thanh nghe thật sốc khi phát ra từ đôi môi non nớt. Trong khoảng lặng tức thì, con bé nói: “Cô nghĩ ta chỉ là một đứa trẻ, rằng cô có nhiều năm để uốn nắn ta, rằng cuối cùng ta sẽ chấp nhận. Hãy nghĩ lại đi, ôi Nhiếp chính Thiên đường. Cô biết rõ hơn bất cứ ai về những năm tháng ta đang mang trong mình. Ta sẽ lắng nghe chúng, chứ không phải cô.”"
+    },
+    {
+      "id": "c048_p0026",
+      "en": "Alia barely suppressed an angry retort, stared hard at Ghanima. *Abomination?* Who was this child? A new fear of Ghanima began to rise in Alia. Had she accepted her own compromise with the lives which came to her pre-born? Alia said: “There’s time yet for you to see reason.”",
+      "vi": "Alia cố nén một lời đáp trả giận dữ, nhìn chằm chằm vào Ghanima. *Kẻ Ghê Tởm ư?* Đứa trẻ này là ai? Một nỗi sợ hãi mới về Ghanima bắt đầu dâng lên trong lòng Alia. Liệu con bé đã chấp nhận sự thỏa hiệp của chính mình với những linh hồn đã nhập vào nó từ trước khi sinh? Alia nói: “Vẫn còn thời gian để cháu nhìn nhận lại lẽ phải.”"
+    },
+    {
+      "id": "c048_p0027",
+      "en": "“There may be time yet for me to see Farad’n’s blood spurt around my knife,” Ghanima said. “Depend on it. If I’m ever left alone with him, one of us will surely die.”",
+      "vi": "“Có lẽ vẫn còn thời gian để ta nhìn thấy máu của Farad’n phun ra quanh lưỡi dao của mình,” Ghanima nói. “Hãy tin là vậy đi. Nếu ta bị bỏ lại một mình với hắn, chắc chắn một trong hai chúng ta sẽ chết.”"
+    },
+    {
+      "id": "c048_p0028",
+      "en": "“You think you loved your brother more than I?” Irulan demanded. “You play a fool’s game! I was mother to him as I was to you. I was—”",
+      "vi": "“Cháu nghĩ mình yêu anh trai hơn ta sao?” Irulan chất vấn. “Cháu đang chơi một trò ngu ngốc! Ta đã là mẹ của nó cũng như đã là mẹ của cháu. Ta đã—”"
+    },
+    {
+      "id": "c048_p0029",
+      "en": "“You never knew him,” Ghanima said. “All of you, except at times my *beloved aunt*, persist in thinking us children. You’re the fools! Alia knows! Look at her run away from . . .”",
+      "vi": "“Cô chưa bao giờ hiểu anh ấy,” Ghanima nói. “Tất cả các người, ngoại trừ đôi lúc là *người dì yêu quý* của ta, cứ khăng khăng coi chúng ta là trẻ con. Các người mới là những kẻ ngu ngốc! Alia biết rõ điều đó! Hãy nhìn cô ta trốn chạy khỏi…”"
+    },
+    {
+      "id": "c048_p0030",
+      "en": "“I run from nothing,” Alia said, but she turned her back on Irulan and Ghanima, and stared at the two amazons who were pretending not to hear this argument. They’d obviously given up on Ghanima. Perhaps they sympathized with her. Angrily, Alia sent them from the room. Relief was obvious on their faces as they obeyed.",
+      "vi": "“Ta không trốn chạy bất cứ điều gì,” Alia nói, nhưng cô quay lưng lại với Irulan và Ghanima, nhìn vào hai nữ chiến binh đang giả vờ không nghe thấy cuộc tranh cãi này. Rõ ràng họ đã từ bỏ việc thuyết phục Ghanima. Có lẽ họ đồng cảm với con bé. Trong cơn giận dữ, Alia ra lệnh cho họ rời khỏi phòng. Sự nhẹ nhõm hiện rõ trên khuôn mặt họ khi họ tuân lệnh."
+    },
+    {
+      "id": "c048_p0031",
+      "en": "“You run,” Ghanima persisted.",
+      "vi": "“Cô đang trốn chạy,” Ghanima khẳng định."
+    },
+    {
+      "id": "c048_p0032",
+      "en": "“I’ve chosen a way of life which suits me,” Alia said, turning back to stare at Ghanima sitting cross-legged on the cot. Was it possible she’d made that terrible inner compromise? Alia tried to see the signs of it in Ghanima, but was unable to read a single betrayal. Alia wondered then: *Has she seen it in me? But how could she?*",
+      "vi": "“Ta đã chọn một lối sống phù hợp với mình,” Alia nói, quay lại nhìn Ghanima đang ngồi khoanh chân trên giường. Liệu có khả năng con bé đã thực hiện sự thỏa hiệp nội tâm khủng khiếp đó? Alia cố gắng tìm kiếm những dấu hiệu trên người Ghanima, nhưng không thể đọc được bất kỳ sự phản bội nào. Alia tự hỏi: *Liệu con bé có nhìn thấy điều đó ở ta không? Nhưng làm sao nó có thể?*"
+    },
+    {
+      "id": "c048_p0033",
+      "en": "“You feared to be the window for a multitude,” Ghanima accused. “But we’re the pre-born and we know. You’ll be their window, conscious or unconscious. You cannot deny them.” And she thought: *Yes, I know you—Abomination. And perhaps I’ll go as you have gone, but for now I can only pity you and despise you.*",
+      "vi": "“Cô đã sợ hãi khi phải trở thành cánh cửa cho vô vàn linh hồn,” Ghanima buộc tội. “Nhưng chúng ta là những kẻ sinh ra từ trước, và chúng ta biết. Cô sẽ là cánh cửa của họ, dù cô có ý thức hay không. Cô không thể chối bỏ họ.” Và con bé nghĩ: *Phải, ta biết cô là ai—Kẻ Ghê Tởm. Và có lẽ ta cũng sẽ đi theo con đường mà cô đã chọn, nhưng lúc này ta chỉ có thể thương hại và khinh bỉ cô.*"
+    },
+    {
+      "id": "c048_p0034",
+      "en": "Silence hung between Ghanima and Alia, an almost palpable thing which alerted the Bene Gesserit training in Irulan. She glanced from one to the other, then: “Why’re you so quiet suddenly?”",
+      "vi": "Sự im lặng bao trùm giữa Ghanima và Alia, một thứ gần như hữu hình khiến bản năng Bene Gesserit trong Irulan cảnh giác. Cô liếc nhìn từ người này sang người kia, rồi hỏi: “Tại sao đột nhiên hai người lại im lặng thế?”"
+    },
+    {
+      "id": "c048_p0035",
+      "en": "“I’ve just had a thought which requires considerable reflection,” Alia said.",
+      "vi": "“Ta vừa có một suy nghĩ cần phải suy ngẫm kỹ lưỡng,” Alia nói."
+    },
+    {
+      "id": "c048_p0036",
+      "en": "“Reflect at your leisure, dear aunt,” Ghanima sneered.",
+      "vi": "“Cứ suy ngẫm cho thỏa thích đi, dì yêu quý,” Ghanima mỉa mai."
+    },
+    {
+      "id": "c048_p0037",
+      "en": "Alia, putting down fatigue-inflamed anger, said: “Enough for now! Leave her to think. Perhaps she’ll come to her senses.”",
+      "vi": "Alia, dập tắt cơn giận đang bùng lên vì mệt mỏi, nói: “Thế là đủ rồi! Hãy để nó tự suy nghĩ. Có lẽ nó sẽ tỉnh ngộ.”"
+    },
+    {
+      "id": "c048_p0038",
+      "en": "Irulan arose, said: “It’s almost dawn anyway. Ghani, before we go, would you care to hear the latest message from Farad’n? He . . .”",
+      "vi": "Irulan đứng dậy, nói: “Dù sao thì trời cũng sắp sáng rồi. Ghani, trước khi chúng ta đi, cháu có muốn nghe thông điệp mới nhất từ Farad’n không? Hắn…”"
+    },
+    {
+      "id": "c048_p0039",
+      "en": "“I would not,” Ghanima said. “And hereafter, cease calling me by that ridiculous diminutive. Ghani! It merely supports the mistaken assumption that I’m a child you can . . .”",
+      "vi": "“Ta không muốn,” Ghanima nói. “Và từ nay về sau, đừng gọi ta bằng cái tên gọi tắt nực cười đó nữa. Ghani! Nó chỉ củng cố thêm giả định sai lầm rằng ta là một đứa trẻ mà cô có thể…”"
+    },
+    {
+      "id": "c048_p0040",
+      "en": "“Why’d you and Alia grow so suddenly quiet?” Irulan asked, reverting to her previous question, but casting it now in a delicate mode of Voice.",
+      "vi": "“Tại sao cháu và Alia đột nhiên im lặng vậy?” Irulan hỏi, quay lại với câu hỏi trước đó của mình, nhưng lần này cô sử dụng âm sắc tinh tế của Giọng Nói."
+    },
+    {
+      "id": "c048_p0041",
+      "en": "Ghanima threw her head back in laughter. “Irulan! You’d try Voice on me?”",
+      "vi": "Ghanima ngửa đầu cười lớn. “Irulan! Cô lại định dùng Giọng Nói với ta sao?”"
+    },
+    {
+      "id": "c048_p0042",
+      "en": "“What?” Irulan was taken aback.",
+      "vi": "“Cái gì?” Irulan sững sờ."
+    },
+    {
+      "id": "c048_p0043",
+      "en": "“You’d teach your grandmother to suck eggs,” Ghanima said.",
+      "vi": "“Cô định dạy khôn cả tổ tiên mình đấy à,” Ghanima nói."
+    },
+    {
+      "id": "c048_p0044",
+      "en": "“I’d what?”",
+      "vi": "“Ta định làm gì cơ?”"
+    },
+    {
+      "id": "c048_p0045",
+      "en": "“The fact that I remember the expression and you’ve never even heard it before should give you pause,” Ghanima said. “It was an old expression of scorn when you Bene Gesserit were young. But if that doesn’t chasten you, ask yourself what your royal parents could’ve been thinking of when they named you Irulan? Or is it Ruinal?”",
+      "vi": "“Việc ta nhớ được câu thành ngữ đó còn cô thì chưa từng nghe qua hẳn phải khiến cô khựng lại suy nghĩ chứ,” Ghanima nói. “Đó là một câu châm biếm cổ xưa từ thời các Bene Gesserit còn non trẻ. Nhưng nếu điều đó không làm cô tỉnh ngộ, hãy tự hỏi xem cha mẹ hoàng gia của cô đã nghĩ gì khi đặt tên cô là Irulan? Hay phải gọi là Ruinal - Kẻ Hủy Diệt?”"
+    },
+    {
+      "id": "c048_p0046",
+      "en": "In spite of her training, Irulan flushed. “You’re trying to goad me, Ghanima.”",
+      "vi": "Bất chấp sự huấn luyện của mình, Irulan đỏ mặt. “Cháu đang cố chọc giận ta, Ghanima.”"
+    },
+    {
+      "id": "c048_p0047",
+      "en": "“And you tried to use Voice on me. On me! I remember the first human efforts in that direction. I remember *then*, Ruinous Irulan. Now, get out of here, all of you.”",
+      "vi": "“Còn cô thì đã cố dùng Giọng Nói với ta. Với ta đấy! Ta còn nhớ những nỗ lực đầu tiên của con người theo hướng đó. Ta nhớ *thời điểm đó*, hỡi Irulan Hủy Diệt. Giờ thì, tất cả các người, hãy rời khỏi đây đi.”"
+    },
+    {
+      "id": "c048_p0048",
+      "en": "But Alia was intrigued now, caught by an inner suggestion which sluffed her fatigue aside. She said: “Perhaps I’ve a suggestion which could change your mind, Ghani.”",
+      "vi": "Nhưng Alia giờ đã bị cuốn hút, bị thôi thúc bởi một gợi ý nội tâm giúp cô rũ bỏ sự mệt mỏi. Cô nói: “Có lẽ ta có một đề nghị có thể thay đổi suy nghĩ của cháu, Ghani.”"
+    },
+    {
+      "id": "c048_p0049",
+      "en": "“Still Ghani!” A brittle laugh escaped Ghanima, then: “Reflect but a moment: If I desire to kill Farad’n, I need but fall in with your plans. I presume you’ve thought of that. Beware of *Ghani* in a tractable mood. You see, I’m being utterly candid with you.”",
+      "vi": "“Vẫn là Ghani!” Một tiếng cười khô khốc thoát ra từ Ghanima, rồi cô nói: “Hãy suy ngẫm một chút đi: Nếu ta muốn giết Farad’n, ta chỉ cần thuận theo kế hoạch của các người. Ta đoán là cô đã nghĩ đến điều đó rồi. Hãy cẩn thận với một *Ghani* đang trong tâm trạng dễ bảo. Cô thấy đấy, ta đang hoàn toàn thành thật với cô.”"
+    },
+    {
+      "id": "c048_p0050",
+      "en": "“That’s what I hoped,” Alia said. “If you . . .”",
+      "vi": "“Đó là điều ta hy vọng,” Alia nói. “Nếu cháu…”"
+    },
+    {
+      "id": "c048_p0051",
+      "en": "“The blood of a brother cannot be washed away,” Ghanima said. “I’ll not go before my Fremen loved ones a traitor to that. *Never to forgive, never to forget*. Isn’t that our catechism? I warn you here, and I’ll say it publicly: you cannot betroth me to Farad’n. Who, knowing me, would believe it? Farad’n himself could not believe it. Fremen, hearing of such a betrothal, would laugh into their sleeves and say, ‘See! She lures him into a trap.’ If you . . .”",
+      "vi": "“Máu của một người anh em không thể bị rửa trôi,” Ghanima nói. “Ta sẽ không bao giờ đứng trước những người Fremen thân yêu của mình với tư cách là kẻ phản bội điều đó. *Không bao giờ tha thứ, không bao giờ quên*. Đó chẳng phải là giáo lý của chúng ta sao? Ta cảnh báo cô ở đây, và ta sẽ nói công khai điều đó: cô không thể đính ước ta với Farad’n. Ai biết ta mà lại tin điều đó chứ? Ngay cả bản thân Farad’n cũng không thể tin nổi. Người Fremen, khi nghe về một cuộc đính ước như vậy, sẽ cười thầm trong tay áo và nói: ‘Nhìn kìa! Cô ta đang dụ hắn vào bẫy đấy.’ Nếu cô…”"
+    },
+    {
+      "id": "c048_p0052",
+      "en": "“I understand that,” Alia said, moving to Irulan’s side. Irulan, she noted, was standing in shocked silence, aware already of where this conversation was headed.",
+      "vi": "“Ta hiểu điều đó,” Alia nói, tiến lại gần phía Irulan. Cô nhận thấy Irulan đang đứng lặng đi trong bàng hoàng, đã nhận ra cuộc trò chuyện này đang dẫn đến đâu."
+    },
+    {
+      "id": "c048_p0053",
+      "en": "“And so I would be luring him into a trap,” Ghanima said. “If that’s what you want, I’ll agree, but he may not fall. If you wish this false betrothal as the empty coin with which to buy back my grandmother and your precious Duncan, so be it. But it’s on your head. Buy them back. Farad’n, though, is mine. Him I’ll kill.”",
+      "vi": "“Và vì thế, ta sẽ dụ hắn vào bẫy,” Ghanima nói. “Nếu đó là điều cô muốn, ta sẽ đồng ý, nhưng hắn có thể sẽ không mắc bẫy đâu. Nếu cô muốn cuộc đính ước giả tạo này như một đồng tiền rỗng tuếch để chuộc lại bà của ta và Duncan quý giá của cô, thì cứ làm đi. Nhưng hậu quả là do cô gánh chịu. Hãy chuộc họ về đi. Tuy nhiên, Farad’n là của ta. Ta sẽ giết hắn.”"
+    },
+    {
+      "id": "c048_p0054",
+      "en": "Irulan whirled to face Alia before she could speak. “Alia! If we go back on our word . . .” She let it hang there a moment while Alia smilingly reflected on the potential wrath among the Great Houses in Faufreluches Assembled, the destructive consequences to believe in Atreides honor, the loss of religious trust, all of the great and small building blocs which would tumble.",
+      "vi": "Irulan quay phắt lại đối mặt với Alia trước khi cô kịp lên tiếng. “Alia! Nếu chúng ta nuốt lời…” Cô để lửng câu nói trong giây lát trong khi Alia mỉm cười suy ngẫm về cơn thịnh nộ tiềm tàng giữa các Đại Gia tộc trong Hội đồng Landsraad, những hậu quả hủy diệt đối với niềm tin vào danh dự của nhà Atreides, sự mất mát lòng tin tôn giáo, tất cả những khối xây dựng lớn nhỏ sẽ sụp đổ."
+    },
+    {
+      "id": "c048_p0055",
+      "en": "“It’d rule against us,” Irulan protested. “All belief in Paul’s prophethood would be destroyed. It . . . the Empire . . .”",
+      "vi": "“Điều đó sẽ chống lại chúng ta,” Irulan phản đối. “Mọi niềm tin vào tư cách tiên tri của Paul sẽ bị phá hủy. Nó… Đế Quốc…”"
+    },
+    {
+      "id": "c048_p0056",
+      "en": "“Who could dare question our right to decide what is wrong and what is right?” Alia asked, voice mild. “We mediate between good and evil. I need but proclaim . . .”",
+      "vi": "“Ai dám nghi ngờ quyền quyết định đúng sai của chúng ta?” Alia hỏi, giọng nhẹ nhàng. “Chúng ta là người hòa giải giữa thiện và ác. Ta chỉ cần tuyên bố…”"
+    },
+    {
+      "id": "c048_p0057",
+      "en": "“You can’t do this!” Irulan protested. “Paul’s memory . . .”",
+      "vi": "“Cô không thể làm thế này!” Irulan phản đối. “Ký ức về Paul…”"
+    },
+    {
+      "id": "c048_p0058",
+      "en": "“Is just another tool of Church and State,” Ghanima said. “Don’t speak foolishness, Irulan.” Ghanima touched the crysknife at her waist, looked up at Alia. “I’ve misjudged my clever aunt, Regent of all that’s Holy in Muad’Dib’s Empire. I have, indeed, misjudged you. Lure Farad’n into our parlor if you will.”",
+      "vi": "“Chỉ là một công cụ khác của Giáo hội và Nhà nước thôi,” Ghanima nói. “Đừng nói những lời ngu ngốc, Irulan.” Ghanima chạm vào con dao răng giun bên hông, nhìn lên Alia. “Ta đã đánh giá sai người dì thông thái của mình, Nhiếp chính của tất cả những gì Thần thánh trong Đế Quốc của Muad’Dib. Ta thực sự đã đánh giá sai cô. Hãy dụ Farad’n vào phòng khách của chúng ta nếu cô muốn.”"
+    },
+    {
+      "id": "c048_p0059",
+      "en": "“This is recklessness,” Irulan pleaded.",
+      "vi": "“Đây là sự liều lĩnh,” Irulan khẩn khoản."
+    },
+    {
+      "id": "c048_p0060",
+      "en": "“You agree to this betrothal, Ghanima?” Alia asked, ignoring Irulan.",
+      "vi": "“Cháu đồng ý với cuộc đính ước này chứ, Ghanima?” Alia hỏi, phớt lờ Irulan."
+    },
+    {
+      "id": "c048_p0061",
+      "en": "“On my terms,” Ghanima said, hand still on her crysknife.",
+      "vi": "“Theo điều kiện của ta,” Ghanima nói, tay vẫn đặt trên con dao răng giun."
+    },
+    {
+      "id": "c048_p0062",
+      "en": "“I wash my hands of this,” Irulan said, actually wringing her hands. “I was willing to argue for a true betrothal to heal—”",
+      "vi": "“Ta rửa tay khỏi chuyện này,” Irulan nói, thực sự đang vò đầu bứt tai. “Ta đã sẵn lòng tranh luận vì một cuộc đính ước thực sự để hàn gắn—”"
+    },
+    {
+      "id": "c048_p0063",
+      "en": "“We’ll give you a wound much more difficult to heal, Alia and I,” Ghanima said. “Bring him quickly, if he’ll come. And perhaps he will. Would he suspect a child of my tender years? Let us plan the formal ceremony of betrothal to require his presence. Let there be an opportunity for me to be alone with him . . . just a minute or two . . .”",
+      "vi": "“Chúng ta sẽ tặng cho ngài một vết thương khó chữa lành hơn nhiều, Alia và ta,” Ghanima nói. “Hãy đưa ngài ấy đến nhanh chóng, nếu ngài ấy chịu đến. Và có lẽ ngài ấy sẽ đến. Liệu ngài ấy có nghi ngờ một đứa trẻ ở độ tuổi non nớt của ta không? Hãy lên kế hoạch cho buổi lễ đính ước chính thức sao cho đòi hỏi sự hiện diện của ngài ấy. Hãy để ta có cơ hội được ở riêng với ngài ấy... chỉ một hoặc hai phút thôi...”"
+    },
+    {
+      "id": "c048_p0064",
+      "en": "Irulan shuddered at this evidence that Ghanima was, after all, Fremen entire, child no different from adult in this terrible bloodiness. After all, Fremen children were accustomed to slay the wounded on the battlefield, releasing women from this chore that they might collect the bodies and haul them away to the deathstills. And Ghanima, speaking with the voice of a Fremen child, piled horror upon horror by the studied maturity of her words, by the ancient sense of vendetta which hung like an aura around her.",
+      "vi": "Irulan rùng mình trước bằng chứng cho thấy Ghanima, xét cho cùng, hoàn toàn là người Fremen, một đứa trẻ không khác gì người lớn trong sự đẫm máu kinh hoàng này. Suy cho cùng, trẻ em Fremen đã quen với việc kết liễu những kẻ bị thương trên chiến trường, giải phóng phụ nữ khỏi công việc này để họ có thể thu gom thi thể và kéo chúng về các trạm chưng cất nước. Và Ghanima, khi nói bằng giọng của một đứa trẻ Fremen, đã chồng chất nỗi kinh hoàng lên nỗi kinh hoàng bằng sự trưởng thành có tính toán trong lời nói của mình, bằng ý thức cổ xưa về mối thù máu treo lơ lửng như một vầng hào quang quanh cô bé."
+    },
+    {
+      "id": "c048_p0065",
+      "en": "“Done,” Alia said, and she fought to keep voice and face from betraying her glee. “We’ll prepare the formal charter of betrothal. We’ll have the signatures witnessed by the proper assemblage from the Great Houses. Farad’n cannot possibly doubt—”",
+      "vi": "“Được,” Alia nói, và cô cố gắng giữ cho giọng nói và khuôn mặt không để lộ sự hả hê. “Chúng ta sẽ chuẩn bị văn bản đính ước chính thức. Chúng ta sẽ có các chữ ký được chứng kiến bởi những thành phần phù hợp từ các Đại Gia tộc. Farad’n không thể nào nghi ngờ—”"
+    },
+    {
+      "id": "c048_p0066",
+      "en": "“He’ll doubt, but he’ll come,” Ghanima said. “And he’ll have guards. But will they think to guard him from me?”",
+      "vi": "“Ngài ấy sẽ nghi ngờ, nhưng ngài ấy sẽ đến,” Ghanima nói. “Và ngài ấy sẽ có lính canh. Nhưng liệu họ có nghĩ đến việc bảo vệ ngài ấy khỏi ta không?”"
+    },
+    {
+      "id": "c048_p0067",
+      "en": "“For the love of all that Paul tried to do,” Irulan protested, “let us at least make Farad’n’s death appear an accident, or the result of malice by outside—”",
+      "vi": "“Vì tình yêu đối với tất cả những gì Paul đã cố gắng thực hiện,” Irulan phản đối, “ít nhất hãy để cái chết của Farad’n trông như một tai nạn, hoặc kết quả của sự ác ý từ bên ngoài—”"
+    },
+    {
+      "id": "c048_p0068",
+      "en": "“I’ll take joy in displaying my bloody knife to my brethren,” Ghanima said.",
+      "vi": "“Ta sẽ thấy vui khi khoe con dao đẫm máu của mình với các anh em,” Ghanima nói."
+    },
+    {
+      "id": "c048_p0069",
+      "en": "“Alia, I beg you,” Irulan said. “Abandon this rash insanity. Declare *kanly* against Farad’n, anything to—”",
+      "vi": "“Alia, ta cầu xin cô,” Irulan nói. “Hãy từ bỏ sự điên rồ liều lĩnh này. Hãy tuyên bố *kanly* chống lại Farad’n, bất cứ điều gì để—”"
+    },
+    {
+      "id": "c048_p0070",
+      "en": "“We don’t require formal declaration of vendetta against him,” Ghanima said. “The whole Empire knows how we must feel.” She pointed to the sleeve of her robe. “We wear the yellow of mourning. When I exchange it for the black of a Fremen betrothed, will that fool anyone?”",
+      "vi": "“Chúng ta không cần tuyên bố chính thức về mối thù máu chống lại ngài ấy,” Ghanima nói. “Cả Đế Quốc đều biết chúng ta phải cảm thấy thế nào.” Cô bé chỉ vào tay áo choàng của mình. “Chúng ta đang mặc màu vàng của tang tóc. Khi ta đổi nó lấy màu đen của một người đính hôn Fremen, liệu điều đó có đánh lừa được ai không?”"
+    },
+    {
+      "id": "c048_p0071",
+      "en": "“Pray that it fools Farad’n,” Alia said, “and the delegates of the Great Houses we invite to witness the—”",
+      "vi": "“Hãy cầu nguyện rằng nó đánh lừa được Farad’n,” Alia nói, “và các đại biểu của các Đại Gia tộc mà chúng ta mời đến để chứng kiến—”"
+    },
+    {
+      "id": "c048_p0072",
+      "en": "“Every one of those delegates will turn against you,” Irulan said. “You know that!”",
+      "vi": "“Mỗi một trong số những đại biểu đó sẽ quay lưng lại với cô,” Irulan nói. “Cô biết điều đó mà!”"
+    },
+    {
+      "id": "c048_p0073",
+      "en": "“Excellent point,” Ghanima said. “Choose those delegates with care, Alia. They must be ones we won’t mind eliminating later.”",
+      "vi": "“Một điểm tuyệt vời,” Ghanima nói. “Hãy chọn những đại biểu đó một cách cẩn thận, Alia. Họ phải là những người mà chúng ta không ngại loại bỏ sau này.”"
+    },
+    {
+      "id": "c048_p0074",
+      "en": "Irulan threw up her arms in despair, turned and fled.",
+      "vi": "Irulan giơ tay lên trong tuyệt vọng, quay người và bỏ chạy."
+    },
+    {
+      "id": "c048_p0075",
+      "en": "“Have her put under close surveillance lest she try to warn her nephew,” Ghanima said.",
+      "vi": "“Hãy cho người giám sát chặt chẽ bà ta kẻo bà ta cố gắng cảnh báo cháu trai mình,” Ghanima nói."
+    },
+    {
+      "id": "c048_p0076",
+      "en": "“Don’t try to teach me how to conduct a plot,” Alia said. She turned and followed Irulan, but at a slower pace. The guards outside and the waiting aides were sucked up in her wake like sand particles drawn into the vortex of a rising worm.",
+      "vi": "“Đừng cố dạy ta cách thực hiện một âm mưu,” Alia nói. Cô quay người và đi theo Irulan, nhưng với tốc độ chậm hơn. Những lính canh bên ngoài và các phụ tá đang chờ đợi bị cuốn theo sau cô như những hạt cát bị hút vào tâm xoáy của một con giun cát đang trồi lên."
+    },
+    {
+      "id": "c048_p0077",
+      "en": "Ghanima shook her head sadly from side to side as the door closed, thought: *It’s as poor Leto and I thought. Gods below! I wish it’d been me the tiger killed instead of him.*",
+      "vi": "Ghanima buồn bã lắc đầu khi cánh cửa đóng lại, nghĩ: *Đúng như Leto tội nghiệp và ta đã nghĩ. Lạy các vị thần! Ước gì kẻ bị con hổ giết là ta thay vì anh ấy.*"
+    }
+  ]
+}

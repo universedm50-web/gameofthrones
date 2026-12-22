@@ -10,7 +10,7 @@ __pycache__/
 *$py.class
 
 # Partial translation & TTS cache files
-data/bilingual/*.partial.json
+*.partial.json
 data/audio_cache/
 
 # OS / Editor files

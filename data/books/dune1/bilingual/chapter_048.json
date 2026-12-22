@@ -1,0 +1,709 @@
+{
+  "chapter_id": "chapter_048",
+  "source_file": "xhtml/chapter038.xhtml",
+  "title_en": "Chapter 38",
+  "title_vi": "Chương 38",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c048_p0001",
+      "en": "No woman, no man, no child ever was deeply intimate with my father. The closest anyone ever came to casual camaraderie with the Padishah Emperor was the relationship offered by Count Hasimir Fenring, a companion from childhood. The measure of Count Fenring’s friendship may be seen first in a positive thing: he allayed the Landsraad’s suspicions after the Arrakis Affair. It cost more than a billion solaris in spice bribes, so my mother said, and there were other gifts as well: slave women, royal honors, and tokens of rank. The second major evidence of the Count’s friendship was negative. He refused to kill a man even though it was within his capabilities and my father commanded it. I will relate this presently.",
+      "vi": "Không người phụ nữ, không người đàn ông, cũng chẳng có đứa trẻ nào từng thực sự gần gũi với cha ta. Người duy nhất có được mối quan hệ gần gũi như tình bằng hữu bình thường với Hoàng đế Padishah chính là Bá tước Hasimir Fenring, một người bạn từ thuở ấu thơ. Thước đo tình bạn của Bá tước Fenring có thể được nhìn thấy trước hết qua một khía cạnh tích cực: ông đã xoa dịu những nghi ngờ của Hội đồng Landsraad sau Vụ việc Arrakis. Mẹ ta nói rằng việc đó tiêu tốn hơn một tỷ solaris tiền hối lộ bằng hương liệu, chưa kể những món quà khác: nô lệ nữ, tước hiệu hoàng gia và những biểu tượng của địa vị. Bằng chứng lớn thứ hai về tình bạn của vị Bá tước lại mang tính tiêu cực. Ông đã từ chối giết một người dù ông hoàn toàn có khả năng và cha ta đã ra lệnh. Ta sẽ kể lại chuyện này ngay sau đây."
+    },
+    {
+      "id": "c048_p0002",
+      "en": "—FROM “COUNT FENRING: A PROFILE”\nBY THE PRINCESS IRULAN",
+      "vi": "—TRÍCH “BÁ TƯỚC FENRING: MỘT HỒ SƠ” CỦA CÔNG CHÚA IRULAN"
+    },
+    {
+      "id": "c048_p0003",
+      "en": "The Baron Vladimir Harkonnen raged down the corridor from his private apartments, flitting through patches of late afternoon sunlight that poured down from high windows. He bobbed and twisted in his suspensors with violent movements.",
+      "vi": "Nam tước Vladimir Harkonnen giận dữ lao dọc hành lang từ khu căn hộ riêng, lướt qua những vệt nắng chiều muộn đổ xuống từ những khung cửa sổ cao. Ông ta dập dềnh và xoay chuyển trên các thiết bị phản trọng lực với những cử động đầy bạo liệt."
+    },
+    {
+      "id": "c048_p0004",
+      "en": "Past the private kitchen he stormed—past the library, past the small reception room and into the servants’ antechamber where the evening relaxation already had set in.",
+      "vi": "Ông ta xông qua nhà bếp riêng—qua thư viện, qua phòng tiếp khách nhỏ và tiến vào tiền sảnh của đám người hầu, nơi không khí thư giãn buổi tối đã bắt đầu bao trùm."
+    },
+    {
+      "id": "c048_p0005",
+      "en": "The guard captain, Iakin Nefud, squatted on a divan across the chamber, the stupor of semuta dullness in his flat face, the eerie wailing of semuta music around him. His own court sat near to do his bidding.",
+      "vi": "Đội trưởng đội cận vệ, Iakin Nefud, đang ngồi xổm trên một chiếc ghế dài ở phía bên kia căn phòng, khuôn mặt phẳng lì đờ đẫn vì dư âm của thuốc semuta, xung quanh là tiếng nhạc semuta ai oán. Triều đình riêng của ông ta ngồi gần đó để chờ đợi lệnh truyền."
+    },
+    {
+      "id": "c048_p0006",
+      "en": "“Nefud!” the Baron roared.",
+      "vi": "“Nefud!” Nam tước gầm lên."
+    },
+    {
+      "id": "c048_p0007",
+      "en": "Men scrambled.",
+      "vi": "Đám người nháo nhào."
+    },
+    {
+      "id": "c048_p0008",
+      "en": "Nefud stood, his face composed by the narcotic but with an overlay of paleness that told of his fear. The semuta music had stopped.",
+      "vi": "Nefud đứng dậy, khuôn mặt cố giữ vẻ bình thản nhờ tác dụng của thuốc nhưng sắc diện tái nhợt đã tố cáo nỗi sợ hãi của hắn. Tiếng nhạc semuta đã tắt ngấm."
+    },
+    {
+      "id": "c048_p0009",
+      "en": "“My Lord Baron,” Nefud said. Only the drug kept the trembling out of his voice.",
+      "vi": "“Thưa Nam tước,” Nefud nói. Chỉ có thuốc phiện mới giúp giọng hắn không bị run rẩy."
+    },
+    {
+      "id": "c048_p0010",
+      "en": "The Baron scanned the faces around him, seeing the looks of frantic quiet in them. He returned his attention to Nefud, and spoke in a silken tone:",
+      "vi": "Nam tước quét mắt nhìn những gương mặt xung quanh, thấy vẻ im lặng hoảng loạn trên đó. Ông ta quay lại nhìn Nefud và cất giọng ngọt xớt:"
+    },
+    {
+      "id": "c048_p0011",
+      "en": "“How long have you been my guard captain, Nefud?”",
+      "vi": "“Ngươi đã làm đội trưởng cận vệ cho ta bao lâu rồi, Nefud?”"
+    },
+    {
+      "id": "c048_p0012",
+      "en": "Nefud swallowed. “Since Arrakis, my Lord. Almost two years.”",
+      "vi": "Nefud nuốt khan. “Từ hồi ở Arrakis, thưa ngài. Gần hai năm rồi ạ.”"
+    },
+    {
+      "id": "c048_p0013",
+      "en": "“And have you always anticipated dangers to my person?”",
+      "vi": "“Và ngươi luôn lường trước được những mối nguy hại đến tính mạng của ta chứ?”"
+    },
+    {
+      "id": "c048_p0014",
+      "en": "“Such has been my only desire, my Lord.”",
+      "vi": "“Đó luôn là mong muốn duy nhất của thần, thưa ngài.”"
+    },
+    {
+      "id": "c048_p0015",
+      "en": "“Then where is Feyd-Rautha?” the Baron roared.",
+      "vi": "“Vậy thì Feyd-Rautha đang ở đâu?” Nam tước gầm lên."
+    },
+    {
+      "id": "c048_p0016",
+      "en": "Nefud recoiled. “M’Lord?”",
+      "vi": "Nefud lùi lại. “Thưa ngài?”"
+    },
+    {
+      "id": "c048_p0017",
+      "en": "“You do not consider Feyd-Rautha a danger to my person?” Again, the voice was silken.",
+      "vi": "“Ngươi không coi Feyd-Rautha là một mối nguy hại đến tính mạng của ta sao?” Giọng ông ta lại trở nên ngọt xớt."
+    },
+    {
+      "id": "c048_p0018",
+      "en": "Nefud wet his lips with his tongue. Some of the semuta dullness left his eyes. “Feyd-Rautha’s in the slave quarters, my Lord.”",
+      "vi": "Nefud liếm môi. Sự đờ đẫn của thuốc semuta dần tan biến khỏi đôi mắt hắn. “Feyd-Rautha đang ở khu nô lệ, thưa ngài.”"
+    },
+    {
+      "id": "c048_p0019",
+      "en": "“With the women again, eh?” The Baron trembled with the effort of suppressing anger.",
+      "vi": "“Lại đang ở cùng đám đàn bà, phải không?” Nam tước run lên vì cố kìm nén cơn giận."
+    },
+    {
+      "id": "c048_p0020",
+      "en": "“Sire, it could be he’s—”",
+      "vi": "“Thưa ngài, có thể cậu ấy đang—”"
+    },
+    {
+      "id": "c048_p0021",
+      "en": "“Silence!”",
+      "vi": "“Im lặng!”"
+    },
+    {
+      "id": "c048_p0022",
+      "en": "The Baron advanced another step into the antechamber, noting how the men moved back, clearing a subtle space around Nefud, dissociating themselves from the object of wrath.",
+      "vi": "Nam tước bước thêm một bước vào tiền sảnh, quan sát cách những kẻ khác lùi lại, tạo ra một khoảng trống tinh tế xung quanh Nefud, tách biệt bản thân chúng khỏi đối tượng đang hứng chịu cơn thịnh nộ."
+    },
+    {
+      "id": "c048_p0023",
+      "en": "“Did I not command you to know precisely where the na-Baron was at all times?” the Baron asked. He moved a step closer. “Did I not say to you that you were to know *precisely* what the na-Baron was saying at all times—and to whom?” Another step. “Did I not say to you that you were to tell me whenever he went into the quarters of the slave women?”",
+      "vi": "“Ta đã không ra lệnh cho ngươi phải biết chính xác na-Baron đang ở đâu vào mọi thời điểm sao?” Nam tước hỏi. Ông bước tới gần hơn một bước. “Ta đã không nói với ngươi rằng ngươi phải biết *chính xác* na-Baron đang nói gì vào mọi thời điểm—và với ai sao?” Thêm một bước nữa. “Ta đã không bảo ngươi phải báo cáo cho ta bất cứ khi nào hắn bước vào khu của đám nô lệ nữ sao?”"
+    },
+    {
+      "id": "c048_p0024",
+      "en": "Nefud swallowed. Perspiration stood out on his forehead.",
+      "vi": "Nefud nuốt khan. Mồ hôi rịn ra trên trán hắn."
+    },
+    {
+      "id": "c048_p0025",
+      "en": "The Baron held his voice flat, almost devoid of emphasis: “Did I not say these things to you?”",
+      "vi": "Nam tước giữ giọng đều đều, gần như không nhấn nhá: “Ta đã không nói những điều này với ngươi sao?”"
+    },
+    {
+      "id": "c048_p0026",
+      "en": "Nefud nodded.",
+      "vi": "Nefud gật đầu."
+    },
+    {
+      "id": "c048_p0027",
+      "en": "“And did I not say that you were to check all slave boys sent to me and that you were to do this yourself…*personally*?”",
+      "vi": "“Và ta đã không bảo ngươi phải kiểm tra tất cả những nô lệ nam được gửi đến cho ta, và rằng ngươi phải tự mình làm việc đó… *trực tiếp* sao?”"
+    },
+    {
+      "id": "c048_p0028",
+      "en": "Again, Nefud nodded.",
+      "vi": "Một lần nữa, Nefud gật đầu."
+    },
+    {
+      "id": "c048_p0029",
+      "en": "“Did you, perchance, not see the blemish on the thigh of the one sent me this evening?” the Baron asked. “Is it possible you—”",
+      "vi": "“Có phải, tình cờ thay, ngươi đã không nhìn thấy vết sẹo trên đùi kẻ được gửi đến cho ta tối nay?” Nam tước hỏi. “Có khả năng nào ngươi—”"
+    },
+    {
+      "id": "c048_p0030",
+      "en": "“Uncle.”",
+      "vi": "“Thưa chú.”"
+    },
+    {
+      "id": "c048_p0031",
+      "en": "The Baron whirled, stared at Feyd-Rautha standing in the doorway. The presence of his nephew here, now—the look of hurry that the young man could not quite conceal—all revealed much. Feyd-Rautha had his own spy system focused on the Baron.",
+      "vi": "Nam tước quay phắt lại, nhìn chằm chằm vào Feyd-Rautha đang đứng ở ngưỡng cửa. Sự hiện diện của đứa cháu trai ở đây, ngay lúc này—vẻ vội vã mà gã thanh niên không thể che giấu hoàn toàn—tất cả đã tiết lộ rất nhiều điều. Feyd-Rautha có hệ thống gián điệp riêng nhắm vào Nam tước."
+    },
+    {
+      "id": "c048_p0032",
+      "en": "“There is a body in my chambers that I wish removed,” the Baron said, and he kept his hand at the projectile weapon beneath his robes, thankful that his shield was the best.",
+      "vi": "“Có một cái xác trong phòng ta mà ta muốn được dọn đi,” Nam tước nói, và ông giữ tay trên vũ khí phóng đạn giấu dưới lớp áo choàng, thầm cảm tạ vì khiên năng lượng của mình là loại tốt nhất."
+    },
+    {
+      "id": "c048_p0033",
+      "en": "Feyd-Rautha glanced at two guardsmen against the right wall, nodded. The two detached themselves, scurried out the door and down the hall toward the Baron’s apartments.",
+      "vi": "Feyd-Rautha liếc nhìn hai lính canh đang đứng dựa vào bức tường bên phải, gật đầu. Hai kẻ đó tách ra, vội vã chạy ra cửa và dọc theo hành lang hướng về phía căn hộ của Nam tước."
+    },
+    {
+      "id": "c048_p0034",
+      "en": "*Those two, eh?* the Baron thought. *Ah, this young monster has much to learn yet about conspiracy!*",
+      "vi": "*Hai kẻ đó, hử?* Nam tước nghĩ. *À, con quái vật trẻ tuổi này vẫn còn nhiều điều phải học về âm mưu!*"
+    },
+    {
+      "id": "c048_p0035",
+      "en": "“I presume you left matters peaceful in the slave quarters, Feyd,” the Baron said.",
+      "vi": "“Ta cho là cháu đã để mọi chuyện ở khu nô lệ được yên ổn, Feyd,” Nam tước nói."
+    },
+    {
+      "id": "c048_p0036",
+      "en": "“I’ve been playing cheops with the slavemaster,” Feyd-Rautha said, and he thought: *What has gone wrong? The boy we sent to my uncle has obviously been killed. But he was perfect for the job. Even Hawat couldn’t have made a better choice. The boy was perfect!*",
+      "vi": "“Cháu đã chơi cờ cheops với quản nô,” Feyd-Rautha nói, và gã nghĩ: *Chuyện gì đã sai sót? Đứa trẻ mà ta gửi đến cho chú ta rõ ràng đã bị giết. Nhưng nó là lựa chọn hoàn hảo cho công việc đó. Ngay cả Hawat cũng không thể chọn ai tốt hơn. Đứa trẻ đó là hoàn hảo!*"
+    },
+    {
+      "id": "c048_p0037",
+      "en": "“Playing pyramid chess,” the Baron said. “How nice. Did you win?”",
+      "vi": "“Chơi cờ kim tự tháp,” Nam tước nói. “Thật thú vị. Cháu thắng chứ?”"
+    },
+    {
+      "id": "c048_p0038",
+      "en": "“I…ah, yes, Uncle.” And Feyd-Rautha strove to contain his disquiet.",
+      "vi": "“Cháu… à, vâng, thưa chú.” Và Feyd-Rautha cố gắng kìm nén sự bồn chồn của mình."
+    },
+    {
+      "id": "c048_p0039",
+      "en": "The Baron snapped his fingers. “Nefud, you wish to be restored to my good graces?”",
+      "vi": "Nam tước búng tay. “Nefud, ngươi có muốn được ta tha thứ không?”"
+    },
+    {
+      "id": "c048_p0040",
+      "en": "“Sire, what have I done?” Nefud quavered.",
+      "vi": "“Thưa ngài, thần đã làm gì sai ạ?” Nefud run rẩy hỏi."
+    },
+    {
+      "id": "c048_p0041",
+      "en": "“That’s unimportant now,” the Baron said. “Feyd has beaten the slavemaster at cheops. Did you hear that?”",
+      "vi": "“Chuyện đó giờ không quan trọng nữa,” Nam tước nói. “Feyd đã đánh bại tên quản nô trong ván cờ cheops. Ngươi có nghe thấy không?”"
+    },
+    {
+      "id": "c048_p0042",
+      "en": "“Yes…Sire.”",
+      "vi": "“Thần… có ạ, thưa ngài.”"
+    },
+    {
+      "id": "c048_p0043",
+      "en": "“I wish you to take three men and go to the slavemaster,” the Baron said. “Garrote the slavemaster. Bring his body to me when you’ve finished that I may see it was done properly. We cannot have such inept chess players in our employ.”",
+      "vi": "“Ta muốn ngươi dẫn theo ba tên lính và đi tìm tên quản nô đó,” Nam tước ra lệnh. “Hãy siết cổ hắn. Mang xác hắn đến đây cho ta khi ngươi làm xong, để ta tận mắt kiểm chứng xem công việc đã được thực hiện chu đáo chưa. Chúng ta không thể dung túng cho những kẻ chơi cờ kém cỏi như vậy trong hàng ngũ của mình.”"
+    },
+    {
+      "id": "c048_p0044",
+      "en": "Feyd-Rautha went pale, took a step forward. “But, Uncle, I—”",
+      "vi": "Feyd-Rautha tái mặt, bước lên một bước. “Nhưng, thưa chú, con—”"
+    },
+    {
+      "id": "c048_p0045",
+      "en": "“Later, Feyd,” the Baron said, and waved a hand. “Later.”",
+      "vi": "“Để sau đi, Feyd,” Nam tước nói và phẩy tay. “Để sau đi.”"
+    },
+    {
+      "id": "c048_p0046",
+      "en": "The two guards who had gone to the Baron’s quarters for the slave boy’s body staggered past the antechamber door with their load sagging between them, arms trailing. The Baron watched until they were out of sight.",
+      "vi": "Hai tên lính vừa vào phòng Nam tước để lấy xác cậu nô lệ lảo đảo đi ngang qua cửa phòng chờ, cái xác trĩu nặng trên tay chúng, đôi tay buông thõng. Nam tước dõi theo cho đến khi chúng khuất tầm mắt."
+    },
+    {
+      "id": "c048_p0047",
+      "en": "Nefud stepped up beside the Baron. “You wish me to kill the slavemaster, now, my Lord?”",
+      "vi": "Nefud bước đến bên cạnh Nam tước. “Thưa ngài, ngài muốn thần đi giết tên quản nô ngay bây giờ sao ạ?”"
+    },
+    {
+      "id": "c048_p0048",
+      "en": "“Now,” the Baron said. “And when you’ve finished, add those two who just passed to your list. I don’t like the way they carried that body. One should do such things neatly. I’ll wish to see their carcasses, too.”",
+      "vi": "“Ngay bây giờ,” Nam tước nói. “Và khi xong việc, hãy thêm hai tên vừa đi ngang qua kia vào danh sách của ngươi. Ta không thích cách chúng khiêng cái xác đó. Người ta phải làm những việc như vậy một cách gọn gàng. Ta cũng muốn xem xác của chúng nữa.”"
+    },
+    {
+      "id": "c048_p0049",
+      "en": "Nefud said, “My Lord, is it anything that I’ve—”",
+      "vi": "Nefud nói, “Thưa ngài, có phải thần đã làm gì—”"
+    },
+    {
+      "id": "c048_p0050",
+      "en": "“Do as your master has ordered,” Feyd-Rautha said. And he thought: *All I can hope for now is to save my own skin.*",
+      "vi": "“Hãy làm theo lệnh chủ nhân của ngươi đi,” Feyd-Rautha nói. Và hắn nghĩ: *Giờ mình chỉ có thể hy vọng giữ được cái mạng này thôi.*"
+    },
+    {
+      "id": "c048_p0051",
+      "en": "*Good!* the Baron thought. *He yet knows how to cut his losses.* And the Baron smiled inwardly at himself, thinking: *The lad knows, too, what will please me and be most apt to stay my wrath from falling on him. He knows I must preserve him. Who else do I have who could take the reins I must leave someday? I have no other as capable. But he must learn! And I must preserve myself while he’s learning.*",
+      "vi": "*Tốt!* Nam tước nghĩ. *Nó vẫn biết cách giảm thiểu tổn thất.* Và Nam tước thầm mỉm cười với chính mình, nghĩ rằng: *Thằng bé cũng biết điều gì sẽ làm ta hài lòng và tránh cho nó khỏi cơn thịnh nộ của ta. Nó biết ta buộc phải bảo vệ nó. Ta còn ai khác có thể trao lại quyền lực mà ta phải từ bỏ vào một ngày nào đó? Ta chẳng còn ai khác đủ khả năng cả. Nhưng nó cần phải học! Và ta phải bảo toàn chính mình trong khi nó đang học.*"
+    },
+    {
+      "id": "c048_p0052",
+      "en": "Nefud signaled men to assist him, led them out the door.",
+      "vi": "Nefud ra hiệu cho thuộc hạ hỗ trợ mình, rồi dẫn họ đi ra ngoài."
+    },
+    {
+      "id": "c048_p0053",
+      "en": "“Would you accompany me to my chambers, Feyd?” the Baron asked.",
+      "vi": "“Cháu có muốn đi cùng ta về phòng không, Feyd?” Nam tước hỏi."
+    },
+    {
+      "id": "c048_p0054",
+      "en": "“I am yours to command,” Feyd-Rautha said. He bowed, thinking: *I’m caught.*",
+      "vi": "“Con xin tuân lệnh,” Feyd-Rautha nói. Hắn cúi đầu, thầm nghĩ: *Mình đã mắc bẫy rồi.*"
+    },
+    {
+      "id": "c048_p0055",
+      "en": "“After you,” the Baron said, and he gestured to the door.",
+      "vi": "“Mời cháu đi trước,” Nam tước nói và ra hiệu về phía cánh cửa."
+    },
+    {
+      "id": "c048_p0056",
+      "en": "Feyd-Rautha indicated his fear by only the barest hesitation. *Have I failed utterly?* he asked himself. *Will he slip a poisoned blade into my back…slowly, through the shield? Does he have an alternative successor?*",
+      "vi": "Feyd-Rautha chỉ để lộ nỗi sợ qua một thoáng do dự ngắn ngủi. *Mình đã hoàn toàn thất bại sao?* hắn tự hỏi. *Liệu ông ta có đâm một nhát dao tẩm độc vào lưng mình… một cách chậm rãi, xuyên qua khiên năng lượng? Ông ta có người kế vị dự phòng nào khác không?*"
+    },
+    {
+      "id": "c048_p0057",
+      "en": "*Let him experience this moment of terror,* the Baron thought as he walked along behind his nephew. *He will succeed me, but at a time of my choosing. I’ll not have him throwing away what I’ve built!*",
+      "vi": "*Hãy để nó nếm trải khoảnh khắc kinh hoàng này,* Nam tước nghĩ khi đi theo sau cháu trai mình. *Nó sẽ kế vị ta, nhưng vào thời điểm ta chọn. Ta sẽ không để nó phá hỏng những gì ta đã dày công xây dựng!*"
+    },
+    {
+      "id": "c048_p0058",
+      "en": "Feyd-Rautha tried not to walk too swiftly. He felt the skin crawling on his back as though his body itself wondered when the blow could come. His muscles alternately tensed and relaxed.",
+      "vi": "Feyd-Rautha cố gắng không bước đi quá nhanh. Hắn cảm thấy da thịt sau lưng mình nổi gai ốc như thể chính cơ thể hắn đang tự hỏi khi nào thì nhát đâm sẽ tới. Các cơ bắp của hắn cứ căng lên rồi lại thả lỏng."
+    },
+    {
+      "id": "c048_p0059",
+      "en": "“Have you heard the latest word from Arrakis?” the Baron asked.",
+      "vi": "“Cháu đã nghe tin tức mới nhất từ Arrakis chưa?” Nam tước hỏi."
+    },
+    {
+      "id": "c048_p0060",
+      "en": "“No, Uncle.”",
+      "vi": "“Chưa ạ, thưa chú.”"
+    },
+    {
+      "id": "c048_p0061",
+      "en": "Feyd-Rautha forced himself not to look back. He turned down the hall out of the servants’ wing.",
+      "vi": "Feyd-Rautha ép mình không được ngoái đầu nhìn lại. Hắn rẽ vào hành lang, rời khỏi khu vực dành cho gia nhân."
+    },
+    {
+      "id": "c048_p0062",
+      "en": "“They’ve a new prophet or religious leader of some kind among the Fremen,” the Baron said. “They call him Muad’Dib. Very funny, really. It means ‘the Mouse.’ I’ve told Rabban to let them have their religion. It’ll keep them occupied.”",
+      "vi": "“Chúng có một vị tiên tri mới hay một dạng lãnh đạo tôn giáo nào đó trong hàng ngũ người Fremen,” Nam tước nói. “Chúng gọi hắn là Muad’Dib. Thật nực cười. Nó có nghĩa là ‘Chuột nhắt’. Ta đã bảo Rabban cứ để mặc chúng với tôn giáo của chúng. Như vậy sẽ khiến chúng bận rộn.”"
+    },
+    {
+      "id": "c048_p0063",
+      "en": "“That’s very interesting, Uncle,” Feyd-Rautha said. He turned into the private corridor to his uncle’s quarters, wondering: *Why does he talk about religion? Is it some subtle hint to me?*",
+      "vi": "“Thật thú vị, thưa chú,” Feyd-Rautha nói. Hắn rẽ vào hành lang riêng dẫn đến tư dinh của chú mình, tự hỏi: *Tại sao ông ta lại nói về tôn giáo? Liệu đó có phải là một ẩn ý tinh vi dành cho mình?*"
+    },
+    {
+      "id": "c048_p0064",
+      "en": "“Yes, isn’t it?” the Baron said.",
+      "vi": "“Phải, chẳng phải sao?” Nam tước nói."
+    },
+    {
+      "id": "c048_p0065",
+      "en": "They came into the Baron’s apartments through the reception salon to the bedchamber. Subtle signs of a struggle greeted them here—a suspensor lamp displaced, a bedcushion on the floor, a soother-reel spilled open across a bedstand.",
+      "vi": "Họ bước vào căn hộ của Nam tước, đi qua phòng tiếp khách để vào phòng ngủ. Những dấu vết tinh vi của một cuộc ẩu đả chào đón họ ở đây—một chiếc đèn phản trọng lực bị xê dịch, một chiếc đệm nằm trên sàn, một cuộn băng an thần bị đổ tràn trên bàn cạnh giường."
+    },
+    {
+      "id": "c048_p0066",
+      "en": "“It was a clever plan,” the Baron said. He kept his body shield tuned to maximum, stopped, facing his nephew. “But not clever enough. Tell me, Feyd, why didn’t you strike me down yourself? You’ve had opportunity enough.”",
+      "vi": "“Đó là một kế hoạch khôn ngoan,” Nam tước nói. Ông giữ cho khiên năng lượng của mình ở mức tối đa, dừng lại và đối mặt với cháu trai. “Nhưng chưa đủ khôn ngoan. Nói ta nghe, Feyd, tại sao cháu không tự tay kết liễu ta? Cháu đã có đủ cơ hội rồi mà.”"
+    },
+    {
+      "id": "c048_p0067",
+      "en": "Feyd-Rautha found a suspensor chair, accomplished a mental shrug as he sat down in it without being asked.",
+      "vi": "Feyd-Rautha tìm thấy một chiếc ghế phản trọng lực, thực hiện một cái nhún vai trong tâm tưởng khi hắn ngồi xuống đó mà không cần được mời."
+    },
+    {
+      "id": "c048_p0068",
+      "en": "*I must be bold now,* he thought.",
+      "vi": "*Giờ mình phải thật táo bạo,* hắn nghĩ."
+    },
+    {
+      "id": "c048_p0069",
+      "en": "“You taught me that my own hands must remain clean,” he said.",
+      "vi": "“Chú đã dạy cháu rằng đôi tay của chính mình phải giữ cho sạch sẽ,” hắn nói."
+    },
+    {
+      "id": "c048_p0070",
+      "en": "“Ah, yes,” the Baron said. “When you face the Emperor, you must be able to say truthfully that you did not do the deed. The witch at the Emperor’s elbow will hear your words and know their truth or falsehood. Yes. I warned you about that.”",
+      "vi": "“À, phải,” Nam tước nói. “Khi cháu đối mặt với Hoàng đế, cháu phải có khả năng nói một cách chân thực rằng cháu không thực hiện hành vi đó. Mụ phù thủy bên cạnh Hoàng đế sẽ nghe lời cháu và biết đâu là thật, đâu là giả. Phải. Ta đã cảnh báo cháu về điều đó rồi.”"
+    },
+    {
+      "id": "c048_p0071",
+      "en": "“Why haven’t you ever bought a Bene Gesserit, Uncle?” Feyd-Rautha asked. “With a Truthsayer at your side—”",
+      "vi": "“Tại sao chú chưa bao giờ mua một nữ Bene Gesserit, thưa chú?” Feyd-Rautha hỏi. “Với một Người Phân Định Sự Thật bên cạnh—”"
+    },
+    {
+      "id": "c048_p0072",
+      "en": "“You know my tastes!” the Baron snapped.",
+      "vi": "“Cháu biết sở thích của ta mà!” Nam tước gắt lên."
+    },
+    {
+      "id": "c048_p0073",
+      "en": "Feyd-Rautha studied his uncle, said: “Still, one would be valuable for—”",
+      "vi": "Feyd-Rautha quan sát chú mình, nói: “Dẫu vậy, một người như thế sẽ rất giá trị cho—”"
+    },
+    {
+      "id": "c048_p0074",
+      "en": "“I trust them not!” the Baron snarled. “And stop trying to change the subject!”",
+      "vi": "“Ta không tin tưởng bọn chúng!” Nam tước gầm gừ. “Và thôi ngay việc cố gắng đổi chủ đề đi!”"
+    },
+    {
+      "id": "c048_p0075",
+      "en": "Feyd-Rautha spoke mildly: “As you wish, Uncle.”",
+      "vi": "Feyd-Rautha nói một cách nhẹ nhàng: “Tùy ý chú.”"
+    },
+    {
+      "id": "c048_p0076",
+      "en": "“I remember a time in the arena several years ago,” the Baron said. “It seemed there that day a slave had been set to kill you. Is that truly how it was?”",
+      "vi": "“Ta nhớ một lần ở đấu trường vài năm trước,” Nam tước nói. “Hôm đó dường như có một nô lệ được sắp đặt để giết cháu. Có thực sự là như vậy không?”"
+    },
+    {
+      "id": "c048_p0077",
+      "en": "“It’s been so long ago, Uncle. After all, I—”",
+      "vi": "“Chuyện đã lâu quá rồi, thưa chú. Suy cho cùng, cháu—”"
+    },
+    {
+      "id": "c048_p0078",
+      "en": "“No evasions, please,” the Baron said, and the tightness of his voice exposed the rein on his anger.",
+      "vi": "“Đừng né tránh, làm ơn,” Nam tước nói, và sự căng thẳng trong giọng nói của ông đã bộc lộ sự kìm nén cơn giận."
+    },
+    {
+      "id": "c048_p0079",
+      "en": "Feyd-Rautha looked at his uncle, thinking: *He knows, else he wouldn’t ask.*",
+      "vi": "Feyd-Rautha nhìn chú mình, nghĩ: *Ông ta biết rồi, nếu không thì ông ta đã chẳng hỏi.*"
+    },
+    {
+      "id": "c048_p0080",
+      "en": "“It was a sham, Uncle. I arranged it to discredit your slavemaster.”",
+      "vi": "“Đó là một màn kịch, thưa chú. Cháu đã dàn dựng nó để làm mất uy tín của tên quản nô của chú.”"
+    },
+    {
+      "id": "c048_p0081",
+      "en": "“Very clever,” the Baron said. “Brave, too. That slave-gladiator almost took you, didn’t he?”",
+      "vi": "“Thật khôn ngoan,” Nam tước nói. “Cũng rất dũng cảm nữa. Tên nô lệ đấu sĩ đó suýt nữa đã hạ được ngươi, phải không?”"
+    },
+    {
+      "id": "c048_p0082",
+      "en": "“Yes.”",
+      "vi": "“Vâng.”"
+    },
+    {
+      "id": "c048_p0083",
+      "en": "“If you had finesse and subtlety to match such courage, you’d be truly formidable.” The Baron shook his head from side to side. And as he had done many times since that terrible day on Arrakis, he found himself regretting the loss of Piter, the Mentat. There’d been a man of delicate, devilish subtlety. It hadn’t saved him, though. Again, the Baron shook his head. Fate was sometimes inscrutable.",
+      "vi": "“Nếu ngươi có sự tinh tế và khéo léo tương xứng với lòng dũng cảm đó, ngươi sẽ thực sự đáng gờm.” Nam tước lắc đầu. Và như ông đã làm nhiều lần kể từ cái ngày kinh hoàng trên Arrakis đó, ông thấy mình tiếc nuối sự ra đi của Piter, gã Mentat. Đó từng là một kẻ có sự tinh tế quỷ quyệt và nhạy bén. Tuy nhiên, điều đó cũng chẳng cứu được hắn. Một lần nữa, Nam tước lắc đầu. Định mệnh đôi khi thật khó lường."
+    },
+    {
+      "id": "c048_p0084",
+      "en": "Feyd-Rautha glanced around the bedchamber, studying the signs of the struggle, wondering how his uncle had overcome the slave they’d prepared so carefully.",
+      "vi": "Feyd-Rautha liếc nhìn quanh phòng ngủ, quan sát những dấu vết của cuộc vật lộn, tự hỏi làm thế nào mà chú mình lại có thể đánh bại tên nô lệ mà họ đã chuẩn bị kỹ lưỡng đến vậy."
+    },
+    {
+      "id": "c048_p0085",
+      "en": "“How did I best him?” the Baron asked, “Ah-h-h, now, Feyd—let me keep some weapons to preserve me in my old age. It’s better we use this time to strike a bargain.”",
+      "vi": "“Làm sao ta hạ được hắn ư?” Nam tước hỏi, “À này, Feyd—để ta giữ lại vài vũ khí phòng thân cho tuổi già của mình chứ. Tốt hơn là chúng ta nên dùng thời gian này để thỏa thuận một điều gì đó.”"
+    },
+    {
+      "id": "c048_p0086",
+      "en": "Feyd-Rautha stared at him. *A bargain! He means to keep me as his heir for certain, then. Else why bargain? One bargains with equals or near equals!*",
+      "vi": "Feyd-Rautha nhìn chằm chằm vào ông. *Một thỏa thuận! Vậy là chắc chắn ông ta định giữ mình làm người thừa kế rồi. Nếu không thì tại sao phải thỏa thuận? Người ta chỉ thỏa thuận với những kẻ ngang hàng hoặc gần như ngang hàng!*"
+    },
+    {
+      "id": "c048_p0087",
+      "en": "“What bargain, Uncle?” And Feyd-Rautha felt proud that his voice remained calm and reasonable, betraying none of the elation that filled him.",
+      "vi": "“Thỏa thuận gì, thưa chú?” Và Feyd-Rautha cảm thấy tự hào vì giọng mình vẫn giữ được vẻ bình thản và hợp lý, không để lộ chút hân hoan nào đang dâng trào trong lòng."
+    },
+    {
+      "id": "c048_p0088",
+      "en": "The Baron, too, noted the control. He nodded. “You’re good material, Feyd. I don’t waste good material. You persist, however, in refusing to learn my true value to you. You are obstinate. You do not see why I should be preserved as someone of the utmost value to you. This….” He gestured at the evidence of the struggle in the bedchamber. “This was foolishness. I do not reward foolishness.”",
+      "vi": "Nam tước cũng nhận ra sự kiềm chế đó. Ông gật đầu. “Ngươi là chất liệu tốt, Feyd. Ta không lãng phí chất liệu tốt. Tuy nhiên, ngươi cứ khăng khăng từ chối việc tìm hiểu giá trị thực sự của ta đối với ngươi. Ngươi thật bướng bỉnh. Ngươi không thấy tại sao ta nên được giữ lại như một người có giá trị tối thượng đối với ngươi sao. Điều này…” Ông chỉ vào những bằng chứng của cuộc vật lộn trong phòng ngủ. “Điều này thật ngu xuẩn. Ta không bao giờ ban thưởng cho sự ngu xuẩn.”"
+    },
+    {
+      "id": "c048_p0089",
+      "en": "*Get to the point, you old fool!* Feyd-Rautha thought.",
+      "vi": "*Nói thẳng vào vấn đề đi, lão già ngu ngốc!* Feyd-Rautha nghĩ."
+    },
+    {
+      "id": "c048_p0090",
+      "en": "“You think of me as an old fool,” the Baron said. “I must dissuade you of that.”",
+      "vi": "“Ngươi đang nghĩ ta là một lão già ngu ngốc,” Nam tước nói. “Ta phải xóa bỏ ý nghĩ đó trong đầu ngươi mới được.”"
+    },
+    {
+      "id": "c048_p0091",
+      "en": "“You speak of a bargain.”",
+      "vi": "“Chú đang nói về một thỏa thuận.”"
+    },
+    {
+      "id": "c048_p0092",
+      "en": "“Ah, the impatience of youth,” the Baron said. “Well, this is the substance of it, then: You will cease these foolish attempts on my life. And I, when you are ready for it, will step aside in your favor. I will retire to an advisory position, leaving you in the seat of power.”",
+      "vi": "“À, sự thiếu kiên nhẫn của tuổi trẻ,” Nam tước nói. “Được rồi, đây là nội dung của nó: Ngươi sẽ chấm dứt những âm mưu ngu xuẩn nhằm vào mạng sống của ta. Và ta, khi ngươi đã sẵn sàng, sẽ lùi lại để nhường ngôi cho ngươi. Ta sẽ lui về vị trí cố vấn, để lại cho ngươi chiếc ghế quyền lực.”"
+    },
+    {
+      "id": "c048_p0093",
+      "en": "“Retire, Uncle?”",
+      "vi": "“Lui về, thưa chú?”"
+    },
+    {
+      "id": "c048_p0094",
+      "en": "“You still think me the fool,” the Baron said, “and this but confirms it, eh? You think I’m begging you! Step cautiously, Feyd. This old fool saw through the shielded needle you’d planted in that slave boy’s thigh. Right where I’d put my hand on it, eh? The smallest pressure and—snick! A poison needle in the old fool’s palm! Ah-h-h, Feyd….”",
+      "vi": "“Ngươi vẫn coi ta là kẻ ngu ngốc,” Nam tước nói, “và điều này chỉ xác nhận điều đó, phải không? Ngươi nghĩ ta đang cầu xin ngươi! Hãy bước đi thận trọng, Feyd. Lão già ngu ngốc này đã nhìn thấu chiếc kim tẩm độc được giấu trong đùi tên nô lệ đó. Ngay chỗ ta sẽ đặt tay lên, phải không? Chỉ cần một áp lực nhỏ nhất và—xoẹt! Một chiếc kim độc cắm vào lòng bàn tay lão già! À này, Feyd…”"
+    },
+    {
+      "id": "c048_p0095",
+      "en": "The Baron shook his head, thinking: *It would’ve worked, too, if Hawat hadn’t warned me. Well, let the lad believe I saw the plot on my own. In a way, I did. I was the one who saved Hawat from the wreckage of Arrakis. And this lad needs greater respect for my prowess.*",
+      "vi": "Nam tước lắc đầu, nghĩ: *Nó đã có thể thành công nếu Hawat không cảnh báo ta. Chà, cứ để thằng bé tin rằng ta tự mình nhìn ra âm mưu đó. Theo một cách nào đó, ta đã làm vậy. Ta chính là người đã cứu Hawat khỏi đống đổ nát trên Arrakis. Và thằng bé này cần phải tôn trọng năng lực của ta hơn.*"
+    },
+    {
+      "id": "c048_p0096",
+      "en": "Feyd-Rautha remained silent, struggling with himself. *Is he being truthful? Does he really mean to retire? Why not? I’m sure to succeed him one day if I move carefully. He can’t live forever. Perhaps it was foolish to try hurrying the process.*",
+      "vi": "Feyd-Rautha im lặng, đấu tranh với chính mình. *Ông ta có đang nói thật không? Ông ta thực sự định lui về sao? Tại sao không chứ? Mình chắc chắn sẽ kế vị ông ta một ngày nào đó nếu mình hành động cẩn thận. Ông ta không thể sống mãi được. Có lẽ thật ngu xuẩn khi cố gắng thúc đẩy quá trình này.*"
+    },
+    {
+      "id": "c048_p0097",
+      "en": "“You speak of a bargain,” Feyd-Rautha said. “What pledge do we give to bind it?”",
+      "vi": "“Chú nói về một thỏa thuận,” Feyd-Rautha nói. “Chúng ta sẽ đưa ra lời cam kết gì để ràng buộc nó?”"
+    },
+    {
+      "id": "c048_p0098",
+      "en": "“How can we trust each other, eh?” the Baron asked. “Well, Feyd, as for you: I’m setting Thufir Hawat to watch over you. I trust Hawat’s Mentat capabilities in this. Do you understand me? And as for me, you’ll have to take me on faith. But I can’t live forever, can I, Feyd? And perhaps you should begin to suspect now that there’re things I know which you *should* know.”",
+      "vi": "“Làm sao chúng ta có thể tin tưởng lẫn nhau đây, hả?” Nam tước hỏi. “Được rồi, Feyd, về phần ngươi: Ta sẽ để Thufir Hawat giám sát ngươi. Ta tin tưởng vào năng lực Mentat của Hawat trong việc này. Ngươi hiểu ý ta chứ? Còn về phần ta, ngươi sẽ phải đặt niềm tin vào ta. Nhưng ta không thể sống mãi, phải không, Feyd? Và có lẽ bây giờ ngươi nên bắt đầu nghi ngờ rằng có những điều ta biết mà ngươi *cần phải* biết.”"
+    },
+    {
+      "id": "c048_p0099",
+      "en": "“I give you my pledge and what do you give me?” Feyd-Rautha asked.",
+      "vi": "“Con đưa cho chú lời cam kết của con, còn chú đưa cho con cái gì?” Feyd-Rautha hỏi."
+    },
+    {
+      "id": "c048_p0100",
+      "en": "“I let you go on living,” the Baron said.",
+      "vi": "“Ta để ngươi tiếp tục sống,” Nam tước nói."
+    },
+    {
+      "id": "c048_p0101",
+      "en": "Again, Feyd-Rautha studied his uncle. *He sets Hawat over me! What would he say if I told him Hawat planned the trick with the gladiator that cost him his slavemaster? He’d likely say I was lying in the attempt to discredit Hawat. No, the good Thufir is a Mentat and has anticipated this moment.*",
+      "vi": "Một lần nữa, Feyd-Rautha quan sát chú mình. *Lão đặt Hawat giám sát ta! Lão sẽ nói gì nếu ta kể cho lão nghe rằng chính Hawat đã dàn dựng mưu kế với đấu sĩ khiến lão mất đi tên quản nô? Chắc lão sẽ bảo ta đang nói dối để bôi nhọ Hawat. Không, Thufir khôn ngoan là một Mentat và đã lường trước khoảnh khắc này.*"
+    },
+    {
+      "id": "c048_p0102",
+      "en": "“Well, what do you say?” the Baron asked.",
+      "vi": "“Sao nào, ngươi nói gì đi chứ?” Nam tước hỏi."
+    },
+    {
+      "id": "c048_p0103",
+      "en": "“What can I say? I accept, of course.”",
+      "vi": "“Con có thể nói gì đây? Tất nhiên là con chấp nhận.”"
+    },
+    {
+      "id": "c048_p0104",
+      "en": "And Feyd-Rautha thought: *Hawat! He plays both ends against the middle…is that it? Has he moved to my uncle’s camp because I didn’t counsel with him over the slave boy attempt?*",
+      "vi": "Và Feyd-Rautha nghĩ: *Hawat! Lão ta đang chơi trò nước đôi… có phải vậy không? Lão đã chuyển sang phe của chú ta vì ta không bàn bạc với lão về vụ tên nô lệ trẻ đó sao?*"
+    },
+    {
+      "id": "c048_p0105",
+      "en": "“You haven’t said anything about my setting Hawat to watch you,” the Baron said.",
+      "vi": "“Ngươi chưa nói gì về việc ta để Hawat giám sát ngươi cả,” Nam tước nói."
+    },
+    {
+      "id": "c048_p0106",
+      "en": "Feyd-Rautha betrayed anger by a flaring of nostrils. The name of Hawat had been a danger signal in the Harkonnen family for so many years…and now it had a new meaning: still dangerous.",
+      "vi": "Feyd-Rautha để lộ sự giận dữ qua cái phập phồng của cánh mũi. Cái tên Hawat đã là một tín hiệu nguy hiểm trong gia tộc Harkonnen suốt bao nhiêu năm… và giờ đây nó mang một ý nghĩa mới: vẫn đầy nguy hiểm."
+    },
+    {
+      "id": "c048_p0107",
+      "en": "“Hawat’s a dangerous toy,” Feyd-Rautha said.",
+      "vi": "“Hawat là một món đồ chơi nguy hiểm,” Feyd-Rautha nói."
+    },
+    {
+      "id": "c048_p0108",
+      "en": "“Toy! Don’t be stupid. I know what I have in Hawat and how to control it. Hawat has deep emotions, Feyd. The man without emotions is the one to fear. But deep emotions…ah, now, those can be bent to your needs.”",
+      "vi": "“Đồ chơi! Đừng có ngu ngốc. Ta biết ta đang có gì trong tay với Hawat và cách kiểm soát nó. Hawat có những cảm xúc sâu sắc, Feyd. Kẻ không có cảm xúc mới là kẻ đáng sợ. Nhưng những cảm xúc sâu sắc… à, chúng có thể được uốn nắn theo nhu cầu của ngươi.”"
+    },
+    {
+      "id": "c048_p0109",
+      "en": "“Uncle, I don’t understand you.”",
+      "vi": "“Thưa chú, con không hiểu ý chú.”"
+    },
+    {
+      "id": "c048_p0110",
+      "en": "“Yes, that’s plain enough.”",
+      "vi": "“Ừ, điều đó thì rõ ràng rồi.”"
+    },
+    {
+      "id": "c048_p0111",
+      "en": "Only a flicker of eyelids betrayed the passage of resentment through Feyd-Rautha.",
+      "vi": "Chỉ một cái chớp mắt thoáng qua đã tố cáo sự oán giận đang trào dâng trong lòng Feyd-Rautha."
+    },
+    {
+      "id": "c048_p0112",
+      "en": "“And you do not understand Hawat,” the Baron said.",
+      "vi": "“Và ngươi cũng không hiểu Hawat,” Nam tước nói."
+    },
+    {
+      "id": "c048_p0113",
+      "en": "*Nor do you!* Feyd-Rautha thought.",
+      "vi": "*Chính chú cũng đâu có hiểu!* Feyd-Rautha nghĩ."
+    },
+    {
+      "id": "c048_p0114",
+      "en": "“Who does Hawat blame for his present circumstances?” the Baron asked. “Me? Certainly. But he was an Atreides tool and bested me for years until the Imperium took a hand. That’s how he sees it. His hate for me is a casual thing now. He believes he can best me anytime. Believing this, he is bested. For I direct his attention where I want it—against the Imperium.”",
+      "vi": "“Hawat đổ lỗi cho ai về hoàn cảnh hiện tại của lão?” Nam tước hỏi. “Ta ư? Chắc chắn rồi. Nhưng lão từng là công cụ của nhà Atreides và đã đánh bại ta suốt nhiều năm cho đến khi Đế Quốc can thiệp. Đó là cách lão nhìn nhận vấn đề. Sự căm thù của lão dành cho ta giờ chỉ là chuyện vặt vãnh. Lão tin rằng mình có thể đánh bại ta bất cứ lúc nào. Chính vì tin vào điều đó, lão đã bị đánh bại. Vì ta điều hướng sự chú ý của lão đến nơi ta muốn—chống lại Đế Quốc.”"
+    },
+    {
+      "id": "c048_p0115",
+      "en": "Tensions of a new understanding drew tight lines across Feyd-Rautha’s forehead, thinned his mouth. “Against the Emperor?”",
+      "vi": "Sự căng thẳng của một nhận thức mới tạo nên những đường nét cứng nhắc trên trán Feyd-Rautha, làm đôi môi hắn mỏng lại. “Chống lại Hoàng đế ư?”"
+    },
+    {
+      "id": "c048_p0116",
+      "en": "*Let my dear nephew try the taste of that,* the Baron thought. *Let him say to himself: “The Emperor Feyd-Rautha Harkonnen!” Let him ask himself how much that’s worth. Surely it must be worth the life of one old uncle who could make that dream come to pass!*",
+      "vi": "*Hãy để đứa cháu yêu quý của ta nếm thử hương vị đó,* Nam tước nghĩ. *Hãy để nó tự nhủ: “Hoàng đế Feyd-Rautha Harkonnen!” Hãy để nó tự hỏi điều đó đáng giá bao nhiêu. Chắc chắn nó phải đáng giá bằng mạng sống của một ông chú già, người có thể biến giấc mơ đó thành hiện thực!*"
+    },
+    {
+      "id": "c048_p0117",
+      "en": "Slowly, Feyd-Rautha wet his lips with his tongue. Could it be true what the old fool was saying? There was more here than there seemed to be.",
+      "vi": "Chậm rãi, Feyd-Rautha liếm đôi môi khô. Liệu những gì lão già khốn kiếp này nói có phải là sự thật? Mọi chuyện ở đây còn nhiều ẩn ý hơn vẻ bề ngoài."
+    },
+    {
+      "id": "c048_p0118",
+      "en": "“And what has Hawat to do with this?” Feyd-Rautha asked.",
+      "vi": "“Và Hawat có liên quan gì đến chuyện này?” Feyd-Rautha hỏi."
+    },
+    {
+      "id": "c048_p0119",
+      "en": "“He thinks he uses us to wreak his revenge upon the Emperor.”",
+      "vi": "“Lão nghĩ lão đang lợi dụng chúng ta để trả thù Hoàng đế.”"
+    },
+    {
+      "id": "c048_p0120",
+      "en": "“And when that’s accomplished?”",
+      "vi": "“Và khi điều đó hoàn thành thì sao?”"
+    },
+    {
+      "id": "c048_p0121",
+      "en": "“He does not think beyond his revenge. Hawat’s a man who must serve others, and doesn’t even know this about himself.”",
+      "vi": "“Lão không nghĩ xa hơn việc trả thù của mình. Hawat là kiểu người bắt buộc phải phục vụ kẻ khác, và lão thậm chí còn không tự nhận ra điều đó ở chính mình.”"
+    },
+    {
+      "id": "c048_p0122",
+      "en": "“I’ve learned much from Hawat,” Feyd-Rautha agreed, and felt the truth of the words as he spoke them. “But the more I learn, the more I feel we should dispose of him…and soon.”",
+      "vi": "“Cháu đã học được nhiều điều từ Hawat,” Feyd-Rautha đồng tình, và cảm nhận được sự thật trong những lời đó khi thốt ra. “Nhưng càng học, cháu càng cảm thấy chúng ta nên loại bỏ lão… và phải sớm thôi.”"
+    },
+    {
+      "id": "c048_p0123",
+      "en": "“You don’t like the idea of his watching you?”",
+      "vi": "“Cháu không thích ý nghĩ lão đang quan sát cháu sao?”"
+    },
+    {
+      "id": "c048_p0124",
+      "en": "“Hawat watches everybody.”",
+      "vi": "“Hawat quan sát tất cả mọi người.”"
+    },
+    {
+      "id": "c048_p0125",
+      "en": "“And he may put you on a throne. Hawat is subtle. He is dangerous, devious. But I’ll not yet withhold the antidote from him. A sword is dangerous, too, Feyd. We have the scabbard for this one, though. The poison’s in him. When we withdraw the antidote, death will sheathe him.”",
+      "vi": "“Và lão ta có thể đưa cháu lên ngai vàng. Hawat rất tinh vi. Lão nguy hiểm, xảo quyệt. Nhưng ta sẽ chưa cắt thuốc giải của lão đâu. Một thanh kiếm cũng nguy hiểm vậy đó, Feyd. Tuy nhiên, chúng ta có vỏ kiếm cho nó rồi. Chất độc nằm trong người lão. Khi ta rút thuốc giải, cái chết sẽ là vỏ bọc cho lão.”"
+    },
+    {
+      "id": "c048_p0126",
+      "en": "“In a way, it’s like the arena,” Feyd-Rautha said. “Feints within feints within feints. You watch to see which way the gladiator leans, which way he looks, how he holds his knife.”",
+      "vi": "“Xét theo một khía cạnh nào đó, nó giống như đấu trường vậy,” Feyd-Rautha nói. “Những đòn giả trong đòn giả trong đòn giả. Ngài quan sát để xem đấu sĩ nghiêng người về phía nào, nhìn về hướng nào, cách hắn cầm dao ra sao.”"
+    },
+    {
+      "id": "c048_p0127",
+      "en": "He nodded to himself, seeing that these words pleased his uncle, but thinking: *Yes! Like the arena! And the cutting edge is the mind!*",
+      "vi": "Cậu gật đầu với chính mình, nhận thấy những lời này làm chú mình hài lòng, nhưng lại nghĩ: *Phải! Giống như đấu trường! Và lưỡi dao sắc bén nhất chính là trí tuệ!*"
+    },
+    {
+      "id": "c048_p0128",
+      "en": "“Now you see how you need me,” the Baron said. “I’m yet of use, Feyd.”",
+      "vi": "“Giờ thì cháu thấy cháu cần ta thế nào rồi chứ,” Nam tước nói. “Ta vẫn còn hữu dụng, Feyd.”"
+    },
+    {
+      "id": "c048_p0129",
+      "en": "*A sword to be wielded until he’s too blunt for use,* Feyd-Rautha thought.",
+      "vi": "*Một thanh kiếm chỉ để vung cho đến khi nó quá cùn để sử dụng,* Feyd-Rautha nghĩ."
+    },
+    {
+      "id": "c048_p0130",
+      "en": "“Yes, Uncle,” he said.",
+      "vi": "“Vâng, thưa chú,” cậu đáp."
+    },
+    {
+      "id": "c048_p0131",
+      "en": "“And now,” the Baron said, “we will go down to the slave quarters, we two. And I will watch while you, with your own hands, kill all the women in the pleasure wing.”",
+      "vi": "“Và bây giờ,” Nam tước nói, “hai chúng ta sẽ xuống khu nô lệ. Và ta sẽ quan sát khi chính tay cháu giết sạch những người phụ nữ trong khu giải trí.”"
+    },
+    {
+      "id": "c048_p0132",
+      "en": "“Uncle!”",
+      "vi": "“Thưa chú!”"
+    },
+    {
+      "id": "c048_p0133",
+      "en": "“There will be other women, Feyd. But I have said that you do not make a mistake casually with me.”",
+      "vi": "“Sẽ còn những người phụ nữ khác, Feyd. Nhưng ta đã nói rằng cháu không được phép phạm sai lầm với ta một cách tùy tiện.”"
+    },
+    {
+      "id": "c048_p0134",
+      "en": "Feyd-Rautha’s face darkened. “Uncle, you—”",
+      "vi": "Gương mặt Feyd-Rautha tối sầm lại. “Thưa chú, ngài—”"
+    },
+    {
+      "id": "c048_p0135",
+      "en": "“You will accept your punishment and learn something from it,” the Baron said.",
+      "vi": "“Cháu sẽ chấp nhận hình phạt của mình và học được điều gì đó từ nó,” Nam tước nói."
+    },
+    {
+      "id": "c048_p0136",
+      "en": "Feyd-Rautha met the gloating stare in his uncle’s eyes. *And I must remember this night,* he thought. *And remembering it, I must remember other nights.*",
+      "vi": "Feyd-Rautha đối diện với ánh nhìn hả hê trong mắt chú mình. *Và mình phải ghi nhớ đêm nay,* cậu nghĩ. *Và khi ghi nhớ nó, mình phải ghi nhớ cả những đêm khác nữa.*"
+    },
+    {
+      "id": "c048_p0137",
+      "en": "“You will not refuse,” the Baron said.",
+      "vi": "“Cháu sẽ không từ chối đâu,” Nam tước nói."
+    },
+    {
+      "id": "c048_p0138",
+      "en": "*What could you do if I refused, old man?* Feyd-Rautha asked himself. But he knew there might be some other punishment, perhaps a more subtle one, a more brutal lever to bend him.",
+      "vi": "*Lão già này, nếu mình từ chối thì lão làm được gì chứ?* Feyd-Rautha tự hỏi. Nhưng cậu biết có thể sẽ có một hình phạt khác, có lẽ tinh vi hơn, một đòn bẩy tàn bạo hơn để khuất phục cậu."
+    },
+    {
+      "id": "c048_p0139",
+      "en": "“I know you, Feyd,” the Baron said. “You will not refuse.”",
+      "vi": "“Ta hiểu cháu, Feyd,” Nam tước nói. “Cháu sẽ không từ chối.”"
+    },
+    {
+      "id": "c048_p0140",
+      "en": "*All right,* Feyd-Rautha thought. *I need you now. I see that. The bargain’s made. But I’ll not always need you. And…someday…*",
+      "vi": "*Được thôi,* Feyd-Rautha nghĩ. *Bây giờ mình cần lão. Mình thấy rõ điều đó. Giao kèo đã định. Nhưng mình sẽ không cần lão mãi mãi. Và… một ngày nào đó…*"
+    }
+  ]
+}

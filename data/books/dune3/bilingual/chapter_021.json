@@ -1,0 +1,1119 @@
+{
+  "chapter_id": "chapter_021",
+  "source_file": "xhtml/21_Chapter_13.xhtml",
+  "title_en": "Chapter 13",
+  "title_vi": "Chương 13",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c021_p0001",
+      "en": "A sophisticated human can become primitive. What this really means is that the human’s way of life changes. Old values change, become linked to the landscape with its plants and animals. This new existence requires a working knowledge of those multiplex and cross-linked events usually referred to as *nature*. It requires a measure of respect for the inertial power within such *natural* systems. When a human gains this working knowledge and respect, that is called “being primitive.” The converse, of course, is equally true: the primitive can become sophisticated, but not without accepting dreadful psychological damage.",
+      "vi": "Một con người tinh vi có thể trở nên nguyên thủy. Điều này thực chất có nghĩa là lối sống của con người ấy thay đổi. Những giá trị cũ thay đổi, gắn liền với cảnh quan cùng cỏ cây muông thú. Sự tồn tại mới này đòi hỏi sự thấu hiểu thực tế về những sự kiện phức hợp và đan xen thường được gọi là *tự nhiên*. Nó đòi hỏi một mức độ tôn trọng đối với sức mạnh quán tính ẩn chứa trong các hệ thống *tự nhiên* ấy. Khi một con người đạt được sự thấu hiểu và lòng kính trọng đó, thì gọi là “trở nên nguyên thủy”. Ngược lại, tất yếu cũng đúng như vậy: kẻ nguyên thủy có thể trở nên tinh vi, nhưng không thể tránh khỏi việc gánh chịu những tổn thương tâm lý khủng khiếp."
+    },
+    {
+      "id": "c021_p0002",
+      "en": "—THE LETO COMMENTARY",
+      "vi": "—BÌNH LUẬN CỦA LETO"
+    },
+    {
+      "id": "c021_p0003",
+      "en": "AFTER HARQ AL-ADA",
+      "vi": "SAU THỜI HARQ AL-ADA"
+    },
+    {
+      "id": "c021_p0004",
+      "en": "“How can we be sure?” Ghanima asked. “This is very dangerous.”",
+      "vi": "“Làm sao chúng ta có thể chắc chắn?” Ghanima hỏi. “Việc này rất nguy hiểm.”"
+    },
+    {
+      "id": "c021_p0005",
+      "en": "“We’ve tested it before,” Leto argued.",
+      "vi": "“Chúng ta đã thử nghiệm trước đây rồi,” Leto biện luận."
+    },
+    {
+      "id": "c021_p0006",
+      "en": "“It may not be the same this time. What if—”",
+      "vi": "“Lần này có thể không giống đâu. Lỡ như—”"
+    },
+    {
+      "id": "c021_p0007",
+      "en": "“It’s the only way open to us,” Leto said. “You agree we can’t go the way of the spice.”",
+      "vi": "“Đó là con đường duy nhất mở ra trước mắt chúng ta,” Leto nói. “Em đồng ý là chúng ta không thể đi theo con đường của hương liệu.”"
+    },
+    {
+      "id": "c021_p0008",
+      "en": "Ghanima sighed. She did not like this thrust and parry of words, but knew the necessity which pressed her brother. She also knew the fearful source of her own reluctance. They had but to look at Alia and know the perils of that inner world.",
+      "vi": "Ghanima thở dài. Con bé không thích lối đối đáp đâm chém này, nhưng thừa nhận áp lực bức thiết đang đè nặng lên người anh sinh đôi. Con bé cũng hiểu rõ nguồn cơn đầy sợ hãi của sự do dự trong lòng mình. Cả hai chỉ cần nhìn vào Alia là đủ biết những hiểm họa từ thế giới nội tâm kia."
+    },
+    {
+      "id": "c021_p0009",
+      "en": "“Well?” Leto asked.",
+      "vi": "“Sao nào?” Leto hỏi."
+    },
+    {
+      "id": "c021_p0010",
+      "en": "Again she sighed.",
+      "vi": "Con bé lại thở dài."
+    },
+    {
+      "id": "c021_p0011",
+      "en": "They sat cross-legged in one of their private places, a narrow opening from the cave to the cliff where often their mother and father had watched the sun set over the *bled.* It was two hours past the evening meal, a time when the twins were expected to exercise their bodies and their minds. They had chosen to flex their minds.",
+      "vi": "Hai đứa đang ngồi khoanh chân ở một trong những chốn riêng tư của chúng, một hốc đá hẹp nối từ hang động ra vách núi — nơi cha mẹ chúng từng thường xuyên ngắm mặt trời lặn trên vùng *bled*. Đã hai tiếng trôi qua kể từ bữa ăn tối, khoảng thời gian mà cặp song sinh phải rèn luyện cả thể chất lẫn trí tuệ. Và chúng đã chọn rèn luyện tâm trí."
+    },
+    {
+      "id": "c021_p0012",
+      "en": "“I will try it alone if you refuse to help,” Leto said.",
+      "vi": "“Anh sẽ tự làm một mình nếu em từ chối giúp,” Leto nói."
+    },
+    {
+      "id": "c021_p0013",
+      "en": "Ghanima looked away from him toward the black hangings of the moisture seals which guarded this opening in the rock. Leto continued to stare out over the desert.",
+      "vi": "Ghanima rời mắt khỏi cậu, nhìn về phía những tấm rèm đen chắn hơi ẩm bảo vệ lối mở trong vách đá này. Leto vẫn tiếp tục đăm đăm nhìn ra sa mạc."
+    },
+    {
+      "id": "c021_p0014",
+      "en": "They had been speaking for some time in a language so ancient that even its name remained unknown in these times. The language gave their thoughts a privacy which no other human could penetrate. Even Alia, who avoided the intricacies of her inner world, lacked the mental linkages which would allow her to grasp any more than an occasional word.",
+      "vi": "Chúng đã trò chuyện một lúc lâu bằng một thứ ngôn ngữ cổ xưa đến mức ngay cả tên gọi của nó cũng mai một trong thời đại này. Thứ ngôn ngữ ấy mang lại cho suy nghĩ của chúng sự riêng tư mà không một con người nào có thể xâm nhập. Ngay cả Alia, kẻ luôn né tránh những ngóc ngách phức tạp trong thế giới nội tâm của mình, cũng thiếu đi các mối liên kết tinh thần để có thể lĩnh hội nhiều hơn ngoài những từ ngữ thỉnh thoảng lọt vào tai."
+    },
+    {
+      "id": "c021_p0015",
+      "en": "Leto inhaled deeply, taking in the distinctive furry odor of a Fremen cavern-sietch which persisted in this windless alcove. The murmurous hubbub of the sietch and its damp heat were absent here, and both felt this as a relief.",
+      "vi": "Leto hít một hơi thật sâu, cảm nhận mùi hương đặc trưng như lông thú của một hang động sietch người Fremen vẫn vương vấn trong hốc đá kín gió này. Tiếng ồn ào rì rầm của sietch và cái nóng ẩm của nó hoàn toàn vắng bóng nơi đây, và cả hai đều cảm thấy điều đó thật dễ chịu."
+    },
+    {
+      "id": "c021_p0016",
+      "en": "“I agree we need guidance,” Ghanima said. “But if we—”",
+      "vi": "“Em đồng ý là chúng ta cần sự dẫn dắt,” Ghanima nói. “Nhưng nếu chúng ta—”"
+    },
+    {
+      "id": "c021_p0017",
+      "en": "“Ghani! We need more than guidance. We need protection.”",
+      "vi": "“Ghani! Chúng ta cần nhiều hơn là sự dẫn dắt. Chúng ta cần sự bảo vệ.”"
+    },
+    {
+      "id": "c021_p0018",
+      "en": "“Perhaps there is no protection.” She looked directly at her brother, met that gaze in his eyes like the waiting watchfulness of a predator. His eyes belied the placidity of his features.",
+      "vi": "“Có lẽ chẳng có sự bảo vệ nào cả.” Con bé nhìn thẳng vào anh mình, bắt gặp ánh mắt sắc lạnh ẩn chứa vẻ rình rập đầy cảnh giác của một kẻ săn mồi. Đôi mắt cậu hoàn toàn trái ngược với vẻ ngoài điềm tĩnh."
+    },
+    {
+      "id": "c021_p0019",
+      "en": "“We must escape possession,” Leto said. He used the special infinitive of the ancient language, a form strictly neutral in voice and tense but profoundly active in its implications.",
+      "vi": "“Chúng ta phải thoát khỏi sự chiếm hữu,” Leto nói. Cậu dùng một thể nguyên mẫu đặc biệt của ngôn ngữ cổ, một dạng thức hoàn toàn trung lập về ngôi và thì nhưng lại mang hàm ý vô cùng chủ động."
+    },
+    {
+      "id": "c021_p0020",
+      "en": "Ghanima correctly interpreted his argument.",
+      "vi": "Ghanima đã hiểu đúng ẩn ý trong lời biện luận của cậu."
+    },
+    {
+      "id": "c021_p0021",
+      "en": "“Mohw’pwium d’mi hish pash moh’m ka,” she intoned. *The capture of my soul is the capture of a thousand souls.*",
+      "vi": "“Mohw’pwium d’mi hish pash moh’m ka,” con bé cất giọng ngâm nga. *Sự chiếm đoạt linh hồn ta chính là sự chiếm đoạt của hàng ngàn linh hồn.*"
+    },
+    {
+      "id": "c021_p0022",
+      "en": "“Much more than that,” he countered.",
+      "vi": "“Còn lớn lao hơn thế nhiều,” cậu bác bỏ."
+    },
+    {
+      "id": "c021_p0023",
+      "en": "“Knowing the dangers, you persist.” She made it a statement, not a question.",
+      "vi": "“Biết rõ hiểm nguy mà anh vẫn khăng khăng làm.” Con bé nói như một lời khẳng định, chứ không phải câu hỏi."
+    },
+    {
+      "id": "c021_p0024",
+      "en": "“Wabun ’k wabunat!” he said. *Rising, thou risest!*",
+      "vi": "“Wabun ’k wabunat!” cậu nói. *Vươn lên, ngươi đang vươn lên!*"
+    },
+    {
+      "id": "c021_p0025",
+      "en": "He felt his choice as an obvious necessity. Doing this thing, it were best done actively. They must wind the past into the present and allow it to unreel into their future.",
+      "vi": "Cậu cảm nhận sự lựa chọn của mình như một lẽ tất yếu hiển hiện. Khi đã làm việc này, tốt nhất là nên hành động một cách chủ động. Họ phải cuộn quá khứ vào hiện tại và thả cho nó tuôn trào vào tương lai của chính mình."
+    },
+    {
+      "id": "c021_p0026",
+      "en": "“Muriyat,” she conceded, her voice low. *It must be done lovingly.*",
+      "vi": "“Muriyat,” con bé nhượng bộ, giọng nhỏ thầm. *Phải được thực hiện bằng cả sự yêu thương.*"
+    },
+    {
+      "id": "c021_p0027",
+      "en": "“Of course.” He waved a hand to encompass total acceptance. “Then we will consult as our parents did.”",
+      "vi": "“Tất nhiên rồi.” Cậu khẽ vẫy tay thể hiện sự chấp thuận hoàn toàn. “Vậy thì chúng ta sẽ hội ý như cách cha mẹ từng làm.”"
+    },
+    {
+      "id": "c021_p0028",
+      "en": "Ghanima remained silent, tried to swallow past a lump in her throat. Instinctively she glanced south toward the great open *erg* which was showing a dim grey pattern of dunes in the last of the day’s light. In that direction her father had gone on his last walk into the desert.",
+      "vi": "Ghanima im lặng, cố nuốt nghẹn khối đắng ở cổ họng. Theo bản năng, con bé liếc nhìn về phía nam hướng tới vùng *erg* rộng lớn mở ra mảng màu xám mờ ảo của những cồn cát trong ánh chiều tà cuối cùng của ngày. Theo hướng đó, cha con bé đã bước đi lần cuối vào lòng sa mạc."
+    },
+    {
+      "id": "c021_p0029",
+      "en": "Leto stared downward over the cliff edge at the green of the sietch oasis. All was dusk down there, but he knew its shapes and colors: blossoms of copper, gold, red, yellow, rust, and russet spread right out to the rock markers which outlined the extent of the qanat-watered plantings. Beyond the rock markers stretched a stinking band of dead Arrakeen life, killed by foreign plants and too much water, now forming a barrier against the desert.",
+      "vi": "Leto đăm đăm nhìn xuống mép vực hướng về thảm thực vật xanh tươi của ốc đảo sietch. Dưới đó đã chìm vào chạng vạng, nhưng cậu thừa rõ hình dáng và sắc màu nơi đây: những cụm hoa đồng, vàng, đỏ, vàng sậm, gỉ sắt và nâu đỏ lan rộng đến tận những cột mốc đá vạch ranh giới các khu vực trồng trọt được tưới tiêu bởi mương dẫn nước qanat. Vượt qua những cột mốc đá ấy là một dải sinh khí chết chóc bốc mùi của Arrakis, bị hủy diệt bởi các loài thực vật ngoại lai và quá nhiều nước, giờ đây tạo thành một bức tường ngăn cách với sa mạc."
+    },
+    {
+      "id": "c021_p0030",
+      "en": "Presently Ghanima said: “I am ready. Let us begin.”",
+      "vi": "Chẳng mấy chốc Ghanima cất lời: “Em đã sẵn sàng. Chúng ta bắt đầu thôi.”"
+    },
+    {
+      "id": "c021_p0031",
+      "en": "“Yes, damn all!” He reached out, touched her arm to soften the exclamation, said, “Please, Ghani . . . Sing that song. It makes this easier for me.”",
+      "vi": "“Ừ, mặc xác tất cả!” Cậu với tay chạm vào cánh tay con bé để làm dịu bớt lời thốt lên đầy cảm thán, rồi nói: “Làm ơn đi, Ghani... Hãy hát bài hát đó. Nó giúp anh làm việc này dễ dàng hơn.”"
+    },
+    {
+      "id": "c021_p0032",
+      "en": "Ghanima hitched herself closer to him, circled his waist with her left arm. She drew in two deep breaths, cleared her throat, and began singing in a clear piping voice the words her mother had so often sung for their father:",
+      "vi": "Ghanima xích lại gần cậu hơn, vòng tay trái ôm lấy eo cậu. Con bé hít sâu hai hơi, hắng giọng, rồi bắt đầu cất cao giọng hát lanh lảnh những vần thơ mà mẹ chúng vẫn thường hát cho cha nghe:"
+    },
+    {
+      "id": "c021_p0033",
+      "en": "*Here I redeem the pledge thou gavest;*",
+      "vi": "*Nơi đây thiếp chuộc lại lời hứa ngài đã trao;*"
+    },
+    {
+      "id": "c021_p0034",
+      "en": "*I pour sweet water upon thee.*",
+      "vi": "*Thiếp tưới dòng nước ngọt lên người.*"
+    },
+    {
+      "id": "c021_p0035",
+      "en": "*Life shall prevail in this windless place:*",
+      "vi": "*Sự sống sẽ ngự trị chốn không gió này:*"
+    },
+    {
+      "id": "c021_p0036",
+      "en": "*My love, thou shalt live in a palace,*",
+      "vi": "*Hỡi tình yêu của thiếp, ngài sẽ sống trong cung điện,*y*"
+    },
+    {
+      "id": "c021_p0037",
+      "en": "*Thy enemies shall fall to emptiness.*",
+      "vi": "*Lũ quân thù sẽ ngã gục vào hư vô.*"
+    },
+    {
+      "id": "c021_p0038",
+      "en": "*We travel this path together*",
+      "vi": "*Chúng ta cùng chung bước trên con đường này*"
+    },
+    {
+      "id": "c021_p0039",
+      "en": "*Which love has traced for thee.*",
+      "vi": "*Mà tình yêu đã vạch sẵn cho ngài.*"
+    },
+    {
+      "id": "c021_p0040",
+      "en": "*Surely well do I show the way*",
+      "vi": "*Quả thật thiếp dẫn lối rất đỗi khéo léo*"
+    },
+    {
+      "id": "c021_p0041",
+      "en": "*For my love is thy palace . .* *.*",
+      "vi": "*Bởi tình yêu của ta chính là cung điện của chàng . . . .*"
+    },
+    {
+      "id": "c021_p0042",
+      "en": "Her voice fell into the desert silence which even a whisper might despoil, and Leto felt himself sinking, sinking—becoming the father whose memories spread like an overlayer in the genes of his immediate past.",
+      "vi": "Giọng nói của nàng chìm vào sự tĩnh lặng của sa mạc, nơi dù chỉ là một tiếng thì thầm cũng có thể phá vỡ, và Leto cảm thấy bản thân mình đang chìm xuống, chìm xuống—hóa thân thành người cha mà những ký ức đang trải rộng như một lớp phủ trong các chuỗi gene thuộc quá khứ cận kề của ông."
+    },
+    {
+      "id": "c021_p0043",
+      "en": "*For this brief space, I must be Paul,* he told himself. *This is not Ghani beside me; it is my beloved Chani, whose wise counsel has saved us both many a time.*",
+      "vi": "*Trong khoảng khắc ngắn ngủi này, ta phải là Paul,* tự nhủ với bản thân. *Người ngồi cạnh ta không phải Ghanima; mà là Chani dấu yêu của ta, người với những lời khuyên sáng suốt đã cứu cả hai ta qua bao phen hiểm nguy.*"
+    },
+    {
+      "id": "c021_p0044",
+      "en": "For her part, Ghanima had slipped into the persona-memory of her mother with frightening ease, as she had known she would. How much easier this was for the female—and how much more dangerous.",
+      "vi": "Về phần mình, Ghanima đã trượt vào ký ức nhân cách của mẹ mình với một sự dễ dàng đến rợn ngợp, đúng như nàng đã biết trước. Việc này đối với nữ giới mới dễ dàng làm sao—và cũng nguy hiểm biết bao."
+    },
+    {
+      "id": "c021_p0045",
+      "en": "In a voice turned suddenly husky, Ghanima said: “Look there, beloved!” First Moon had risen and, against its cold light, they saw an arc of orange fire falling upward into space. The transport which had brought the Lady Jessica, laden now with spice, was returning to its mother-cluster in orbit.",
+      "vi": "Với giọng nói bỗng trở nên khàn đợt, Ghanima cất lời: “Kìa, chàng hãy nhìn xem!” Vầng trăng thứ nhất đã mọc lên, và dựa trên ánh sáng lạnh lẽo của nó, họ nhìn thấy một cung lửa màu cam đang bay vút lên không gian. Chiếc phi cơ vận tải từng đưa Phu nhân Jessica đến, giờ đây chở đầy hương liệu, đang quay trở lại cụm phi cơ mẹ của nó trên quỹ đạo."
+    },
+    {
+      "id": "c021_p0046",
+      "en": "The keenest of remembrances ran through Leto then, bringing memories like bright bell-sounds. For a flickering instant he was another Leto—Jessica’s Duke. Necessity pushed those memories aside, but not before he felt the piercing of the love and the pain.",
+      "vi": "Những ký ức sắc bén nhất chạy dọc qua người Leto lúc đó, mang theo những hoài niệm tựa tiếng chuông ngân vang. Trong một khoảnh khắc chập chờn, cậu chính là một Leto khác—Vị Công tước của Jessica. Sự bức bách đẩy những ký ức ấy sang một bên, nhưng không kịp ngăn cậu cảm nhận thấy nỗi đau và tình yêu xuyên thấu."
+    },
+    {
+      "id": "c021_p0047",
+      "en": "*I must be Paul,* he reminded himself.",
+      "vi": "*Ta phải là Paul,* cậu tự nhủ."
+    },
+    {
+      "id": "c021_p0048",
+      "en": "The transformation came over him with a frightening duality, as though Leto were a dark screen against which his father was projected. He felt both his own flesh and his father’s, and the flickering differences threatened to overcome him.",
+      "vi": "Sự biến đổi bao trùm lấy cậu với một sự song trùng đáng sợ, tựa hồ Leto là một màn hình tối nơi hình ảnh người cha được chiếu lên. Cậu cảm nhận được cả da thịt của chính mình lẫn da thịt của cha mình, và những khác biệt chập chờn đe dọa áp đảo cậu."
+    },
+    {
+      "id": "c021_p0049",
+      "en": "“Help me, father,” he whispered.",
+      "vi": "“Xin hãy giúp con, thưa cha,” cậu thì thầm."
+    },
+    {
+      "id": "c021_p0050",
+      "en": "The flickering disturbance passed and now there was another imprint upon his awareness, while his own identity as Leto stood at one side as an observer.",
+      "vi": "Sự xáo trộn chập chờn đã qua đi và giờ đây có một dấu ấn khác in hằn lên nhận thức của cậu, trong khi bản ngã của chính Leto đứng dạt sang một bên với tư cách là một kẻ quan sát."
+    },
+    {
+      "id": "c021_p0051",
+      "en": "“My last vision has not yet come to pass,” he said, and the voice was Paul’s. He turned to Ghanima. “You know what I saw.”",
+      "vi": "“Tầm nhìn cuối cùng của ta vẫn chưa thành hiện thực,” cậu nói, và đó là giọng của Paul. Cậu quay sang Ghanima. “Em biết anh đã thấy gì mà.”"
+    },
+    {
+      "id": "c021_p0052",
+      "en": "She touched his cheek with her right hand. “Did you walk into the desert to die, beloved? Is that what you did?”",
+      "vi": "Nàng chạm vào má cậu bằng bàn tay phải. “Chàng đã bước vào sa mạc để tìm cái chết phải không, người em yêu? Chàng đã làm thế sao?”"
+    },
+    {
+      "id": "c021_p0053",
+      "en": "“It may be that I did, but that vision . . . Would that not be reason enough to stay alive?”",
+      "vi": "“Biết đâu anh đã làm thế, nhưng tầm nhìn đó . . . Chẳng lẽ đó không phải là lý do đầy đủ để tiếp tục sống hay sao?”"
+    },
+    {
+      "id": "c021_p0054",
+      "en": "“But blind?” she asked.",
+      "vi": "“Nhưng lại bị mù lòa ư?” nàng hỏi."
+    },
+    {
+      "id": "c021_p0055",
+      "en": "“Even so.”",
+      "vi": "“Dù có thế đi nữa.”"
+    },
+    {
+      "id": "c021_p0056",
+      "en": "“Where could you go?”",
+      "vi": "“Chàng có thể đi đâu được chứ?”"
+    },
+    {
+      "id": "c021_p0057",
+      "en": "He took a deep, shuddering breath. “Jacurutu.”",
+      "vi": "Cậu hít một hơi thật sâu, run rẩy. “Jacurutu.”"
+    },
+    {
+      "id": "c021_p0058",
+      "en": "“Beloved!” Tears began flowing down her cheeks.",
+      "vi": "“Người em yêu!” Nước mắt bắt đầu tuôn rơi trên má nàng."
+    },
+    {
+      "id": "c021_p0059",
+      "en": "“Muad’Dib, the hero, must be destroyed utterly,” he said. “Otherwise this child cannot bring us back from chaos.”",
+      "vi": "“Muad’Dib, vị anh hùng, phải bị tiêu diệt hoàn toàn,” cậu nói. “Nếu không, đứa trẻ này không thể đưa chúng ta trở lại khỏi chốn hỗn mang.”"
+    },
+    {
+      "id": "c021_p0060",
+      "en": "“The Golden Path,” she said. “It is not a good vision.”",
+      "vi": "“Con đường Vàng,” nàng nói. “Đó không phải là một viễn cảnh tốt đẹp.”"
+    },
+    {
+      "id": "c021_p0061",
+      "en": "“It’s the only possible vision.”",
+      "vi": "“Đó là viễn cảnh duy nhất khả thi.”"
+    },
+    {
+      "id": "c021_p0062",
+      "en": "“Alia has failed, then . . .”",
+      "vi": "“Vậy là Alia đã thất bại . . .”"
+    },
+    {
+      "id": "c021_p0063",
+      "en": "“Utterly. You see the record of it.”",
+      "vi": "“Hoàn toàn thất bại. Em thấy rõ điều đó qua ký ức.”"
+    },
+    {
+      "id": "c021_p0064",
+      "en": "“Your mother has returned too late.” She nodded, and it was Chani’s wise expression on the childish face of Ghanima. “Could there not be another vision? Perhaps if—”",
+      "vi": "“Mẹ anh cũng đã quay về quá muộn.” Nàng gật đầu, và trên gương mặt trẻ thơ của Ghanima lại hiện lên biểu cảm thông thái của Chani. “Liệu không thể có một viễn cảnh khác sao? Có lẽ nếu như—”"
+    },
+    {
+      "id": "c021_p0065",
+      "en": "“No, beloved. Not yet. This child cannot peer into the future yet and return safely.”",
+      "vi": "“Không, người anh yêu. Chưa thể đâu. Đứa trẻ này vẫn chưa thể nhìn vào tương lai rồi trở về an toàn được.”"
+    },
+    {
+      "id": "c021_p0066",
+      "en": "Again a shuddering breath disturbed his body, and Leto-observer felt the deep longing of his father to live once more in vital flesh, to make living decisions and . . . How desperate the need to unmake past mistakes!",
+      "vi": "Lại một nhịp thở run rẩy làm xáo trộn cơ thể cậu, và phần ý thức quan sát của Leto cảm nhận được nỗi khao khát cháy bỏng của người cha muốn được sống một lần nữa trong lớp thịt da trần thế, muốn đưa ra những quyết định sống động và . . . Thật tuyệt vọng làm sao khao khát được sửa chữa những sai lầm trong quá khứ!"
+    },
+    {
+      "id": "c021_p0067",
+      "en": "“Father!” Leto called, and it was as though he shouted echoingly within his own skull.",
+      "vi": "“Cha!” Leto gọi, và âm thanh ấy vang vọng như thể cậu đang thét lên bên trong hộp sọ của chính mình."
+    },
+    {
+      "id": "c021_p0068",
+      "en": "It was a profound act of will which Leto felt then: the slow, clinging withdrawal of his father’s internal presence, the release of senses and muscles.",
+      "vi": "Đó là một hành động định chí mạnh mẽ mà Leto cảm nhận được ngay lúc đó: sự rút lui chậm chạp, đầy lưu luyến của sự hiện diện bên trong người cha, sự buông bỏ các giác quan và cơ bắp."
+    },
+    {
+      "id": "c021_p0069",
+      "en": "“Beloved,” Chani’s voice whispered beside him, and the withdrawal slowed. “What is happening?”",
+      "vi": "“Anh yêu,” giọng Chani thì thầm bên cạnh cậu, và quá trình rút lui chậm lại. “Chuyện gì đang xảy ra vậy?”"
+    },
+    {
+      "id": "c021_p0070",
+      "en": "“Don’t go yet,” Leto said, and it was his own voice, rasping and uncertain, still his own. Then: “Chani, you must tell us: How do we avoid . . . what has happened to Alia?”",
+      "vi": "“Đừng đi vội,” Leto nói, và đó là giọng nói của chính cậu, khàn đợt và ngập ngừng, vẫn là giọng của cậu. Sau đó: “Chani, em phải nói cho chúng ta biết: Làm thế nào để tránh khỏi . . . những gì đã xảy ra với Alia?”"
+    },
+    {
+      "id": "c021_p0071",
+      "en": "It was Paul-within who answered him, though, with words which fell upon his inner ear, halting and with long pauses: “There is no certainty. You . . . saw . . . what almost . . . happened . . . with . . . me.”",
+      "vi": "Thế nhưng, chính phần hồn của Paul bên trong đã trả lời cậu, với những từ ngữ rơi rớt vào tai trong của cậu một cách ngắt quãng và đầy những khoảng lặng kéo dài: “Không có gì là chắc chắn cả. Con . . . đã thấy . . . điều suýt chút nữa . . . đã xảy ra . . . với . . . ta.”"
+    },
+    {
+      "id": "c021_p0072",
+      "en": "“But Alia . . .”",
+      "vi": "“Nhưng còn Alia . . .”"
+    },
+    {
+      "id": "c021_p0073",
+      "en": "“The damned Baron has her!”",
+      "vi": "“Tên Bá tước chết tiệt đó đang chiếm hữu con bé!”"
+    },
+    {
+      "id": "c021_p0074",
+      "en": "Leto felt his throat burning with dryness. “Is he . . . have I . . .”",
+      "vi": "Leto cảm thấy cổ họng mình khô khốc và cay xót. “Hắn ta . . . liệu con có . . .”"
+    },
+    {
+      "id": "c021_p0075",
+      "en": "“He’s in you . . . but . . . I . . . we cannot . . . sometimes we sense . . . each other, but you . . .”",
+      "vi": "“Hắn ở trong con . . . nhưng . . . ta . . . chúng ta không thể . . . đôi khi chúng ta cảm nhận được . . . lẫn nhau, nhưng con . . .”"
+    },
+    {
+      "id": "c021_p0076",
+      "en": "“Can you not read my thoughts?” Leto asked. “Would you know then if . . . he . . .”",
+      "vi": "“Cha không đọc được suy nghĩ của con sao?” Leto hỏi. “Lúc đó cha có biết liệu . . . hắn . . .”"
+    },
+    {
+      "id": "c021_p0077",
+      "en": "“Sometimes I can feel your thoughts . . . but I . . . we live only through . . . the . . . reflection of . . . your awareness. Your memory creates us. The danger . . . it is a precise memory. And . . . those of us . . . those of us who loved power . . . and gathered it at . . . any price . . . those can be . . . more precise.”",
+      "vi": "“Đôi khi ta có thể cảm nhận suy nghĩ của con . . . nhưng ta . . . chúng ta chỉ tồn tại qua . . . sự phản chiếu từ . . . nhận thức của con. Ký ức của con tạo ra chúng ta. Mối nguy hiểm . . . đó là một ký ức vô cùng rõ nét. Và . . . những kẻ trong số chúng ta . . . những kẻ từng ham muốn quyền lực . . . và thu tóm nó bằng . . . bất cứ giá nào . . . những kẻ đó có thể . . . sắc bén hơn.”"
+    },
+    {
+      "id": "c021_p0078",
+      "en": "“Stronger?” Leto whispered.",
+      "vi": "“Mạnh mẽ hơn sao?” Leto thì thầm."
+    },
+    {
+      "id": "c021_p0079",
+      "en": "“Stronger.”",
+      "vi": "“Mạnh mẽ hơn.”"
+    },
+    {
+      "id": "c021_p0080",
+      "en": "“I know your vision,” Leto said. “Rather than let him have me, I’ll become you.”",
+      "vi": "“Con biết viễn cảnh của cha,” Leto nói. “Thà để con biến thành người, còn hơn để hắn chiếm đoạt lấy con.”"
+    },
+    {
+      "id": "c021_p0081",
+      "en": "“Not that!”",
+      "vi": "“Không đời nào!”"
+    },
+    {
+      "id": "c021_p0082",
+      "en": "Leto nodded to himself, sensing the enormous will-force his father had required to withdraw, recognizing the consequences of failure. *Any* possession reduced the possessed to Abomination. The recognition gave him a renewed sense of strength, and he felt his own body with abnormal acuteness and a deeply drawn awareness of past mistakes: his own and those of his ancestors. It was the uncertainties which weakened—he saw this now. For an instant, temptation warred with fear within him. This flesh possessed the ability to transform melange into a vision of the future. With the spice, he could breathe the future, shatter Time’s veils. He found the temptation difficult to shed, clasped his hands and sank into the *prana-bindu* awareness. His flesh negated the temptation. His flesh wore the deep knowledge learned in blood by Paul. Those who sought the future hoped to gain the winning gamble on tomorrow’s race. Instead they found themselves trapped into a lifetime whose every heartbeat and anguished wail was known. Paul’s final vision had shown the precarious way out of that trap, and Leto knew now that he had no other choice but to follow that way.",
+      "vi": "Leto khẽ gật đầu, cảm nhận được nghị lực phi thường mà người cha đã phải bỏ ra để rút lui, nhận thức rõ những hậu quả của thất bại. Bất kỳ sự chiếm đoạt *nào* cũng biến kẻ bị chiếm đoạt thành Quái thai. Nhận thức đó mang lại cho cậu một nguồn sức mạnh mới, và cậu cảm nhận được cơ thể chính mình với một sự nhạy cảm khác thường cùng sự thấu triệt sâu sắc về những sai lầm trong quá khứ: của chính cậu và của tổ tiên cậu. Chính sự bất định mới là thứ làm con người ta suy yếu — giờ thì cậu đã thấy rõ điều đó. Trong chớp mắt, sự cám dỗ giao tranh với nỗi sợ bên trong cậu. Thể xác này sở hữu khả năng chuyển hóa hương liệu thành tầm nhìn về tương lai. Với hương liệu, cậu có thể hít thở tương lai, xé toạc những tấm màn của Thời gian. Cậu thấy sự cám dỗ thật khó dứt bỏ, bèn đan chặt hai tay vào nhau và chìm vào trạng thái tỉnh thức *prana-bindu*. Thể xác cậu đã chối bỏ sự cám dỗ. Thể xác cậu mang triết lý sâu xa được đánh đổi bằng máu của Paul. Những kẻ tìm kiếm tương lai chỉ hy vọng thắng cược trong cuộc đua ngày mai. Thay vào đó, chúng nhận ra mình bị giam cầm trong một cõi đời mà mọi nhịp đập của trái tim và tiếng khóc đau đớn đều đã được định đoạt. Tầm nhìn cuối cùng của Paul đã chỉ ra lối thoát đầy hiểm nguy khỏi cái bẫy đó, và giờ đây Leto hiểu rằng cậu không còn lựa chọn nào khác ngoài việc bước đi trên con đường ấy."
+    },
+    {
+      "id": "c021_p0083",
+      "en": "“The joy of living, its beauty is all bound up in the fact that life can surprise you,” he said.",
+      "vi": "“Niềm vui sống, vẻ đẹp của nó đều gắn liền với thực tế rằng cuộc sống luôn có thể mang lại cho ta những bất ngờ,” cậu nói."
+    },
+    {
+      "id": "c021_p0084",
+      "en": "A soft voice whispered in his ear: “I’ve always known that beauty.”",
+      "vi": "Một giọng nói dịu dàng thì thầm bên tai cậu: “Mẹ vẫn luôn biết vẻ đẹp đó.”"
+    },
+    {
+      "id": "c021_p0085",
+      "en": "Leto turned his head, stared into Ghanima’s eyes which glistened in the bright moonlight. He saw Chani looking back at him. “Mother,” he said, “you must withdraw.”",
+      "vi": "Leto quay đầu lại, nhìn sâu vào đôi mắt Ghanima đang lấp lánh dưới ánh trăng rọi sáng. Cậu thấy hình bóng Chani đang nhìn lại mình. “Mẹ,” cậu nói, “mẹ phải rút lui.”"
+    },
+    {
+      "id": "c021_p0086",
+      "en": "“Ahhh, the temptation!” she said, and kissed him.",
+      "vi": "“Chà, thật là cám dỗ làm sao!” bà nói và hôn cậu."
+    },
+    {
+      "id": "c021_p0087",
+      "en": "He pushed her away. “Would you take your daughter’s life?” he demanded.",
+      "vi": "Cậu đẩy bà ra. “Mẹ muốn tước đoạt mạng sống của con gái mình sao?” cậu chất vấn."
+    },
+    {
+      "id": "c021_p0088",
+      "en": "“It’s so easy . . . so foolishly easy,” she said.",
+      "vi": "“Nó thật dễ dàng... dễ dàng đến mức ngu ngốc,” bà nói."
+    },
+    {
+      "id": "c021_p0089",
+      "en": "Leto, feeling panic begin to grip him, remembered what an effort of will his father’s persona-within had required to abandon the flesh. Was Ghanima lost in that observer-world where he had watched and listened, learning what he had required from his father?",
+      "vi": "Leto cảm thấy hoảng loạn bắt đầu bủa vây, cậu chợt nhớ nhân cách bên trong của người cha đã phải tiêu tốn biết bao nỗ lực ý chí để từ bỏ thể xác này. Phải chăng Ghanima đã lạc vào thế giới của những kẻ quan sát — nơi cậu từng đứng nhìn và lắng nghe, học hỏi những gì cậu cần từ người cha của mình?"
+    },
+    {
+      "id": "c021_p0090",
+      "en": "“I will despise you, mother,” he said.",
+      "vi": "“Con sẽ khinh bỉ mẹ,” cậu nói."
+    },
+    {
+      "id": "c021_p0091",
+      "en": "“Others won’t despise me,” she said. “Be my beloved.”",
+      "vi": "“Những kẻ khác sẽ không khinh bỉ ta đâu,” bà nói. “Hãy làm người tình dấu yêu của ta đi.”"
+    },
+    {
+      "id": "c021_p0092",
+      "en": "“If I do . . . you know what you both will become,” he said. “My father will despise you.”",
+      "vi": "“Nếu con làm vậy... mẹ biết cả hai người sẽ trở thành gì rồi đấy,” cậu nói. “Cha con sẽ khinh bỉ mẹ.”"
+    },
+    {
+      "id": "c021_p0093",
+      "en": "“Never!”",
+      "vi": "“Không bao giờ!”"
+    },
+    {
+      "id": "c021_p0094",
+      "en": "“I will!”",
+      "vi": "“Con sẽ làm thế!”"
+    },
+    {
+      "id": "c021_p0095",
+      "en": "The sound was jerked out of his throat without his volition and it carried all the old overtones of Voice which Paul had learned from his witch mother.",
+      "vi": "Âm thanh đó bật thốt ra khỏi cổ họng cậu không theo ý muốn, mang theo tất cả những âm điệu cổ xưa của Giọng Nói mà Paul từng học được từ người mẹ phù thủy của mình."
+    },
+    {
+      "id": "c021_p0096",
+      "en": "“Don’t say it,” she moaned.",
+      "vi": "“Đừng nói thế,” bà rên rỉ."
+    },
+    {
+      "id": "c021_p0097",
+      "en": "“I will despise you!”",
+      "vi": "“Con sẽ khinh bỉ mẹ!”"
+    },
+    {
+      "id": "c021_p0098",
+      "en": "“Please . . . please don’t say it.”",
+      "vi": "“Làm ơn... làm ơn đừng nói thế.”"
+    },
+    {
+      "id": "c021_p0099",
+      "en": "Leto rubbed his throat, feeling the muscles become once more his own. “He will despise you. He will turn his back on you. He will go into the desert again.”",
+      "vi": "Leto đưa tay xoa cổ, cảm nhận các cơ bắp đã thuộc về chính mình một lần nữa. “Người sẽ khinh bỉ mẹ. Người sẽ quay lưng lại với mẹ. Người sẽ lại dấn thân vào sa mạc.”"
+    },
+    {
+      "id": "c021_p0100",
+      "en": "“No . . . no . . .”",
+      "vi": "“Không... không...”"
+    },
+    {
+      "id": "c021_p0101",
+      "en": "She shook her head from side to side.",
+      "vi": "Nó lắc đầu qua lại."
+    },
+    {
+      "id": "c021_p0102",
+      "en": "“You must leave, mother,” he said.",
+      "vi": "“Mẹ phải rời đi thôi,” cậu nói."
+    },
+    {
+      "id": "c021_p0103",
+      "en": "“No . . . no . . .” But the voice lacked its original force.",
+      "vi": "“Không... không...” Nhưng giọng nói ấy đã không còn sức mạnh ban đầu."
+    },
+    {
+      "id": "c021_p0104",
+      "en": "Leto watched his sister’s face. How the muscles twitched! Emotions fled across the flesh at the turmoil within her.",
+      "vi": "Leto ngắm nhìn khuôn mặt của em gái. Cơ bắp trên mặt con bé co giật dữ dội! Những cảm xúc chạy trốn qua làn da trước cơn bão lòng bên trong nó."
+    },
+    {
+      "id": "c021_p0105",
+      "en": "“Leave,” he whispered. “Leave.”",
+      "vi": "“Rời đi đi,” cậu thì thầm. “Rời đi đi.”"
+    },
+    {
+      "id": "c021_p0106",
+      "en": "“No-o-o-o . . .”",
+      "vi": "“Không-ô-ô-ô...”"
+    },
+    {
+      "id": "c021_p0107",
+      "en": "He gripped her arm, felt the tremors which pulsed through her muscles, the nerves twitching. She writhed, tried to pull away, but he held tightly to her arm, whispering: “Leave . . . leave . . .”",
+      "vi": "Cậu siết chặt cánh tay con bé, cảm nhận những cơn run rẩy lan qua từng thớ cơ, những sợi thần kinh đang giật giật. Nó oằn mình, cố vùng ra, nhưng cậu vẫn nắm chặt lấy tay nó, thì thầm: “Rời đi... rời đi...”"
+    },
+    {
+      "id": "c021_p0108",
+      "en": "And all the time, Leto berated himself for talking Ghani into this *parent game* which once they’d played often, but she had lately resisted. It was true that the female had more weakness in that inner assault, he realized. There lay the origin of the Bene Gesserit fear.",
+      "vi": "Và suốt quãng thời gian ấy, Leto tự trách mình vì đã lôi Ghani vào *trò chơi phụ huynh* này — trò mà trước kia họ vẫn thường chơi nhưng thời gian gần đây con bé luôn kháng cự. Cậu nhận ra rằng quả thực phái nữ dễ tổn thương hơn trong cuộc tấn công nội tâm đó. Đó chính là nguồn cội nỗi sợ của Bene Gesserit."
+    },
+    {
+      "id": "c021_p0109",
+      "en": "Hours passed and still Ghanima’s body trembled and twitched with the inner battle, but now his sister’s voice joined the argument. He heard her talking to that imago within, the pleading.",
+      "vi": "Thời gian cứ thế trôi qua và cơ thể Ghanima vẫn run rẩy cùng những cái giật cơ trong trận chiến nội tâm, nhưng giờ đây giọng nói của em gái cậu đã hòa vào cuộc tranh cãi ấy. Cậu nghe thấy con bé đang trò chuyện với bóng hình bên trong kia, những lời van xin."
+    },
+    {
+      "id": "c021_p0110",
+      "en": "“Mother . . . please—” And once: “You’ve seen Alia! Will you become another Alia?”",
+      "vi": "“Mẹ... xin mẹ—” Và có lúc: “Mẹ đã nhìn thấy Alia rồi đấy! Mẹ muốn trở thành một Alia thứ hai sao?”"
+    },
+    {
+      "id": "c021_p0111",
+      "en": "At last Ghanima leaned against him, whispered: “She has accepted it. She’s gone.”",
+      "vi": "Cuối cùng, Ghanima tựa người vào cậu, thì thầm: “Bà ấy đã chấp nhận rồi. Bà ấy đã đi.”"
+    },
+    {
+      "id": "c021_p0112",
+      "en": "He stroked her head. “Ghani, I’m sorry. I’m sorry. I’ll never ask you to do that again. I was selfish. Forgive me.”",
+      "vi": "Cậu vuốt tóc con bé. “Ghani, anh xin lỗi. Anh rất xin lỗi. Anh sẽ không bao giờ bắt em làm thế nữa đâu. Anh đã ích kỷ. Hãy tha thứ cho anh.”"
+    },
+    {
+      "id": "c021_p0113",
+      "en": "“There’s nothing to forgive,” she said, and her voice came panting as though after great physical exertion. “We’ve learned much that we needed to know.”",
+      "vi": "“Có gì đâu phải tha thứ,” con bé nói, giọng thở dốc như vừa trải qua một cuộc vận động thể lực nặng nhọc. “Chúng ta đã học được rất nhiều điều cần phải biết.”"
+    },
+    {
+      "id": "c021_p0114",
+      "en": "“She spoke to you of many things,” he said. “We’ll share it later when—”",
+      "vi": "“Bà đã nói với em rất nhiều chuyện,” cậu nói. “Chúng ta sẽ chia sẻ sau khi—”"
+    },
+    {
+      "id": "c021_p0115",
+      "en": "“No! We’ll do it now. You were right.”",
+      "vi": "“Không! Chúng ta sẽ làm ngay bây giờ. Anh đã đúng.”"
+    },
+    {
+      "id": "c021_p0116",
+      "en": "“My Golden Path?”",
+      "vi": "“Con Đường Hoàng Kim của anh á?”"
+    },
+    {
+      "id": "c021_p0117",
+      "en": "“Your damned Golden Path!”",
+      "vi": "“Con Đường Hoàng Kim khốn kiếp của anh ấy!”"
+    },
+    {
+      "id": "c021_p0118",
+      "en": "“Logic’s useless unless it’s armed with essential data,” he said. “But I—”",
+      "vi": "“Logic sẽ vô dụng trừ khi nó được trang bị những dữ liệu cốt lõi,” cậu nói. “Nhưng anh—”"
+    },
+    {
+      "id": "c021_p0119",
+      "en": "“Grandmother came back to guide our education and to see if we’d been . . . contaminated.”",
+      "vi": "“Bà ngoại đã quay lại để định hướng việc học tập của chúng ta và để xem chúng ta có bị... vấy bẩn hay không.”"
+    },
+    {
+      "id": "c021_p0120",
+      "en": "“That’s what Duncan says. There’s nothing new in—”",
+      "vi": "“Đó cũng là điều Duncan nói. Chẳng có gì mới trong—”"
+    },
+    {
+      "id": "c021_p0121",
+      "en": "“Prime computation,” she agreed, her voice strengthening. She pulled away from him, looked out at the desert which lay in a predawn hush. This battle . . . this knowledge, had cost them a night. The Royal Guard beyond the moisture seal must have had much to explain. Leto had charged that nothing disturb them.",
+      "vi": "“Đó là sự tính toán tối ưu,” cô đồng tình, giọng nói cứng cáp hơn. Cô buông cậu ra, phóng tầm mắt nhìn ra vùng sa mạc đang chìm trong sự tĩnh lặng trước bình minh. Trận chiến này... tri thức này, đã ngốn của họ cả một đêm dài. Cận vệ Hoàng gia ở bên kia lớp màng chắn ẩm hẳn đã phải giải thích rất nhiều. Leto đã hạ lệnh không được để bất cứ điều gì làm phiền họ."
+    },
+    {
+      "id": "c021_p0122",
+      "en": "“People often learn subtlety as they age,” Leto said. “What is it we’re learning with all of this agedness to draw upon?”",
+      "vi": "“Con người ta thường trở nên tinh tế hơn theo tuổi tác,” Leto nói. “Thứ mà chúng ta đang học hỏi cùng với tất cả sự già dặn này để rút ra là gì?”"
+    },
+    {
+      "id": "c021_p0123",
+      "en": "“The universe as we see it is never quite the exact physical universe,” she said. “We mustn’t perceive this grandmother just as a grandmother.”",
+      "vi": "“Vũ trụ như chúng ta thấy chưa bao giờ hoàn toàn là một vũ trụ vật lý đích thực,” cô nói. “Chúng ta không được phép nhìn nhận người bà này chỉ như một người bà đơn thuần.”"
+    },
+    {
+      "id": "c021_p0124",
+      "en": "“That’d be dangerous,” he agreed. “But my ques—”",
+      "vi": "“Làm thế thì nguy hiểm thật,” cậu đồng tình. “Nhưng câu hỏi của anh—”"
+    },
+    {
+      "id": "c021_p0125",
+      "en": "“There’s something beyond subtlety,” she said. “We must have a place in our awareness to perceive what we can’t preconceive. That’s why . . . my mother spoke to me often of Jessica. At the last, when we were both reconciled to the inner exchange, she said many things.” Ghanima sighed.",
+      "vi": "“Có một điều gì đó vượt lên trên sự tinh tế,” cô nói. “Chúng ta phải có một khoảng trống trong nhận thức để có thể cảm nhận những gì ta không thể định hình trước. Đó là lý do tại sao... mẹ ta thường hay nói với ta về Jessica. Vào phút cuối, khi cả hai chúng ta đã hòa giải với sự trao đổi nội tâm, bà đã nói rất nhiều điều.” Ghanima thở dài."
+    },
+    {
+      "id": "c021_p0126",
+      "en": "“We *know* she’s our grandmother,” he said. “You were with her for hours yesterday. Is that why—”",
+      "vi": "“Chúng ta *biết* bà ấy là bà của chúng ta mà,” cậu nói. “Em đã ở bên bà ấy hàng giờ liền ngày hôm qua. Có phải vì thế mà—”"
+    },
+    {
+      "id": "c021_p0127",
+      "en": "“If we allow it, our *knowing* will determine how we react to her,” Ghanima said. “That’s what my mother kept warning me. She quoted our grandmother once and—” Ghanima touched his arm. “—I heard the echo of it within me in our grandmother’s voice.”",
+      "vi": "“Nếu chúng ta để mặc, sự *hiểu biết* đó sẽ quyết định cách chúng ta phản ứng với bà,” Ghanima nói. “Đó là điều mẹ cứ cảnh báo ta mãi. Mẹ đã trích lời bà của chúng ta một lần và—” Ghanima chạm vào tay cậu. “—ta đã nghe thấy âm vang của nó bên trong mình bằng chính giọng nói của bà.”"
+    },
+    {
+      "id": "c021_p0128",
+      "en": "“Warning you,” Leto said. He found this thought disturbing. Was nothing in this world dependable?",
+      "vi": "“Cảnh báo em,” Leto nói. Cậu thấy ý nghĩ này thật phiền toái. Chẳng lẽ trên thế giới này không có gì là đáng tin cậy sao?"
+    },
+    {
+      "id": "c021_p0129",
+      "en": "“Most deadly errors arise from obsolete assumptions,” Ghanima said. “That’s what my mother kept quoting.”",
+      "vi": "“Những sai lầm chí mạng nhất đều bắt nguồn từ những giả định lỗi thời,” Ghanima nói. “Đó là câu mà mẹ cứ trích dẫn hoài.”"
+    },
+    {
+      "id": "c021_p0130",
+      "en": "“That’s pure Bene Gesserit.”",
+      "vi": "“Đúng chất Bene Gesserit thuần túy.”"
+    },
+    {
+      "id": "c021_p0131",
+      "en": "“If . . . if Jessica has gone back to the Sisterhood completely . . .”",
+      "vi": "“Nếu... nếu Jessica đã quay lại hoàn toàn với Hội Chị Em...”"
+    },
+    {
+      "id": "c021_p0132",
+      "en": "“That’d be very dangerous to us,” he said, completing the thought. “We carry the blood of their Kwisatz Haderach—their male Bene Gesserit.”",
+      "vi": "“Đó sẽ là điều rất nguy hiểm cho chúng ta,” cậu nói, tiếp lời cho ý nghĩ đó. “Chúng ta mang dòng máu của Kwisatz Haderach thuộc về họ—gã đàn ông Bene Gesserit của họ.”"
+    },
+    {
+      "id": "c021_p0133",
+      "en": "“They won’t abandon that search,” she said, “but they may abandon us. Our grandmother could be the instrument.”",
+      "vi": "“Họ sẽ không từ bỏ cuộc tìm kiếm đó,” cô nói, “nhưng họ có thể từ bỏ chúng ta. Bà của chúng ta có thể là công cụ.”"
+    },
+    {
+      "id": "c021_p0134",
+      "en": "“There’s another way,” he said.",
+      "vi": "“Vẫn còn một cách khác,” cậu nói."
+    },
+    {
+      "id": "c021_p0135",
+      "en": "“Yes—the two of us . . . mated. But they know what recessives might complicate that pairing.”",
+      "vi": "“Phải—chúng ta... kết đôi với nhau. Nhưng họ thừa biết những gen lặn nào có thể làm phức tạp thêm sự kết hợp đó.”"
+    },
+    {
+      "id": "c021_p0136",
+      "en": "“It’s a gamble they must’ve discussed.”",
+      "vi": "“Đó là một canh bạc hẳn là họ đã bàn tính.”"
+    },
+    {
+      "id": "c021_p0137",
+      "en": "“And with our grandmother, at that. I don’t like that way.”",
+      "vi": "“Và lại còn thông qua bà của chúng ta nữa chứ. Ta không thích con đường đó chút nào.”"
+    },
+    {
+      "id": "c021_p0138",
+      "en": "“Nor I.”",
+      "vi": "“Anh cũng vậy.”"
+    },
+    {
+      "id": "c021_p0139",
+      "en": "“Still, it’s not the first time a royal line has tried to . . .”",
+      "vi": "“Dẫu vậy, đây chẳng phải là lần đầu tiên một dòng dõi hoàng gia cố gắng...”"
+    },
+    {
+      "id": "c021_p0140",
+      "en": "“It repels me,” he said, shuddering.",
+      "vi": "“Nó làm anh thấy ghê tởm,” cậu nói, rùng mình."
+    },
+    {
+      "id": "c021_p0141",
+      "en": "She felt the movement, fell silent.",
+      "vi": "Con bé cảm nhận được cử động ấy, liền im bặt."
+    },
+    {
+      "id": "c021_p0142",
+      "en": "“Power,” he said.",
+      "vi": "“Sức mạnh,” cậu nói."
+    },
+    {
+      "id": "c021_p0143",
+      "en": "And in that strange alchemy of their similarities she knew where his thoughts had been. “The power of the Kwisatz Haderach must fail,” she agreed.",
+      "vi": "Và trong thứ thuật giả kim kỳ lạ của sự tương đồng giữa họ, con bé biết suy nghĩ của cậu đang đặt ở đâu. “Sức mạnh của Kwisatz Haderach ắt phải sụp đổ,” con bé đồng tình."
+    },
+    {
+      "id": "c021_p0144",
+      "en": "“Used in their way,” he said.",
+      "vi": "“Nếu bị lợi dụng theo cách của chúng,” cậu nói."
+    },
+    {
+      "id": "c021_p0145",
+      "en": "In that instant, day came to the desert beyond their vantage point. They sensed the heat beginning. Colors leaped forth from the plantings beneath the cliff. Grey-green leaves sent spiked shadows along the ground. The low morning light of Dune’s silvery sun revealed the verdant oasis full of golden and purple shadows in the well of the sheltering cliffs.",
+      "vi": "Ngay khoảnh khắc đó, ánh ngày tràn xuống vùng sa mạc bên ngoài vị trí quan sát của họ. Họ cảm nhận được cái nóng bắt đầu bốc lên. Những sắc màu bật nở từ các thảm thực vật bên dưới vách đá. Những chiếc lá xanh xám tung ra những chiếc bóng sắc nhọn dọc theo mặt đất. Ánh sáng sớm mờ ảo của mặt trời bạc trên hành tinh Dune hé lộ ốc đảo xanh tươi tràn ngập những chiếc bóng sắc vàng và tía nằm trong lòng vách đá che chở."
+    },
+    {
+      "id": "c021_p0146",
+      "en": "Leto stood, stretched.",
+      "vi": "Leto đứng dậy, vươn vai."
+    },
+    {
+      "id": "c021_p0147",
+      "en": "“The Golden Path, then,” Ghanima said, and she spoke as much to herself as to him, knowing how their father’s last vision met and melted into Leto’s dreams.",
+      "vi": "“Vậy là Con đường Vàng sao,” Ghanima nói, và con bé nói với chính mình nhiều hơn là với cậu, khi biết rõ tầm nhìn cuối cùng của người cha đã hòa quyện và tan chảy vào những giấc mơ của Leto ra sao."
+    },
+    {
+      "id": "c021_p0148",
+      "en": "Something brushed against the moisture seals behind them and voices could be heard murmuring there.",
+      "vi": "Có cái gì đó khẽ lướt qua các lớp đệm chắn ẩm phía sau họ và những giọng nói thì thầm có thể vang lên ở đó."
+    },
+    {
+      "id": "c021_p0149",
+      "en": "Leto reverted to the ancient language they used for privacy: “L’ii ani howr samis sm’kwi owr samit sut.”",
+      "vi": "Leto chuyển sang thứ ngôn ngữ cổ mà họ vẫn dùng để giữ sự riêng tư: “L’ii ani howr samis sm’kwi owr samit sut.”"
+    },
+    {
+      "id": "c021_p0150",
+      "en": "That was where the decision lodged itself in their awareness. Literally: *We will accompany each other into deathliness, though only one may return to report it.*",
+      "vi": "Đó là nơi quyết định neo đậu vào nhận thức của họ. Theo nghĩa đen: *Chúng ta sẽ cùng nhau bước vào cõi chết, dẫu chỉ có một người trở về để báo tin.*"
+    },
+    {
+      "id": "c021_p0151",
+      "en": "Ghanima stood then and, together, they returned through the moisture seals to the sietch, where the guards roused themselves and fell in behind as the twins headed toward their own quarters. The throngs parted before them with a difference on this morning, exchanging glances with the guards. Spending the night alone above the desert was an old Fremen custom for the holy sages. All the Uma had practiced this form of vigil. Paul Muad’Dib had done it . . . and Alia. Now the royal twins had begun.",
+      "vi": "Ghanima bấy giờ mới đứng lên và, cùng nhau, họ quay trở lại sietch qua các lớp đệm chắn ẩm, nơi các lính gác choàng tỉnh và nhập hàng ngũ đi phía sau khi cặp song sinh tiến về khu vực sinh sống của riêng mình. Đám đông rẽ ra trước mặt họ với một thái độ khác thường vào buổi sáng hôm nay, trao nhau những ánh nhìn với lính gác. Việc trải qua một đêm một mình trên sa mạc vốn là một phong tục lâu đời của người Fremen dành cho các bậc hiền triết thánh thiện. Tất cả các Uma đều từng thực hiện hình thức canh thức này. Paul Muad’Dib đã từng làm thế... và Alia. Giờ đây, cặp song sinh hoàng gia đã bắt đầu."
+    },
+    {
+      "id": "c021_p0152",
+      "en": "Leto noted the difference, mentioned it to Ghanima.",
+      "vi": "Leto nhận ra sự khác biệt đó, bèn nhắc đến nó với Ghanima."
+    },
+    {
+      "id": "c021_p0153",
+      "en": "“They don’t know what we’ve decided for them,” she said. “They don’t really know.”",
+      "vi": "“Họ không biết chúng ta đã định đoạt điều gì cho họ,” con bé nói. “Họ thực sự không biết.”"
+    },
+    {
+      "id": "c021_p0154",
+      "en": "Still in the private language, he said: “It requires the most fortuitous beginning.”",
+      "vi": "Vẫn dùng thứ ngôn ngữ riêng tư, cậu nói: “Nó đòi hỏi một sự khởi đầu vô cùng thuận lợi.”"
+    },
+    {
+      "id": "c021_p0155",
+      "en": "Ghanima hesitated a moment to form her thoughts. Then: “In that time, mourning for the sibling, it must be exactly real—even to the making of the tomb. The heart must follow the sleep lest there be no awakening.”",
+      "vi": "Ghanima ngập ngừng giây lát để sắp xếp suy nghĩ. Rồi: “Trong khoảng thời gian đó, nỗi tiếc thương cho người anh em, nó phải thật hoàn toàn — thậm chí đến cả việc dựng lăng mộ. Trái tim phải đi theo giấc ngủ nếu không muốn chẳng có sự tỉnh thức nào diễn ra.”"
+    },
+    {
+      "id": "c021_p0156",
+      "en": "In the ancient tongue it was an extremely convoluted statement, employing a pronominal object separated from the infinitive. It was a syntax which allowed each set of internal phrases to turn upon itself, becoming several different meanings, all definite and quite distinct but subtly interrelated. In part, what she had said was that they risked death with Leto’s plan and, real or simulated, it made no difference. The resultant change would be like death, literally: “funeral murder.” And there was an added meaning to the whole which pointed accusatively at whoever *survived* to report, that is: *act out the living part.* Any misstep there would negate the entire plan, and Leto’s Golden Path would become a dead end.",
+      "vi": "Trong ngôn ngữ cổ, đó là một phát ngôn cực kỳ rắc rối, sử dụng một đại từ làm tân ngữ tách rời khỏi động từ nguyên thể. Đó là một cấu trúc cú pháp cho phép mỗi tập hợp cụm từ bên trong tự xoay chuyển, biến thành nhiều ý nghĩa khác nhau, tất cả đều rõ ràng và khá rác biệt nhưng lại liên kết chặt chẽ một cách tinh tế. Một phần, điều con bé muốn nói là họ đang đánh cược với cái chết bằng kế hoạch của Leto, và dù là thật hay giả đi nữa thì cũng chẳng có gì khác biệt. Sự thay đổi hệ quả sẽ giống như cái chết, theo nghĩa đen: “án mạng tang lễ.” Và còn có một tầng ý nghĩa bổ sung cho toàn bộ sự việc nhằm chỉ trích bằng cái nhìn buộc tội đối với bất kỳ ai *sống sót* để báo cáo, tức là: *diễn trọn vai diễn sự sống.* Bất kỳ một bước hụt chân nào ở đó cũng sẽ phủ nhận toàn bộ kế hoạch, và Con đường Vàng của Leto sẽ trở thành một ngõ cụt."
+    },
+    {
+      "id": "c021_p0157",
+      "en": "“Extremely delicate,” Leto agreed. He parted the hangings for them as they entered their own anteroom.",
+      "vi": "“Cực kỳ mong manh,” Leto đồng tình. Cậu vén những tấm rèm cho họ bước vào phòng khách riêng."
+    },
+    {
+      "id": "c021_p0158",
+      "en": "Activity among their attendants paused only for a heartbeat as the twins crossed to the arched passage which led into the quarters assigned to the Lady Jessica.",
+      "vi": "Hoạt động của các người hầu cận chỉ khựng lại trong tích tắc khi cặp song sinh bước qua lối đi có mái vòm dẫn vào các căn phòng được giao cho Phu nhân Jessica."
+    },
+    {
+      "id": "c021_p0159",
+      "en": "“You are not Osiris,” Ghanima reminded him.",
+      "vi": "“Anh không phải Osiris,” Ghanima nhắc nhở cậu."
+    },
+    {
+      "id": "c021_p0160",
+      "en": "“Nor will I try to be.”",
+      "vi": "“Và anh cũng sẽ không cố làm thế.”"
+    },
+    {
+      "id": "c021_p0161",
+      "en": "Ghanima took his arm to stop him. “Alia darsatay haunus m’smow,” she warned.",
+      "vi": "Ghanima nắm lấy cánh tay để cản cậu lại. “Alia darsatay haunus m’smow,” cô cảnh báo."
+    },
+    {
+      "id": "c021_p0162",
+      "en": "Leto stared into his sister’s eyes. Indeed, Alia’s actions did give off a foul smell which their grandmother must have noted. He smiled appreciatively at Ghanima. She had mixed the ancient tongue with Fremen superstition to call up a most basic tribal omen. *M’smow*, the foul odor of a summer night, was the harbinger of death at the hands of demons. And Isis had been the demon-goddess of death to the people whose tongue they now spoke.",
+      "vi": "Leto đăm đăm nhìn vào đôi mắt của em gái. Quả thực, những hành động của Alia đã tỏa ra một thứ mùi hôi thối mà hẳn là người bà của họ đã nhận ra. Cậu mỉm cười tán thưởng với Ghanima. Con bé đã pha trộn ngôn ngữ cổ xưa với sự mê tín của người Fremen để gọi lên một điềm báo bộ tộc cơ bản nhất. *M’smow*, thứ mùi hôi thối của một đêm hè, chính là điềm báo về cái chết dưới bàn tay của các ác quỷ. Và Isis từng là nữ thần ác quỷ mang lại cái chết đối với dân tộc mà ngôn ngữ của họ đang được sử dụng."
+    },
+    {
+      "id": "c021_p0163",
+      "en": "“We Atreides have a reputation for audacity to maintain,” he said.",
+      "vi": "“Chúng ta, những người thuộc gia tộc Atreides, có tiếng là gan dạ cần phải duy trì,” cậu nói."
+    },
+    {
+      "id": "c021_p0164",
+      "en": "“So we’ll *take* what we need,” she said.",
+      "vi": "“Vậy thì chúng ta sẽ *chiếm lấy* những gì mình cần,” con bé nói."
+    },
+    {
+      "id": "c021_p0165",
+      "en": "“It’s that or become petitioners before our own Regency,” he said. “Alia would enjoy that.”",
+      "vi": "“Không thế thì phải cúi đầu làm kẻ thỉnh cầu trước chính Hội đồng Nhiếp chính của chúng ta,” cậu nói. “Alia hẳn sẽ thích thú lắm đây.”"
+    },
+    {
+      "id": "c021_p0166",
+      "en": "“But our plan . . .” She let it trail off.",
+      "vi": "“Nhưng kế hoạch của chúng ta . . .” Con bé bỏ lửng câu nói."
+    },
+    {
+      "id": "c021_p0167",
+      "en": "*Our plan,* he thought. She shared it completely now. He said: “I think of our plan as the toil of the shaduf.”",
+      "vi": "*Kế hoạch của chúng ta,* cậu nghĩ. Giờ đây con bé đã hoàn toàn đồng lòng với nó. Cậu nói: “Anh coi kế hoạch của chúng ta như công việc lao nhọc của chiếc gầu sào shaduf.”"
+    },
+    {
+      "id": "c021_p0168",
+      "en": "Ghanima glanced back at the anteroom through which they’d passed, smelling the furry odors of morning with their sense of eternal beginning. She liked the way Leto had employed their private language. *Toil of the shaduf.* It was a pledge. He’d called their plan agricultural work of a very menial kind: fertilizing, irrigating, weeding, transplanting, pruning—yet with the Fremen implication that this labor occurred simultaneously in Another World where it symbolized cultivating the richness of the soul.",
+      "vi": "Ghanima liếc nhìn lại phòng chờ mà họ vừa đi qua, ngửi thấy những mùi hương ngai ngái của buổi sớm mai mang theo cảm giác khởi đầu vĩnh cửu. Con bé thích cách Leto sử dụng thứ ngôn ngữ riêng tư của họ. *Công việc lao nhọc của chiếc gầu sào shaduf.* Đó là một lời cam kết. Cậu đã gọi kế hoạch của họ là công việc đồng áng ở cấp độ rất thấp kém: bón phân, tưới tiêu, làm cỏ, cấy trồng, tỉa cành—nhưng mang ngụ ý của người Fremen rằng công việc lao động này diễn ra đồng thời ở Một Thế Giới Khác, nơi nó tượng trưng cho việc vun xới sự phong phú của tâm hồn."
+    },
+    {
+      "id": "c021_p0169",
+      "en": "Ghanima studied her brother as they hesitated here in the rock passage. It had grown increasingly obvious to her that he was pleading on two levels: one, for the Golden Path of his vision and their father’s, and two, that she allow him free reign to carry out the extremely dangerous myth-creation which the plan generated. This frightened her. Was there more to his private vision that he had not shared? Could he see himself as the potentially deified figure to lead humankind into a rebirth—like father, like son? The cult of Muad’Dib had turned sour, fermenting in Alia’s mismanagement and the unbridled license of a military priesthood which rode the Fremen power. Leto wanted regeneration.",
+      "vi": "Ghanima chăm chú quan sát người anh sinh đôi khi họ chần chừ tại đây trong lối đi bằng đá. Con bé ngày càng nhận thấy rõ ràng hơn rằng cậu đang nài nỉ trên hai tầng mức: một là vì Con Đường Vàng trong tầm nhìn của cậu và của cha họ, và hai là để con bé cho phép cậu toàn quyền thực hiện việc tạo dựng huyền thoại cực kỳ nguy hiểm mà kế hoạch đó sinh ra. Điều này khiến con bé hoảng sợ. Liệu còn điều gì sâu kín hơn trong tầm nhìn riêng tư của cậu mà cậu chưa chia sẻ? Liệu cậu có thể tự coi mình là nhân vật tiềm năng được tôn sinh như vị thần để dẫn dắt nhân loại bước vào một cuộc tái sinh—cha nào con nấy? Sùng bái Muad’Dib đã trở nên cay đắng, lên men trong sự quản lý tồi tệ của Alia và sự buông thả không bờ bến của một tầng lớp giáo sĩ quân phiệt đang cưỡi trên quyền lực của người Fremen. Leto muốn sự canh tân."
+    },
+    {
+      "id": "c021_p0170",
+      "en": "*He’s hiding something from me,* she realized.",
+      "vi": "*Anh ấy đang giấu mình điều gì đó,* con bé nhận ra."
+    },
+    {
+      "id": "c021_p0171",
+      "en": "She reviewed what he had told her of his dream. It held such iridescent reality that he might walk around for hours afterward in a daze. The dream never varied, he said.",
+      "vi": "Con bé ôn lại những gì cậu đã kể cho mình nghe về giấc mơ của cậu. Nó mang một sự thực rực rỡ sắc cầu vồng đến mức sau đó cậu có thể đi lại suốt nhiều giờ trong trạng thái ngẩn ngơ. Giấc mơ không bao giờ thay đổi, cậu nói."
+    },
+    {
+      "id": "c021_p0172",
+      "en": "*“I am on sand in bright yellow daylight, yet there is no sun. Then I realize that I am the sun. My light shines out as a Golden Path. When I realize this, I move out of myself. I turn, expecting to see myself as the sun. But I am not the sun; I am a stick figure, a child’s drawing with zigzag lightning lines for eyes, stick legs and stick arms. There is a scepter in my left hand, and it’s a real scepter—much more detailed in its reality than the stick figure which holds it. The scepter moves, and this terrifies me. As it moves, I feel myself awaken, yet I know I’m still dreaming. I realize then that my skin is encased in something—an armor which moves as my skin moves. I cannot see this armor, but I feel it. My terror leaves me then, for this armor gives me the strength of ten thousand men.”*",
+      "vi": "*“Ta đang đứng trên cát dưới ánh ban ngày vàng rực, thế nhưng lại chẳng có mặt trời. Rồi ta nhận ra rằng chính ta là mặt trời. Ánh sáng của ta chiếu rọi ra như một Con Đường Vàng. Khi ta nhận ra điều này, ta bước ra khỏi bản thân mình. Ta quay lại, mong được nhìn thấy chính mình trong hình hài mặt trời. Nhưng ta không phải mặt trời; ta chỉ là một hình nhân que, một bức vẽ của trẻ con với đôi mắt là những đường chớp giật zic-zac, đôi chân que và đôi tay que. Có một chiếc vương trượng trong tay trái của ta, và đó là một chiếc vương trượng thực sự—có độ chi tiết chân thực hơn rất nhiều so với hình nhân que đang cầm nó. Chiếc vương trượng chuyển động, và điều này khiến ta khiếp sợ. Khi nó chuyển động, ta cảm thấy bản thân mình tỉnh giấc, dù vẫn biết rằng mình đang mơ. Khi ấy ta nhận ra lớp da của mình được bọc kín trong thứ gì đó—một bộ giáp chuyển động theo từng cử động của da thịt ta. Ta không thể nhìn thấy bộ giáp này, nhưng ta cảm nhận được nó. Nỗi sợ hãi của ta liền tan biến, bởi bộ giáp này ban cho ta sức mạnh của mười ngàn người.”*"
+    },
+    {
+      "id": "c021_p0173",
+      "en": "As Ghanima stared at him, Leto tried to pull away, to continue their course toward Jessica’s quarters. Ghanima resisted.",
+      "vi": "Khi Ghanima đăm đăm nhìn cậu, Leto cố vùng ra, để tiếp tục bước đi về phía các căn phòng của Jessica. Ghanima chống cự."
+    },
+    {
+      "id": "c021_p0174",
+      "en": "“This Golden Path could be no better than any other path,” she said.",
+      "vi": "“Con Đường Vàng này chưa chắc đã tốt hơn bất kỳ con đường nào khác,” con bé nói."
+    },
+    {
+      "id": "c021_p0175",
+      "en": "Leto looked at the rock floor between them, feeling the strong return of Ghanima’s doubts. “I must do it,” he said.",
+      "vi": "Leto nhìn xuống sàn đá giữa hai người, cảm nhận sự trở lại mạnh mẽ từ những hoài nghi của Ghanima. “Anh buộc phải làm thế,” cậu nói."
+    },
+    {
+      "id": "c021_p0176",
+      "en": "“Alia is possessed,” she said. “That could happen to us. It could already have happened and we might not know it.”",
+      "vi": "“Alia đã bị tà ma chiếm hữu,” con bé nói. “Điều đó cũng có thể xảy ra với chúng ta. Thậm chí nó có thể đã xảy ra rồi mà chúng ta còn chẳng hay biết.”"
+    },
+    {
+      "id": "c021_p0177",
+      "en": "“No.” He shook his head, met her gaze. “Alia resisted. That gave the powers within her their strength. By her own strength she was overcome. We’ve dared to search within, to seek out the old languages and the old knowledge. We’re already amalgams of those lives within us. We don’t resist; we ride with them. This was what I learned from our father last night. It’s what I had to learn.”",
+      "vi": "“Không.” Cậu lắc đầu, bắt gặp ánh mắt con bé. “Alia đã chống cự. Chính điều đó đã tiếp sức cho những thế lực bên trong cô ấy. Bằng chính sức mạnh của mình, cô ấy đã bị khuất phục. Chúng ta đã dám tìm kiếm bên trong, để truy tầm những ngôn ngữ cũ và tri thức cũ. Chúng ta vốn đã là sự hợp nhất của những sinh mệnh bên trong đó rồi. Chúng ta không chống cự; chúng ta nương theo họ. Đó là những gì anh đã học được từ cha chúng ta đêm qua. Đó là điều anh buộc phải học.”"
+    },
+    {
+      "id": "c021_p0178",
+      "en": "“He said nothing of that within me.”",
+      "vi": "“Ngài chẳng nói điều đó với em bên trong này.”"
+    },
+    {
+      "id": "c021_p0179",
+      "en": "“You listened to our mother. It’s what we—”",
+      "vi": "“Em đã lắng nghe mẹ chúng ta. Đó là những gì chúng ta—”"
+    },
+    {
+      "id": "c021_p0180",
+      "en": "“And I almost lost.”",
+      "vi": "“Và suýt chút nữa em đã gục ngã.”"
+    },
+    {
+      "id": "c021_p0181",
+      "en": "“Is she still strong within you?” Fear tightened his face.",
+      "vi": "“Bà ấy vẫn còn mạnh mẽ bên trong em chứ?” Nỗi sợ hãi làm cơ mặt cậu thắt lại."
+    },
+    {
+      "id": "c021_p0182",
+      "en": "“Yes . . . but now I think she guards me with her love. You were very good when you argued with her.” And Ghanima thought about the reflected mother-within, said: “Our mother exists now for me in the *alam al-mythal* with the others, but she has tasted the fruit of hell. Now I can listen to her without fear. As to the others . . .”",
+      "vi": "“Có... nhưng giờ em nghĩ bà đang bảo vệ em bằng tình yêu của mình. Anh đã làm rất tốt khi tranh luận với bà.” Và Ghanima nghĩ về bóng hình người mẹ-ở-trong, nói: “Mẹ chúng ta giờ đây hiện hữu trong em tại vùng *alam al-mythal* cùng những người khác, nhưng bà đã nếm trải trái cấm của địa ngục. Giờ đây em có thể lắng nghe bà mà không còn sợ hãi. Còn về những người khác...”"
+    },
+    {
+      "id": "c021_p0183",
+      "en": "“Yes,” he said. “And I listened to my father, but I think I’m really following the counsel of the grandfather for whom I was named. Perhaps the name makes it easy.”",
+      "vi": "“Đúng vậy,” cậu nói. “Và anh đã lắng nghe cha mình, nhưng anh nghĩ thực ra anh đang tuân theo lời khuyên của người ông mà anh được đặt theo tên ông. Có lẽ cái tên khiến mọi thứ trở nên dễ dàng hơn.”"
+    },
+    {
+      "id": "c021_p0184",
+      "en": "“Are you counseled to speak to our grandmother of the Golden Path?”",
+      "vi": "“Anh có được khuyên nên nói với bà cố của chúng ta về Con đường Vàng không?”"
+    },
+    {
+      "id": "c021_p0185",
+      "en": "Leto waited while an attendant pressed past them with a basket-tray carrying the Lady Jessica’s breakfast. A strong smell of spice filled the air as the attendant passed.",
+      "vi": "Leto chờ đợi trong lúc một người hầu lách qua họ với chiếc khay đựng bữa sáng của Phu nhân Jessica. Một mùi hương liệu nồng đượm tràn ngập bầu không khí khi người hầu đi qua."
+    },
+    {
+      "id": "c021_p0186",
+      "en": "“She lives in us and in her own flesh,” Leto said. “Her counsel can be consulted twice.”",
+      "vi": "“Bà ấy sống trong chúng ta và trong chính thể xác của bà,” Leto nói. “Lời khuyên của bà có thể được thỉnh cầu hai lần.”"
+    },
+    {
+      "id": "c021_p0187",
+      "en": "“Not by me,” Ghanima protested. “I’m not risking that again.”",
+      "vi": "“Em thì không,” Ghanima phản đối. “Em không mạo hiểm điều đó một lần nữa đâu.”"
+    },
+    {
+      "id": "c021_p0188",
+      "en": "“Then by me.”",
+      "vi": "“Vậy thì để anh.”"
+    },
+    {
+      "id": "c021_p0189",
+      "en": "“I thought we agreed that she’s gone back to the Sisterhood.”",
+      "vi": "“Em cứ tưởng chúng ta đồng ý rằng bà đã quay về với Hội Chị em rồi chứ.”"
+    },
+    {
+      "id": "c021_p0190",
+      "en": "“Indeed. Bene Gesserit at her beginning, her own creature in the middle, and Bene Gesserit at the end. But remember that she, too, carries Harkonnen blood and is closer to it than we are, that she has experienced a form of this inner sharing which we have.”",
+      "vi": "“Quả thực là vậy. Khởi đầu là Bene Gesserit, ở giữa là tạo vật của chính mình, và kết thúc là Bene Gesserit. Nhưng hãy nhớ rằng bà ấy cũng mang dòng máu Harkonnen và gần gũi với nó hơn chúng ta, rằng bà đã trải nghiệm một hình thức chia sẻ nội tâm tương tự như chúng ta.”"
+    },
+    {
+      "id": "c021_p0191",
+      "en": "“A very shallow form,” Ghanima said. “And you haven’t answered my question.”",
+      "vi": "“Một hình thức rất nông cạn,” Ghanima nói. “Và anh vẫn chưa trả lời câu hỏi của em.”"
+    },
+    {
+      "id": "c021_p0192",
+      "en": "“I don’t think I’ll mention the Golden Path.”",
+      "vi": "“Anh không nghĩ mình sẽ nhắc đến Con đường Vàng.”"
+    },
+    {
+      "id": "c021_p0193",
+      "en": "“I may.”",
+      "vi": "“Em có thể đấy.”"
+    },
+    {
+      "id": "c021_p0194",
+      "en": "“Ghani!”",
+      "vi": "“Ghani!”"
+    },
+    {
+      "id": "c021_p0195",
+      "en": "“We don’t need any more Atreides gods! We need a space for some humanity!”",
+      "vi": "“Chúng ta không cần thêm bất kỳ vị thần Atreides nào nữa! Chúng ta cần chỗ cho chút tính người!”"
+    },
+    {
+      "id": "c021_p0196",
+      "en": "“Have I ever denied it?”",
+      "vi": "“Anh đã bao giờ chối bỏ điều đó đâu?”"
+    },
+    {
+      "id": "c021_p0197",
+      "en": "“No.” She took a deep breath and looked away from him. Attendants peered in at them from the anteroom, hearing the argument by its tone but unable to understand the ancient words.",
+      "vi": "“Không.” Cô hít một hơi thật sâu và quay mặt đi chỗ khác. Những người hầu ngó vào họ từ phòng chờ, nghe thấy cuộc cãi vã qua giọng điệu nhưng không thể hiểu nổi những từ ngữ cổ xưa."
+    },
+    {
+      "id": "c021_p0198",
+      "en": "“We have to do it,” he said. “If we fail to act, we might just as well fall upon our knives.” He used the Fremen form which carried the meaning of “spill our water into the tribal cistern.”",
+      "vi": "“Chúng ta buộc phải làm vậy,” cậu nói. “Nếu chúng ta không hành động, chẳng khác nào tự đâm vào dao của mình.” Cậu dùng cách nói của người Fremen mang ý nghĩa “đổ nước của chúng ta vào bể chứa của bộ tộc.”"
+    },
+    {
+      "id": "c021_p0199",
+      "en": "Once more Ghanima looked at him. She was forced to agree. But she felt trapped within a construction of many walls. They both knew a day of reckoning lay across their path no matter what they did. Ghanima knew this with a certainty reinforced by the data garnered from those other memory-lives, but now she feared the strength which she gave those other psyches by using the data of their experiences. They lurked like harpies within her, shadow demons waiting in ambush.",
+      "vi": "Một lần nữa Ghanima nhìn cậu. Cô buộc phải đồng ý. Nhưng cô cảm thấy bị kẹt trong một cấu trúc dựng lên từ vô số bức cảng. Cả hai đều biết một ngày phán xét đang chờ sẵn trên con đường của họ bất kể họ làm gì. Ghanima biết điều này với sự chắc chắn được củng cố bởi dữ liệu thu thập từ những cuộc đời ký ức khác kia, nhưng giờ đây cô lại sợ hãi sức mạnh mà cô trao cho những thể tâm lý đó khi sử dụng dữ liệu từ trải nghiệm của họ. Chúng ẩn náu như những con quỷ chim mỏ quạ bên trong cô, những linh hồn bóng tối đang mai phục."
+    },
+    {
+      "id": "c021_p0200",
+      "en": "Except for her mother, who had held the fleshly power and had renounced it. Ghanima still felt shaken by that inner struggle, knowing she would have lost but for Leto’s persuasiveness.",
+      "vi": "Ngoại trừ người mẹ của họ, người từng nắm giữ quyền lực thể xác nhưng đã từ bỏ nó. Ghanima vẫn cảm thấy chấn động trước cuộc đấu tranh nội tâm đó, biết rằng cô đã thất bại nếu không nhờ sự thuyết phục của Leto."
+    },
+    {
+      "id": "c021_p0201",
+      "en": "Leto said his Golden Path led out of this trap. Except for the nagging realization that he withheld something from his vision, she could only accept his sincerity. He needed her fertile creativity to enrich the plan.",
+      "vi": "Leto nói rằng Con Đường Vàng sẽ dẫn lối thoát khỏi cạm bẫy này. Ngoại trừ nỗi hoài nghi day dứt rằng cậu đang giấu giếm điều gì đó khỏi tầm nhìn của mình, cô chỉ có thể chấp nhận sự chân thành của cậu. Cậu cần sự sáng tạo phong phú của cô để làm phong phú thêm kế hoạch."
+    },
+    {
+      "id": "c021_p0202",
+      "en": "“We’ll be tested,” he said, knowing where her doubts led.",
+      "vi": "“Chúng ta sẽ phải trải qua thử thách,” cậu nói, thấu hiểu ngọn nguồn những hoài nghi của cô."
+    },
+    {
+      "id": "c021_p0203",
+      "en": "“Not in the spice.”",
+      "vi": "“Không phải trong hương liệu chứ.”"
+    },
+    {
+      "id": "c021_p0204",
+      "en": "“Perhaps even there. Surely, in the desert and in the Trial of Possession.”",
+      "vi": "“Có lẽ cả trong đó nữa. Chắc chắn là có, cả chốn sa mạc và trong Thử Thách Chiếm Hữu.”"
+    },
+    {
+      "id": "c021_p0205",
+      "en": "“You never mentioned the Trial of Possession!” she accused. “Is that part of your dream?”",
+      "vi": "“Anh chưa từng nhắc đến Thử Thách Chiếm Hữu!” cô trách móc. “Đó là một phần trong giấc mơ của anh sao?”"
+    },
+    {
+      "id": "c021_p0206",
+      "en": "He tried to swallow in a dry throat, cursed this betrayal. “Yes.”",
+      "vi": "Cậu cố nuốt khan qua cổ họng khô khốc, nguyền rủa sự phản bội này. “Đúng vậy.”"
+    },
+    {
+      "id": "c021_p0207",
+      "en": "“Then we will be . . . possessed?”",
+      "vi": "“Vậy chúng ta sẽ bị... chiếm hữu sao?”"
+    },
+    {
+      "id": "c021_p0208",
+      "en": "“No.”",
+      "vi": "“Không.”"
+    },
+    {
+      "id": "c021_p0209",
+      "en": "She thought about the Trial—that ancient Fremen examination whose ending most often brought hideous death. Then this plan had other complexities. It would take them onto an edge where a plunge to either side might not be countenanced by the human mind and that mind remain sane.",
+      "vi": "Cô nghĩ về Thử Thách đó—bài kiểm tra cổ xưa của người Fremen mà cái kết của nó phần lớn mang lại cái chết kinh hoàng. Vậy thì kế hoạch này còn có những sự phức tạp khác. Nó sẽ đưa họ đến một bờ vực mà nếu sảy chân sang bất kỳ phía nào cũng có thể khiến tâm trí con người không thể chịu nổi và không giữ được sự tỉnh táo."
+    },
+    {
+      "id": "c021_p0210",
+      "en": "Knowing where her thoughts meandered, Leto said: “Power attracts the psychotics. Always. That’s what we have to avoid within ourselves.”",
+      "vi": "Thấu hiểu dòng suy nghĩ miên man của cô, Leto nói: “Quyền lực luôn thu hút những kẻ tâm thần. Luôn luôn là vậy. Đó là điều chúng ta phải tránh ở bên trong chính mình.”"
+    },
+    {
+      "id": "c021_p0211",
+      "en": "“You’re sure we won’t be . . . possessed?”",
+      "vi": "“Anh chắc chứ rằng chúng ta sẽ không bị... chiếm hữu chứ?”"
+    },
+    {
+      "id": "c021_p0212",
+      "en": "“Not if we create the Golden Path.”",
+      "vi": "“Không, nếu chúng ta tạo ra Con Đường Vàng.”"
+    },
+    {
+      "id": "c021_p0213",
+      "en": "Still doubtful, she said: “I’ll not bear your children, Leto.”",
+      "vi": "Vẫn còn hoài nghi, cô nói: “Em sẽ không sinh con cho anh đâu, Leto.”"
+    },
+    {
+      "id": "c021_p0214",
+      "en": "He shook his head, suppressing the inner betrayals, lapsed into the royal-formal form of the ancient tongue: “Sister mine, I love you more dearly than myself, but that is not the tender of my desires.”",
+      "vi": "Cậu lắc đầu, kìm nén những nỗi niềm phản bội bên trong, cất lời bằng ngữ điệu trang trọng hoàng gia của ngôn ngữ cổ: “Hỡi người chị yêu dấu, anh yêu em hơn cả bản thân mình, nhưng đó không phải là đích đến của những khát khao nơi anh.”"
+    },
+    {
+      "id": "c021_p0215",
+      "en": "“Very well, then let us return to another argument before we join our grandmother. A knife slipped into Alia might settle most of our problems.”",
+      "vi": "“Được rồi, vậy chúng ta hãy quay lại với một tranh cãi khác trước khi gặp lại bà nội. Một nhát dao lén lút cắm vào người Alia có lẽ sẽ giải quyết được phần lớn rắc rối của chúng ta.”"
+    },
+    {
+      "id": "c021_p0216",
+      "en": "“If you believe that, you believe we can walk in mud and leave no tracks,” he said. “Besides, when has Alia ever given anyone an opportunity?”",
+      "vi": "“Nếu em tin điều đó, nghĩa là em tin chúng ta có thể đi trên bùn mà không để lại vết chân,” cậu nói. “Hơn nữa, từ trước đến nay Alia từng cho ai cơ hội bao giờ chưa?”"
+    },
+    {
+      "id": "c021_p0217",
+      "en": "“There is talk about this Javid.”",
+      "vi": "“Có những lời đồn thổi về gã Javid này.”"
+    },
+    {
+      "id": "c021_p0218",
+      "en": "“Does Duncan show any signs of growing horns?”",
+      "vi": "“Duncan có biểu hiện nào sắp mọc sừng chưa?”"
+    },
+    {
+      "id": "c021_p0219",
+      "en": "Ghanima shrugged. “One poison, two poison.” It was the common label applied to the royal habit of cataloguing companions by their threat to your person, a mark of rulers everywhere.",
+      "vi": "Ghanima nhún vai. “Một kẻ độc dược, hai kẻ độc dược.” Đó là cách gọi quen thuộc dùng để chỉ thói quen của hoàng gia khi liệt kê những kẻ đồng hành theo mức độ đe dọa đối với bản thân, một đặc trưng của những kẻ thống trị ở khắp mọi nơi."
+    },
+    {
+      "id": "c021_p0220",
+      "en": "“We must do it my way,” he said.",
+      "vi": "“Chúng ta phải làm theo cách của anh,” cậu nói."
+    },
+    {
+      "id": "c021_p0221",
+      "en": "“The other way might be cleaner.”",
+      "vi": "“Cách khác có lẽ sẽ gọn gàng hơn.”"
+    },
+    {
+      "id": "c021_p0222",
+      "en": "By her reply, he knew she had finally suppressed her doubts and come around to agreement with his plan. The realization brought him no happiness. He found himself looking at his own hands, wondering if the dirt would cling.",
+      "vi": "Qua câu trả lời của cô, cậu biết rằng con bé cuối cùng đã dập tắt mọi hoài nghi và hoàn toàn đồng tình với kế hoạch của cậu. Sự nhận thức đó chẳng mang lại cho cậu chút hạnh phúc nào. Cậu bất giác nhìn xuống đôi bàn tay mình, tự hỏi liệu bụi bẩn có bám dính lấy chúng không."
+    }
+  ]
+}

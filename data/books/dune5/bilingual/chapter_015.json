@@ -1,0 +1,889 @@
+{
+  "chapter_id": "chapter_015",
+  "source_file": "xhtml/14_Chapter_8.xhtml",
+  "title_en": "Chapter 8",
+  "title_vi": "Chương 8",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c015_p0001",
+      "en": "Ten thousand years since Leto II began his metamorphosis from human into the sandworm of Rakis and historians still argue over his motives. Was he driven by the desire for long life? He lived more than ten times the normal span of three hundred SY, but consider the price he paid. Was it the lure of power? He is called the Tyrant for good reason but what did power bring him that a human might want? Was he driven to save humankind from itself? We have only his own words about his Golden Path to answer this and I cannot accept the self-serving records of Dar-es-Balat. Might there have been other gratifications, which only his experiences would illuminate? Without better evidence the question is moot. We are reduced to saying only that “He did it!” The physical fact alone is undeniable.",
+      "vi": "Mười nghìn năm kể từ khi Leto II bắt đầu quá trình biến đổi từ con người thành con giun cát của Rakis, các sử gia vẫn tiếp tục tranh cãi về động cơ của ngài. Phải chăng ngài bị thôi thúc bởi ham muốn trường thọ? Ngài đã sống hơn gấp mười lần khoảng thời gian ba trăm năm tiêu chuẩn (SY), nhưng hãy nhìn vào cái giá mà ngài đã phải trả. Đó có phải là sức hút của quyền lực? Ngài được gọi là Bạo chúa vì một lý do chính đáng, thế nhưng quyền lực đã mang lại cho ngài điều gì mà một con người có thể mong muốn? Phải chăng ngài bị thúc đẩy để cứu nhân loại khỏi chính họ? Chúng ta chỉ có những lời của chính ngài về Con Đường Vàng để trả lời cho câu hỏi này, và ta không thể chấp nhận những ghi chép tự biện hộ của Dar-es-Balat. Liệu có những sự thỏa mãn nào khác, mà chỉ những trải nghiệm của chính ngài mới có thể làm sáng tỏ? Thiếu đi những bằng chứng xác thực hơn, câu hỏi này vẫn bỏ ngỏ. Chúng ta chỉ đành thốt lên rằng: \"Ngài đã làm điều đó!\" Riêng thực tế vật chất ấy là không thể chối cãi."
+    },
+    {
+      "id": "c015_p0002",
+      "en": "—THE METAMORPHOSIS OF LETO II, 10,000TH ANNIVERSARY PERORATION BY GAUS ANDAUD",
+      "vi": "—SỰ BIẾN ĐỔI CỦA LETO II, BÀI DIỄN VĂN KỶ NIỆM 10.000 NĂM CỦA GAUS ANDAUD"
+    },
+    {
+      "id": "c015_p0003",
+      "en": "Once more, Waff knew he was on lashkar. This time the stakes were as high as they could go. An Honored Matre from the Scattering demanded his presence. A powindah of powindahs! Descendants of Tleilaxu from the Scattering had told him all they could about these terrible women.",
+      "vi": "Một lần nữa, Waff biết rằng mình đang tham gia một chiến dịch *lashkar*. Lần này, mức độ rủi ro đã đẩy lên cao nhất có thể. Một Honored Matre từ Vùng Phân Tán đòi gặp mặt hắn. Một mụ *powindah* của những mụ *powindah*! Những hậu duệ của người Tleilaxu từ Vùng Phân Tán đã kể cho hắn tất cả những gì họ biết về những người phụ nữ khủng khiếp này."
+    },
+    {
+      "id": "c015_p0004",
+      "en": "“Far more terrible than Reverend Mothers of the Bene Gesserit,” they said.",
+      "vi": "\"Đáng sợ hơn nhiều so với các Thánh Mẫu của hội Bene Gesserit,\" họ đã nói vậy."
+    },
+    {
+      "id": "c015_p0005",
+      "en": "*And more numerous,* Waff reminded himself.",
+      "vi": "*Và đông đảo hơn,* Waff tự nhắc nhở bản thân."
+    },
+    {
+      "id": "c015_p0006",
+      "en": "He did not fully trust the returned Tleilaxu descendants, either. Their accents were strange, their manners even stranger and their observances of the rituals questionable. How could they be readmitted to the Great Kehl? What possible rite of ghufran could cleanse them after all these centuries? It was beyond belief that they had kept the Tleilaxu secret down the generations.",
+      "vi": "Hắn cũng không hoàn toàn tin tưởng những hậu duệ Tleilaxu trở về. Giọng điệu của họ kỳ lạ, phong thái còn kỳ lạ hơn, và việc tuân thủ các nghi lễ của họ thì rất đáng ngờ. Làm sao họ có thể được dung nạp trở lại Đại Hội Kehl? Nghi thức *ghufran* nào có thể tẩy uế cho họ sau bao nhiêu thế kỷ đó? Thật khó mà tin rằng họ đã giữ gìn bí mật của người Tleilaxu qua bao thế hệ."
+    },
+    {
+      "id": "c015_p0007",
+      "en": "They were no longer malik-brothers and yet they were the only source of information the Tleilaxu possessed about these returning Lost Ones. And the revelations they had brought! Revelations that had been incorporated in the Duncan Idaho gholas—that was worth all of the risks of contamination by powindah evil.",
+      "vi": "Họ không còn là những người anh em *malik* nữa, tuy nhiên họ lại là nguồn thông tin duy nhất mà người Tleilaxu sở hữu về những Kẻ Lạc Lối đang trở về này. Và những sự thật mà họ mang lại! Những sự thật đã được hợp nhất vào các ghola của Duncan Idaho — điều đó đáng để đánh đổi với mọi rủi ro bị ô uế bởi sự tà ác của *powindah*."
+    },
+    {
+      "id": "c015_p0008",
+      "en": "The meeting place with the Honored Matres was the presumed neutrality of an Ixian no-ship that held a tight orbit around a mutually selected gas giant planet in a mined-out solar system of the old Imperium. The Prophet himself had drained the last of the wealth from this system. New Face Dancers walked as Ixians among the no-ship’s crew but Waff still sweated the first encounter. If these Honored Matres were truly more terrible than the Bene Gesserit witches, would the exchange of Face Dancers for Ixian crewmen be detected?",
+      "vi": "Nơi gặp gỡ với các Honored Matre là một con tàu không gian ẩn danh (no-ship) thuộc phe trung lập giả định, đang duy trì quỹ đạo khép kín xung quanh một hành tinh khí khổng lồ được lựa chọn chung trong một hệ sao đã cạn kiệt tài nguyên khoáng sản của Đế Quốc cũ. Bản thân Tiên Tri đã rút cạn những giọt tài sản cuối cùng từ hệ sao này. Những Vũ công Mặt mới cải trang thành người Ix nằm trong số thành viên phi hành đoàn của tàu không gian ẩn danh, nhưng Waff vẫn đổ mồ hôi hột cho cuộc chạm trán đầu tiên. Nếu những Honored Matre này thực sự đáng sợ hơn các mụ phù thủy Bene Gesserit, liệu việc trao đổi các Vũ công Mặt lấy phi hành đoàn Ix có bị phát hiện không?"
+    },
+    {
+      "id": "c015_p0009",
+      "en": "Selection of this meeting place and the arrangements had put a strain on the Tleilaxu. Was it secure? He reassured himself that he carried two sealed weapons never before seen off the Tleilaxu core planets. The weapons were the painstaking result of long effort by his artificers: two minuscule dart throwers concealed in his sleeves. He had trained with them for years until the flipping of the sleeves and the discharge of the poisoned darts was almost an instinctive reflex.",
+      "vi": "Việc lựa chọn địa điểm gặp gỡ và các sắp xếp đã đặt người Tleilaxu vào một áp lực không nhỏ. Liệu nó có an toàn không? Hắn tự trấn an bản thân rằng hắn mang theo hai thứ vũ khí đã được niêm phong chưa từng xuất hiện bên ngoài các hành tinh lõi của người Tleilaxu. Thứ vũ khí này là kết quả kỳ công sau nhiều nỗ lực của các thợ thủ công của hắn: hai ống phóng phi tiêu nhỏ xíu được giấu trong tay áo. Hắn đã luyện tập với chúng nhiều năm ròng cho đến khi cái vẩy tay áo và việc phóng ra những chiếc phi tiêu tẩm độc gần như trở thành một phản xạ bản năng."
+    },
+    {
+      "id": "c015_p0010",
+      "en": "The walls of the meeting room were properly copper-toned, evidence that they were shielded from Ixian spy devices. But what instruments might the people of the Scattering have developed beyond the Ixian ken?",
+      "vi": "Các bức tường của phòng họp có màu đồng thích hợp, bằng chứng cho thấy chúng đã được che chắn khỏi các thiết bị gián điệp của Ix. Nhưng liệu những con người từ Vùng Phân Tán có phát triển được những công cụ nào vượt ngoài tầm hiểu biết của người Ix hay không?"
+    },
+    {
+      "id": "c015_p0011",
+      "en": "Waff entered the room with a hesitant step. The Honored Matre already was there seated in a leather sling chair.",
+      "vi": "Waff bước vào phòng với những bước chân ngập ngừng. Honored Matre đã có mặt ở đó, ngồi trên một chiếc ghế võng bằng da."
+    },
+    {
+      "id": "c015_p0012",
+      "en": "“You will call me what everyone else calls me,” she greeted him. “Honored Matre.”",
+      "vi": "\"Ngươi sẽ gọi ta bằng cái tên mà tất cả mọi người vẫn gọi ta,\" mụ chào hắn. \"Honored Matre.\""
+    },
+    {
+      "id": "c015_p0013",
+      "en": "He bowed as he had been warned to do. “Honored Matre.”",
+      "vi": "Hắn cúi đầu chào theo đúng những gì đã được cảnh báo. \"Honored Matre.\""
+    },
+    {
+      "id": "c015_p0014",
+      "en": "No hint of hidden powers in her voice. A low contralto with overtones that spoke of disdain for him. She looked like an aged athlete or acrobat, slowed and retired but still maintaining her muscle tone and some of her skills. Her face was tight skin over a skull with prominent cheekbones. The thin-lipped mouth produced a sense of arrogance when she spoke, as though every word were projected downward onto lesser folk.",
+      "vi": "Không có một chút gợi ý nào về sức mạnh tiềm ẩn trong giọng nói của mụ. Một giọng trầm thấp (contralto) với những âm vang ngầm biểu thị sự khinh miệt dành cho hắn. Mụ trông giống như một vận động viên hoặc một nghệ sĩ nhào lộn lớn tuổi, đã chậm chạp và về hưu nhưng vẫn duy trì được cơ bắp cùng một số kỹ năng của mình. Gương mặt mụ là lớp da căng trên một bộ khung xương với đôi gò má nhô cao. Cái miệng mỏng tạo ra cảm giác kiêu ngạo khi mụ cất lời, cứ như thể từng từ thốt ra đều hướng xuống những kẻ thấp kém hơn."
+    },
+    {
+      "id": "c015_p0015",
+      "en": "“Well, come in and sit down!” she commanded, waving at a sling chair facing her.",
+      "vi": "\"Nào, vào đây và ngồi xuống đi!\" mụ ra lệnh, vẫy tay về phía chiếc ghế võng đối diện."
+    },
+    {
+      "id": "c015_p0016",
+      "en": "Waff heard the hatch hiss closed behind him. He was alone with her! She was wearing a snooper. He could see the lead for it going into her left ear. His dart throwers had been sealed and “washed” against snoopers, then maintained at minus 340° Kelvin in a radiation bath for five SY to make them proof against snoopers. Had it been enough?",
+      "vi": "Waff nghe thấy tiếng cửa sập rít lên khép lại sau lưng mình. Hắn chỉ có một mình với mụ! Mụ đang đeo một thiết bị nghe lén (snooper). Hắn có thể thấy dây dẫn của nó nối vào tai trái của mụ. Các ống phóng phi tiêu của hắn đã được niêm phong và \"tẩy rửa\" để chống lại thiết bị nghe lén, sau đó được bảo quản ở nhiệt độ âm 340 độ Kelvin trong một bể bức xạ suốt năm SY để chúng hoàn toàn vô cảm trước các thiết bị nghe lén. Liệu chừng đó đã đủ chưa?"
+    },
+    {
+      "id": "c015_p0017",
+      "en": "Gently, he lowered himself into the indicated chair.",
+      "vi": "Hắn nhẹ nhàng hạ người xuống chiếc ghế được chỉ định."
+    },
+    {
+      "id": "c015_p0018",
+      "en": "Orange-tinted contact lenses covered the Honored Matre’s eyes, giving them a feral appearance. She was altogether daunting. And her clothing! Red leotards beneath a dark blue cape. The surface of the cape had been decorated with some pearly material to produce strange arabesques and dragon designs. She sat in the chair as though it were a throne, her clawlike hands resting easily on the arms.",
+      "vi": "Những tròng kính áp tròng màu cam che khuất đôi mắt của Honored Matre, mang lại cho chúng vẻ hoang dã. Mụ quả thực vô cùng đáng sợ. Và trang phục của mụ! Bộ đồ bó màu đỏ nằm bên dưới chiếc áo choàng màu xanh đậm. Bề mặt áo choàng được trang trí bằng một số chất liệu xà cừ tạo ra các hoa văn kỳ lạ và họa tiết hình rồng. Mụ ngồi trên ghế như thể đó là một ngai vàng, đôi bàn tay giống như móng vuốt đặt thoải mái trên tay vịn."
+    },
+    {
+      "id": "c015_p0019",
+      "en": "Waff glanced around the room. His people had inspected this place in company with Ixian maintenance workers and representatives of the Honored Matre.",
+      "vi": "Waff liếc nhìn xung quanh căn phòng. Người của hắn đã kiểm tra nơi này cùng với các công nhân bảo trì người Ix và đại diện của Honored Matre."
+    },
+    {
+      "id": "c015_p0020",
+      "en": "*We have done our best,* he thought, and he tried to relax.",
+      "vi": "*Chúng ta đã làm hết sức có thể,* hắn nghĩ, và cố gắng thả lỏng cơ thể."
+    },
+    {
+      "id": "c015_p0021",
+      "en": "The Honored Matre laughed.",
+      "vi": "Honored Matre bật cười."
+    },
+    {
+      "id": "c015_p0022",
+      "en": "Waff stared at her with as calm an expression as he could muster. “You are gauging me now,” he accused. “You say to yourself that you have enormous resources to employ against me, subtle and gross instruments to carry out your commands.”",
+      "vi": "Waff trừng trừng nhìn mụ với vẻ mặt điềm tĩnh nhất có thể. \"Ngươi đang thăm dò ta đấy à,\" hắn buộc tội. \"Ngươi tự nhủ rằng mình đang nắm trong tay những nguồn lực khổng lồ để đối phó với ta, những công cụ tinh vi lẫn thô bạo để thực hiện mệnh lệnh của ngươi.\""
+    },
+    {
+      "id": "c015_p0023",
+      "en": "“Do not take that tone with me.” The words were low and flat but carried such a weight of venom that Waff almost recoiled.",
+      "vi": "“Đừng dùng cái giọng điệu đó với ta.” Những lời nói thấp và phẳng lặng nhưng mang theo sức nặng của sự độc địa khiến Waff suýt lùi lại."
+    },
+    {
+      "id": "c015_p0024",
+      "en": "He stared at the stringy muscles of the woman’s legs, that deep red leotard fabric which flowed over her skin as though it were organic to her.",
+      "vi": "Hắn dán mắt vào những thớ cơ gân guốc trên đôi chân của người phụ nữ, lớp vải bộ đồ bó màu đỏ thẫm ôm sát lấy làn da mụ như thể chúng sinh ra là để gắn liền với cơ thể mụ."
+    },
+    {
+      "id": "c015_p0025",
+      "en": "Their meeting time had been adjusted to bring them together at a mutually personal mid-morning, their waking hours having been balanced en route. Waff felt dislocated, though, and at a disadvantage. What if the stories of his informants were true? She must have weapons here.",
+      "vi": "Thời gian gặp mặt của họ đã được điều chỉnh để đưa họ đến với nhau vào một buổi giữa sáng mang tính cá nhân chung, giờ giấc thức dậy của họ đã được điều hòa trong suốt hành trình. Tuy nhiên, Waff vẫn cảm thấy lạc lõng và ở thế bất lợi. Điều gì sẽ xảy ra nếu những câu chuyện từ các nguồn tin của hắn là sự thật? Mụ chắc chắn phải có vũ khí ở đây."
+    },
+    {
+      "id": "c015_p0026",
+      "en": "She smiled at him without humor.",
+      "vi": "Mụ mỉm cười với hắn không một chút vui vẻ."
+    },
+    {
+      "id": "c015_p0027",
+      "en": "“You are trying to intimidate me,” Waff said.",
+      "vi": "“Ngươi đang cố gắng uy hiếp ta,” Waff nói."
+    },
+    {
+      "id": "c015_p0028",
+      "en": "“And succeeding.” Anger surged through Waff. He kept this from his voice. “I have come at your invitation.”",
+      "vi": "“Và đã thành công.” Sự tức giận trào dâng trong lòng Waff. Hắn kìm nén điều đó khỏi giọng nói của mình. “Ta đến theo lời mời của ngươi.”"
+    },
+    {
+      "id": "c015_p0029",
+      "en": "“I hope you did not come to engage in a confrontation that you would surely lose,” she said.",
+      "vi": "“Ta hy vọng ngươi không đến để dấn thân vào một cuộc đối đầu mà ngươi chắc chắn sẽ thua,” mụ nói."
+    },
+    {
+      "id": "c015_p0030",
+      "en": "“I came to forge a bond between us,” he said. And he wondered: *What do they need from us? Surely they must need something.*",
+      "vi": "“Ta đến để tạo dựng mối liên kết giữa chúng ta,” hắn nói. Và hắn tự hỏi: *Họ cần gì ở chúng ta nhỉ? Chắc chắn họ phải cần thứ gì đó chứ.*"
+    },
+    {
+      "id": "c015_p0031",
+      "en": "“What bond can there be between us?” she asked. “Would you build an edifice on a disintegrating raft? Hah! Agreements can be broken and often are.”",
+      "vi": "“Có thể có mối liên kết nào giữa chúng ta chứ?” mụ hỏi. “Ngươi có muốn xây dựng một công trình trên một chiếc bè đang tan rã không? Hah! Các thỏa thuận có thể bị phá vỡ và thường là như vậy.”"
+    },
+    {
+      "id": "c015_p0032",
+      "en": "“For what tokens do we bargain?” he asked.",
+      "vi": "“Chúng ta đang ngã giá cho những thứ gì?” hắn hỏi."
+    },
+    {
+      "id": "c015_p0033",
+      "en": "“Bargain? I do not bargain. I am interested in this ghola you made for the witches.” Her tone gave away nothing but Waff’s heartbeat quickened at her question.",
+      "vi": "“Ngã giá ư? Ta không ngã giá. Ta quan tâm đến con ghola mà ngươi đã tạo ra cho đám phù thủy.” Giọng điệu của mụ không để lộ điều gì nhưng nhịp tim của Waff chợt đập nhanh hơn trước câu hỏi của mụ."
+    },
+    {
+      "id": "c015_p0034",
+      "en": "In one of his ghola lifetimes, Waff had trained under a renegade Mentat. The capabilities of a Mentat were beyond him and besides, reasoning required words. They had been forced to kill the powindah Mentat but there had been some things of value in the experience. Waff allowed himself a small moue of distaste at the memory but he recalled the things of value.",
+      "vi": "Trong một kiếp sống ghola của mình, Waff từng được đào tạo dưới sự hướng dẫn của một Mentat phản loạn. Khả năng của một Mentat nằm ngoài tầm với của hắn và vả lại, việc suy luận đòi hỏi phải có từ ngữ. Họ đã buộc phải tiêu diệt tên Mentat powindah đó nhưng trải nghiệm ấy cũng mang lại một vài điều có giá trị. Waff tự cho phép mình nhăn mặt một chút với vẻ ghê tởm khi nhớ lại nhưng hắn vẫn ghi nhớ những điều giá trị đó."
+    },
+    {
+      "id": "c015_p0035",
+      "en": "*Attack and absorb the data that attack produces!*",
+      "vi": "*Tấn công và tiếp thu dữ liệu mà cuộc tấn công đó sinh ra!*"
+    },
+    {
+      "id": "c015_p0036",
+      "en": "“You offer me nothing in exchange!” he said, his voice loud.",
+      "vi": "“Ngươi chẳng đổi lại cho ta thứ gì cả!” hắn nói, giọng lớn hẳn lên."
+    },
+    {
+      "id": "c015_p0037",
+      "en": "“Recompense is at my discretion,” she said.",
+      "vi": "“Việc báo đáp là tùy thuộc vào quyết định của ta,” mụ nói."
+    },
+    {
+      "id": "c015_p0038",
+      "en": "Waff produced a scornful gaze. “Do you play with me?”",
+      "vi": "Waff tung ra một ánh nhìn khinh miệt. “Ngươi đang đùa giỡn với ta sao?”"
+    },
+    {
+      "id": "c015_p0039",
+      "en": "She showed white teeth in a feral grin. “You would not survive my play, nor want to.”",
+      "vi": "Mụ hé lộ hàm răng trắng trong một nụ cười toe toét hoang dã. “Ngươi sẽ không thể sống sót qua trò đùa của ta đâu, cũng chẳng muốn thế đâu.”"
+    },
+    {
+      "id": "c015_p0040",
+      "en": "“So I must be dependent upon your good will!”",
+      "vi": "“Thế thì ta buộc phải phụ thuộc vào thiện ý của ngươi rồi!”"
+    },
+    {
+      "id": "c015_p0041",
+      "en": "“Dependency!” The word curled from her mouth as though it produced a distasteful sensation. “Why do you sell these gholas to the witches and then kill the gholas?”",
+      "vi": "“Phụ thuộc!” Từ đó phát ra từ miệng mụ như thể nó mang lại một cảm giác ghê tởm. “Tại sao các ngươi lại bán những con ghola này cho mấy mụ phù thủy rồi lại giết chết chúng?”"
+    },
+    {
+      "id": "c015_p0042",
+      "en": "Waff pressed his lips together and remained silent.",
+      "vi": "Waff mím chặt môi và giữ im lặng."
+    },
+    {
+      "id": "c015_p0043",
+      "en": "“You have somehow changed this ghola while still making it possible for him to regain his original memories,” she said.",
+      "vi": "“Các ngươi đã làm cách nào đó để thay đổi con ghola này trong khi vẫn giúp nó có khả năng khôi phục lại ký ức ban đầu,” mụ nói."
+    },
+    {
+      "id": "c015_p0044",
+      "en": "“You know so much!” Waff said. It was not quite a sneer and, he hoped, revealed nothing. *Spies!* She had spies among the witches! Was there also a traitor in the Tleilaxu heartlands?",
+      "vi": "“Ngươi biết nhiều thật đấy!” Waff nói. Đó không hẳn là một nụ cười nhếch mép và, hắn hy vọng, không hề để lộ điều gì. *Gián điệp!* Mụ ta có gián điệp cài cắm giữa những mụ phù thủy! Liệu còn có kẻ phản bội nào ở vùng đất trung tâm của Tleilaxu nữa không?"
+    },
+    {
+      "id": "c015_p0045",
+      "en": "“There is a girl-child on Rakis who figures in the plans of the witches,” the Honored Matre said.",
+      "vi": "“Có một đứa bé gái trên hành tinh Rakis đóng vai trò trong các kế hoạch của lũ phù thủy,” Ả Hầu Mẫu nói."
+    },
+    {
+      "id": "c015_p0046",
+      "en": "“How do you know this?”",
+      "vi": "“Làm sao ngươi biết điều này?”"
+    },
+    {
+      "id": "c015_p0047",
+      "en": "“The witches do not make a move without our knowing! You think of spies but you cannot know how far our arms will reach!”",
+      "vi": "“Bọn phù thủy không thể nhúc nhích dù chỉ một bước mà không có sự hay biết của chúng ta! Ngươi nghĩ đến gián điệp nhưng sao có thể tưởng tượng được tay chân bọn ta vươn xa đến nhường nào!”"
+    },
+    {
+      "id": "c015_p0048",
+      "en": "Waff was dismayed. Could she read his mind? Was it something born of the Scattering? A wild talent from out there where the original human seed could not observe?",
+      "vi": "Waff hoảng hốt. Liệu mụ ta có thể đọc được suy nghĩ của hắn? Đó có phải là thứ sinh ra từ thời Ly Gián? Một tài năng hoang dã đến từ cõi xa xăm nơi dòng giống con người nguyên thủy không thể với tới?"
+    },
+    {
+      "id": "c015_p0049",
+      "en": "“How have you changed this ghola?” she demanded.",
+      "vi": "“Các ngươi đã thay đổi con ghola này như thế nào?” mụ gặng hỏi."
+    },
+    {
+      "id": "c015_p0050",
+      "en": "*Voice!*",
+      "vi": "*Giọng Nói!*"
+    },
+    {
+      "id": "c015_p0051",
+      "en": "Waff, armed against such devices by his Mentat teacher, almost blurted an answer. This Honored Matre had some of the witches’ powers! It had been so unexpected coming from her. You expected such things from a Reverend Mother and were prepared. He was a moment recovering his balance. Waff steepled his hands in front of his chin.",
+      "vi": "Waff, vốn đã được trang bị để phòng thủ trước những thủ đoạn như vậy nhờ người thầy Mentat của mình, suýt nữa đã thốt lên câu trả lời. Ả Hầu Mẫu này sở hữu một phần sức mạnh của lũ phù thủy! Thật bất ngờ khi điều đó lại xuất phát từ mụ. Người ta thường chỉ mong chờ những thứ đó từ một Thánh Mẫu và đã có sự chuẩn bị. Hắn mất một thoáng mới lấy lại được sự thăng bằng. Waff chắp hai tay trước cằm."
+    },
+    {
+      "id": "c015_p0052",
+      "en": "“You have interesting resources,” she said.",
+      "vi": "“Các người có những nguồn lực thật thú vị,” mụ nói."
+    },
+    {
+      "id": "c015_p0053",
+      "en": "A gamin expression came over Waff’s features. He knew how disarmingly elflike he could look.",
+      "vi": "Một vẻ mặt tinh nghịch thoáng hiện trên nét mặt Waff. Hắn thừa biết mình có thể trông hồn nhiên và đáng yêu đến mức nào."
+    },
+    {
+      "id": "c015_p0054",
+      "en": "*Attack!*",
+      "vi": "*Tấn công!*"
+    },
+    {
+      "id": "c015_p0055",
+      "en": "“We know how much you have learned from the Bene Gesserit,” he said.",
+      "vi": "“Chúng tôi biết các người đã học hỏi được bao nhiêu từ Bene Gesserit,” hắn nói."
+    },
+    {
+      "id": "c015_p0056",
+      "en": "A look of rage swept over her face and was gone. “They have taught us nothing!”",
+      "vi": "Một vẻ giận dữ quét qua khuôn mặt mụ rồi biến mất. “Chúng chẳng dạy chúng ta điều gì cả!”"
+    },
+    {
+      "id": "c015_p0057",
+      "en": "Waff pitched his voice at a humorously appealing level, cajoling. “Surely, this is not bargaining.”",
+      "vi": "Waff điều chỉnh giọng điệu ở mức độ đầy vẻ khôi hài, mang tính xoa dịu. “Chắc chắn đây không phải là cách ngã giá rồi.”"
+    },
+    {
+      "id": "c015_p0058",
+      "en": "“Isn’t it?” She actually appeared surprised.",
+      "vi": "“Không phải sao?” Mụ thực sự tỏ ra ngạc nhiên."
+    },
+    {
+      "id": "c015_p0059",
+      "en": "Waff lowered his hands. “Come now, Honored Matre. You are interested in this ghola. You speak of things on Rakis. What do you take us for?”",
+      "vi": "Waff hạ tay xuống. “Thôi nào, thưa Ả Hầu Mẫu. Ngươi đang quan tâm đến con ghola này. Ngươi nhắc đến những chuyện trên Rakis. Ngươi coi chúng ta là gì chứ?”"
+    },
+    {
+      "id": "c015_p0060",
+      "en": "“Very little. You become less valuable by the instant.”",
+      "vi": "“Chẳng là gì cả. Giá trị của các ngươi đang tụt giảm từng giây.”"
+    },
+    {
+      "id": "c015_p0061",
+      "en": "Waff sensed the coldest machine logic in her response. There was no smell of Mentat in it but something more chilling. *She is capable of killing me right here!*",
+      "vi": "Waff cảm nhận được thứ logic máy móc lạnh lùng nhất trong câu trả lời của ả. Không có mùi vị của Mentat trong đó mà là một thứ gì đó còn rợn ngườihơn. *Ả ta có thừa khả năng giết chết ta ngay tại đây!*"
+    },
+    {
+      "id": "c015_p0062",
+      "en": "Where were her weapons? Would she even require weapons? He did not like the look of those stringy muscles, the calluses on her hands, the hunter’s gleam in her orange eyes. Could she possibly guess (or even know) about the dart throwers in his sleeves?",
+      "vi": "Vũ khí của ả ở đâu? Liệu ả có cần đến vũ khí không? Hắn không thích vẻ bề ngoài của những thớ cơ săn chắc đó, những vết chai trên đôi tay ả, ánh sáng của thợ săn trong đôi mắt màu cam. Liệu ả có đoán được (hoặc thậm chí biết được) về những chiếc phi tiêu giấu trong tay áo hắn không?"
+    },
+    {
+      "id": "c015_p0063",
+      "en": "“We are confronted by a problem that cannot be resolved by logical means,” she said.",
+      "vi": "“Chúng ta đang đối mặt với một vấn đề không thể giải quyết bằng các phương pháp lô-gic,” ả nói."
+    },
+    {
+      "id": "c015_p0064",
+      "en": "Waff stared at her in shock. A Zensunni Master might have said that! He had said it himself on more than one occasion.",
+      "vi": "Waff sững sờ nhìn ả. Một Bậc thầy Zensunni hẳn cũng có thể nói ra câu đó! Bản thân hắn cũng từng nói vậy không chỉ một lần."
+    },
+    {
+      "id": "c015_p0065",
+      "en": "“You have probably never considered such a possibility,” she said. It was as though her words dropped a mask away from her face. Waff suddenly saw through to the calculating person behind these postures. Did she take him for some padfooted seelie fit only for collecting slig shit?",
+      "vi": "“Chắc ngươi chưa từng cân nhắc đến một khả năng như vậy,” ả nói. Cứ như thể những lời nói của ả vừa kéo phăng chiếc mặt nạ che đậy khuôn mặt mình. Waff đột nhiên nhìn thấu con người đầy mưu toan ẩn sau những dáng điệu đó. Liệu ả có coi hắn chỉ là một tên tiểu tốt ranh con không hơn gì kẻ đi hốt phân slig?"
+    },
+    {
+      "id": "c015_p0066",
+      "en": "Bringing as much hesitant puzzlement into his voice as possible, he asked: “How could such a problem be resolved?”",
+      "vi": "Cố gắng lồng ghép vào giọng nói vẻ hoang mang và ngập ngừng nhất có thể, hắn hỏi: “Làm sao một vấn đề như thế có thể được giải quyết?”"
+    },
+    {
+      "id": "c015_p0067",
+      "en": "“The natural course of events will dispose of it,” she said.",
+      "vi": "“Tiến trình tự nhiên của sự kiện sẽ tự khắc định đoạt nó,” ả nói."
+    },
+    {
+      "id": "c015_p0068",
+      "en": "Waff continued to stare at her in simulated puzzlement. Her words did not smack of revelation. Still, the things implied! He said: “Your words leave me floundering.”",
+      "vi": "Waff vẫn tiếp tục nhìn chằm chằm vào ả với vẻ hoang mang được giả vờ. Lời nói của ả chẳng mang chút hơi hướng của sự khai sáng nào cả. Dù vậy, những tầng ý nghĩa ẩn chứa bên trong thật sâu xa! Hắn nói: “Lời của ngài khiến thần cảm thấy thật mơ hồ.”"
+    },
+    {
+      "id": "c015_p0069",
+      "en": "“Humankind has become infinite,” she said. “That is the true gift of the Scattering.”",
+      "vi": "“Loài người đã trở nên vô tận,” ả nói. “Đó chính là món quà thực sự của Cuộc Ly Gián.”"
+    },
+    {
+      "id": "c015_p0070",
+      "en": "Waff fought to conceal the turmoil these words created. “Infinite universes, infinite time—anything may happen,” he said.",
+      "vi": "Waff nỗ lực che giấu sự náo động mà những lời này tạo ra. “Vũ trụ vô tận, thời gian vô tận—điều gì cũng có thể xảy ra,” hắn nói."
+    },
+    {
+      "id": "c015_p0071",
+      "en": "“Ahhh, you are a bright little manikin,” she said. “How does one allow for anything? It is not logical.”",
+      "vi": "“À chà, ngươi quả là một con rối nhỏ lanh lợi,” ả nói. “Làm sao người ta có thể tính toán cho mọi khả năng? Điều đó không hề lô-gic.”"
+    },
+    {
+      "id": "c015_p0072",
+      "en": "She sounded, Waff thought, like one of the ancient leaders of the Butlerian Jihad, which had tried to rid humankind of mechanical minds. This Honored Matre was strangely out of date.",
+      "vi": "Waff thầm nghĩ, giọng điệu của ả giống hệt như những nhà lãnh đạo cổ đại của Cuộc Thánh chiến Butlerian — cuộc chiến từng cố gắng giải cứu nhân loại khỏi trí tuệ cơ khí. Hả Hầu Mẫu này thật lạc hậu một cách kỳ lạ."
+    },
+    {
+      "id": "c015_p0073",
+      "en": "“Our ancestors looked for an answer with computers,” he ventured. *Let her try that!*",
+      "vi": "“Tổ tiên chúng ta đã tìm kiếm câu trả lời bằng máy tính,” hắn mạo muội gợi ý. *Hãy để ả thử làm điều đó xem!*"
+    },
+    {
+      "id": "c015_p0074",
+      "en": "“You already know that computers lack infinite storage capacity,” she said.",
+      "vi": "“Ngươi thừa biết rằng máy tính thiếu đi dung lượng lưu trữ vô hạn,” ả nói."
+    },
+    {
+      "id": "c015_p0075",
+      "en": "Again, her words disconcerted him. Could she actually read minds? Was this a form of mind-printing? What the Tleilaxu did with Face Dancers and gholas, others might do as well. He centered his awareness and concentrated on Ixians, on their evil machines. Powindah machines!",
+      "vi": "Một lần nữa, lời nói của ả làm hắn hoang mang. Liệu ả có thực sự đọc được suy nghĩ không? Đây có phải là một hình thức in khắc tâm trí không? Những gì người Tleilaxu làm với Kẻ Biến Hình và những con ghola, kẻ khác hoàn toàn có thể làm được tương tự. Hắn thu nhiếp sự tỉnh thức của mình và tập trung nghĩ về người Ix, về những cỗ máy tội lỗi của họ. Những cỗ máy Powindah!"
+    },
+    {
+      "id": "c015_p0076",
+      "en": "The Honored Matre swept her gaze around the room. “Are we wrong to trust the Ixians?” she asked.",
+      "vi": "Hả Hầu Mẫu đảo mắt quét quanh căn phòng. “Chúng ta có sai lầm khi tin tưởng người Ix không?” ả hỏi."
+    },
+    {
+      "id": "c015_p0077",
+      "en": "Waff held his breath.",
+      "vi": "Waff nín thở."
+    },
+    {
+      "id": "c015_p0078",
+      "en": "“I don’t think you fully trust them,” she said. “Come, come, little man. I offer you my good will.”",
+      "vi": "“Ta không nghĩ ngươi hoàn toàn tin tưởng bọn chúng,” ả nói. “Nào nào, anh bạn nhỏ. Ta đang chìa ra cho ngươi thiện chí của ta đây.”"
+    },
+    {
+      "id": "c015_p0079",
+      "en": "Belatedly, Waff began to suspect that she was trying to be friendly and candid with him. She certainly had put aside her earlier pose of angry superiority. Waff’s informants from the Lost Ones said the Honored Matres made sexual decisions much in the manner of the Bene Gesserit. Was she trying to be seductive? But she clearly *understood* and had exposed the weakness of logic.",
+      "vi": "Đến lúc này, Waff mới bắt đầu hoài nghi rằng ả đang cố tỏ ra thân thiện và cởi mở với mình. Ả chắc chắn đã dẹp bỏ dáng vẻ bề trên giận dữ ban nãy. Các mật thám của Waff từ nhóm Những Kẻ Lạc Lối từng nói rằng các Hả Hầu Mẫu đưa ra các quyết định tình dục theo cách thức rất giống với Bene Gesserit. Liệu ả có đang cố tình quyến rũ không? Nhưng rõ ràng ả đã *thấu hiểu* và vạch trần điểm yếu của tư duy lô-gic."
+    },
+    {
+      "id": "c015_p0080",
+      "en": "It was very confusing!",
+      "vi": "Mọi chuyện thật quá khó hiểu!"
+    },
+    {
+      "id": "c015_p0081",
+      "en": "“We are talking in circles,” he said.",
+      "vi": "“Chúng ta đang nói vòng vo tam quốc,” hắn nói."
+    },
+    {
+      "id": "c015_p0082",
+      "en": "“Quite the contrary. Circles enclose. Circles limit. Humankind no longer is limited by the space in which to grow.”",
+      "vi": "“Hoàn toàn ngược lại. Vòng tròn bao bọc. Vòng tròn giới hạn. Loài người không còn bị giới hạn bởi không gian để sinh trưởng nữa.”"
+    },
+    {
+      "id": "c015_p0083",
+      "en": "There she went again! He spoke past a dry tongue: “It is said that what you cannot control you must accept.”",
+      "vi": "Ả lại giở trò cũ! Hắn nuốt khan, giọng khàn đọng qua vòm họng khô khốc: “Người ta nói rằng những gì không thể kiểm soát thì phải chấp nhận.”"
+    },
+    {
+      "id": "c015_p0084",
+      "en": "She leaned forward, the orange eyes intent on his face. “Do you accept the possibility of a final disaster for the Bene Tleilax?”",
+      "vi": "Ả chồm người về phía trước, đôi mắt màu cam xoáy sâu vào khuôn mặt hắn. “Ngươi có chấp nhận khả năng về một thảm họa tận cùng dành cho Bene Tleilax không?”"
+    },
+    {
+      "id": "c015_p0085",
+      "en": "“If that were the case I would not be here.”",
+      "vi": "“Nếu mọi chuyện đã thế thì ta đã chẳng có mặt ở đây.”"
+    },
+    {
+      "id": "c015_p0086",
+      "en": "“When logic fails, another tool must be used.”",
+      "vi": "“Khi lô-gic vô dụng, phải dùng đến một công cụ khác.”"
+    },
+    {
+      "id": "c015_p0087",
+      "en": "Waff grinned. “That sounds logical.”",
+      "vi": "Waff nhếch mép cười. “Nghe có vẻ rất lô-gic đấy.”"
+    },
+    {
+      "id": "c015_p0088",
+      "en": "“Don’t mock me! How dare you!”",
+      "vi": "“Đừng có giễu cợt ta! Ngươi dám sao!”"
+    },
+    {
+      "id": "c015_p0089",
+      "en": "Waff lifted his hands defensively and assumed a placating tone: “What tool would the Honored Matre suggest?”",
+      "vi": "Waff giơ hai tay lên theo phản xạ phòng thủ và dùng giọng điệu xoa dịu: “Hả Hầu Mẫu muốn gợi ý công cụ nào đây?”"
+    },
+    {
+      "id": "c015_p0090",
+      "en": "“Energy!”",
+      "vi": "“Năng lượng!”"
+    },
+    {
+      "id": "c015_p0091",
+      "en": "Her answer surprised him. “Energy? In what form and how much?”",
+      "vi": "Câu trả lời của ả khiến hắn bất ngờ. “Năng lượng ư? Dưới hình thức nào và bao nhiêu?”"
+    },
+    {
+      "id": "c015_p0092",
+      "en": "“You demand logical answers,” she said.",
+      "vi": "“Ngươi cứ đòi hỏi những câu trả lời mang tính lô-gic,” ả nói."
+    },
+    {
+      "id": "c015_p0093",
+      "en": "With a feeling of sadness, Waff realized that she was not, after all, Zensunni. The Honored Matre only played word games on the fringes of non-logic, circling it, but her tool was logic.",
+      "vi": "Với một nỗi buồn man mác, Waff nhận ra rằng rốt cuộc ả không hề mang tư tưởng Zensunni. Hả Hầu Mẫu chỉ đang chơi trò chơi ngôn từ ở rìa của sự phi lô-gic, lượn lờ xung quanh nó, nhưng công cụ thực sự của ả vẫn là lô-gic."
+    },
+    {
+      "id": "c015_p0094",
+      "en": "“Rot at the core spreads outward,” he said.",
+      "vi": "“Sự mục ruỗng từ cốt lõi sẽ lan rộng ra bên ngoài,” hắn nói."
+    },
+    {
+      "id": "c015_p0095",
+      "en": "It was as though she had not heard his testing statement. “There is untapped energy in the depths of any human we deign to touch,” she said. She extended a skeletal finger to within a few millimeters of his nose.",
+      "vi": "Hắn có cảm giác như ả chẳng hề nghe thấy lời thăm dò của mình. “Luôn có nguồn năng lượng chưa được khai thác ẩn sâu trong bất kỳ con người nào mà chúng ta ban ơn đụng đến,” ả nói. Ả giơ một ngón tay gầy guộc chĩa sát vào mũi hắn chỉ cách vài milimét."
+    },
+    {
+      "id": "c015_p0096",
+      "en": "Waff pulled back into his chair until she dropped her arm. He said: “Is that not what the Bene Gesserit said before producing their Kwisatz Haderach?”",
+      "vi": "Waff rụt người vào ghế cho đến khi Ả hạ tay xuống. Hắn nói: “Đó chẳng phải là điều mà Bene Gesserit từng tuyên bố trước khi tạo ra Kwisatz Haderach của họ hay sao?”"
+    },
+    {
+      "id": "c015_p0097",
+      "en": "“They lost control of themselves and of him,” she sneered.",
+      "vi": "“Họ đã mất quyền kiểm soát chính bản thân mình và cả gã đó nữa,” ả cười khẩy."
+    },
+    {
+      "id": "c015_p0098",
+      "en": "Again, Waff thought, she employed logic in thinking of the non-logical. How much she had told him in these little lapses. He could glimpse the probable history of these Honored Matres. One of the *natural* Reverend Mothers from the Fremen of Rakis had gone out in the Scattering. Diverse people had fled on the no-ships during and immediately after the Famine Times. A no-ship had seeded the wild witch and her concepts somewhere. That seed had returned in the form of this orange-eyed huntress.",
+      "vi": "Waff thầm nghĩ, một lần nữa ả lại viện đến lô-gic khi suy xét về những điều phi lô-gic. Ả đã bộc lộ biết bao điều qua những kẽ hở nhỏ nhặt ấy. Hắn có thể mường tượng ra lịch sử khả dĩ của những Hả Hầu Mẫu này. Một trong số những Thánh Mẫu *tự nhiên* xuất thân từ người Fremen trên hành tinh Rakis đã rời đi trong cuộc Đại Di Tản. Những con người đủ mọi thành phần đã tháo chạy trên những con tàu vô hình trong và ngay sau Thời Kỳ Đói Khát. Một con tàu vô hình nào đó đã gieo rắc mầm mống mụ phù thủy hoang dã cùng các học thuyết của ả đi một nơi nào đó. Mầm mống ấy đã quay trở lại dưới hình hài của vị nữ thợ săn mắt lửa này."
+    },
+    {
+      "id": "c015_p0099",
+      "en": "Once more she hurled Voice at him, demanding: “What have you wrought with this ghola?”",
+      "vi": "Một lần nữa ả lại phóng ra Giọng Nói vào người hắn, ép buộc: “Ngươi đã tạo ra được trò trống gì với tên ghola này?”"
+    },
+    {
+      "id": "c015_p0100",
+      "en": "This time, Waff was prepared and shrugged it off. This Honored Matre would have to be deflected or, if possible, slain. He had learned much from her but there was no way of telling how much she had learned from him with her unguessed talents.",
+      "vi": "Lần này, Waff đã chuẩn bị tinh thần và phớt lờ nó đi. Hắn buộc phải đánh lạc hướng hoặc, nếu có thể, tiêu diệt Hả Hầu Mẫu này. Hắn đã học hỏi được rất nhiều từ ả nhưng không cách nào biết được ả đã moi được bao nhiêu từ hắn bằng những tài năng ẩn giấu của mình."
+    },
+    {
+      "id": "c015_p0101",
+      "en": "*They are sexual monsters,* his informants had said. *They enslave men by the powers of sex.*",
+      "vi": "*Bọn chúng là những con quái vật tình dục,* những kẻ cung cấp tin tức cho hắn từng nói. *Chúng nô dịch đàn ông bằng quyền năng của xác thịt.*"
+    },
+    {
+      "id": "c015_p0102",
+      "en": "“How little you know the joys I could give you,” she said. Her voice coiled like a whip around him. How tempting! How seductive!",
+      "vi": "“Ngươi mới hiểu biết nông cạn làm sao về những niềm hoan lạc ta có thể ban cho ngươi,” ả nói. Giọng ả uốn lượn như một chiếc roi quấn quanh hắn. Thật là cám dỗ! Thật là quyến rũ!"
+    },
+    {
+      "id": "c015_p0103",
+      "en": "Waff spoke defensively: “Tell me why you—”",
+      "vi": "Waff cất lời phòng thủ: “Hãy nói cho ta hay tại sao cô—”"
+    },
+    {
+      "id": "c015_p0104",
+      "en": "“I need tell you nothing!”",
+      "vi": "“Ta chẳng cần phải nói gì với ngươi cả!”"
+    },
+    {
+      "id": "c015_p0105",
+      "en": "“Then you did not come to bargain.” He spoke sadly. The no-ships had, indeed, seeded those other universes with rot. Waff sensed the weight of necessity on his shoulders. What if he could not slay her?",
+      "vi": "“Vậy ra cô không đến để thương lượng.” Hắn nói với giọng đầy buồn bã. Những con tàu vô hình quả thực đã gieo rắc sự mục rữa vào các vũ trụ khác đó. Waff cảm nhận được sức nặng của định mệnh đè nặng lên đôi vai mình. Điều gì sẽ xảy ra nếu hắn không thể tiêu diệt ả?"
+    },
+    {
+      "id": "c015_p0106",
+      "en": "“How dare you keep suggesting a bargain with an Honored Matre?” she demanded. “Know you that *we* set the price!”",
+      "vi": "“Sao ngươi dám gợi ý chuyện thương lượng với một Hả Hầu Mẫu?” ả gặng hỏi. “Ngươi có biết rằng *chính chúng ta* mới là kẻ định giá hay không!”"
+    },
+    {
+      "id": "c015_p0107",
+      "en": "“I do not know your ways, Honored Matre,” Waff said. “But I sense in your words that I have offended.”",
+      "vi": "“Tôi không hiểu phong tục của các vị, thưa Hả Hầu Mẫu,” Waff nói. “Nhưng qua lời nói của ngài, tôi cảm thấy mình đã mạo phạm.”"
+    },
+    {
+      "id": "c015_p0108",
+      "en": "“Apology accepted.”",
+      "vi": "“Lời xin lỗi đã được chấp nhận.”"
+    },
+    {
+      "id": "c015_p0109",
+      "en": "*No apology intended!* He stared at her blandly. Many things could be deduced from her performance. Out of his millennial experiences, Waff reviewed what he had learned here. This female from the Scattering came to him for an essential piece of information. Therefore, she had no other source. He sensed desperation in her. Well masked but definitely there. She needed confirmation or refutation of something she feared.",
+      "vi": "*Ta đâu có ý định xin lỗi!* Hắn thản nhiên nhìn chằm chằm vào ả. Rất nhiều điều có thể được suy ra từ biểu hiện của ả. Dựa trên trải nghiệm kéo dài hàng thiên niên kỷ của mình, Waff ôn lại những gì hắn đã học được ở đây. Người phụ nữ đến từ Vùng Đại Di Tản này tìm đến hắn vì một mẩu thông tin cốt tử. Do đó, ả không còn nguồn nào khác. Hắn cảm nhận được sự tuyệt vọng ẩn giấu trong con người ả. Dù được che đậy khéo léo nhưng nó vẫn tồn tại rành rành. ả cần sự xác nhận hoặc bác bỏ về một điều gì đó mà ả đang sợ hãi."
+    },
+    {
+      "id": "c015_p0110",
+      "en": "How like a predatory bird she was, sitting there with her claw hands so lightly on the arms of her chair! *Rot at the core spreads outward.* He had said it and she had not heard. Clearly, atomic humankind continued to explode on its Scatterings of Scatterings. The people represented by this Honored Matre had not found a way to trace the no-ships. That was it, of course. She hunted the no-ships just as the witches of the Bene Gesserit did.",
+      "vi": "Ả giống hệt một loài chim săn mồi làm sao, ngồi đó với đôi bàn tay khum khum hờ hững trên tay vịnh chiếc ghế! *Sự mục rữa từ cốt lõi lan rộng ra bên ngoài.* Hắn đã nói vậy mà ả nào có nghe. Rõ ràng là loài người nguyên tử vẫn tiếp tục phân rã trong những Cuộc Đại Di Tản nối tiếp Đại Di Tản. Những kẻ mà Hả Hầu Mẫu này đại diện vẫn chưa tìm ra cách lần theo dấu vết của những con tàu vô hình. Chắc chắn là vậy rồi. Ả săn lùng những con tàu vô hình y hệt như cách mà các mụ phù thủy thuộc hội Bene Gesserit đang làm."
+    },
+    {
+      "id": "c015_p0111",
+      "en": "“You seek the way to nullify a no-ship’s invisibility,” he said.",
+      "vi": "“Ngươi đang tìm cách vô hiệu hóa sự tàng hình của tàu vô hình,” hắn nói."
+    },
+    {
+      "id": "c015_p0112",
+      "en": "The statement obviously rocked her. She had not expected this from the elflike *manikin* seated in front of her. He saw fear, then anger, then resolution pass across her features before she resumed her predatory mask. She knew, though. She knew he had seen.",
+      "vi": "Câu nói đó rõ ràng đã làm ả chấn động. Ả không hề mong đợi điều này lại thốt ra từ tên *hình nhân* gầy gò giống yêu tinh đang ngồi trước mặt mình. Hắn nhìn thấy sự sợ hãi, rồi sự giận dữ, tiếp đến là sự quyết đoán lướt qua nét mặt ả trước khi ả kịp lấy lại chiếc mặt nạ săn mồi của mình. Dù vậy, ả vẫn biết. Ả thừa biết là hắn đã nhìn thấu."
+    },
+    {
+      "id": "c015_p0113",
+      "en": "“So that is what you do with your ghola,” she said.",
+      "vi": "“Hóa ra đó là những gì ngươi làm với tên ghola của mình,” ả nói."
+    },
+    {
+      "id": "c015_p0114",
+      "en": "“It is what the witches of the Bene Gesserit seek with him,” Waff lied.",
+      "vi": "“Đó là những gì các mụ phù thủy của hội Bene Gesserit đang muốn tìm kiếm ở hắn,” Waff nói dối."
+    },
+    {
+      "id": "c015_p0115",
+      "en": "“I underestimated you,” she said. “Did you make the same mistake with me?”",
+      "vi": "“Ta đã đánh giá thấp ngươi,” ả nói. “Ngươi có phạm phải sai lầm tương tự với ta không?”"
+    },
+    {
+      "id": "c015_p0116",
+      "en": "“I do not think so, Honored Matre. The breeding scheme that produced you is quite obviously formidable. I think you could kick out a foot and kill me before I blinked an eye. The witches are not in the same league with you.”",
+      "vi": "“Tôi không nghĩ vậy, thưa Hả Hầu Mẫu. Chương trình lai giống đã tạo ra ngài quả thực vô cùng đáng sợ. Tôi nghĩ ngài chỉ cần vung một cước là có thể hạ sát tôi trước khi tôi kịp chớp mắt. Hội phù thủy không cùng đẳng cấp với ngài đâu.”"
+    },
+    {
+      "id": "c015_p0117",
+      "en": "A smile of pleasure softened her features. “Are the Tleilaxu to be our willing servants or compelled?”",
+      "vi": "Một nụ cười mãn nguyện làm dịu đi nét mặt ả. “Liệu người Tleilaxu sẽ tự nguyện làm tôi tớ cho chúng ta hay phải bị khuất phục bằng vũ lực?”"
+    },
+    {
+      "id": "c015_p0118",
+      "en": "He did not try to hide outrage. “You offer us slavery?”",
+      "vi": "Hắn không thèm che giấu vẻ phẫn nộ. “Ngươi đem đến cho chúng ta kiếp nô lệ ư?”"
+    },
+    {
+      "id": "c015_p0119",
+      "en": "“That is one of your options.”",
+      "vi": "“Đó là một trong những sự lựa chọn của các ngươi.”"
+    },
+    {
+      "id": "c015_p0120",
+      "en": "He had her now! Arrogance was her weakness. Submissively, he asked: “What would you command me to do?”",
+      "vi": "Hắn đã tóm được thóp ả rồi! Sự kiêu ngạo chính là điểm yếu của ả. Với vẻ ngoan ngoãn, hắn hỏi: “Ngài muốn ra lệnh cho tôi làm gì?”"
+    },
+    {
+      "id": "c015_p0121",
+      "en": "“You will take back as your guests two younger Honored Matres. They are to be bred with you and . . . teach you our ways of ecstasy.”",
+      "vi": "“Ngươi sẽ nhận lại hai Honored Matre trẻ tuổi làm khách của mình. Họ sẽ được ghép đôi với ngươi và... dạy cho ngươi những phương thức khoái cảm của chúng ta.”"
+    },
+    {
+      "id": "c015_p0122",
+      "en": "Waff inhaled and exhaled two slow breaths.",
+      "vi": "Waff hít vào rồi thở ra hai hơi thật chậm."
+    },
+    {
+      "id": "c015_p0123",
+      "en": "“Are you sterile?” she asked.",
+      "vi": "“Ngươi bị vô sinh à?” mụ hỏi."
+    },
+    {
+      "id": "c015_p0124",
+      "en": "“Only our Face Dancers are mules.” She would already know that. It was common knowledge.",
+      "vi": "“Chỉ có những Face Dancer của chúng tôi mới không thể sinh sản.” Mụ hẳn đã biết điều đó. Đó là kiến thức chung rồi."
+    },
+    {
+      "id": "c015_p0125",
+      "en": "“You call yourself Master,” she said, “yet you have not mastered yourself.”",
+      "vi": "“Ngươi tự xưng là Bậc thầy,” mụ nói, “nhưng ngươi lại chưa thể làm chủ chính mình.”"
+    },
+    {
+      "id": "c015_p0126",
+      "en": "*More than you, Honored Matre bitch! And I call myself Masheikh, a fact that may yet destroy you.*",
+      "vi": "*Còn hơn ngươi, con khốn Honored Matre! Và ta tự xưng là Masheikh, một thực tế có thể sẽ tiêu diệt ngươi.*"
+    },
+    {
+      "id": "c015_p0127",
+      "en": "“The two Honored Matres I send with you will make an inspection of everything Tleilaxu and return to me with their report,” she said.",
+      "vi": "“Hai Honored Matre mà ta cử đi cùng ngươi sẽ tiến hành kiểm tra mọi thứ thuộc về Tleilaxu và trở về báo cáo với ta,” mụ nói."
+    },
+    {
+      "id": "c015_p0128",
+      "en": "He sighed as though in resignation. “Are the two younger women comely?”",
+      "vi": "Hắn thở dài ra vẻ cam chịu. “Hai người phụ nữ trẻ đó có xinh đẹp không?”"
+    },
+    {
+      "id": "c015_p0129",
+      "en": "“Honored Matres!” she corrected him.",
+      "vi": "“Honored Matre!” mụ chỉnh lại lời hắn."
+    },
+    {
+      "id": "c015_p0130",
+      "en": "“Is that the only name you use?”",
+      "vi": "“Đó là cái tên duy nhất các người dùng sao?”"
+    },
+    {
+      "id": "c015_p0131",
+      "en": "“If they choose to give you names, that is their privilege, not yours.” She leaned sideways and rapped a bony knuckle against the floor. Metal gleamed in her hand. She had a way of penetrating this room’s shielding!",
+      "vi": "“Nếu họ chọn ban cho ngươi một cái tên, đó là đặc ân của họ, chứ không phải của ngươi.” Mụ nghiêng người sang một bên và gõ những đốt ngón tay xương xẩu xuống sàn. Kim loại lóe lên trong tay mụ. Mụ có cách xuyên thủng lớp khiên bảo vệ của căn phòng này!"
+    },
+    {
+      "id": "c015_p0132",
+      "en": "The hatch opened and two women dressed much like his Honored Matre entered. Their dark capes carried less decoration and both women were younger. Waff stared at them. Were they both . . . He tried not to show elation but knew he failed. No matter. The older one would think he admired the beauty of these two. By signs known only to the Masters, he saw that one of the two newcomers was a new Face Dancer. A successful exchange had been made and these Scattered Ones could not detect it! The Tleilaxu had successfully passed a hurdle! Would the Bene Gesserit be as blind to these new gholas?",
+      "vi": "Cửa sập mở ra và hai người phụ nữ ăn mặc rất giống Honored Matre của hắn bước vào. Những chiếc áo choàng tối màu của họ ít trang trí hơn và cả hai người đều trẻ hơn. Waff trân trân nhìn họ. Liệu cả hai... Hắn cố không tỏ ra phấn khích nhưng biết mình đã thất bại. Không sao cả. mụ già kia sẽ nghĩ rằng hắn đang ca ngợi vẻ đẹp của hai người họ. Qua những dấu hiệu chỉ các Bậc thầy mới biết, hắn nhận ra một trong hai người mới đến chính là một Face Dancer trá hình. Một cuộc trao đổi đã thành công mĩ mãn và lũ Kẻ Lưu Lạc này không thể nhận ra điều đó! Người Tleilaxu đã vượt qua một thử thách! Liệu Hội Bene Gesserit có mù quáng trước những gholas mới này không?"
+    },
+    {
+      "id": "c015_p0133",
+      "en": "“You are being sensibly agreeable about this, for which you will be rewarded,” the old Honored Matre said.",
+      "vi": "“Ngươi đang tỏ ra hợp tác một cách khôn ngoan trong chuyện này, và ngươi sẽ được thưởng vì điều đó,” mụ già Honored Matre nói."
+    },
+    {
+      "id": "c015_p0134",
+      "en": "“I recognize your powers, Honored Matre,” he said. That was true. He bowed his head to conceal the resolution that he knew he could not keep from his eyes.",
+      "vi": "“Tôi công nhận quyền năng của người, Honored Matre,” hắn nói. Điều đó là sự thật. Hắn cúi đầu để giấu đi quyết tâm mà hắn thừa biết mình không thể che giấu trong ánh mắt."
+    },
+    {
+      "id": "c015_p0135",
+      "en": "She gestured to the newcomers. “These two will accompany you. Their slightest whim is your command. They will be treated with all honor and respect.”",
+      "vi": "Mụ ra hiệu về phía hai người mới đến. “Hai người này sẽ đi cùng ngươi. Mọi ý thích dù là nhỏ nhất của họ cũng là mệnh lệnh của ngươi. Họ sẽ được đối xử bằng tất cả sự tôn kính và tôn trọng.”"
+    },
+    {
+      "id": "c015_p0136",
+      "en": "“Of course, Honored Matre.” Keeping his head bowed, he lifted both arms as though in salutation and submission. A dart hissed from each sleeve. As he released the darts, Waff jerked himself sideways in his chair. The motion was not quite rapid enough. The old Honored Matre’s right foot shot out, catching him in the left thigh and hurling him backward on his chair.",
+      "vi": "“Tất nhiên rồi, thưa Honored Matre.” Vẫn giữ đầu cúi thấp, hắn giơ cả hai tay lên như thể để chào mừng và quy phục. Một mũi phi tiêu lao vút ra từ mỗi bên tay áo. Khi phóng phi tiêu, Waff bất ngờ lách người sang một bên ghế. Động thái đó không đủ nhanh hoàn toàn. Bàn chân phải của mụ già Honored Matre tung ra, đá trúng đùi trái của hắn và hất văng hắn ngả ngửa về phía sau trên chiếc ghế."
+    },
+    {
+      "id": "c015_p0137",
+      "en": "It was the old Honored Matre’s last living act. The dart from his left sleeve caught her in the back of her throat, entering through her opened mouth, a mouth left gaping in surprise. Narcotic poison cut off any outcry. The other dart hit the non–Face Dancer of the newcomers in the right eye. His Face Dancer accomplice cut off any warning shout by a blurred chop to the throat.",
+      "vi": "Đó là hành động cuối cùng khi còn sống của mụ già Honored Matre. Mũi phi tiêu từ ống tay áo trái của hắn cắm sâu vào cuống họng mụ, bay qua cái miệng đang há hốc vì kinh ngạc. Chất độc thần kinh đã chặn đứng mọi tiếng kêu la. Mũi phi tiêu thứ hai trúng ngay mắt phải của người không phải Face Dancer trong số hai tân binh. Đồng bọn Face Dancer của hắn đã chặn đứng mọi tiếng la cảnh báo bằng một cú chém tay nhanh như chớp vào cổ."
+    },
+    {
+      "id": "c015_p0138",
+      "en": "Two bodies slumped in death.",
+      "vi": "Hai cái xác gục xuống trong cái chết."
+    },
+    {
+      "id": "c015_p0139",
+      "en": "Painfully, Waff disentangled himself from the chair and righted it as he got to his feet. His thigh throbbed. A fraction of a meter more and she would have broken his thigh! He realized that her reaction had not been mediated by her central nervous system. As with some insects, attack could be initiated by the required muscle system. That development would have to be investigated!",
+      "vi": "Trong cơn đau đớn, Waff gỡ mình ra khỏi chiếc ghế và dựng nó đứng dậy khi đứng thẳng lên. Đùi hắn nhói đau. Chỉ cần lệch đi thêm một phần tư mét nữa là mụ đã làm gãy xương đùi hắn rồi! Hắn nhận ra phản ứng của mụ không qua sự điều khiển của hệ thần kinh trung ương. Giống như một số loài côn trùng, đòn tấn công có thể được kích hoạt bởi hệ thống cơ bắp cần thiết. Sự phát triển đó sẽ cần phải được nghiên cứu thêm!"
+    },
+    {
+      "id": "c015_p0140",
+      "en": "His Face Dancer accomplice was listening at the open hatch. She stepped aside to allow the entry of another Face Dancer in the guise of an Ixian guard.",
+      "vi": "Đồng bọn Face Dancer của hắn đang áp tai nghe ngóng ở ô cửa sập đang mở. Ả bước sang một bên để nhường chỗ cho một Face Dancer khác trong vỏ bọc của một lính canh hành tinh Ix bước vào."
+    },
+    {
+      "id": "c015_p0141",
+      "en": "Waff massaged his injured thigh while his Face Dancers disrobed the dead women. The one who copied the Ixian put her head to that of the dead old Honored Matre. Things moved swiftly after that. Presently, there was no Ixian guard, only a faithful copy of the old Honored Matre and a younger Honored Matre attendant. Another pseudo-Ixian entered and copied the younger Honored Matre. Soon, there were only ashes where dead flesh had been. A new Honored Matre scooped the ashes into a bag and concealed it beneath her robe.",
+      "vi": "Waff xoa bóp cái đùi bị thương trong lúc các Face Dancer lột đồ của những người phụ nữ đã chết. Kẻ sao chép tên lính canh Ix áp đầu mình vào đầu của mụ Thánh Mẫu Danh Dự già đã chết. Mọi việc diễn ra vô cùng nhanh chóng sau đó. Chẳng mấy chốc, không còn lính canh Ix nào nữa, mà chỉ có một bản sao trung khớp của mụ Thánh Mẫu Danh Dự già cùng một tùy tùng Thánh Mẫu Danh Dự trẻ tuổi hơn. Một kẻ giả dạng người Ix khác bước vào và sao chép Thánh Mẫu Danh Dự trẻ tuổi. Chẳng mấy chốc, nơi thịt xác vừa nằm giờ chỉ còn lại tro tàn. Một Thánh Mẫu Danh Dự mới vun đống tro vào một chiếc túi và giấu nó dưới lớp áo choàng."
+    },
+    {
+      "id": "c015_p0142",
+      "en": "Waff made a careful examination of the room. The consequences of discovery made him shudder. Such arrogance as he had seen here came from obviously awesome powers. Those powers must be probed. He detained the Face Dancer who had copied the old one.",
+      "vi": "Waff cẩn thận quan sát căn phòng. Hậu quả của việc bị phát hiện khiến hắn rùng mình. Sự kiêu ngạo mà hắn vừa chứng kiến xuất phát từ những sức mạnh rõ ràng là vô cùng đáng sợ. Những sức mạnh đó phải được dò xét. Hắn giữ kẻ Face Dancer đã sao chép mụ già lại."
+    },
+    {
+      "id": "c015_p0143",
+      "en": "“You have printed her?”",
+      "vi": "“Ngươi đã khắc in được mụ ấy chưa?”"
+    },
+    {
+      "id": "c015_p0144",
+      "en": "“Yes, Master. Her waking memories were still alive when I copied.”",
+      "vi": "“Thưa Chủ nhân, rồi ạ. Ký ức lúc tỉnh táo của mụ vẫn còn nguyên vẹn khi tôi tiến hành sao chép.”"
+    },
+    {
+      "id": "c015_p0145",
+      "en": "“Transfer to her.” He gestured to the one who had been an Ixian guard. They touched foreheads for a few heartbeats then parted.",
+      "vi": "“Chuyển giao cho ả đi.” Hắn ra hiệu về phía kẻ từng đóng giả lính canh Ix. Họ chạm trán nhau trong vài nhịp đập của trái tim rồi tách ra."
+    },
+    {
+      "id": "c015_p0146",
+      "en": "“It is done,” said the older one.",
+      "vi": "“Đã xong,” kẻ lớn tuổi hơn lên tiếng."
+    },
+    {
+      "id": "c015_p0147",
+      "en": "“How many other copies of these Honored Matres have we made?”",
+      "vi": "“Chúng ta đã tạo ra bao nhiêu bản sao khác của những Thánh Mẫu Danh Dự này?”"
+    },
+    {
+      "id": "c015_p0148",
+      "en": "“Four, Master.”",
+      "vi": "“Thưa Chủ nhân, bốn bản.”"
+    },
+    {
+      "id": "c015_p0149",
+      "en": "“None of them detected?”",
+      "vi": "“Không có bản nào bị phát hiện chứ?”"
+    },
+    {
+      "id": "c015_p0150",
+      "en": "“None, Master.”",
+      "vi": "“Thưa Chủ nhân, không có.”"
+    },
+    {
+      "id": "c015_p0151",
+      "en": "“Those four must return to the heartland of these Honored Matres and learn all there is to know about them. One of those four must get back to us with what is learned.”",
+      "vi": "“Bốn bản đó phải quay trở lại vùng đất cốt lõi của những Thánh Mẫu Danh Dự này và tìm hiểu mọi thứ cần biết về họ. Một trong số bốn kẻ đó phải mang những gì học được quay về với chúng ta.”"
+    },
+    {
+      "id": "c015_p0152",
+      "en": "“That is impossible, Master.”",
+      "vi": "“Điều đó là bất khả thi, thưa Chủ nhân.”"
+    },
+    {
+      "id": "c015_p0153",
+      "en": "“Impossible?”",
+      "vi": "“Bất khả thi?”"
+    },
+    {
+      "id": "c015_p0154",
+      "en": "“They have cut themselves off from their source. This is their way, Master. They are a new cell and have established themselves on Gammu.”",
+      "vi": "“Họ đã tự cắt đứt khỏi cội nguồn của mình. Đó là cách của họ, thưa Chủ nhân. Họ là một tế bào mới và đã tự lập nên cơ đồ trên Gammu.”"
+    },
+    {
+      "id": "c015_p0155",
+      "en": "“But surely we could . . .”",
+      "vi": "“Nhưng chắc chắn chúng ta có thể...”"
+    },
+    {
+      "id": "c015_p0156",
+      "en": "“Your pardon, Master. The coordinates of their place in the Scattering were contained only in a no-ship’s workings and have been erased.”",
+      "vi": "“Xin ngài tha lỗi, thưa Chủ nhân. Tọa độ nơi họ định cư trong đợt Phân Tán chỉ được lưu giữ trong cơ chế hoạt động của một chiếc tàu-không-dấu và đã bị xóa sạch.”"
+    },
+    {
+      "id": "c015_p0157",
+      "en": "“Their tracks are completely covered?” There was dismay in his voice.",
+      "vi": "“Dấu vết của họ đã bị che giấu hoàn toàn ư?” Sự kinh hoàng hiện rõ trong giọng nói của hắn."
+    },
+    {
+      "id": "c015_p0158",
+      "en": "“Completely, Master.”",
+      "vi": "“Hoàn toàn, thưa Chủ nhân.”"
+    },
+    {
+      "id": "c015_p0159",
+      "en": "*Disaster!* He was forced to rein in his thoughts from a sudden frenzied darting. “They must not learn what we have done here,” he muttered.",
+      "vi": "*Thảm họa!* Hắn buộc phải kiềm chế những suy nghĩ đang lao đi điên cuồng bỗng chốc. “Bọn chúng không được phép biết những gì chúng ta đã làm ở đây,” hắn lầm bầm."
+    },
+    {
+      "id": "c015_p0160",
+      "en": "“They will not learn from us, Master.”",
+      "vi": "“Bọn chúng sẽ không thể biết được từ chúng ta đâu, thưa Chủ nhân.”"
+    },
+    {
+      "id": "c015_p0161",
+      "en": "“What talents have they developed? What powers? Quickly!”",
+      "vi": "“Bọn chúng đã phát triển những tài năng nào? Những năng lực gì? Nhanh lên!”"
+    },
+    {
+      "id": "c015_p0162",
+      "en": "“They are what you would expect from a Reverend Mother of the Bene Gesserit but without the melange memories.”",
+      "vi": "“Họ đúng như những gì ngài có thể mong đợi từ một vị Thánh Mẫu của Bene Gesserit, nhưng không có những ký ức từ hương liệu.”"
+    },
+    {
+      "id": "c015_p0163",
+      "en": "“You’re sure?”",
+      "vi": "“Ngươi chắc chứ?”"
+    },
+    {
+      "id": "c015_p0164",
+      "en": "“There is no hint of it. As you know, Master, we—”",
+      "vi": "“Không có chút dấu hiệu nào về điều đó cả. Như ngài đã biết, thưa Chủ nhân, chúng tôi—”"
+    },
+    {
+      "id": "c015_p0165",
+      "en": "“Yes, yes. I know.” He waved her to silence. “But the old one was so arrogant, so . . .”",
+      "vi": "“Được rồi, được rồi. Ta biết.” Hắn xua tay ra hiệu cho mụ ta im lặng. “Nhưng mụ già kia thật quá ngạo mạn, thật là . . .”"
+    },
+    {
+      "id": "c015_p0166",
+      "en": "“Your pardon, Master, but time presses. These Honored Matres have perfected the pleasures of sex far beyond that developed by any others.”",
+      "vi": "“Xin ngài thứ lỗi, thưa Chủ nhân, nhưng thời gian không còn nhiều. Những Honored Matre này đã nâng tầm những khoái lạc xác thịt vượt xa bất kỳ ai khác từng phát triển.”"
+    },
+    {
+      "id": "c015_p0167",
+      "en": "“So it’s true what our informants said.”",
+      "vi": "“Vậy là những gì người cung cấp tin tức cho chúng ta nói là sự thật.”"
+    },
+    {
+      "id": "c015_p0168",
+      "en": "“They went back to the primitive Tantric and developed their own ways of sexual stimulation, Master. Through this, they accept the worship of their followers.”",
+      "vi": "“Họ đã quay trở lại với thuật Tantra nguyên thủy và phát triển những phương pháp kích thích tình dục của riêng họ, thưa Chủ nhân. Qua đó, họ tiếp nhận sự tôn sùng từ những kẻ bề dưới.”"
+    },
+    {
+      "id": "c015_p0169",
+      "en": "“Worship.” He breathed the word. “Are they superior to the Breeding Mistresses of the Sisterhood?”",
+      "vi": "“Tôn sùng.” Hắn thốt lên từ đó. “Họ vượt trội hơn các Bậc thầy Lai giống của Hội Chị em sao?”"
+    },
+    {
+      "id": "c015_p0170",
+      "en": "“The Honored Matres believe so, Master. Shall we demon—”",
+      "vi": "“Các Honored Matre tin là như vậy, thưa Chủ nhân. Liệu chúng ta có nên biểu—"
+    },
+    {
+      "id": "c015_p0171",
+      "en": "“No!” Waff dropped his elfin mask at this discovery and assumed the expression of a dominant Master. The Face Dancers nodded their heads in submission. A look of glee came over Waff’s face. The returned Tleilaxu of the Scattering reported truthfully! By a simple mind-print he had confirmed this new weapon of his people!",
+      "vi": "“Không!” Waff trút bỏ chiếc mặt nạ yêu tinh sau phát hiện này và mang vẻ mặt của một Bậc thầy tối thượng. Những Vũ công Thể xác cúi đầu quy phục. Một nét hoan hỉ hiện lên trên khuôn mặt Waff. Kẻ Tleilaxu trở về từ Sự Phân Tán đã báo cáo sự thật! Chỉ bằng một ấn ký tâm trí đơn giản, hắn đã xác nhận thứ vũ khí mới này của người dân mình!"
+    },
+    {
+      "id": "c015_p0172",
+      "en": "“What are your orders, Master?” the old one asked.",
+      "vi": "“Mệnh lệnh của ngài là gì, thưa Chủ nhân?” mụ già hỏi."
+    },
+    {
+      "id": "c015_p0173",
+      "en": "Waff resumed his elfin mask. “We will explore these matters only when we have returned to the Tleilaxu core at Bandalong. Meanwhile, even a Master does not give orders to an Honored Matre. You are *my* masters until we are free of prying eyes.”",
+      "vi": "Waff đeo lại chiếc mặt nạ yêu tinh. “Chúng ta sẽ chỉ bàn về những vấn đề này khi đã trở về trung tâm Tleilaxu tại Bandalong. Trong lúc này, ngay cả một Bậc thầy cũng không ra lệnh cho một Honored Matre. Các ngươi là chủ nhân của *ta* cho đến khi chúng ta thoát khỏi những đôi mắt dòm ngó.”"
+    },
+    {
+      "id": "c015_p0174",
+      "en": "“Of course, Master. Shall I now convey your orders to the others outside?”",
+      "vi": "“Tất nhiên rồi, thưa Chủ nhân. Tôi có nên truyền mệnh lệnh của ngài cho những kẻ khác bên ngoài không?”"
+    },
+    {
+      "id": "c015_p0175",
+      "en": "“Yes, and these are my orders: This no-ship must never return to Gammu. It must vanish without a trace. No survivors.”",
+      "vi": "“Được, và đây là mệnh lệnh của ta: Con tàu không gian này không bao giờ được phép quay trở lại Gammu. Nó phải biến mất không một dấu vết. Không được để lại kẻ sống sót nào.”"
+    },
+    {
+      "id": "c015_p0176",
+      "en": "“It will be done, Master.”",
+      "vi": "“Tuân lệnh, thưa Chủ nhân.”"
+    }
+  ]
+}
