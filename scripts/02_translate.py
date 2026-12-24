@@ -39,6 +39,8 @@ PREFERRED_FLASH_MODELS = [
     "gemini-2.0-flash-lite",
 ]
 
+EXHAUSTED_DAILY_MODELS: set[str] = set()
+
 
 class QuotaExhaustedError(RuntimeError):
     """Raised when the API daily quota or persistent 429 limit is reached."""
@@ -219,7 +221,11 @@ def call_with_rate_limit_handling(
     config: types.GenerateContentConfig,
 ) -> Any:
     """Invoke generate_content with 429 exponential backoff, 503/504 model failover, and daily quota detection."""
-    for model_idx, model_name in enumerate(models):
+    active_models = [m for m in models if m not in EXHAUSTED_DAILY_MODELS]
+    if not active_models:
+        raise QuotaExhaustedError("Tất cả các model trong phiên này đều đã hết hạn mức ngày.")
+
+    for model_idx, model_name in enumerate(active_models):
         for attempt in range(max(len(RATE_LIMIT_BACKOFFS), 4) + 1):
             try:
                 return client.models.generate_content(
@@ -234,9 +240,10 @@ def call_with_rate_limit_handling(
                     raise
 
                 if is_429 and _is_daily_quota_error(exc):
-                    if model_idx + 1 < len(models):
-                        next_model = models[model_idx + 1]
-                        print(f"[Daily Quota] {model_name} hết hạn mức ngày, chuyển sang model dự phòng: {next_model}...")
+                    EXHAUSTED_DAILY_MODELS.add(model_name)
+                    if model_idx + 1 < len(active_models):
+                        next_model = active_models[model_idx + 1]
+                        print(f"[Daily Quota] {model_name} hết hạn mức ngày (sẽ bỏ qua trong phiên này), chuyển sang: {next_model}...")
                         break
                     raise QuotaExhaustedError(f"Đã chạm hạn mức ngày (daily quota): {exc}") from exc
 
@@ -248,8 +255,8 @@ def call_with_rate_limit_handling(
                         print(f"[Server 503/504] {model_name} tạm quá tải, chờ {wait_sec}s thử lại (lần {attempt + 1}/{len(short_waits)})...")
                         time.sleep(wait_sec)
                         continue
-                    if model_idx + 1 < len(models):
-                        next_model = models[model_idx + 1]
+                    if model_idx + 1 < len(active_models):
+                        next_model = active_models[model_idx + 1]
                         print(f"[Server 503/504] {model_name} vẫn quá tải, chuyển sang model dự phòng: {next_model}...")
                         break
                     raise QuotaExhaustedError(
@@ -334,11 +341,19 @@ def translate_batch(
         f"{input_json}"
     )
 
+    safety_settings = [
+        types.SafetySetting(category=types.HarmCategory.HARM_CATEGORY_HARASSMENT, threshold=types.HarmBlockThreshold.BLOCK_NONE),
+        types.SafetySetting(category=types.HarmCategory.HARM_CATEGORY_HATE_SPEECH, threshold=types.HarmBlockThreshold.BLOCK_NONE),
+        types.SafetySetting(category=types.HarmCategory.HARM_CATEGORY_SEXUALLY_EXPLICIT, threshold=types.HarmBlockThreshold.BLOCK_NONE),
+        types.SafetySetting(category=types.HarmCategory.HARM_CATEGORY_DANGEROUS_CONTENT, threshold=types.HarmBlockThreshold.BLOCK_NONE),
+    ]
+
     config = types.GenerateContentConfig(
         system_instruction=system_instruction,
         temperature=0.35,
         response_mime_type="application/json",
         response_schema=list[TranslatedParagraph],
+        safety_settings=safety_settings,
     )
 
     last_issue = ""
@@ -395,13 +410,28 @@ def translate_batch(
         if attempt < MAX_VALIDATION_RETRIES:
             time.sleep(REQUEST_DELAY_SECONDS)
 
+    if "Expecting value: line 1 column 1 (char 0)" in last_issue:
+        # Provider hard-blocked a graphic literary passage; if batch > 1, bisect to translate all non-blocked paragraphs
+        if len(batch_paragraphs) > 1:
+            mid = len(batch_paragraphs) // 2
+            print(f"  [Safety Split] Tách lô {len(batch_paragraphs)} đoạn thành {mid} + {len(batch_paragraphs) - mid} để dịch tối đa...")
+            left = translate_batch(client, models, system_instruction, batch_paragraphs[:mid], context_pairs, chapter_title_en)
+            right_ctx = (context_pairs + left)[-CONTEXT_PAIRS:]
+            right = translate_batch(client, models, system_instruction, batch_paragraphs[mid:], right_ctx, chapter_title_en)
+            return left + right
+        p = batch_paragraphs[0]
+        print(f"  [Safety Skip] Đoạn {p['id']} bị bộ lọc nội dung Gemini chặn, giữ nguyên tiếng Anh kèm ghi chú.")
+        return [{"id": p["id"], "en": p["en"], "vi": "(Đoạn văn gốc chứa nội dung nhạy cảm bị bộ lọc tự động chặn — vui lòng đọc bản tiếng Anh phía trên.)"}]
+
     raise RuntimeError(f"Không thể xác thực kết quả dịch sau {MAX_VALIDATION_RETRIES} lần thử: {last_issue}")
 
 
 def save_json(path: Path, data: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", encoding="utf-8") as f:
+    tmp_path = path.with_name(f"{path.name}.{os.getpid()}.tmp")
+    with tmp_path.open("w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
+    os.replace(tmp_path, path)
 
 
 BOOK_TITLE = "A Game of Thrones"
@@ -606,6 +636,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--book-title", default=None, help="Tên sách ghi vào toc.json")
     parser.add_argument("--model", default=None, help="Chỉ định trực tiếp model ưu tiên (ví dụ: gemini-3.5-flash-lite)")
     parser.add_argument("--delay", type=float, default=REQUEST_DELAY_SECONDS, help="Độ trễ giữa các batch (giây)")
+    parser.add_argument("--start-chapter", type=int, default=1, help="Chương bắt đầu (1-based) khi dùng --all")
+    parser.add_argument("--end-chapter", type=int, default=None, help="Chương kết thúc (1-based, inclusive) khi dùng --all")
     return parser.parse_args()
 
 
@@ -653,7 +685,9 @@ def main() -> None:
         with toc_path.open("r", encoding="utf-8") as f:
             toc_data = json.load(f)
         chapters = toc_data.get("chapters", [])
-        for idx, entry in enumerate(chapters, start=1):
+        start_idx = max(1, args.start_chapter)
+        end_idx = min(len(chapters), args.end_chapter) if args.end_chapter else len(chapters)
+        for idx in range(start_idx, end_idx + 1):
             translate_chapter(
                 client=client,
                 models=models,
@@ -661,7 +695,7 @@ def main() -> None:
                 chapter_num=idx,
                 force=args.force,
             )
-            if idx < len(chapters):
+            if idx < end_idx:
                 time.sleep(REQUEST_DELAY_SECONDS)
 
 

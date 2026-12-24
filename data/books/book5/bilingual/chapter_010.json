@@ -1,0 +1,544 @@
+{
+  "chapter_id": "chapter_010",
+  "source_file": "dummy_split_010.html",
+  "title_en": "TYRION",
+  "title_vi": "Tyrion",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c010_p0001",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c010_p0002",
+      "en": "They departed Pentos by the Sunrise Gate, though Tyrion Lannister never glimpsed the sunrise. “It will be as if you had never come to Pentos, my little friend,” promised Magister Illyrio, as he drew shut the litter’s purple velvet drapes. “No man must see you leave the city, as no man saw you enter.”",
+      "vi": "Họ rời Pentos qua Cổng Bình Minh, dù Tyrion Lannister chẳng bao giờ nhìn thấy mặt trời mọc. “Mọi chuyện sẽ như thể ngươi chưa từng đến Pentos, người bạn nhỏ của ta,” Magister Illyrio hứa hẹn khi ông ta kéo tấm rèm nhung màu tím của chiếc kiệu lại. “Không ai được phép thấy ngươi rời thành phố, cũng như không ai từng thấy ngươi bước vào.”"
+    },
+    {
+      "id": "c010_p0003",
+      "en": "“No man except the sailors who stuffed me in that barrel, the cabin boy who cleaned up after me, the girl you sent to warm my bed, and that treacherous freckled washerwoman. Oh, and your guards. Unless you removed their wits along with their balls, they know you’re not alone in here.” The litter was suspended between eight mammoth draft horses on heavy leather straps. Four eunuchs paced beside the horses, two to either side, and more were trudging along behind to guard the baggage train.",
+      "vi": "“Không ai, ngoại trừ đám thủy thủ đã nhét ta vào cái thùng đó, cậu bé phục vụ đã dọn dẹp sau khi ta rời đi, cô gái ông phái đến để sưởi ấm giường cho ta, và cả mụ đàn bà giặt giũ đầy tàn nhang phản trắc kia. Ồ, và cả đám lính canh của ông nữa. Trừ khi ông đã lấy đi trí khôn của chúng cùng với bộ hạ bộ của chúng, bằng không chúng biết thừa là ông không hề ở đây một mình.” Chiếc kiệu được treo giữa tám con ngựa kéo khổng lồ bằng những dây da dày. Bốn hoạn quan bước đi bên cạnh những con ngựa, mỗi bên hai người, và còn nhiều người khác đang lầm lũi đi phía sau để bảo vệ đoàn xe chở hành lý."
+    },
+    {
+      "id": "c010_p0004",
+      "en": "“Unsullied tell no tales,” Illyrio assured him. “And the galley that delivered you is on her way to Asshai even now. It will be two years before she returns, if the seas are kind. As for my household, they love me well. None would betray me.”",
+      "vi": "“Đội Vô Nhiễm không biết kể chuyện,” Illyrio trấn an anh. “Và con tàu chở ngươi đến giờ này đã trên đường tới Asshai rồi. Phải mất hai năm nó mới quay lại, nếu biển cả thuận lòng. Còn về gia nhân của ta, chúng rất mực trung thành. Không kẻ nào dám phản bội ta đâu.”"
+    },
+    {
+      "id": "c010_p0005",
+      "en": "Cherish that thought, my fat friend. One day we will carve those words upon your crypt. “We should be aboard that galley,” the dwarf said. “The fastest way to Volantis is by sea.”",
+      "vi": "Hãy cứ trân trọng suy nghĩ đó đi, gã béo của ta. Một ngày nào đó chúng ta sẽ khắc những lời đó lên mộ phần của ông. “Lẽ ra chúng ta nên ở trên con tàu đó,” gã lùn nói. “Cách nhanh nhất để đến Volantis là đi đường biển.”"
+    },
+    {
+      "id": "c010_p0006",
+      "en": "“The sea is hazardous,” replied Illyrio. “Autumn is a season rife with storms, and pirates still make their dens upon the Stepstones and venture forth to prey on honest men. It would never do for my little friend to fall into such hands.”",
+      "vi": "“Biển cả rất nguy hiểm,” Illyrio đáp. “Mùa thu là mùa của bão tố, và lũ cướp biển vẫn dựng hang ổ trên quần đảo Stepstones, chực chờ lao ra săn đuổi những người lương thiện. Sẽ thật tồi tệ nếu người bạn nhỏ của ta rơi vào tay bọn chúng.”"
+    },
+    {
+      "id": "c010_p0007",
+      "en": "“There are pirates on the Rhoyne as well.”",
+      "vi": "“Trên sông Rhoyne cũng có cướp biển mà.”"
+    },
+    {
+      "id": "c010_p0008",
+      "en": "“River pirates.” The cheesemonger gave a yawn, covering his mouth with the back of his hand. “Cockroach captains scurrying after crumbs.”",
+      "vi": "“Chỉ là lũ cướp sông thôi.” Gã buôn phô mai ngáp dài, lấy mu bàn tay che miệng. “Chỉ là lũ gián bò lổm ngổm đi nhặt nhạnh vụn bánh.”"
+    },
+    {
+      "id": "c010_p0009",
+      "en": "“One hears talk of stone men as well.”",
+      "vi": "“Người ta cũng nghe đồn về những người đá nữa.”"
+    },
+    {
+      "id": "c010_p0010",
+      "en": "“They are real enough, poor damned things. But why speak of such things? The day is too fine for such talk. We shall see the Rhoyne soon, and there you shall be rid of Illyrio and his big belly. Till then, let us drink and dream. We have sweet wine and savories to enjoy. Why dwell upon disease and death?”",
+      "vi": "“Chúng có thật, những kẻ khốn khổ đáng thương đó. Nhưng sao lại nhắc đến những chuyện này? Ngày hôm nay đẹp trời như thế, không nên nói những chuyện đó. Chúng ta sẽ sớm thấy sông Rhoyne thôi, và ở đó ngươi sẽ thoát khỏi Illyrio cùng cái bụng bự của ông ta. Cho đến lúc đó, hãy cứ uống và mơ mộng đi. Chúng ta có rượu ngọt và đồ nhắm để thưởng thức. Tại sao phải bận tâm đến bệnh tật và cái chết làm gì?”"
+    },
+    {
+      "id": "c010_p0011",
+      "en": "Why indeed? Tyrion heard the thrum of a crossbow once again, and wondered. The litter swayed side to side, a soothing movement that made him feel as if he were a child being rocked to sleep in his mother’s arms. Not that I would know what that was like. Silk pillows stuffed with goose down cushioned his cheeks. The purple velvet walls curved overhead to form a roof, making it pleasantly warm within despite the autumn chill outside.",
+      "vi": "Tại sao chứ? Tyrion lại nghe thấy tiếng dây cung nỏ rung lên, và anh tự hỏi. Chiếc kiệu lắc lư từ bên này sang bên kia, một chuyển động êm dịu khiến anh cảm thấy như một đứa trẻ đang được ru ngủ trong vòng tay mẹ. Không phải là ta biết cảm giác đó như thế nào. Những chiếc gối lụa nhồi lông ngỗng đệm dưới má anh. Những bức tường nhung tím uốn cong phía trên tạo thành mái che, khiến bên trong ấm áp dễ chịu bất chấp cái lạnh mùa thu bên ngoài."
+    },
+    {
+      "id": "c010_p0012",
+      "en": "A train of mules trailed behind them, carrying chests and casks and barrels, and hampers of delectables to keep the lord of cheese from growing peckish. They nibbled on spiced sausage that morning, washed down with a dark smokeberry brown. Jellied eels and Dornish reds filled their afternoon. Come evening there were sliced hams, boiled eggs, and roasted larks stuffed with garlic and onions, with pale ales and Myrish fire wines to help in their digestion. The litter was as slow as it was comfortable, however, and the dwarf soon found himself itching with impatience.",
+      "vi": "Một đoàn la theo sau họ, chở đầy rương hòm, thùng rượu và những giỏ đồ ăn ngon lành để giữ cho vị lãnh chúa phô mai không bị đói bụng. Sáng hôm đó họ nhấm nháp xúc xích tẩm gia vị, uống kèm với bia đen vị quả mọng. Lươn thạch và rượu vang vùng Dorne lấp đầy buổi chiều của họ. Đến tối thì có thịt giăm bông thái lát, trứng luộc và chim sơn ca nướng nhồi tỏi hành, cùng với bia nhạt và rượu lửa vùng Myr để giúp tiêu hóa. Tuy nhiên, chiếc kiệu đi chậm chạp như chính sự thoải mái của nó, và gã lùn sớm cảm thấy bứt rứt vì thiếu kiên nhẫn."
+    },
+    {
+      "id": "c010_p0013",
+      "en": "“How many days until we reach the river?” he asked Illyrio that evening. “At this pace, your queen’s dragons will be larger than Aegon’s three before I can lay eyes upon them.”",
+      "vi": "“Còn bao nhiêu ngày nữa mới tới con sông?” anh hỏi Illyrio vào buổi tối hôm đó. “Với tốc độ này, lũ rồng của nữ hoàng nhà ông sẽ lớn hơn cả ba con rồng của Aegon trước khi ta kịp nhìn thấy chúng mất.”"
+    },
+    {
+      "id": "c010_p0014",
+      "en": "“Would it were so. A large dragon is more fearsome than a small one.” The magister shrugged. “Much as it would please me to welcome Queen Daenerys to Volantis, I must rely on you and Griff for that. I can serve her best in Pentos, smoothing the way for her return. So long as I am with you, though … well, an old fat man must have his comforts, yes? Come, drink a cup of wine.”",
+      "vi": "“Ước gì được như vậy. Một con rồng lớn đáng sợ hơn một con rồng nhỏ.” Vị magister nhún vai. “Dù rất muốn chào đón Nữ hoàng Daenerys đến Volantis, ta phải dựa vào ngươi và Griff cho việc đó. Ta có thể phục vụ người tốt nhất ở Pentos, dọn đường cho ngày người trở về. Nhưng chừng nào ta còn ở bên ngươi… chà, một gã già béo ú cũng cần có những tiện nghi riêng, phải không? Nào, uống một chén rượu đi.”"
+    },
+    {
+      "id": "c010_p0015",
+      "en": "“Tell me,” Tyrion said as he drank, “why should a magister of Pentos give three figs who wears the crown in Westeros? Where is the gain for you in this venture, my lord?”",
+      "vi": "“Nói cho ta biết,” Tyrion vừa uống vừa hỏi, “tại sao một magister của Pentos lại quan tâm đến việc ai là người đội vương miện ở Westeros? Ông được lợi gì trong cuộc phiêu lưu này, thưa ngài?”"
+    },
+    {
+      "id": "c010_p0016",
+      "en": "The fat man dabbed grease from his lips. “I am an old man, grown weary of this world and its treacheries. Is it so strange that I should wish to do some good before my days are done, to help a sweet young girl regain her birthright?”",
+      "vi": "Gã béo lau vệt mỡ trên môi. “Ta là một ông già, đã quá mệt mỏi với thế giới này và những sự phản trắc của nó. Có gì lạ đâu khi ta muốn làm chút việc thiện trước khi ngày tàn của mình đến, giúp một cô gái trẻ ngọt ngào giành lại quyền thừa kế của mình?”"
+    },
+    {
+      "id": "c010_p0017",
+      "en": "Next you will be offering me a suit of magic armor and a palace in Valyria. “If Daenerys is no more than a sweet young girl, the Iron Throne will cut her into sweet young pieces.”",
+      "vi": "Tiếp theo chắc ông sẽ tặng ta một bộ giáp ma thuật và một cung điện ở Valyria mất. “Nếu Daenerys không hơn gì một cô gái trẻ ngọt ngào, Ngai Sắt sẽ cắt nàng thành từng mảnh ngọt ngào đấy.”"
+    },
+    {
+      "id": "c010_p0018",
+      "en": "“Fear not, my little friend. The blood of Aegon the Dragon flows in her veins.”",
+      "vi": "“Đừng sợ, người bạn nhỏ của ta. Dòng máu của Aegon Kẻ Chinh Phạt đang chảy trong huyết quản của nàng.”"
+    },
+    {
+      "id": "c010_p0019",
+      "en": "Along with the blood of Aegon the Unworthy, Maegor the Cruel, and Baelor the Befuddled. “Tell me more of her.”",
+      "vi": "Cùng với dòng máu của Aegon Kẻ Bất Xứng, Maegor Kẻ Tàn Bạo và Baelor Kẻ Ngốc Nghếch. “Kể thêm cho ta nghe về nàng đi.”"
+    },
+    {
+      "id": "c010_p0020",
+      "en": "The fat man grew pensive. “Daenerys was half a child when she came to me, yet fairer even than my second wife, so lovely I was tempted to claim her for myself. Such a fearful, furtive thing, however, I knew I should get no joy from coupling with her. Instead I summoned a bed-warmer and fucked her vigorously until the madness passed. If truth be told, I did not think Daenerys would survive for long amongst the horselords.”",
+      "vi": "Gã béo trở nên trầm tư. “Daenerys mới chỉ là một đứa trẻ khi đến với ta, nhưng còn xinh đẹp hơn cả người vợ thứ hai của ta, đáng yêu đến mức ta đã từng bị cám dỗ muốn chiếm lấy nàng cho riêng mình. Tuy nhiên, nàng là một sinh vật sợ hãi và lén lút, ta biết mình sẽ chẳng có niềm vui gì khi ân ái với nàng cả. Thay vào đó, ta gọi một cô gái phục vụ giường đến và làm tình mãnh liệt cho đến khi cơn điên qua đi. Nếu nói thật lòng, ta đã không nghĩ Daenerys có thể sống sót lâu dài giữa đám chúa tể ngựa đó.”"
+    },
+    {
+      "id": "c010_p0021",
+      "en": "“That did not stop you selling her to Khal Drogo …”",
+      "vi": "“Điều đó cũng đâu ngăn được ông bán nàng cho Khal Drogo…”"
+    },
+    {
+      "id": "c010_p0022",
+      "en": "“Dothraki neither buy nor sell. Say rather that her brother Viserys gave her to Drogo to win the khal’s friendship. A vain young man, and greedy. Viserys lusted for his father’s throne, but he lusted for Daenerys too, and was loath to give her up. The night before the princess wed he tried to steal into her bed, insisting that if he could not have her hand, he would claim her maidenhead. Had I not taken the precaution of posting guards upon her door, Viserys might have undone years of planning.”",
+      "vi": "“Người Dothraki không mua cũng chẳng bán. Phải nói rằng anh trai nàng, Viserys, đã trao nàng cho Drogo để đổi lấy tình bằng hữu của vị Khal này. Một gã thanh niên phù phiếm và tham lam. Viserys khao khát ngai vàng của cha mình, nhưng hắn cũng khao khát cả Daenerys, và chẳng hề muốn buông tay nàng. Đêm trước ngày công chúa kết hôn, hắn đã định lẻn vào giường nàng, khăng khăng rằng nếu không có được tay nàng, hắn sẽ chiếm đoạt sự trinh trắng của nàng. Nếu ta không cẩn thận bố trí lính canh trước cửa phòng nàng, thì Viserys có lẽ đã phá hỏng bao nhiêu năm kế hoạch của ta rồi.”"
+    },
+    {
+      "id": "c010_p0023",
+      "en": "“He sounds an utter fool.”",
+      "vi": "“Hắn nghe như một kẻ đại ngu xuẩn vậy.”"
+    },
+    {
+      "id": "c010_p0024",
+      "en": "“Viserys was Mad Aerys’s son, just so. Daenerys … Daenerys is quite different.” He popped a roasted lark into his mouth and crunched it noisily, bones and all. “The frightened child who sheltered in my manse died on the Dothraki sea, and was reborn in blood and fire. This dragon queen who wears her name is a true Targaryen. When I sent ships to bring her home, she turned toward Slaver’s Bay. In a short span of days she conquered Astapor, made Yunkai bend the knee, and sacked Meereen. Mantarys will be next, if she marches west along the old Valyrian roads. If she comes by sea, well … her fleet must take on food and water at Volantis.”",
+      "vi": "“Viserys đúng là con trai của Aerys Kẻ Điên. Nhưng Daenerys… Daenerys thì hoàn toàn khác biệt.” Ông ta nhét một con chim sơn ca nướng vào miệng và nhai rào rạo, cả xương lẫn thịt. “Đứa trẻ sợ hãi từng trú ngụ trong dinh thự của ta đã chết trên biển cỏ Dothraki, và được tái sinh trong máu và lửa. Nữ hoàng rồng mang tên nàng hiện nay là một Targaryen đích thực. Khi ta gửi tàu đến đón nàng về nhà, nàng lại quay mũi về phía Vịnh Nô Lệ. Chỉ trong vài ngày ngắn ngủi, nàng đã chinh phục Astapor, bắt Yunkai phải quỳ gối và cướp phá Meereen. Mantarys sẽ là mục tiêu tiếp theo nếu nàng hành quân về phía tây dọc theo những con đường cổ của người Valyria. Còn nếu nàng đi đường biển, thì… hạm đội của nàng sẽ phải dừng lại tiếp tế lương thực và nước ngọt ở Volantis.”"
+    },
+    {
+      "id": "c010_p0025",
+      "en": "“By land or by sea, there are long leagues between Meereen and Volantis,” Tyrion observed.",
+      "vi": "“Dù đi đường bộ hay đường biển, thì từ Meereen đến Volantis vẫn là một quãng đường rất xa,” Tyrion nhận xét."
+    },
+    {
+      "id": "c010_p0026",
+      "en": "“Five hundred fifty, as the dragon flies, through deserts, mountains, swamps, and demon-haunted ruins. Many and more will perish, but those who survive will be stronger by the time they reach Volantis … where they shall find you and Griff awaiting them, with fresh forces and sufficient ships to carry them all across the sea to Westeros.”",
+      "vi": "“Năm trăm năm mươi dặm đường chim bay, xuyên qua những sa mạc, núi non, đầm lầy và những tàn tích bị ma quỷ ám. Sẽ có rất nhiều người bỏ mạng, nhưng những kẻ sống sót sẽ mạnh mẽ hơn khi đến được Volantis… nơi họ sẽ thấy ngươi và Griff đang chờ đợi, với lực lượng mới và đủ tàu thuyền để đưa tất cả vượt biển đến Westeros.”"
+    },
+    {
+      "id": "c010_p0027",
+      "en": "Tyrion pondered all he knew of Volantis, oldest and proudest of the Nine Free Cities. Something was awry here. Even with half a nose, he could smell it. “It’s said there are five slaves for every free man in Volantis. Why would the triarchs assist a queen who smashed the slave trade?” He pointed at Illyrio. “For that matter, why would you? Slavery may be forbidden by the laws of Pentos, yet you have a finger in that trade as well, and maybe a whole hand. And yet you conspire for the dragon queen, and not against her. Why? What do you hope to gain from Queen Daenerys?”",
+      "vi": "Tyrion suy ngẫm về tất cả những gì hắn biết về Volantis, thành phố cổ xưa và kiêu hãnh nhất trong Chín Thành Phố Tự Do. Có điều gì đó không ổn ở đây. Ngay cả với cái mũi chỉ còn một nửa, hắn cũng có thể ngửi thấy mùi đó. “Người ta nói ở Volantis cứ một người tự do thì có năm nô lệ. Tại sao các triarch lại hỗ trợ một nữ hoàng đã đập tan thị trường nô lệ?” Hắn chỉ tay vào Illyrio. “Xét cho cùng, tại sao ông lại làm vậy? Nô lệ có thể bị luật pháp Pentos cấm, nhưng ông cũng nhúng tay vào việc buôn bán đó, thậm chí là cả bàn tay. Vậy mà ông lại âm mưu vì nữ hoàng rồng chứ không phải chống lại nàng. Tại sao? Ông hy vọng đạt được điều gì từ Nữ hoàng Daenerys?”"
+    },
+    {
+      "id": "c010_p0028",
+      "en": "“Are we back to that again? You are a persistent little man.” Illyrio gave a laugh and slapped his belly. “As you will. The Beggar King swore that I should be his master of coin, and a lordly lord as well. Once he wore his golden crown, I should have my choice of castles … even Casterly Rock, if I desired.”",
+      "vi": "“Chúng ta lại quay lại chuyện đó sao? Ngươi đúng là một gã nhỏ bé dai dẳng.” Illyrio cười lớn và vỗ vào cái bụng phệ. “Tùy ngươi vậy. Vị Vua Ăn Mày đã thề rằng ta sẽ là quan quản lý tiền tệ của hắn, và cũng là một lãnh chúa quyền quý. Một khi hắn đội vương miện vàng, ta sẽ được tùy ý chọn lâu đài… thậm chí là Casterly Rock, nếu ta muốn.”"
+    },
+    {
+      "id": "c010_p0029",
+      "en": "Tyrion snorted wine back up the scarred stump that had been his nose. “My father would have loved to hear that.”",
+      "vi": "Tyrion khịt mũi, rượu trào ngược ra từ cái mỏm sẹo nơi từng là mũi của hắn. “Cha ta mà nghe được điều đó thì hẳn sẽ thích lắm.”"
+    },
+    {
+      "id": "c010_p0030",
+      "en": "“Your lord father had no cause for concern. Why would I want a rock? My manse is large enough for any man, and more comfortable than your drafty Westerosi castles. Master of coin, though …” The fat man peeled another egg. “I am fond of coins. Is there any sound as sweet as the clink of gold on gold?”",
+      "vi": "“Lãnh chúa cha ngươi chẳng có lý do gì để lo lắng cả. Tại sao ta lại muốn một tảng đá? Dinh thự của ta đủ rộng cho bất cứ ai, và thoải mái hơn nhiều so với những lâu đài lộng gió của các ngươi ở Westeros. Tuy nhiên, làm quan quản lý tiền tệ thì…” Gã béo bóc thêm một quả trứng nữa. “Ta rất thích tiền. Có âm thanh nào ngọt ngào hơn tiếng vàng chạm vào vàng không?”"
+    },
+    {
+      "id": "c010_p0031",
+      "en": "A sister’s screams. “Are you quite certain that Daenerys will make good her brother’s promises?”",
+      "vi": "Tiếng thét của một người chị. “Ông có chắc chắn rằng Daenerys sẽ thực hiện những lời hứa của anh trai nàng không?”"
+    },
+    {
+      "id": "c010_p0032",
+      "en": "“She will, or she will not.” Illyrio bit the egg in half. “I told you, my little friend, not all that a man does is done for gain. Believe as you wish, but even fat old fools like me have friends, and debts of affection to repay.”",
+      "vi": "“Nàng sẽ làm, hoặc không.” Illyrio cắn đôi quả trứng. “Ta đã nói với ngươi rồi, người bạn nhỏ của ta, không phải mọi việc một người làm đều vì lợi ích cá nhân. Ngươi muốn tin sao cũng được, nhưng ngay cả những gã béo già ngốc nghếch như ta cũng có bạn bè, và có những món nợ ân tình phải trả.”"
+    },
+    {
+      "id": "c010_p0033",
+      "en": "Liar, thought Tyrion. There is something in this venture worth more to you than coin or castles. “You meet so few men who value friendship over gold these days.”",
+      "vi": "Kẻ dối trá, Tyrion thầm nghĩ. Có điều gì đó trong dự án này đáng giá hơn cả tiền bạc hay lâu đài đối với ông. “Ngày nay hiếm gặp người nào coi trọng tình bạn hơn vàng bạc lắm.”"
+    },
+    {
+      "id": "c010_p0034",
+      "en": "“Too true,” the fat man said, deaf to the irony. “How is it that the Spider became so dear to you?”",
+      "vi": "“Quá đúng,” gã béo nói, không hề nhận ra sự mỉa mai. “Sao mà gã Nhện đó lại trở nên thân thiết với ngươi đến vậy?”"
+    },
+    {
+      "id": "c010_p0035",
+      "en": "“We were young together, two green boys in Pentos.”",
+      "vi": "“Chúng ta đã cùng nhau lớn lên, hai gã trai trẻ ngây ngô ở Pentos.”"
+    },
+    {
+      "id": "c010_p0036",
+      "en": "“Varys came from Myr.”",
+      "vi": "“Varys đến từ Myr.”"
+    },
+    {
+      "id": "c010_p0037",
+      "en": "“So he did. I met him not long after he arrived, one step ahead of the slavers. By day he slept in the sewers, by night he prowled the rooftops like a cat. I was near as poor, a bravo in soiled silks, living by my blade. Perhaps you chanced to glimpse the statue by my pool? Pytho Malanon carved that when I was six-and-ten. A lovely thing, though now I weep to see it.”",
+      "vi": "“Đúng vậy. Ta gặp hắn không lâu sau khi hắn đến, chỉ vừa kịp thoát khỏi tay bọn buôn nô lệ. Ban ngày hắn ngủ trong cống rãnh, ban đêm hắn bò trên mái nhà như một con mèo. Ta cũng nghèo chẳng kém, một gã kiếm khách mặc lụa bẩn, sống bằng lưỡi kiếm của mình. Có lẽ ngươi đã tình cờ nhìn thấy bức tượng bên hồ nước của ta? Pytho Malanon đã tạc nó khi ta mười sáu tuổi. Một tác phẩm tuyệt đẹp, dù giờ đây ta nhìn thấy nó mà muốn rơi lệ.”"
+    },
+    {
+      "id": "c010_p0038",
+      "en": "“Age makes ruins of us all. I am still in mourning for my nose. But Varys …”",
+      "vi": "“Thời gian biến tất cả chúng ta thành đống đổ nát. Ta vẫn còn đang để tang cho cái mũi của mình đây. Nhưng Varys…”"
+    },
+    {
+      "id": "c010_p0039",
+      "en": "“In Myr he was a prince of thieves, until a rival thief informed on him. In Pentos his accent marked him, and once he was known for a eunuch he was despised and beaten. Why he chose me to protect him I may never know, but we came to an arrangement. Varys spied on lesser thieves and took their takings. I offered my help to their victims, promising to recover their valuables for a fee. Soon every man who had suffered a loss knew to come to me, whilst city’s footpads and cutpurses sought out Varys … half to slit his throat, the other half to sell him what they’d stolen. We both grew rich, and richer still when Varys trained his mice.”",
+      "vi": "“Ở Myr, hắn là hoàng tử của những tên trộm, cho đến khi một kẻ đồng môn tố giác hắn. Ở Pentos, giọng nói của hắn đã tố cáo hắn, và khi người ta biết hắn là một thái giám, hắn bị khinh rẻ và đánh đập. Tại sao hắn lại chọn ta để bảo vệ mình thì có lẽ ta sẽ chẳng bao giờ biết được, nhưng chúng ta đã đi đến một thỏa thuận. Varys theo dõi những tên trộm nhỏ lẻ và lấy đi chiến lợi phẩm của chúng. Ta đề nghị giúp đỡ các nạn nhân của chúng, hứa sẽ lấy lại tài sản cho họ để đổi lấy một khoản phí. Chẳng bao lâu sau, bất cứ ai bị mất trộm đều biết tìm đến ta, trong khi lũ cướp giật trong thành phố lại tìm đến Varys… một nửa để cắt cổ hắn, nửa còn lại để bán cho hắn những thứ chúng đã đánh cắp. Cả hai chúng tôi đều trở nên giàu có, và càng giàu hơn nữa khi Varys huấn luyện lũ chuột của hắn.”"
+    },
+    {
+      "id": "c010_p0040",
+      "en": "“In King’s Landing he kept little birds.”",
+      "vi": "“Ở Vương Đô, hắn nuôi những chú chim nhỏ.”"
+    },
+    {
+      "id": "c010_p0041",
+      "en": "“Mice, we called them then. The older thieves were fools who thought no further than turning a night’s plunder into wine. Varys preferred orphan boys and young girls. He chose the smallest, the ones who were quick and quiet, and taught them to climb walls and slip down chimneys. He taught them to read as well. We left the gold and gems for common thieves. Instead our mice stole letters, ledgers, charts … later, they would read them and leave them where they lay. Secrets are worth more than silver or sapphires, Varys claimed. Just so. I grew so respectable that a cousin of the Prince of Pentos let me wed his maiden daughter, whilst whispers of a certain eunuch’s talents crossed the narrow sea and reached the ears of a certain king. A very anxious king, who did not wholly trust his son, nor his wife, nor his Hand, a friend of his youth who had grown arrogant and overproud. I do believe that you know the rest of this tale, is that not so?”",
+      "vi": "“Khi đó chúng tôi gọi chúng là lũ chuột. Những tên trộm già đời là những kẻ ngu ngốc, chỉ biết nghĩ đến việc đổi chiến lợi phẩm kiếm được trong đêm lấy rượu. Varys lại thích những đứa trẻ mồ côi. Hắn chọn những đứa nhỏ nhất, những đứa nhanh nhẹn và lặng lẽ, rồi dạy chúng leo tường và chui qua ống khói. Hắn cũng dạy chúng đọc chữ nữa. Chúng tôi để lại vàng bạc cho lũ trộm cắp thông thường. Thay vào đó, lũ chuột của chúng tôi đánh cắp thư từ, sổ sách, bản đồ… sau đó, chúng đọc rồi lại đặt chúng về chỗ cũ. Varys khẳng định rằng bí mật còn đáng giá hơn cả bạc hay ngọc bích. Đúng là như vậy. Ta trở nên đáng kính đến mức một người anh em họ của Hoàng tử Pentos đã gả con gái trinh nguyên của ông ta cho ta, trong khi những lời thì thầm về tài năng của một tên thái giám nào đó đã vượt qua eo biển hẹp và lọt vào tai một vị vua nào đó. Một vị vua rất hay lo âu, kẻ không hoàn toàn tin tưởng con trai mình, cũng chẳng tin vợ mình, hay Cánh Tay Phải của ông ta, một người bạn thời niên thiếu đã trở nên kiêu ngạo và tự phụ. Ta tin rằng ngươi đã biết phần còn lại của câu chuyện này, phải không?”"
+    },
+    {
+      "id": "c010_p0042",
+      "en": "“Much of it,” Tyrion admitted. “I see that you are somewhat more than a cheesemonger after all.”",
+      "vi": "“Phần lớn là vậy,” Tyrion thừa nhận. “Ta thấy rằng rốt cuộc thì ngươi không chỉ đơn thuần là một gã buôn phô mai.”"
+    },
+    {
+      "id": "c010_p0043",
+      "en": "Illyrio inclined his head. “You are kind to say so, my little friend. And for my part, I see that you are just as quick as Lord Varys claimed.” He smiled, showing all his crooked yellow teeth, and shouted for another jar of Myrish fire wine.",
+      "vi": "Illyrio nghiêng đầu. “Ngươi thật tử tế khi nói vậy, người bạn nhỏ của ta. Và về phần mình, ta thấy rằng ngươi cũng nhanh nhạy đúng như những gì Varys đã khẳng định.” Hắn mỉm cười, để lộ hàm răng vàng khè khấp khểnh, rồi gọi thêm một vò rượu lửa Myr."
+    },
+    {
+      "id": "c010_p0044",
+      "en": "When the magister drifted off to sleep with the wine jar at his elbow, Tyrion crept across the pillows to work it loose from its fleshy prison and pour himself a cup. He drained it down, and yawned, and filled it once again. If I drink enough fire wine, he told himself, perhaps I’ll dream of dragons.",
+      "vi": "Khi vị magister chìm vào giấc ngủ với vò rượu bên khuỷu tay, Tyrion bò qua những chiếc gối để lấy nó ra khỏi cái thân hình béo mầm kia và tự rót cho mình một chén. Hắn uống cạn, ngáp dài, rồi lại rót đầy chén lần nữa. Nếu mình uống đủ rượu lửa, hắn tự nhủ, có lẽ mình sẽ mơ về những con rồng."
+    },
+    {
+      "id": "c010_p0045",
+      "en": "When he was still a lonely child in the depths of Casterly Rock, he oft rode dragons through the nights, pretending he was some lost Targaryen princeling, or a Valyrian dragonlord soaring high o’er fields and mountains. Once, when his uncles asked him what gift he wanted for his name-day, he begged them for a dragon. “It wouldn’t need to be a big one. It could be little, like I am.” His uncle Gerion thought that was the funniest thing he had ever heard, but his uncle Tygett said, “The last dragon died a century ago, lad.” That had seemed so monstrously unfair that the boy had cried himself to sleep that night.",
+      "vi": "Khi còn là một đứa trẻ cô độc trong sâu thẳm thành Casterly Rock, hắn thường cưỡi rồng trong những giấc mơ đêm, giả vờ mình là một hoàng tử Targaryen lưu lạc, hay một chúa rồng Valyria đang bay lượn trên những cánh đồng và ngọn núi. Một lần, khi các chú hỏi hắn muốn quà gì cho ngày lễ đặt tên, hắn đã nài nỉ họ cho một con rồng. “Không cần phải là con lớn đâu. Chỉ cần nhỏ thôi, giống như con vậy.” Chú Gerion của hắn cho đó là điều buồn cười nhất mà chú từng nghe, nhưng chú Tygett lại nói: “Con rồng cuối cùng đã chết từ một thế kỷ trước rồi, nhóc ạ.” Điều đó nghe thật bất công đến mức đứa trẻ đã khóc đến thiếp đi vào đêm hôm đó."
+    },
+    {
+      "id": "c010_p0046",
+      "en": "Yet if the lord of cheese could be believed, the Mad King’s daughter had hatched three living dragons. Two more than even a Targaryen should require. Tyrion was almost sorry that he had killed his father. He would have enjoyed seeing Lord Tywin’s face when he learned that there was a Targaryen queen on her way to Westeros with three dragons, backed by a scheming eunuch and a cheesemonger half the size of Casterly Rock.",
+      "vi": "Tuy nhiên, nếu có thể tin lời gã buôn phô mai này, thì con gái của Vua Điên đã ấp nở được ba con rồng sống. Nhiều hơn hai con so với mức mà ngay cả một người Targaryen cần. Tyrion gần như thấy tiếc vì đã giết cha mình. Hắn hẳn sẽ rất thích thú khi nhìn thấy vẻ mặt của Lãnh chúa Tywin khi biết rằng có một nữ hoàng Targaryen đang trên đường đến Westeros cùng ba con rồng, được hậu thuẫn bởi một tên thái giám mưu mô và một gã buôn phô mai to bằng nửa thành Casterly Rock."
+    },
+    {
+      "id": "c010_p0047",
+      "en": "The dwarf was so stuffed that he had to undo his belt and the topmost laces on his breeches. The boy’s clothes his host had dressed him in made him feel like ten pounds of sausage in a five-pound skin. If we eat this way every day I will be the size of Illyrio before I meet this dragon queen. Out-side the litter night had fallen. Inside all was dark. Tyrion listened to Illyrio’s snores, the creak of the leather straps, the slow clop clop of the team’s ironshod hooves on the hard Valyrian road, but his heart was listening for the beat of leathern wings.",
+      "vi": "Gã lùn no đến mức phải nới lỏng thắt lưng và những sợi dây buộc trên cùng của chiếc quần. Bộ quần áo của cậu bé mà chủ nhà bắt hắn mặc khiến hắn cảm thấy như mười cân xúc xích bị nhồi trong cái vỏ năm cân. Nếu ngày nào cũng ăn thế này, mình sẽ to bằng Illyrio trước khi gặp nữ hoàng rồng mất. Bên ngoài chiếc kiệu, đêm đã buông xuống. Bên trong tối om. Tyrion lắng nghe tiếng ngáy của Illyrio, tiếng cọt kẹt của những sợi dây da, tiếng vó ngựa bọc sắt gõ đều đều trên con đường đá Valyria cứng nhắc, nhưng trái tim hắn lại đang lắng nghe tiếng đập của đôi cánh da."
+    },
+    {
+      "id": "c010_p0048",
+      "en": "When he woke, dawn had come. The horses plodded on, the litter creaking and swaying between them. Tyrion pulled the curtain back an inch to peer outside, but there was little to see but ochre fields, bare brown elms, and the road itself, a broad stone highway that ran straight as a spear to the horizon. He had read about Valyrian roads, but this was the first he had seen. The Freehold’s grasp had reached as far as Dragonstone, but never to the mainland of Westeros itself. Odd, that. Dragonstone is no more than a rock. The wealth was farther west, but they had dragons. Surely they knew that it was there.",
+      "vi": "Khi hắn tỉnh dậy, bình minh đã đến. Những con ngựa vẫn lầm lũi bước đi, chiếc kiệu cọt kẹt và đung đưa giữa chúng. Tyrion kéo tấm rèm ra một chút để nhìn ra ngoài, nhưng chẳng thấy gì ngoài những cánh đồng màu đất vàng, những cây du nâu trụi lá, và chính con đường, một đại lộ đá rộng lớn chạy thẳng tắp như ngọn giáo đến tận chân trời. Hắn đã đọc về những con đường Valyria, nhưng đây là lần đầu tiên hắn tận mắt nhìn thấy. Tầm ảnh hưởng của Đế chế Valyria từng vươn xa đến tận Long Thạch Đảo, nhưng chưa bao giờ tới được đại lục Westeros. Lạ thật. Long Thạch Đảo chẳng qua chỉ là một tảng đá. Sự giàu có nằm xa hơn về phía tây, nhưng họ đã có rồng. Chắc chắn họ phải biết điều đó ở đó chứ."
+    },
+    {
+      "id": "c010_p0049",
+      "en": "He had drunk too much last night. His head was pounding, and even the gentle swaying of the litter was enough to make his gorge rise in his throat. Though he said no word of complaint, his distress must have been plain to Illyrio Mopatis. “Come, drink with me,” the fat man said. “A scale from the dragon that burned you, as they say.” He poured for them from a flagon of blackberry wine so sweet that it drew more flies than honey. Tyrion shooed them off with the back of his hand and drank deep. The taste was so cloying that it was all he could do to keep it down. The second cup went down easier, however. Even so, he had no appetite, and when Illyrio offered him a bowl of blackberries in cream he waved it off. “I dreamed about the queen,” he said. “I was on my knees before her, swearing my allegiance, but she mistook me for my brother, Jaime, and fed me to her dragons.”",
+      "vi": "Hắn đã uống quá nhiều tối qua. Đầu hắn đau như búa bổ, và ngay cả sự đung đưa nhẹ nhàng của chiếc kiệu cũng đủ khiến hắn buồn nôn. Dù không phàn nàn nửa lời, nỗi khổ sở của hắn hẳn đã lộ rõ trước mắt Illyrio Mopatis. “Nào, uống với ta đi,” gã béo nói. “Một cái vảy từ con rồng đã thiêu đốt ngươi, người ta vẫn nói thế mà.” Hắn rót cho họ từ một bình rượu mâm xôi ngọt đến mức thu hút nhiều ruồi hơn cả mật ong. Tyrion xua tay đuổi chúng đi và uống một ngụm lớn. Vị ngọt lợ khiến hắn phải cố gắng lắm mới không nôn ra. Tuy nhiên, chén thứ hai lại trôi xuống dễ dàng hơn. Dù vậy, hắn vẫn không có cảm giác thèm ăn, và khi Illyrio mời hắn một bát mâm xôi với kem, hắn đã xua tay từ chối. “Ta đã mơ về nữ hoàng,” hắn nói. “Ta quỳ dưới chân nàng, thề trung thành, nhưng nàng lại nhầm ta với anh trai Jaime của ta và ném ta cho lũ rồng ăn thịt.”"
+    },
+    {
+      "id": "c010_p0050",
+      "en": "“Let us hope this dream was not prophetic. You are a clever imp, just as Varys said, and Daenerys will have need of clever men about her. Ser Barristan is a valiant knight and true; but none, I think, has ever called him cunning.”",
+      "vi": "“Hy vọng giấc mơ này không phải là điềm báo. Ngươi là một gã lùn thông minh, đúng như Varys đã nói, và Daenerys sẽ cần những người thông minh bên cạnh. Ser Barristan là một hiệp sĩ dũng cảm và chân chính; nhưng ta nghĩ, chưa ai từng gọi ông ta là kẻ mưu mô cả.”"
+    },
+    {
+      "id": "c010_p0051",
+      "en": "“Knights know only one way to solve a problem. They couch their lances and charge. A dwarf has a different way of looking at the world. What of you, though? You are a clever man yourself.”",
+      "vi": "“Các hiệp sĩ chỉ biết một cách để giải quyết vấn đề. Họ hạ giáo xuống và lao vào. Một gã lùn có cách nhìn thế giới khác biệt. Còn ngươi thì sao? Bản thân ngươi cũng là một kẻ thông minh mà.”"
+    },
+    {
+      "id": "c010_p0052",
+      "en": "“You flatter me.” Illyrio waggled his hand. “Alas, I am not made for travel, so I will send you to Daenerys in my stead. You did Her Grace a great service when you slew your father, and it is my hope that you will do her many more. Daenerys is not the fool her brother was. She will make good use of you.”",
+      "vi": "“Ngươi tâng bốc ta rồi.” Illyrio vẫy tay. “Than ôi, ta không được sinh ra để đi lại, nên ta sẽ cử ngươi đến gặp Daenerys thay cho ta. Ngươi đã lập công lớn cho Nữ hoàng khi giết chết cha mình, và ta hy vọng ngươi sẽ còn lập thêm nhiều công trạng nữa cho nàng. Daenerys không phải là kẻ ngu ngốc như anh trai nàng. Nàng sẽ biết cách tận dụng ngươi.”"
+    },
+    {
+      "id": "c010_p0053",
+      "en": "As kindling? Tyrion thought, smiling pleasantly.",
+      "vi": "Để làm củi đốt sao? Tyrion nghĩ, mỉm cười đầy ẩn ý."
+    },
+    {
+      "id": "c010_p0054",
+      "en": "They changed out teams only thrice that day but seemed to halt twice an hour at the least so Illyrio could climb down from the litter and have himself a piss. Our lord of cheese is the size of an elephant, but he has a bladder like a peanut, the dwarf mused. During one stop, he used the time to have a closer look at the road. Tyrion knew what he would find: not packed earth, nor bricks, nor cobbles, but a ribbon of fused stone raised a half foot above the ground to allow rainfall and snowmelt to run off its shoulders. Unlike the muddy tracks that passed for roads in the Seven Kingdoms, the Valyrian roads were wide enough for three wagons to pass abreast, and neither time nor traffic marred them. They still endured, unchanging, four centuries after Valyria itself had met its Doom. He looked for ruts and cracks but found only a pile of warm dung deposited by one of the horses.",
+      "vi": "Họ chỉ thay ngựa ba lần trong ngày hôm đó nhưng dường như cứ mỗi giờ lại dừng lại ít nhất hai lần để Illyrio có thể leo xuống khỏi kiệu và giải quyết nỗi buồn. Gã chúa tể phô mai của chúng ta to như một con voi, nhưng bàng quang lại chỉ nhỏ bằng hạt lạc, gã lùn thầm nghĩ. Trong một lần dừng lại, hắn tranh thủ thời gian để nhìn kỹ hơn con đường. Tyrion biết mình sẽ tìm thấy gì: không phải đất nện, không phải gạch, cũng không phải đá cuội, mà là một dải đá nung chảy được nâng cao nửa foot so với mặt đất để nước mưa và tuyết tan có thể chảy xuống hai bên. Không giống như những con đường lầy lội ở Bảy Vương Quốc, những con đường Valyria rộng đến mức ba chiếc xe ngựa có thể đi song song, và cả thời gian lẫn mật độ giao thông đều không làm chúng hư hại. Chúng vẫn tồn tại, không hề thay đổi, bốn thế kỷ sau khi chính Valyria gặp phải Ngày Tận Thế. Hắn tìm kiếm những vết lún và vết nứt nhưng chỉ thấy một đống phân ấm nóng do một trong những con ngựa để lại."
+    },
+    {
+      "id": "c010_p0055",
+      "en": "The dung made him think of his lord father. Are you down in some hell, Father? A nice cold hell where you can look up and see me help restore Mad Aerys’s daughter to the Iron Throne?",
+      "vi": "Đống phân khiến hắn nghĩ đến người cha quá cố. Cha đang ở dưới địa ngục nào đó phải không? Một địa ngục lạnh lẽo, nơi cha có thể nhìn lên và thấy con giúp khôi phục con gái của Vua Điên Aerys lên Ngai Sắt?"
+    },
+    {
+      "id": "c010_p0056",
+      "en": "As they resumed their journey, Illyrio produced a bag of roasted chestnuts and began to speak once more of the dragon queen. “Our last news of Queen Daenerys is old and stale, I fear. By now she will have left Meereen, we must assume. She has her host at last, a ragged host of sellswords, Dothraki horselords, and Unsullied infantry, and she will no doubt lead them west, to take back her father’s throne.” Magister Illyrio twisted open a pot of garlic snails, sniffed at them, and smiled. “At Volantis, you will have fresh tidings of Daenerys, we must hope,” he said, as he sucked one from its shell. “Dragons and young girls are both capricious, and it may be that you will need to adjust your plans. Griff will know what to do. Will you have a snail? The garlic is from my own gardens.”",
+      "vi": "Khi họ tiếp tục hành trình, Illyrio lấy ra một túi hạt dẻ nướng và bắt đầu nói về nữ hoàng rồng một lần nữa. “Ta e rằng tin tức cuối cùng của chúng ta về Nữ hoàng Daenerys đã cũ và lỗi thời rồi. Đến giờ này, chúng ta phải cho rằng nàng đã rời Meereen. Cuối cùng nàng cũng đã có đội quân của mình, một đội quân tạp nham gồm lính đánh thuê, những kỵ sĩ Dothraki, và bộ binh Unsullied, và chắc chắn nàng sẽ dẫn họ về phía tây để giành lại ngai vàng của cha mình.” Magister Illyrio vặn mở một hũ ốc sên tỏi, ngửi thử rồi mỉm cười. “Tại Volantis, hy vọng ngươi sẽ có những tin tức mới về Daenerys,” hắn nói trong khi hút một con ốc ra khỏi vỏ. “Rồng và các cô gái trẻ đều thất thường, và có thể ngươi sẽ cần phải điều chỉnh kế hoạch của mình. Griff sẽ biết phải làm gì. Ngươi có muốn ăn ốc không? Tỏi này là từ vườn nhà ta đấy.”"
+    },
+    {
+      "id": "c010_p0057",
+      "en": "I could ride a snail and make a better pace than this litter of yours. Tyrion waved the dish away. “You place a deal of trust in this man Griff. Another friend of your childhood?”",
+      "vi": "Ta có thể cưỡi một con ốc sên còn đi nhanh hơn cái kiệu này của ngươi đấy. Tyrion xua tay từ chối món ăn. “Ngươi đặt quá nhiều niềm tin vào gã Griff này. Lại là một người bạn thời thơ ấu của ngươi sao?”"
+    },
+    {
+      "id": "c010_p0058",
+      "en": "“No. A sellsword, you would call him, but Westerosi born. Daenerys needs men worthy of her cause.” Illyrio raised a hand. “I know! ‘Sellswords put gold before honor,’ you are thinking. ‘This man Griff will sell me to my sister.’ Not so. I trust Griff as I would trust a brother.”",
+      "vi": "“Không. Một tên lính đánh thuê, ngươi sẽ gọi hắn như vậy, nhưng là người gốc Westeros. Daenerys cần những người xứng đáng với đại nghiệp của nàng.” Illyrio giơ một tay lên. “Ta biết! ‘Lính đánh thuê đặt vàng lên trên danh dự,’ ngươi đang nghĩ vậy phải không? ‘Gã Griff này sẽ bán đứng ta cho chị gái ta.’ Không phải đâu. Ta tin tưởng Griff như tin tưởng một người anh em ruột thịt vậy.”"
+    },
+    {
+      "id": "c010_p0059",
+      "en": "Another mortal error. “Then I shall do likewise.”",
+      "vi": "Lại một sai lầm chết người nữa. “Vậy thì ta cũng sẽ làm như thế.”"
+    },
+    {
+      "id": "c010_p0060",
+      "en": "“The Golden Company marches toward Volantis as we speak, there to await the coming of our queen out of the east.”",
+      "vi": "“Đội quân Golden Company đang hành quân về phía Volantis ngay lúc chúng ta nói chuyện này, để chờ đợi sự xuất hiện của nữ hoàng từ phương đông.”"
+    },
+    {
+      "id": "c010_p0061",
+      "en": "Beneath the gold, the bitter steel. “I had heard the Golden Company was under contract with one of the Free Cities.”",
+      "vi": "Dưới lớp vàng là thứ thép đắng cay. “Ta từng nghe Đội quân Golden Company đang ký hợp đồng với một trong các Thành bang Tự do.”"
+    },
+    {
+      "id": "c010_p0062",
+      "en": "“Myr.” Illyrio smirked. “Contracts can be broken.”",
+      "vi": "“Myr.” Illyrio nhếch mép. “Hợp đồng nào mà chẳng có thể hủy bỏ.”"
+    },
+    {
+      "id": "c010_p0063",
+      "en": "“There is more coin in cheese than I knew,” said Tyrion. “How did you accomplish that?”",
+      "vi": "“Ta không ngờ buôn phô mai lại kiếm được nhiều tiền đến thế,” Tyrion nói. “Ngài đã làm cách nào vậy?”"
+    },
+    {
+      "id": "c010_p0064",
+      "en": "The magister waggled his fat fingers. “Some contracts are writ in ink, and some in blood. I say no more.”",
+      "vi": "Vị tổng trấn khua khua những ngón tay mập mạp. “Có những hợp đồng viết bằng mực, nhưng cũng có những hợp đồng viết bằng máu. Ta không nói thêm nữa đâu.”"
+    },
+    {
+      "id": "c010_p0065",
+      "en": "The dwarf pondered that. The Golden Company was reputedly the finest of the free companies, founded a century ago by Bittersteel, a bastard son of Aegon the Unworthy. When another of Aegon’s Great Bastards tried to seize the Iron Throne from his trueborn half-brother, Bittersteel joined the revolt. Daemon Blackfyre had perished on the Redgrass Field, however, and his rebellion with him. Those followers of the Black Dragon who survived the battle yet refused to bend the knee fled across the narrow sea, among them Daemon’s younger sons, Bittersteel, and hundreds of landless lords and knights who soon found themselves forced to sell their swords to eat. Some joined the Ragged Standard, some the Second Sons or Maiden’s Men. Bittersteel saw the strength of House Blackfyre scattering to the four winds, so he formed the Golden Company to bind the exiles together.",
+      "vi": "Gã lùn trầm ngâm. Đội quân Golden Company được đồn đại là đội quân đánh thuê thiện chiến nhất, do Bittersteel, một đứa con hoang của vua Aegon Kẻ Bất Xứng, thành lập cách đây một thế kỷ. Khi một người con hoang khác của Aegon cố gắng cướp Ngai Sắt từ tay người anh em cùng cha khác mẹ chính thống, Bittersteel đã tham gia cuộc nổi loạn. Tuy nhiên, Daemon Blackfyre đã tử trận tại Cánh đồng Redgrass, và cuộc nổi loạn của hắn cũng chấm dứt theo. Những kẻ đi theo Hắc Long sống sót sau trận chiến nhưng từ chối quỳ gối đã chạy trốn qua biển hẹp, trong số đó có những người con trai út của Daemon, Bittersteel, cùng hàng trăm lãnh chúa và hiệp sĩ mất đất, những người sớm buộc phải bán kiếm để kiếm sống. Một số gia nhập đội Ragged Standard, một số gia nhập Second Sons hoặc Maiden’s Men. Bittersteel thấy sức mạnh của Nhà Blackfyre đang tan tác khắp bốn phương, nên ông đã thành lập Golden Company để gắn kết những kẻ lưu vong lại với nhau."
+    },
+    {
+      "id": "c010_p0066",
+      "en": "From that day to this, the men of the Golden Company had lived and died in the Disputed Lands, fighting for Myr or Lys or Tyrosh in their pointless little wars, and dreaming of the land their fathers had lost. They were exiles and sons of exiles, dispossessed and unforgiven … yet formidable fighters still.",
+      "vi": "Từ ngày đó đến nay, những người lính của Golden Company đã sống và chết tại Vùng đất Tranh chấp, chiến đấu cho Myr, Lys hoặc Tyrosh trong những cuộc chiến nhỏ nhặt vô nghĩa, và mơ về vùng đất mà cha ông họ đã đánh mất. Họ là những kẻ lưu vong và con cháu của những kẻ lưu vong, bị tước đoạt và không được tha thứ… nhưng vẫn là những chiến binh đáng gờm."
+    },
+    {
+      "id": "c010_p0067",
+      "en": "“I admire your powers of persuasion,” Tyrion told Illyrio. “How did you convince the Golden Company to take up the cause of our sweet queen when they have spent so much of their history fighting against the Targaryens?”",
+      "vi": "“Ta ngưỡng mộ khả năng thuyết phục của ngài,” Tyrion nói với Illyrio. “Làm sao ngài thuyết phục được Golden Company ủng hộ đại nghiệp của nữ hoàng đáng mến của chúng ta khi họ đã dành phần lớn lịch sử để chiến đấu chống lại nhà Targaryen?”"
+    },
+    {
+      "id": "c010_p0068",
+      "en": "Illyrio brushed away the objection as if it were a fly. “Black or red, a dragon is still a dragon. When Maelys the Monstrous died upon the Stepstones, it was the end of the male line of House Blackfyre.” The cheesemonger smiled through his forked beard. “And Daenerys will give the exiles what Bittersteel and the Blackfyres never could. She will take them home.”",
+      "vi": "Illyrio xua tay như thể đang đuổi một con ruồi. “Rồng đen hay rồng đỏ, thì rồng vẫn là rồng. Khi Maelys Kẻ Quái Đản chết trên quần đảo Stepstones, đó là dấu chấm hết cho dòng nam của Nhà Blackfyre.” Gã buôn phô mai mỉm cười qua bộ râu chẻ đôi. “Và Daenerys sẽ mang lại cho những kẻ lưu vong thứ mà Bittersteel và nhà Blackfyre chưa bao giờ làm được. Nàng sẽ đưa họ trở về nhà.”"
+    },
+    {
+      "id": "c010_p0069",
+      "en": "With fire and sword. It was the kind of homecoming that Tyrion wished for as well. “Ten thousand swords makes for a princely gift, I grant you. Her Grace should be most pleased.”",
+      "vi": "Bằng lửa và kiếm. Đó cũng là kiểu trở về nhà mà Tyrion mong muốn. “Mười ngàn thanh kiếm quả là một món quà vương giả, ta phải thừa nhận. Bệ hạ hẳn sẽ rất hài lòng.”"
+    },
+    {
+      "id": "c010_p0070",
+      "en": "The magister gave a modest bob of his head, chins jiggling. “I would never presume to say what might please Her Grace.”",
+      "vi": "Vị tổng trấn khẽ cúi đầu khiêm tốn, những lớp cằm rung rinh. “Ta không bao giờ dám mạo muội nói điều gì có thể làm hài lòng Bệ hạ.”"
+    },
+    {
+      "id": "c010_p0071",
+      "en": "Prudent of you. Tyrion knew much and more about the gratitude of kings. Why should queens be any different?",
+      "vi": "Ngài thật thận trọng. Tyrion biết quá rõ về lòng biết ơn của các vị vua. Tại sao các nữ hoàng lại có thể khác biệt được chứ?"
+    },
+    {
+      "id": "c010_p0072",
+      "en": "Soon enough the magister was fast asleep, leaving Tyrion to brood alone. He wondered what Barristan Selmy would think of riding into battle with the Golden Company. During the War of the Ninepenny Kings, Selmy had cut a bloody path through their ranks to slay the last of the Blackfyre Pretenders. Rebellion makes for queer bedfellows. And none more queer than this fat man and me.",
+      "vi": "Chẳng bao lâu sau, vị tổng trấn đã chìm vào giấc ngủ, để lại Tyrion một mình suy tư. Hắn tự hỏi Barristan Selmy sẽ nghĩ gì khi phải sát cánh chiến đấu cùng Golden Company. Trong cuộc Chiến tranh Chín Xu, Selmy đã mở một con đường máu xuyên qua hàng ngũ của chúng để giết chết kẻ cuối cùng trong số những kẻ giả danh nhà Blackfyre. Cuộc nổi loạn tạo ra những kẻ đồng sàng dị mộng. Và chẳng có ai kỳ lạ hơn gã béo này và ta."
+    },
+    {
+      "id": "c010_p0073",
+      "en": "The cheesemonger woke when they stopped to change the horses and sent for a fresh hamper. “How far have we come?” the dwarf asked him as they stuffed themselves with cold capon and a relish made of carrots, raisins, and bits of lime and orange.",
+      "vi": "Gã buôn phô mai tỉnh dậy khi họ dừng lại để thay ngựa và sai người mang đến một giỏ thức ăn mới. “Chúng ta đã đi được bao xa rồi?” gã lùn hỏi khi họ nhồi nhét món gà thiến nguội và một loại gia vị làm từ cà rốt, nho khô cùng những mảnh chanh và cam."
+    },
+    {
+      "id": "c010_p0074",
+      "en": "“This is Andalos, my friend. The land your Andals came from. They took it from the hairy men who were here before them, cousins to the hairy men of Ib. The heart of Hugor’s ancient realm lies north of us, but we are passing through its southern marches. In Pentos, these are called the Flatlands. Farther east stand the Velvet Hills, whence we are bound.”",
+      "vi": "“Đây là Andalos, bạn của ta. Vùng đất mà những người Andal của ngươi đã đến. Họ chiếm lấy nó từ những người đàn ông đầy lông lá đã ở đây trước họ, anh em họ với những người đàn ông đầy lông lá ở Ib. Trái tim của vương quốc cổ xưa của Hugor nằm ở phía bắc chúng ta, nhưng chúng ta đang đi qua những vùng biên giới phía nam của nó. Ở Pentos, những nơi này được gọi là Flatlands. Xa hơn về phía đông là những ngọn đồi Velvet Hills, nơi chúng ta đang hướng tới.”"
+    },
+    {
+      "id": "c010_p0075",
+      "en": "Andalos. The Faith taught that the Seven themselves had once walked the hills of Andalos in human form. “The Father reached his hand into the heavens and pulled down seven stars,” Tyrion recited from memory, “and one by one he set them on the brow of Hugor of the Hill to make a glowing crown.”",
+      "vi": "Andalos. Giáo hội dạy rằng chính Bảy Vị Thần đã từng đi bộ trên những ngọn đồi của Andalos trong hình hài con người. “Đức Cha đưa tay lên thiên đường và kéo xuống bảy ngôi sao,” Tyrion đọc thuộc lòng từ ký ức, “và lần lượt đặt chúng lên trán của Hugor Kẻ trên Đồi để tạo thành một chiếc vương miện rực rỡ.”"
+    },
+    {
+      "id": "c010_p0076",
+      "en": "Magister Illyrio gave him a curious look. “I did not dream my little friend was so devout.”",
+      "vi": "Tổng trấn Illyrio nhìn hắn đầy tò mò. “Ta không ngờ người bạn nhỏ của ta lại sùng đạo đến thế.”"
+    },
+    {
+      "id": "c010_p0077",
+      "en": "The dwarf shrugged. “A relic of my boyhood. I knew I would not make a knight, so I decided to be High Septon. That crystal crown adds a foot to a man’s height. I studied the holy books and prayed until I had scabs on both my knees, but my quest came to a tragic end. I reached that certain age and fell in love.”",
+      "vi": "Gã lùn nhún vai. “Một di tích từ thời niên thiếu của ta. Ta biết mình sẽ không thể trở thành hiệp sĩ, nên ta quyết định trở thành Đại Tu sĩ (High Septon). Chiếc vương miện pha lê đó giúp người ta cao thêm một thước. Ta đã nghiên cứu các sách thánh và cầu nguyện cho đến khi đầu gối ta đầy những vết chai, nhưng hành trình của ta đã kết thúc trong bi kịch. Ta đến cái tuổi đó và rơi vào lưới tình.”"
+    },
+    {
+      "id": "c010_p0078",
+      "en": "“A maiden? I know the way of that.” Illyrio thrust his right hand up his left sleeve and drew out a silver locket. Inside was a painted likeness of a woman with big blue eyes and pale golden hair streaked by silver. “Serra. I found her in a Lysene pillow house and brought her home to warm my bed, but in the end I wed her. Me, whose first wife had been a cousin of the Prince of Pentos. The palace gates were closed to me thereafter, but I did not care. The price was small enough, for Serra.”",
+      "vi": "“Một trinh nữ ư? Ta biết chuyện đó mà.” Illyrio thọc tay phải vào tay áo trái và rút ra một chiếc mề đay bạc. Bên trong là bức chân dung vẽ một người phụ nữ với đôi mắt xanh to tròn và mái tóc vàng nhạt điểm xuyết những sợi bạc. “Serra. Ta tìm thấy nàng trong một nhà chứa ở Lys và đưa nàng về nhà để sưởi ấm giường cho ta, nhưng cuối cùng ta đã cưới nàng. Ta, người mà người vợ đầu tiên là em họ của Hoàng tử Pentos. Cổng cung điện từ đó đóng chặt với ta, nhưng ta chẳng bận tâm. Cái giá đó quá nhỏ bé, vì Serra.”"
+    },
+    {
+      "id": "c010_p0079",
+      "en": "“How did she die?” Tyrion knew that she was dead; no man spoke so fondly of a woman who had abandoned him.",
+      "vi": "“Nàng ấy đã chết như thế nào?” Tyrion biết nàng đã chết; không ai nói về một người phụ nữ đã bỏ rơi mình với vẻ trìu mến như vậy."
+    },
+    {
+      "id": "c010_p0080",
+      "en": "“A Braavosi trading galley called at Pentos on her way back from the Jade Sea. The Treasure carried cloves and saffron, jet and jade, scarlet samite, green silk … and the grey death. We slew her oarsmen as they came ashore and burned the ship at anchor, but the rats crept down the oars and paddled to the quay on cold stone feet. The plague took two thousand before it ran its course.” Magister Illyrio closed the locket. “I keep her hands in my bedchamber. Her hands that were so soft …”",
+      "vi": "“Một chiếc thuyền buôn Braavos ghé qua Pentos trên đường trở về từ Biển Ngọc. Con tàu Treasure chở đinh hương và nghệ tây, đá đen và ngọc bích, vải samite đỏ thẫm, lụa xanh… và cái chết xám. Chúng ta đã giết những tay chèo của nàng khi họ lên bờ và đốt cháy con tàu đang neo đậu, nhưng lũ chuột đã bò xuống theo mái chèo và lội vào bến cảng trên những đôi chân đá lạnh lẽo. Dịch bệnh đã cướp đi hai ngàn người trước khi nó kết thúc.” Tổng trấn Illyrio đóng chiếc mề đay lại. “Ta vẫn giữ đôi bàn tay của nàng trong phòng ngủ. Đôi bàn tay của nàng vốn mềm mại biết bao…”"
+    },
+    {
+      "id": "c010_p0081",
+      "en": "Tyrion thought of Tysha. He glanced out at the fields where once the gods had walked. “What sort of gods make rats and plagues and dwarfs?” Another passage from The Seven-Pointed Star came back to him. “The Maid brought him forth a girl as supple as a willow with eyes like deep blue pools, and Hugor declared that he would have her for his bride. So the Mother made her fertile, and the Crone foretold that she would bear the king four-and-forty mighty sons. The Warrior gave strength to their arms, whilst the Smith wrought for each a suit of iron plates.”",
+      "vi": "Tyrion chợt nhớ đến Tysha. Cậu liếc nhìn ra những cánh đồng nơi các vị thần từng một thời đặt chân đến. “Loại thần linh nào lại tạo ra loài chuột, bệnh dịch và người lùn chứ?” Một đoạn khác trong cuốn Ngôi Sao Bảy Cánh hiện về trong trí cậu. “Nữ Thần Ban Phước đã mang đến cho ngài một thiếu nữ mềm mại như cành liễu với đôi mắt tựa hai hồ nước sâu thẳm, và Hugor tuyên bố ngài muốn nàng làm hiền thê. Thế là Mẹ Hiền ban cho nàng khả năng sinh sản, còn Già Bà tiên đoán nàng sẽ sinh cho nhà vua bốn mươi tư người con trai dũng mãnh. Chiến Binh ban sức mạnh cho đôi tay họ, trong khi Thợ Rèn rèn cho mỗi người một bộ giáp lá sắt.”"
+    },
+    {
+      "id": "c010_p0082",
+      "en": "“Your Smith must have been Rhoynish,” Illyrio quipped. “The Andals learned the art of working iron from the Rhoynar who dwelt along the river. This is known.”",
+      "vi": "“Thợ Rèn của ngài chắc hẳn là người Rhoynish,” Illyrio dí dỏm đáp. “Người Andal đã học nghệ thuật rèn sắt từ người Rhoynar sống dọc theo dòng sông. Chuyện này ai cũng biết.”"
+    },
+    {
+      "id": "c010_p0083",
+      "en": "“Not by our septons.” Tyrion gestured at the fields. “Who dwells in these Flatlands of yours?”",
+      "vi": "“Các tu sĩ của chúng ta thì không.” Tyrion ra hiệu về phía những cánh đồng. “Những kẻ nào sinh sống ở vùng Đất Phẳng này của các ông?”"
+    },
+    {
+      "id": "c010_p0084",
+      "en": "“Tillers and toilers, bound to the land. There are orchards, farms, mines … I own some such myself, though I seldom visit them. Why should I spend my days out here, with the myriad delights of Pentos close at hand?”",
+      "vi": "“Những người cày cấy và lao động, gắn chặt với mảnh đất. Có những vườn cây ăn trái, nông trại, hầm mỏ… chính ta cũng sở hữu một số nơi như thế, dù ta hiếm khi ghé thăm. Tại sao ta phải phí hoài những ngày tháng ở ngoài này, trong khi vô vàn niềm vui của Pentos đang ở ngay trong tầm tay?”"
+    },
+    {
+      "id": "c010_p0085",
+      "en": "“Myriad delights.” And huge thick walls. Tyrion swirled his wine in his cup. “We have seen no towns since Pentos.”",
+      "vi": "“Vô vàn niềm vui.” Và những bức tường thành dày cộp. Tyrion lắc lắc ly rượu. “Chúng ta chẳng thấy thị trấn nào kể từ lúc rời Pentos.”"
+    },
+    {
+      "id": "c010_p0086",
+      "en": "“There are ruins.” Illyrio waved a chicken leg toward the curtains. “The horselords come this way, whenever some khal takes it into his head to gaze upon the sea. The Dothraki are not fond of towns, you will know this even in Westeros.”",
+      "vi": "“Chỉ có những phế tích.” Illyrio khua chiếc đùi gà về phía rèm che. “Lũ kỵ mã thường đi ngang qua đây, bất cứ khi nào có một khal nảy sinh ý định ngắm nhìn biển cả. Tộc Dothraki không thích các thị trấn, điều này hẳn ngươi cũng biết dẫu ở tận Westeros.”"
+    },
+    {
+      "id": "c010_p0087",
+      "en": "“Fall upon one of these khalasars and destroy it, and you may find that the Dothraki are not so quick to cross the Rhoyne.”",
+      "vi": "“Hãy đánh úp một trong những khalasar đó và tiêu diệt chúng, các ông có thể sẽ nhận ra tộc Dothraki không hề nhanh nhảu bước qua sông Rhoyne đến thế đâu.”"
+    },
+    {
+      "id": "c010_p0088",
+      "en": "“It is cheaper to buy off foes with food and gifts.”",
+      "vi": "“Dùng lương thực và quà cáp để mua chuộc kẻ thù vẫn rẻ hơn.”"
+    },
+    {
+      "id": "c010_p0089",
+      "en": "If only I had thought to bring a nice cheese to the battle on the Blackwater, I might still have all my nose. Lord Tywin had always held the Free Cities in contempt. They fight with coins instead of swords, he used to say. Gold has its uses, but wars are won with iron. “Give gold to a foe and he will just come back for more, my father always said.”",
+      "vi": "Giá như ta nghĩ đến việc mang theo một miếng phô mai ngon đến trận chiến trên sông Blackwater, có lẽ ta vẫn còn giữ nguyên chiếc mũi của mình. Lãnh chúa Tywin vẫn luôn khinh miệt các Thành Phố Tự Do. Chúng chiến đấu bằng tiền xu thay vì gươm giáo, ông thường nói thế. Vàng có công dụng của nó, nhưng chiến tranh được định đoạt bằng sắt. “Đem vàng cho kẻ thù thì chúng sẽ chỉ quay lại đòi thêm, cha ta vẫn thường nói vậy.”"
+    },
+    {
+      "id": "c010_p0090",
+      "en": "“Is this the selfsame father that you murdered?” Illyrio tossed his chicken bone from the litter. “Sellswords will not stand against Dothraki screamers. That was proved at Qohor.”",
+      "vi": "“Đây có phải là người cha ruột mà ngươi đã sát hại không?” Illyrio ném chiếc xương gà ra khỏi kiệu. “Lính đánh thuê sẽ chẳng thể chống lại những tên gào thét Dothraki. Điều đó đã được chứng minh tại Qohor.”"
+    },
+    {
+      "id": "c010_p0091",
+      "en": "“Not even your brave Griff?” mocked Tyrion. “Griff is different. He has a son he dotes on. Young Griff, the boy is called. There never was a nobler lad.”",
+      "vi": "“Ngay cả Griff dũng cảm của ông cũng không sao?” Tyrion mỉa mai. “Griff rất khác. Hắn có một đứa con trai mà hắn hết mực cưng chiều. Cậu bé được gọi là Young Griff. Chưa từng có thiếu niên nào cao quý hơn thế.”"
+    },
+    {
+      "id": "c010_p0092",
+      "en": "The wine, the food, the sun, the sway of the litter, the buzzing of the flies, all conspired to make Tyrion sleepy. So he slept, woke, drank. Illyrio matched him cup for cup. And as the sky turned a dusky purple, the fat man began to snore.",
+      "vi": "Rượu, thức ăn, ánh mặt trời, nhịp đưa đẩy của chiếc kiệu, tiếng vo ve của ruồi nhặng, tất cả hùa nhau chuốc lấy cơn buồn ngủ cho Tyrion. Thế là cậu ngủ, thức dậy, rồi uống. Illyrio uống cạn cùng cậu từng ly một. Và khi bầu trời chuyển sang sắc tím sẫm, gã béo bắt đầu ngáy vang."
+    },
+    {
+      "id": "c010_p0093",
+      "en": "That night Tyrion Lannister dreamed of a battle that turned the hills of Westeros as red as blood. He was in the midst of it, dealing death with an axe as big as he was, fighting side by side with Barristan the Bold and Bittersteel as dragons wheeled across the sky above them. In the dream he had two heads, both noseless. His father led the enemy, so he slew him once again. Then he killed his brother, Jaime, hacking at his face until it was a red ruin, laughing every time he struck a blow. Only when the fight was finished did he realize that his second head was weeping.",
+      "vi": "Đêm đó Tyrion Lannister mơ về một trận chiến biến những ngọn đồi ở Westeros đỏ rực như máu. Cậu ở giữa chiến trường, vung chiếc rìu to bằng cả người để ban phát cái chết, chiến đấu sát cánh cùng Barristan Kẻ Dũng Cảm và Bittersteel trong khi những con rồng lượn vòng trên bầu trời phía trên họ. Trong giấc mơ, cậu có hai cái đầu, cả hai đều không mũi. Cha cậu dẫn đầu kẻ thù, thế là cậu lại giết ông một lần nữa. Sau đó cậu ra tay với người anh trai Jaime, chém túi bụi vào mặt anh cho đến khi nó biến thành một vũng máu tơi tả, cười vang mỗi khi vung búa. Chỉ đến khi trận chiến kết thúc, cậu mới nhận ra chiếc đầu thứ hai của mình đang khóc."
+    },
+    {
+      "id": "c010_p0094",
+      "en": "When he woke his stunted legs were stiff as iron. Illyrio was eating olives. “Where are we?” Tyrion asked him.",
+      "vi": "Khi tỉnh giấc, đôi chân còi cọc của cậu cứng đờ như sắt. Illyrio đang ăn ô liu. “Chúng ta đang ở đâu rồi?” Tyrion hỏi gã."
+    },
+    {
+      "id": "c010_p0095",
+      "en": "“We have not yet left the Flatlands, my hasty friend. Soon our road shall pass into the Velvet Hills. There we begin our climb toward Ghoyan Drohe, upon the Little Rhoyne.”",
+      "vi": "“Chúng ta vẫn chưa rời khỏi Vùng Đất Phẳng đâu, người bạn nóng vội của ta. Chẳng mấy chốc con đường của chúng ta sẽ dẫn vào những Ngọn Đồi Nhung. Từ đó chúng ta bắt đầu leo lên Ghoyan Drohe, bên bờ sông Little Rhoyne.”"
+    },
+    {
+      "id": "c010_p0096",
+      "en": "Ghoyan Drohe had been a Rhoynar city, until the dragons of Valyria had reduced it to a smoldering desolation. I am traveling through years as well as leagues, Tyrion reflected, back through history to the days when dragons ruled the earth.",
+      "vi": "Ghoyan Drohe từng là một thành phố của người Rhoynar, cho đến khi những con rồng của Valyria thiêu rụi nơi đây thành một bãi hoang tàn khói lửa. Ta đang du hành qua năm tháng cũng như qua dặm đường, Tyrion ngẫm nghĩ, quay ngược dòng lịch sử về những ngày rồng thống trị thế gian."
+    },
+    {
+      "id": "c010_p0097",
+      "en": "Tyrion slept and woke and slept again, and day and night seemed not to matter. The Velvet Hills proved a disappointment. “Half the whores in Lannisport have breasts bigger than these hills,” he told Illyrio. “You ought to call them the Velvet Teats.” They saw a circle of standing stones that Illyrio claimed had been raised by giants, and later a deep lake. “Here lived a den of robbers who preyed on all who passed this way,” Illyrio said. “It is said they still dwell beneath the water. Those who fish the lake are pulled under and devoured.” The next evening they came upon a huge Valyrian sphinx crouched beside the road. It had a dragon’s body and a woman’s face.",
+      "vi": "Tyrion ngủ rồi thức, thức rồi lại ngủ, ngày và đêm dường như chẳng còn quan trọng nữa. Những Ngọn Đồi Nhung hóa ra lại là một sự thất vọng. “Một nửa số kỹ nữ ở Lannisport có bộ ngực còn to hơn những ngọn đồi này,” cậu bảo Illyrio. “Ông nên gọi chúng là Đôi Gò Bồng Đảo thì đúng hơn.” Họ nhìn thấy một vòng tròn những tảng đá dựng đứng mà Illyrio quả quyết đã được dựng lên bởi những người khổng lồ, và sau đó là một hồ nước sâu. “Nơi đây từng có một băng cướp chuyên săn lùng tất cả những ai đi qua con đường này,” Illyrio nói. “Người ta đồn rằng chúng vẫn sống dưới đáy nước. Những ai câu cá ở hồ này sẽ bị kéo xuống dưới và nuốt chửng.” Chiều hôm sau, họ bắt gặp một bức tượng nhân sư khổng lồ kiểu Valyria đang ngồi xổm bên đường. Nó có thân hình rồng và khuôn mặt phụ nữ."
+    },
+    {
+      "id": "c010_p0098",
+      "en": "“A dragon queen,” said Tyrion. “A pleasant omen.”",
+      "vi": "“Một nữ vương rồng,” Tyrion nói. “Một điềm lành.”"
+    },
+    {
+      "id": "c010_p0099",
+      "en": "“Her king is missing.” Illyrio pointed out the smooth stone plinth on which the second sphinx once stood, now grown over with moss and flowering vines. “The horselords built wooden wheels beneath him and dragged him back to Vaes Dothrak.”",
+      "vi": "“Vị vua của nàng đã mất tích.” Illyrio chỉ vào bệ đá nhẵn nhụi nơi bức nhân sư thứ hai từng đứng, giờ đây đã phủ đầy rêu phong và dây leo nở hoa. “Lũ kỵ mã đã gắn những chiếc bánh xe bằng gỗ bên dưới nó và kéo nó về Vaes Dothrak.”"
+    },
+    {
+      "id": "c010_p0100",
+      "en": "That is an omen too, thought Tyrion, but not as hopeful. That night, drunker than usual, he broke into sudden song.",
+      "vi": "Đó cũng là một điềm báo, Tyrion nghĩ, nhưng chẳng mấy hy vọng. Đêm đó, trong cơn say hơn mọi ngày, cậu cất tiếng hát bất chợt."
+    },
+    {
+      "id": "c010_p0101",
+      "en": "He rode through the streets of the city, down from his hill on high,",
+      "vi": "Chàng cưỡi ngựa qua những con phố trong thành, rời khỏi ngọn đồi cao,"
+    },
+    {
+      "id": "c010_p0102",
+      "en": "O’er the wynds and the steps and the cobbles, he rode to a woman’s sigh.",
+      "vi": "Vượt những lối nhỏ, bậc thang và đá lát, chàng tìm đến tiếng thở dài của nàng."
+    },
+    {
+      "id": "c010_p0103",
+      "en": "For she was his secret treasure, she was his shame and his bliss.",
+      "vi": "Vì nàng là báu vật thầm kín, là nỗi nhục nhã và cũng là niềm hạnh phúc của chàng."
+    },
+    {
+      "id": "c010_p0104",
+      "en": "And a chain and a keep are nothing, compared to a woman’s kiss.",
+      "vi": "Và xiềng xích hay thành trì cũng chẳng là chi, so với nụ hôn của một người đàn bà."
+    },
+    {
+      "id": "c010_p0105",
+      "en": "Those were all the words he knew, aside from the refrain. Hands of gold are always cold, but a woman’s hands are warm. Shae’s hands had beat at him as the golden hands dug into her throat. He did not remember if they’d been warm or not. As the strength went out of her, her blows became moths fluttering about his face. Each time he gave the chain another twist the golden hands dug deeper. A chain and a keep are nothing, compared to a woman’s kiss. Had he kissed her one last time, after she was dead? He could not remember … though he still recalled the first time they had kissed, in his tent beside the Green Fork. How sweet her mouth had tasted.",
+      "vi": "Đó là tất cả những lời cậu biết, ngoài phần điệp khúc. Những bàn tay vàng luôn lạnh giá, nhưng bàn tay người đàn bà thì ấm áp. Đôi bàn tay của Shae đã đấm vào người cậu khi những ngón tay vàng siết chặt lấy cổ nàng. Cậu không nhớ liệu chúng có ấm hay không. Khi sức lực rời bỏ nàng, những cú đấm trở nên nhẹ bẫng như cánh bướm vỗ về khuôn mặt cậu. Mỗi lần cậu siết chặt sợi dây chuyền thêm một vòng, những ngón tay vàng lại lún sâu hơn. Xiềng xích hay thành trì cũng chẳng là chi, so với nụ hôn của một người đàn bà. Liệu cậu có hôn nàng lần cuối sau khi nàng đã chết? Cậu không thể nhớ nổi... dù cậu vẫn nhớ như in lần đầu tiên họ hôn nhau trong chiếc lều bên bờ sông Green Fork. Miệng nàng có vị ngọt ngào biết bao."
+    },
+    {
+      "id": "c010_p0106",
+      "en": "He remembered the first time with Tysha as well. She did not know how, no more than I did. We kept bumping our noses, but when I touched her tongue with mine she trembled. Tyrion closed his eyes to bring her face to mind, but instead he saw his father, squatting on a privy with his bed-robe hiked up about his waist. “Wherever whores go,” Lord Tywin said, and the crossbow thrummed.",
+      "vi": "Cậu cũng nhớ lần đầu tiên với Tysha. Nàng chẳng biết phải làm sao, và cậu cũng vậy. Cả hai cứ va cả mũi vào nhau, nhưng khi cậu chạm lưỡi mình vào lưỡi nàng, nàng đã run rẩy. Tyrion nhắm mắt lại để cố hình dung khuôn mặt nàng, nhưng thay vào đó, cậu lại thấy cha mình đang ngồi trên bồn cầu với chiếc áo choàng ngủ kéo lên ngang hông. “Bất kể lũ điếm đi đâu,” Lãnh chúa Tywin nói, và chiếc nỏ vang lên tiếng bật dây."
+    },
+    {
+      "id": "c010_p0107",
+      "en": "The dwarf rolled over, pressing half a nose deep into the silken pillows. Sleep opened beneath him like a well, and he threw himself into it with a will and let the darkness eat him up.",
+      "vi": "Gã lùn xoay người, vùi nửa chiếc mũi vào những chiếc gối lụa. Giấc ngủ mở ra dưới chân gã như một cái giếng, và gã tự nguyện lao mình vào đó, để bóng tối nuốt chửng lấy bản thân."
+    }
+  ]
+}

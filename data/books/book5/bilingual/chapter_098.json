@@ -1,0 +1,464 @@
+{
+  "chapter_id": "chapter_098",
+  "source_file": "dummy_split_098.html",
+  "title_en": "THE QUEEN ACROSS THE WATER",
+  "title_vi": "VỊ NỮ VƯƠNG BÊN KIA BIỂN",
+  "section_type": "appendix",
+  "paragraphs": [
+    {
+      "id": "c098_p0001",
+      "en": "THE QUEEN ACROSS THE WATER",
+      "vi": "NỮ HOÀNG BÊN KIA BIỂN"
+    },
+    {
+      "id": "c098_p0002",
+      "en": "DAENERYS TARGARYEN, the First of Her Name, Queen of Meereen, Queen of the Andals and the Rhoynar and the First Men, Lord of the Seven Kingdoms, Protector of the Realm, Khaleesi of the Great Grass Sea, called DAENERYS STORMBORN, the UNBURNT, MOTHER OF DRAGONS,",
+      "vi": "DAENERYS TARGARYEN, Người Hợp Lệ Đầu Tiên Mang Tên Này, Nữ hoàng Meereen, Nữ hoàng của người Andal, người Rhoynar và các Tiên Dân, Lãnh chúa Bảy Vương Quốc, Người bảo hộ Vương quốc, Khaleesi của Biển Cỏ Mênh Mông, được gọi là DAENERYS CON CỦA BÃO GIỐNG, KẺ KHÔNG CHÁY, MẸ CỦA RỒNG,"
+    },
+    {
+      "id": "c098_p0003",
+      "en": "—her dragons, DROGON, VISERION, RHAEGAL,",
+      "vi": "—những con rồng của nàng, DROGON, VISERION, RHAEGAL,"
+    },
+    {
+      "id": "c098_p0004",
+      "en": "—her brother, {RHAEGAR}, Prince of Dragonstone, slain by Robert Baratheon on the Trident,",
+      "vi": "—anh trai nàng, {RHAEGAR}, Hoàng tử xứ Long Thạch Đảo, bị Robert Baratheon giết tại bờ Trident,"
+    },
+    {
+      "id": "c098_p0005",
+      "en": "—Rhaegar’s daughter, {RHAENYS}, murdered during the Sack of King’s Landing,",
+      "vi": "—con gái của Rhaegar, {RHAENYS}, bị sát hại trong cuộc Tàn Sát Vương Đô,"
+    },
+    {
+      "id": "c098_p0006",
+      "en": "—Rhaegar’s son, {AEGON}, a babe in arms, murdered during the Sack of King’s Landing,",
+      "vi": "—con trai của Rhaegar, {AEGON}, một đứa trẻ còn đang bồng trên tay, bị sát hại trong cuộc Tàn Sát Vương Đô,"
+    },
+    {
+      "id": "c098_p0007",
+      "en": "—her brother {VISERYS}, the Third of His Name, called THE BEGGAR KING, crowned with molten gold,",
+      "vi": "—anh trai nàng {VISERYS}, Người Hợp Lệ Thứ Ba Mang Tên Này, được gọi là VUA ĂN MÀY, bị vương miện vàng nóng chảy giết chết,"
+    },
+    {
+      "id": "c098_p0008",
+      "en": "—her lord husband, {DROGO}, a khal of the Dothraki, died of a wound gone bad,",
+      "vi": "—người chồng tôn quý của nàng, {DROGO}, một vị khal của tộc Dothraki, chết vì vết thương nhiễm trùng,"
+    },
+    {
+      "id": "c098_p0009",
+      "en": "—her stillborn son by Drogo, {RHAEGO}, slain in the womb by the maegi Mirri Maz Duur,",
+      "vi": "—đứa con trai chết lưu của nàng và Drogo, {RHAEGO}, bị phù thủy Mirri Maz Duur giết chết trong bụng mẹ,"
+    },
+    {
+      "id": "c098_p0010",
+      "en": "—her protectors:",
+      "vi": "—những người bảo vệ nàng:"
+    },
+    {
+      "id": "c098_p0011",
+      "en": "—SER BARRISTAN SELMY, called BARRISTAN THE BOLD, Lord Commander of the Queensguard,",
+      "vi": "—LÃNH SĨ BARRISTAN SELMY, được gọi là BARRISTAN CAN ĐẢM, Tổng Chỉ Huy Ngự Lâm Quân,"
+    },
+    {
+      "id": "c098_p0012",
+      "en": "—his lads, squires training for knighthood:",
+      "vi": "—các thiếu niên tòng cận đang luyện tập để trở thành hiệp sĩ:"
+    },
+    {
+      "id": "c098_p0013",
+      "en": "—TUMCO LHO, of the Basilisk Isles,",
+      "vi": "—TUMCO LHO, người quần đảo Basilisk,"
+    },
+    {
+      "id": "c098_p0014",
+      "en": "—LARRAQ, called THE LASH, of Meereen,",
+      "vi": "—LARRAQ, được gọi là TAY ROI, người Meereen,"
+    },
+    {
+      "id": "c098_p0015",
+      "en": "—THE RED LAMB, a Lhazarene freedman,",
+      "vi": "—CỪU ĐỎ, một người Lhazarene được giải phóng,"
+    },
+    {
+      "id": "c098_p0016",
+      "en": "—the BOYS, three Ghiscari brothers,",
+      "vi": "—CÁC THIẾU NIÊN, ba anh em người Ghiscari,"
+    },
+    {
+      "id": "c098_p0017",
+      "en": "—STRONG BELWAS, eunuch and former fighting slave,",
+      "vi": "—BELWAS MẠNH MẼ, hoạn quan và cựu võ sĩ nô lệ,"
+    },
+    {
+      "id": "c098_p0018",
+      "en": "—her Dothraki bloodriders:",
+      "vi": "—các cận vệ máu người Dothraki của nàng:"
+    },
+    {
+      "id": "c098_p0019",
+      "en": "—JHOGO, the whip, blood of her blood,",
+      "vi": "—JHOGO, sử dụng roi, máu của máu nàng,"
+    },
+    {
+      "id": "c098_p0020",
+      "en": "—AGGO, the bow, blood of her blood,",
+      "vi": "—AGGO, sử dụng cung, máu của máu nàng,"
+    },
+    {
+      "id": "c098_p0021",
+      "en": "—RAKHARO, the arakh, blood of her blood,",
+      "vi": "—RAKHARO, sử dụng gươm arakh, máu của máu nàng,"
+    },
+    {
+      "id": "c098_p0022",
+      "en": "—her captains a nd commanders:",
+      "vi": "—các đội trưởng và chỉ huy của nàng:"
+    },
+    {
+      "id": "c098_p0023",
+      "en": "—DAARIO NAHARIS, a flamboyant Tyroshi sellsword, captain of the Stormcrows, a free company,",
+      "vi": "—DAARIO NAHARIS, một tên lính đánh thuê hào nhoáng người Tyrosh, đội trưởng Binh đoàn Quạ Bão, một đạo quân đánh thuê tự do,"
+    },
+    {
+      "id": "c098_p0024",
+      "en": "—BEN PLUMM, called BROWN BEN, a mongrel sellsword, captain of the Second Sons, a free company.",
+      "vi": "—BEN PLUMM, có biệt danh BEN NÂU, một tên lính đánh thuê lai tạp, đội trưởng Binh đoàn Con Trai Thứ Hai, một đạo quân đánh thuê tự do."
+    },
+    {
+      "id": "c098_p0025",
+      "en": "—GREY WORM, a eunuch, commander of the Unsullied, a company of eunuch infantry,",
+      "vi": "—QUÂN SÂM (Grey Worm), một hoạn quan, chỉ huy đội Bất Khuất (Unsullied), một binh đoàn bộ binh hoạn quan,"
+    },
+    {
+      "id": "c098_p0026",
+      "en": "—HERO, an Unsullied captain, second-in-command,",
+      "vi": "—HERO, một đội trưởng Bất Khuất, phó chỉ huy,"
+    },
+    {
+      "id": "c098_p0027",
+      "en": "—STALWART SHIELD, an Unsullied spearman,",
+      "vi": "—KHIÊN KIÊN CƯỜNG (Stalwart Shield), một chiến binh giáo của đội Bất Khuất,"
+    },
+    {
+      "id": "c098_p0028",
+      "en": "—MOLLONO YOS DOB, commander of the Stalwart Shields, a company of freedmen,",
+      "vi": "—MOLLONO YOS DOB, chỉ huy lực lượng Khiên Kiên Cường, một binh đoàn gồm những người được giải phóng,"
+    },
+    {
+      "id": "c098_p0029",
+      "en": "—SYMON STRIPEBACK, commander of FREE BROTHERS, a company of freedmen,",
+      "vi": "—SYMON SỌ VẠCH (Symon Stripeback), chỉ huy BÃNH HUYNH ĐỆ TỰ DO, một binh đoàn gồm những người được giải phóng,"
+    },
+    {
+      "id": "c098_p0030",
+      "en": "—MARSELEN, commander of the MOTHER’S MEN, a company of freedman, a eunuch, brother to Missandei,",
+      "vi": "—MARSELEN, chỉ huy BỆNH ĐOÀN CỦA MẸ, một binh đoàn gồm những người được giải phóng, một hoạn quan, anh trai của Missandei,"
+    },
+    {
+      "id": "c098_p0031",
+      "en": "—GROLEO of Pentos, formerly captain of the great cog Saduleon, now an admiral without a fleet,",
+      "vi": "—GROLEO người Pentos, trước đây là thuyền trưởng chiếc thuyền buôn lớn Saduleon, giờ là một đô đốc không có hạm đội,"
+    },
+    {
+      "id": "c098_p0032",
+      "en": "—ROMMO, a jaqqa rhan of the Dothraki,",
+      "vi": "—ROMMO, một jaqqa rhan của người Dothraki,"
+    },
+    {
+      "id": "c098_p0033",
+      "en": "—her Meereenese court:",
+      "vi": "—triều đình Meereen của nàng:"
+    },
+    {
+      "id": "c098_p0034",
+      "en": "—REZNAK MO REZNAK, her seneschal, bald and unctuous,",
+      "vi": "—REZNAK MO REZNAK, quản gia của nàng, đầu hói và xấc xược,"
+    },
+    {
+      "id": "c098_p0035",
+      "en": "—SKAHAZ MO KANDAQ, called THE SHAVEPATE, shaven-headed commander of the Brazen Beasts, her city watch,",
+      "vi": "—SKAHAZ MO KANDAQ, có biệt danh KẺ TRỌC ĐẦU (The Shavepate), viên chỉ huy cạo trọc đầu của Binh đoàn Quái thú Đồng (Brazen Beasts), đội tuần tra thành phố của nàng,"
+    },
+    {
+      "id": "c098_p0036",
+      "en": "—her handmaids and servants:",
+      "vi": "—các nữ quan và người hầu của nàng:"
+    },
+    {
+      "id": "c098_p0037",
+      "en": "—IRRI and JHIQUI, young women of the Dothraki,",
+      "vi": "—IRRI và JHIQUI, hai thiếu nữ người Dothraki,"
+    },
+    {
+      "id": "c098_p0038",
+      "en": "—MISSANDEI, a Naathi scribe and translator,",
+      "vi": "—MISSANDEI, một nữ thư pháp kiêm thông dịch viên người Naath,"
+    },
+    {
+      "id": "c098_p0039",
+      "en": "—GRAZDAR, QEZZA, MEZZARA, KEZMYA, AZZAK, BHAKAZ, MIKLAZ, DHAZZAR, DRAQAZ, JHEZANE, children of the pyramids of Meereens, her cupbearers and pages,",
+      "vi": "—GRAZDAR, QEZZA, MEZZARA, KEZMYA, AZZAK, BHAKAZ, MIKLAZ, DHAZZAR, DRAQAZ, JHEZANE, những đứa trẻ thuộc các tòa tháp kim tự tháp ở Meereen, những người dâng chén và hầu cận của nàng,"
+    },
+    {
+      "id": "c098_p0040",
+      "en": "—people of Meereen, highborn and common:",
+      "vi": "—thần dân Meereen, quý tộc lẫn thường dân:"
+    },
+    {
+      "id": "c098_p0041",
+      "en": "—GALAZZA GALARE, the Green Grace, high priestess at the Temple of the Graces,",
+      "vi": "—GALAZZA GALARE, Nữ tu áo xanh, đại tư tế tại Đền thờ các Nữ tu,"
+    },
+    {
+      "id": "c098_p0042",
+      "en": "—GRAZDAM ZO GALARE, her cousin, a nobleman,",
+      "vi": "—GRAZDAM ZO GALARE, em họ bà, một nhà quý tộc,"
+    },
+    {
+      "id": "c098_p0043",
+      "en": "—HIZDAHR ZO LORAQ, a wealthy Meereenese nobleman, of ancient lineage,",
+      "vi": "—HIZDAHR ZO LORAQ, một nhà quý tộc giàu có ở Meereen, thuộc dòng dõi lâu đời,"
+    },
+    {
+      "id": "c098_p0044",
+      "en": "—MARGHAZ ZO LORAQ, his cousin,",
+      "vi": "—MARGHAZ ZO LORAQ, họ hàng của hắn,"
+    },
+    {
+      "id": "c098_p0045",
+      "en": "—RYLONA RHEE, freedwoman and harpist,",
+      "vi": "—RYLONA RHEE, người phụ nữ đã được giải phóng và là nghệ sĩ chơi đàn hạc,"
+    },
+    {
+      "id": "c098_p0046",
+      "en": "—{HAZZEA}, a farmer’s daughter, four years of age,",
+      "vi": "—{HAZZEA}, con gái một người nông dân, bốn tuổi,"
+    },
+    {
+      "id": "c098_p0047",
+      "en": "—GOGHOR THE GIANT, KHRAZZ, BELAQUO BONE-BREAKER, CAMARRON OF THE COUNT, FEARLESS ITHOKE, THE SPOTTED CAT, BARSENA BLACKHAIR, STEELSKIN, pit fighters and freed slaves,",
+      "vi": "—GOGHOR TÊN KHỔNG LỒ, KHRAZZ, BELAQUO KẺ BẺ XƯƠNG, CAMARRON TỪ ĐẤU TRƯỜNG, ITHOKE KHÔNG BIẾT SỢ, MÈO ĐỐM, BARSENA TÓC ĐEN, DA SẮT, các đấu sĩ trong đấu trường và nô lệ được giải phóng,"
+    },
+    {
+      "id": "c098_p0048",
+      "en": "—her uncertain allies, false friends, and known enemies:",
+      "vi": "—những đồng minh bất định, kẻ thù trá hình và những kẻ thù công khai của nàng:"
+    },
+    {
+      "id": "c098_p0049",
+      "en": "—SER JORAH MORMONT, formerly Lord of Bear Island,",
+      "vi": "—LÃNH CHÚA JORAH MORMONT, cựu Lãnh chúa Đảo Gấu,"
+    },
+    {
+      "id": "c098_p0050",
+      "en": "—{MIRRI MAZ DUUR}, godswife and maegi, a servant of the Great Shepherd of Lhazar,",
+      "vi": "—{MIRRI MAZ DUUR}, nữ tu thần linh và phù thủy ma thuật, người hầu của Đại Mục Đồng xứ Lhazar,"
+    },
+    {
+      "id": "c098_p0051",
+      "en": "—XARO XHOAN DAXOS, a merchant prince of Qarth,",
+      "vi": "—XARO XHOAN DAXOS, một vương tử thương gia xứ Qarth,"
+    },
+    {
+      "id": "c098_p0052",
+      "en": "—QUAITHE, a masked shadowbinder from Asshai,",
+      "vi": "—QUAITHE, một nữ pháp sư che mặt đến từ Asshai,"
+    },
+    {
+      "id": "c098_p0053",
+      "en": "—ILLYRIO MOPATIS, a magister of the Free City of Pentos, who brokered her marriage to Khal Drogo,",
+      "vi": "—ILLYRIO MOPATIS, một tổng trấn của Thành phố Tự do Pentos, kẻ đã đứng ra mai mối cuộc hôn nhân của nàng với Khal Drogo,"
+    },
+    {
+      "id": "c098_p0054",
+      "en": "—CLEON THE GREAT, butcher king of Astapor.",
+      "vi": "—CLEON ĐẠI ĐẾ, vua đồ tể xứ Astapor."
+    },
+    {
+      "id": "c098_p0055",
+      "en": "—the Queen’s Suitors",
+      "vi": "—Những người cầu hôn Nữ vương"
+    },
+    {
+      "id": "c098_p0056",
+      "en": "—on Slaver’s Bay:",
+      "vi": "—trên Vịnh Nô Lệ:"
+    },
+    {
+      "id": "c098_p0057",
+      "en": "—DAARIO NAHARIS, late of Tyrosh, a sellsword and captain of the Stormcrows,",
+      "vi": "—DAARIO NAHARIS, người xứ Tyrosh, một lính đánh thuê kiêm đại úy của Binh đoàn Quạ Bão,"
+    },
+    {
+      "id": "c098_p0058",
+      "en": "—HIZDAHR ZO LORAQ, a wealthy Meereenese nobleman,",
+      "vi": "—HIZDAHR ZO LORAQ, một nhà quý tộc giàu có ở Meereen,"
+    },
+    {
+      "id": "c098_p0059",
+      "en": "—SKAHAZ MO KANDAQ, called THE SHAVEPATE, a lesser nobleman of Meereen,",
+      "vi": "—SKAHAZ MO KANDAQ, được gọi là KẺ CẠO ĐẦU, một nhà quý tộc bậc dưới của Meereen,"
+    },
+    {
+      "id": "c098_p0060",
+      "en": "—CLEON THE GREAT, Butcher King of Astapor,",
+      "vi": "—CLEON ĐẠI ĐẾ, Vua Đồ Tể xứ Astapor,"
+    },
+    {
+      "id": "c098_p0061",
+      "en": "—in Volantis:",
+      "vi": "—tại Volantis:"
+    },
+    {
+      "id": "c098_p0062",
+      "en": "—PRINCE QUENTYN MARTELL, eldest son of Doran Martell, Lord of Sunspear and Prince of Dorne,",
+      "vi": "—HOÀNG TỬ QUENTYN MARTELL, trưởng nam của Doran Martell, Lãnh chúa thành Sunspear kiêm Thân vương xứ Dorne,"
+    },
+    {
+      "id": "c098_p0063",
+      "en": "—his sworn shields and companions:",
+      "vi": "—các cận vệ thề non hẹn biển và đồng hành cùng chàng:"
+    },
+    {
+      "id": "c098_p0064",
+      "en": "—{SER CLETUS YRONWOOD}, heir to Yronwood, slain by corsairs,",
+      "vi": "—{HIỆP SĨ CLETUS YRONWOOD}, người thừa kế thành Yronwood, bị hải tặc sát hại,"
+    },
+    {
+      "id": "c098_p0065",
+      "en": "—SER ARCHIBALD YRONWOOD, cousin to Cletus, called THE BIG MAN,",
+      "vi": "—HIỆP SĨ ARCHIBALD YRONWOOD, họ hàng của Cletus, được gọi là KẺ TO XÁC,"
+    },
+    {
+      "id": "c098_p0066",
+      "en": "—SER GERRIS DRINKWATER,",
+      "vi": "—HIỆP SĨ GERRIS DRINKWATER,"
+    },
+    {
+      "id": "c098_p0067",
+      "en": "—{SER WILLAM WELLS}, slain by corsairs",
+      "vi": "—{HIỆP SĨ WILLAM WELLS}, bị hải tặc sát hại,"
+    },
+    {
+      "id": "c098_p0068",
+      "en": "—{MAESTER KEDRY}, slain by corsairs,",
+      "vi": "—{HỌC SĨ (MAESTER) KEDRY}, bị hải tặc sát hại,"
+    },
+    {
+      "id": "c098_p0069",
+      "en": "—on the Rhoyne:",
+      "vi": "—trên dòng sông Rhoyne:"
+    },
+    {
+      "id": "c098_p0070",
+      "en": "—YOUNG GRIFF, a blue-haired lad of eighteen years,",
+      "vi": "—GRIFF TRẺ, một thiếu niên mười tám tuổi tóc xanh,"
+    },
+    {
+      "id": "c098_p0071",
+      "en": "—his foster father, GRIFF, a sellsword late of the Golden Company,",
+      "vi": "—cha nuôi của cậu, GRIFF, một lính đánh thuê từng thuộc Binh đoàn Hoàng kim,"
+    },
+    {
+      "id": "c098_p0072",
+      "en": "—his companion, teachers, and protectors:",
+      "vi": "—bạn đồng hành, thầy giáo và người bảo vệ của cậu:"
+    },
+    {
+      "id": "c098_p0073",
+      "en": "—SER ROLLY DUCKFIELD, called DUCK, a knight,",
+      "vi": "—HIỆP SĨ ROLLY DUCKFIELD, được gọi là VỊT (DUCK), một hiệp sĩ,"
+    },
+    {
+      "id": "c098_p0074",
+      "en": "—SEPTA LEMORE, a woman of the Faith,",
+      "vi": "—NỮ TU (SEPTA) LEMORE, một phụ nữ thuộc Đạo Thần,"
+    },
+    {
+      "id": "c098_p0075",
+      "en": "—HALDON, called THE HALFMAESTER, his tutor,",
+      "vi": "—HALDON, được gọi là BÁN HỌC SĨ (THE HALFMAESTER), gia sư của cậu,"
+    },
+    {
+      "id": "c098_p0076",
+      "en": "—YANDRY, master and captain of the Shy Maid,",
+      "vi": "—YANDRY, chủ tàu kiêm thuyền trưởng con tàu Thiếu Nữ Rụt Rè (Shy Maid),"
+    },
+    {
+      "id": "c098_p0077",
+      "en": "—YSILLA, his wife,",
+      "vi": "—YSILLA, vợ của ông ấy,"
+    },
+    {
+      "id": "c098_p0078",
+      "en": "—at sea:",
+      "vi": "—trên biển:"
+    },
+    {
+      "id": "c098_p0079",
+      "en": "—VICTARION GREYJOY, Lord Captain of the Iron Fleet, called THE IRON CAPTAIN,",
+      "vi": "—VICTARION GREYJOY, Thuyền trưởng Hạm đội Sắt, được gọi là THUYỀN TRƯỞNG SẮT,"
+    },
+    {
+      "id": "c098_p0080",
+      "en": "—his bedwarmer, a dusky woman without a tongue, a gift from Euron Crow’s Eye,",
+      "vi": "—người phụ nữ sưởi ấm giường cho hắn, một phụ nữ da sẫm bị cắt lưỡi, món quà từ Euron Mắt Quạ,"
+    },
+    {
+      "id": "c098_p0081",
+      "en": "—his healer, MAESTER KERWIN, late of Greenshield, a gift from Euron Crow’s Eye,",
+      "vi": "—thầy thuốc của hắn, HỌC SĨ KERWIN, trước đây thuộc đảo Greenshield, món quà từ Euron Mắt Quạ,"
+    },
+    {
+      "id": "c098_p0082",
+      "en": "—his crew on the Iron Victory:",
+      "vi": "—thủy thủ đoàn trên chiến thuyền Iron Victory:"
+    },
+    {
+      "id": "c098_p0083",
+      "en": "—WULFE ONE-EAR, RAGNOR PYKE, LONGWATER PYKE, TOM TIDEWOOD, BURTON HUMBLE, QUELLON HUMBLE, STEFFAR STAMMERER",
+      "vi": "—WULFE MỘT-TAI, RAGNOR PYKE, LONGWATER PYKE, TOM TIDEWOOD, BURTON HUMBLE, QUELLON HUMBLE, STEFFAR LẮP BẮP"
+    },
+    {
+      "id": "c098_p0084",
+      "en": "—his captains:",
+      "vi": "—các thuyền trưởng dưới quyền:"
+    },
+    {
+      "id": "c098_p0085",
+      "en": "—RODRIK SPARR, called THE VOLE, captain of Grief,",
+      "vi": "—RODRIK SPARR, được gọi là CHUỘT CHŨI, thuyền trưởng tàu Grief,"
+    },
+    {
+      "id": "c098_p0086",
+      "en": "—RED RALF STONEHOUSE, captain of Red Jester,",
+      "vi": "—RALF ĐỎ STONEHOUSE, thuyền trưởng tàu Red Jester,"
+    },
+    {
+      "id": "c098_p0087",
+      "en": "—MANFRYD MERLYN, captain of Kite,",
+      "vi": "—MANFRYD MERLYN, thuyền trưởng tàu Kite,"
+    },
+    {
+      "id": "c098_p0088",
+      "en": "—RALF THE LIMPER, captain of Lord Quellon,",
+      "vi": "—RALF QUÈ, thuyền trưởng tàu Lord Quellon,"
+    },
+    {
+      "id": "c098_p0089",
+      "en": "—TOM CODD, called BLOODLESS TOM, captain of the Lamentation,",
+      "vi": "—TOM CODD, được gọi là TOM KHÔNG MÁU, thuyền trưởng tàu Lamentation,"
+    },
+    {
+      "id": "c098_p0090",
+      "en": "—DAEGON SHEPHERD, called THE BLACK SHEPHERD, captain of the Dagger.",
+      "vi": "—DAEGON SHEPHERD, được gọi là MỤC TỬ ĐEN, thuyền trưởng tàu Dagger."
+    },
+    {
+      "id": "c098_p0091",
+      "en": "The Targaryens are the blood of the dragon, descended from the high lords of the ancient Freehold of Valyria, their heritage marked by lilac, indigo, and violet eyes and hair of silver-gold. To preserve their blood and keep it pure, House Targaryen has oft wed brother to sister, cousin to cousin, uncle to niece. The founder of the dynasty, Aegon the Conqueror, took both his sisters to wife and fathered sons on each. The Targaryen banner is a three-headed dragon, red on black, the three heads representing Aegon and his sisters. The Targaryen words are Fire and Blood.",
+      "vi": "Gia tộc Targaryen là dòng máu của loài rồng, hậu duệ của những lãnh chúa cao quý từ Xứ Sở Tự Do Valyria cổ đại, di sản của họ được khắc họa qua đôi mắt màu tử đinh hương, chàm, và tím cùng mái tóc màu bạc ánh kim. Để bảo vệ dòng máu và giữ cho nó tinh khiết, Nhà Targaryen thường kết hôn giữa anh với em, em họ với em họ, chú với cháu gái. Người sáng lập triều đại, Aegon Kẻ Chinh Phạt, đã cưới cả hai người chị em của mình và sinh con trai với từng người. Hiệu kỳ của nhà Targaryen là con rồng ba đầu, màu đỏ trên nền đen, ba chiếc đầu đại diện cho Aegon và các chị em của ông. Khẩu hiệu của nhà Targaryen là Lửa và Máu."
+    }
+  ]
+}

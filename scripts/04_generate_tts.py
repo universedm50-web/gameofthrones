@@ -34,9 +34,9 @@ CACHE_DIR = PROJECT_ROOT / "data" / "audio_cache" / "vi"
 OUT_DIR = PROJECT_ROOT / "web" / "audio" / "vi"
 
 DEFAULT_VOICE = "vi-VN-NamMinhNeural"
-DEFAULT_CONCURRENCY = 3
+DEFAULT_CONCURRENCY = 4
 MAX_CHUNK_CHARS = 150
-REQUEST_TIMEOUT_SEC = 28
+REQUEST_TIMEOUT_SEC = 25
 
 # MPEG Layer III lookup tables for exact frame parsing
 _BITRATES_V1_L3 = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 0]
@@ -230,7 +230,7 @@ async def synth_chunk_trimmed(
                             last_end = max(last_end, off + dur)
 
                 await asyncio.wait_for(_collect(), timeout=REQUEST_TIMEOUT_SEC)
-                await asyncio.sleep(0.25)
+                await asyncio.sleep(0.10)
 
             if len(audio_buf) > 200:
                 raw = bytes(audio_buf)
@@ -282,12 +282,15 @@ def write_audio_index() -> None:
         if (OUT_DIR / f"{ch_id}.mp3").exists():
             ready.append(ch_id)
     idx_path = OUT_DIR / "index.json"
-    tmp_path = OUT_DIR / "index.json.tmp"
+    tmp_path = OUT_DIR / f"index.json.{os.getpid()}.tmp"
     tmp_path.write_text(
         json.dumps({"chapters": ready, "count": len(ready)}, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
-    os.replace(tmp_path, idx_path)
+    try:
+        os.replace(tmp_path, idx_path)
+    except PermissionError:
+        tmp_path.unlink(missing_ok=True)
 
 
 async def generate_chapter(

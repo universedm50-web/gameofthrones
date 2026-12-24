@@ -26,7 +26,8 @@
     "audioDir": "audio/book2/vi",
     "cover": "assets/images/book2/cover.jpeg",
     "defaultChapter": "chapter_006",
-    "hasStaticVi": false
+    "hasStaticVi": true,
+    "staticViDir": "vi_book2"
   },
   {
     "id": "book3",

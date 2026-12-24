@@ -1,0 +1,19 @@
+{
+  "chapter_id": "chapter_102",
+  "source_file": "dummy_split_102.html",
+  "title_en": "About the Type",
+  "title_vi": "Phụ lục: Về Kiểu Chữ",
+  "section_type": "appendix",
+  "paragraphs": [
+    {
+      "id": "c102_p0001",
+      "en": "About the Type",
+      "vi": "Về Kiểu Chữ"
+    },
+    {
+      "id": "c102_p0002",
+      "en": "This book was set in Electra, a typeface designed for Linotype by W. A. Dwiggins, the renowned type designer (1880–1956). Electra is a fluid typeface, avoiding the contrasts of thick and thin strokes that are prevalent in most modern typefaces.",
+      "vi": "Cuốn sách này được soạn bằng bộ chữ Electra, một kiểu chữ do W. A. Dwiggins, nhà thiết kế kiểu chữ nổi tiếng (1880–1956), thiết kế cho hãng Linotype. Electra là một kiểu chữ mềm mại, uyển chuyển, tránh những sự tương phản giữa nét đậm và nét mảnh vốn thường thấy ở phần lớn các kiểu chữ hiện đại."
+    }
+  ]
+}

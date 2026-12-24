@@ -1,0 +1,794 @@
+{
+  "chapter_id": "chapter_074",
+  "source_file": "dummy_split_074.html",
+  "title_en": "JON",
+  "title_vi": "Jon",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c074_p0001",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c074_p0002",
+      "en": "Let them die,” said Queen Selyse.",
+      "vi": "“Hãy để mặc bọn chúng chết đi,” Vương hậu Selyse nói."
+    },
+    {
+      "id": "c074_p0003",
+      "en": "It was the answer that Jon Snow had expected. This queen never fails to disappoint. Somehow that did not soften the blow. “Your Grace,” he persisted stubbornly, “they are starving at Hardhome by the thousands. Many are women—”",
+      "vi": "Đó là câu trả lời mà Jon Snow đã dự liệu trước. Vị vương hậu này chưa bao giờ thôi làm người khác thất vọng. Nhưng bằng cách nào đó, điều đó vẫn không làm giảm bớt nỗi đau. “Thưa Vương hậu,” chàng kiên quyết nói, “hàng ngàn người đang chết đói tại Hardhome. Trong số đó có rất nhiều phụ nữ—”"
+    },
+    {
+      "id": "c074_p0004",
+      "en": "“—and children, yes. Very sad.” The queen pulled her daughter closer to her and kissed her cheek. The cheek unmarred by greyscale, Jon did not fail to note. “We are sorry for the little ones, of course, but we must be sensible. We have no food for them, and they are too young to help the king my husband in his wars. Better that they be reborn into the light.”",
+      "vi": "“—và trẻ em, phải. Thật đáng buồn.” Vương hậu kéo con gái lại gần mình và hôn lên má cô bé. Jon không quên để ý rằng đó là bên má không bị căn bệnh vảy xám tàn phá. “Tất nhiên chúng ta rất tiếc cho những đứa trẻ, nhưng chúng ta phải thực tế. Chúng ta không có lương thực cho chúng, và chúng còn quá nhỏ để giúp ích cho đức vua, chồng ta, trong các cuộc chiến. Tốt hơn là để chúng được tái sinh vào ánh sáng.”"
+    },
+    {
+      "id": "c074_p0005",
+      "en": "That was just a softer way of saying let them die.",
+      "vi": "Đó chỉ là một cách nói giảm nói tránh cho việc hãy để mặc bọn chúng chết đi."
+    },
+    {
+      "id": "c074_p0006",
+      "en": "The chamber was crowded. Princess Shireen stood beside her mother’s seat, with Patchface cross-legged at her feet. Behind the queen loomed Ser Axell Florent. Melisandre of Asshai stood closer to the fire, the ruby at her throat pulsing with every breath she took. The red woman too had her attendants—the squire Devan Seaworth and two of the guardsmen the king had left her.",
+      "vi": "Căn phòng chật kín người. Công chúa Shireen đứng cạnh ghế của mẹ, với Patchface ngồi khoanh chân dưới chân cô bé. Phía sau vương hậu là bóng dáng cao lớn của Ser Axell Florent. Melisandre xứ Asshai đứng gần lò sưởi, viên hồng ngọc trên cổ bà ta nhấp nháy theo từng nhịp thở. Người đàn bà đỏ cũng có những tùy tùng của riêng mình—người hầu Devan Seaworth và hai trong số những lính gác mà đức vua đã để lại cho bà ta."
+    },
+    {
+      "id": "c074_p0007",
+      "en": "Queen Selyse’s protectors stood along the walls, shining knights all in a row: Ser Malegorn, Ser Benethon, Ser Narbert, Ser Patrek, Ser Dorden, Ser Brus. With so many bloodthirsty wildlings infesting Castle Black, Selyse kept her sworn shields about her night and day. Tormund Giants-bane had roared to hear it. “Afraid of being carried off, is she? I hope you never said how big me member is, Jon Snow, that’d frighten any woman. I always wanted me one with a mustache.” Then he laughed and laughed.",
+      "vi": "Những người bảo vệ của Vương hậu Selyse đứng dọc theo các bức tường, những hiệp sĩ sáng loáng đứng thành một hàng: Ser Malegorn, Ser Benethon, Ser Narbert, Ser Patrek, Ser Dorden, Ser Brus. Với quá nhiều người Man Tộc khát máu đang tràn ngập thành Castle Black, Selyse giữ những cận vệ của mình bên cạnh cả ngày lẫn đêm. Tormund Giants-bane đã cười lớn khi nghe tin này. “Sợ bị bắt cóc à? Ta hy vọng ngươi chưa bao giờ nói cho bà ta biết 'cái ấy' của ta to đến mức nào, Jon Snow, điều đó sẽ làm bất cứ người phụ nữ nào cũng phải khiếp sợ. Ta luôn muốn có một cô nàng để ria mép.” Sau đó gã cười ngặt nghẽo."
+    },
+    {
+      "id": "c074_p0008",
+      "en": "He would not be laughing now.",
+      "vi": "Giờ thì gã sẽ không còn cười nổi nữa."
+    },
+    {
+      "id": "c074_p0009",
+      "en": "Jon had wasted enough time here. “I’m sorry to have troubled Your Grace. The Night’s Watch will attend to this matter.”",
+      "vi": "Jon đã lãng phí quá nhiều thời gian ở đây rồi. “Thần xin lỗi vì đã làm phiền Vương hậu. Đội Tuần Đêm sẽ tự giải quyết vấn đề này.”"
+    },
+    {
+      "id": "c074_p0010",
+      "en": "The queen’s nostrils flared. “You still mean to ride to Hardhome. I see it on your face. Let them die, I said, yet you will persist in this mad folly. Do not deny it.”",
+      "vi": "Cánh mũi của vương hậu phập phồng. “Ngươi vẫn định cưỡi ngựa đến Hardhome. Ta thấy điều đó trên mặt ngươi. Ta đã nói hãy để mặc bọn chúng chết đi, vậy mà ngươi vẫn khăng khăng làm theo cái ý tưởng điên rồ này. Đừng có chối.”"
+    },
+    {
+      "id": "c074_p0011",
+      "en": "“I must do as I think best. With respect, Your Grace, the Wall is mine, and so is this decision.”",
+      "vi": "“Thần phải làm những gì thần cho là đúng nhất. Xin thứ lỗi, thưa Vương hậu, Bức Tường là của thần, và quyết định này cũng vậy.”"
+    },
+    {
+      "id": "c074_p0012",
+      "en": "“It is,” Selyse allowed, “and you will answer for it when the king returns. And for other decisions you have made, I fear. But I see that you are deaf to sense. Do what you must.”",
+      "vi": "“Đúng vậy,” Selyse thừa nhận, “và ngươi sẽ phải trả lời về việc này khi đức vua trở về. Và ta e rằng, cả những quyết định khác mà ngươi đã đưa ra nữa. Nhưng ta thấy ngươi đã điếc tai trước lý lẽ rồi. Hãy làm những gì ngươi phải làm đi.”"
+    },
+    {
+      "id": "c074_p0013",
+      "en": "Up spoke Ser Malegorn. “Lord Snow, who will lead this ranging?”",
+      "vi": "Ser Malegorn lên tiếng. “Lãnh chúa Snow, ai sẽ dẫn đầu cuộc tuần tra này?”"
+    },
+    {
+      "id": "c074_p0014",
+      "en": "“Are you offering yourself, ser?”",
+      "vi": "“Ngài đang tự đề cử mình sao, thưa ngài?”"
+    },
+    {
+      "id": "c074_p0015",
+      "en": "“Do I look so foolish?”",
+      "vi": "“Trông ta có vẻ ngu ngốc đến thế sao?”"
+    },
+    {
+      "id": "c074_p0016",
+      "en": "Patchface jumped up. “I will lead it!” His bells rang merrily. “We will march into the sea and out again. Under the waves we will ride seahorses, and mermaids will blow seashells to announce our coming, oh, oh, oh.”",
+      "vi": "Patchface nhảy cẫng lên. “Ta sẽ dẫn đầu!” Những chiếc chuông của gã kêu leng keng vui vẻ. “Chúng ta sẽ hành quân xuống biển rồi lại đi lên. Dưới những con sóng, chúng ta sẽ cưỡi cá ngựa, và những nàng tiên cá sẽ thổi vỏ ốc để thông báo sự xuất hiện của chúng ta, ồ, ồ, ồ.”"
+    },
+    {
+      "id": "c074_p0017",
+      "en": "They all laughed. Even Queen Selyse allowed herself a thin smile. Jon was less amused. “I will not ask my men to do what I would not do myself. I mean to lead the ranging.”",
+      "vi": "Tất cả đều cười. Ngay cả Vương hậu Selyse cũng nở một nụ cười nhạt. Jon thì không thấy buồn cười chút nào. “Thần sẽ không yêu cầu người của mình làm những việc mà chính thần không dám làm. Thần định sẽ đích thân dẫn đầu cuộc tuần tra.”"
+    },
+    {
+      "id": "c074_p0018",
+      "en": "“How bold of you,” said the queen. “We approve. Afterward some bard will make a stirring song about you, no doubt, and we shall have a more prudent lord commander.” She took a sip of wine. “Let us speak of other matters. Axell, bring in the wildling king, if you would be so good.”",
+      "vi": "“Ngươi thật táo bạo,” vương hậu nói. “Chúng ta chấp thuận. Sau đó, chắc chắn sẽ có một gã hát rong nào đó sáng tác một bài ca hào hùng về ngươi, và chúng ta sẽ có một vị Tổng Chỉ Huy thận trọng hơn.” Bà ta nhấp một ngụm rượu. “Hãy nói về những vấn đề khác. Axell, hãy đưa vị vua của người Man Tộc vào đây, nếu ngươi làm ơn.”"
+    },
+    {
+      "id": "c074_p0019",
+      "en": "“At once, Your Grace.” Ser Axell went through a door and returned a moment later with Gerrick Kingsblood. “Gerrick of House Redbeard,” he announced, “King of the Wildlings.”",
+      "vi": "“Tuân lệnh, thưa Vương hậu.” Ser Axell đi qua cửa và trở lại một lát sau cùng với Gerrick Kingsblood. “Gerrick thuộc gia tộc Redbeard,” gã tuyên bố, “Vua của người Man Tộc.”"
+    },
+    {
+      "id": "c074_p0020",
+      "en": "Gerrick Kingsblood was a tall man, long of leg and broad of shoulder. The queen had dressed him in some of the king’s old clothes, it appeared. Scrubbed and groomed, clad in green velvets and an ermine half-cape, with his long red hair freshly washed and his fiery beard shaped and trimmed, the wildling looked every inch a southron lord. He could walk into the throne room at King’s Landing, and no one would blink an eye, Jon thought.",
+      "vi": "Gerrick Kingsblood là một người đàn ông cao lớn, chân dài và vai rộng. Có vẻ như vương hậu đã cho gã mặc một vài bộ quần áo cũ của đức vua. Được tắm rửa và chải chuốt, khoác trên mình bộ nhung xanh cùng chiếc áo choàng bằng lông chồn, với mái tóc đỏ dài vừa được gội sạch và bộ râu rực lửa được tỉa tót cẩn thận, gã Man Tộc trông chẳng khác nào một lãnh chúa phương Nam. Jon nghĩ, gã có thể bước vào phòng ngai vàng tại Vương Đô mà chẳng ai mảy may nghi ngờ."
+    },
+    {
+      "id": "c074_p0021",
+      "en": "“Gerrick is the true and rightful king of the wildlings,” the queen said, “descended in an unbroken male line from their great king Raymun Red-beard, whereas the usurper Mance Rayder was born of some common woman and fathered by one of your black brothers.”",
+      "vi": "“Gerrick là vị vua đích thực và hợp pháp của người Man Tộc,” vương hậu nói, “huyết thống của gã được truyền nối qua dòng nam không đứt đoạn từ vị vua vĩ đại Raymun Red-beard, trong khi kẻ tiếm quyền Mance Rayder chỉ là con của một mụ đàn bà thường dân và bị cha là một trong những người anh em áo đen của ngươi.”"
+    },
+    {
+      "id": "c074_p0022",
+      "en": "No, Jon might have said, Gerrick is descended from a younger brother of Raymun Redbeard. To the free folk that counted about as much as being descended from Raymun Redbeard’s horse. They know nothing, Ygritte. And worse, they will not learn.",
+      "vi": "Không, Jon suýt nữa đã nói ra, Gerrick chỉ là hậu duệ của một người em trai của Raymun Redbeard. Đối với tộc người tự do, điều đó chẳng có nghĩa lý gì hơn việc là hậu duệ từ con ngựa của Raymun Redbeard. Họ chẳng biết gì cả, Ygritte. Và tệ hơn nữa, họ sẽ không chịu học hỏi."
+    },
+    {
+      "id": "c074_p0023",
+      "en": "“Gerrick has graciously agreed to give the hand of his eldest daughter to my beloved Axell, to be united by the Lord of Light in holy wedlock,” Queen Selyse said. “His other girls shall wed at the same time—the second daughter with Ser Brus Buckler and the youngest with Ser Malegorn of Redpool.”",
+      "vi": "“Gerrick đã tử tế đồng ý gả con gái lớn của mình cho Axell yêu quý của ta, để được kết hợp bởi Chúa Tể Ánh Sáng trong hôn nhân thánh thiện,” Vương hậu Selyse nói. “Những đứa con gái khác của gã cũng sẽ kết hôn cùng lúc—đứa thứ hai với Ser Brus Buckler và đứa út với Ser Malegorn thành Redpool.”"
+    },
+    {
+      "id": "c074_p0024",
+      "en": "“Sers.” Jon inclined his head to the knights in question. “May you find happiness with your betrothed.”",
+      "vi": "“Các ngài.” Jon cúi đầu trước những hiệp sĩ được nhắc đến. “Chúc các ngài tìm thấy hạnh phúc bên vị hôn thê của mình.”"
+    },
+    {
+      "id": "c074_p0025",
+      "en": "“Under the sea, men marry fishes.” Patchface did a little dance step, jingling his bells. “They do, they do, they do.”",
+      "vi": "“Dưới đáy biển, người ta cưới cá.” Patchface thực hiện một bước nhảy nhỏ, những chiếc chuông trên mũ kêu leng keng. “Họ làm thế, họ làm thế, họ làm thế.”"
+    },
+    {
+      "id": "c074_p0026",
+      "en": "Queen Selyse sniffed again. “Four marriages can be made as simply as three. It is past time that this woman Val was settled, Lord Snow. I have decided that she shall wed my good and leal knight, Ser Patrek of King’s Mountain.”",
+      "vi": "Vương hậu Selyse lại hừ lạnh. “Bốn đám cưới cũng có thể thực hiện đơn giản như ba. Đã đến lúc người đàn bà Val kia phải yên bề gia thất, Lãnh chúa Snow. Ta đã quyết định rằng nàng ta sẽ kết hôn với hiệp sĩ trung thành và tốt bụng của ta, Ser Patrek thành King’s Mountain.”"
+    },
+    {
+      "id": "c074_p0027",
+      "en": "“Has Val been told, Your Grace?” asked Jon. “Amongst the free folk, when a man desires a woman, he steals her, and thus proves his strength, his cunning, and his courage. The suitor risks a savage beating if he is caught by the woman’s kin, and worse than that if she herself finds him unworthy.”",
+      "vi": "“Val đã được thông báo chưa, thưa Vương hậu?” Jon hỏi. “Giữa tộc người tự do, khi một người đàn ông khao khát một người đàn bà, anh ta sẽ cướp lấy nàng, và qua đó chứng minh sức mạnh, sự tinh khôn và lòng can đảm của mình. Kẻ cầu hôn có nguy cơ bị đánh đập dã man nếu bị người thân của nàng bắt gặp, và còn tệ hơn thế nếu chính nàng thấy anh ta không xứng đáng.”"
+    },
+    {
+      "id": "c074_p0028",
+      "en": "“A savage custom,” Axell Florent said.",
+      "vi": "“Một tập tục dã man,” Axell Florent nói."
+    },
+    {
+      "id": "c074_p0029",
+      "en": "Ser Patrek only chuckled. “No man has ever had cause to question my courage. No woman ever will.”",
+      "vi": "Ser Patrek chỉ cười khẩy. “Chưa từng có kẻ nào có lý do để nghi ngờ lòng can đảm của ta. Và sẽ chẳng có người đàn bà nào làm thế cả.”"
+    },
+    {
+      "id": "c074_p0030",
+      "en": "Queen Selyse pursed her lips. “Lord Snow, as Lady Val is a stranger to our ways, please send her to me, that I might instruct her in the duties of a noble lady toward her lord husband.”",
+      "vi": "Vương hậu Selyse mím môi. “Lãnh chúa Snow, vì tiểu thư Val là người lạ với những tập tục của chúng ta, hãy đưa nàng đến gặp ta, để ta có thể dạy bảo nàng về bổn phận của một quý cô đối với chồng mình.”"
+    },
+    {
+      "id": "c074_p0031",
+      "en": "That will go splendidly, I know. Jon wondered if the queen would be so eager to see Val married to one of her own knights if she knew Val’s feelings about Princess Shireen. “As you wish,” he said, “though if I might speak freely—”",
+      "vi": "Chuyện đó chắc chắn sẽ diễn ra vô cùng tốt đẹp, ta biết mà. Jon tự hỏi liệu vương hậu có còn háo hức muốn gả Val cho một trong những hiệp sĩ của bà ta nếu bà biết cảm nghĩ của Val về Công chúa Shireen hay không. “Theo ý người,” anh nói, “dù nếu thần có thể nói thẳng—”"
+    },
+    {
+      "id": "c074_p0032",
+      "en": "“No, I think not. You may take your leave of us.”",
+      "vi": "“Không, ta nghĩ là không. Ngươi có thể lui ra.”"
+    },
+    {
+      "id": "c074_p0033",
+      "en": "Jon Snow bent his knee, bowed his head, withdrew.",
+      "vi": "Jon Snow quỳ gối, cúi đầu, rồi rút lui."
+    },
+    {
+      "id": "c074_p0034",
+      "en": "He took the steps two at a time, nodding to the queen’s guards as he descended. Her Grace had posted men on every landing to keep her safe from murderous wildlings. Halfway down, a voice called out from above him. “Jon Snow.”",
+      "vi": "Anh bước nhanh xuống cầu thang, gật đầu chào những lính gác của vương hậu khi đi ngang qua. Vương hậu đã bố trí người ở mọi chiếu nghỉ để giữ an toàn cho bản thân khỏi những kẻ Man Tộc sát nhân. Khi đi được nửa đường, một giọng nói vang lên từ phía trên. “Jon Snow.”"
+    },
+    {
+      "id": "c074_p0035",
+      "en": "Jon turned. “Lady Melisandre.”",
+      "vi": "Jon quay lại. “Tiểu thư Melisandre.”"
+    },
+    {
+      "id": "c074_p0036",
+      "en": "“We must speak.”",
+      "vi": "“Chúng ta cần nói chuyện.”"
+    },
+    {
+      "id": "c074_p0037",
+      "en": "“Must we?” I think not. “My lady, I have duties.”",
+      "vi": "“Chúng ta cần sao?” Ta không nghĩ vậy. “Thưa tiểu thư, tôi còn có bổn phận.”"
+    },
+    {
+      "id": "c074_p0038",
+      "en": "“It is those duties I would speak of.” She made her way down, the hem of her scarlet skirts swishing over the steps. It almost seemed as if she floated. “Where is your direwolf?”",
+      "vi": "“Chính những bổn phận đó là điều ta muốn nói đến.” Bà ta bước xuống, gấu váy đỏ thẫm lướt nhẹ trên những bậc thang. Dường như bà ta đang lướt đi vậy. “Con sói tuyết của ngươi đâu?”"
+    },
+    {
+      "id": "c074_p0039",
+      "en": "“Asleep in my chambers. Her Grace does not allow Ghost in her presence. She claims he scares the princess. And so long as Borroq and his boar are about, I dare not let him loose.” The skinchanger was to accompany Soren Shieldbreaker to Stonedoor once the wayns carrying the Seal-skinner’s clan to Greenguard returned. Until such time, Borroq had taken up residence in one of the ancient tombs beside the castle lichyard. The company of men long dead seemed to suit him better than that of the living, and his boar seemed happy rooting amongst the graves, well away from other animals. “That thing is the size of a bull, with tusks as long as swords. Ghost would go after him if he were loose, and one or both of them would not survive the meeting.”",
+      "vi": "“Đang ngủ trong phòng tôi. Vương hậu không cho phép Ghost xuất hiện trước mặt bà. Bà ấy cho rằng nó làm công chúa sợ hãi. Và chừng nào Borroq cùng con lợn rừng của hắn còn ở đây, tôi không dám thả nó ra.” Người biến hình này sẽ hộ tống Soren Shieldbreaker đến Stonedoor ngay khi những cỗ xe chở tộc Seal-skinner đến Greenguard quay trở về. Cho đến lúc đó, Borroq đã cư trú trong một trong những ngôi mộ cổ cạnh nghĩa địa của lâu đài. Việc bầu bạn với những người đã khuất dường như hợp với hắn hơn là người sống, và con lợn rừng của hắn có vẻ hạnh phúc khi ủi đất giữa những ngôi mộ, cách xa các loài vật khác. “Con vật đó to bằng một con bò đực, với cặp ngà dài như kiếm. Ghost sẽ lao vào nó nếu được thả ra, và một trong hai hoặc cả hai sẽ không sống sót sau cuộc đụng độ đó.”"
+    },
+    {
+      "id": "c074_p0040",
+      "en": "“Borroq is the least of your concerns. This ranging …”",
+      "vi": "“Borroq là mối bận tâm nhỏ nhất của ngươi. Chuyến tuần tra này…”"
+    },
+    {
+      "id": "c074_p0041",
+      "en": "“A word from you might have swayed the queen.”",
+      "vi": "“Chỉ cần một lời của bà thôi cũng đủ để lay chuyển vương hậu.”"
+    },
+    {
+      "id": "c074_p0042",
+      "en": "“Selyse has the right of this, Lord Snow. Let them die. You cannot save them. Your ships are lost—”",
+      "vi": "“Selyse đúng khi làm vậy, Lãnh chúa Snow. Hãy để mặc họ chết đi. Ngươi không thể cứu họ đâu. Những con tàu của ngươi đã mất hết rồi—”"
+    },
+    {
+      "id": "c074_p0043",
+      "en": "“Six remain. More than half the fleet.”",
+      "vi": "“Vẫn còn sáu chiếc. Hơn một nửa hạm đội.”"
+    },
+    {
+      "id": "c074_p0044",
+      "en": "“Your ships are lost. All of them. Not a man shall return. I have seen that in my fires.”",
+      "vi": "“Những con tàu của ngươi đã mất hết rồi. Tất cả bọn chúng. Không một ai sẽ trở về. Ta đã nhìn thấy điều đó trong những ngọn lửa của mình.”"
+    },
+    {
+      "id": "c074_p0045",
+      "en": "“Your fires have been known to lie.”",
+      "vi": "“Những ngọn lửa của bà vốn nổi tiếng là hay nói dối.”"
+    },
+    {
+      "id": "c074_p0046",
+      "en": "“I have made mistakes, I have admitted as much, but—”",
+      "vi": "“Ta đã phạm sai lầm, ta đã thừa nhận điều đó, nhưng—”"
+    },
+    {
+      "id": "c074_p0047",
+      "en": "“A grey girl on a dying horse. Daggers in the dark. A promised prince, born in smoke and salt. It seems to me that you make nothing but mis-takes, my lady. Where is Stannis? What of Rattleshirt and his spearwives? Where is my sister?”",
+      "vi": "“Một cô gái xám trên con ngựa đang hấp hối. Những lưỡi dao trong bóng tối. Một hoàng tử được hứa hẹn, sinh ra trong khói và muối. Với ta, dường như bà chẳng làm gì ngoài những sai lầm, thưa quý bà. Stannis đang ở đâu? Rattleshirt và đội nữ chiến binh của hắn thì sao? Em gái ta đang ở đâu?”"
+    },
+    {
+      "id": "c074_p0048",
+      "en": "“All your questions shall be answered. Look to the skies, Lord Snow. And when you have your answers, send to me. Winter is almost upon us now. I am your only hope.”",
+      "vi": "“Mọi câu hỏi của ngươi đều sẽ được giải đáp. Hãy nhìn lên bầu trời, Lãnh chúa Snow. Và khi đã có câu trả lời, hãy gửi tin cho ta. Mùa Đông Đang Đến rồi. Ta là hy vọng duy nhất của ngươi.”"
+    },
+    {
+      "id": "c074_p0049",
+      "en": "“A fool’s hope.” Jon turned and left her.",
+      "vi": "“Hy vọng của kẻ khờ.” Jon quay lưng bỏ đi."
+    },
+    {
+      "id": "c074_p0050",
+      "en": "Leathers was prowling the yard outside. “Toregg has returned,” he reported when Jon emerged. “His father’s settled his people at Oakenshield and will be back this afternoon with eighty fighting men. What did the bearded queen have to say?”",
+      "vi": "Leathers đang đi lại trong sân. “Toregg đã trở về,” hắn báo cáo khi Jon bước ra. “Cha hắn đã ổn định dân của mình tại Oakenshield và sẽ quay lại vào chiều nay cùng tám mươi chiến binh. Vị vương hậu râu ria đó đã nói gì vậy?”"
+    },
+    {
+      "id": "c074_p0051",
+      "en": "“Her Grace can provide no help.”",
+      "vi": "“Vương hậu không thể giúp gì cả.”"
+    },
+    {
+      "id": "c074_p0052",
+      "en": "“Too busy plucking out her chin hairs, is she?” Leathers spat. “Makes no matter. Tormund’s men and ours will be enough.”",
+      "vi": "“Bận nhổ râu cằm quá nên không rảnh sao?” Leathers khạc nhổ. “Chẳng sao cả. Người của Tormund và người của chúng ta là đủ rồi.”"
+    },
+    {
+      "id": "c074_p0053",
+      "en": "Enough to get us there, perhaps. It was the journey back that concerned Jon Snow. Coming home, they would be slowed by thousands of free folk, many sick and starved. A river of humanity moving slower than a river of ice. That would leave them vulnerable. Dead things in the woods. Dead things in the water. “How many men are enough?” he asked Leathers. “A hundred? Two hundred? Five hundred? A thousand?” Should I take more men, or fewer? A smaller ranging would reach Hardhome sooner … but what good were swords without food? Mother Mole and her people were already at the point of eating their own dead. To feed them, he would need to bring carts and wagons, and draft animals to haul them—horses, oxen, dogs. Instead of flying through the wood, they would be condemned to crawl. “There is still much to decide. Spread the word. I want all the leading men in the Shieldhall when the evening watch begins. Tormund should be back by then. Where can I find Toregg?”",
+      "vi": "Đủ để đến đó, có lẽ vậy. Chính chuyến hành trình trở về mới là điều khiến Jon Snow lo ngại. Khi quay về, họ sẽ bị chậm lại bởi hàng ngàn người dân tự do, nhiều người trong số đó đang ốm yếu và đói khát. Một dòng người di chuyển chậm hơn cả dòng sông băng. Điều đó sẽ khiến họ dễ bị tổn thương. Những thứ đã chết trong rừng. Những thứ đã chết dưới nước. “Bao nhiêu người là đủ?” anh hỏi Leathers. “Một trăm? Hai trăm? Năm trăm? Một ngàn?” Mình nên mang theo nhiều người hơn hay ít hơn? Một chuyến tuần tra nhỏ hơn sẽ đến Hardhome sớm hơn… nhưng kiếm thì có ích gì nếu không có lương thực? Mẹ Mole và người của bà ta đã đến mức phải ăn thịt chính những người đã chết của mình. Để nuôi họ, anh sẽ cần mang theo xe kéo, xe ngựa và súc vật kéo—ngựa, bò, chó. Thay vì bay qua rừng, họ sẽ bị buộc phải bò lê. “Vẫn còn nhiều điều phải quyết định. Hãy truyền tin đi. Ta muốn tất cả những người chỉ huy có mặt tại Shieldhall khi ca canh đêm bắt đầu. Tormund hẳn sẽ trở về trước lúc đó. Ta có thể tìm Toregg ở đâu?”"
+    },
+    {
+      "id": "c074_p0054",
+      "en": "“With the little monster, like as not. He’s taken a liking to one o’ them milkmaids, I hear.”",
+      "vi": "“Chắc là đang ở với con quái vật nhỏ đó. Tôi nghe nói hắn đang để ý một trong mấy cô gái vắt sữa.”"
+    },
+    {
+      "id": "c074_p0055",
+      "en": "He has taken a liking to Val. Her sister was a queen, why not her? Tormund had once thought to make himself the King-Beyond-the-Wall, before Mance had bested him. Toregg the Tall might well be dreaming the same dream. Better him than Gerrick Kingsblood. “Let them be,” said Jon. “I can speak with Toregg later.” He glanced up past the King’s Tower. The Wall was a dull white, the sky above it whiter. A snow sky. “Just pray we do not get another storm.”",
+      "vi": "Hắn đã để ý đến Val. Chị gái nàng là một vương hậu, tại sao nàng lại không thể? Tormund từng nghĩ đến việc tự phong mình làm Vua-Bên-Ngoài-Bức-Tường trước khi Mance đánh bại hắn. Toregg Cao Lớn có lẽ cũng đang mơ giấc mơ tương tự. Thà là hắn còn hơn là Gerrick Kingsblood. “Để mặc họ đi,” Jon nói. “Ta có thể nói chuyện với Toregg sau.” Anh liếc nhìn qua Tháp Nhà Vua. Bức Tường có màu trắng đục, bầu trời phía trên còn trắng hơn. Một bầu trời tuyết. “Chỉ cầu mong chúng ta không gặp thêm một cơn bão nào nữa.”"
+    },
+    {
+      "id": "c074_p0056",
+      "en": "Outside the armory, Mully and the Flea stood shivering at guard. “Shouldn’t you be inside, out of this wind?” Jon asked.",
+      "vi": "Bên ngoài kho vũ khí, Mully và Flea đang đứng run rẩy làm nhiệm vụ canh gác. “Hai người không nên vào trong để tránh gió sao?” Jon hỏi."
+    },
+    {
+      "id": "c074_p0057",
+      "en": "“That’d be sweet, m’lord,” said Fulk the Flea, “but your wolf’s in no mood for company today.”",
+      "vi": "“Thế thì tuyệt quá, thưa lãnh chúa,” Fulk the Flea nói, “nhưng con sói của ngài hôm nay không có tâm trạng để tiếp khách.”"
+    },
+    {
+      "id": "c074_p0058",
+      "en": "Mully agreed. “He tried to take a bite o’ me, he did.”",
+      "vi": "Mully đồng tình. “Nó suýt cắn tôi đấy, thật đấy.”"
+    },
+    {
+      "id": "c074_p0059",
+      "en": "“Ghost?” Jon was shocked. “Unless your lordship has some other white wolf, aye. I never seen him like this, m’lord. All wild-like, I mean.”",
+      "vi": "“Ghost ư?” Jon kinh ngạc. “Trừ khi lãnh chúa có con sói trắng nào khác, vâng. Tôi chưa bao giờ thấy nó như thế này, thưa lãnh chúa. Ý tôi là, nó rất hung dữ.”"
+    },
+    {
+      "id": "c074_p0060",
+      "en": "He was not wrong, as Jon discovered for himself when he slipped inside the doors. The big white direwolf would not lie still. He paced from one end of the armory to the other, past the cold forge and back again. “Easy, Ghost,” Jon called. “Down. Sit, Ghost. Down.” Yet when he made to touch him, the wolf bristled and bared his teeth. It’s that bloody boar. Even in here, Ghost can smell his stink.",
+      "vi": "Hắn không sai, như Jon đã tự mình khám phá khi anh bước qua cánh cửa. Con sói tuyết trắng to lớn không chịu nằm yên. Nó đi đi lại lại từ đầu này đến đầu kia của kho vũ khí, qua lò rèn lạnh lẽo rồi lại quay lại. “Bình tĩnh nào, Ghost,” Jon gọi. “Nằm xuống. Ngồi xuống, Ghost. Nằm xuống.” Thế nhưng khi anh định chạm vào nó, con sói dựng lông và nhe răng. Chính là con lợn rừng chết tiệt đó. Ngay cả ở trong này, Ghost cũng có thể ngửi thấy mùi hôi thối của nó."
+    },
+    {
+      "id": "c074_p0061",
+      "en": "Mormont’s raven seemed agitated too. “Snow,” the bird kept screaming. “Snow, snow, snow.” Jon shooed him off, had Satin start a fire, then sent him out after Bowen Marsh and Othell Yarwyck. “Bring a flagon of mulled wine as well.”",
+      "vi": "Con quạ của Mormont dường như cũng đang bồn chồn. “Tuyết,” con chim không ngừng kêu gào. “Tuyết, tuyết, tuyết.” Jon xua nó đi, bảo Satin nhóm lửa, rồi phái cậu ta đi gọi Bowen Marsh và Othell Yarwyck. “Mang theo cả một bình rượu vang nóng nữa.”"
+    },
+    {
+      "id": "c074_p0062",
+      "en": "“Three cups, m’lord?”",
+      "vi": "“Ba cốc thôi sao, thưa lãnh chúa?”"
+    },
+    {
+      "id": "c074_p0063",
+      "en": "“Six. Mully and the Flea look in need of something warm. So will you.”",
+      "vi": "“Sáu cốc. Mully và Flea có vẻ cần thứ gì đó ấm áp. Cả cậu nữa.”"
+    },
+    {
+      "id": "c074_p0064",
+      "en": "When Satin left, Jon seated himself and had another look at the maps of the lands north of the Wall. The fastest way to Hardhome was along the coast … from Eastwatch. The woods were thinner near the sea, the terrain mostly flatlands, rolling hills, and salt marshes. And when the autumn storms came howling, the coast got sleet and hail and freezing rain rather than snow. The giants are at Eastwatch, and Leathers says that some will help. From Castle Black the way was more difficult, right through the heart of the haunted forest. If the snow is this deep at the Wall, how much worse up there?",
+      "vi": "Khi Satin rời đi, Jon ngồi xuống và nhìn lại bản đồ những vùng đất phía bắc Bức Tường. Con đường nhanh nhất đến Hardhome là dọc theo bờ biển… từ Eastwatch. Những cánh rừng thưa thớt hơn gần biển, địa hình chủ yếu là đất bằng, đồi thoai thoải và những đầm lầy muối. Và khi những cơn bão mùa thu gào thét, bờ biển thường hứng chịu mưa đá, băng giá và mưa lạnh thay vì tuyết. Những người khổng lồ đang ở Eastwatch, và Leathers nói rằng một số sẽ giúp đỡ. Từ Castle Black, con đường khó khăn hơn nhiều, đi thẳng qua trung tâm khu rừng ma ám. Nếu tuyết ở Bức Tường đã sâu thế này, thì trên đó còn tồi tệ đến mức nào?"
+    },
+    {
+      "id": "c074_p0065",
+      "en": "Marsh entered snuffling, Yarwyck dour. “Another storm,” the First Builder announced. “How are we to work in this? I need more builders.”",
+      "vi": "Marsh bước vào với tiếng sụt sịt, còn Yarwyck thì ủ rũ. “Lại một cơn bão nữa,” Tổng Chỉ Huy Công trình tuyên bố. “Làm sao chúng ta có thể làm việc trong điều kiện này? Tôi cần thêm thợ xây.”"
+    },
+    {
+      "id": "c074_p0066",
+      "en": "“Use the free folk,” Jon said.",
+      "vi": "“Hãy dùng Man Tộc,” Jon nói."
+    },
+    {
+      "id": "c074_p0067",
+      "en": "Yarwyck shook his head. “More trouble than they’re worth, that lot. Sloppy, careless, lazy … some good woodworkers here and there, I’ll not deny it, but hardly a mason amongst them, and nary a smith. Strong backs, might be, but they won’t do as they are told. And us with all these ruins to turn back into forts. Can’t be done, my lord. I tell you true. It can’t be done.”",
+      "vi": "Yarwyck lắc đầu. “Lũ đó chỉ gây thêm rắc rối thôi. Cẩu thả, bất cẩn, lười biếng… tôi không phủ nhận là có vài thợ mộc giỏi, nhưng chẳng có lấy một thợ nề, và cũng chẳng có thợ rèn nào. Có thể chúng có sức vóc, nhưng chúng sẽ không làm theo những gì được bảo. Trong khi chúng ta còn bao nhiêu đống đổ nát cần biến lại thành pháo đài. Không làm được đâu, thưa lãnh chúa. Tôi nói thật đấy. Không thể làm được.”"
+    },
+    {
+      "id": "c074_p0068",
+      "en": "“It will be done,” said Jon, “or they will live in ruins.”",
+      "vi": "“Việc đó sẽ được hoàn thành,” Jon nói, “hoặc là chúng sẽ phải sống trong đống đổ nát.”"
+    },
+    {
+      "id": "c074_p0069",
+      "en": "A lord needed men about him he could rely upon for honest counsel. Marsh and Yarwyck were no lickspittles, and that was to the good … but they were seldom any help either. More and more, he found he knew what they would say before he asked them.",
+      "vi": "Một lãnh chúa cần những người xung quanh mà ông có thể tin tưởng để nhận những lời khuyên chân thành. Marsh và Yarwyck không phải là kẻ nịnh hót, đó là điều tốt… nhưng họ cũng hiếm khi giúp ích được gì. Càng ngày, anh càng nhận ra mình biết trước họ sẽ nói gì trước khi kịp hỏi."
+    },
+    {
+      "id": "c074_p0070",
+      "en": "Especially when it concerned the free folk, where their disapproval went bone deep. When Jon settled Stonedoor on Soren Shieldbreaker, Yarwyck complained that it was too isolated. How could they know what mischief Soren might get up to, off in those hills? When he conferred Oakenshield on Tormund Giantsbane and Queensgate on Morna White Mask, Marsh pointed out that Castle Black would now have foes on either side who could easily cut them off from the rest of the Wall. As for Borroq, Othell Yarwyck claimed the woods north of Stonedoor were full of wild boars. Who was to say the skinchanger would not make his own pig army?",
+      "vi": "Đặc biệt là khi liên quan đến Man Tộc, nơi sự phản đối của họ đã ăn sâu vào xương tủy. Khi Jon giao Stonedoor cho Soren Shieldbreaker, Yarwyck phàn nàn rằng nơi đó quá biệt lập. Làm sao họ biết được Soren có thể gây ra trò nghịch ngợm gì khi ở tận trong những ngọn đồi đó? Khi anh giao Oakenshield cho Tormund Giantsbane và Queensgate cho Morna White Mask, Marsh chỉ ra rằng Castle Black giờ đây sẽ có kẻ thù ở cả hai bên, những kẻ có thể dễ dàng cắt đứt liên lạc của họ với phần còn lại của Bức Tường. Còn về Borroq, Othell Yarwyck khẳng định những cánh rừng phía bắc Stonedoor đầy rẫy lợn rừng. Ai dám chắc kẻ biến hình đó sẽ không tạo ra đội quân lợn của riêng mình?"
+    },
+    {
+      "id": "c074_p0071",
+      "en": "Hoarfrost Hill and Rimegate still lacked garrisons, so Jon had asked their views on which of the remaining wildling chiefs and war lords might be best suited to hold them. “We have Brogg, Gavin the Trader, the Great Walrus … Howd Wanderer walks alone, Tormund says, but there’s still Harle the Huntsman, Harle the Handsome, Blind Doss … Ygon Old-father commands a following, but most are his owns sons and grandsons. He has eighteen wives, half of them stolen on raids. Which of these …”",
+      "vi": "Hoarfrost Hill và Rimegate vẫn thiếu quân đồn trú, nên Jon đã hỏi ý kiến họ xem ai trong số các thủ lĩnh Man Tộc còn lại là phù hợp nhất để trấn giữ. “Chúng ta có Brogg, Gavin the Trader, Great Walrus… Tormund nói Howd Wanderer thường đi một mình, nhưng vẫn còn Harle the Huntsman, Harle the Handsome, Blind Doss… Ygon Old-father có một nhóm người đi theo, nhưng hầu hết là con cháu của ông ta. Ông ta có mười tám người vợ, một nửa trong số đó là cướp được trong các cuộc đột kích. Ai trong số những người này…”"
+    },
+    {
+      "id": "c074_p0072",
+      "en": "“None,” Bowen Marsh had said. “I know all these men by their deeds. We should be fitting them for nooses, not giving them our castles.”",
+      "vi": "“Không ai cả,” Bowen Marsh nói. “Tôi biết rõ những kẻ đó qua hành động của chúng. Chúng ta nên chuẩn bị thòng lọng cho chúng, chứ không phải trao lâu đài của mình.”"
+    },
+    {
+      "id": "c074_p0073",
+      "en": "“Aye,” Othell Yarwyck had agreed. “Bad and worse and worst makes a beggar’s choice. My lord had as well present us with a pack of wolves and ask which we’d like to tear our throats out.”",
+      "vi": "“Đúng vậy,” Othell Yarwyck đồng tình. “Chọn giữa cái xấu, cái tệ hơn và cái tồi tệ nhất chẳng khác nào lựa chọn của kẻ ăn mày. Lãnh chúa cũng có thể mang đến cho chúng tôi một bầy sói và hỏi chúng tôi muốn con nào xé cổ mình.”"
+    },
+    {
+      "id": "c074_p0074",
+      "en": "It was the same again with Hardhome. Satin poured whilst Jon told them of his audience with the queen. Marsh listened attentively, ignoring the mulled wine, whilst Yarwyck drank one cup and then another. But no sooner had Jon finished than the Lord Steward said, “Her Grace is wise. Let them die.”",
+      "vi": "Chuyện cũng tương tự với Hardhome. Satin rót rượu trong khi Jon kể cho họ nghe về buổi diện kiến với hoàng hậu. Marsh lắng nghe chăm chú, phớt lờ ly rượu vang nóng, trong khi Yarwyck uống hết ly này đến ly khác. Nhưng ngay khi Jon vừa dứt lời, Quản gia trưởng đã nói, “Hoàng hậu rất sáng suốt. Hãy để mặc chúng chết đi.”"
+    },
+    {
+      "id": "c074_p0075",
+      "en": "Jon sat back. “Is that the only counsel you can offer, my lord? Tormund is bringing eighty men. How many should we send? Shall we call upon the giants? The spearwives at Long Barrow? If we have women with us, it may put Mother Mole’s people at ease.”",
+      "vi": "Jon ngả người ra sau. “Đó là lời khuyên duy nhất ngài có thể đưa ra sao? Tormund đang mang theo tám mươi người. Chúng ta nên gửi bao nhiêu người? Có nên gọi những người khổng lồ không? Những nữ chiến binh ở Long Barrow thì sao? Nếu có phụ nữ đi cùng, có lẽ sẽ khiến người của Mother Mole yên tâm hơn.”"
+    },
+    {
+      "id": "c074_p0076",
+      "en": "“Send women, then. Send giants. Send suckling babes. Is that what my lord wishes to hear?” Bowen Marsh rubbed at the scar he had won at the Bridge of Skulls. “Send them all. The more we lose, the fewer mouths we’ll have to feed.”",
+      "vi": "“Vậy thì gửi phụ nữ đi. Gửi những người khổng lồ. Gửi cả những đứa trẻ đang bú mớm. Đó có phải là điều lãnh chúa muốn nghe không?” Bowen Marsh xoa vết sẹo ông có được tại Bridge of Skulls. “Gửi tất cả chúng đi. Chúng ta càng mất nhiều người, thì càng ít miệng ăn phải nuôi.”"
+    },
+    {
+      "id": "c074_p0077",
+      "en": "Yarwyck was no more helpful. “If the wildlings at Hardhome need saving, let the wildlings here go save them. Tormund knows the way to Hard-home. To hear him talk, he can save them all himself with his huge member.”",
+      "vi": "Yarwyck cũng chẳng giúp ích gì hơn. “Nếu lũ Man Tộc ở Hardhome cần được cứu, hãy để lũ Man Tộc ở đây đi cứu chúng. Tormund biết đường đến Hardhome. Nghe hắn nói thì cứ như thể hắn có thể tự mình cứu tất cả bọn họ bằng cái của quý khổng lồ của mình vậy.”"
+    },
+    {
+      "id": "c074_p0078",
+      "en": "This was pointless, Jon thought. Pointless, fruitless, hopeless. “Thank you for your counsel, my lords.”",
+      "vi": "Thật vô nghĩa, Jon nghĩ. Vô nghĩa, vô vọng và chẳng đi đến đâu. “Cảm ơn lời khuyên của các ngài.”"
+    },
+    {
+      "id": "c074_p0079",
+      "en": "Satin helped them back into their cloaks. As they walked through the armory, Ghost sniffed at them, his tail upraised and bristling. My brothers. The Night’s Watch needed leaders with the wisdom of Maester Aemon, the learning of Samwell Tarly, the courage of Qhorin Halfhand, the stubborn strength of the Old Bear, the compassion of Donal Noye. What it had instead was them.",
+      "vi": "Satin giúp họ mặc lại áo choàng. Khi họ đi qua kho vũ khí, Ghost đánh hơi họ, cái đuôi dựng đứng và lông xù lên. Những người anh em của ta. Đội Tuần Đêm cần những người lãnh đạo với sự khôn ngoan của Học sĩ Aemon, sự uyên bác của Samwell Tarly, lòng dũng cảm của Qhorin Halfhand, sức mạnh kiên định của Lão Gấu, và lòng trắc ẩn của Donal Noye. Thay vào đó, những gì ta có lại là họ."
+    },
+    {
+      "id": "c074_p0080",
+      "en": "The snow was falling heavily outside. “Wind’s from the south,” Yarwyck observed. “It’s blowing the snow right up against the Wall. See?”",
+      "vi": "Tuyết đang rơi dày đặc bên ngoài. “Gió từ phía nam,” Yarwyck quan sát. “Nó đang thổi tuyết đập thẳng vào Bức Tường. Ngài thấy không?”"
+    },
+    {
+      "id": "c074_p0081",
+      "en": "He was right. The switchback stair was buried almost to the first landing, Jon saw, and the wooden doors of the ice cells and storerooms had vanished behind a wall of white. “How many men do we have in ice cells?” he asked Bowen Marsh.",
+      "vi": "Hắn nói đúng. Jon thấy cầu thang zíc-zắc đã bị vùi lấp gần đến chiếu nghỉ đầu tiên, và những cánh cửa gỗ của các phòng giam băng cùng kho chứa đã biến mất sau một bức tường trắng xóa. “Chúng ta có bao nhiêu người trong các phòng giam băng?” hắn hỏi Bowen Marsh."
+    },
+    {
+      "id": "c074_p0082",
+      "en": "“Four living men. Two dead ones.”",
+      "vi": "“Bốn người còn sống. Hai người đã chết.”"
+    },
+    {
+      "id": "c074_p0083",
+      "en": "The corpses. Jon had almost forgotten them. He had hoped to learn something from the bodies they’d brought back from the weirwood grove, but the dead men had stubbornly remained dead. “We need to dig those cells out.”",
+      "vi": "Những cái xác. Jon suýt chút nữa đã quên mất chúng. Hắn đã hy vọng học hỏi được điều gì đó từ những cái xác mà họ mang về từ lùm cây weirwood, nhưng những người chết đó vẫn kiên quyết nằm im. “Chúng ta cần đào những phòng giam đó ra.”"
+    },
+    {
+      "id": "c074_p0084",
+      "en": "“Ten stewards and ten spades should do it,” said Marsh.",
+      "vi": "“Mười người quản gia và mười cái xẻng là đủ,” Marsh nói."
+    },
+    {
+      "id": "c074_p0085",
+      "en": "“Use Wun Wun too.”",
+      "vi": "“Hãy gọi cả Wun Wun nữa.”"
+    },
+    {
+      "id": "c074_p0086",
+      "en": "“As you command.”",
+      "vi": "“Tuân lệnh ngài.”"
+    },
+    {
+      "id": "c074_p0087",
+      "en": "Ten stewards and one giant made short work of the drifts, but even when the doors were clear again, Jon was not satisfied. “Those cells will be buried again by morning. We’d best move the prisoners before they smother.”",
+      "vi": "Mười người quản gia và một gã khổng lồ đã nhanh chóng dọn sạch những đống tuyết, nhưng ngay cả khi các cánh cửa đã lộ ra, Jon vẫn chưa hài lòng. “Những phòng giam đó sẽ lại bị vùi lấp vào sáng mai. Tốt nhất ta nên chuyển các tù nhân đi trước khi họ bị ngạt thở.”"
+    },
+    {
+      "id": "c074_p0088",
+      "en": "“Karstark too, m’lord?” asked Fulk the Flea. “Can’t we just leave that one shivering till spring?”",
+      "vi": "“Cả Karstark nữa sao, thưa ngài?” Fulk the Flea hỏi. “Chúng ta không thể cứ để mặc gã đó run rẩy cho đến tận mùa xuân à?”"
+    },
+    {
+      "id": "c074_p0089",
+      "en": "“Would that we could.” Cregan Karstark had taken to howling in the night of late, and throwing frozen feces at whoever came to feed him. That had not made him beloved of his guards. “Take him to the Lord Commander’s Tower. The undervault should hold him.” Though partly collapsed, the Old Bear’s former seat would be warmer than the ice cells. Its subcellars were largely intact.",
+      "vi": "“Ước gì ta có thể làm vậy.” Cregan Karstark dạo gần đây hay hú hét vào ban đêm và ném phân đông lạnh vào bất cứ ai đến cho hắn ăn. Điều đó khiến hắn không được lòng những người lính canh. “Đưa hắn đến Tháp của Tổng Chỉ Huy. Hầm ngầm dưới đó chắc sẽ giữ được hắn.” Mặc dù đã sụp đổ một phần, nơi ở cũ của Lão Gấu sẽ ấm áp hơn các phòng giam băng. Những tầng hầm của nó vẫn còn khá nguyên vẹn."
+    },
+    {
+      "id": "c074_p0090",
+      "en": "Cregan kicked at the guards when they came through the door, twisted and shoved when they grabbed him, even tried to bite them. But the cold had weakened him, and Jon’s men were bigger, younger, and stronger. They hauled him out, still struggling, and dragged him through thigh-high snow to his new home.",
+      "vi": "Cregan đá vào những người lính canh khi họ bước qua cửa, vặn vẹo và xô đẩy khi họ túm lấy hắn, thậm chí còn cố cắn họ. Nhưng cái lạnh đã làm hắn suy yếu, còn người của Jon thì to lớn, trẻ tuổi và khỏe mạnh hơn. Họ lôi hắn ra ngoài, khi hắn vẫn đang vùng vẫy, và kéo hắn qua lớp tuyết cao đến đùi để đến nơi ở mới."
+    },
+    {
+      "id": "c074_p0091",
+      "en": "“What would the lord commander like us to do with his corpses?” asked Marsh when the living men had been moved.",
+      "vi": "“Tổng Chỉ Huy muốn chúng tôi làm gì với những cái xác đó?” Marsh hỏi khi những người còn sống đã được di chuyển."
+    },
+    {
+      "id": "c074_p0092",
+      "en": "“Leave them.” If the storm entombed them, well and good. He would need to burn them eventually, no doubt, but for the nonce they were bound with iron chains inside their cells. That, and being dead, should suffice to hold them harmless.",
+      "vi": "“Cứ để chúng ở đó.” Nếu cơn bão chôn vùi chúng, thì cũng tốt. Chắc chắn hắn sẽ cần phải thiêu hủy chúng vào một lúc nào đó, nhưng hiện tại chúng đang bị xích sắt trói chặt bên trong phòng giam. Điều đó, cộng với việc chúng đã chết, hẳn là đủ để đảm bảo chúng không gây hại."
+    },
+    {
+      "id": "c074_p0093",
+      "en": "Tormund Giantsbane timed his arrival perfectly, thundering up with his warriors when all the shoveling was done. Only fifty seemed to have turned up, not the eighty Toregg promised Leathers, but Tormund was not called Tall-Talker for naught. The wildling arrived red-faced, shouting for a horn of ale and something hot to eat. He had ice in his beard and more crusting his mustache.",
+      "vi": "Tormund Giantsbane đến đúng lúc, sầm sập tiến vào cùng các chiến binh của mình khi công việc xúc tuyết đã hoàn tất. Chỉ có năm mươi người xuất hiện, không phải tám mươi như Toregg đã hứa với Leathers, nhưng Tormund không phải tự nhiên mà có biệt danh là Kẻ Khoác Lác. Gã Man Tộc đến với khuôn mặt đỏ bừng, hét đòi một vại bia và thứ gì đó nóng để ăn. Râu gã bám đầy băng giá và ria mép cũng đóng một lớp tuyết cứng."
+    },
+    {
+      "id": "c074_p0094",
+      "en": "Someone had already told the Thunderfist about Gerrick Kingsblood and his new style. “King o’ the Wildlings?” Tormund roared. “Har! King o’ My Hairy Butt Crack, more like.”",
+      "vi": "Ai đó đã kể cho Thunderfist nghe về Gerrick Kingsblood và phong cách mới của hắn. “Vua của Man Tộc ư?” Tormund gầm lên. “Har! Vua của cái khe mông đầy lông của ta thì có.”"
+    },
+    {
+      "id": "c074_p0095",
+      "en": "“He has a regal look to him,” Jon said. “He has a little red cock to go with all that red hair, that’s what he has. Raymund Redbeard and his sons died at Long Lake, thanks to your bloody Starks and the Drunken Giant. Not the little brother. Ever wonder why they called him the Red Raven?” Tormund’s mouth split in a gap-toothed grin. “First to fly the battle, he was. ’Twas a song about it, after. The singer had to find a rhyme for craven, so …” He wiped his nose. “If your queen’s knights want those girls o’ his, they’re welcome to them.”",
+      "vi": "“Hắn có vẻ ngoài vương giả,” Jon nói. “Hắn có một con cu đỏ nhỏ đi kèm với mái tóc đỏ đó, đó là những gì hắn có. Raymund Redbeard và các con trai của hắn đã chết ở Long Lake, nhờ vào lũ Stark đẫm máu của ngươi và gã Khổng Lồ Say Rượu. Không phải người em trai. Ngươi có bao giờ tự hỏi tại sao họ gọi hắn là Quạ Đỏ không?” Miệng Tormund nở một nụ cười hở răng. “Hắn là kẻ đầu tiên chạy trốn khỏi trận chiến. Sau đó có một bài hát về chuyện này. Người hát rong phải tìm một vần cho từ hèn nhát, nên…” Gã lau mũi. “Nếu đám hiệp sĩ của nữ hoàng ngươi muốn mấy cô con gái của hắn, thì cứ tự nhiên.”"
+    },
+    {
+      "id": "c074_p0096",
+      "en": "“Girls,” squawked Mormont’s raven. “Girls, girls.”",
+      "vi": "“Con gái,” con quạ của Mormont kêu lên. “Con gái, con gái.”"
+    },
+    {
+      "id": "c074_p0097",
+      "en": "That set Tormund to laughing all over again. “Now there’s a bird with sense. How much do you want for him, Snow? I gave you a son, the least you could do is give me the bloody bird.”",
+      "vi": "Điều đó làm Tormund lại cười phá lên. “Đúng là một con chim có lý lẽ. Ngươi muốn bao nhiêu cho nó, Snow? Ta đã tặng ngươi một đứa con trai, ít nhất ngươi cũng nên tặng lại ta con chim chết tiệt này chứ.”"
+    },
+    {
+      "id": "c074_p0098",
+      "en": "“I would,” said Jon, “but like as not you’d eat him.”",
+      "vi": "“Ta rất muốn,” Jon nói, “nhưng có khả năng là ngươi sẽ ăn thịt nó.”"
+    },
+    {
+      "id": "c074_p0099",
+      "en": "Tormund roared at that as well. “Eat,” the raven said darkly, flapping its black wings. “Corn? Corn? Corn?”",
+      "vi": "Tormund cũng gầm lên vì câu nói đó. “Ăn,” con quạ kêu lên một cách u ám, vỗ đôi cánh đen. “Ngô? Ngô? Ngô?”"
+    },
+    {
+      "id": "c074_p0100",
+      "en": "“We need to talk about the ranging,” said Jon. “I want us to be of one mind at the Shieldhall, we must—” He broke off when Mully poked his nose inside the door, grim-faced, to announce that Clydas had brought a letter.",
+      "vi": "“Chúng ta cần bàn về chuyến tuần tra,” Jon nói. “Ta muốn chúng ta phải đồng lòng tại Shieldhall, chúng ta phải—” Hắn ngắt lời khi Mully thò mũi vào cửa, với vẻ mặt nghiêm trọng, để thông báo rằng Clydas đã mang đến một lá thư."
+    },
+    {
+      "id": "c074_p0101",
+      "en": "“Tell him to leave it with you. I will read it later.”",
+      "vi": "“Bảo ông ấy cứ để lại đó cho ngươi. Ta sẽ đọc sau.”"
+    },
+    {
+      "id": "c074_p0102",
+      "en": "“As you say, m’lord, only … Clydas don’t look his proper self … he’s more white than pink, if you get my meaning … and he’s shaking.”",
+      "vi": "“Thưa ngài, đúng là như vậy, chỉ có điều… Clydas trông không được bình thường cho lắm… ông ấy nhợt nhạt hơn cả bình thường, nếu ngài hiểu ý tôi… và ông ấy đang run rẩy.”"
+    },
+    {
+      "id": "c074_p0103",
+      "en": "“Dark wings, dark words,” muttered Tormund. “Isn’t that what you kneelers say?”",
+      "vi": "“Cánh đen, lời độc,” Tormund lầm bầm. “Chẳng phải đó là điều lũ người quỳ các ngươi hay nói sao?”"
+    },
+    {
+      "id": "c074_p0104",
+      "en": "“We say, Bleed a cold but feast a fever too,” Jon told him. “We say, Never drink with Dornishmen when the moon is full. We say a lot of things.”",
+      "vi": "“Chúng ta nói, khi bị cảm lạnh thì hãy để máu, nhưng khi sốt thì phải ăn uống tẩm bổ,” Jon đáp. “Chúng ta nói, đừng bao giờ uống rượu với người vùng Dorne khi trăng tròn. Chúng ta nói nhiều thứ lắm.”"
+    },
+    {
+      "id": "c074_p0105",
+      "en": "Mully added his two groats. “My old grandmother always used to say, Summer friends will melt away like summer snows, but winter friends are friends forever.”",
+      "vi": "Mully thêm vào đôi lời: “Bà nội tôi vẫn thường bảo, bạn bè mùa hè sẽ tan biến như tuyết mùa hè, nhưng bạn bè mùa đông là bạn mãi mãi.”"
+    },
+    {
+      "id": "c074_p0106",
+      "en": "“I think that’s sufficient wisdom for the moment,” said Jon Snow. “Show Clydas in if you would be so good.”",
+      "vi": "“Ta nghĩ chừng đó trí tuệ là đủ cho lúc này rồi,” Jon Snow nói. “Mời Clydas vào đi, nếu ngươi không phiền.”"
+    },
+    {
+      "id": "c074_p0107",
+      "en": "Mully had not been wrong; the old steward was trembling, his face as pale as the snows outside. “I am being foolish, Lord Commander, but … this letter frightens me. See here?”",
+      "vi": "Mully đã không sai; vị học sĩ già đang run rẩy, mặt ông tái nhợt như lớp tuyết bên ngoài. “Thần thật ngu ngốc, thưa Tổng Chỉ Huy, nhưng… lá thư này khiến thần sợ hãi. Ngài xem đây?”"
+    },
+    {
+      "id": "c074_p0108",
+      "en": "Bastard, was the only word written outside the scroll. No Lord Snow or Jon Snow or Lord Commander. Simply Bastard. And the letter was sealed with a smear of hard pink wax. “You were right to come at once,” Jon said. You were right to be afraid. He cracked the seal, flattened the parchment, and read.",
+      "vi": "Con hoang, đó là từ duy nhất được viết bên ngoài cuộn giấy. Không có Lãnh chúa Snow, không có Jon Snow, cũng chẳng có Tổng Chỉ Huy. Chỉ đơn giản là Con hoang. Và lá thư được niêm phong bằng một vệt sáp hồng cứng. “Ngươi đã đúng khi đến đây ngay lập tức,” Jon nói. Ngươi đã đúng khi cảm thấy sợ hãi. Hắn phá vỡ niêm phong, trải phẳng mảnh giấy da và đọc."
+    },
+    {
+      "id": "c074_p0109",
+      "en": "Your false king is dead, bastard. He and all his host were smashed in seven days of battle. I have his magic sword. Tell his red whore.",
+      "vi": "Vị vua giả của ngươi đã chết, đồ con hoang. Hắn và toàn bộ quân đoàn của hắn đã bị nghiền nát trong bảy ngày giao chiến. Ta đã đoạt được thanh kiếm ma thuật của hắn. Hãy báo cho con mụ phù thủy đỏ của hắn biết."
+    },
+    {
+      "id": "c074_p0110",
+      "en": "Your false king’s friends are dead. Their heads upon the walls of Winterfell. Come see them, bastard. Your false king lied, and so did you. You told the world you burned the King-Beyond-the-Wall. Instead you sent him to Winterfell to steal my bride from me.",
+      "vi": "Đồng bọn của vị vua giả đã chết. Đầu chúng bị treo trên tường thành Winterfell. Hãy đến mà xem, đồ con hoang. Vị vua giả của ngươi đã nói dối, và ngươi cũng vậy. Ngươi đã nói với cả thế giới rằng ngươi thiêu sống Vua-Bên-Ngoài-Bức-Tường. Nhưng thay vào đó, ngươi lại gửi hắn đến Winterfell để cướp cô dâu của ta."
+    },
+    {
+      "id": "c074_p0111",
+      "en": "I will have my bride back. If you want Mance Rayder back, come and get him. I have him in a cage for all the north to see, proof of your lies. The cage is cold, but I have made him a warm cloak from the skins of the six whores who came with him to Winterfell.",
+      "vi": "Ta sẽ lấy lại cô dâu của mình. Nếu ngươi muốn lấy lại Mance Rayder, hãy đến mà đón hắn. Ta đang nhốt hắn trong một cái lồng cho cả phương Bắc thấy, đó là bằng chứng cho những lời dối trá của ngươi. Cái lồng rất lạnh, nhưng ta đã làm cho hắn một chiếc áo choàng ấm áp từ da của sáu con điếm đã đi cùng hắn đến Winterfell."
+    },
+    {
+      "id": "c074_p0112",
+      "en": "I want my bride back. I want the false king’s queen. I want his daughter and his red witch. I want his wildling princess.",
+      "vi": "Ta muốn cô dâu của ta. Ta muốn hoàng hậu của vị vua giả. Ta muốn con gái hắn và mụ phù thủy đỏ của hắn. Ta muốn công chúa Man Tộc của hắn."
+    },
+    {
+      "id": "c074_p0113",
+      "en": "I want his little prince, the wildling babe. And I want my Reek. Send them to me, bastard, and I will not trouble you or your black crows. Keep them from me, and I will cut out your bastard’s heart and eat it.",
+      "vi": "Ta muốn tiểu hoàng tử của hắn, đứa trẻ Man Tộc. Và ta muốn Reek của ta. Hãy gửi chúng cho ta, đồ con hoang, và ta sẽ không làm phiền ngươi hay lũ quạ đen của ngươi nữa. Nếu ngươi giấu chúng, ta sẽ khoét trái tim con hoang của ngươi ra và ăn tươi nuốt sống."
+    },
+    {
+      "id": "c074_p0114",
+      "en": "It was signed,",
+      "vi": "Ký tên,"
+    },
+    {
+      "id": "c074_p0115",
+      "en": "Ramsay Bolton,",
+      "vi": "Ramsay Bolton,"
+    },
+    {
+      "id": "c074_p0116",
+      "en": "Trueborn Lord of Winterfell.",
+      "vi": "Lãnh chúa chính thống của Winterfell."
+    },
+    {
+      "id": "c074_p0117",
+      "en": "“Snow?” said Tormund Giantsbane. “You look like your father’s bloody head just rolled out o’ that paper.”",
+      "vi": "“Snow?” Tormund Giantsbane lên tiếng. “Trông ngươi như thể cái đầu đẫm máu của cha ngươi vừa lăn ra khỏi tờ giấy đó vậy.”"
+    },
+    {
+      "id": "c074_p0118",
+      "en": "Jon Snow did not answer at once. “Mully, help Clydas back to his chambers. The night is dark, and the paths will be slippery with snow. Satin, go with them.” He handed Tormund Giantsbane the letter. “Here, see for yourself.”",
+      "vi": "Jon Snow không đáp ngay. “Mully, giúp Clydas về phòng ông ấy đi. Đêm đã tối, đường sá sẽ trơn trượt vì tuyết. Satin, đi cùng họ.” Hắn đưa lá thư cho Tormund Giantsbane. “Đây, tự mình xem đi.”"
+    },
+    {
+      "id": "c074_p0119",
+      "en": "The wildling gave the letter a dubious look and handed it right back. “Feels nasty … but Tormund Thunderfist had better things to do than learn to make papers talk at him. They never have any good to say, now do they?”",
+      "vi": "Gã Man Tộc nhìn lá thư với vẻ nghi ngại rồi trả lại ngay lập tức. “Nghe có vẻ chẳng lành… nhưng Tormund Thunderfist có nhiều việc tốt hơn để làm thay vì học cách bắt những tờ giấy biết nói chuyện. Chúng chẳng bao giờ nói điều gì hay ho, phải không?”"
+    },
+    {
+      "id": "c074_p0120",
+      "en": "“Not often,” Jon Snow admitted. Dark wings, dark words. Perhaps there was more truth to those wise old sayings than he’d known. “It was sent by Ramsay Snow. I’ll read you what he wrote.”",
+      "vi": "“Thường là vậy,” Jon Snow thừa nhận. Cánh đen, lời độc. Có lẽ những câu nói cổ nhân đó chứa đựng nhiều sự thật hơn hắn tưởng. “Lá thư này do Ramsay Snow gửi. Ta sẽ đọc cho ngươi nghe những gì hắn viết.”"
+    },
+    {
+      "id": "c074_p0121",
+      "en": "When he was done, Tormund whistled. “Har. That’s buggered, and no mistake. What was that about Mance? Has him in a cage, does he? How, when hundreds saw your red witch burn the man?”",
+      "vi": "Khi đọc xong, Tormund huýt sáo. “Chà. Thế là tiêu rồi, không sai vào đâu được. Chuyện về Mance là sao? Hắn nhốt ông ta trong lồng ư? Làm thế nào được, khi hàng trăm người đã tận mắt thấy mụ phù thủy đỏ của ngươi thiêu sống lão ta?”"
+    },
+    {
+      "id": "c074_p0122",
+      "en": "That was Rattleshirt, Jon almost said. That was sorcery. A glamor, she called it. “Melisandre … look to the skies, she said.” He set the letter down. “A raven in a storm. She saw this coming.” When you have your answers, send to me.",
+      "vi": "Đó là Rattleshirt, Jon suýt nữa đã nói ra. Đó là ma thuật. Một trò huyễn hoặc, nàng gọi nó là vậy. “Melisandre… hãy nhìn lên bầu trời, nàng đã nói thế.” Hắn đặt lá thư xuống. “Một con quạ trong cơn bão. Nàng đã thấy trước điều này.” Khi ngươi có câu trả lời, hãy gửi cho ta."
+    },
+    {
+      "id": "c074_p0123",
+      "en": "“Might be all a skin o’ lies.” Tormund scratched under his beard. “If I had me a nice goose quill and a pot o’ maester’s ink, I could write down that me member was long and thick as me arm, wouldn’t make it so.”",
+      "vi": "“Có khi toàn là lời dối trá cả đấy.” Tormund gãi dưới chòm râu. “Nếu ta có một chiếc lông ngỗng tử tế và một lọ mực của học sĩ, ta có thể viết rằng của quý của ta dài và to bằng cánh tay ta, nhưng điều đó cũng chẳng biến nó thành sự thật.”"
+    },
+    {
+      "id": "c074_p0124",
+      "en": "“He has Lightbringer. He talks of heads upon the walls of Winterfell. He knows about the spearwives and their number.” He knows about Mance Rayder. “No. There is truth in there.”",
+      "vi": "“Hắn có Lightbringer. Hắn nói về những cái đầu cắm trên tường thành Winterfell. Hắn biết về những nữ chiến binh giáo và số lượng của họ.” Hắn biết về Mance Rayder. “Không. Trong đó có sự thật.”"
+    },
+    {
+      "id": "c074_p0125",
+      "en": "“I won’t say you’re wrong. What do you mean to do, crow?”",
+      "vi": "“Ta không nói ngươi sai. Ngươi định làm gì đây, quạ đen?”"
+    },
+    {
+      "id": "c074_p0126",
+      "en": "Jon flexed the fingers of his sword hand. The Night’s Watch takes no part. He closed his fist and opened it again. What you propose is nothing less than treason. He thought of Robb, with snowflakes melting in his hair. Kill the boy and let the man be born. He thought of Bran, clambering up a tower wall, agile as a monkey. Of Rickon’s breathless laughter. Of Sansa, brushing out Lady’s coat and singing to herself. You know nothing, Jon Snow. He thought of Arya, her hair as tangled as a bird’s nest. I made him a warm cloak from the skins of the six whores who came with him to Winterfell … I want my bride back … I want my bride back … I want my bride back …",
+      "vi": "Jon cử động những ngón tay của bàn tay cầm kiếm. Đội Tuần Đêm không tham gia vào bất cứ cuộc chiến nào. Hắn nắm chặt tay rồi lại mở ra. Những gì ngươi định làm chẳng khác nào tội phản quốc. Hắn nghĩ đến Robb, với những bông tuyết tan trên mái tóc. Hãy giết đứa trẻ để người đàn ông được sinh ra. Hắn nghĩ đến Bran, đang leo lên bức tường tháp, nhanh nhẹn như một con khỉ. Đến tiếng cười không dứt của Rickon. Đến Sansa, đang chải lông cho Lady và tự hát một mình. Ngươi chẳng biết gì cả, Jon Snow. Hắn nghĩ đến Arya, mái tóc rối bời như tổ chim. Ta đã làm cho hắn một chiếc áo choàng ấm áp từ da của sáu ả điếm đi cùng hắn đến Winterfell… Ta muốn vợ ta trở lại… Ta muốn vợ ta trở lại… Ta muốn vợ ta trở lại…"
+    },
+    {
+      "id": "c074_p0127",
+      "en": "“I think we had best change the plan,” Jon Snow said.",
+      "vi": "“Ta nghĩ tốt nhất chúng ta nên thay đổi kế hoạch,” Jon Snow nói."
+    },
+    {
+      "id": "c074_p0128",
+      "en": "They talked for the best part of two hours.",
+      "vi": "Họ đã bàn bạc suốt gần hai giờ đồng hồ."
+    },
+    {
+      "id": "c074_p0129",
+      "en": "Horse and Rory had replaced Fulk and Mully at the armory door with the change of watch. “With me,” Jon told them, when the time came. Ghost would have followed as well, but as the wolf came padding after them, Jon grabbed him by the scruff of his neck and wrestled him back inside. Borroq might be amongst those gathering at the Shieldhall. The last thing he needed just now was his wolf savaging the skinchanger’s boar.",
+      "vi": "Horse và Rory đã thay thế Fulk và Mully tại cửa kho vũ khí khi đến phiên đổi gác. “Đi với ta,” Jon bảo họ khi thời cơ đến. Ghost cũng muốn đi theo, nhưng khi con sói lững thững theo sau, Jon túm lấy gáy nó và vật nó vào trong. Borroq có thể đang ở giữa những người tụ tập tại Sảnh Khiên. Điều cuối cùng hắn cần lúc này là con sói của mình xé xác con lợn rừng của kẻ biến hình đó."
+    },
+    {
+      "id": "c074_p0130",
+      "en": "The Shieldhall was one of the older parts of Castle Black, a long drafty feast hall of dark stone, its oaken rafters black with the smoke of centuries. Back when the Night’s Watch had been much larger, its walls had been hung with rows of brightly colored wooden shields. Then as now, when a knight took the black, tradition decreed that he set aside his former arms and take up the plain black shield of the brotherhood. The shields thus discarded would hang in the Shieldhall.",
+      "vi": "Sảnh Khiên là một trong những phần lâu đời nhất của Castle Black, một đại sảnh dài lộng gió làm bằng đá tối màu, những thanh xà bằng gỗ sồi đen kịt vì khói của hàng thế kỷ. Khi Đội Tuần Đêm còn đông đảo, các bức tường của nó từng được treo những hàng khiên gỗ rực rỡ sắc màu. Khi đó cũng như bây giờ, khi một hiệp sĩ gia nhập Đội Tuần Đêm, truyền thống quy định rằng anh ta phải bỏ lại vũ khí cũ và cầm lấy chiếc khiên đen trơn của tình huynh đệ. Những chiếc khiên bị loại bỏ như thế sẽ được treo trong Sảnh Khiên."
+    },
+    {
+      "id": "c074_p0131",
+      "en": "Hundreds of knights meant hundreds of shields. Hawks and eagles, dragons and griffins, suns and stags, wolves and wyverns, manticores, bulls, trees and flowers, harps, spears, crabs and krakens, red lions and golden lions and chequy lions, owls, lambs, maids and mermen, stallions, stars, buckets and buckles, flayed men and hanged men and burning men, axes, longswords, turtles, unicorns, bears, quills, spiders and snakes and scorpions, and a hundred other heraldic charges had adorned the Shieldhall walls, blazoned in more colors than any rainbow ever dreamed of.",
+      "vi": "Hàng trăm hiệp sĩ nghĩa là hàng trăm chiếc khiên. Diều hâu và đại bàng, rồng và quái vật griffins, mặt trời và hươu đực, sói và rồng wyvern, bọ cạp, bò tót, cây cối và hoa lá, đàn hạc, giáo mác, cua và bạch tuộc khổng lồ, sư tử đỏ, sư tử vàng và sư tử bàn cờ, cú, cừu, thiếu nữ và người cá, ngựa chiến, ngôi sao, thùng nước và khóa thắt lưng, người bị lột da, người bị treo cổ và người bị thiêu sống, rìu, trường kiếm, rùa, kỳ lân, gấu, lông ngỗng, nhện, rắn và bọ cạp, cùng hàng trăm biểu tượng huy hiệu khác đã tô điểm cho các bức tường Sảnh Khiên, rực rỡ với nhiều màu sắc hơn bất kỳ cầu vồng nào từng mơ tới."
+    },
+    {
+      "id": "c074_p0132",
+      "en": "But when a knight died, his shield was taken down, that it might go with him to his pyre or his tomb, and over the years and centuries fewer and fewer knights had taken the black. A day came when it no longer made sense for the knights of Castle Black to dine apart. The Shieldhall was abandoned. In the last hundred years, it had been used only infrequently. As a dining hall, it left much to be desired—it was dark, dirty, drafty, and hard to heat in winter, its cellars infested with rats, its massive wooden rafters worm-eaten and festooned with cobwebs.",
+      "vi": "Nhưng khi một hiệp sĩ qua đời, chiếc khiên của anh ta được hạ xuống để theo anh ta lên giàn hỏa thiêu hoặc vào mộ, và qua nhiều năm tháng, ngày càng ít hiệp sĩ gia nhập Đội Tuần Đêm hơn. Đã đến ngày mà việc các hiệp sĩ ở Castle Black dùng bữa riêng biệt không còn hợp lý nữa. Sảnh Khiên bị bỏ hoang. Trong một trăm năm qua, nó chỉ được sử dụng rất ít. Là một phòng ăn, nó để lại nhiều điều đáng thất vọng—nó tối tăm, bẩn thỉu, lộng gió và khó sưởi ấm vào mùa đông, hầm của nó đầy chuột, những thanh xà gỗ khổng lồ thì bị mối mọt và giăng đầy mạng nhện."
+    },
+    {
+      "id": "c074_p0133",
+      "en": "But it was large and long enough to seat two hundred, and half again that many if they crowded close. When Jon and Tormund entered, a sound went through the hall, like wasps stirring in a nest. The wildlings outnumbered the crows by five to one, judging by how little black he saw. Fewer than a dozen shields remained, sad grey things with faded paint and long cracks in the wood. But fresh torches burned in the iron sconces along the walls, and Jon had ordered benches and tables brought in. Men with comfortable seats were more inclined to listen, Maester Aemon had once told him; standing men were more inclined to shout.",
+      "vi": "Nhưng nó đủ rộng và dài để chứa hai trăm người, và thêm một nửa số đó nếu họ ngồi chen chúc. Khi Jon và Tormund bước vào, một âm thanh vang lên khắp sảnh, giống như lũ ong bắp cày xao động trong tổ. Người Man Tộc đông hơn quạ đen gấp năm lần, xét theo việc hắn thấy rất ít màu đen. Chưa đầy một tá chiếc khiên còn sót lại, những vật xám xịt buồn bã với lớp sơn phai màu và những vết nứt dài trên gỗ. Nhưng những ngọn đuốc tươi mới đang cháy trong các giá sắt dọc theo các bức tường, và Jon đã ra lệnh mang thêm ghế băng và bàn vào. Học sĩ Aemon đã từng nói với hắn rằng, những người đàn ông có chỗ ngồi thoải mái sẽ có xu hướng lắng nghe hơn; những người đứng sẽ có xu hướng la hét hơn."
+    },
+    {
+      "id": "c074_p0134",
+      "en": "At the top of the hall a sagging platform stood. Jon mounted it, with Tormund Giantsbane at his side, and raised his hands for quiet. The wasps only buzzed the louder. Then Tormund put his warhorn to his lips and blew a blast. The sound filled the hall, echoing off the rafters overhead. Silence fell.",
+      "vi": "Ở phía trên cùng của sảnh có một bục gỗ hơi võng xuống. Jon bước lên đó, với Tormund Giantsbane bên cạnh, và giơ tay ra hiệu im lặng. Lũ ong bắp cày chỉ càng kêu to hơn. Sau đó, Tormund đưa chiếc tù và chiến tranh lên môi và thổi một hồi. Âm thanh lấp đầy sảnh, vang vọng từ những thanh xà phía trên. Sự im lặng bao trùm."
+    },
+    {
+      "id": "c074_p0135",
+      "en": "“I summoned you to make plans for the relief of Hardhome,” Jon Snow began. “Thousands of the free folk are gathered there, trapped and starving, and we have had reports of dead things in the wood.” To his left he saw Marsh and Yarwyck. Othell was surrounded by his builders, whilst Bowen had Wick Whittlestick, Left Hand Lew, and Alf of Runnymudd beside him. To his right, Soren Shieldbreaker sat with his arms crossed against his chest. Farther back, Jon saw Gavin the Trader and Harle the Handsome whispering together. Ygon Oldfather sat amongst his wives, Howd Wanderer alone. Borroq leaned against a wall in a dark corner. Mercifully, his boar was nowhere in evidence. “The ships I sent to take off Mother Mole and her people have been wracked by storms. We must send what help we can by land or let them die.” Two of Queen Selyse’s knights had come as well, Jon saw. Ser Narbert and Ser Benethon stood near the door at the foot of the hall. But the rest of the queen’s men were conspicuous in their absence. “I had hoped to lead the ranging myself and bring back as many of the free folk as could survive the journey.” A flash of red in the back of the hall caught Jon’s eye. Lady Melisandre had arrived. “But now I find I cannot go to Hardhome. The ranging will be led by Tormund Giantsbane, known to you all. I have promised him as many men as he requires.”",
+      "vi": "“Ta triệu tập các ngươi để lập kế hoạch giải cứu Hardhome,” Jon Snow bắt đầu. “Hàng ngàn người dân tự do đang tụ tập ở đó, bị mắc kẹt và chết đói, và chúng ta đã nhận được báo cáo về những sinh vật đã chết trong rừng.” Về phía bên trái, hắn thấy Marsh và Yarwyck. Othell bị bao quanh bởi những người xây dựng của mình, trong khi Bowen có Wick Whittlestick, Left Hand Lew và Alf of Runnymudd bên cạnh. Về phía bên phải, Soren Shieldbreaker ngồi khoanh tay trước ngực. Xa hơn về phía sau, Jon thấy Gavin the Trader và Harle the Handsome đang thì thầm với nhau. Ygon Oldfather ngồi giữa các bà vợ, Howd Wanderer ngồi một mình. Borroq dựa vào tường trong một góc tối. May mắn thay, con lợn rừng của hắn không thấy đâu cả. “Những con tàu ta gửi đi để đón Mother Mole và người của bà ta đã bị bão đánh tan tác. Chúng ta phải gửi bất kỳ sự giúp đỡ nào có thể bằng đường bộ hoặc để họ chết.” Hai hiệp sĩ của Nữ hoàng Selyse cũng đã đến, Jon thấy. Ser Narbert và Ser Benethon đứng gần cửa ở cuối sảnh. Nhưng những người còn lại của Nữ hoàng thì vắng mặt một cách rõ rệt. “Ta đã hy vọng sẽ tự mình dẫn đầu cuộc tuần tra và đưa trở lại càng nhiều người dân tự do càng tốt nếu họ sống sót sau hành trình.” Một tia đỏ ở phía sau sảnh đập vào mắt Jon. Nữ tu Melisandre đã đến. “Nhưng giờ ta thấy mình không thể đến Hardhome. Cuộc tuần tra sẽ do Tormund Giantsbane dẫn đầu, người mà tất cả các ngươi đều biết. Ta đã hứa cho ông ấy bao nhiêu người tùy ý.”"
+    },
+    {
+      "id": "c074_p0136",
+      "en": "“And where will you be, crow?” Borroq thundered. “Hiding here in Castle Black with your white dog?”",
+      "vi": "“Còn ngươi sẽ ở đâu, quạ đen?” Borroq gầm lên. “Trốn ở đây trong Castle Black với con chó trắng của ngươi ư?”"
+    },
+    {
+      "id": "c074_p0137",
+      "en": "“No. I ride south.” Then Jon read them the letter Ramsay Snow had written.",
+      "vi": "“Không. Ta sẽ cưỡi ngựa về phía nam.” Sau đó, Jon đọc cho họ nghe lá thư mà Ramsay Snow đã viết."
+    },
+    {
+      "id": "c074_p0138",
+      "en": "The Shieldhall went mad.",
+      "vi": "Sảnh Khiên trở nên hỗn loạn."
+    },
+    {
+      "id": "c074_p0139",
+      "en": "Every man began to shout at once. They leapt to their feet, shaking fists. So much for the calming power of comfortable benches. Swords were brandished, axes smashed against shields. Jon Snow looked to Tormund. The Giantsbane sounded his horn once more, twice as long and twice as loud as the first time.",
+      "vi": "Mọi người bắt đầu la hét cùng một lúc. Họ bật dậy, nắm đấm giơ lên. Thế là hết cái sự điềm tĩnh của những chiếc ghế băng thoải mái. Kiếm được tuốt ra, rìu đập vào khiên. Jon Snow nhìn Tormund. Giantsbane thổi tù và thêm một lần nữa, dài gấp đôi và to gấp đôi lần đầu tiên."
+    },
+    {
+      "id": "c074_p0140",
+      "en": "“The Night’s Watch takes no part in the wars of the Seven Kingdoms,” Jon reminded them when some semblance of quiet had returned. “It is not for us to oppose the Bastard of Bolton, to avenge Stannis Baratheon, to defend his widow and his daughter. This creature who makes cloaks from the skins of women has sworn to cut my heart out, and I mean to make him answer for those words … but I will not ask my brothers to forswear their vows.",
+      "vi": "“Đội Tuần Đêm không tham gia vào các cuộc chiến của Bảy Vương Quốc,” Jon nhắc nhở họ khi sự im lặng đã phần nào trở lại. “Không phải việc của chúng ta khi chống lại tên Con hoang nhà Bolton, trả thù cho Stannis Baratheon, hay bảo vệ góa phụ và con gái của hắn. Sinh vật làm áo choàng từ da phụ nữ này đã thề sẽ cắt tim ta ra, và ta định bắt hắn phải trả giá cho những lời đó… nhưng ta sẽ không yêu cầu các anh em của mình bội thề.”"
+    },
+    {
+      "id": "c074_p0141",
+      "en": "“The Night’s Watch will make for Hardhome. I ride to Winterfell alone, unless …” Jon paused. “… is there any man here who will come stand with me?”",
+      "vi": "“Đội Tuần Đêm sẽ tiến về Hardhome. Ta sẽ một mình cưỡi ngựa đến Winterfell, trừ khi…” Jon ngập ngừng. “…có ai ở đây muốn đứng cùng ta không?”"
+    },
+    {
+      "id": "c074_p0142",
+      "en": "The roar was all he could have hoped for, the tumult so loud that the two old shields tumbled from the walls. Soren Shieldbreaker was on his feet, the Wanderer as well. Toregg the Tall, Brogg, Harle the Huntsman and Harle the Handsome both, Ygon Oldfather, Blind Doss, even the Great Walrus. I have my swords, thought Jon Snow, and we are coming for you, Bastard.",
+      "vi": "Tiếng gầm vang dội là tất cả những gì chàng có thể hy vọng, sự náo động lớn đến mức hai chiếc khiên cũ trên tường rơi xuống. Soren Kẻ Phá Khiên đứng dậy, cả gã Wanderer cũng vậy. Toregg Cao Lớn, Brogg, Harle Thợ Săn và cả Harle Đẹp Trai, Ygon Lão Phụ, Doss Mù, thậm chí cả Great Walrus. Ta có những thanh kiếm của mình, Jon Snow nghĩ, và chúng ta đang đến tìm ngươi, tên Con hoang."
+    },
+    {
+      "id": "c074_p0143",
+      "en": "Yarwyck and Marsh were slipping out, he saw, and all their men behind them. It made no matter. He did not need them now. He did not want them. No man can ever say I made my brothers break their vows. If this is oathbreaking, the crime is mine and mine alone. Then Tormund was pounding him on the back, all gap-toothed grin from ear to ear. “Well spoken, crow. Now bring out the mead! Make them yours and get them drunk, that’s how it’s done. We’ll make a wildling o’ you yet, boy. Har!”",
+      "vi": "Chàng thấy Yarwyck và Marsh đang lẻn ra ngoài, theo sau là tất cả đám người của họ. Chẳng sao cả. Giờ chàng không cần họ nữa. Chàng cũng chẳng muốn họ. Không ai có thể nói rằng ta đã bắt các anh em của mình bội thề. Nếu đây là hành động bội thề, thì tội lỗi này là của riêng ta. Rồi Tormund vỗ mạnh vào lưng chàng, nụ cười hở răng toe toét từ mang tai này sang mang tai kia. “Nói hay lắm, quạ đen. Giờ thì mang rượu mật ra đây! Hãy thu phục họ và chuốc cho họ say mèm, đó mới là cách làm. Ta sẽ biến cậu thành một người Man tộc, nhóc ạ. Har!”"
+    },
+    {
+      "id": "c074_p0144",
+      "en": "“I will send for ale,” Jon said, distracted. Melisandre was gone, he realized, and so were the queen’s knights. I should have gone to Selyse first.",
+      "vi": "“Ta sẽ cho người đi lấy bia,” Jon nói, tâm trí phân tán. Chàng nhận ra Melisandre đã rời đi, và cả đám hiệp sĩ của hoàng hậu cũng vậy. Đáng lẽ mình nên đến gặp Selyse trước."
+    },
+    {
+      "id": "c074_p0145",
+      "en": "She has the right to know her lord is dead. “You must excuse me. I’ll leave you to get them drunk.”",
+      "vi": "Bà ấy có quyền được biết lãnh chúa của mình đã chết. “Các ngươi thứ lỗi cho ta. Ta để các ngươi ở lại đây để chuốc say họ.”"
+    },
+    {
+      "id": "c074_p0146",
+      "en": "“Har! A task I’m well suited for, crow. On your way!”",
+      "vi": "“Har! Một nhiệm vụ ta rất thạo, quạ đen. Đi đi!”"
+    },
+    {
+      "id": "c074_p0147",
+      "en": "Horse and Rory fell in beside Jon as he left the Shieldhall. I should talk with Melisandre after I see the queen, he thought. If she could see a raven in a storm, she can find Ramsay Snow for me. Then he heard the shouting … and a roar so loud it seemed to shake the Wall. “That come from Hardin’s Tower, m’lord,” Horse reported. He might have said more, but the scream cut him off.",
+      "vi": "Horse và Rory đi sát bên Jon khi chàng rời Sảnh Khiên. Ta nên nói chuyện với Melisandre sau khi gặp hoàng hậu, chàng nghĩ. Nếu bà ta có thể nhìn thấy một con quạ trong bão, bà ta có thể tìm Ramsay Snow cho ta. Rồi chàng nghe thấy tiếng la hét… và một tiếng gầm lớn đến mức dường như làm rung chuyển cả Bức Tường. “Tiếng đó phát ra từ Tháp Hardin, thưa lãnh chúa,” Horse báo cáo. Gã định nói thêm gì đó, nhưng một tiếng thét đã cắt ngang lời gã."
+    },
+    {
+      "id": "c074_p0148",
+      "en": "Val, was Jon’s first thought. But that was no woman’s scream. That is a man in mortal agony. He broke into a run. Horse and Rory raced after him. “Is it wights?” asked Rory. Jon wondered. Could his corpses have escaped their chains?",
+      "vi": "Val, suy nghĩ đầu tiên của Jon là vậy. Nhưng đó không phải tiếng thét của phụ nữ. Đó là tiếng của một người đang trong cơn đau đớn tột cùng. Chàng bắt đầu chạy. Horse và Rory đuổi theo sau. “Có phải xác sống không?” Rory hỏi. Jon tự hỏi. Liệu những cái xác của chàng có thoát khỏi xiềng xích?"
+    },
+    {
+      "id": "c074_p0149",
+      "en": "The screaming had stopped by the time they came to Hardin’s Tower, but Wun Weg Wun Dar Wun was still roaring. The giant was dangling a bloody corpse by one leg, the same way Arya used to dangle her doll when she was small, swinging it like a morningstar when menaced by vegetables. Arya never tore her dolls to pieces, though. The dead man’s sword arm was yards away, the snow beneath it turning red.",
+      "vi": "Tiếng thét đã dứt khi họ đến Tháp Hardin, nhưng Wun Weg Wun Dar Wun vẫn đang gầm lên. Người khổng lồ đang treo ngược một cái xác đẫm máu bằng một chân, giống hệt cách Arya thường treo con búp bê của mình khi còn nhỏ, vung vẩy nó như một cây chùy khi bị đe dọa bởi đám rau củ. Nhưng Arya chưa bao giờ xé nát búp bê của mình. Cánh tay cầm kiếm của người chết đã văng ra xa vài thước, tuyết bên dưới nhuốm đỏ."
+    },
+    {
+      "id": "c074_p0150",
+      "en": "“Let him go,” Jon shouted. “Wun Wun, let him go.”",
+      "vi": "“Thả hắn ra,” Jon hét lên. “Wun Wun, thả hắn ra.”"
+    },
+    {
+      "id": "c074_p0151",
+      "en": "Wun Wun did not hear or did not understand. The giant was bleeding himself, with sword cuts on his belly and his arm. He swung the dead knight against the grey stone of the tower, again and again and again, until the man’s head was red and pulpy as a summer melon. The knight’s cloak flapped in the cold air. Of white wool it had been, bordered in cloth-of-silver and patterned with blue stars. Blood and bone were flying everywhere.",
+      "vi": "Wun Wun không nghe thấy hoặc không hiểu. Bản thân người khổng lồ cũng đang chảy máu, với những vết chém trên bụng và cánh tay. Gã đập cái xác hiệp sĩ vào bức tường đá xám của tòa tháp, hết lần này đến lần khác, cho đến khi đầu của gã đàn ông đỏ lòm và nát bấy như một quả dưa mùa hè. Chiếc áo choàng của hiệp sĩ bay phấp phới trong không khí lạnh giá. Nó vốn là len trắng, viền bằng vải bạc và thêu hình những ngôi sao xanh. Máu và xương văng tung tóe khắp nơi."
+    },
+    {
+      "id": "c074_p0152",
+      "en": "Men poured from the surrounding keeps and towers. Northmen, free folk, queen’s men … “Form a line,” Jon Snow commanded them. “Keep them back. Everyone, but especially the queen’s men.” The dead man was Ser Patrek of King’s Mountain; his head was largely gone, but his heraldry was as distinctive as his face. Jon did not want to risk Ser Malegorn or Ser Brus or any of the queen’s other knights trying to avenge him.",
+      "vi": "Đàn ông đổ ra từ các tòa tháp và pháo đài xung quanh. Người phương Bắc, người tự do, người của hoàng hậu… “Xếp hàng lại,” Jon Snow ra lệnh. “Giữ họ lại. Tất cả mọi người, đặc biệt là đám người của hoàng hậu.” Người chết là Hiệp sĩ Patrek xứ King’s Mountain; đầu của hắn gần như không còn, nhưng gia huy của hắn cũng đặc trưng như khuôn mặt hắn vậy. Jon không muốn mạo hiểm để Ser Malegorn hay Ser Brus hoặc bất kỳ hiệp sĩ nào khác của hoàng hậu cố gắng trả thù cho hắn."
+    },
+    {
+      "id": "c074_p0153",
+      "en": "Wun Weg Wun Dar Wun howled again and gave Ser Patrek’s other arm a twist and pull. It tore loose from his shoulder with a spray of bright red blood. Like a child pulling petals off a daisy, thought Jon. “Leathers, talk to him, calm him. The Old Tongue, he understands the Old Tongue. Keep back, the rest of you. Put away your steel, we’re scaring him.” Couldn’t they see the giant had been cut? Jon had to put an end to this or more men would die. They had no idea of Wun Wun’s strength. A horn, I need a horn. He saw the glint of steel, turned toward it. “No blades!” he screamed. “Wick, put that knife …”",
+      "vi": "Wun Weg Wun Dar Wun gầm lên một lần nữa rồi vặn và kéo cánh tay còn lại của Ser Patrek. Nó rời khỏi vai hắn với một tia máu đỏ tươi. Như một đứa trẻ ngắt từng cánh hoa cúc, Jon nghĩ. “Leathers, nói chuyện với gã, làm gã bình tĩnh lại. Cổ ngữ, gã hiểu Cổ ngữ. Lùi lại, tất cả các ngươi. Cất thép đi, chúng ta đang làm gã sợ đấy.” Họ không thấy người khổng lồ đã bị chém sao? Jon phải chấm dứt chuyện này nếu không sẽ có thêm người chết. Họ không hề biết sức mạnh của Wun Wun. Một cái tù và, ta cần một cái tù và. Chàng thấy ánh thép lóe lên, quay về phía đó. “Không được rút kiếm!” chàng thét lên. “Wick, bỏ con dao đó…”"
+    },
+    {
+      "id": "c074_p0154",
+      "en": "… away, he meant to say. When Wick Whittlestick slashed at his throat, the word turned into a grunt. Jon twisted from the knife, just enough so it barely grazed his skin. He cut me. When he put his hand to the side of his neck, blood welled between his fingers. “Why?”",
+      "vi": "…xuống, chàng định nói vậy. Khi Wick Whittlestick chém vào cổ chàng, từ đó biến thành một tiếng ậm ừ. Jon né khỏi con dao, chỉ vừa đủ để nó sượt qua da. Hắn chém ta. Khi chàng đưa tay lên cổ, máu trào ra giữa những ngón tay. “Tại sao?”"
+    },
+    {
+      "id": "c074_p0155",
+      "en": "“For the Watch.” Wick slashed at him again. This time Jon caught his wrist and bent his arm back until he dropped the dagger. The gangling steward backed away, his hands upraised as if to say, Not me, it was not me. Men were screaming. Jon reached for Longclaw, but his fingers had grown stiff and clumsy. Somehow he could not seem to get the sword free of its scabbard.",
+      "vi": "“Vì Đội Tuần Đêm.” Wick lại chém chàng lần nữa. Lần này Jon bắt được cổ tay hắn và bẻ ngược cánh tay cho đến khi hắn đánh rơi con dao găm. Tên quản gia gầy gò lùi lại, hai tay giơ lên như muốn nói, Không phải tôi, không phải tôi đâu. Đàn ông đang la hét. Jon với tay lấy Longclaw, nhưng các ngón tay chàng đã trở nên cứng đờ và vụng về. Bằng cách nào đó, chàng không thể rút thanh kiếm ra khỏi vỏ."
+    },
+    {
+      "id": "c074_p0156",
+      "en": "Then Bowen Marsh stood there before him, tears running down his cheeks. “For the Watch.” He punched Jon in the belly. When he pulled his hand away, the dagger stayed where he had buried it.",
+      "vi": "Rồi Bowen Marsh đứng đó trước mặt chàng, nước mắt chảy dài trên má. “Vì Đội Tuần Đêm.” Hắn đấm vào bụng Jon. Khi hắn rút tay ra, con dao găm vẫn cắm nguyên ở đó."
+    },
+    {
+      "id": "c074_p0157",
+      "en": "Jon fell to his knees. He found the dagger’s hilt and wrenched it free. In the cold night air the wound was smoking. “Ghost,” he whispered. Pain washed over him. Stick them with the pointy end. When the third dagger took him between the shoulder blades, he gave a grunt and fell face-first into the snow. He never felt the fourth knife. Only the cold …",
+      "vi": "Jon quỵ xuống. Chàng tìm thấy chuôi dao và cố rút nó ra. Trong không khí đêm lạnh giá, vết thương bốc khói. “Ghost,” chàng thì thầm. Nỗi đau ập đến. Hãy đâm chúng bằng đầu nhọn. Khi con dao thứ ba cắm vào giữa hai bả vai, chàng khẽ rên lên và ngã sấp mặt xuống tuyết. Chàng không bao giờ cảm thấy nhát dao thứ tư. Chỉ còn cái lạnh…"
+    }
+  ]
+}

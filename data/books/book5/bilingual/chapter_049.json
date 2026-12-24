@@ -1,0 +1,794 @@
+{
+  "chapter_id": "chapter_049",
+  "source_file": "dummy_split_049.html",
+  "title_en": "JON",
+  "title_vi": "Jon",
+  "section_type": "chapter",
+  "paragraphs": [
+    {
+      "id": "c049_p0001",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c049_p0002",
+      "en": "Queen Selyse descended upon Castle Black with her daughter and her daughter’s fool, her serving girls and lady companions, and a retinue of knights, sworn swords, and men-at-arms fifty strong. Queen’s men all, Jon Snow knew. They may attend Selyse, but it is Melisandre they serve. The red priestess had warned him of their coming almost a day before the raven arrived from Eastwatch with the same message.",
+      "vi": "Vương hậu Selyse đặt chân đến thành Lâu Đài Đen cùng con gái, gã hề của con gái, các nữ tì, các phu nhân tùy tùng, cùng một đoàn tùy tùng gồm năm mươi kị sĩ, lính đánh thuê tuyên thệ và binh lính. Jon Snow thừa biết toàn bộ bọn họ đều là người của Vương hậu. Họ có thể hầu hạ Selyse, nhưng kẻ mà họ phụng sự lại là Melisandre. Nữ tư tế đỏ đã cảnh báo anh về sự xuất hiện của họ gần một ngày trước khi con quạ từ Đông Hải Úc mang theo bức thư với cùng nội dung bay đến."
+    },
+    {
+      "id": "c049_p0003",
+      "en": "He met the queen’s party by the stables, accompanied by Satin, Bowen Marsh, and half a dozen guards in long black cloaks. It would never do to come before this queen without a retinue of his own, if half of what they said of her was true. She might mistake him for a stableboy and hand him the reins of her horse.",
+      "vi": "Anh ra đón phái đoàn của vương hậu ở khu chuồng ngựa, đi cùng có Satin, Bowen Marsh và nửa tá lính gác khoác áo choàng đen dài. Thật không phải phép nếu xuất hiện trước vị vương hậu này mà không có đoàn tùy tùng riêng, nếu một nửa những lời người ta đồn đại về bà là sự thật. Bà ấy có thể nhầm anh với một đứa ở chuồng ngựa và nhét dây cương con ngựa của mình vào tay anh."
+    },
+    {
+      "id": "c049_p0004",
+      "en": "The snows had finally moved off to the south and given them a respite. There was even a hint of warmth in the air as Jon Snow took a knee before this southron queen. “Your Grace. Castle Black welcomes you and yours.”",
+      "vi": "Những trận bão tuyết cuối cùng đã di chuyển về phương nam và cho họ một khoảng nghỉ ngơi. Thậm chí còn có chút hơi ấm trong không khí khi Jon Snow quỳ xuống trước vị vương hậu phương nam này. “Bệ hạ. Lâu Đài Đen chào đón Người và đoàn tùy tùng.”"
+    },
+    {
+      "id": "c049_p0005",
+      "en": "Queen Selyse looked down at him. “My thanks. Please escort me to your lord commander.”",
+      "vi": "Vương hậu Selyse nhìn xuống anh. “Ta đa tạ. Hãy hộ tống ta đến gặp tổng chỉ huy của các ngươi.”"
+    },
+    {
+      "id": "c049_p0006",
+      "en": "“My brothers chose me for that honor. I am Jon Snow.”",
+      "vi": "“Các huynh đệ của thần đã bầu thần vào vinh dự đó. Thần là Jon Snow.”"
+    },
+    {
+      "id": "c049_p0007",
+      "en": "“You? They said you were young, but …” Queen Selyse’s face was pinched and pale. She wore a crown of red gold with points in the shape of flames, a twin to that worn by Stannis. “… you may rise, Lord Snow. This is my daughter, Shireen.”",
+      "vi": "“Ngươi? Họ nói ngươi còn trẻ, nhưng mà…” Gân mặt Vương hậu Selyse co rút lại, sắc mặt tái nhợt. Bà đội một chiếc vương miện vàng đỏ với những chóp nhọn hình ngọn lửa, y hệt chiếc vương miện mà Stannis đang đội. “… ngươi có thể đứng lên, Lãnh chúa Snow. Đây là con gái ta, Shireen.”"
+    },
+    {
+      "id": "c049_p0008",
+      "en": "“Princess.” Jon inclined his head. Shireen was a homely child, made even uglier by the greyscale that had left her neck and part of her cheek stiff and grey and cracked. “My brothers and I are at your service,” he told the girl.",
+      "vi": "“Thưa công chúa.” Jon cúi đầu chào. Shireen là một đứa trẻ có ngoại hình thô kệch, càng trở nên xấu xí hơn bởi căn bệnh vảy xám đã khiến cổ và một phần má của con bé cứng đờ, xám xịt và nứt nẻ. “Các huynh đệ của thần và thần xin tận tụy phục vụ công chúa,” anh nói với cô bé."
+    },
+    {
+      "id": "c049_p0009",
+      "en": "Shireen reddened. “Thank you, my lord.”",
+      "vi": "Shireen đỏ mặt. “Tạ ơn ngài, thưa lãnh chúa.”"
+    },
+    {
+      "id": "c049_p0010",
+      "en": "“I believe you are acquainted with my kinsman, Ser Axell Florent?” the queen went on.",
+      "vi": "“Ta tin là ngươi đã quen biết với họ hàng của ta, Lãnh chúa Axell Florent chứ?” vị vương hậu tiếp lời."
+    },
+    {
+      "id": "c049_p0011",
+      "en": "“Only by raven.” And report. The letters he’d received from Eastwatch-by-the-Sea had a deal to say of Axell Florent, very little of it good. “Ser Axell.”",
+      "vi": "“Chỉ qua những cánh thư quạ.” Và qua các bản báo cáo. Những lá thư anh nhận được từ Đông Hải Úc nói rất nhiều điều về Axell Florent, nhưng chẳng có mấy điều tốt đẹp. “Thưa Lãnh chúa Axell.”"
+    },
+    {
+      "id": "c049_p0012",
+      "en": "“Lord Snow.” A stout man, Florent had short legs and a thick chest. Coarse hair covered his cheeks and jowls and poked from his ears and nostrils.",
+      "vi": "“Lãnh chúa Snow.” Là một người vạm vỡ, Florent có đôi chân ngắn và lồng ngực dày. Lông thô phủ đầy má và quai hàm, mọc cả ra từ tai và lỗ mũi."
+    },
+    {
+      "id": "c049_p0013",
+      "en": "“My loyal knights,” Queen Selyse went on. “Ser Narbert, Ser Benethon, Ser Brus, Ser Patrek, Ser Dorden, Ser Malegorn, Ser Lambert, Ser Perkin.” Each worthy bowed in turn. She did not trouble to name her fool, but the cowbells on his antlered hat and the motley tattooed across his puffy cheeks made him hard to overlook. Patchface. Cotter Pyke’s letters had made mention of him as well. Pyke claimed he was a simpleton.",
+      "vi": "“Những kị sĩ trung thành của ta,” Vương hậu Selyse tiếp tục. “Lãnh chúa Narbert, Lãnh chúa Benethon, Lãnh chúa Brus, Lãnh chúa Patrek, Lãnh chúa Dorden, Lãnh chúa Malegorn, Lãnh chúa Lambert, Lãnh chúa Perkin.” Mỗi vị quý nhân lần lượt cúi đầu. Bà không thèm gọi tên gã hề của mình, nhưng những chiếc chuông đồng trên chiếc mũ có sừng và những họa tiết sặc sỡ xăm khắp đôi má phúng phính khiến người ta khó lòng mà ngó lơ hắn. Vá Mặt. Những bức thư của Cotter Pyke cũng đã nhắc đến gã. Pyke khẳng định gã chỉ là một kẻ đần độn."
+    },
+    {
+      "id": "c049_p0014",
+      "en": "Then the queen beckoned to another curious member of her entourage: a tall gaunt stick of a man, his height accentuated by an outlandish three-tiered hat of purple felt. “And here we have the honorable Tycho Nestoris, an emissary of the Iron Bank of Braavos, come to treat with His Grace King Stannis.”",
+      "vi": "Rồi vị vương hậu ra hiệu cho một thành viên kỳ lạ khác trong đoàn tùy tùng của bà: một người đàn ông cao gầy như que củi, chiều cao càng được tôn lên bởi chiếc mũ dạ màu tím ba tầng kỳ dị. “Và đây là ngài Tycho Nestoris đáng kính, một sứ giả của Ngân Hàng Sắt Braavos, đến để đàm phán với Bệ hạ Vua Stannis.”"
+    },
+    {
+      "id": "c049_p0015",
+      "en": "The banker doffed his hat and made a sweeping bow. “Lord Commander. I thank you and your brothers for your hospitality.” He spoke the Common Tongue flawlessly, with only the slightest hint of accent. Half a foot taller than Jon, the Braavosi sported a beard as thin as a rope sprouting from his chin and reaching almost to his waist. His robes were a somber purple, trimmed with ermine. A high stiff collar framed his narrow face. “I hope we shall not inconvenience you too greatly.”",
+      "vi": "Gã chủ ngân hàng cởi mũ và cúi mình chào sâu. “Tổng Chỉ Huy. Ta cảm ơn ngươi và các huynh đệ vì lòng hiếu khách của các ngươi.” Gã nói tiếng chung hoàn hảo, chỉ thoảng chút giọng điệu địa phương rất nhẹ. Cao hơn Jon nửa thước, người Braavosi này để một bộ râu mỏng như sợi thừng mọc ra từ cằm và kéo dài gần đến thắt lưng. Áo choàng của gã có màu tím trầm, viền lông chồn trắng. Một chiếc cổ áo cao và cứng ôm lấy khuôn mặt gầy gò của gã. “Ta hy vọng chúng ta sẽ không làm phiền các ngươi quá nhiều.”"
+    },
+    {
+      "id": "c049_p0016",
+      "en": "“Not at all, my lord. You are most welcome.” More welcome than this queen, if truth be told. Cotter Pyke had sent a raven ahead to advise them of the banker’s coming. Jon Snow had thought of little since.",
+      "vi": "“Không hề đâu, thưa lãnh chúa. Ngài rất được chào đón.” Chào đón hơn cả vị vương hậu này, nếu nói thật lòng. Cotter Pyke đã cho phóng quạ đến trước để thông báo về sự xuất hiện của vị chủ ngân hàng. Từ đó đến nay Jon Snow chẳng thể nghĩ được gì khác."
+    },
+    {
+      "id": "c049_p0017",
+      "en": "Jon turned back to the queen. “The royal chambers in the King’s Tower have been prepared for Your Grace for so long as you wish to remain with us. This is our Lord Steward, Bowen Marsh. He will find quarters for your men.”",
+      "vi": "Jon quay lại nhìn vương hậu. “Dãy phòng hoàng gia trong Tháp Nhà Vua đã được chuẩn bị sẵn sàng cho Bệ hạ trong suốt thời gian ngài muốn ở lại với chúng tôi. Đây là Quản gia của chúng tôi, Bowen Marsh. Ông ấy sẽ lo chỗ nghỉ ngơi cho người của ngài.”"
+    },
+    {
+      "id": "c049_p0018",
+      "en": "“How kind of you to make room for us.” The queen’s words were courteous enough, though her tone said, It is no more than your duty, and you had best hope these quarters please me. “We will not be with you long. A few days at the most. It is our intent to press on to our new seat at the Nightfort as soon as we are rested. The journey from Eastwatch was wearisome.”",
+      "vi": "“Thật tử tế khi các ngươi dọn chỗ cho chúng ta.” Những lời của vị vương hậu nghe khá lịch sự, mặc dù giọng điệu của bà lại mang ý nghĩa rằng đó là bổn phận hiển nhiên, và tốt hơn hết là các ngươi nên cầu cho chỗ ở này làm hài lòng ta. “Chúng ta sẽ không ở lại lâu đâu. Cùng lắm là vài ngày. Ý định của chúng ta là tiếp tục tiến đến dinh cơ mới tại Pháo Đài Đêm ngay khi nghỉ ngơi xong. Chuyến hành trình từ Đông Hải Úc thật mệt mỏi.”"
+    },
+    {
+      "id": "c049_p0019",
+      "en": "“As you say, Your Grace,” said Jon. “You will be cold and hungry, I am sure. A hot meal awaits you in our common room.”",
+      "vi": "“Đúng như ý ngài muốn, thưa Bệ hạ,” Jon nói. “Chắc chắn ngài đang lạnh và đói. Một bữa ăn nóng hổi đang chờ đón ngài tại phòng sinh hoạt chung của chúng tôi.”"
+    },
+    {
+      "id": "c049_p0020",
+      "en": "“Very good.” The queen glanced about the yard. “First, though, we wish to consult with the Lady Melisandre.”",
+      "vi": "“Rất tốt.” Vương hậu đảo mắt nhìn quanh sân. “Tuy nhiên, trước tiên chúng ta muốn hội kiến Phu nhân Melisandre.”"
+    },
+    {
+      "id": "c049_p0021",
+      "en": "“Of course, Your Grace. Her apartments are in the King’s Tower as well. This way, if you will?” Queen Selyse nodded, took her daughter by the hand, and permitted him to lead them from the stables. Ser Axell, the Braavosi banker, and the rest of her party followed, like so many ducklings done up in wool and fur.",
+      "vi": "“Dĩ nhiên rồi, thưa Bệ hạ. Căn phòng của phu nhân cũng nằm trong Tháp Nhà Vua. Mời ngài đi lối này.” Vương hậu Selyse gật đầu, nắm tay con gái và để anh dẫn họ rời khỏi chuồng ngựa. Ser Axell, gã ngân khố người Braavos, cùng những người còn lại trong đoàn bám theo sau, chẳng khác nào đàn vịt con quấn chặt trong những lớp len và lông thú."
+    },
+    {
+      "id": "c049_p0022",
+      "en": "“Your Grace,” said Jon Snow, “my builders have done all they can to make the Nightfort ready to receive you … yet much of it remains in ruins. It is a large castle, the largest on the Wall, and we have only been able to restore a part of it. You might be more comfortable back at Eastwatch-by-the-Sea.”",
+      "vi": "“Thưa Bệ hạ,” Jon Snow nói, “những người thợ xây của tôi đã làm tất cả những gì có thể để chuẩn bị cho Pháo Đài Đêm sẵn sàng đón tiếp ngài... nhưng phần lớn nơi đó vẫn chỉ là đống hoang tàn. Đó là một lâu đài lớn, lớn nhất trên Bức Tường, và chúng tôi chỉ mới phục hồi được một phần. Có lẽ Bệ hạ sẽ thấy thoải mái hơn nếu quay lại Đông Hải Úc.”"
+    },
+    {
+      "id": "c049_p0023",
+      "en": "Queen Selyse sniffed. “We are done with Eastwatch. We did not like it there. A queen should be mistress beneath her own roof. We found your Cotter Pyke to be an uncouth and unpleasant man, quarrelsome and niggardly.”",
+      "vi": "Vương hậu Selyse khịt mũi. “Chúng ta xong chuyện với Đông Hải Úc rồi. Chúng ta không thích nơi đó. Một vương hậu phải là nữ chủ nhân dưới mái nhà của chính mình. Chúng ta thấy Cotter Pyke của ngươi là một kẻ thô lậu và khó chịu, vừa hay gây sự lại vừa keo kiệt.”"
+    },
+    {
+      "id": "c049_p0024",
+      "en": "You should hear what Cotter says of you. “I am sorry for that, but I fear Your Grace will find conditions at the Nightfort even less to your liking. We speak of a fortress, not a palace. A grim place, and cold. Whereas Eastwatch—”",
+      "vi": "*Ngài nên nghe xem Cotter nói gì về ngài thì hơn.* “Tôi rất tiếc vì điều đó, nhưng tôi e rằng Bệ hạ sẽ thấy điều kiện ở Pháo Đài Đêm còn ít vừa lòng hơn nữa. Chúng ta đang nói đến một pháo đài chứ không phải cung điện. Một nơi ảm đạm và lạnh lẽo. Trong khi Đông Hải Úc—”"
+    },
+    {
+      "id": "c049_p0025",
+      "en": "“Eastwatch is not safe.” The queen put a hand on her daughter’s shoulder. “This is the king’s true heir. Shireen will one day sit the Iron Throne and rule the Seven Kingdoms. She must be kept from harm, and Eastwatch is where the attack will come. This Nightfort is the place my husband has chosen for our seat, and there we shall abide. We— oh!”",
+      "vi": "“Đông Hải Úc không an toàn.” Vương hậu đặt một tay lên vai con gái. “Đây là người thừa kế hợp pháp của nhà vua. Một ngày nào đó Shireen sẽ ngồi lên Ngai Sắt và cai trị Bảy Vương Quốc. Con bé phải được bảo vệ khỏi nguy hại, và Đông Hải Úc là nơi cuộc tấn công sẽ diễn ra. Pháo Đài Đêm này là nơi phu quân ta đã chọn làm dinh cơ, và chúng ta sẽ ở đó. Chúng ta— ôi!”"
+    },
+    {
+      "id": "c049_p0026",
+      "en": "An enormous shadow emerged from behind the shell of the Lord Commander’s Tower. Princess Shireen gave a shriek, and three of the queen’s knights gasped in harmony. Another swore. “Seven save us,” he said, quite forgetting his new red god in his shock.",
+      "vi": "Một bóng đen khổng lồ nhô ra từ phía sau tàn tích của Tháp Tổng Chỉ Huy. Công chúa Shireen thốt lên một tiếng hét, và ba hiệp sĩ của vương hậu đồng thanh hít một hơi kinh ngạc. Một người khác chửi thề. “Cầu Bảy Vị Thần cứu rỗi chúng ta,” gã nói, trong sự bàng hoàng mà quên mất vị thần đỏ mới của mình."
+    },
+    {
+      "id": "c049_p0027",
+      "en": "“Don’t be afraid,” Jon told them. “There’s no harm in him, Your Grace. This is Wun Wun.”",
+      "vi": "“Đừng sợ,” Jon nói với họ. “Ông ấy không làm hại ai đâu, thưa Bệ hạ. Đây là Wun Wun.”"
+    },
+    {
+      "id": "c049_p0028",
+      "en": "“Wun Weg Wun Dar Wun.” The giant’s voice rumbled like a boulder crashing down a mountainside. He sank to his knees before them. Even kneeling, he loomed over them. “Kneel queen. Little queen.” Words that Leathers had taught him, no doubt.",
+      "vi": "“Wun Weg Wun Dar Wun.” Giọng gã khổng lồ rầm rầm như một tảng đá lăn xuống từ sườn núi. Gã quỳ sụp xuống trước mặt họ. Ngay cả khi quỳ, gã vẫn sừng sững áp đảo họ. “Quỳ xuống vương hậu. Vương hậu nhỏ.” Không nghi ngờ gì nữa, đó là những từ mà Leathers đã dạy gã."
+    },
+    {
+      "id": "c049_p0029",
+      "en": "Princess Shireen’s eyes went wide as dinner plates. “He’s a giant! A real true giant, like from the stories. But why does he talk so funny?”",
+      "vi": "Đôi mắt Công chúa Shireen mở to như hai chiếc đĩa. “Ông ấy là một gã khổng lồ! Một gã khổng lồ đích thực, như trong các câu chuyện. Nhưng sao ông ấy nói chuyện buồn cười thế?”"
+    },
+    {
+      "id": "c049_p0030",
+      "en": "“He only knows a few words of the Common Tongue as yet,” said Jon. “In their own land, giants speak the Old Tongue.”",
+      "vi": "“Hiện giờ ông ấy mới chỉ biết vài từ Tiếng Chung thôi,” Jon nói. “Tại quê hương của họ, những gã khổng lồ nói Cổ Ngữ.”"
+    },
+    {
+      "id": "c049_p0031",
+      "en": "“Can I touch him?”",
+      "vi": "“Con có thể chạm vào ông ấy không?”"
+    },
+    {
+      "id": "c049_p0032",
+      "en": "“Best not,” her mother warned. “Look at him. A filthy creature.” The queen turned her frown on Jon. “Lord Snow, what is this bestial creature doing on our side of the Wall?”",
+      "vi": "“Tốt nhất là không,” mẹ cô bé cảnh báo. “Nhìn hắn ta xem. Một sinh vật dơ bẩn.” Vương hậu cau mày quay sang Jon. “Lãnh chúa Snow, sinh vật thú tính này làm gì ở bên này Bức Tường thế hả?”"
+    },
+    {
+      "id": "c049_p0033",
+      "en": "“Wun Wun is a guest of the Night’s Watch, as you are.”",
+      "vi": "“Wun Wun là khách của Đội Tuần Đêm, cũng giống như ngài vậy.”"
+    },
+    {
+      "id": "c049_p0034",
+      "en": "The queen did not like that answer. Nor did her knights. Ser Axell grimaced in disgust, Ser Brus gave a nervous titter, Ser Narbert said, “I had been told all the giants were dead.”",
+      "vi": "Vương hậu không thích câu trả lời đó. Các hiệp sĩ của bà cũng vậy. Ser Axell nhăn mặt ghê tởm, Ser Brus khúc khích lo âu, còn Ser Narbert nói, “Tôi tưởng người ta bảo tất cả những gã khổng lồ đều đã chết hết rồi.”"
+    },
+    {
+      "id": "c049_p0035",
+      "en": "“Almost all.” Ygritte wept for them. “In the dark the dead are dancing.” Patchface shuffled his feet in a grotesque dance step. “I know, I know, oh oh oh.” At Eastwatch someone had sewn him a motley cloak of beaver pelts, sheepskins, and rabbit fur. His hat sported antlers hung with bells and long brown flaps of squirrel fur that hung down over his ears. Every step he took set him to ringing.",
+      "vi": "“Gần như tất cả.” Ygritte từng khóc vì điều đó. “Trong bóng tối người chết đang nhảy múa.” Patchface lê chân theo một điệu nhảy quái dị. “Tôi biết, tôi biết, ô ô ô.” Tại Đông Hải Úc, ai đó đã may cho hắn một chiếc áo khoác sặc sỡ bằng da hải ly, da cừu và lông thỏ. Chiếc mũ của hắn có sừng hươu treo chuông và những vạt lông sóc màu nâu dài rủ xuống hai tai. Mỗi bước hắn đi đều vang lên tiếng chuông lanh lảnh."
+    },
+    {
+      "id": "c049_p0036",
+      "en": "Wun Wun gaped at him with fascination, but when the giant reached for him the fool hopped back away, jingling. “Oh no, oh no, oh no.” That brought Wun Wun lurching to his feet. The queen grabbed hold of Princess Shireen and pulled her back, her knights reached for their swords, and Patchface reeled away in alarm, lost his footing, and plopped down on his arse in a snowdrift.",
+      "vi": "Wun Wun há hốc miệng nhìn hắn đầy thích thú, nhưng khi gã khổng lồ đưa tay về phía hắn, gã hề nhảy lùi lại, chuông kêu leng keng. “Ôi không, ôi không, ôi không.” Điều đó khiến Wun Wun đảo qua đảo lại rồi đứng phắt dậy. Vương hậu chộp lấy Công chúa Shireen kéo giật lại, các hiệp sĩ của bà chộp lấy chuôi kiếm, còn Patchface hoảng hốt chạng vạng lui ra, trượt chân rơi tỏm mông xuống đống tuyết."
+    },
+    {
+      "id": "c049_p0037",
+      "en": "Wun Wun began to laugh. A giant’s laughter could put to shame a dragon’s roar. Patchface covered his ears, Princess Shireen pressed her face into her mother’s furs, and the boldest of the queen’s knights moved forward, steel in hand. Jon raised an arm to block his path. “You do not want to anger him. Sheathe your steel, ser. Leathers, take Wun Wun back to Hardin’s.”",
+      "vi": "Wun Wun bắt đầu cười. Tiếng cười của một gã khổng lồ có thể làm tiếng gầm của rồng phải hổ thẹn. Patchface bịt tai lại, Công chúa Shireen vùi mặt vào chiếc áo lông thú của mẹ, còn hiệp sĩ táo tợn nhất của vương hậu bước tới, lăm lăm thanh kiếm trên tay. Jon giơ một tay ra chặn đường hắn. “Hiệp sĩ không muốn làm ông ấy giận đâu. Hãy tra kiếm vào bao đi, hiệp sĩ. Leathers, đưa Wun Wun trở lại Tháp Hardin.”"
+    },
+    {
+      "id": "c049_p0038",
+      "en": "“Eat now, Wun Wun?” asked the giant. “Eat now,” Jon agreed. To Leathers he said, “I’ll send out a bushel of vegetables for him and meat for you. Start a fire.”",
+      "vi": "“Ăn bây giờ hả, Wun Wun?” gã khổng lồ hỏi. “Ăn bây giờ,” Jon đồng ý. Anh nói với Leathers, “Ta sẽ gửi một giạ rau củ cho ông ấy và thịt cho anh. Đốt lửa lên đi.”"
+    },
+    {
+      "id": "c049_p0039",
+      "en": "Leathers grinned. “I will, m’lord, but Hardin’s is bone cold. Perhaps m’lord could send out some wine to warm us?”",
+      "vi": "Leathers nhe răng cười. “Tôi sẽ làm, thưa lãnh chúa, nhưng Tháp Hardin lạnh thấu xương. Hay là lãnh chúa gửi chút rượu vang để làm ấm người chúng tôi được không?”"
+    },
+    {
+      "id": "c049_p0040",
+      "en": "“For you. Not him.” Wun Wun had never tasted wine until he came to Castle Black, but once he had, he had taken a gigantic liking to it. Too much a liking. Jon had enough to contend with just now without adding a drunken giant to the mix. He turned back to the queen’s knights. “My lord father used to say a man should never draw his sword unless he means to use it.”",
+      "vi": "“Cho anh thôi. Không cho ông ấy.” Wun Wun chưa từng nếm thử rượu vang cho đến khi tới Hắc Thành, nhưng một khi đã uống, gã liền thích nó đến mức cực kỳ điên cuồng. Quá mức điên cuồng. Jon đã có quá nhiều việc phải đối phó lúc này, không cần phải thêm một gã khổng lồ say rượu vào rắc rối nữa. Anh quay lại nhìn các hiệp sĩ của vương hậu. “Lãnh chúa cha tôi từng nói một người không bao giờ nên rút kiếm trừ khi hắn có ý định dùng nó.”"
+    },
+    {
+      "id": "c049_p0041",
+      "en": "“Using it was my intent.” The knight was clean-shaved and windburnt; beneath a cloak of white fur he wore a cloth-of-silver surcoat emblazoned with a blue five-pointed star. “I had been given to understand that the Night’s Watch defended the realm against such monsters. No one mentioned keeping them as pets.”",
+      "vi": "“Ta có ý định dùng nó đấy.” Viên hiệp sĩ cạo râu nhẵn nhụi và bị gió táp sạm da; bên dưới chiếc áo choàng lông thú trắng, hắn mặc một tấm áo khoác ngoài bằng vải dệt bạc thêu hình một ngôi sao năm cánh màu xanh. “Ta vẫn được nghe rằng Đội Tuần Đêm bảo vệ vương quốc trước những quái vật như thế này. Không ai nhắc đến chuyện nuôi chúng như thú cưng cả.”"
+    },
+    {
+      "id": "c049_p0042",
+      "en": "Another bloody southron fool. “You are … ?”",
+      "vi": "Lại thêm một tên ngốc phương nam đẫm máu. “Ngươi là…?”"
+    },
+    {
+      "id": "c049_p0043",
+      "en": "“Ser Patrek of King’s Mountain, if it please my lord.”",
+      "vi": "“Thưa ngài, nếu lãnh chúa đây không phiền, ta là Lãnh sự Patrek xứ King’s Mountain.”"
+    },
+    {
+      "id": "c049_p0044",
+      "en": "“I do not know how you observe guest right on your mountain, ser. In the north we hold it sacred. Wun Wun is a guest here.”",
+      "vi": "“Ta không biết các người tuân thủ luật lệ khách sá trên núi của mình thế nào đâu, thưa hiệp sĩ. Ở phương bắc, chúng tôi coi đó là điều thiêng liêng. Wun Wun là một vị khách ở đây.”"
+    },
+    {
+      "id": "c049_p0045",
+      "en": "Ser Patrek smiled. “Tell me, Lord Commander, should the Others turn up, do you plan to offer hospitality to them as well?” The knight turned to his queen. “Your Grace, that is the King’s Tower there, if I am not mistaken. If I may have the honor?”",
+      "vi": "Patrek mỉm cười. “Này Tổng Chỉ Huy, nói cho ta hay, nếu Bóng Trắng xuất hiện, ngài có định bày tỏ lòng hiếu khách với cả chúng nữa không?” Viên hiệp sĩ quay sang vương hậu. “Bệ hạ, đằng kia chính là Tháp Nhà Vua, nếu thần không nhầm. Thần xin phép được nhận vinh dự này chứ?”"
+    },
+    {
+      "id": "c049_p0046",
+      "en": "“As you wish.” The queen took his arm and swept past the men of the Night’s Watch with never a second glance.",
+      "vi": "“Tùy ý khanh.” Vương hậu khoác lấy tay hắn và lướt qua những người của Đội Tuần Đêm mà không mảy may liếc nhìn lấy lần thứ hai."
+    },
+    {
+      "id": "c049_p0047",
+      "en": "Those flames on her crown are the warmest thing about her. “Lord Tycho,” Jon called. “A moment, please.”",
+      "vi": "Những ngọn lửa trên vương miện của mụ ta chính là thứ ấm áp nhất ở mụ. “Lãnh chúa Tycho,” Jon gọi. “Xin đợi một lát.”"
+    },
+    {
+      "id": "c049_p0048",
+      "en": "The Braavosi halted. “No lord I. Only a simple servant of the Iron Bank of Braavos.”",
+      "vi": "Gã người Braavos khựng lại. “Ta nào phải lãnh chúa. Ta chỉ là một kẻ hầu khiêm nhường của Ngân Hàng Thiết Sắt Braavos.”"
+    },
+    {
+      "id": "c049_p0049",
+      "en": "“Cotter Pyke informs me that you came to Eastwatch with three ships. A galleas, a galley, and a cog.”",
+      "vi": "“Cotter Pyke báo cho ta biết ngài đã đến Đông Hải Vọng với ba con tàu. Một chiếc thuyền lớn, một chiếc thuyền chèo, và một chiếc thuyền buôn.”"
+    },
+    {
+      "id": "c049_p0050",
+      "en": "“Just so, my lord. The crossing can be perilous in this season. One ship alone may founder, where three together may aid one another. The Iron Bank is always prudent in such matters.”",
+      "vi": "“Đúng vậy, thưa lãnh chúa. Chuyến hải trình có thể rất hiểm nghèo vào mùa này. Một con tàu đi đơn độc có thể đắm, nhưng ba tàu đi cùng nhau có thể giúp đỡ lẫn nhau. Ngân Hàng Thiết Sắt luôn cẩn trọng trong những việc như vậy.”"
+    },
+    {
+      "id": "c049_p0051",
+      "en": "“Perhaps before you leave we might have a quiet word?”",
+      "vi": "“Có lẽ trước khi ngài rời đi, chúng ta có thể trao đổi riêng một chút được chứ?”"
+    },
+    {
+      "id": "c049_p0052",
+      "en": "“I am at your service, Lord Commander. And in Braavos we say there is no time like the present. Will that suit?”",
+      "vi": "“Ta luôn sẵn lòng phục vụ ngài, Tổng Chỉ Huy. Và ở Braavos, chúng tôi hay nói rằng không có thời điểm nào tốt hơn hiện tại. Như thế có được không?”"
+    },
+    {
+      "id": "c049_p0053",
+      "en": "“As good as any. Shall we repair to my solar, or would you like to see the top of the Wall?”",
+      "vi": "“Cũng tốt như bất kỳ lúc nào. Chúng ta về phòng làm việc của ta nhé, hay ngài muốn lên đỉnh Bức Tường?”"
+    },
+    {
+      "id": "c049_p0054",
+      "en": "The banker glanced up, to where the ice loomed vast and pale against the sky. “I fear it will be bitter cold up top.”",
+      "vi": "Vị ngân gia ngẩng đầu nhìn lên nơi khối băng sừng sững hiện ra mênh mông và nhợt nhạt chống lại bầu trời. “Ta e rằng ở trên đỉnh sẽ lạnh buốt thấu xương.”"
+    },
+    {
+      "id": "c049_p0055",
+      "en": "“That, and windy. You learn to walk well away from the edge. Men have been blown off. Still. The Wall is like nothing else on earth. You may never have another chance to see it.”",
+      "vi": "“Thêm cả gió nữa. Ngài sẽ học được cách đi cách xa mép vực. Đã từng có người bị thổi bay xuống dưới. Dù sao đi nữa. Bức Tường không giống bất cứ thứ gì trên đời. Có lẽ ngài sẽ chẳng bao giờ có cơ hội thứ hai để ngắm nhìn nó.”"
+    },
+    {
+      "id": "c049_p0056",
+      "en": "“No doubt I shall rue my caution upon my deathbed, but after a long day in the saddle, a warm room sounds preferable to me.”",
+      "vi": "“Không nghi ngờ gì nữa, chắc chắn khi lâm chung ta sẽ phải hối hận vì sự thận trọng của mình, nhưng sau một ngày dài trên yên ngựa, một căn phòng ấm áp nghe chừng vẫn hợp ý ta hơn.”"
+    },
+    {
+      "id": "c049_p0057",
+      "en": "“My solar, then. Satin, some mulled wine, if you would.”",
+      "vi": "“Phòng làm việc của ta vậy. Satin, pha chút rượu vang nấu gia vị nhé, nếu cậu không phiền.”"
+    },
+    {
+      "id": "c049_p0058",
+      "en": "Jon’s rooms behind the armory were quiet enough, if not especially warm. His fire had gone out some time ago; Satin was not as diligent in feeding it as Dolorous Edd had been. Mormont’s raven greeted them with a shriek of “Corn!” Jon hung up his cloak. “You come seeking Stannis, is that correct?”",
+      "vi": "Căn phòng của Jon phía sau phòng vũ khí khá yên tĩnh, dẫu không mấy ấm áp. Lửa trong lò của anh đã tắt từ lúc nào; Satin không chăm chỉ chôn củi vào lò cho lắm so với Edd Sầu Lụy. Con quạ của Mormont chào đón họ bằng một tiếng réo “Ngô!” Jon treo áo choàng lên. “Ngài đến để tìm Stannis, có phải vậy không?”"
+    },
+    {
+      "id": "c049_p0059",
+      "en": "“It is, my lord. Queen Selyse has suggested that we might send word to Deepwood Motte by raven, to inform His Grace that I await his pleasure at the Nightfort. The matter that I mean to put to him is too delicate to entrust to letters.”",
+      "vi": "“Đúng vậy, thưa lãnh chúa. Vương hậu Selyse đã gợi ý rằng chúng ta có thể gửi thư tín đến Rừng Sâu Motte bằng quạ, để thông báo cho Bệ hạ rằng ta đang đợi lệnh ngài tại Pháo Đài Đêm. Vấn đề mà ta định trình bày với ngài ấy quá tế nhị để có thể ủy thác cho thư từ.”"
+    },
+    {
+      "id": "c049_p0060",
+      "en": "“A debt.” What else could it be? “His own debt? Or his brother’s?”",
+      "vi": "“Một món nợ.” Còn có thể là gì khác được chứ? “Món nợ của chính ngài ấy ư? Hay của người anh trai ngài ấy?”"
+    },
+    {
+      "id": "c049_p0061",
+      "en": "The banker pressed his fingers together. “It would not be proper for me to discuss Lord Stannis’s indebtedness or lack of same. As to King Robert … it was indeed our pleasure to assist His Grace in his need. For so long as Robert lived, all was well. Now, however, the Iron Throne has ceased all repayment.”",
+      "vi": "Viên ngân hàng khẽ đan các ngón tay vào nhau. “Sẽ không đúng đắn chút nào nếu ta bàn về các khoản nợ của Lãnh chúa Stannis hay việc ngài ấy không nợ nần gì. Còn về phần Vua Robert… quả thực đó là niềm vinh hạnh của chúng tôi khi được hỗ trợ Bệ hạ trong lúc ngài cần. Chừng nào Robert còn sống, mọi chuyện đều ổn thỏa. Tuy nhiên, giờ đây, Ngai Sắt đã ngưng mọi khoản thanh toán.”"
+    },
+    {
+      "id": "c049_p0062",
+      "en": "Could the Lannisters truly be so foolish? “You cannot mean to hold Stannis responsible for his brother’s debts.”",
+      "vi": "Nhà Lannister thực sự có thể ngốc nghếch đến thế sao? “Ngài không thể định bắt Stannis phải chịu trách nhiệm cho những món nợ của anh trai ngài ấy chứ.”"
+    },
+    {
+      "id": "c049_p0063",
+      "en": "“The debts belong to the Iron Throne,” Tycho declared, “and whoso-ever sits on that chair must pay them. Since young King Tommen and his counsellors have become so obdurate, we mean to broach the subject with King Stannis. Should he prove himself more worthy of our trust, it would of course be our great pleasure to lend him whatever help he needs.”",
+      "vi": "“Những món nợ thuộc về Ngai Sắt,” Tycho tuyên bố, “và bất kỳ ai ngồi lên chiếc ghế đó đều phải thanh toán chúng. Vì vị vua trẻ Tommen cùng các cố vấn của cậu ta đã tỏ ra quá cứng đầu, chúng tôi định sẽ đề cập vấn đề này với Vua Stannis. Nếu ngài ấy chứng minh được bản thân xứng đáng hơn với sự tin cậy của chúng tôi, tất nhiên chúng tôi sẽ rất hân hạnh được cho ngài ấy vay bất cứ sự giúp đỡ nào ngài cần.”"
+    },
+    {
+      "id": "c049_p0064",
+      "en": "“Help,” the raven screamed. “Help, help, help.”",
+      "vi": "“Giúp đỡ,” con quạ réo lên. “Giúp đỡ, giúp đỡ, giúp đỡ.”"
+    },
+    {
+      "id": "c049_p0065",
+      "en": "Much of this Jon had surmised the moment he learned that the Iron Bank had sent an envoy to the Wall. “When last we heard, His Grace was marching on Winterfell to confront Lord Bolton and his allies. You may seek him there if you wish, though that carries a risk. You could find yourself caught up in his war.”",
+      "vi": "Phần lớn những điều này đã được Jon đoán định ngay khoảnh khắc anh biết Ngân Hàng Thiết Giáp đã cử một sứ giả đến Bức Tường. “Lần gần đây nhất chúng tôi nghe tin, Bệ hạ đang tiến đánh Winterfell để đối đầu với Lãnh chúa Bolton và đồng minh của hắn. Ngài có thể tìm ngài ấy ở đó nếu muốn, dẫu điều đó mang theo rủi ro. Ngài có thể thấy mình bị cuốn vào cuộc chiến của ngài ấy.”"
+    },
+    {
+      "id": "c049_p0066",
+      "en": "Tycho bowed his head. “We who serve the Iron Bank face death full as often as you who serve the Iron Throne.”",
+      "vi": "Tycho cúi đầu. “Chúng tôi, những kẻ phụng sự Ngân Hàng Thiết Giáp, cũng phải đối mặt với cái chết thường xuyên chẳng kém gì các vị, những người phụng sự Ngai Sắt.”"
+    },
+    {
+      "id": "c049_p0067",
+      "en": "Is that whom I serve? Jon Snow was no longer certain. “I can provide you with horses, provisions, guides, whatever is required to get you as far as Deepwood Motte. From there you will need to make your own way to Stannis.” And you may well find his head upon a spike. “There will be a price.”",
+      "vi": "Đó là kẻ mà ta phụng sự sao? Jon Snow không còn chắc chắn nữa. “Tôi có thể cung cấp cho ngài ngựa, lương thực, người dẫn đường, bất cứ thứ gì cần thiết để đưa ngài đến tận Rừng Sâu Motte. Từ đó ngài sẽ phải tự tìm đường đến chỗ Stannis.” Và rất có thể ngài sẽ tìm thấy đầu ngài ấy trên một cây cọc nhọn. “Sẽ có một cái giá.”"
+    },
+    {
+      "id": "c049_p0068",
+      "en": "“Price,” screamed Mormont’s raven. “Price, price.” “There is always a price, is there not?” The Braavosi smiled. “What does the Watch require?”",
+      "vi": "“Cái giá,” con quạ của Mormont réo lên. “Cái giá, cái giá.” “Lúc nào cũng có một cái giá, phải không nào?” Người Braavos mỉm cười. “Đội Tuần Đêm cần những gì?”"
+    },
+    {
+      "id": "c049_p0069",
+      "en": "“Your ships, for a start. With their crews.”",
+      "vi": "“Những con tàu của ngài, trước tiên là thế. Kèm theo cả thủy thủ đoàn.”"
+    },
+    {
+      "id": "c049_p0070",
+      "en": "“All three? How will I return to Braavos?”",
+      "vi": "“Cả ba chiếc ư? Làm sao ta trở về Braavos được?”"
+    },
+    {
+      "id": "c049_p0071",
+      "en": "“I only need them for a single voyage.”",
+      "vi": "“Tôi chỉ cần chúng cho một chuyến hải trình duy nhất.”"
+    },
+    {
+      "id": "c049_p0072",
+      "en": "“A hazardous voyage, I assume. For a start, you said?”",
+      "vi": "“Một chuyến hải trình nguy hiểm, ta đoán vậy. Mới chỉ là 'trước tiên' thôi sao?”"
+    },
+    {
+      "id": "c049_p0073",
+      "en": "“We need a loan as well. Gold enough to keep us fed till spring. To buy food and hire ships to bring it to us.”",
+      "vi": "“Chúng tôi cũng cần một khoản vay. Đủ vàng để duy trì lương thực cho đến mùa xuân. Để mua thức ăn và thuê tàu chở chúng đến chỗ chúng tôi.”"
+    },
+    {
+      "id": "c049_p0074",
+      "en": "“Spring?” Tycho sighed. “It is not possible, my lord.”",
+      "vi": "“Mùa xuân ư?” Tycho thở dài. “Không thể nào đâu, thưa lãnh chúa.”"
+    },
+    {
+      "id": "c049_p0075",
+      "en": "What was it Stannis had said to him? You haggle like a crone with a codfish, Lord Snow. Did Lord Eddard father you on a fishwife? Perhaps he had at that.",
+      "vi": "Stannis đã nói gì với anh nhỉ? Ngươi mặc cả cứ như một bà già bán cá mắm ấy, Lãnh chúa Snow. Có phải Lãnh chúa Eddard đã sinh ra ngươi với một mụ bán cá không? Có lẽ ngài ấy đã làm thế thật."
+    },
+    {
+      "id": "c049_p0076",
+      "en": "It took the better part of an hour before the impossible became possible, and another hour before they could agree on terms. The flagon of mulled wine that Satin delivered helped them settle the more nettlesome points. By the time Jon Snow signed the parchment the Braavosi drew up, both of them were half-drunk and quite unhappy. Jon thought that a good sign.",
+      "vi": "Phải mất gần một tiếng đồng hồ trước khi điều bất khả thi trở thành có thể, và thêm một tiếng nữa để họ thỏa thuận xong các điều khoản. Vò rượu vang ấm pha gia vị mà Satin mang tới đã giúp họ giải quyết những điểm hóc búa nhất. Đến lúc Jon Snow đặt bút ký vào tờ giấy da do người Braavos soạn thảo, cả hai đều đã ngà ngà say và vô cùng bất mãn. Jon nghĩ đó là một dấu hiệu tốt."
+    },
+    {
+      "id": "c049_p0077",
+      "en": "The three Braavosi ships would bring the fleet at Eastwatch up to eleven, including the Ibbenese whaler that Cotter Pyke had commandeered on Jon’s order, a trading galley out of Pentos similarly impressed, and three battered Lysene warships, remnants of Salladhor Saan’s former fleet driven back north by the autumn storms. All three of Saan’s ships had been in dire need of refitting, but by now the work should be complete.",
+      "vi": "Ba con tàu Braavos sẽ nâng số lượng hạm đội tại Đông Hải Khẩu lên con số mười một, bao gồm cả chiếc tàu săn cá voi người Ibben mà Cotter Pyke đã trưng dụng theo lệnh của Jon, một chiếc thuyền buôn xuất phát từ Pentos cũng bị trưng dụng tương tự, cùng ba chiếc chiến thuyền Lys bị tơi tả, những tàn tích từ hạm đội trước đây của Salladhor Saan bị những cơn bão mùa thu đánh dạt ngược lên phía bắc. Cả ba con tàu của Saan đều đã lâm vào tình trạng cần đại tu cấp bách, nhưng đến giờ công việc lẽ ra phải hoàn tất rồi."
+    },
+    {
+      "id": "c049_p0078",
+      "en": "Eleven ships was no wise enough, but if he waited any longer, the free folk at Hardhome would be dead by the time the rescue fleet arrived. Sail now or not at all. Whether Mother Mole and her people would be desperate enough to entrust their lives to the Night’s Watch, though …",
+      "vi": "Mười một con tàu hoàn toàn chưa đủ, nhưng nếu anh còn chờ thêm nữa, những người tự do tại Hardhome sẽ bỏ mạng trước khi hạm đội cứu viện đến nơi. Ra khơi ngay bây giờ hoặc không bao giờ. Dù rằng không biết liệu Mẹ Chuột Chũi và người dân của bà ta có đủ tuyệt vọng để phó thác sinh mạng của họ cho Đội Tuần Đêm hay không..."
+    },
+    {
+      "id": "c049_p0079",
+      "en": "The day had darkened by the time he and Tycho Nestoris left the solar. Snow had begun to fall. “Our respite was a brief one, it would seem.” Jon drew his cloak about himself more tightly.",
+      "vi": "Trời đã sập tối vào lúc anh và Tycho Nestoris bước ra khỏi phòng làm việc. Tuyết bắt đầu rơi. “Xem ra khoảng thời gian quang đãng của chúng ta thật ngắn ngủi.” Jon kéo áo choàng quấn chặt lấy người hơn."
+    },
+    {
+      "id": "c049_p0080",
+      "en": "“Winter is nigh upon us. The day I left Braavos, there was ice on the canals.”",
+      "vi": "“Mùa đông đã đến sát bên. Ngày ta rời Braavos, đã có băng đóng trên các con kênh rồi.”"
+    },
+    {
+      "id": "c049_p0081",
+      "en": "“Three of my men passed through Braavos not long ago,” Jon told him. “An old maester, a singer, and a young steward. They were escorting a wildling girl and her child to Oldtown. I do not suppose you chanced to encounter them?”",
+      "vi": "“Ba người thuộc hạ của ta đã đi qua Braavos cách đây chưa lâu,” Jon bảo ông ta. “Một vị học sĩ già, một ca sĩ, và một cậu hầu trẻ. Họ đang hộ tống một cô gái man tộc cùng đứa con của cô ấy đến Oldtown. Ta không nghĩ là ngài lại tình cờ gặp họ chứ?”"
+    },
+    {
+      "id": "c049_p0082",
+      "en": "“I fear not, my lord. Westerosi pass through Braavos every day, but most come and go from the Ragman’s Harbor. The ships of the Iron Bank moor at the Purple Harbor. If you wish, I can make inquiries after them when I return home.”",
+      "vi": "“Ta e là không, thưa lãnh chúa. Người phương Westeros đi qua Braavos mỗi ngày, nhưng phần lớn đến và đi từ Cảng Kẻ Rách. Các con tàu của Ngân hàng Thiết huyết neo đậu ở Cảng Tím. Nếu ngài muốn, ta có thể dò hỏi tung tích của họ khi trở về nhà.”"
+    },
+    {
+      "id": "c049_p0083",
+      "en": "“No need. By now they should be safe in Oldtown.”",
+      "vi": "“Không cần đâu. Giờ này chắc họ đã bình an tới Oldtown rồi.”"
+    },
+    {
+      "id": "c049_p0084",
+      "en": "“Let us hope so. The narrow sea is perilous this time of year, and of late there have been troubling reports of strange ships seen amongst the Step-stones.”",
+      "vi": "“Hãy hy vọng là thế. Biển Hẹp rất hiểm trở vào thời điểm này trong năm, và dạo gần đây có những tin báo đáng lo ngại về các con tàu lạ xuất hiện quanh quần đảo Stepstones.”"
+    },
+    {
+      "id": "c049_p0085",
+      "en": "“Salladhor Saan?”",
+      "vi": "“Salladhor Saan ư?”"
+    },
+    {
+      "id": "c049_p0086",
+      "en": "“The Lysene pirate? Some say he has returned to his old haunts, this is so. And Lord Redwyne’s war fleet creeps through the Broken Arm as well.",
+      "vi": "“Tên hải tặc người Lys ư? Có người bảo hắn đã quay lại chốn cũ, quả thực là vậy. Và hạm đội chiến tranh của Lãnh chúa Redwyne cũng đang lướt qua vùng Broken Arm."
+    },
+    {
+      "id": "c049_p0087",
+      "en": "On its way home, no doubt. But these men and their ships are well-known to us. No, these other sails … from farther east, perhaps … one hears queer talk of dragons.”",
+      "vi": "Chắc chắn là trên đường về nhà rồi. Nhưng những kẻ đó và tàu của chúng thì chúng ta đều rõ. Không, những cánh buồm khác… có lẽ đến từ xa hơn về phía đông… người ta nghe được những lời đồn kỳ lạ về rồng.”"
+    },
+    {
+      "id": "c049_p0088",
+      "en": "“Would that we had one here. A dragon might warm things up a bit.”",
+      "vi": "“Giá mà chúng ta có một con ở đây. Rồng có lẽ sẽ làm cho mọi thứ ấm lên đôi chút.”"
+    },
+    {
+      "id": "c049_p0089",
+      "en": "“My lord jests. You will forgive me if I do not laugh. We Braavosi are descended from those who fled Valyria and the wroth of its dragonlords. We do not jape of dragons.”",
+      "vi": "“Lãnh chúa đang nói đùa. Xin ngài tha thứ nếu ta không cười. Người Braavos chúng ta hậu duệ của những kẻ đã trốn chạy khỏi Valyria và cơn thịnh nộ của các lãnh chúa rồng. Chúng ta không đùa cợt về loài rồng.”"
+    },
+    {
+      "id": "c049_p0090",
+      "en": "No, I suppose not. “My apologies, Lord Tycho.”",
+      "vi": "Không, chắc là vậy rồi. “Ta xin lỗi, Lãnh chúa Tycho.”"
+    },
+    {
+      "id": "c049_p0091",
+      "en": "“None is required, Lord Commander. Now I find that I am hungry. Lending such large sums of gold will give a man an appetite. Will you be so good as to point me to your feast hall?”",
+      "vi": "“Không có gì phải xin lỗi, Tổng Chỉ Huy. Giờ thì ta thấy đói bụng rồi. Cho vay một số lượng vàng lớn thế này sẽ khiến một người thấy thèm ăn. Ngài có phiền chỉ đường cho ta đến sảnh yến tiệc được không?”"
+    },
+    {
+      "id": "c049_p0092",
+      "en": "“I will take you there myself.” Jon gestured. “This way.”",
+      "vi": "“Ta sẽ tự mình đưa ngài đến đó.” Jon ra hiệu. “Lối này.”"
+    },
+    {
+      "id": "c049_p0093",
+      "en": "Once there, it would have been discourteous not to break bread with the banker, so Jon sent Satin off to fetch them food. The novelty of newcomers had brought out almost all the men who were not on duty or asleep, so the cellar was crowded and warm.",
+      "vi": "Khi đến nơi, thật là bất lịch sự nếu không cùng chia sẻ bánh mì với viên ngân hàng, thế nên Jon bèn sai Satin đi lấy ít thức ăn cho họ. Sự tò mò về những người mới đến đã thu hút hầu hết những ai không phải gác hay ngủ nghỉ, khiến cho căn hầm trở nên đông đúc và ấm cúng."
+    },
+    {
+      "id": "c049_p0094",
+      "en": "The queen herself was absent, as was her daughter. By now presumably they were settling into the King’s Tower. But Ser Brus and Ser Malegorn were on hand, entertaining such brothers as had gathered with the latest tidings from Eastwatch and beyond the sea. Three of the queen’s ladies sat together, attended by their serving maids and a dozen admiring men of the Night’s Watch.",
+      "vi": "Bản thân hoàng hậu không có mặt, công chúa cũng vậy. Giờ này có lẽ họ đang ổn định chỗ ở tại Tháp Nhà Vua. Nhưng Hiệp sĩ Brus và Hiệp sĩ Malegorn đều có mặt, tiếp chuyện các anh em vừa tề tựu với những tin tức mới nhất từ Đông Hải Trấn (Eastwatch) và bên kia biển. Ba vị phu nhân của hoàng hậu ngồi quây quần bên nhau, được hầu hạ bởi những nữ tỳ và một tá các anh em Đội Tuần Đêm đang say đắm ngắm nhìn."
+    },
+    {
+      "id": "c049_p0095",
+      "en": "Nearer the door, the Queen’s Hand was attacking a brace of capons, sucking the meat off the bones and washing down each bite with ale. When he espied Jon Snow, Axell Florent tossed a bone aside, wiped his mouth with the back of his hand, and sauntered over. With his bowed legs, barrel chest, and prominent ears, he presented a comical appearance, but Jon knew better than to laugh at him. He was an uncle to Queen Selyse and had been among the first to follow her in accepting Melisandre’s red god. If he is not a kinslayer, he is the next best thing. Axell Florent’s brother had been burned by Melisandre, Maester Aemon had informed him, yet Ser Axell had done little and less to stop it. What sort of man can stand by idly and watch his own brother being burned alive?",
+      "vi": "Gần cửa hơn, Cánh Tay Phải của Hoàng Hậu đang xử lý một cặp gà trống tơ, mút sạch thịt trên xương và chiêu xuống mỗi miếng cắn bằng một ngụm bia. Khi thoáng thấy Jon Snow, Axell Florent liền vứt một mẩu xương đi, dùng mu bàn tay quẹt miệng rồi thong thả bước sang. Với đôi chân vòng kiềng, lồng ngực nở nang và đôi tai to nổi bật, ông ta trông khá buồn cười, nhưng Jon thừa khôn ngoan để không cười vào mặt lão. Lão là chú của Hoàng hậu Selyse và là một trong những kẻ đầu tiên đi theo bà để tôn thờ vị thần đỏ của Melisandre. Nếu lão không phải kẻ sát hại người cùng huyết thống, thì cũng chẳng kém là bao. Học sĩ Aemon từng cho Jon biết anh trai của Axell Florent đã bị Melisandre hỏa thiêu, thế nhưng Hiệp sĩ Axell gần như chẳng làm gì để ngăn cản việc đó. Loại người gì lại có thể đứng nhìn dửng dưng khi thấy chính anh trai mình bị thiêu sống chứ?"
+    },
+    {
+      "id": "c049_p0096",
+      "en": "“Nestoris,” said Ser Axell, “and the lord commander. Might I join you?” He lowered himself to the bench before they could reply. “Lord Snow, if I may ask … this wildling princess His Grace King Stannis wrote of … where might she be, my lord?”",
+      "vi": "“Nestoris,” Hiệp sĩ Axell cất lời, “và cả tổng chỉ huy nữa. Ta có thể nhập bọn chứ?” Lão hạ mình ngồi xuống chiếc ghế dài trước khi họ kịp trả lời. “Lãnh chúa Snow, nếu ta có thể hỏi… vị công chúa man tộc mà Bệ hạ Vua Stannis từng viết thư nhắc đến… hiện cô ta đang ở đâu, thưa lãnh chúa?”"
+    },
+    {
+      "id": "c049_p0097",
+      "en": "Long leagues from here, Jon thought. If the gods are good, by now she has found Tormund Giantsbane. “Val is the younger sister of Dalla, who was Mance Rayder’s wife and mother to his son. King Stannis took Val and the child captive after Dalla died in childbed, but she is no princess, not as you mean it.”",
+      "vi": "Cách đây cả dặm đường, Jon thầm nghĩ. Nếu các vị thần phù hộ, giờ này cô ấy đã tìm thấy Tormund Khổng Lồ Sợ (Tormund Giantsbane). “Val là em gái của Dalla, người từng là vợ Mance Rayder và là mẹ của đứa con trai ông ta. Vua Stannis đã bắt giữ Val và đứa trẻ sau khi Dalla chết trong lúc vượt cạn, nhưng cô ấy không phải công chúa, không phải theo cách mà ngài nghĩ.”"
+    },
+    {
+      "id": "c049_p0098",
+      "en": "Ser Axell shrugged. “Whatever she may be, at Eastwatch men claimed the wench was fair. I’d like to see with mine own eyes. Some of these wildling women, well, a man would need to turn them over to do his duty as a husband. If it please the lord commander, bring her out, let us have a look.”",
+      "vi": "Hiệp sĩ Axell nhún vai. “Dù cô ta có là gì đi nữa, ở Đông Hải Trấn (Eastwatch) người ta đồn rằng ả đàn bà đó rất xinh đẹp. Ta muốn tận mắt chứng kiến xem sao. Mấy ả đàn bà man tộc này ấy mà, chà, người ta sẽ phải lật ngược họ lại mới làm tròn bổn phận của một người chồng được. Nếu tổng chỉ huy bằng lòng, hãy đưa cô ta ra đây, để chúng ta cùng ngắm nhìn một chút.”"
+    },
+    {
+      "id": "c049_p0099",
+      "en": "“She is not a horse to be paraded for inspection, ser.”",
+      "vi": "“Cô ấy không phải là ngựa để mang ra diễu hành cho ngài săm soi đâu, thưa hiệp sĩ.”"
+    },
+    {
+      "id": "c049_p0100",
+      "en": "“I promise not to count her teeth.” Florent grinned. “Oh, never fear, I’ll treat her with all the courtesy she is due.”",
+      "vi": "“Ta hứa sẽ không đếm răng cô ta đâu.” Florent cười toe toét. “Ồ, đừng sợ, ta sẽ đối xử với cô ta bằng tất cả sự nhã nhặn mà cô ta đáng được nhận.”"
+    },
+    {
+      "id": "c049_p0101",
+      "en": "He knows I do not have her. A village has no secrets, and no more did Castle Black. Val’s absence was not spoken of openly, but some men knew, and in the common hall at night the brothers talked. What has he heard? Jon wondered. How much does he believe? “Forgive me, ser, but Val will not be joining us.”",
+      "vi": "Gã thừa biết ta không giấu cô ta. Một ngôi làng không có điều gì là bí mật, và thành Sắc Đen cũng chẳng khác gì. Sự vắng mặt của Val không được bàn tán công khai, nhưng một số người thừa biết, và vào những buổi đêm ở đại sảnh chung, các anh em vẫn hay thì thầm. Gã đã nghe được những gì? Jon tự hỏi. Gã tin được đến đâu? “Xin lỗi ngài, nhưng Val sẽ không cùng tham gia với chúng ta đâu.”"
+    },
+    {
+      "id": "c049_p0102",
+      "en": "“I’ll go to her. Where do you keep the wench?”",
+      "vi": "“Ta sẽ tự tìm đến chỗ cô ta. Ngươi giấu ả đàn bà đó ở đâu?”"
+    },
+    {
+      "id": "c049_p0103",
+      "en": "Away from you. “Somewhere safe. Enough, ser.”",
+      "vi": "Tránh xa cô ta ra. “Một nơi an toàn. Đủ rồi đấy, thưa hiệp sĩ.”"
+    },
+    {
+      "id": "c049_p0104",
+      "en": "The knight’s face grew flushed. “My lord, have you forgotten who I am?” His breath smelled of ale and onions. “Must I speak to the queen? A word from Her Grace and I can have this wildling girl delivered naked to the hall for our inspection.”",
+      "vi": "Khuôn mặt vị hiệp sĩ bừng lên giận dữ. “Lãnh chúa Jon, ngài đã quên mất ta là ai rồi sao?” Hơi thở gã sực mùi bia ale và hành tây. “Ta có phải bẩm báo với hoàng hậu không? Chỉ một lời từ Điện Hạ là ta có thể khiến cô gái man tộc này bị lột trần và áp giải đến đại sảnh cho chúng ta ngắm nghía đấy.”"
+    },
+    {
+      "id": "c049_p0105",
+      "en": "That would be a pretty trick, even for a queen. “The queen would never presume upon our hospitality,” Jon said, hoping that was true. “Now I fear I must take my leave, before I forget the duties of a host. Lord Tycho, pray excuse me.”",
+      "vi": "Đó sẽ là một trò hay ho đấy, kể cả đối với một vị hoàng hậu. “Hoàng hậu chưa bao giờ lạm dụng lòng hiếu khách của chúng tôi cả,” Jon nói, thầm mong điều đó là sự thật. “Giờ đây e rằng ta phải cáo từ, trước khi ta quên mất bổn phận của một người chủ nhà. Lãnh chúa Tycho, xin ngài thứ lỗi cho.”"
+    },
+    {
+      "id": "c049_p0106",
+      "en": "“Yes, of course,” the banker said. “A pleasure.”",
+      "vi": "“Vâng, tất nhiên rồi,” vị chủ ngân hàng nói. “Thật là một vinh hạnh.”"
+    },
+    {
+      "id": "c049_p0107",
+      "en": "Outside, the snow was coming down more heavily. Across the yard the King’s Tower had turned into a hulking shadow, the lights in its windows obscured by falling snow.",
+      "vi": "Bên ngoài, tuyết đang rơi dày hạt hơn. Phía bên kia sân, Tháp Nhà Vua đã biến thành một bóng đen sừng sững, những ánh đèn bên ô cửa sổ bị che khuất bởi màn tuyết đang rơi."
+    },
+    {
+      "id": "c049_p0108",
+      "en": "Back in his solar, Jon found the Old Bear’s raven perched on the back of the oak-and-leather chair behind the trestle table. The bird began to scream for food the moment he entered. Jon took a fistful of dried kernels from the sack by the door and scattered them on the floor, then claimed the chair.",
+      "vi": "Trở lại phòng làm việc, Jon thấy con quạ của Lão Gấu đang đậu trên tựa lưng của chiếc ghế gỗ sồi bọc da phía sau chiếc bàn dài. Ngay khi hắn bước vào, con chim liền cất tiếng gào thét đòi ăn. Jon nhặt một nắm hạt khô từ cái túi đặt sát cửa rồi rải xuống sàn nhà, sau đó mới ngồi xuống ghế."
+    },
+    {
+      "id": "c049_p0109",
+      "en": "Tycho Nestoris had left behind a copy of their agreement. Jon read it over thrice. That was simple, he reflected. Simpler than I dared hope. Simpler than it should have been.",
+      "vi": "Tycho Nestoris đã để lại một bản sao thỏa thuận của họ. Jon đọc lại nó ba lần. Thật đơn giản, hắn ngẫm nghĩ. Đơn giản hơn những gì hắn dám hy vọng. Đơn giản hơn nhiều so với lẽ ra phải thế."
+    },
+    {
+      "id": "c049_p0110",
+      "en": "It gave him an uneasy feeling. Braavosi coin would allow the Night’s Watch to buy food from the south when their own stores ran short, food enough to see them through the winter, however long it might prove to be. A long hard winter will leave the Watch so deep in debt that we will never climb out, Jon reminded himself, but when the choice is debt or death, best borrow.",
+      "vi": "Nó mang lại cho hắn một cảm giác bất an. Tiền của Braavos sẽ cho phép Đội Tuần Đêm mua lương thực từ phương nam khi kho dự trữ của họ cạn kiệt, đủ lương thực để qua được mùa đông, dù nó có kéo dài bao lâu đi chăng nữa. Một mùa đông khắc nghiệt dài đằng đẵng sẽ khiến Đội Tuần Đêm ngập chìm trong nợ nần đến mức chẳng bao giờ ngoi lên nổi, Jon tự nhủ, nhưng khi sự lựa chọn chỉ là nợ nần hoặc cái chết, tốt hơn hết là cứ vay."
+    },
+    {
+      "id": "c049_p0111",
+      "en": "He did not have to like it, though. And come spring, when the time came to repay all that gold, he would like it even less. Tycho Nestoris had impressed him as cultured and courteous, but the Iron Bank of Braavos had a fearsome reputation when collecting debts. Each of the Nine Free Cities had its bank, and some had more than one, fighting over every coin like dogs over a bone, but the Iron Bank was richer and more powerful than all the rest combined. When princes defaulted on their debts to lesser banks, ruined bankers sold their wives and children into slavery and opened their own veins. When princes failed to repay the Iron Bank, new princes sprang up from nowhere and took their thrones.",
+      "vi": "Dù vậy, hắn không tài nào thích thú gì điều đó. Và khi mùa xuân đến, đến lúc phải trả lại toàn bộ số vàng ấy, hắn lại càng thấy chán ghét hơn. Tycho Nestoris đã để lại ấn tượng trong hắn là một người tao nhã và lịch thiệp, nhưng Ngân Hàng Sắt Braavos lại có tiếng là vô cùng tàn nhẫn trong việc đòi nợ. Mỗi thành phố trong Chín Thành Phố Tự Do đều có ngân hàng riêng, thậm chí có nơi còn có nhiều hơn một, tranh giành từng đồng xu như loài chó gặm khúc xương, nhưng Ngân Hàng Sắt lại giàu có và quyền lực hơn tất cả những nơi đó cộng lại. Khi các vị vua quỵt nợ các ngân hàng nhỏ hơn, những chủ ngân hàng phá sản thường đem vợ con bán làm nô lệ rồi tự cắt cổ tay mình. Khi các vị vua không chịu trả nợ cho Ngân Hàng Sắt, những vị vua mới sẽ từ hư vô xuất hiện và chiếm lấy ngai vàng."
+    },
+    {
+      "id": "c049_p0112",
+      "en": "As poor plump Tommen may be about to learn. No doubt the Lannisters had good reason for refusing to honor King Robert’s debts, but it was folly all the same. If Stannis was not too stiff-necked to accept their terms, the Braavosi would give him all the gold and silver he required, coin enough to buy a dozen sellsword companies, to bribe a hundred lords, to keep his men paid, fed, clothed, and armed. Unless Stannis is lying dead beneath the walls of Winterfell, he may just have won the Iron Throne. He wondered if Melisandre had seen that in her fires.",
+      "vi": "Giống như Tommen bụ bẫm đáng thương có lẽ sắp phải trải nghiệm. Chắc chắn nhà Lannister có lý do chính đáng để từ chối tôn trọng các khoản nợ của Vua Robert, nhưng đó vẫn là một sự ngu ngốc tột cùng. Nếu Stannis không quá bảo thủ để chấp nhận các điều khoản của họ, người Braavos sẽ dâng cho ông ta toàn bộ số vàng bạc mà ông ta cần, đủ tiền để thuê một tá công ty lính đánh thuê, hối lộ một trăm lãnh chúa, và lo cho quân đội của mình được trả lương, ăn no, mặc ấm và trang bị vũ khí đầy đủ. Trừ khi Stannis đang nằm chết dưới chân tường thành Winterfell, bằng không ông ta vừa mới giành được Ngai Sắt rồi. Hắn tự hỏi liệu Melisandre có nhìn thấy điều đó trong ngọn lửa của mụ ta hay không."
+    },
+    {
+      "id": "c049_p0113",
+      "en": "Jon sat back, yawned, stretched. On the morrow he would draft orders for Cotter Pyke. Eleven ships to Hardhome. Bring back as many as you can, women and children first. It was time they set sail. Should I go myself, though, or leave it to Cotter? The Old Bear had led a ranging. Aye. And never returned.",
+      "vi": "Jon ngả người ra sau, ngáp một cái rồi vươn vai. Vào ngày mai, hắn sẽ soạn các mệnh lệnh cho Cotter Pyke. Mười một con tàu đến Hardhome. Mang về càng nhiều người càng tốt, phụ nữ và trẻ em lên trước. Đã đến lúc họ phải nhổ neo rồi. Nhưng liệu ta có nên tự mình đi, hay giao lại cho Cotter? Lão Gấu từng dẫn đầu một cuộc tuần tra. Phải. Và chẳng bao giờ trở về."
+    },
+    {
+      "id": "c049_p0114",
+      "en": "Jon closed his eyes. Just for a moment … … and woke, stiff as a board, with the Old Bear’s raven muttering, “Snow, Snow,” and Mully shaking him. “M’lord, you’re wanted. Beg pardon, m’lord. A girl’s been found.”",
+      "vi": "Jon nhắm mắt lại. Chỉ một khoảnh khắc thôi… … rồi bừng tỉnh, cứng đờ như khúc gỗ, trong khi con quạ của Lão Gấu cứ lầm bầm, “Tuyết, Tuyết,” và Mully đang lay người hắn. “Thưa đại nhân, có người cần gặp ngài. Xin thứ lỗi, thưa đại nhân. Người ta đã tìm thấy một cô gái.”"
+    },
+    {
+      "id": "c049_p0115",
+      "en": "“A girl?” Jon sat, rubbing the sleep from his eyes with the back of his hands. “Val? Has Val returned?”",
+      "vi": "“Một cô gái?” Jon ngồi dậy, dùng mu bàn tay dụi sạch cơn buồn ngủ trong mắt. “Val? Val đã trở về rồi à?”"
+    },
+    {
+      "id": "c049_p0116",
+      "en": "“Not Val, m’lord. This side of the Wall, it were.”",
+      "vi": "“Không phải Val đâu, thưa đại nhân. Cô ta ở ngay phía bên này Bức Tường.”"
+    },
+    {
+      "id": "c049_p0117",
+      "en": "Arya. Jon straightened. It had to be her. “Girl,” screamed the raven. “Girl, girl.” “Ty and Dannel came on her two leagues south of Mole’s Town. They were chasing down some wildlings who scampered off down the king-sroad. Brought them back as well, but then they come on the girl. She’s highborn, m’lord, and she’s been asking for you.”",
+      "vi": "Arya. Jon thẳng người lại. Nhất định phải là con bé. “Gái,” con quạ hét lên. “Gái, gái.” “Ty và Dannel bắt gặp con bé cách Làng Nốt Ruồi hai dặm về phía nam. Bọn họ đang truy đuổi một nhúm man tộc chuồn mất xuống con đường hoàng gia. Họ cũng tóm được bọn chúng, rồi sau đó tìm thấy con bé. Nó thuộc dòng dõi quý tộc, thưa đại nhân, và nó cứ gặng hỏi tìm ngài.”"
+    },
+    {
+      "id": "c049_p0118",
+      "en": "“How many with her?” He moved to his basin, splashed water on his face. Gods, but he was tired.",
+      "vi": "“Có mấy người đi cùng con bé?” Hắn bước tới chỗ chậu nước, vốc nước táp lên mặt. Các vị thần ơi, sao mà hắn mệt mỏi thế này."
+    },
+    {
+      "id": "c049_p0119",
+      "en": "“None, m’lord. She come alone. Her horse was dying under her. All skin and ribs it was, lame and lathered. They cut it loose and took the girl for questioning.”",
+      "vi": "“Không có ai cả, thưa đại nhân. Nó đến một mình. Con ngựa cưỡi dưới thân đã sắp chết rồi. Toàn da bọc xương, què quặt và sùi bọt mép. Bọn họ đành thả con ngựa ra và dẫn cô bé về để thẩm vấn.”"
+    },
+    {
+      "id": "c049_p0120",
+      "en": "A grey girl on a dying horse. Melisandre’s fires had not lied, it would seem. But what had become of Mance Rayder and his spearwives? “Where is the girl now?”",
+      "vi": "Một cô gái mặc đồ xám trên con ngựa đang hấp hối. Xem ra những ngọn lửa của Melisandre đã không nói dối. Nhưng chuyện gì đã xảy ra với Mance Rayder và đám nữ chiến binh giáo của ông ta rồi? “Bây giờ cô bé đang ở đâu?”"
+    },
+    {
+      "id": "c049_p0121",
+      "en": "“Maester Aemon’s chambers, m’lord.” The men of Castle Black still called it that, though by now the old maester should be warm and safe in Oldtown. “Girl was blue from the cold, shivering like all get out, so Ty wanted Clydas to have a look at her.”",
+      "vi": "“Phòng của Học sĩ Aemon, thưa đại nhân.” Người của Hắc Bảo Địch vẫn quen gọi như vậy, dẫu cho lúc này vị học sĩ già đáng ra phải đang ở nơi ấm áp và an toàn tại Oldtown rồi. “Con bé tím ngắt vì lạnh, run lẩy bẩy như cầy sấy, nên Ty muốn Clydas xem xét cho nó.”"
+    },
+    {
+      "id": "c049_p0122",
+      "en": "“That’s good.” Jon felt fifteen years old again. Little sister. He rose and donned his cloak.",
+      "vi": "“Thế thì tốt.” Jon bỗng thấy mình như trẻ lại mười lăm tuổi. Em gái nhỏ. Hắn đứng dậy và choàng áo khoác vào."
+    },
+    {
+      "id": "c049_p0123",
+      "en": "The snow was still falling as he crossed the yard with Mully. A golden dawn was breaking in the east, but behind Lady Melisandre’s window in the King’s Tower a reddish light still flickered. Does she never sleep? What game are you playing, priestess? Did you have some other task for Mance?",
+      "vi": "Tuyết vẫn rơi khi hắn cùng Mully bước qua sân. Một ánh bình minh vàng rực đang ló dạng ở phương đông, nhưng đằng sau ô cửa sổ của Nữ tu Melisandre tại Tháp Nhà Vua, ánh sáng đỏ rực vẫn đang chập chờn. Nữ tu này không bao giờ ngủ sao? Ngươi đang giấu trò gì thế, nữ tu sĩ? Ngươi còn giao việc gì khác cho Mance nữa không?"
+    },
+    {
+      "id": "c049_p0124",
+      "en": "He wanted to believe it would be Arya. He wanted to see her face again, to smile at her and muss her hair, to tell her she was safe. She won’t be safe, though. Winterfell is burned and broken and there are no more safe places.",
+      "vi": "Hắn rất muốn tin đó là Arya. Hắn muốn lại được nhìn thấy khuôn mặt con bé, mỉm cười với nó, xoa đầu nó và bảo rằng nó đã được an toàn. Dù vậy, con bé sẽ chẳng an toàn đâu. Winterfell đã bị đốt cháy và đổ nát, chẳng còn nơi nào an toàn nữa."
+    },
+    {
+      "id": "c049_p0125",
+      "en": "He could not keep her here with him, no matter how much he might want to. The Wall was no place for a woman, much less a girl of noble birth. Nor was he about to turn her over to Stannis or Melisandre. The king would only want to marry her to one of his own men, Horpe or Massey or Godry Giantslayer, and the gods alone knew what use the red woman might want to make of her.",
+      "vi": "Hắn không thể giữ con bé ở lại đây cùng mình, dù hắn có muốn đến thế nào đi chăng nữa. Bức Tường không phải là nơi dành cho phụ nữ, huống chi là một thiếu nữ dòng dõi quý tộc. Hắn cũng không đời nào giao con bé cho Stannis hay Melisandre. Nhà vua chắc chắn sẽ chỉ muốn gả nó cho bề tôi của ngài, Horpe, Massey hoặc Godry Sát Nhân Khổng Lượng, và chỉ các vị thần mới biết người phụ nữ đỏ kia sẽ muốn lợi dụng con bé vào mưu đồ gì."
+    },
+    {
+      "id": "c049_p0126",
+      "en": "The best solution he could see would mean dispatching her to Eastwatch and asking Cotter Pyke to put her on a ship to someplace across the sea, beyond the reach of all these quarrelsome kings. It would need to wait until the ships returned from Hardhome, to be sure. She could return to Braavos with Tycho Nestoris. Perhaps the Iron Bank could help find some noble family to foster her. Braavos was the nearest of the Free Cities, though … which made it both the best and the worst choice. Lorath or the Port of Ibben might be safer. Wherever he might send her, though, Arya would need silver to support her, a roof above her head, someone to protect her. She was only a child.",
+      "vi": "Giải pháp tốt nhất mà hắn có thể nghĩ đến là đưa con bé đến Đông Hải Khẩu (Eastwatch) và nhờ Cotter Pyke xếp cho nó một con thuyền vượt biển đến nơi nào đó bên kia đại dương, ngoài tầm với của những vị vua hay gây gổ này. Dĩ nhiên, việc đó phải đợi đến khi các con thuyền từ Hardhome quay về. Con bé có thể trở lại Braavos cùng Tycho Nestoris. Biết đâu Ngân Hàng Thiết Sắt có thể giúp tìm một gia đình quý tộc nào đó để nhận nuôi nó. Braavos dường như là Thành Phố Tự Do gần nhất… điều đó khiến nó trở thành sự lựa chọn tốt nhất lẫn tồi tệ nhất. Lorath hay Cảng Ibben có lẽ sẽ an toàn hơn. Dù gửi con bé đi đâu chăng nữa, Arya cũng sẽ cần tiền bạc để trang trải cuộc sống, một mái nhà che đầu, và ai đó để bảo vệ con bé. Nó mới chỉ là một đứa trẻ."
+    },
+    {
+      "id": "c049_p0127",
+      "en": "Maester Aemon’s old chambers were so warm that the sudden cloud of steam when Mully pulled the door open was enough to blind the both of them. Within, a fresh fire was burning in the hearth, the logs crackling and spitting. Jon stepped over a puddle of damp clothing. “Snow, Snow, Snow,” the ravens called down from above. The girl was curled up near the fire, wrapped in a black woolen cloak three times her size and fast asleep.",
+      "vi": "Phòng cũ của Học sĩ Aemon ấm áp đến mức khi Mully kéo cửa ra, làn hơi nước đột ngột bốc lên đủ làm cả hai người lòa mắt. Bên trong, một ngọn lửa mới đang bùng cháy trong lò sưởi, những khúc gỗ kêu lách tách và nổ lách tách. Jon bước qua vũng nước từ đống quần áo ẩm ướt. “Snow, Snow, Snow,” những con quạ kêu lên từ phía trên. Con bé đang cuộn tròn bên đống lửa, quấn trong một chiếc áo khoác len màu đen rộng gấp ba lần người nó và đang ngủ say."
+    },
+    {
+      "id": "c049_p0128",
+      "en": "She looked enough like Arya to give him pause, but only for a moment. A tall, skinny, coltish girl, all legs and elbows, her brown hair was woven in a thick braid and bound about with strips of leather. She had a long face, a pointy chin, small ears.",
+      "vi": "Nó trông giống Arya đến mức khiến hắn khựng lại, nhưng chỉ một khoảnh khắc. Một thiếu nữ cao gầy, dong dỏng như ngựa tơ, toàn chân với cùi chỏ, mái tóc nâu được tết dày và buộc lại bằng những dải da. Nó có khuôn mặt dài, cằm nhọn, tai nhỏ."
+    },
+    {
+      "id": "c049_p0129",
+      "en": "But she was too old, far too old. This girl is almost of an age with me. “Has she eaten?” Jon asked Mully.",
+      "vi": "Nhưng con bé đã quá lớn, quá lớn rồi. Đứa trẻ này suýt soát tuổi ta. “Nó đã ăn gì chưa?” Jon hỏi Mully."
+    },
+    {
+      "id": "c049_p0130",
+      "en": "“Only bread and broth, my lord.” Clydas rose from a chair. “It is best to go slow, Maester Aemon always said. Any more and she might not have been able to digest it.”",
+      "vi": "“Chỉ có bánh mì và canh thịt thôi, thưa đại nhân.” Clydas đứng dậy từ chiếc ghế. “Học sĩ Aemon luôn nói rằng phải cho ăn từ từ. Ăn nhiều hơn có lẽ nó sẽ không thể tiêu hóa nổi.”"
+    },
+    {
+      "id": "c049_p0131",
+      "en": "Mully nodded. “Dannel had one o’ Hobb’s sausages and offered her a bite, but she wouldn’t touch it.”",
+      "vi": "Mully gật đầu. “Dannel có một khúc dồi của Hobb và đưa cho nó cắn thử, nhưng nó nhất quyết không chịu chạm vào.”"
+    },
+    {
+      "id": "c049_p0132",
+      "en": "Jon could not blame her for that. Hobb’s sausages were made of grease and salt and things that did not bear thinking about. “Perhaps we should just let her rest.”",
+      "vi": "Jon không thể trách con bé vì điều đó. Dồi của Hobb toàn làm bằng mỡ, muối và những thứ chẳng dám nghĩ tới. “Có lẽ chúng ta cứ để con bé nghỉ ngơi đi.”"
+    },
+    {
+      "id": "c049_p0133",
+      "en": "That was when the girl sat up, clutching the cloak to her small, pale breasts. She looked confused. “Where … ?”",
+      "vi": "Đó là lúc con bé ngồim dậy, ôm chặt chiếc áo khoác vào bộ ngực nhỏ nhắn, tái nhợt. Nó trông có vẻ bối rối. “Ở đâu…?”"
+    },
+    {
+      "id": "c049_p0134",
+      "en": "“Castle Black, my lady.”",
+      "vi": "“Hắc Bảo Địch, thưa tiểu thư.”"
+    },
+    {
+      "id": "c049_p0135",
+      "en": "“The Wall.” Her eyes filled up with tears. “I’m here.”",
+      "vi": "“Bức Tường.” Đôi mắt nó ngấn lệ. “Tôi đã ở đây rồi.”"
+    },
+    {
+      "id": "c049_p0136",
+      "en": "Clydas moved closer. “Poor child. How old are you?”",
+      "vi": "Clydas tiến lại gần hơn. “Tội nghiệp đứa trẻ. Cháu bao nhiêu tuổi rồi?”"
+    },
+    {
+      "id": "c049_p0137",
+      "en": "“Sixteen on my next nameday. And no child, but a woman grown and flowered.” She yawned, covered her mouth with the cloak. One bare knee peeked through its folds. “You do not wear a chain. Are you a maester?”",
+      "vi": "“Đến sinh nhật tới là cháu mười sáu. Và cháu không phải trẻ con, mà là một thiếu nữ đã trưởng thành và trổ mã.” Nó ngáp, lấy chiếc áo che miệng lại. Một bên đầu gối trần ló ra qua các nếp vải. “Ông không đeo xích. Ông là học sĩ chứ?”"
+    },
+    {
+      "id": "c049_p0138",
+      "en": "“No,” said Clydas, “but I have served one.”",
+      "vi": "“Không,” Clydas đáp, “nhưng ta từng phục vụ một vị học sĩ.”"
+    },
+    {
+      "id": "c049_p0139",
+      "en": "She does look a bit like Arya, Jon thought. Starved and skinny, but her hair’s the same color, and her eyes. “I am told you have been asking after me. I am—”",
+      "vi": "Trông con bé cũng hơi giống Arya, Jon nghĩ. Đói khát và gầy gò, nhưng tóc của nó cùng một màu, và cả đôi mắt nữa. “Ta nghe nói cô đã dò hỏi về ta. Ta là—”"
+    },
+    {
+      "id": "c049_p0140",
+      "en": "“—Jon Snow.” The girl tossed her braid back. “My house and yours are bound in blood and honor. Hear me, kinsman. My uncle Cregan is hard upon my trail. You must not let him take me back to Karhold.”",
+      "vi": "“—Jon Snow.” Con bé hất bím tóc ra sau. “Gia tộc của tôi và của anh gắn liền với máu và danh dự. Hãy nghe đây, người họ hàng. Chú ta Cregan đang bám sát gót tôi. Anh không được để chú ấy bắt tôi trở lại Karhold.”"
+    },
+    {
+      "id": "c049_p0141",
+      "en": "Jon was staring. I know this girl. There was something about her eyes, the way she held herself, the way she talked. For a moment the memory eluded him. Then it came. “Alys Karstark.”",
+      "vi": "Jon trân trân nhìn cô. Ta biết con bé này. Có cái gì đó trong đôi mắt nó, dáng điệu của nó, cách nó nói chuyện. Trong giây lát, ký ức vụt qua tầm tay anh. Rồi nó bừng sáng. “Alys Karstark.”"
+    },
+    {
+      "id": "c049_p0142",
+      "en": "That brought the ghost of a smile to her lips. “I was not sure you would remember. I was six the last time you saw me.”",
+      "vi": "Điều đó vẽ nên một nụ cười nhàn nhạt trên môi cô. “Tôi không chắc anh còn nhớ. Lần cuối anh gặp tôi, tôi mới sáu tuổi.”"
+    },
+    {
+      "id": "c049_p0143",
+      "en": "“You came to Winterfell with your father.” The father Robb beheaded. “I don’t recall what for.”",
+      "vi": "“Em đã đến thành Winterfell cùng cha mình.” Vị cha mà Robb đã chém đầu. “Ta không nhớ vì lý do gì.”"
+    },
+    {
+      "id": "c049_p0144",
+      "en": "She blushed. “So I could meet your brother. Oh, there was some other pretext, but that was the real reason. I was almost of an age with Robb, and my father thought we might make a match. There was a feast. I danced with you and your brother both. He was very courteous and said that I danced beautifully. You were sullen. My father said that was to be expected in a bastard.”",
+      "vi": "Cô đỏ mặt. “Để tôi có thể gặp anh em của anh. Ồ, còn vài lý do khác nữa, nhưng đó mới là nguyên nhân thực sự. Tôi xấp xỉ tuổi Robb, và cha tôi nghĩ chúng tôi có thể thành một đôi. Có một bữa tiệc. Tôi đã khiêu vũ với cả anh và anh trai của anh. Anh ấy rất lịch thiệp và bảo rằng tôi khiêu vũ rất đẹp. Còn anh thì ủ rũ. Cha tôi bảo đó là điều dễ hiểu ở một đứa con hoang.”"
+    },
+    {
+      "id": "c049_p0145",
+      "en": "“I remember.” It was only half a lie. “You’re still a little sullen,” the girl said, “but I will forgive you that if you will save me from my uncle.”",
+      "vi": "“Ta nhớ.” Đó chỉ là một lời nói dối một nửa. “Anh vẫn hơi ủ rũ đấy,” cô gái nói, “nhưng tôi sẽ tha thứ cho anh nếu anh cứu tôi khỏi tay chú tôi.”"
+    },
+    {
+      "id": "c049_p0146",
+      "en": "“Your uncle … would that be Lord Arnolf?”",
+      "vi": "“Chú của em… có phải là Lãnh chúa Arnolf không?”"
+    },
+    {
+      "id": "c049_p0147",
+      "en": "“He is no lord,” Alys said scornfully. “My brother Harry is the rightful lord, and by law I am his heir. A daughter comes before an uncle. Uncle Arnolf is only castellan. He’s my great-uncle, actually, my father’s uncle. Cregan is his son. I suppose that makes him a cousin, but we always called him uncle. Now they mean to make me call him husband.” She made a fist. “Before the war I was betrothed to Daryn Hornwood. We were only waiting till I flowered to be wed, but the Kingslayer killed Daryn in the Whispering Wood. My father wrote that he would find some southron lord to wed me, but he never did. Your brother Robb cut off his head for killing Lannisters.” Her mouth twisted. “I thought the whole reason they marched south was to kill some Lannisters.”",
+      "vi": "“Ông ta chẳng phải lãnh chúa gì cả,” Alys nói với vẻ khinh miệt. “Anh trai Harry của tôi mới là lãnh chúa hợp pháp, và theo luật, tôi là người thừa kế. Con gái đứng trước chú. Chú Arnolf chỉ là kẻ cai quản. Thực ra ông ta là ông chú, chú của cha tôi. Cregan là con trai ông ta. Tôi đoán điều đó khiến hắn thành anh họ, nhưng chúng tôi vẫn luôn gọi hắn là chú. Giờ thì họ định ép tôi gọi hắn là chồng.” Cô siết chặt bàn tay thành nắm đấm. “Trước chiến tranh, tôi đã đính ước với Daryn Hornwood. Chúng tôi chỉ chờ tôi đến tuổi cập kê để kết hôn, nhưng Kẻ Sát Vua đã giết Daryn trong Rừng Thìn. Cha tôi viết thư rằng ngài sẽ tìm một lãnh chúa phương Nam nào đó cho tôi kết hôn, nhưng ngài chưa bao giờ làm vậy. Anh trai Robb của anh đã chặt đầu ngài vì tội giết người nhà Lannister.” Miệng cô méo xệch. “Tôi cứ tưởng lý do chính mà họ kéo quân xuống phương Nam là để giết đám người nhà Lannister chứ.”"
+    },
+    {
+      "id": "c049_p0148",
+      "en": "“It was … not so simple as that. Lord Karstark slew two prisoners, my lady. Unarmed boys, squires in a cell.”",
+      "vi": "“Mọi chuyện… không đơn giản như thế. Lãnh chúa Karstark đã sát hại hai tù nhân, thưa phu nhân. Những đứa trẻ không tấc sắt trong tay, những tên hầu cận trong một buồng giam.”"
+    },
+    {
+      "id": "c049_p0149",
+      "en": "The girl did not seem surprised. “My father never bellowed like the Greatjon, but he was no less dangerous in his wroth. He is dead now too, though. So is your brother. But you and I are here, still living. Is there blood feud between us, Lord Snow?”",
+      "vi": "Cô gái có vẻ không ngạc nhiên. “Cha tôi chưa bao giờ gầm rú như Greatjon, nhưng cơn thịnh nộ của ngài cũng chẳng kém phần nguy hiểm. Tuy nhiên, bây giờ ngài cũng đã chết rồi. Cả anh trai anh cũng vậy. Nhưng anh và tôi vẫn đang ở đây, vẫn sống. Giữa chúng ta có mối thù máu mủ nào không, Lãnh chúa Snow?”"
+    },
+    {
+      "id": "c049_p0150",
+      "en": "“When a man takes the black he puts his feuds behind him. The Night’s Watch has no quarrel with Karhold, nor with you.”",
+      "vi": "“Khi một người khoác áo đen, họ gác lại mọi mối thù phía sau. Đội Tuần Đêm không có hiềm khích gì với Karhold, cũng chẳng có với em.”"
+    },
+    {
+      "id": "c049_p0151",
+      "en": "“Good. I was afraid … I begged my father to leave one of my brothers as castellan, but none of them wished to miss the glory and ransoms to be won in the south. Now Torr and Edd are dead. Harry was a prisoner at Maidenpool when last we heard, but that was almost a year ago. He may be dead as well. I did not know where else to turn but to the last son of Eddard Stark.”",
+      "vi": "“Tốt. Tôi đã sợ rằng… tôi từng nài nỉ cha để lại một trong số các anh trai của tôi làm người cai quản, nhưng không ai trong số họ muốn bỏ lỡ vinh quang và tiền chuộc có thể kiếm được ở phương Nam. Giờ thì Torr và Edd đều đã chết. Harry từng là tù nhân ở Maidenpool lần cuối chúng tôi nghe tin, nhưng chuyện đó đã cách đây gần một năm. Có lẽ anh ấy cũng đã chết rồi. Tôi chẳng biết phải quay về đâu ngoài việc tìm đến người con trai cuối cùng của Eddard Stark.”"
+    },
+    {
+      "id": "c049_p0152",
+      "en": "“Why not the king? Karhold declared for Stannis.”",
+      "vi": "“Sao lại không tìm nhà vua? Karhold đã quy thuận Stannis.”"
+    },
+    {
+      "id": "c049_p0153",
+      "en": "“My uncle declared for Stannis, in hopes it might provoke the Lannisters to take poor Harry’s head. Should my brother die, Karhold should pass to me, but my uncles want my birthright for their own. Once Cregan gets a child by me they won’t need me anymore. He’s buried two wives already.” She rubbed away a tear angrily, the way Arya might have done it. “Will you help me?”",
+      "vi": "“Chú tôi quy thuận Stannis, với hy vọng điều đó sẽ khiêu khích nhà Lannister lấy đi cái đầu đáng thương của Harry. Nếu anh tôi chết, Karhold đáng lẽ phải thuộc về tôi, nhưng các ông chú của tôi muốn chiếm đoạt quyền thừa kế hợp pháp của tôi cho riêng họ. Một khi Cregan làm cho tôi có chửa, họ sẽ không cần tôi nữa. Hắn đã chôn cất hai người vợ rồi đấy.” Cô phẫn nộ lau đi một giọt nước mắt, theo cách mà Arya có lẽ cũng sẽ làm. “Anh sẽ giúp tôi chứ?”"
+    },
+    {
+      "id": "c049_p0154",
+      "en": "“Marriages and inheritance are matters for the king, my lady. I will write to Stannis on your behalf, but—”",
+      "vi": "“Hôn nhân và quyền thừa kế là chuyện của nhà vua, thưa phu nhân. Ta sẽ viết thư cho Stannis thỉnh cầu giúp em, nhưng—”"
+    },
+    {
+      "id": "c049_p0155",
+      "en": "Alys Karstark laughed, but it was the laughter of despair. “Write, but do not look for a reply. Stannis will be dead before he gets your message. My uncle will see to that.”",
+      "vi": "Alys Karstark bật cười, nhưng đó là tiếng cười của sự tuyệt vọng. “Cứ viết đi, nhưng đừng mong có hồi âm. Stannis sẽ chết trước khi nhận được thông điệp của anh. Chú tôi sẽ lo chuyện đó.”"
+    },
+    {
+      "id": "c049_p0156",
+      "en": "“What do you mean?”",
+      "vi": "“Ý em là sao?”"
+    },
+    {
+      "id": "c049_p0157",
+      "en": "“Arnolf is rushing to Winterfell, ’tis true, but only so he might put his dagger in your king’s back. He cast his lot with Roose Bolton long ago … for gold, the promise of a pardon, and poor Harry’s head. Lord Stannis is marching to a slaughter. So he cannot help me, and would not even if he could.” Alys knelt before him, clutching the black cloak. “You are my only hope, Lord Snow. In your father’s name, I beg you. Protect me.”",
+      "vi": "“Arnolf đang vội vã tiến về thành Winterfell, đó là sự thật, nhưng chỉ để có thể cắm con dao găm vào lưng nhà vua của anh. Lão ta đã đồng lõa với Roose Bolton từ lâu rồi… vì vàng, lời hứa ân xá, và cái đầu tội nghiệp của Harry. Lãnh chúa Stannis đang hành quân vào chỗ chết. Thế nên lão không thể giúp tôi, và sẽ chẳng thèm giúp dẫu có thể.” Alys quỳ xuống trước mặt anh, bấu chặt lấy chiếc áo choàng đen. “Anh là niềm hy vọng duy nhất của tôi, Lãnh chúa Snow. Nhân danh cha anh, tôi cầu xin anh. Hãy bảo vệ tôi.”"
+    }
+  ]
+}

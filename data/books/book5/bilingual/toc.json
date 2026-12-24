@@ -1,0 +1,855 @@
+{
+  "book_title": "A Dance with Dragons",
+  "translated_chapters": 106,
+  "translated_paragraphs": 10099,
+  "chapters": [
+    {
+      "chapter_id": "chapter_001",
+      "source_file": "dummy_split_000.html",
+      "title_en": "Title Page",
+      "title_vi": "Trang tiêu đề",
+      "section_type": "front_matter",
+      "paragraph_count": 3
+    },
+    {
+      "chapter_id": "chapter_002",
+      "source_file": "dummy_split_001.html",
+      "title_en": "Dedication",
+      "title_vi": "Lời đề tặng",
+      "section_type": "front_matter",
+      "paragraph_count": 12
+    },
+    {
+      "chapter_id": "chapter_003",
+      "source_file": "dummy_split_002.html",
+      "title_en": "Dedication",
+      "title_vi": "Lời đề tặng",
+      "section_type": "front_matter",
+      "paragraph_count": 106
+    },
+    {
+      "chapter_id": "chapter_004",
+      "source_file": "dummy_split_003.html",
+      "title_en": "A CAVIL ON CHRONOLOGY",
+      "title_vi": "Một vài bàn luận về niên đại",
+      "section_type": "front_matter",
+      "paragraph_count": 8
+    },
+    {
+      "chapter_id": "chapter_005",
+      "source_file": "dummy_split_005.html",
+      "title_en": "PROLOGUE",
+      "title_vi": "Mở đầu",
+      "section_type": "chapter",
+      "paragraph_count": 81
+    },
+    {
+      "chapter_id": "chapter_006",
+      "source_file": "dummy_split_006.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 130
+    },
+    {
+      "chapter_id": "chapter_007",
+      "source_file": "dummy_split_007.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 133
+    },
+    {
+      "chapter_id": "chapter_008",
+      "source_file": "dummy_split_008.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 161
+    },
+    {
+      "chapter_id": "chapter_009",
+      "source_file": "dummy_split_009.html",
+      "title_en": "BRAN",
+      "title_vi": "Bran",
+      "section_type": "chapter",
+      "paragraph_count": 104
+    },
+    {
+      "chapter_id": "chapter_010",
+      "source_file": "dummy_split_010.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 107
+    },
+    {
+      "chapter_id": "chapter_011",
+      "source_file": "dummy_split_011.html",
+      "title_en": "THE MERCHANT’S MAN",
+      "title_vi": "Người của thương nhân",
+      "section_type": "chapter",
+      "paragraph_count": 105
+    },
+    {
+      "chapter_id": "chapter_012",
+      "source_file": "dummy_split_012.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 184
+    },
+    {
+      "chapter_id": "chapter_013",
+      "source_file": "dummy_split_013.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 123
+    },
+    {
+      "chapter_id": "chapter_014",
+      "source_file": "dummy_split_014.html",
+      "title_en": "DAVOS",
+      "title_vi": "Davos",
+      "section_type": "chapter",
+      "paragraph_count": 76
+    },
+    {
+      "chapter_id": "chapter_015",
+      "source_file": "dummy_split_015.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 107
+    },
+    {
+      "chapter_id": "chapter_016",
+      "source_file": "dummy_split_016.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 134
+    },
+    {
+      "chapter_id": "chapter_017",
+      "source_file": "dummy_split_017.html",
+      "title_en": "REEK",
+      "title_vi": "Reek",
+      "section_type": "chapter",
+      "paragraph_count": 64
+    },
+    {
+      "chapter_id": "chapter_018",
+      "source_file": "dummy_split_018.html",
+      "title_en": "BRAN",
+      "title_vi": "Bran",
+      "section_type": "chapter",
+      "paragraph_count": 91
+    },
+    {
+      "chapter_id": "chapter_019",
+      "source_file": "dummy_split_019.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 111
+    },
+    {
+      "chapter_id": "chapter_020",
+      "source_file": "dummy_split_020.html",
+      "title_en": "DAVOS",
+      "title_vi": "Davos",
+      "section_type": "chapter",
+      "paragraph_count": 79
+    },
+    {
+      "chapter_id": "chapter_021",
+      "source_file": "dummy_split_021.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 164
+    },
+    {
+      "chapter_id": "chapter_022",
+      "source_file": "dummy_split_022.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 157
+    },
+    {
+      "chapter_id": "chapter_023",
+      "source_file": "dummy_split_023.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 103
+    },
+    {
+      "chapter_id": "chapter_024",
+      "source_file": "dummy_split_024.html",
+      "title_en": "DAVOS",
+      "title_vi": "Davos",
+      "section_type": "chapter",
+      "paragraph_count": 102
+    },
+    {
+      "chapter_id": "chapter_025",
+      "source_file": "dummy_split_025.html",
+      "title_en": "REEK",
+      "title_vi": "Reek",
+      "section_type": "chapter",
+      "paragraph_count": 115
+    },
+    {
+      "chapter_id": "chapter_026",
+      "source_file": "dummy_split_026.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 84
+    },
+    {
+      "chapter_id": "chapter_027",
+      "source_file": "dummy_split_027.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 168
+    },
+    {
+      "chapter_id": "chapter_028",
+      "source_file": "dummy_split_028.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 156
+    },
+    {
+      "chapter_id": "chapter_029",
+      "source_file": "dummy_split_029.html",
+      "title_en": "THE LOST LORD",
+      "title_vi": "LÃNH CHỦ LƯU LẠC",
+      "section_type": "chapter",
+      "paragraph_count": 113
+    },
+    {
+      "chapter_id": "chapter_030",
+      "source_file": "dummy_split_030.html",
+      "title_en": "THE WINDBLOWN",
+      "title_vi": "NHỮNG KẺ CUỐN THEO GIÓ",
+      "section_type": "chapter",
+      "paragraph_count": 92
+    },
+    {
+      "chapter_id": "chapter_031",
+      "source_file": "dummy_split_031.html",
+      "title_en": "THE WAYWARD BRIDE",
+      "title_vi": "NGƯỜI CÔ DÂU NỔI LOẠN",
+      "section_type": "chapter",
+      "paragraph_count": 158
+    },
+    {
+      "chapter_id": "chapter_032",
+      "source_file": "dummy_split_032.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 202
+    },
+    {
+      "chapter_id": "chapter_033",
+      "source_file": "dummy_split_033.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 91
+    },
+    {
+      "chapter_id": "chapter_034",
+      "source_file": "dummy_split_034.html",
+      "title_en": "DAVOS",
+      "title_vi": "Davos",
+      "section_type": "chapter",
+      "paragraph_count": 106
+    },
+    {
+      "chapter_id": "chapter_035",
+      "source_file": "dummy_split_035.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 144
+    },
+    {
+      "chapter_id": "chapter_036",
+      "source_file": "dummy_split_036.html",
+      "title_en": "MELISANDRE",
+      "title_vi": "MELISANDRE",
+      "section_type": "chapter",
+      "paragraph_count": 129
+    },
+    {
+      "chapter_id": "chapter_037",
+      "source_file": "dummy_split_037.html",
+      "title_en": "REEK",
+      "title_vi": "Reek",
+      "section_type": "chapter",
+      "paragraph_count": 152
+    },
+    {
+      "chapter_id": "chapter_038",
+      "source_file": "dummy_split_038.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 136
+    },
+    {
+      "chapter_id": "chapter_039",
+      "source_file": "dummy_split_039.html",
+      "title_en": "BRAN",
+      "title_vi": "Bran",
+      "section_type": "chapter",
+      "paragraph_count": 102
+    },
+    {
+      "chapter_id": "chapter_040",
+      "source_file": "dummy_split_040.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 104
+    },
+    {
+      "chapter_id": "chapter_041",
+      "source_file": "dummy_split_041.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 110
+    },
+    {
+      "chapter_id": "chapter_042",
+      "source_file": "dummy_split_042.html",
+      "title_en": "THE PRINCE OF WINTERFELL",
+      "title_vi": "Hoàng tử thành Winterfell",
+      "section_type": "chapter",
+      "paragraph_count": 106
+    },
+    {
+      "chapter_id": "chapter_043",
+      "source_file": "dummy_split_043.html",
+      "title_en": "THE WATCHER",
+      "title_vi": "KẺ CANH GÁC",
+      "section_type": "chapter",
+      "paragraph_count": 125
+    },
+    {
+      "chapter_id": "chapter_044",
+      "source_file": "dummy_split_044.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 107
+    },
+    {
+      "chapter_id": "chapter_045",
+      "source_file": "dummy_split_045.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 100
+    },
+    {
+      "chapter_id": "chapter_046",
+      "source_file": "dummy_split_046.html",
+      "title_en": "THE TURNCLOAK",
+      "title_vi": "Kẻ Phản Bội",
+      "section_type": "chapter",
+      "paragraph_count": 112
+    },
+    {
+      "chapter_id": "chapter_047",
+      "source_file": "dummy_split_047.html",
+      "title_en": "THE KING’S PRIZE",
+      "title_vi": "PHẦN THƯỞNG CỦA NHÀ VUA",
+      "section_type": "chapter",
+      "paragraph_count": 122
+    },
+    {
+      "chapter_id": "chapter_048",
+      "source_file": "dummy_split_048.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 170
+    },
+    {
+      "chapter_id": "chapter_049",
+      "source_file": "dummy_split_049.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 157
+    },
+    {
+      "chapter_id": "chapter_050",
+      "source_file": "dummy_split_050.html",
+      "title_en": "THE BLIND GIRL",
+      "title_vi": "Cô gái mù",
+      "section_type": "chapter",
+      "paragraph_count": 95
+    },
+    {
+      "chapter_id": "chapter_051",
+      "source_file": "dummy_split_051.html",
+      "title_en": "A GHOST IN WINTERFELL",
+      "title_vi": "BÓNG MA Ở WINTERFELL",
+      "section_type": "chapter",
+      "paragraph_count": 124
+    },
+    {
+      "chapter_id": "chapter_052",
+      "source_file": "dummy_split_052.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 134
+    },
+    {
+      "chapter_id": "chapter_053",
+      "source_file": "dummy_split_053.html",
+      "title_en": "JAIME",
+      "title_vi": "Jaime",
+      "section_type": "chapter",
+      "paragraph_count": 172
+    },
+    {
+      "chapter_id": "chapter_054",
+      "source_file": "dummy_split_054.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 139
+    },
+    {
+      "chapter_id": "chapter_055",
+      "source_file": "dummy_split_055.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 117
+    },
+    {
+      "chapter_id": "chapter_056",
+      "source_file": "dummy_split_056.html",
+      "title_en": "THEON",
+      "title_vi": "Theon",
+      "section_type": "chapter",
+      "paragraph_count": 137
+    },
+    {
+      "chapter_id": "chapter_057",
+      "source_file": "dummy_split_057.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 130
+    },
+    {
+      "chapter_id": "chapter_058",
+      "source_file": "dummy_split_058.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 188
+    },
+    {
+      "chapter_id": "chapter_059",
+      "source_file": "dummy_split_059.html",
+      "title_en": "CERSEI",
+      "title_vi": "CERSEI",
+      "section_type": "chapter",
+      "paragraph_count": 133
+    },
+    {
+      "chapter_id": "chapter_060",
+      "source_file": "dummy_split_060.html",
+      "title_en": "THE QUEENSGUARD",
+      "title_vi": "NGỰ LÂM NỮ QUÂN",
+      "section_type": "chapter",
+      "paragraph_count": 93
+    },
+    {
+      "chapter_id": "chapter_061",
+      "source_file": "dummy_split_061.html",
+      "title_en": "THE IRON SUITOR",
+      "title_vi": "Kẻ Săn Đuổi Sắt Đá",
+      "section_type": "chapter",
+      "paragraph_count": 83
+    },
+    {
+      "chapter_id": "chapter_062",
+      "source_file": "dummy_split_062.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 164
+    },
+    {
+      "chapter_id": "chapter_063",
+      "source_file": "dummy_split_063.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 125
+    },
+    {
+      "chapter_id": "chapter_064",
+      "source_file": "dummy_split_064.html",
+      "title_en": "THE DISCARDED KNIGHT",
+      "title_vi": "Hiệp sĩ bị ruồng bỏ",
+      "section_type": "chapter",
+      "paragraph_count": 86
+    },
+    {
+      "chapter_id": "chapter_065",
+      "source_file": "dummy_split_065.html",
+      "title_en": "THE SPURNED SUITOR",
+      "title_vi": "Người cầu hôn bị khước từ",
+      "section_type": "chapter",
+      "paragraph_count": 91
+    },
+    {
+      "chapter_id": "chapter_066",
+      "source_file": "dummy_split_066.html",
+      "title_en": "THE GRIFFIN REBORN",
+      "title_vi": "GRIFFIN TÁI SINH",
+      "section_type": "chapter",
+      "paragraph_count": 94
+    },
+    {
+      "chapter_id": "chapter_067",
+      "source_file": "dummy_split_067.html",
+      "title_en": "THE SACRIFICE",
+      "title_vi": "Vật Hiến Tế",
+      "section_type": "chapter",
+      "paragraph_count": 135
+    },
+    {
+      "chapter_id": "chapter_068",
+      "source_file": "dummy_split_068.html",
+      "title_en": "VICTARION",
+      "title_vi": "Victarion",
+      "section_type": "chapter",
+      "paragraph_count": 54
+    },
+    {
+      "chapter_id": "chapter_069",
+      "source_file": "dummy_split_069.html",
+      "title_en": "THE UGLY LITTLE GIRL",
+      "title_vi": "Cô bé xấu xí",
+      "section_type": "chapter",
+      "paragraph_count": 128
+    },
+    {
+      "chapter_id": "chapter_070",
+      "source_file": "dummy_split_070.html",
+      "title_en": "CERSEI",
+      "title_vi": "Cersei",
+      "section_type": "chapter",
+      "paragraph_count": 89
+    },
+    {
+      "chapter_id": "chapter_071",
+      "source_file": "dummy_split_071.html",
+      "title_en": "TYRION",
+      "title_vi": "Tyrion",
+      "section_type": "chapter",
+      "paragraph_count": 131
+    },
+    {
+      "chapter_id": "chapter_072",
+      "source_file": "dummy_split_072.html",
+      "title_en": "THE KINGBREAKER",
+      "title_vi": "Kẻ Phá Vua",
+      "section_type": "chapter",
+      "paragraph_count": 159
+    },
+    {
+      "chapter_id": "chapter_073",
+      "source_file": "dummy_split_073.html",
+      "title_en": "THE DRAGONTAMER",
+      "title_vi": "Người Thuần Hóa Rồng",
+      "section_type": "chapter",
+      "paragraph_count": 124
+    },
+    {
+      "chapter_id": "chapter_074",
+      "source_file": "dummy_split_074.html",
+      "title_en": "JON",
+      "title_vi": "Jon",
+      "section_type": "chapter",
+      "paragraph_count": 157
+    },
+    {
+      "chapter_id": "chapter_075",
+      "source_file": "dummy_split_075.html",
+      "title_en": "THE QUEEN’S HAND",
+      "title_vi": "Cánh Tay Phải của Nữ Hoàng",
+      "section_type": "chapter",
+      "paragraph_count": 155
+    },
+    {
+      "chapter_id": "chapter_076",
+      "source_file": "dummy_split_076.html",
+      "title_en": "DAENERYS",
+      "title_vi": "Daenerys",
+      "section_type": "chapter",
+      "paragraph_count": 105
+    },
+    {
+      "chapter_id": "chapter_077",
+      "source_file": "dummy_split_077.html",
+      "title_en": "EPILOGUE",
+      "title_vi": "Kết thúc",
+      "section_type": "chapter",
+      "paragraph_count": 142
+    },
+    {
+      "chapter_id": "chapter_078",
+      "source_file": "dummy_split_078.html",
+      "title_en": "WESTEROS",
+      "title_vi": "Westeros",
+      "section_type": "chapter",
+      "paragraph_count": 1
+    },
+    {
+      "chapter_id": "chapter_079",
+      "source_file": "dummy_split_079.html",
+      "title_en": "THE BOY KING",
+      "title_vi": "VỊ VUA THIẾU NIÊN",
+      "section_type": "chapter",
+      "paragraph_count": 95
+    },
+    {
+      "chapter_id": "chapter_080",
+      "source_file": "dummy_split_080.html",
+      "title_en": "THE KING AT THE WALL",
+      "title_vi": "NHÀ VUA TRÊN BỨC TƯỜNG",
+      "section_type": "chapter",
+      "paragraph_count": 27
+    },
+    {
+      "chapter_id": "chapter_081",
+      "source_file": "dummy_split_081.html",
+      "title_en": "KING OF THE ISLES AND THE NORTH",
+      "title_vi": "VUA CỦA CÁC HÒN ĐẢO VÀ PHƯƠNG BẮC",
+      "section_type": "chapter",
+      "paragraph_count": 62
+    },
+    {
+      "chapter_id": "chapter_082",
+      "source_file": "dummy_split_082.html",
+      "title_en": "OTHER HOUSES GREAT AND SMALL",
+      "title_vi": "CÁC GIA TỘC LỚN VÀ NHỎ KHÁC",
+      "section_type": "chapter",
+      "paragraph_count": 1
+    },
+    {
+      "chapter_id": "chapter_083",
+      "source_file": "dummy_split_083.html",
+      "title_en": "HOUSE ARRYN",
+      "title_vi": "Nhà Arryn",
+      "section_type": "appendix",
+      "paragraph_count": 53
+    },
+    {
+      "chapter_id": "chapter_084",
+      "source_file": "dummy_split_084.html",
+      "title_en": "HOUSE BARATHEON",
+      "title_vi": "Nhà Baratheon",
+      "section_type": "appendix",
+      "paragraph_count": 64
+    },
+    {
+      "chapter_id": "chapter_085",
+      "source_file": "dummy_split_085.html",
+      "title_en": "HOUSE FREY",
+      "title_vi": "Nhà Frey",
+      "section_type": "appendix",
+      "paragraph_count": 51
+    },
+    {
+      "chapter_id": "chapter_086",
+      "source_file": "dummy_split_086.html",
+      "title_en": "HOUSE LANNISTER",
+      "title_vi": "Nhà Lannister",
+      "section_type": "appendix",
+      "paragraph_count": 59
+    },
+    {
+      "chapter_id": "chapter_087",
+      "source_file": "dummy_split_087.html",
+      "title_en": "HOUSE MARTELL",
+      "title_vi": "Nhà Martell",
+      "section_type": "appendix",
+      "paragraph_count": 55
+    },
+    {
+      "chapter_id": "chapter_088",
+      "source_file": "dummy_split_088.html",
+      "title_en": "HOUSE STARK",
+      "title_vi": "Nhà Stark",
+      "section_type": "appendix",
+      "paragraph_count": 100
+    },
+    {
+      "chapter_id": "chapter_089",
+      "source_file": "dummy_split_089.html",
+      "title_en": "HOUSE TULLY",
+      "title_vi": "Nhà Tully",
+      "section_type": "appendix",
+      "paragraph_count": 37
+    },
+    {
+      "chapter_id": "chapter_090",
+      "source_file": "dummy_split_090.html",
+      "title_en": "HOUSE TYRELL",
+      "title_vi": "Nhà Tyrell",
+      "section_type": "appendix",
+      "paragraph_count": 53
+    },
+    {
+      "chapter_id": "chapter_091",
+      "source_file": "dummy_split_091.html",
+      "title_en": "THE SWORN BROTHERS OF THE NIGHT’S WATCH",
+      "title_vi": "CÁC ANH EM TUYỆT THỀ CỦA ĐỘI TUẦN ĐÊM",
+      "section_type": "appendix",
+      "paragraph_count": 35
+    },
+    {
+      "chapter_id": "chapter_092",
+      "source_file": "dummy_split_092.html",
+      "title_en": "the WILDLINGS, or THE FREE FOLK",
+      "title_vi": "Man Tộc, hay Dân Tự Do",
+      "section_type": "appendix",
+      "paragraph_count": 37
+    },
+    {
+      "chapter_id": "chapter_093",
+      "source_file": "dummy_split_093.html",
+      "title_en": "BEYOND THE WALL",
+      "title_vi": "BÊN KIA BỨC TƯỜNG",
+      "section_type": "appendix",
+      "paragraph_count": 18
+    },
+    {
+      "chapter_id": "chapter_094",
+      "source_file": "dummy_split_094.html",
+      "title_en": "ESSOS BEYOND THE NARROW SEA",
+      "title_vi": "ESSOS BEYOND THE NARROW SEA",
+      "section_type": "appendix",
+      "paragraph_count": 1
+    },
+    {
+      "chapter_id": "chapter_095",
+      "source_file": "dummy_split_095.html",
+      "title_en": "IN BRAAVOS",
+      "title_vi": "Ở BRAAVOS",
+      "section_type": "appendix",
+      "paragraph_count": 20
+    },
+    {
+      "chapter_id": "chapter_096",
+      "source_file": "dummy_split_096.html",
+      "title_en": "IN OLD VOLANTIS",
+      "title_vi": "Ở VOLANTIS CỔ KÍNH",
+      "section_type": "appendix",
+      "paragraph_count": 18
+    },
+    {
+      "chapter_id": "chapter_097",
+      "source_file": "dummy_split_097.html",
+      "title_en": "ON SLAVER’S BAY",
+      "title_vi": "VỀ VỊNH NÔ LỆ",
+      "section_type": "appendix",
+      "paragraph_count": 20
+    },
+    {
+      "chapter_id": "chapter_098",
+      "source_file": "dummy_split_098.html",
+      "title_en": "THE QUEEN ACROSS THE WATER",
+      "title_vi": "VỊ NỮ VƯƠNG BÊN KIA BIỂN",
+      "section_type": "appendix",
+      "paragraph_count": 91
+    },
+    {
+      "chapter_id": "chapter_099",
+      "source_file": "dummy_split_099.html",
+      "title_en": "THE SELLSWORDS MEN AND WOMEN OF THE FREE COMPANIES",
+      "title_vi": "Phụ lục: Những nam nữ lính đánh thuê của các hội đoàn tự do",
+      "section_type": "appendix",
+      "paragraph_count": 45
+    },
+    {
+      "chapter_id": "chapter_100",
+      "source_file": "dummy_split_100.html",
+      "title_en": "ACKNOWLEDGMENTS",
+      "title_vi": "Lời cảm ơn",
+      "section_type": "appendix",
+      "paragraph_count": 8
+    },
+    {
+      "chapter_id": "chapter_101",
+      "source_file": "dummy_split_101.html",
+      "title_en": "About the Author",
+      "title_vi": "Về tác giả",
+      "section_type": "appendix",
+      "paragraph_count": 3
+    },
+    {
+      "chapter_id": "chapter_102",
+      "source_file": "dummy_split_102.html",
+      "title_en": "About the Type",
+      "title_vi": "Phụ lục: Về Kiểu Chữ",
+      "section_type": "appendix",
+      "paragraph_count": 2
+    },
+    {
+      "chapter_id": "chapter_103",
+      "source_file": "dummy_split_103.html",
+      "title_en": "By George R. R. Martin",
+      "title_vi": "Tác giả: George R. R. Martin",
+      "section_type": "appendix",
+      "paragraph_count": 18
+    },
+    {
+      "chapter_id": "chapter_104",
+      "source_file": "dummy_split_104.html",
+      "title_en": "Copyright",
+      "title_vi": "Bản quyền",
+      "section_type": "appendix",
+      "paragraph_count": 9
+    },
+    {
+      "chapter_id": "chapter_105",
+      "source_file": "dummy_split_105.html",
+      "title_en": "About the Publisher",
+      "title_vi": "Về nhà xuất bản",
+      "section_type": "appendix",
+      "paragraph_count": 26
+    },
+    {
+      "chapter_id": "chapter_106",
+      "source_file": "dummy_split_106.html",
+      "title_en": "Cover",
+      "title_vi": "Phụ lục: Bìa",
+      "section_type": "appendix",
+      "paragraph_count": 0
+    }
+  ]
+}

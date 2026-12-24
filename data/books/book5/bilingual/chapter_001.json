@@ -1,0 +1,24 @@
+{
+  "chapter_id": "chapter_001",
+  "source_file": "dummy_split_000.html",
+  "title_en": "Title Page",
+  "title_vi": "Trang tiêu đề",
+  "section_type": "front_matter",
+  "paragraphs": [
+    {
+      "id": "c001_p0001",
+      "en": "George R. R. Martin",
+      "vi": "George R. R. Martin"
+    },
+    {
+      "id": "c001_p0002",
+      "en": "A DANCE WITH DRAGONS",
+      "vi": "VŨ ĐIỆU CỦA NHỮNG CON RỒNG"
+    },
+    {
+      "id": "c001_p0003",
+      "en": "Book Five of\nA Song of Ice and Fire",
+      "vi": "Tập năm của\nKhúc Ca của Băng và Lửa"
+    }
+  ]
+}

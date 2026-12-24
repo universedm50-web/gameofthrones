@@ -1,0 +1,539 @@
+{
+  "chapter_id": "chapter_003",
+  "source_file": "dummy_split_002.html",
+  "title_en": "Dedication",
+  "title_vi": "Lời đề tặng",
+  "section_type": "front_matter",
+  "paragraphs": [
+    {
+      "id": "c003_p0001",
+      "en": "Contents",
+      "vi": "Mục lục"
+    },
+    {
+      "id": "c003_p0002",
+      "en": "Cover",
+      "vi": "Bìa sách"
+    },
+    {
+      "id": "c003_p0003",
+      "en": "Title Page",
+      "vi": "Trang tựa"
+    },
+    {
+      "id": "c003_p0004",
+      "en": "Dedication",
+      "vi": "Lời đề tặng"
+    },
+    {
+      "id": "c003_p0005",
+      "en": "A CAVIL ON CHRONOLOGY",
+      "vi": "Đôi điều về niên đại"
+    },
+    {
+      "id": "c003_p0006",
+      "en": "PROLOGUE",
+      "vi": "Mở đầu"
+    },
+    {
+      "id": "c003_p0007",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c003_p0008",
+      "en": "DAENERYS",
+      "vi": "DAENERYS"
+    },
+    {
+      "id": "c003_p0009",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0010",
+      "en": "BRAN",
+      "vi": "BRAN"
+    },
+    {
+      "id": "c003_p0011",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c003_p0012",
+      "en": "THE MERCHANT’S MAN",
+      "vi": "Người của thương nhân"
+    },
+    {
+      "id": "c003_p0013",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0014",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c003_p0015",
+      "en": "DAVOS",
+      "vi": "DAVOS"
+    },
+    {
+      "id": "c003_p0016",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0017",
+      "en": "DAENERYS",
+      "vi": "DAENERYS"
+    },
+    {
+      "id": "c003_p0018",
+      "en": "REEK",
+      "vi": "REEK"
+    },
+    {
+      "id": "c003_p0019",
+      "en": "BRAN",
+      "vi": "BRAN"
+    },
+    {
+      "id": "c003_p0020",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c003_p0021",
+      "en": "DAVOS",
+      "vi": "DAVOS"
+    },
+    {
+      "id": "c003_p0022",
+      "en": "DAENERYS",
+      "vi": "DAENERYS"
+    },
+    {
+      "id": "c003_p0023",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0024",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c003_p0025",
+      "en": "DAVOS",
+      "vi": "DAVOS"
+    },
+    {
+      "id": "c003_p0026",
+      "en": "REEK",
+      "vi": "REEK"
+    },
+    {
+      "id": "c003_p0027",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0028",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c003_p0029",
+      "en": "DAENERYS",
+      "vi": "DAENERYS"
+    },
+    {
+      "id": "c003_p0030",
+      "en": "THE LOST LORD",
+      "vi": "LÃNH CHÚA LẠC LỐI"
+    },
+    {
+      "id": "c003_p0031",
+      "en": "THE WINDBLOWN",
+      "vi": "NHỮNG KẺ PHIÊU BẠT"
+    },
+    {
+      "id": "c003_p0032",
+      "en": "THE WAYWARD BRIDE",
+      "vi": "CÔ DÂU LẦM LẠC"
+    },
+    {
+      "id": "c003_p0033",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c003_p0034",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0035",
+      "en": "DAVOS",
+      "vi": "DAVOS"
+    },
+    {
+      "id": "c003_p0036",
+      "en": "DAENERYS",
+      "vi": "DAENERYS"
+    },
+    {
+      "id": "c003_p0037",
+      "en": "MELISANDRE",
+      "vi": "MELISANDRE"
+    },
+    {
+      "id": "c003_p0038",
+      "en": "REEK",
+      "vi": "REEK"
+    },
+    {
+      "id": "c003_p0039",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c003_p0040",
+      "en": "BRAN",
+      "vi": "BRAN"
+    },
+    {
+      "id": "c003_p0041",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0042",
+      "en": "DAENERYS",
+      "vi": "DAENERYS"
+    },
+    {
+      "id": "c003_p0043",
+      "en": "THE PRINCE OF WINTERFELL",
+      "vi": "HOÀNG TỬ THÀNH WINTERFELL"
+    },
+    {
+      "id": "c003_p0044",
+      "en": "THE WATCHER",
+      "vi": "NGƯỜI CANH GÁC"
+    },
+    {
+      "id": "c003_p0045",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0046",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c003_p0047",
+      "en": "THE TURNCLOAK",
+      "vi": "KẺ PHẢN BỘI"
+    },
+    {
+      "id": "c003_p0048",
+      "en": "THE KING’S PRIZE",
+      "vi": "CHIẾN LỢI PHẨM CỦA NHÀ VUA"
+    },
+    {
+      "id": "c003_p0049",
+      "en": "DAENERYS",
+      "vi": "DAENERYS"
+    },
+    {
+      "id": "c003_p0050",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0051",
+      "en": "THE BLIND GIRL",
+      "vi": "CÔ GÁI MÙ"
+    },
+    {
+      "id": "c003_p0052",
+      "en": "A GHOST IN WINTERFELL",
+      "vi": "BÓNG MA TẠI WINTERFELL"
+    },
+    {
+      "id": "c003_p0053",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c003_p0054",
+      "en": "JAIME",
+      "vi": "JAIME"
+    },
+    {
+      "id": "c003_p0055",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0056",
+      "en": "DAENERYS",
+      "vi": "DAENERYS"
+    },
+    {
+      "id": "c003_p0057",
+      "en": "THEON",
+      "vi": "THEON"
+    },
+    {
+      "id": "c003_p0058",
+      "en": "DAENERYS",
+      "vi": "DAENERYS"
+    },
+    {
+      "id": "c003_p0059",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0060",
+      "en": "CERSEI",
+      "vi": "CERSEI"
+    },
+    {
+      "id": "c003_p0061",
+      "en": "THE QUEENSGUARD",
+      "vi": "NGỰ LÂM QUÂN CỦA NỮ HOÀNG"
+    },
+    {
+      "id": "c003_p0062",
+      "en": "THE IRON SUITOR",
+      "vi": "KẺ CẦU HÔN SẮT ĐÁ"
+    },
+    {
+      "id": "c003_p0063",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c003_p0064",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0065",
+      "en": "THE DISCARDED KNIGHT",
+      "vi": "HIỆP SĨ BỊ RUỒNG BỎ"
+    },
+    {
+      "id": "c003_p0066",
+      "en": "THE SPURNED SUITOR",
+      "vi": "KẺ CẦU HÔN BỊ KHƯỚC TỪ"
+    },
+    {
+      "id": "c003_p0067",
+      "en": "THE GRIFFIN REBORN",
+      "vi": "GRIFFIN TÁI SINH"
+    },
+    {
+      "id": "c003_p0068",
+      "en": "THE SACRIFICE",
+      "vi": "VẬT HIẾN TẾ"
+    },
+    {
+      "id": "c003_p0069",
+      "en": "VICTARION",
+      "vi": "VICTARION"
+    },
+    {
+      "id": "c003_p0070",
+      "en": "THE UGLY LITTLE GIRL",
+      "vi": "CÔ BÉ XẤU XÍ"
+    },
+    {
+      "id": "c003_p0071",
+      "en": "CERSEI",
+      "vi": "CERSEI"
+    },
+    {
+      "id": "c003_p0072",
+      "en": "TYRION",
+      "vi": "TYRION"
+    },
+    {
+      "id": "c003_p0073",
+      "en": "THE KINGBREAKER",
+      "vi": "KẺ PHÁ VƯƠNG QUYỀN"
+    },
+    {
+      "id": "c003_p0074",
+      "en": "THE DRAGONTAMER",
+      "vi": "KẺ THUẦN HÓA RỒNG"
+    },
+    {
+      "id": "c003_p0075",
+      "en": "JON",
+      "vi": "JON"
+    },
+    {
+      "id": "c003_p0076",
+      "en": "THE QUEEN’S HAND",
+      "vi": "CÁNH TAY PHẢI CỦA NỮ HOÀNG"
+    },
+    {
+      "id": "c003_p0077",
+      "en": "DAENERYS",
+      "vi": "DAENERYS"
+    },
+    {
+      "id": "c003_p0078",
+      "en": "EPILOGUE",
+      "vi": "VĨ THANH"
+    },
+    {
+      "id": "c003_p0079",
+      "en": "WESTEROS",
+      "vi": "WESTEROS"
+    },
+    {
+      "id": "c003_p0080",
+      "en": "THE BOY KING",
+      "vi": "VỊ VUA TRẺ"
+    },
+    {
+      "id": "c003_p0081",
+      "en": "THE KING AT THE WALL",
+      "vi": "VỊ VUA TẠI BỨC TƯỜNG"
+    },
+    {
+      "id": "c003_p0082",
+      "en": "KING OF THE ISLES AND THE NORTH",
+      "vi": "VUA CỦA CÁC ĐẢO VÀ PHƯƠNG BẮC"
+    },
+    {
+      "id": "c003_p0083",
+      "en": "OTHER HOUSES GREAT AND SMALL",
+      "vi": "CÁC GIA TỘC KHÁC LỚN NHỎ"
+    },
+    {
+      "id": "c003_p0084",
+      "en": "HOUSE ARRYN",
+      "vi": "GIA TỘC ARRYN"
+    },
+    {
+      "id": "c003_p0085",
+      "en": "HOUSE BARATHEON",
+      "vi": "GIA TỘC BARATHEON"
+    },
+    {
+      "id": "c003_p0086",
+      "en": "HOUSE FREY",
+      "vi": "GIA TỘC FREY"
+    },
+    {
+      "id": "c003_p0087",
+      "en": "HOUSE LANNISTER",
+      "vi": "GIA TỘC LANNISTER"
+    },
+    {
+      "id": "c003_p0088",
+      "en": "HOUSE MARTELL",
+      "vi": "GIA TỘC MARTELL"
+    },
+    {
+      "id": "c003_p0089",
+      "en": "HOUSE STARK",
+      "vi": "GIA TỘC STARK"
+    },
+    {
+      "id": "c003_p0090",
+      "en": "HOUSE TULLY",
+      "vi": "GIA TỘC TULLY"
+    },
+    {
+      "id": "c003_p0091",
+      "en": "HOUSE TYRELL",
+      "vi": "GIA TỘC TYRELL"
+    },
+    {
+      "id": "c003_p0092",
+      "en": "THE SWORN BROTHERS OF THE NIGHT’S WATCH",
+      "vi": "CÁC HUYNH ĐỆ THỀ NGUYỀN CỦA ĐỘI TUẦN ĐÊM"
+    },
+    {
+      "id": "c003_p0093",
+      "en": "the WILDLINGS, or THE FREE FOLK",
+      "vi": "MAN TỘC, HAY CÒN GỌI LÀ DÂN TỰ DO"
+    },
+    {
+      "id": "c003_p0094",
+      "en": "BEYOND THE WALL",
+      "vi": "BÊN KIA BỨC TƯỜNG"
+    },
+    {
+      "id": "c003_p0095",
+      "en": "ESSOS BEYOND THE NARROW SEA",
+      "vi": "ESSOS BÊN KIA BIỂN HẸP"
+    },
+    {
+      "id": "c003_p0096",
+      "en": "IN BRAAVOS",
+      "vi": "TẠI BRAAVOS"
+    },
+    {
+      "id": "c003_p0097",
+      "en": "IN OLD VOLANTIS",
+      "vi": "TẠI VOLANTIS CỔ KÍNH"
+    },
+    {
+      "id": "c003_p0098",
+      "en": "ON SLAVER’S BAY",
+      "vi": "TRÊN VỊNH NÔ LỆ"
+    },
+    {
+      "id": "c003_p0099",
+      "en": "THE QUEEN ACROSS THE WATER",
+      "vi": "NỮ HOÀNG BÊN KIA ĐẠI DƯƠNG"
+    },
+    {
+      "id": "c003_p0100",
+      "en": "THE SELLSWORDS MEN AND WOMEN OF THE FREE COMPANIES",
+      "vi": "LÍNH ĐÁNH THUÊ VÀ CÁC ĐỘI QUÂN TỰ DO"
+    },
+    {
+      "id": "c003_p0101",
+      "en": "ACKNOWLEDGMENTS",
+      "vi": "LỜI CẢM ƠN"
+    },
+    {
+      "id": "c003_p0102",
+      "en": "About the Author",
+      "vi": "Về tác giả"
+    },
+    {
+      "id": "c003_p0103",
+      "en": "About the Type",
+      "vi": "Về kiểu chữ"
+    },
+    {
+      "id": "c003_p0104",
+      "en": "By George R. R. Martin",
+      "vi": "Tác phẩm của George R. R. Martin"
+    },
+    {
+      "id": "c003_p0105",
+      "en": "Copyright",
+      "vi": "Bản quyền"
+    },
+    {
+      "id": "c003_p0106",
+      "en": "About the Publisher",
+      "vi": "Về nhà xuất bản"
+    }
+  ]
+}

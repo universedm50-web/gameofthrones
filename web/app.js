@@ -74,6 +74,8 @@
     pendingSeek: null,
     toastTimer: 0,
     seeking: false,
+    bookLoadSeq: 0,
+    chLoadSeq: 0,
   };
 
   const esc = (s) => String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -171,13 +173,15 @@
 
   function renderBookSwitcher() {
     if (!el.bookSwitcher) return;
+    const saved = readStore(KEYS.PROG, {});
     const list = state.books.filter((b) => getBookSeries(b) === state.series);
     el.bookSwitcher.innerHTML = list.map((b) => {
       const active = b.id === state.book?.id;
       const label = b.titleVi || b.title;
+      const hasProg = !!(saved.books?.[b.id]?.lastChapterId || (b.id === "book1" && saved.lastChapterId));
       return (
         `<button class="book-tab-btn${active ? " active" : ""}" data-book="${b.id}" role="tab" aria-selected="${active}" title="${esc(b.title)}">` +
-        `<span class="book-tab-num">${esc(b.shortLabel)}</span>` +
+        `<span class="book-tab-top"><span class="book-tab-num">${esc(b.shortLabel)}</span>${hasProg ? '<span class="book-tab-dot" title="Đã có tiến độ đọc"></span>' : ""}</span>` +
         `<span class="book-tab-name">${esc(label)}</span></button>`
       );
     }).join("");
@@ -200,6 +204,7 @@
   async function selectBook(bookId, openSaved = true) {
     const bk = state.books.find((b) => b.id === bookId) || state.books[0];
     if (!bk) return;
+    const mySeq = ++state.bookLoadSeq;
     state.book = bk;
     state.series = getBookSeries(bk);
     state.chId = null;
@@ -230,6 +235,7 @@
       fetchJson(`${bk.dataDir}/toc.json`),
       fetchJson(`${bk.audioDir}/index.json`),
     ]);
+    if (mySeq !== state.bookLoadSeq) return;
     state.audioChapters = new Set(audioIdx?.chapters || []);
     state.chapters = toc?.chapters || [];
     const mainCount = state.chapters.filter((c) => c.section_type === "chapter" && (c.paragraph_count || 0) > 0).length;
@@ -254,7 +260,7 @@
   }
 
   async function initData() {
-    const books = await fetchJson("books.json?v=23");
+    const books = await fetchJson("books.json?v=24");
     state.books = Array.isArray(books) && books.length ? books : [{
       id: "book1", shortLabel: "Tập 1", title: "A Game of Thrones",
       dataDir: "../data/bilingual", audioDir: "audio/vi",
@@ -369,17 +375,21 @@
   }
 
   async function openChapter(chId, scrollPid = null) {
+    const mySeq = ++state.chLoadSeq;
     state.chId = chId;
     clearSearch();
     el.content.innerHTML = '<div class="loading-state">Đang tải chương...</div>';
 
     const data = await loadChapter(chId);
+    if (mySeq !== state.chLoadSeq) return;
     if (!data) { el.content.innerHTML = `<div class="loading-state">Không tải được ${esc(chId)}.</div>`; return; }
 
     saveProgress(chId, scrollPid);
     const num = chId.slice(8);
-    const secMap = { front_matter: "Front Matter", chapter: "Chương truyện", appendix: "Phụ lục" };
-    el.metaBadge.textContent = `${secMap[data.section_type] || "Mục"} · #${num}`;
+    const secMap = { front_matter: "Mở đầu", chapter: "Chương truyện", appendix: "Phụ lục" };
+    const idxAll = state.chapters.findIndex((c) => c.chapter_id === chId);
+    const pct = state.chapters.length > 1 && idxAll >= 0 ? Math.round(((idxAll + 1) / state.chapters.length) * 100) : 0;
+    el.metaBadge.textContent = `${state.book?.shortLabel || ""} · ${secMap[data.section_type] || "Mục"} #${num}${pct ? ` · ${pct}%` : ""}`;
     el.titleEn.textContent = data.title_en;
     el.titleVi.textContent = data.title_vi || "";
     el.toolbarChapter.textContent = `#${num} ${data.title_vi || data.title_en} (${data.title_en})`;
@@ -874,11 +884,13 @@
 
     window.addEventListener("scroll", scheduleProgressBar, { passive: true });
     document.addEventListener("keydown", (e) => {
-      if (e.target.tagName === "INPUT") return;
+      if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
       if (e.key === " " && !el.audioBar.classList.contains("hidden")) { e.preventDefault(); toggleAudioPlayPause(); }
       else if (e.key === "/") { e.preventDefault(); el.searchBar.classList.remove("hidden"); el.searchInput.focus(); }
       else if (e.key === "Escape") { closeLightbox(); toggleGallery(false); toggleDrawer(false); el.settingsPanel.classList.add("hidden"); }
       else if (e.key.toLowerCase() === "m") toggleDrawer(!el.tocDrawer.classList.contains("open"));
+      else if (e.key === "ArrowLeft" && !e.altKey && !e.ctrlKey && !el.btnPrevCh.disabled) el.btnPrevCh.click();
+      else if (e.key === "ArrowRight" && !e.altKey && !e.ctrlKey && !el.btnNextCh.disabled) el.btnNextCh.click();
     });
   }
 
