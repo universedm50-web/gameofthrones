@@ -28,9 +28,8 @@
     html: document.documentElement,
     progressBar: $("readingProgressBar"), toolbarSeriesBadge: $("toolbarSeriesBadge"),
     toolbarBookTitle: $("toolbarBookTitle"), toolbarChapter: $("toolbarChapterLabel"),
-    tocDrawer: $("tocDrawer"), drawerBackdrop: $("drawerBackdrop"), drawerCoverImg: $("drawerCoverImg"),
-    drawerBookTitle: $("drawerBookTitle"), drawerBookSubtitle: $("drawerBookSubtitle"), drawerAuthor: $("drawerAuthor"),
-    btnPinDrawer: $("btnPinDrawer"), seriesSwitcher: $("seriesSwitcher"), bookSwitcher: $("bookSwitcher"),
+    tocDrawer: $("tocDrawer"), drawerBackdrop: $("drawerBackdrop"), drawerBookTitle: $("drawerBookTitle"),
+    libraryModal: $("libraryModal"), btnPinDrawer: $("btnPinDrawer"), seriesSwitcher: $("seriesSwitcher"), bookSwitcher: $("bookSwitcher"),
     tocProgress: $("tocProgressText"), tocFilter: $("tocFilterInput"), btnJumpActiveToc: $("btnJumpActiveToc"),
     tocSectionTabs: $("tocSectionTabs"), tocList: $("tocList"),
     searchBar: $("searchBar"), searchInput: $("chapterSearchInput"), searchInfo: $("searchMatchInfo"),
@@ -181,8 +180,11 @@
       const hasProg = !!(saved.books?.[b.id]?.lastChapterId || (b.id === "book1" && saved.lastChapterId));
       return (
         `<button class="book-tab-btn${active ? " active" : ""}" data-book="${b.id}" role="tab" aria-selected="${active}" title="${esc(b.title)}">` +
+        `<img class="book-tab-cover" src="${esc(b.cover)}" alt="${esc(b.title)}" loading="lazy" decoding="async" />` +
+        `<div class="book-tab-info">` +
         `<span class="book-tab-top"><span class="book-tab-num">${esc(b.shortLabel)}</span>${hasProg ? '<span class="book-tab-dot" title="Đã có tiến độ đọc"></span>' : ""}</span>` +
-        `<span class="book-tab-name">${esc(label)}</span></button>`
+        `<span class="book-tab-name">${esc(label)}</span>` +
+        `<span class="book-tab-en">${esc(b.title)}</span></div></button>`
       );
     }).join("");
   }
@@ -706,11 +708,24 @@
       el.drawerBackdrop.classList.toggle("hidden", !o);
       if (o) requestAnimationFrame(() => scrollActiveTocIntoView(false));
     };
-    const toggleGallery = (o) => { toggleDrawer(false); el.galleryModal.classList.toggle("hidden", !o); };
+    const toggleLibrary = (o) => {
+      if (o) {
+        renderSeriesSwitcher();
+        renderBookSwitcher();
+      }
+      if (el.libraryModal) el.libraryModal.classList.toggle("hidden", !o);
+    };
+    const toggleGallery = (o) => { toggleLibrary(false); toggleDrawer(false); el.galleryModal.classList.toggle("hidden", !o); };
     const closeLightbox = () => el.lightbox.classList.add("hidden");
 
     $("btnOpenDrawer").onclick = () => toggleDrawer(true);
-    if (el.toolbarSeriesBadge) el.toolbarSeriesBadge.onclick = () => toggleDrawer(true);
+    if (el.toolbarSeriesBadge) el.toolbarSeriesBadge.onclick = () => toggleLibrary(true);
+    const btnLibFromDrawer = $("btnOpenLibraryFromDrawer");
+    if (btnLibFromDrawer) btnLibFromDrawer.onclick = () => { toggleDrawer(false); toggleLibrary(true); };
+    const btnCloseLib = $("btnCloseLibrary");
+    const libBackdrop = $("libraryBackdrop");
+    if (btnCloseLib) btnCloseLib.onclick = () => toggleLibrary(false);
+    if (libBackdrop) libBackdrop.onclick = () => toggleLibrary(false);
     if (el.btnPinDrawer) {
       el.btnPinDrawer.onclick = () => {
         state.set.tocPinned = !state.set.tocPinned;
@@ -745,7 +760,9 @@
     if (el.bookSwitcher) {
       el.bookSwitcher.onclick = (e) => {
         const b = e.target.closest(".book-tab-btn");
-        if (b && b.dataset.book !== state.book?.id) selectBook(b.dataset.book, true);
+        if (!b) return;
+        toggleLibrary(false);
+        if (b.dataset.book !== state.book?.id) selectBook(b.dataset.book, true);
       };
     }
     if (el.tocSectionTabs) {
@@ -788,7 +805,7 @@
         pair.classList.toggle("revealed");
         return;
       }
-      if (state.audioMeta && !window.getSelection()?.toString().trim()) {
+      if (state.set.mode !== "en-only" && state.audioMeta && !window.getSelection()?.toString().trim()) {
         playParagraph(pair.dataset.pid);
       }
     };
@@ -887,8 +904,9 @@
       if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
       if (e.key === " " && !el.audioBar.classList.contains("hidden")) { e.preventDefault(); toggleAudioPlayPause(); }
       else if (e.key === "/") { e.preventDefault(); el.searchBar.classList.remove("hidden"); el.searchInput.focus(); }
-      else if (e.key === "Escape") { closeLightbox(); toggleGallery(false); toggleDrawer(false); el.settingsPanel.classList.add("hidden"); }
+      else if (e.key === "Escape") { closeLightbox(); toggleGallery(false); toggleLibrary(false); toggleDrawer(false); el.settingsPanel.classList.add("hidden"); }
       else if (e.key.toLowerCase() === "m") toggleDrawer(!el.tocDrawer.classList.contains("open"));
+      else if (e.key.toLowerCase() === "l") toggleLibrary(el.libraryModal?.classList.contains("hidden"));
       else if (e.key === "ArrowLeft" && !e.altKey && !e.ctrlKey && !el.btnPrevCh.disabled) el.btnPrevCh.click();
       else if (e.key === "ArrowRight" && !e.altKey && !e.ctrlKey && !el.btnNextCh.disabled) el.btnNextCh.click();
     });

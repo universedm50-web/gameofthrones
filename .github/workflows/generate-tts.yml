@@ -1,0 +1,95 @@
+name: Generate Vietnamese TTS Audio (Parallel)
+
+on:
+  workflow_dispatch:
+    inputs:
+      books:
+        description: "Danh sách mã sách cần tạo giọng đọc (cách nhau bằng dấu phẩy, ví dụ: dune1 hoặc dune1,dune2,dune3,dune4,dune5,dune6,book3,book4,book5)"
+        required: true
+        default: "dune1,dune2,dune3,dune4,dune5,dune6,book3,book4,book5"
+        type: string
+      concurrency:
+        description: "Số luồng Edge TTS trên mỗi máy chủ (khuyên dùng 4-6)"
+        required: true
+        default: "5"
+        type: string
+      commit_to_repo:
+        description: "Tự động push MP3 vào repo GitHub (chỉ nên bật khi chạy 1-2 tập để tránh vượt giới hạn 1GB của GitHub Pages)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set-matrix.outputs.matrix }}
+    steps:
+      - name: Parse book list
+        id: set-matrix
+        shell: python
+        run: |
+          import json, os
+          raw = os.environ.get("INPUT_BOOKS", "")
+          allowed = {"dune1","dune2","dune3","dune4","dune5","dune6","book3","book4","book5"}
+          items = [b.strip() for b in raw.split(",") if b.strip() in allowed]
+          if not items:
+              raise SystemExit(f"Không có mã sách hợp lệ trong: {raw}")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"matrix={json.dumps(items)}\n")
+        env:
+          INPUT_BOOKS: ${{ inputs.books }}
+
+  generate:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        book: ${{ fromJson(needs.prepare.outputs.matrix) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install edge-tts
+        run: pip install --no-cache-dir edge-tts
+
+      - name: Generate Vietnamese TTS for ${{ matrix.book }}
+        run: |
+          python -u scripts/04_generate_tts.py \
+            --all \
+            --voice vi-VN-NamMinhNeural \
+            --concurrency "${{ inputs.concurrency }}" \
+            --bilingual-dir "data/books/${{ matrix.book }}/bilingual" \
+            --out-dir "web/audio/${{ matrix.book }}/vi" \
+            --cache-dir "data/audio_cache/${{ matrix.book }}/vi"
+
+      - name: Upload audio artifact for ${{ matrix.book }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: audio-${{ matrix.book }}
+          path: web/audio/${{ matrix.book }}/vi
+          retention-days: 30
+
+      - name: Commit and push audio to repo (optional)
+        if: ${{ inputs.commit_to_repo }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "web/audio/${{ matrix.book }}/vi"
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Vietnamese TTS audio for ${{ matrix.book }}"
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main && git push origin main && break
+              sleep $((i * 5))
+            done
+          fi

@@ -11,8 +11,8 @@
     href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=24" />
-  <script src="app.js?v=24" defer></script>
+  <link rel="stylesheet" href="styles.css?v=26" />
+  <script src="app.js?v=26" defer></script>
 </head>
 <body>
   <div class="progress-bar-track" aria-hidden="true">
@@ -21,13 +21,13 @@
 
   <header class="toolbar">
     <div class="toolbar-left">
-      <button id="btnOpenDrawer" class="icon-btn btn-toc-trigger" title="Mở thư viện &amp; Mục lục (M)" aria-label="Mở mục lục">
+      <button id="btnOpenDrawer" class="icon-btn btn-toc-trigger" title="Mở Mục lục chương (M)" aria-label="Mở mục lục">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
           <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
         </svg>
         <span class="btn-label">Mục lục</span>
       </button>
-      <button id="toolbarSeriesBadge" class="series-pill" title="Chuyển bộ truyện (Game of Thrones / Dune)" aria-label="Chuyển bộ truyện">⚔️ GoT</button>
+      <button id="toolbarSeriesBadge" class="series-pill" title="Mở Thư viện để đổi bộ truyện / tập truyện (L)" aria-label="Mở thư viện truyện">⚔️ GoT</button>
       <div class="toolbar-brand">
         <span id="toolbarBookTitle" class="brand-title">A Game of Thrones</span>
         <span id="toolbarChapterLabel" class="brand-chapter">Đang tải...</span>
@@ -40,6 +40,7 @@
         <button class="mode-btn" data-mode="side-by-side" role="tab" aria-selected="false">Song song</button>
         <button class="mode-btn" data-mode="tap-to-reveal" role="tab" aria-selected="false">Luyện đọc</button>
         <button class="mode-btn" data-mode="vi-only" role="tab" aria-selected="false">Tiếng Việt</button>
+        <button class="mode-btn" data-mode="en-only" role="tab" aria-selected="false">Tiếng Anh</button>
       </div>
     </div>
 
@@ -108,30 +109,16 @@
   </aside>
 
   <div id="drawerBackdrop" class="backdrop hidden"></div>
-  <nav id="tocDrawer" class="toc-drawer" aria-label="Thư viện &amp; Mục lục">
+  <nav id="tocDrawer" class="toc-drawer" aria-label="Mục lục chương">
     <div class="drawer-top-bar">
-      <span class="drawer-top-label">Thư viện truyện</span>
+      <div class="drawer-compact-book">
+        <h2 id="drawerBookTitle" class="drawer-title">A Game of Thrones</h2>
+        <span id="tocProgressText" class="drawer-progress-inline">Đang tải...</span>
+      </div>
       <div class="drawer-top-actions">
+        <button id="btnOpenLibraryFromDrawer" class="small-btn switch-book-btn" title="Đổi bộ truyện / tập truyện (L)">📚 Đổi sách</button>
         <button id="btnPinDrawer" class="icon-btn pin-btn" title="Ghim mục lục cố định bên trái (màn hình lớn)" aria-label="Ghim mục lục">📌</button>
         <button id="btnCloseDrawer" class="icon-btn" aria-label="Đóng">✕</button>
-      </div>
-    </div>
-
-    <div id="seriesSwitcher" class="series-switcher" role="tablist" aria-label="Chọn bộ truyện"></div>
-    <div id="bookSwitcher" class="book-switcher" role="tablist" aria-label="Chọn tập truyện"></div>
-
-    <div class="drawer-header">
-      <div class="drawer-book-info">
-        <img id="drawerCoverImg" src="assets/images/cover.jpeg" alt="Cover" class="drawer-cover" loading="lazy" decoding="async" />
-        <div class="drawer-book-meta">
-          <h2 id="drawerBookTitle" class="drawer-title">A Game of Thrones</h2>
-          <p id="drawerBookSubtitle" class="drawer-subtitle">Trò Chơi Vương Quyền</p>
-          <p class="drawer-author-row">
-            <span id="drawerAuthor" class="drawer-author">George R. R. Martin</span>
-            <span class="meta-dot">·</span>
-            <span id="tocProgressText" class="drawer-progress">Đang tải...</span>
-          </p>
-        </div>
       </div>
     </div>
 
@@ -148,11 +135,25 @@
     </div>
 
     <div id="tocList" class="toc-list"></div>
-
-    <div class="drawer-footer">
-      <button id="btnDrawerGallery" class="drawer-gallery-btn">🗺️ Xem Bìa sách &amp; Bản đồ</button>
-    </div>
   </nav>
+
+  <div id="libraryModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
+    <div class="modal-backdrop" id="libraryBackdrop"></div>
+    <div class="modal-content library-modal-content">
+      <div class="modal-header">
+        <div>
+          <h2 id="libraryTitle">📚 Thư viện truyện Song ngữ</h2>
+          <p id="librarySubtitle" class="library-subtitle">Chọn bộ truyện và tập muốn đọc</p>
+        </div>
+        <button id="btnCloseLibrary" class="icon-btn" aria-label="Đóng">✕</button>
+      </div>
+      <div id="seriesSwitcher" class="series-switcher" role="tablist" aria-label="Chọn bộ truyện"></div>
+      <div id="bookSwitcher" class="library-book-grid" role="tablist" aria-label="Chọn tập truyện"></div>
+      <div class="library-modal-footer">
+        <button id="btnDrawerGallery" class="drawer-gallery-btn">🗺️ Xem Bìa sách &amp; Bản đồ của tập đang đọc</button>
+      </div>
+    </div>
+  </div>
 
   <main class="reader-main">
     <article class="reader-container">
