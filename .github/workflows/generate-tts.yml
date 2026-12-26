@@ -1,26 +1,23 @@
-name: Generate Vietnamese TTS Audio (Parallel)
+name: Generate Vietnamese TTS Audio (Sharded Parallel)
 
 on:
   workflow_dispatch:
     inputs:
       books:
-        description: "Danh sách mã sách cần tạo giọng đọc (cách nhau bằng dấu phẩy, ví dụ: dune1 hoặc dune1,dune2,dune3,dune4,dune5,dune6,book3,book4,book5)"
+        description: "Danh sách mã sách cần tạo giọng đọc (cách nhau bằng dấu phẩy; mặc định 8 cuốn còn lại sau khi đã xong dune2)"
         required: true
-        default: "dune1,dune2,dune3,dune4,dune5,dune6,book3,book4,book5"
+        default: "dune1,dune3,dune4,dune5,dune6,book3,book4,book5"
+        type: string
+      chapters_per_job:
+        description: "Số chương tối đa cho mỗi máy chủ con (khuyên dùng 20 để mỗi máy chạy xong trong ~1.5-2 tiếng)"
+        required: true
+        default: "20"
         type: string
       concurrency:
-        description: "Số luồng Edge TTS trên mỗi máy chủ (khuyên dùng 4-6)"
+        description: "Số luồng Edge TTS trên mỗi máy chủ (khuyên dùng 5)"
         required: true
         default: "5"
         type: string
-      commit_to_repo:
-        description: "Tự động push MP3 vào repo GitHub (chỉ nên bật khi chạy 1-2 tập để tránh vượt giới hạn 1GB của GitHub Pages)"
-        required: false
-        default: false
-        type: boolean
-
-permissions:
-  contents: write
 
 jobs:
   prepare:
@@ -28,32 +25,70 @@ jobs:
     outputs:
       matrix: ${{ steps.set-matrix.outputs.matrix }}
     steps:
-      - name: Parse book list
+      - name: Checkout repository (sparse data/books only)
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            data/books
+            web/audio
+
+      - name: Build sharded job matrix
         id: set-matrix
         shell: python
         run: |
           import json, os
+          from pathlib import Path
+
           raw = os.environ.get("INPUT_BOOKS", "")
+          chunk = max(5, int(os.environ.get("INPUT_CHUNK", "20")))
           allowed = {"dune1","dune2","dune3","dune4","dune5","dune6","book3","book4","book5"}
-          items = [b.strip() for b in raw.split(",") if b.strip() in allowed]
-          if not items:
+          books = [b.strip() for b in raw.split(",") if b.strip() in allowed]
+          if not books:
               raise SystemExit(f"Không có mã sách hợp lệ trong: {raw}")
+
+          shards = []
+          for bid in books:
+              toc_path = Path(f"data/books/{bid}/bilingual/toc.json")
+              toc = json.loads(toc_path.read_text(encoding="utf-8"))
+              aud_dir = Path(f"web/audio/{bid}/vi")
+              remaining = [
+                  c["chapter_id"]
+                  for c in toc.get("chapters", [])
+                  if not ((aud_dir / f"{c['chapter_id']}.mp3").exists() and (aud_dir / f"{c['chapter_id']}.json").exists())
+              ]
+              for idx in range(0, len(remaining), chunk):
+                  part_num = (idx // chunk) + 1
+                  part_chs = remaining[idx : idx + chunk]
+                  shards.append({
+                      "id": f"{bid}-p{part_num}",
+                      "book": bid,
+                      "part": part_num,
+                      "chapters": " ".join(part_chs),
+                  })
+
+          print(f"Created {len(shards)} sharded jobs across {len(books)} books.")
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
-              f.write(f"matrix={json.dumps(items)}\n")
+              f.write(f"matrix={json.dumps(shards)}\n")
         env:
           INPUT_BOOKS: ${{ inputs.books }}
+          INPUT_CHUNK: ${{ inputs.chapters_per_job }}
 
   generate:
     needs: prepare
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 340
     strategy:
       fail-fast: false
+      max-parallel: 20
       matrix:
-        book: ${{ fromJson(needs.prepare.outputs.matrix) }}
+        shard: ${{ fromJson(needs.prepare.outputs.matrix) }}
     steps:
-      - name: Checkout repository
+      - name: Checkout repository (fast sparse checkout)
         uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/04_generate_tts.py
+            data/books/${{ matrix.shard.book }}/bilingual
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -63,33 +98,21 @@ jobs:
       - name: Install edge-tts
         run: pip install --no-cache-dir edge-tts
 
-      - name: Generate Vietnamese TTS for ${{ matrix.book }}
+      - name: Generate TTS for ${{ matrix.shard.id }}
         run: |
           python -u scripts/04_generate_tts.py \
-            --all \
+            --chapters ${{ matrix.shard.chapters }} \
             --voice vi-VN-NamMinhNeural \
             --concurrency "${{ inputs.concurrency }}" \
-            --bilingual-dir "data/books/${{ matrix.book }}/bilingual" \
-            --out-dir "web/audio/${{ matrix.book }}/vi" \
-            --cache-dir "data/audio_cache/${{ matrix.book }}/vi"
+            --bilingual-dir "data/books/${{ matrix.shard.book }}/bilingual" \
+            --out-dir "web/audio/${{ matrix.shard.book }}/vi" \
+            --cache-dir "data/audio_cache/${{ matrix.shard.book }}/vi"
 
-      - name: Upload audio artifact for ${{ matrix.book }}
+      - name: Upload audio artifact for ${{ matrix.shard.id }}
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: audio-${{ matrix.book }}
-          path: web/audio/${{ matrix.book }}/vi
+          name: audio-${{ matrix.shard.id }}
+          path: web/audio/${{ matrix.shard.book }}/vi
           retention-days: 30
-
-      - name: Commit and push audio to repo (optional)
-        if: ${{ inputs.commit_to_repo }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "web/audio/${{ matrix.book }}/vi"
-          if ! git diff --cached --quiet; then
-            git commit -m "Add Vietnamese TTS audio for ${{ matrix.book }}"
-            for i in 1 2 3 4 5; do
-              git pull --rebase origin main && git push origin main && break
-              sleep $((i * 5))
-            done
-          fi
+          if-no-files-found: ignore
