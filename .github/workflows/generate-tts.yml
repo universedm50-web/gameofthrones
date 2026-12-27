@@ -18,6 +18,11 @@ on:
         required: true
         default: "5"
         type: string
+      custom_chapters:
+        description: "Tùy chọn: chỉ chạy đúng các chương cụ thể, dạng book3:chapter_079,chapter_080;book5:chapter_059,chapter_060 (để trống nếu chạy theo books)"
+        required: false
+        default: ""
+        type: string
 
 jobs:
   prepare:
@@ -40,38 +45,60 @@ jobs:
           from pathlib import Path
 
           raw = os.environ.get("INPUT_BOOKS", "")
+          custom = os.environ.get("INPUT_CUSTOM", "").strip()
           chunk = max(5, int(os.environ.get("INPUT_CHUNK", "20")))
-          allowed = {"dune1","dune2","dune3","dune4","dune5","dune6","book3","book4","book5"}
-          books = [b.strip() for b in raw.split(",") if b.strip() in allowed]
-          if not books:
-              raise SystemExit(f"Không có mã sách hợp lệ trong: {raw}")
-
+          allowed = {"dune1","dune2","dune3","dune4","dune5","dune6","book1","book2","book3","book4","book5"}
           shards = []
-          for bid in books:
-              toc_path = Path(f"data/books/{bid}/bilingual/toc.json")
-              toc = json.loads(toc_path.read_text(encoding="utf-8"))
-              aud_dir = Path(f"web/audio/{bid}/vi")
-              remaining = [
-                  c["chapter_id"]
-                  for c in toc.get("chapters", [])
-                  if not ((aud_dir / f"{c['chapter_id']}.mp3").exists() and (aud_dir / f"{c['chapter_id']}.json").exists())
-              ]
-              for idx in range(0, len(remaining), chunk):
-                  part_num = (idx // chunk) + 1
-                  part_chs = remaining[idx : idx + chunk]
-                  shards.append({
-                      "id": f"{bid}-p{part_num}",
-                      "book": bid,
-                      "part": part_num,
-                      "chapters": " ".join(part_chs),
-                  })
+          if custom:
+              for entry in custom.split(";"):
+                  entry = entry.strip()
+                  if not entry or ":" not in entry:
+                      continue
+                  bid, ch_str = entry.split(":", 1)
+                  bid = bid.strip()
+                  if bid not in allowed:
+                      continue
+                  chs = [c.strip() for c in ch_str.split(",") if c.strip()]
+                  if chs:
+                      shards.append({
+                          "id": f"{bid}-custom",
+                          "book": bid,
+                          "part": 1,
+                          "chapters": " ".join(chs),
+                      })
+              if not shards:
+                  raise SystemExit(f"Không có chương hợp lệ trong custom_chapters: {custom}")
+          else:
+              books = [b.strip() for b in raw.split(",") if b.strip() in allowed]
+              if not books:
+                  raise SystemExit(f"Không có mã sách hợp lệ trong: {raw}")
 
-          print(f"Created {len(shards)} sharded jobs across {len(books)} books.")
+              for bid in books:
+                  toc_path = Path(f"data/books/{bid}/bilingual/toc.json")
+                  toc = json.loads(toc_path.read_text(encoding="utf-8"))
+                  aud_dir = Path(f"web/audio/{bid}/vi")
+                  remaining = [
+                      c["chapter_id"]
+                      for c in toc.get("chapters", [])
+                      if not ((aud_dir / f"{c['chapter_id']}.mp3").exists() and (aud_dir / f"{c['chapter_id']}.json").exists())
+                  ]
+                  for idx in range(0, len(remaining), chunk):
+                      part_num = (idx // chunk) + 1
+                      part_chs = remaining[idx : idx + chunk]
+                      shards.append({
+                          "id": f"{bid}-p{part_num}",
+                          "book": bid,
+                          "part": part_num,
+                          "chapters": " ".join(part_chs),
+                      })
+
+          print(f"Created {len(shards)} sharded jobs.")
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
               f.write(f"matrix={json.dumps(shards)}\n")
         env:
           INPUT_BOOKS: ${{ inputs.books }}
           INPUT_CHUNK: ${{ inputs.chapters_per_job }}
+          INPUT_CUSTOM: ${{ inputs.custom_chapters }}
 
   generate:
     needs: prepare
